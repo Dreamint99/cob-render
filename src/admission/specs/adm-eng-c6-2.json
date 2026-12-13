@@ -1,0 +1,659 @@
+{
+  "id": "adm-eng-c6-2",
+  "course": "English (ভর্তি)",
+  "chapter": "Voice & Narration",
+  "lessonNo": "পাঠ ২",
+  "title": "Direct থেকে Indirect",
+  "next": "অধ্যায়ের ভর্তি-ধাঁচ এমসিকিউ টেস্ট",
+  "checks": [
+    [
+      "16",
+      16,
+      "মোট দৃশ্য ১৬টা (ভর্তি পাঠের সীমা ১৩–১৬)"
+    ],
+    [
+      "6",
+      6,
+      "tense-এর টেবিলে ৬টা সারি"
+    ],
+    [
+      "5",
+      5,
+      "বাকি নিয়ম (points) ৫টা আইটেম"
+    ],
+    [
+      "4",
+      4,
+      "প্রতিটা MCQ ও pyq-তে ৪টা অপশন"
+    ],
+    [
+      "3",
+      3,
+      "pyq.elim-এ ৩টা ভুল অপশন"
+    ],
+    [
+      "10",
+      10,
+      "পেজে MCQ ঠিক ১০টা"
+    ],
+    [
+      "2",
+      2,
+      "পেজে diag ঠিক ২টা"
+    ],
+    [
+      "4",
+      4,
+      "speed-এর লাইন ৪টা (২–৪-এর মধ্যে)"
+    ],
+    [
+      "30",
+      30,
+      "speed-এর সময় ৩০ সেকেন্ড (৩৬-এর মধ্যে)"
+    ],
+    [
+      "36 - 30",
+      6,
+      "speed-এর সময় সীমার বাকি অংশ"
+    ]
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "q": "বন্ধু বলল, 'আমি কাল যাব।' তুমি অন্যকে কীভাবে বলবে?",
+      "vo": "ধরো, তোমার বন্ধু সকালে বলল, 'I will go tomorrow।' বিকেলে তুমি তোমার মাকে এই কথাটা জানাবে। কীভাবে বলবে? মুখে মুখে একটা বাক্য বানিয়ে ফেলো তো। ঠিক এই কাজটাই ইংরেজিতে বলে Direct থেকে Indirect।",
+      "frames": 451
+    },
+    {
+      "type": "title",
+      "kicker": "ইংরেজি (ভর্তি) · Voice & Narration · পাঠ ২",
+      "title": "Direct থেকে Indirect",
+      "formula": "“…” → that …",
+      "sub": "কারো কথা ঘুরিয়ে অন্যকে বলার নিয়ম — ধাপগুলো নিজে বানাবে",
+      "vo": "আজকের পাঠ Direct থেকে Indirect। মানে কারো মুখের হুবহু কথা অন্যের কাছে ঘুরিয়ে বলা। এখানে দুটো জিনিস বদলাবে: ক্রিয়ার কাল আর সর্বনাম। আগে নিজে একটা উত্তর ঠিক করো, তারপর চোখে দেখব।",
+      "frames": 426
+    },
+    {
+      "type": "predict",
+      "q": "'I am tired,' সে বলল। Indirect-এ কোনটি?",
+      "o": [
+        "She said that she is tired.",
+        "She said that she was tired.",
+        "She said that I was tired."
+      ],
+      "a": 1,
+      "hold": 120,
+      "vo": "নিজে একটা বেছে নাও। মূল কথা: সে বলল, আমি ক্লান্ত। অন্যকে বলতে গেলে সময় বদলাবে? সর্বনাম বদলাবে? মনে মনে উত্তর ঠিক করে নাও। পরের দৃশ্যেই উত্তরটা চোখের সামনে দেখাব।",
+      "frames": 402
+    },
+    {
+      "type": "grammar",
+      "head": "একটা বাক্য ধাপে ধাপে বদলাই",
+      "rows": [
+        [
+          "She|s",
+          "said|v",
+          "“I|s",
+          "am|v",
+          "tired.”|a"
+        ],
+        [
+          "She|s",
+          "said|v",
+          "that|x",
+          "she|s",
+          "was|v",
+          "tired|a"
+        ]
+      ],
+      "labels": [
+        "Direct",
+        "Indirect"
+      ],
+      "notes": [
+        "মূল কথা উদ্ধৃতি চিহ্নের ভেতরে, হুবহু",
+        "that বসল · I হলো she · am হলো was · চিহ্ন গেল"
+      ],
+      "lang": "en",
+      "vo": "দেখো, ধাপে ধাপে বদলাচ্ছে। প্রথমে উদ্ধৃতি চিহ্ন সরে গেল, that এল। I হয়ে গেল she, কারণ এখন অন্যের কাছে বলছি। am হলো was, বর্তমান থেকে অতীত। উত্তরটা ছিল দ্বিতীয় অপশন: She said that she was tired.",
+      "frames": 518
+    },
+    {
+      "type": "table",
+      "head": "Tense এক ধাপ পেছায়",
+      "cols": [
+        "Direct",
+        "Indirect",
+        "মানে"
+      ],
+      "rows": [
+        [
+          "am / is / are",
+          "was / were",
+          "বর্তমান → অতীত"
+        ],
+        [
+          "play / plays",
+          "played",
+          "সাধারণ বর্তমান"
+        ],
+        [
+          "is playing",
+          "was playing",
+          "চলমান"
+        ],
+        [
+          "has played",
+          "had played",
+          "পূর্ণতা"
+        ],
+        [
+          "played",
+          "had played",
+          "অতীত → পূর্বঅতীত"
+        ],
+        [
+          "will / can",
+          "would / could",
+          "ভবিষ্যৎ, সামর্থ্য"
+        ]
+      ],
+      "hl": [
+        [
+          0,
+          1
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "note": "একটা ধাপ পেছানো — এর বেশি নয়",
+      "vo": "এই টেবিল মুখস্থ নয়, নিয়মটা বোঝো। প্রতিটা Direct tense এক ধাপ পেছনে যায়। Will আর can-ও পিছিয়ে হয় would আর could। আর সবচেয়ে বেশি ভুল হয় has played থেকে had played-এর জায়গায়। মনে রাখো, এক ধাপ পেছাও।",
+      "frames": 511
+    },
+    {
+      "type": "book",
+      "page": 194,
+      "book": "English Grammar & Composition — 9-10",
+      "title": "Direct থেকে Indirect: Tense পরিবর্তন",
+      "marks": [
+        {
+          "phrase": "change the tense of the verb of the speaker",
+          "kind": "underline",
+          "note": "কথা ঘুরালে ক্রিয়ার কাল বদলাবে",
+          "n": 1,
+          "at": 0,
+          "boxes": [
+            [
+              0.1047,
+              0.5526,
+              0.4389,
+              0.0167
+            ]
+          ],
+          "score": 1.0
+        },
+        {
+          "phrase": "present simple",
+          "kind": "circle",
+          "note": "Present simple → Past simple",
+          "n": 1,
+          "at": 0,
+          "boxes": [
+            [
+              0.2433,
+              0.6493,
+              0.1467,
+              0.0163
+            ]
+          ],
+          "score": 1.0
+        },
+        {
+          "phrase": "past simple/ present perfect",
+          "kind": "hl",
+          "note": "এই দুই কাল → Past perfect",
+          "n": 1,
+          "at": 1,
+          "boxes": [
+            [
+              0.2433,
+              0.7187,
+              0.3944,
+              0.0172
+            ]
+          ],
+          "score": 0.889
+        },
+        {
+          "phrase": "am/is/are/going to",
+          "kind": "arrow",
+          "note": "→ was/were going to",
+          "n": 1,
+          "at": 1,
+          "boxes": [
+            [
+              0.2426,
+              0.8593,
+              0.1881,
+              0.0167
+            ]
+          ],
+          "score": 1.0
+        }
+      ],
+      "vo": "নবম-দশম শ্রেণির English Grammar & Composition বইটা খোলো, পৃষ্ঠা একশো চুরানব্বই। এখানে কথা ঘুরিয়ে বলার সময় ক্রিয়ার কাল কীভাবে বদলায়, সেই সারণিটা আছে। প্রথমে দাগানো লাইনটা দেখো: কথা ঘুরালে ক্রিয়ার কাল বদলাবে। তারপর present simple গোল করা অংশে দেখো, এটা past simple হয়ে যায়। এরপর হাইলাইট করা লাইনে দেখো, past simple বা present perfect এখানে past perfect হয়। সবশেষে তীর দেওয়া অংশে am/is/are/going to বদলে was/were going to হয়। ভর্তি পরীক্ষায় এই সারণি থেকেই tense পরিবর্তনের প্রশ্ন আসে, তাই এটা মিলিয়ে নাও।",
+      "img": "book/p199.jpg",
+      "ar": 0.7632,
+      "pdf": 199,
+      "src": "ssc-english-2#13",
+      "frames": 1186
+    },
+    {
+      "type": "steps",
+      "head": "উদাহরণ — প্রশ্ন",
+      "given": "Nila said to me, 'Where do you live?'",
+      "lines": [
+        {
+          "t": "Nila asked me",
+          "why": "প্রশ্ন হলে said নয়, asked"
+        },
+        {
+          "t": "you → I",
+          "why": "শ্রোতা আমি, তাই I"
+        },
+        {
+          "t": "do live → lived",
+          "why": "Simple present → past"
+        },
+        {
+          "t": "where I lived",
+          "why": "wh-শব্দ থাকে, word order সোজা"
+        },
+        {
+          "t": "= Nila asked me where I lived.",
+          "why": "প্রশ্নচিহ্ন বাদ"
+        }
+      ],
+      "vo": "এবার প্রশ্নের উদাহরণ। Where do you live। তুমি বললে প্রশ্ন, তাই said বদলে asked। তুমি হয়ে গেল I, do live হলো lived। আর খেয়াল করো, Indirect-এ প্রশ্নের উল্টো ক্রম থাকে না। where আর I, সোজা বসে গেল: where I lived।",
+      "frames": 570
+    },
+    {
+      "type": "points",
+      "head": "বাকি নিয়মগুলো",
+      "items": [
+        "Yes/No প্রশ্ন → asked + if বা whether",
+        "আদেশ → told + object + to + verb",
+        "নিষেধ (Don't) → told + object + not to + verb",
+        "সার্বজনীন সত্য → tense বদলায় না",
+        "must → had to; could, would, might, should আগের মতো থাকে"
+      ],
+      "vo": "এবার বাকি নিয়ম। প্রশ্ন Yes বা No হলে asked আর if বা whether। আদেশ হলে told, তারপর object, তারপর to। Don't থাকলে not to। আর সূর্য পূর্বে ওঠে, এই চিরসত্য কথা কখনো অতীতে পিছোয় না। অনেকে এখানে ভুল করে, তুমি করবে না।",
+      "frames": 609
+    },
+    {
+      "type": "trap",
+      "head": "said না told?",
+      "q": "'Come here,' Mother said to me. Indirect কোনটি?",
+      "bait": "Mother said me to come here.",
+      "right": "Mother told me to come here.",
+      "diff": "said me ✗ · told me ✓",
+      "why": "said-এর পরে সরাসরি ব্যক্তি বসে না, তাই said me ভুল। আদেশে told me + to + verb।",
+      "vo": "এখানে ফাঁদটা said আর told। দুটো দেখতে প্রায় এক। কিন্তু said-এর পরে সরাসরি মানুষ বসে না। তাই said me লেখা ভুল। তুমি বলবে told me, আর আদেশ হলে to come। এই জায়গায় সবাই ঠকে, তুমি ঠকবে না।",
+      "frames": 480
+    },
+    {
+      "type": "pyq",
+      "tag": "ভর্তি-ধাঁচ",
+      "q": "He said, 'I will finish my work tomorrow.' Indirect কোনটি সঠিক?",
+      "o": [
+        "He said that he will finish his work tomorrow.",
+        "He said that he would finish his work the next day.",
+        "He said that he would finish his work tomorrow.",
+        "He said that I would finish my work the next day."
+      ],
+      "a": 1,
+      "elim": [
+        "He said that he will finish his work tomorrow.",
+        "He said that he would finish his work tomorrow.",
+        "He said that I would finish my work the next day."
+      ],
+      "chapter": "Voice & Narration · Direct থেকে Indirect",
+      "trick": "will → would, tomorrow → the next day; এই দুটো চোখে পড়লেই উত্তর বাছাই।",
+      "vo": "সবাই প্রথমে tomorrow দেখে ভাবে ঠিক আছে। ভাবো, প্রথমেই ক বাদ, কারণ will বদলায়নি। এরপর গ বাদ, কারণ tomorrow একই রয়ে গেছে। ঘ-তেও I থেকে যায়, he হবে না। তাই খ-ই উত্তর: that he would finish his work the next day।",
+      "frames": 529
+    },
+    {
+      "type": "speed",
+      "head": "৩০ সেকেন্ডের চাবি",
+      "q": "Direct বাক্যে এই শব্দগুলো দেখলে কী করবে?",
+      "secs": 30,
+      "lines": [
+        "now → then",
+        "today → that day",
+        "tomorrow → the next day",
+        "tense এক ধাপ পেছাও"
+      ],
+      "ans": "এক ধাপ পেছাও",
+      "vo": "চোখ বোলানোর কৌশল। এই শব্দগুলো দেখলেই সতর্ক হও: now, today, tomorrow। এগুলো তখন then, that day, the next day হয়ে যায়। সর্বনামও বদলাবে। তারপর tense এক ধাপ পেছাও। ত্রিশ সেকেন্ডে এইটুকুই।",
+      "frames": 500
+    },
+    {
+      "type": "memory",
+      "head": "মনে রাখার চাবি",
+      "big": "এক ধাপ পেছাও — সময়, জায়গা, সর্বনাম",
+      "lines": [
+        "কথা অন্যের মুখে গেলে তিনটা জিনিস সরে: কাল, জায়গা, মানুষ।",
+        "প্রশ্নে wh থাকলে wh রাখো; না থাকলে if বা whether বসাও।"
+      ],
+      "vo": "মনে রাখার চাবি এটা। কথা এক মুখ থেকে অন্য মুখে গেলে তিনটা জিনিস নড়ে: সময়, জায়গা আর মানুষ। Tense এক ধাপ পেছায়, now হয় then, I হয় he বা she। আর প্রশ্নে মনে রাখো: wh থাকলে wh রাখো, না থাকলে if।",
+      "frames": 565
+    },
+    {
+      "type": "story",
+      "title": "মায়ের মুখে রাহিমার খবর",
+      "kind": "fiction",
+      "panels": [
+        {
+          "text": "রাহিমা স্কুল থেকে ফিরে মাকে বলল, 'মা, আমি আজ প্রথম হয়েছি।'",
+          "draw": "person"
+        },
+        {
+          "text": "রাতে মা বাবাকে ফোনে বললেন, রাহিমা নাকি সেদিন প্রথম হয়েছে।",
+          "draw": "phone"
+        },
+        {
+          "text": "বাবা খুশি হয়ে বললেন, রাহিমার জন্য কাল মিষ্টি আনব।",
+          "draw": "star"
+        }
+      ],
+      "lesson": "আজ হলো সেদিন, আমি হলো সে, এটাই Indirect-এর আসল বদল।",
+      "lessonAt": 0.8,
+      "vo": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। এটা একটা কাল্পনিক গল্প। রাহিমা স্কুল থেকে ফিরে মাকে বলল, আমি আজ প্রথম হয়েছি। রাতে মা বাবাকে ফোনে বললেন, রাহিমা নাকি সেদিন প্রথম হয়েছে। দেখো, আজ হয়ে গেল সেদিন, আমি হয়ে গেল সে। ঠিক এই বদলটাই Indirect-এর আসল কাজ।",
+      "frames": 629
+    },
+    {
+      "type": "quizQ",
+      "q": "She said, 'I have finished my homework.' Indirect কোনটি?",
+      "o": [
+        "She said that she has finished her homework.",
+        "She said that she finished her homework.",
+        "She said that she had finished her homework.",
+        "She said that I had finished my homework."
+      ],
+      "a": 2,
+      "hold": 150,
+      "vo": "এবার তোমার পালা। সে বলল, আমি বাড়ির কাজ শেষ করেছি। এখানে কোন tense বদলাবে, আর কোন সর্বনাম? উত্তরটা বেছে নাও। ভাবার জন্য একটু সময় নাও।",
+      "frames": 317
+    },
+    {
+      "type": "quizA",
+      "q": "She said, 'I have finished my homework.' Indirect কোনটি?",
+      "o": [
+        "She said that she has finished her homework.",
+        "She said that she finished her homework.",
+        "She said that she had finished her homework.",
+        "She said that I had finished my homework."
+      ],
+      "a": 2,
+      "ex": "have finished → had finished (পূর্ণ কাল এক ধাপ পেছায়); my → her; I → she",
+      "vo": "সঠিক উত্তর গ: She said that she had finished her homework। আমি হলো she, my হলো her, আর have finished হলো had finished। ঘ বেছে থাকলে সর্বনাম বদলাতে ভুলেছ। ক বা খ বেছে থাকলে tense পেছাতে ভুলেছ।",
+      "frames": 497
+    },
+    {
+      "type": "recap",
+      "items": [
+        "বিবৃতি: that যোগ, tense এক ধাপ পেছায়",
+        "প্রশ্ন: asked + if/whether, wh থাকলে wh রাখো",
+        "আদেশ: told + object + to; নিষেধে not to",
+        "সময়-শব্দ ও সর্বনাম বদলায়; চিরসত্য বদলায় না"
+      ],
+      "vo": "আজ শিখলাম: কারো কথা ঘুরিয়ে বলতে হলে tense এক ধাপ পেছাই। Now হয় then, tomorrow হয় the next day, আর সর্বনাম বদলাই। প্রশ্নে asked আর if বা whether। আদেশে told আর to। সত্য কথায় tense বদলায় না।",
+      "frames": 520
+    },
+    {
+      "type": "outro",
+      "head": "পরের পাঠ: অধ্যায়ের ভর্তি-ধাঁচ এমসিকিউ টেস্ট",
+      "vo": "পরের পাঠে এই অধ্যায়ের সব ধরনের প্রশ্ন একসাথে অনুশীলন করব। প্রশ্নগুলো সময় ধরে নিজে চেষ্টা করবে।",
+      "frames": 219
+    }
+  ],
+  "page": {
+    "lede": "এই পাঠ শেষে তুমি কারো সরাসরি কথাকে ঠিক নিয়মে ঘুরিয়ে অন্যের কাছে বলতে পারবে।",
+    "explain": [
+      "কেউ যখন হুবহু কথা বলে, সেটা Direct speech। কথাটা উদ্ধৃতি চিহ্নের ভেতরে থাকে। অন্যকে সেই কথা জানাতে গেলে উদ্ধৃতি চিহ্ন সরিয়ে নিজের ভাষায় বলি — এটাই Indirect বা Reported speech।",
+      "এই বদলের সময় তিনটা জিনিস সাধারণত নড়ে। ক্রিয়ার কাল (tense) এক ধাপ পেছায়। সময় ও জায়গার শব্দ বদলায়, যেমন now → then, here → there। আর সর্বনাম বদলায়, কারণ বক্তা এখন তৃতীয় ব্যক্তি।",
+      "বাক্যের ধরন অনুযায়ী ক্রম আলাদা। বিবৃতিমূলক বাক্যে said এবং that বসে। প্রশ্নে said-এর জায়গায় asked, আর Yes/No প্রশ্নে if বা whether। আদেশে told + object + to + verb, নিষেধে not to।",
+      "একটা ব্যতিক্রম মনে রাখো: সার্বজনীন সত্য বা চিরন্তন কথা, যেমন The earth is round, অতীতে পিছোয় না। এখানে tense একই থাকে।",
+      "ভর্তি পরীক্ষায় এই পাঠ থেকে সবচেয়ে বেশি ভুল হয় said/told-এর ব্যবহারে আর tomorrow-এর জায়গায়। তাই ধাপে ধাপে বদল করো, শেষে অর্থ মিলিয়ে দেখো।"
+    ],
+    "terms": [
+      {
+        "t": "Direct Speech (সরাসরি উক্তি)",
+        "d": "বক্তার হুবহু কথা, উদ্ধৃতি চিহ্নের ভেতরে।"
+      },
+      {
+        "t": "Indirect / Reported Speech (পরোক্ষ উক্তি)",
+        "d": "কারো কথা নিজের ভাষায় অন্যকে জানানো, উদ্ধৃতি চিহ্ন ছাড়া।"
+      },
+      {
+        "t": "Reporting Verb (প্রতিবেদনমূলক ক্রিয়া)",
+        "d": "said, told, asked — যে ক্রিয়া বলে কে কী বলল।"
+      },
+      {
+        "t": "Backshift (কাল পেছানো)",
+        "d": "মূল বাক্যের tense এক ধাপ পিছিয়ে অতীতে যাওয়া।"
+      },
+      {
+        "t": "Universal Truth (সার্বজনীন সত্য)",
+        "d": "সবসময় সত্য এমন কথা; এর tense বদলায় না।"
+      }
+    ],
+    "formulas": [
+      "Statement: S + said + that + S + (tense এক ধাপ পেছানো)",
+      "Yes/No: S + asked + if/whether + S + V",
+      "Wh-প্রশ্ন: S + asked + wh-word + S + V (সোজা ক্রম)",
+      "Command: S + told + object + to + V (নিষেধে not to)"
+    ],
+    "examples": [
+      {
+        "q": "He said, 'I am reading a book now.' — Indirect করো।",
+        "steps": [
+          "said → said that (বিবৃতি)",
+          "I → he; am reading → was reading",
+          "now → then"
+        ],
+        "ans": "He said that he was reading a book then."
+      },
+      {
+        "q": "Nila said to me, 'Where do you live?' — Indirect করো।",
+        "steps": [
+          "প্রশ্ন বলে said → asked; me থাকে",
+          "you → I; do live → lived",
+          "wh-শব্দ where রেখে সোজা ক্রম: where I lived"
+        ],
+        "ans": "Nila asked me where I lived."
+      }
+    ],
+    "tips": [
+      "Tense-এর তালিকা ছোট: am/is/are → was/were; will → would; can → could। মুখস্থ করো।",
+      "now, today, tomorrow, here, this — এগুলো প্রায় সব সময় বদলায়।",
+      "say-এর পরে সরাসরি ব্যক্তি বসে না; tell-এর পরে বসে।",
+      "নিশ্চিত না হলে চিরসত্য কিনা দেখো: সত্য হলে tense বদলাবে না।"
+    ],
+    "traps": [
+      {
+        "trap": "He said me to come (said-এর পরে ব্যক্তি)",
+        "fix": "He told me to come — tell + object + to + verb"
+      },
+      {
+        "trap": "Indirect-এ tomorrow রেখে দেওয়া",
+        "fix": "tomorrow → the next day বা the following day"
+      },
+      {
+        "trap": "চিরসত্য কথায় tense পেছানো (The earth is round → was round)",
+        "fix": "সার্বজনীন সত্যে tense একই থাকে"
+      },
+      {
+        "trap": "Yes/No প্রশ্নে that বা কিছু না বসানো",
+        "fix": "asked + if বা whether বসাও"
+      }
+    ],
+    "story": {
+      "title": "মায়ের মুখে রাহিমার খবর",
+      "kind": "fiction",
+      "text": "রাহিমা স্কুল থেকে ফিরে মাকে বলল, 'মা, আমি আজ প্রথম হয়েছি।' মা সেদিন সন্ধ্যায় বাবাকে ফোনে জানালেন, রাহিমা নাকি সেদিন প্রথম হয়েছে। বাবা শুনে খুশি হলেন। তিনি বললেন, রাহিমার জন্য পরদিন মিষ্টি আনবেন। রাহিমা ঘরের কোণ থেকে সব শুনছিল, আর হাসছিল। গল্পটা থেকে একটা জিনিস পরিষ্কার: মুখের কথা যখন অন্যকে বলা হয়, তখন সময় আর সর্বনাম নিজে থেকেই বদলে যায়।",
+      "lesson": "আজ হলো সেদিন, আমি হলো সে, এটাই Indirect-এর আসল বদল।"
+    },
+    "mcq": [
+      {
+        "q": "'I am hungry,' she said. Indirect কোনটি?",
+        "o": [
+          "She said that she is hungry.",
+          "She said that she was hungry.",
+          "She said she were hungry.",
+          "She said that I was hungry."
+        ],
+        "a": 1,
+        "ex": "am → was (বর্তমান → অতীত); I → she"
+      },
+      {
+        "q": "'We are playing football now,' he said. Indirect কোনটি?",
+        "o": [
+          "He said that they are playing football now.",
+          "He said that we were playing football now.",
+          "He said that they were playing football then.",
+          "He said that they had played football then."
+        ],
+        "a": 2,
+        "ex": "now → then; we → they; are playing → was playing"
+      },
+      {
+        "q": "'I will go to Dhaka tomorrow,' Rina said. Indirect কোনটি?",
+        "o": [
+          "Rina said that she will go to Dhaka tomorrow.",
+          "Rina said that I would go to Dhaka the next day.",
+          "Rina said she would go to Dhaka tomorrow.",
+          "Rina said that she would go to Dhaka the next day."
+        ],
+        "a": 3,
+        "ex": "will → would; tomorrow → the next day; I → she"
+      },
+      {
+        "q": "Mother said to me, 'Study hard.' Indirect কোনটি?",
+        "o": [
+          "Mother said to me to study hard.",
+          "Mother told me to study hard.",
+          "Mother told me study hard.",
+          "Mother said me to study hard."
+        ],
+        "a": 1,
+        "ex": "আদেশে told + object + to + verb"
+      },
+      {
+        "q": "'Don't waste time,' the teacher said to us. Indirect কোনটি?",
+        "o": [
+          "The teacher told us to don't waste time.",
+          "The teacher told us not to waste time.",
+          "The teacher said us not to waste time.",
+          "The teacher told us not waste time."
+        ],
+        "a": 1,
+        "ex": "নিষেধে told + object + not to + verb"
+      },
+      {
+        "q": "Rina said, 'The sun rises in the east.' Indirect কোনটি?",
+        "o": [
+          "Rina said that the sun rises in the east.",
+          "Rina said that the sun rose in the east.",
+          "Rina said that the sun had risen in the east.",
+          "Rina said the sun rise in the east."
+        ],
+        "a": 0,
+        "ex": "সার্বজনীন সত্য — tense বদলায় না"
+      },
+      {
+        "q": "'Have you seen my pen?' he asked me. Indirect কোনটি?",
+        "o": [
+          "He asked me that I had seen his pen.",
+          "He asked me if I have seen my pen.",
+          "He asked me if I had seen his pen.",
+          "He asked me whether you had seen my pen."
+        ],
+        "a": 2,
+        "ex": "Yes/No প্রশ্নে if/whether; tense ও সর্বনাম বদলায়"
+      },
+      {
+        "q": "She said, 'My exam is tomorrow.' ফাঁকা পূরণ: She said that her exam was ___.",
+        "o": [
+          "tomorrow",
+          "the day",
+          "the next day",
+          "yesterday"
+        ],
+        "a": 2,
+        "ex": "tomorrow → the next day (বা the following day)"
+      },
+      {
+        "q": "'I had been waiting for an hour,' he said. Indirect কোনটি?",
+        "o": [
+          "He said that he has been waiting for an hour.",
+          "He said that he was waiting for an hour.",
+          "He said that he had waited for an hour.",
+          "He said that he had been waiting for an hour."
+        ],
+        "a": 3,
+        "ex": "past perfect continuous আগের মতোই থাকে — had been waiting"
+      },
+      {
+        "q": "কোনটি সঠিক নয়?",
+        "o": [
+          "She said that she would come.",
+          "She told me to close the door.",
+          "She said me that she was ill.",
+          "She said that the earth is round."
+        ],
+        "a": 2,
+        "ex": "say-এর পরে ব্যক্তি বসে না; She told me that she was ill হবে"
+      }
+    ],
+    "diag": [
+      {
+        "q": "'I am busy today,' he said. Indirect কোনটি?",
+        "o": [
+          "He said that he was busy that day.",
+          "He said that he is busy today.",
+          "He said that I was busy today.",
+          "He said he busy that day."
+        ],
+        "a": 0,
+        "ex": "am → was; today → that day; I → he"
+      },
+      {
+        "q": "She said to me, 'Where do you live?' Indirect কোনটি?",
+        "o": [
+          "She asked me where do I live.",
+          "She told me where I lived.",
+          "She asked me where I lived.",
+          "She asked me that where I live."
+        ],
+        "a": 2,
+        "ex": "wh-প্রশ্নে wh রেখে সোজা ক্রম; do live → lived"
+      }
+    ]
+  },
+  "review": {
+    "checks_failed": [],
+    "blind": []
+  },
+  "engine": 2,
+  "track": "adm-eng",
+  "map": [
+    "Passive voice-এর সব রূপ",
+    "Direct থেকে Indirect"
+  ],
+  "no": 1,
+  "voice": "VixjjTLMa0rgjbAS8LTX",
+  "bookins": "ssc-english-2#13"
+}

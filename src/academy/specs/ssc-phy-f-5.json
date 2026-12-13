@@ -759,7 +759,18 @@
         "writer": 3,
         "checker": 0
       }
-    ]
+    ],
+    "judged": true,
+    "judge": {
+      "kept": 0,
+      "fixed": [],
+      "open": [
+        {
+          "where": "scene:quizQ",
+          "why": "scene or missing"
+        }
+      ]
+    }
   },
   "voice": "6fKdJFZHa5oCXNSVGieE",
   "engine": 2,

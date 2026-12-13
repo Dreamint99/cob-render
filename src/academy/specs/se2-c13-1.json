@@ -1,0 +1,531 @@
+{
+  "id": "se2-c13-1",
+  "course": "এসএসসি English 2nd Paper (Grammar)",
+  "chapter": "Speech",
+  "lessonNo": "পাঠ ১",
+  "title": "Reporting ও Reported Speech — Direct ও Indirect Speech এর মূল ধারণা",
+  "next": "Tense ও Modal পরিবর্তন — Indirect Speech এ Reporting Verb ব্যবহার",
+  "checks": [
+    [
+      "192",
+      192,
+      "বইয়ের পৃষ্ঠা নম্বর"
+    ],
+    [
+      "12",
+      12,
+      "ভিডিওর মোট দৃশ্য সংখ্যা"
+    ],
+    [
+      "3",
+      3,
+      "predict দৃশ্যের অপশন সংখ্যা"
+    ],
+    [
+      "4",
+      4,
+      "quizQ-এর অপশন সংখ্যা"
+    ],
+    [
+      "4",
+      4,
+      "steps দৃশ্যের লাইন সংখ্যা"
+    ],
+    [
+      "1 + 2 + 3 + 4",
+      10,
+      "সৃজনশীল প্রশ্নের মোট নম্বর (ক+খ+গ+ঘ)"
+    ],
+    [
+      "4",
+      4,
+      "page.mcq-এর প্রতিটি প্রশ্নের অপশন সংখ্যা"
+    ],
+    [
+      "2",
+      2,
+      "page.examples-এর উদাহরণ সংখ্যা"
+    ]
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "q": "বন্ধু বলল, আমি কাল ঢাকা যাব। মাকে বলবে কীভাবে?",
+      "vo": "ধরো তোমার বন্ধু রিয়াদ তোমাকে বলল, আমি কাল ঢাকা যাব। এখন বাড়ি ফিরে মাকে এই কথাটা জানাতে হবে। তুমি কি হুবহু ওর কথাটা বলবে, নাকি নিজের ভাষায় বলবে? এই ছোট্ট সিদ্ধান্ত থেকেই আজকের পাঠ শুরু।",
+      "frames": 433
+    },
+    {
+      "type": "title",
+      "kicker": "English Grammar · অধ্যায় ১৩ · Speech",
+      "title": "Reporting ও Reported Speech",
+      "sub": "কে বলেছে, কী বলেছে — আর অন্যকে কীভাবে জানাই",
+      "vo": "আজকের পাঠ Speech অধ্যায়ের প্রথম ধাপ। মূল প্রশ্নটা হলো, অন্যের কথা জানাতে গেলে কী কী বদলায়। আগে একটা ছবি দেখো, তারপর নামগুলো শিখবে।",
+      "frames": 321
+    },
+    {
+      "type": "predict",
+      "q": "বন্ধুর কথা মাকে বলার সময় তুমি সাধারণত কী করো?",
+      "o": [
+        "হুবহু কথাটা উদ্ধৃতি-চিহ্নে বলি",
+        "নিজের ভাষায় 'যে' দিয়ে বলি",
+        "কিছুই বলি না"
+      ],
+      "a": 1,
+      "hold": 120,
+      "vo": "আগে নিজে ভাবো। বন্ধুর কথা মাকে বলার সময় তুমি সাধারণত কোনটা করো? হুবহু উদ্ধৃতি-চিহ্নে বলো, নাকি নিজের ভাষায় যে দিয়ে বলো? একটা মনে মনে বেছে নাও। উত্তরটা পরের দৃশ্যেই দেখাব।",
+      "frames": 397
+    },
+    {
+      "type": "grammar",
+      "head": "একই কথা, দুই রূপ — Direct থেকে Indirect",
+      "rows": [
+        [
+          "Dipika|s",
+          "says|v",
+          "\"We can create a better world.\"|o"
+        ],
+        [
+          "Dipika|s",
+          "says|v",
+          "that|x",
+          "we|s",
+          "can create|v",
+          "a better world|o",
+          "by loving each other|x"
+        ]
+      ],
+      "labels": [
+        "Direct — হুবহু কথা",
+        "Indirect — নিজের ভাষায়"
+      ],
+      "notes": [
+        "উদ্ধৃতি-চিহ্নের ভেতরের কথা হুবহু থাকে",
+        "চিহ্ন উঠল, that বসল (ঐচ্ছিক)"
+      ],
+      "lang": "en",
+      "vo": "উত্তরটা এখনই দেখাই: বেশির ভাগ সময় আমরা নিজের ভাষায় যে দিয়ে বলি। এটাই পরোক্ষ উক্তি। ওপরের লাইনে দিপিকার হুবহু কথা উদ্ধৃতি-চিহ্নের ভেতরে। নিচের লাইনে চিহ্ন উঠে গেছে, that বসেছে। সাংবাদিক যেমন খবর নিজের ভাষায় লেখেন, এটাও অনেকটা তেমন। তবে অর্থ বদলালে চলবে না।",
+      "frames": 627
+    },
+    {
+      "type": "book",
+      "page": 192,
+      "book": "English Grammar & Composition",
+      "title": "Reporting ও Reported Speech",
+      "marks": [
+        {
+          "phrase": "A reporting speech is the statement of the person",
+          "kind": "hl",
+          "c": "y",
+          "note": "অন্যের কথা যে জানাচ্ছে, তার বাক্য",
+          "n": 1,
+          "at": 0.25,
+          "boxes": [
+            [
+              0.1041,
+              0.2498,
+              0.5028,
+              0.0167
+            ]
+          ],
+          "score": 1.0
+        },
+        {
+          "phrase": "we say exactly what was said or thought by others",
+          "kind": "hl",
+          "c": "p",
+          "note": "হুবহু কথা — উদ্ধৃতি-চিহ্নের ভেতরে",
+          "n": 2,
+          "at": 0.55,
+          "boxes": [
+            [
+              0.2721,
+              0.4378,
+              0.5041,
+              0.0167
+            ]
+          ],
+          "score": 1.0
+        },
+        {
+          "phrase": "not obligatory",
+          "kind": "circle",
+          "c": "b",
+          "note": "that বসানো ঐচ্ছিক",
+          "n": 3,
+          "at": 0.85,
+          "boxes": [
+            [
+              0.2157,
+              0.6785,
+              0.1498,
+              0.0167
+            ]
+          ],
+          "score": 1.0
+        }
+      ],
+      "vo": "তোমার English Grammar and Composition বইটা খোলো, পৃষ্ঠা একশো বিরানব্বই। হলুদ দাগে দেখো: যে মানুষটি অন্যের কথা জানাচ্ছে, তার বাক্যটাই রিপোর্টিং স্পিচ। গোলাপি দাগে লেখা, সরাসরি উক্তিতে কথা হুবহু বলা হয়। আর গোল দাগে দেখো, that বাধ্যতামূলক নয়। থাকলে ভালো, না থাকলেও ভুল নয়।",
+      "frames": 640,
+      "img": "book/p197.jpg",
+      "ar": 0.7632,
+      "pdf": 197
+    },
+    {
+      "type": "mistake",
+      "head": "সাবধান!",
+      "wrong": "Rahim said me that he is ill.",
+      "right": "Rahim tells me that he is ill.",
+      "why": "said-এর পরে সরাসরি object বসে না; কাকে বলা হলো বোঝাতে tell ব্যবহার করো",
+      "vo": "সাবধান! অনেকে লেখে, Rahim said me that he is ill। এটা ভুল। said-এর পরে সরাসরি কাউকে বসানো যায় না। কাকে বলা হলো বোঝাতে tells me লেখো। said to me লেখাও ঠিক, কিন্তু said me নয়।",
+      "frames": 443
+    },
+    {
+      "type": "memory",
+      "head": "মনে রাখার চাবি",
+      "big": "said = কী · told = কাকে",
+      "lines": [
+        "said — কথাটা জানায়",
+        "told — কাকে বলা হলো, তাই পরে me, him, her বসে"
+      ],
+      "vo": "একটা চাবি মনে রাখো: said মানে কথাটা, told মানে কাকে বলা হলো। Said কথা দেখায়, told মানুষটাকে দেখায়। তাই told-এর পরে me, him বা her বসে।",
+      "frames": 353
+    },
+    {
+      "type": "steps",
+      "head": "উদাহরণ — ধাপে ধাপে",
+      "given": "Dipika says, \"We can create a better world by loving each other.\"",
+      "lines": [
+        {
+          "t": "Dipika says",
+          "why": "কে বলছে আর reporting verb: says"
+        },
+        {
+          "t": "উদ্ধৃতি-চিহ্ন বাদ",
+          "why": "কথার শব্দ এখানে বদলায়নি, কারণ we ঠিক থাকে"
+        },
+        {
+          "t": "that যোগ করো",
+          "why": "ঐচ্ছিক — যোগ করলাম"
+        },
+        {
+          "t": "পরোক্ষ উক্তি তৈরি",
+          "why": "অর্থ একই আছে কিনা মিলিয়ে নাও"
+        }
+      ],
+      "vo": "এবার ধাপে ধাপে করি। প্রথমে দেখো কে বলছে, দিপিকা, আর ক্রিয়া says। তারপর উদ্ধৃতি-চিহ্ন বাদ দাও। শেষে that যোগ করো। এখন পড়ো: দিপিকা বলে যে আমরা ভালোবাসা দিয়ে একটা ভালো পৃথিবী গড়তে পারি। অর্থ একই রইল।",
+      "frames": 515
+    },
+    {
+      "type": "story",
+      "title": "রাশেদের মা আর স্যারের কথা",
+      "kind": "fiction",
+      "panels": [
+        {
+          "text": "রাশেদ মাকে বলল, স্যার কাল বই আনতে বলেছেন।",
+          "draw": [
+            "person",
+            "book"
+          ]
+        },
+        {
+          "text": "মা জিজ্ঞেস করলেন, স্যার ঠিক কী বললেন?",
+          "draw": "person"
+        },
+        {
+          "text": "রাশেদ নিজের ভাষায় বুঝিয়ে দিল, মা বুঝে গেলেন।",
+          "draw": "bulb"
+        }
+      ],
+      "lesson": "অন্যের কথা নিজের শব্দে বললে সেটা পরোক্ষ উক্তি",
+      "lessonAt": 0.8,
+      "vo": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। এটা একটা কাল্পনিক গল্প। রাশেদ স্কুল থেকে ফিরে মাকে বলল, স্যার কাল বই আনতে বলেছেন। মা জানতে চাইলেন, স্যার ঠিক কী বললেন? রাশেদ নিজের ভাষায় বুঝিয়ে দিল। কথাটা অন্যের কাছে পৌঁছাল নিজের শব্দে, আর এটাই পরোক্ষ উক্তি।",
+      "frames": 620
+    },
+    {
+      "type": "quizQ",
+      "q": "Nabila says, \"I love football.\" — Nabila says ___ football.",
+      "o": [
+        "me she loves",
+        "that I love",
+        "that she love",
+        "that she loves"
+      ],
+      "a": 3,
+      "hold": 150,
+      "vo": "এবার তোমার পালা। নাবিলা বলছে, আমি ফুটবল ভালোবাসি। Nabila says-এর পরে ফাঁকা জায়গায় কোনটা বসবে? চারটা অপশন দেখে বেছে নাও। ভাবার জন্য একটু সময় নাও।",
+      "frames": 344
+    },
+    {
+      "type": "quizA",
+      "q": "Nabila says, \"I love football.\" — Nabila says ___ football.",
+      "o": [
+        "me she loves",
+        "that I love",
+        "that she love",
+        "that she loves"
+      ],
+      "a": 3,
+      "ex": "says that; I → she; ক্রিয়া she-এর সাথে loves",
+      "vo": "সঠিক উত্তর ঘ। Nabila says that she loves football। তিনটা বদল মনে রাখো: says-এর পরে that বসল, আমি হলো she, আর ক্রিয়াটা she-এর সাথে loves হয়। বাকি অপশনগুলোয় ভুলটা কোথায়, খুঁজে দেখো।",
+      "frames": 446
+    },
+    {
+      "type": "recap",
+      "items": [
+        "আগে দেখো কে বলছে আর কার কাছে বলছে",
+        "উদ্ধৃতি-চিহ্ন উঠবে, that বসবে (ঐচ্ছিক)",
+        "said = কথা · told/tells = কাকে (me, him)",
+        "কালের বদল পরের পাঠে — আগে এই ধাপগুলো পাকা করো"
+      ],
+      "vo": "আজকের পাঠ শেষ। আগে দেখো কে বলছে আর কার কাছে বলছে। উদ্ধৃতি-চিহ্ন উঠবে, that বসবে। said কথাটা বলে, tell কাকে বলা হলো তা বলে। পরীক্ষায় অন্য কোনো বাক্য এলেও এই ধাপেই পারবে। কালের বদল নিয়ে পরের পাঠে যাব।",
+      "frames": 509
+    }
+  ],
+  "page": {
+    "lede": "এই পাঠ শেষে তুমি বলতে পারবে কে কী বলেছে, আর সেটা হুবহু না বলে নিজের ভাষায় কীভাবে অন্যকে জানাতে হয়।",
+    "explain": [
+      "কারো কথা অন্যকে জানাতে হলে দুটো পথ আছে। হুবহু বলা হলো সরাসরি উক্তি (Direct speech), আর নিজের ভাষায় বলা হলো পরোক্ষ উক্তি (Indirect speech)। বাংলা কথোপকথনে সাধারণত দ্বিতীয়টাই বেশি ব্যবহার হয়।",
+      "সরাসরি উক্তিতে কথা উদ্ধৃতি-চিহ্নের ভেতরে থাকে এবং হুবহু লেখা হয়। পরোক্ষ উক্তিতে উদ্ধৃতি-চিহ্ন উঠে যায় এবং সাধারণত that বসে। তবে that না থাকলেও বাক্য ভুল হয় না।",
+      "said আর told আলাদা। said কথাটা জানায়, কিন্তু কাকে বলা হলো তা বলে না। told বা tells বলে দেয় কাকে বলা হলো, তাই এর পরে সাধারণত me, him, her বসে।",
+      "অনুভূতি প্রকাশের শব্দও রিপোর্টিং ক্রিয়া হতে পারে, যেমন hope, feel, wish, want, be afraid। এগুলো দিয়ে অন্যের মনের ভাব জানানো যায়।",
+      "এই পাঠে শুধু মূল ধারণা ও প্রাথমিক গঠন আলোচনা করা হলো। কালের বদল ও modal-এর পরিবর্তন পরের পাঠে আসবে।"
+    ],
+    "terms": [
+      {
+        "t": "Reporting speech",
+        "d": "যে অংশে অন্যের কথা জানানো হয়, অর্থাৎ যিনি জানাচ্ছেন তার বাক্য। যেমন: Dipika says।"
+      },
+      {
+        "t": "Reported speech",
+        "d": "যে কথাটা জানানো হচ্ছে, অর্থাৎ অন্য কারো বলা কথা।"
+      },
+      {
+        "t": "Direct speech",
+        "d": "বক্তার কথা হুবহু, উদ্ধৃতি-চিহ্নের ভেতরে।"
+      },
+      {
+        "t": "Indirect speech",
+        "d": "বক্তার কথা নিজের ভাষায়, উদ্ধৃতি-চিহ্ন ছাড়া, সাধারণত that দিয়ে।"
+      },
+      {
+        "t": "Reporting verb",
+        "d": "যে ক্রিয়া দিয়ে কথা জানানো হয়: said, says, tells, hopes, feels ইত্যাদি।"
+      }
+    ],
+    "formulas": [
+      "Direct: Subject + says/said, \"...\"",
+      "Indirect: Subject + says/said (that) + কথার বাক্য",
+      "কাকে বলা হলো: Subject + tells + object + (that) + কথার বাক্য"
+    ],
+    "examples": [
+      {
+        "q": "Tuhin says, \"Dhaka is a crowded city.\" — Indirect লেখো।",
+        "steps": [
+          "reporting verb: says",
+          "উদ্ধৃতি-চিহ্ন বাদ দাও",
+          "that যোগ করো (ঐচ্ছিক)",
+          "অর্থ একই আছে কিনা মিলিয়ে দেখো"
+        ],
+        "ans": "Tuhin says that Dhaka is a crowded city."
+      },
+      {
+        "q": "Tuhin tells me, \"Dhaka is a crowded city.\" — Indirect লেখো।",
+        "steps": [
+          "কে বলছে: Tuhin; কাকে বলছে: me",
+          "tells-এর পরে object আছে, তাই me বসাও",
+          "উদ্ধৃতি-চিহ্ন বাদ দাও, that বসাও",
+          "কথার অর্থ একই থাকল"
+        ],
+        "ans": "Tuhin tells me that Dhaka is a crowded city."
+      }
+    ],
+    "tips": [
+      "said-এর পরে সরাসরি me বা him বসে না — said to me লেখো, অথবা tells me লেখো।",
+      "উদ্ধৃতি-চিহ্ন থাকলে সেটা Direct; উদ্ধৃতি-চিহ্ন বাদ দিলে তা Indirect হয়।",
+      "Indirect বাক্যে আবার উদ্ধৃতি-চিহ্ন বা কমা বসানো যায় না।"
+    ],
+    "story": {
+      "title": "রাশেদের মা আর স্যারের কথা",
+      "kind": "fiction",
+      "text": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। এটা একটা কাল্পনিক গল্প। রাশেদ স্কুল থেকে ফিরে মাকে বলল, স্যার কাল সবাইকে বই আনতে বলেছেন। মা জানতে চাইলেন, স্যার ঠিক কী বললেন? রাশেদ একটু ভেবে নিজের ভাষায় বুঝিয়ে দিল। স্যারের মুখের হুবহু শব্দ সে বলেনি। তবু মা বুঝে গেলেন আসল কথাটা। অন্যের কথা নিজের শব্দে পৌঁছে দেওয়াই পরোক্ষ উক্তি।",
+      "lesson": "অন্যের কথা নিজের শব্দে বললে সেটা পরোক্ষ উক্তি",
+      "source": ""
+    },
+    "mcq": [
+      {
+        "q": "Reporting speech কী?",
+        "o": [
+          "উদ্ধৃতি-চিহ্ন ছাড়া নিজের ভাষার কথা",
+          "উদ্ধৃতি-চিহ্নের ভেতরের হুবহু কথা",
+          "যে কথাটা হুবহু বলা হয়েছে সেই বাক্য",
+          "যিনি অন্যের কথা জানাচ্ছেন তার বাক্য"
+        ],
+        "a": 3,
+        "ex": "Dipika says — এখানে জানানোর অংশটাই reporting speech।"
+      },
+      {
+        "q": "Direct speech-এর চিহ্ন কোনটি?",
+        "o": [
+          "that বসে",
+          "উদ্ধৃতি-চিহ্ন (\"...\") থাকে",
+          "say-এর জায়গায় tell বসে",
+          "কথার অর্থ বদলে যায়"
+        ],
+        "a": 1,
+        "ex": "হুবহু কথা উদ্ধৃতি-চিহ্নের ভেতরে থাকে।"
+      },
+      {
+        "q": "কোন বাক্যটি সঠিক?",
+        "o": [
+          "Rahim said me that he is ill.",
+          "Rahim tells that he is ill.",
+          "Rahim tells me that he is ill.",
+          "Rahim tell me that he is ill."
+        ],
+        "a": 2,
+        "ex": "tells-এর পরে object me বসেছে; Rahim তৃতীয় পুরুষ, তাই tells।"
+      },
+      {
+        "q": "কোন ক্রিয়াটি মনের ভাব প্রকাশ করে এবং পরোক্ষ উক্তিতে বসতে পারে?",
+        "o": [
+          "hope",
+          "says",
+          "tells",
+          "Let"
+        ],
+        "a": 0,
+        "ex": "hope, feel, wish মনের ভাব বোঝায়; says/tells কথা জানায়।"
+      }
+    ],
+    "multi": [
+      {
+        "stmts": [
+          "Direct speech-এ কথা হুবহু থাকে ও উদ্ধৃতি-চিহ্নের ভেতরে থাকে।",
+          "Indirect speech-এ that ঐচ্ছিক; না থাকলেও বাক্য ভুল হয় না।",
+          "said-এর পরে সরাসরি object বসিয়ে said me লেখা সঠিক।"
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও ii",
+          "i ও iii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "a": 0,
+        "ex": "i ও ii সঠিক; iii ভুল কারণ said-এর পরে সরাসরি object বসে না।"
+      },
+      {
+        "stmts": [
+          "Reporting verb হলো said, tells, hope ইত্যাদি।",
+          "Indirect speech-এ উদ্ধৃতি-চিহ্ন রাখা হয়।",
+          "tells-এর পরে সাধারণত object (me, him) লাগে।"
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও ii",
+          "i ও iii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "a": 1,
+        "ex": "i ও iii সঠিক; ii ভুল কারণ Indirect speech-এ উদ্ধৃতি-চিহ্ন উঠে যায়।"
+      }
+    ],
+    "shared": {
+      "stem": "Rifat says, \"I have three books.\" His friend Sadia tells me, \"I want to read one of them.\" Both the speeches are to be reported in indirect form.",
+      "items": [
+        {
+          "q": "Rifat-এর কথার সঠিক পরোক্ষ রূপ কোনটি?",
+          "o": [
+            "Rifat says me he has three books.",
+            "Rifat tells that he has three books.",
+            "Rifat says that I have three books.",
+            "Rifat says that he has three books."
+          ],
+          "a": 3,
+          "ex": "says + that; I → he; have → has"
+        },
+        {
+          "q": "Sadia-র কথার সঠিক পরোক্ষ রূপ কোনটি?",
+          "o": [
+            "Sadia tells that she wants to read one of them.",
+            "Sadia tells me that I want to read one of them.",
+            "Sadia says me that she wants to read one of them.",
+            "Sadia tells me that she wants to read one of them."
+          ],
+          "a": 3,
+          "ex": "tells + me (object) + that; I → she"
+        }
+      ]
+    },
+    "cq": {
+      "stem": "Rahim says, \"There is a new teacher in our school.\" He tells me, \"He teaches us very well.\" Their friend Sadia says, \"I want to meet him.\" এই তিনটি কথাই অন্যের কাছে জানাতে হবে।",
+      "parts": [
+        {
+          "k": "ক",
+          "q": "Direct speech কাকে বলে?",
+          "marks": 1,
+          "ans": "যে বাক্যে বক্তার কথা হুবহু উদ্ধৃতি-চিহ্নের ভেতরে রাখা হয়।"
+        },
+        {
+          "k": "খ",
+          "q": "Reporting speech ও reported speech-এর পার্থক্য লেখো।",
+          "marks": 2,
+          "ans": "Reporting speech হলো যে জানাচ্ছে (যেমন Rahim says); reported speech হলো যে কথাটা জানানো হচ্ছে (যেমন there is a new teacher in our school)।"
+        },
+        {
+          "k": "গ",
+          "q": "উদ্দীপকের Rahim says বাক্যটি indirect speech-এ লেখো।",
+          "marks": 3,
+          "ans": "ধাপ: reporting verb says রাখি → উদ্ধৃতি-চিহ্ন বাদ → that যোগ (ঐচ্ছিক)। উত্তর: Rahim says that there is a new teacher in our school."
+        },
+        {
+          "k": "ঘ",
+          "q": "উদ্দীপকের tells ও says ক্রিয়া দুটোর তুলনা করে কখন কোনটি ব্যবহার হবে, সিদ্ধান্ত দাও।",
+          "marks": 4,
+          "ans": "তুলনা: tells-এর পরে কাকে বলা হলো (me) বসে; says কথাটা জানায়, object ছাড়াও চলে। সিদ্ধান্ত: শ্রোতা স্পষ্ট করতে হলে tell, শুধু কথা জানাতে say ব্যবহার করব।"
+        }
+      ]
+    },
+    "diag": [
+      {
+        "q": "Direct speech-এ কথাটা কীভাবে থাকে?",
+        "o": [
+          "উদ্ধৃতি-চিহ্নের ভেতরে হুবহু",
+          "that দিয়ে নিজের ভাষায়",
+          "কোনো reporting verb ছাড়া",
+          "শুধু অর্থ থেকে বোঝা যায়"
+        ],
+        "a": 0,
+        "ex": "Direct speech-এ কথা হুবহু উদ্ধৃতি-চিহ্নের ভেতরে থাকে।"
+      },
+      {
+        "q": "'Rahim tells me that...' বাক্যে me কী?",
+        "o": [
+          "reporting verb",
+          "object (কাকে বলা হলো)",
+          "উদ্ধৃতি-চিহ্ন",
+          "অনুভূতির শব্দ"
+        ],
+        "a": 1,
+        "ex": "me হলো object, যাকে কথাটা বলা হচ্ছে।"
+      }
+    ]
+  },
+  "review": {
+    "checks_failed": [],
+    "blind": [
+      {
+        "where": "mcq:0",
+        "q": "Reporting speech কী?",
+        "unclear": true
+      }
+    ],
+    "judged": true,
+    "judge": {
+      "kept": 1,
+      "fixed": [],
+      "open": []
+    }
+  }
+}

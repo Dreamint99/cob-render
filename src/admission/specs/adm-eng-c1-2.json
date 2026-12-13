@@ -1,0 +1,704 @@
+{
+  "id": "adm-eng-c1-2",
+  "course": "English (ভর্তি)",
+  "chapter": "Right Form of Verbs & Tense",
+  "lessonNo": "পাঠ ২",
+  "title": "Conditional ও Subjunctive",
+  "next": "অধ্যায়ের ভর্তি-ধাঁচ এমসিকিউ টেস্ট",
+  "checks": [
+    [
+      "3",
+      3,
+      "Conditional-এর ধরন: Type ১, ২, ৩"
+    ],
+    [
+      "3",
+      3,
+      "predict-এর অপশন সংখ্যা (২–৩)"
+    ],
+    [
+      "4",
+      4,
+      "quizQ ও pyq-এর অপশন সংখ্যা"
+    ],
+    [
+      "10",
+      10,
+      "page.mcq সংখ্যা"
+    ],
+    [
+      "2",
+      2,
+      "page.diag সংখ্যা"
+    ]
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "ভাবো তো…",
+      "q": "'যদি বৃষ্টি হয়' আর 'যদি বৃষ্টি হতো' — দুটোর মানে কি এক?",
+      "vo": "ভাবো তো, দুটো বাক্য। একটায় লেখা 'যদি বৃষ্টি হয়', আরেকটায় 'যদি বৃষ্টি হতো'। দুটো কি একই সময়ের কথা বলছে? একটা বলছে কাল কী হতে পারে, আরেকটা বলছে এখন যা নেই তার কথা। আজ এই তফাতটাই ধরব।",
+      "frames": 507
+    },
+    {
+      "type": "title",
+      "kicker": "English (ভর্তি) · পাঠ ২ · Right Form of Verbs & Tense",
+      "title": "Conditional ও Subjunctive",
+      "formula": "If + V2 → would + V1",
+      "sub": "শর্ত, ফল, আর ইচ্ছার বাক্য — কাল কখন বদলায়",
+      "vo": "আজকের পাঠ Conditional আর Subjunctive। শর্তের বাক্য মানে যেখানে if থাকে এবং একটা ফল থাকে। আগে একটা প্রশ্ন নিজে ভাবো, তারপর ছক দেখে নাম দেব।",
+      "frames": 358
+    },
+    {
+      "type": "predict",
+      "q": "If I ___ time, I would help you. কোনটা বসবে?",
+      "o": [
+        "have",
+        "had",
+        "will have"
+      ],
+      "a": 1,
+      "hold": 120,
+      "vo": "আগে নিজে ভাবো। যদি আমার হাতে সময় থাকত, আমি তোমাকে সাহায্য করতাম। if-এর অংশে কোন ক্রিয়া বসবে: have, had, না will have? মনে মনে একটা বেছে নাও।",
+      "frames": 355
+    },
+    {
+      "type": "grammar",
+      "head": "Type ১, ২, ৩ — একই 'time' কথা, শুধু কাল বদলায়",
+      "rows": [
+        [
+          "If|x",
+          "I have time|s",
+          "I will help you|r"
+        ],
+        [
+          "If|x",
+          "I had time|s",
+          "I would help you|r"
+        ],
+        [
+          "If|x",
+          "I had had time|s",
+          "I would have helped you|r"
+        ]
+      ],
+      "labels": [
+        "Type ১ — সম্ভব",
+        "Type ২ — এখন অসম্ভব",
+        "Type ৩ — অতীতে হয়নি"
+      ],
+      "notes": [
+        "বাস্তব বা সম্ভব: if-এ বর্তমান কাল, ফলে will",
+        "এখন বাস্তবে নেই: if-এ অতীত কাল, ফলে would",
+        "অতীতে ঘটেনি: if-এ had + V3, ফলে would have + V3"
+      ],
+      "lang": "en",
+      "vo": "এবার চোখে দেখো। তিনটা লাইন, একই কথা, শুধু কাল বদলাচ্ছে। প্রথম লাইনে বর্তমান কাল আর will। দ্বিতীয় লাইনে if-এর পরে had time — তোমার predict-এর উত্তর ওই had। এখানে ফলে would। তৃতীয় লাইনে had had আর would have helped।",
+      "frames": 547
+    },
+    {
+      "type": "table",
+      "head": "তিন ছাঁচ এক নজরে",
+      "cols": [
+        "ধরন",
+        "if-এর অংশ",
+        "ফলের অংশ"
+      ],
+      "rows": [
+        [
+          "Type ১ (সম্ভব)",
+          "Present simple",
+          "will + V1"
+        ],
+        [
+          "Type ২ (এখন না)",
+          "Past simple (were)",
+          "would + V1"
+        ],
+        [
+          "Type ৩ (আগে না)",
+          "had + V3",
+          "would have + V3"
+        ]
+      ],
+      "hl": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "note": "if-এর কাল আর ফলের কাল একসাথে মেলাও",
+      "vo": "এই ছকটা ব্রেইনে গেঁথে নাও। প্রথম সারিতে শর্ত সম্ভব, তাই বর্তমান আর will। দ্বিতীয় সারিতে শর্ত এখন বাস্তবে নেই, তাই অতীত আর would। তৃতীয় সারিতে আগে ঘটেনি, তাই had আর would have। এখন দ্বিতীয় সারির ঘরগুলো দেখো।",
+      "frames": 521
+    },
+    {
+      "type": "book",
+      "page": 173,
+      "book": "English Grammar & Composition — 9-10",
+      "title": "প্রথম শর্তের ছাঁচ (First Conditional)",
+      "marks": [
+        {
+          "phrase": "If + subject + present tense followed by subject + future tense",
+          "kind": "hl",
+          "note": "if-অংশে present, ফলের অংশে future: এটাই মূল ছাঁচ",
+          "n": 1,
+          "at": 0.2,
+          "boxes": [
+            [
+              0.1066,
+              0.1871,
+              0.6125,
+              0.0163
+            ]
+          ],
+          "score": 1.0
+        },
+        {
+          "phrase": "If the if clause comes first, there should be a comma",
+          "kind": "underline",
+          "note": "if-অংশ আগে এলে পরে কমা বসবে",
+          "n": 2,
+          "at": 0.5,
+          "boxes": [
+            [
+              0.106,
+              0.3727,
+              0.5448,
+              0.0158
+            ]
+          ],
+          "score": 1.0
+        },
+        {
+          "phrase": "may/might instead of will",
+          "kind": "box",
+          "note": "will-এর বদলে may বা might বসতে পারে",
+          "n": 3,
+          "at": 0.8,
+          "boxes": [
+            [
+              0.3047,
+              0.7244,
+              0.2646,
+              0.0172
+            ]
+          ],
+          "score": 1.0
+        }
+      ],
+      "vo": "নবম-দশম শ্রেণির English Grammar & Composition বইটা খোলো, পৃষ্ঠা একশো তিয়াত্তর। এখানে প্রথম শর্তের ছাঁচটা পাবে: if-অংশে present tense, আর ফলের অংশে future tense, অর্থাৎ will, may বা might-এর সঙ্গে verb। এই লাইনটা হাইলাইট করে রাখো, কারণ প্রশ্নে এই ছাঁচই মিলিয়ে নিতে হয়। এরপর দেখো, if-অংশ বাক্যের শুরুতে এলে তার শেষে কমা বসে; এটা বাক্যের গঠন ঠিক কি না যাচাইয়ের সহজ উপায়। শেষে may/might-এর নোটটা দেখো: will-এর জায়গায় may বা might বসালে ফলের অর্থ বদলায়, তাই উত্তর বাছাইয়ে এটা খেয়াল রাখবে।",
+      "img": "book/p178.jpg",
+      "ar": 0.7632,
+      "pdf": 178,
+      "src": "ssc-english-2#11",
+      "frames": 1152
+    },
+    {
+      "type": "compare",
+      "head": "Conditional বনাম Subjunctive",
+      "left": {
+        "title": "Conditional (শর্ত)",
+        "items": [
+          "if-এর অংশ আর ফলের অংশ জোড়ায় চলে",
+          "শর্ত থেকে ফল আসে",
+          "দুই অংশের কাল মিলিয়ে বসাতে হয়"
+        ],
+        "tone": "plain"
+      },
+      "right": {
+        "title": "Subjunctive (ইচ্ছা/প্রস্তাব)",
+        "items": [
+          "I wish I were a bird — অসম্ভব ইচ্ছা",
+          "It is essential that he be on time",
+          "were/be-এর রূপ কর্তা অনুযায়ী বদলায় না"
+        ],
+        "tone": "plain"
+      },
+      "vo": "দুটো আলাদা জিনিস গুলিয়ো না। Conditional-এ শর্ত আর ফল একসাথে চলে। Subjunctive বোঝায় ইচ্ছা, প্রস্তাব বা জরুরি নির্দেশ। যেমন I wish I were a bird। এখানে were কর্তা অনুযায়ী বদলায় না। তাই if দেখলেই Conditional ধরে নিয়ো না।",
+      "frames": 538
+    },
+    {
+      "type": "steps",
+      "head": "উদাহরণ — Type ২-এ রূপান্তর",
+      "given": "'I have no money, so I can't buy a bike.' — এটাকে Type ২ বাক্যে বদলাও।",
+      "lines": [
+        {
+          "t": "If I had money,",
+          "why": "no money → had money"
+        },
+        {
+          "t": "I would buy a bike.",
+          "why": "can't → would"
+        },
+        {
+          "t": "→ If + past, would + V1",
+          "why": "Type ২-এর ছাঁচ যাচাই"
+        },
+        {
+          "t": "If I had money, I would buy a bike",
+          "why": "শেষ বাক্য"
+        }
+      ],
+      "vo": "উদাহরণ। বাক্যটা হলো: আমার টাকা নেই, তাই বাইক কিনতে পারছি না। এটা বাস্তব কথা। এখন একে কল্পনার টাইপ টু-তে নিয়ে যাব। প্রথমে no money হয়ে যায় had money। তারপর can't হয় would। শেষে ছাঁচ মিলিয়ে নিই।",
+      "frames": 486
+    },
+    {
+      "type": "trap",
+      "head": "কাছাকাছি ফাঁদ",
+      "q": "কোনটি শুদ্ধ?",
+      "bait": "If I was rich, I would buy a car.",
+      "right": "If I were rich, I would buy a car.",
+      "diff": "was বনাম were",
+      "why": "Type ২-এ if-এর পরে were — কর্তা যাই হোক। ভর্তি-তে were-ই শুদ্ধ।",
+      "vo": "এখানে দুটো বাক্য প্রায় এক দেখাচ্ছে। একটায় was, একটায় were। চোখ যেটা আগে ধরে, সেটাই ফাঁদ। টাইপ টু-তে if-এর পরে were বসে। তাই সঠিক বাক্য If I were rich।",
+      "frames": 430
+    },
+    {
+      "type": "pyq",
+      "tag": "ভর্তি-ধাঁচ",
+      "q": "If he ___ harder, he would have passed the exam.",
+      "o": [
+        "works",
+        "would work",
+        "had worked",
+        "worked"
+      ],
+      "a": 2,
+      "elim": [
+        "would work",
+        "works",
+        "worked"
+      ],
+      "chapter": "Conditional — Type ৩",
+      "trick": "would have + V3 দেখলে if-এর অংশে had + V3",
+      "vo": "প্রশ্নটা পড়ো। ফলের দিকে দেখো, would have passed। এটা টাইপ থ্রি-র গন্ধ। প্রথমেই would work বাদ, কারণ ফলে would have থাকায় এখানে সাধারণ would চলে না। তারপর works আর worked বাদ, কারণ অতীতে না হওয়া শর্তে had worked লাগে। সঠিক উত্তর had worked।",
+      "frames": 610
+    },
+    {
+      "type": "speed",
+      "head": "৩৬ সেকেন্ডের কৌশল",
+      "q": "If you ___ me, I would help you. শূন্যস্থানে: ask, asked, had asked?",
+      "secs": 36,
+      "lines": [
+        "ফলে would দেখো — কাল্পনিক শর্ত",
+        "If-এ অতীত কাল: ask → asked",
+        "would have থাকলে had asked"
+      ],
+      "ans": "asked",
+      "vo": "৩৬ সেকেন্ডের কৌশল। ফলে would দেখলেই বুঝে যাও, এটা কাল্পনিক। তারপর if-এর অংশে অতীত কাল বসাও। ask নয়, asked। had asked-ও না, কারণ ফলে would have নেই।",
+      "frames": 396
+    },
+    {
+      "type": "story",
+      "title": "রফিকের সাইকেল",
+      "kind": "fiction",
+      "panels": [
+        {
+          "text": "গ্রামের ছেলে রফিক রোজ হেঁটে স্কুলে যায়। স্কুল অনেক দূরে।",
+          "draw": [
+            "person",
+            "home"
+          ]
+        },
+        {
+          "text": "সে ভাবে: 'যদি আমার সাইকেল থাকত, সময়মতো পৌঁছাতাম।'",
+          "draw": [
+            "person",
+            "clock"
+          ]
+        },
+        {
+          "text": "সাইকেল বাস্তবে নেই। এটা শুধু কল্পনা, তাই 'যদি থাকত'।",
+          "draw": [
+            "question"
+          ]
+        },
+        {
+          "text": "একদিন সে টাকা জমানোর পরিকল্পনা করে: যদি জমায়, কিনবে।",
+          "draw": [
+            "coin",
+            "pen"
+          ]
+        }
+      ],
+      "lesson": "'যদি থাকত' (Type ২) মানে এখন নেই; 'যদি জমাই' (Type ১) মানে সম্ভব।",
+      "lessonAt": 0.8,
+      "vo": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। এটা একটা কাল্পনিক গল্প। গ্রামের ছেলে রফিক রোজ হেঁটে স্কুলে যায়। সে ভাবে, যদি তার সাইকেল থাকত! এই 'যদি থাকত' ভাবনাটাই আমাদের টাইপ টু। আর পরিকল্পনার 'যদি জমাই' হলো টাইপ ওয়ান। গল্পটা থেকে এইটুকু মিলল।",
+      "frames": 596
+    },
+    {
+      "type": "memory",
+      "head": "মনে রাখার চাবি",
+      "big": "ফলের would দেখে if-এর কাল ঠিক করো",
+      "lines": [
+        "would → if-এ past (Type ২)",
+        "would have → if-এ had + V3 (Type ৩)"
+      ],
+      "vo": "একটা চাবি। ফলের অংশে would দেখলে if-এর অংশে কী বসবে, সেটা ওই would-এর ওপর নির্ভর করে। would থাকলে if-এ অতীত, would have থাকলে if-এ had + V3। মুখস্থ নয়, ফল দেখে কাল মেলাও।",
+      "frames": 473
+    },
+    {
+      "type": "quizQ",
+      "q": "If he ___ the answer, he would tell us.",
+      "o": [
+        "knows",
+        "will know",
+        "knew",
+        "known"
+      ],
+      "a": 2,
+      "hold": 150,
+      "vo": "এবার তোমার পালা। ফলের অংশে would tell আছে। if-এর অংশে কোন রূপ বসবে? একটু ভেবে নাও।",
+      "frames": 192
+    },
+    {
+      "type": "quizA",
+      "q": "If he ___ the answer, he would tell us.",
+      "o": [
+        "knows",
+        "will know",
+        "knew",
+        "known"
+      ],
+      "a": 2,
+      "ex": "would আছে, এখন না — তাই if-এ অতীত: knew",
+      "vo": "সঠিক উত্তর গ, knew। ফলে would থাকায় এটা টাইপ টু। knows লিখলে বর্তমান বসিয়েছ। will know লিখলে ফলের কাল দিয়ে if-এর অংশ ভরেছ। known এখানে কাজ করে না।",
+      "frames": 375
+    },
+    {
+      "type": "recap",
+      "items": [
+        "If + বর্তমান, will — সম্ভব (Type ১)",
+        "If + অতীত, would — এখন অসম্ভব (Type ২)",
+        "If + had + V3, would have + V3 — আগে হয়নি (Type ৩)",
+        "Type ২-এ if-এর পরে সবসময় were"
+      ],
+      "vo": "আজ শিখলাম তিন ছাঁচ। ফলে will থাকলে সম্ভব। would থাকলে এখন না। would have থাকলে আগে হয়নি। আর টাইপ টু-তে if-এর পরে were ভুলো না।",
+      "frames": 333
+    },
+    {
+      "type": "outro",
+      "head": "পরের পাঠ: ভর্তি-ধাঁচ এমসিকিউ টেস্ট",
+      "vo": "এখন অধ্যায়ের ছোট একটা এমসিকিউ টেস্ট। সময় ধরে উত্তর দেবে, ভুলে নম্বর কাটবে। তাই যেখানে নিশ্চিত নও, সেখানে ছেড়ে দেওয়াও বুদ্ধির কাজ।",
+      "frames": 292
+    }
+  ],
+  "page": {
+    "lede": "এই পাঠ শেষে তুমি বুঝবে কোন শর্তে কোন ধরনের Conditional বসে, আর Subjunctive কখন আলাদা রূপে আসে।",
+    "explain": [
+      "Conditional বাক্যে দুটো অংশ থাকে: if-এর অংশ (শর্ত) আর ফলের অংশ (result)। দুই অংশের ক্রিয়ার কাল একে অপরের সাথে মিলিয়ে ঠিক করতে হয়।",
+      "Type ১ (Real): শর্তটা সম্ভব বা ভবিষ্যতে ঘটতে পারে। if-এ বর্তমান কাল, ফলে will + V1। যেমন: If it rains, we will stay home.",
+      "Type ২ (Unreal, present): শর্তটা এখন বাস্তবে নেই বা কাল্পনিক। if-এ অতীত কাল (were), ফলে would + V1। যেমন: If I were rich, I would buy a car.",
+      "Type ৩ (Unreal, past): অতীতে ঘটেনি এমন শর্ত। if-এ had + V3, ফলে would have + V3। যেমন: If it had rained, we would have stayed home.",
+      "Subjunctive হলো ক্রিয়ার একটা বিশেষ মুড। I wish-এর পর বা প্রস্তাব/জরুরি নির্দেশের that-এর পরে ক্রিয়া সাধারণত মূল রূপে বা were-এ থাকে। যেমন: It is essential that he be present.",
+      "মূল কথা: বাক্যে if, wish বা that দেখলে আগে জানো কোন ধরনের বাক্য, তারপর ছাঁচ ঠিক করো।"
+    ],
+    "terms": [
+      {
+        "t": "Conditional Sentence (শর্তমূলক বাক্য)",
+        "d": "if দিয়ে শুরু হওয়া শর্ত-অংশ আর তার ফল-অংশ নিয়ে গড়া বাক্য।"
+      },
+      {
+        "t": "Real Condition (Type ১)",
+        "d": "সম্ভব বা ভবিষ্যতে ঘটতে পারে এমন শর্ত।"
+      },
+      {
+        "t": "Unreal Condition (Type ২ ও ৩)",
+        "d": "বাস্তবে নেই বা ঘটেনি এমন কাল্পনিক শর্ত।"
+      },
+      {
+        "t": "Subjunctive Mood (সাবজাংটিভ মুড)",
+        "d": "ইচ্ছা, প্রস্তাব বা জরুরি নির্দেশ বোঝাতে ক্রিয়ার বিশেষ রূপ।"
+      },
+      {
+        "t": "Auxiliary Verb (সহায়ক ক্রিয়া)",
+        "d": "will, would, had, have-এর মতো শব্দ যা মূল ক্রিয়ার কাল বোঝাতে সাহায্য করে।"
+      },
+      {
+        "t": "Base Form (মূল ক্রিয়া, V1)",
+        "d": "ক্রিয়ার অভিধানের রূপ, যেমন be, go, help।"
+      }
+    ],
+    "formulas": [
+      "Type ১: If + present, will + V1",
+      "Type ২: If + past (were), would + V1",
+      "Type ৩: If + had + V3, would have + V3",
+      "Subjunctive: I wish I were · that he be (V1)"
+    ],
+    "examples": [
+      {
+        "q": "Rewrite (Type ২): 'I am not rich, so I can't buy a car.'",
+        "steps": [
+          "শর্ত: I am not rich → If I were rich",
+          "ফল: can't buy → would buy",
+          "সব মিলিয়ে: If I were rich, I would buy a car"
+        ],
+        "ans": "If I were rich, I would buy a car."
+      },
+      {
+        "q": "Complete: If it had rained yesterday, we ___ at home.",
+        "steps": [
+          "yesterday — অতীত; শর্তে had rained আছে",
+          "ফলে would have stayed বসবে (Type ৩)",
+          "কাল মিলিয়ে ফল বসালাম"
+        ],
+        "ans": "we would have stayed at home."
+      }
+    ],
+    "tips": [
+      "ফলের would, will বা would have দেখে if-এর কাল ঠিক করো।",
+      "Type ২-এ if-এর পরে were বসে — পরীক্ষায় were-ই নিরাপদ উত্তর।",
+      "I wish-এর পর বর্তমানের অসম্ভব ইচ্ছায় were; অতীতের আফসোসে had + V3।",
+      "এখন অসম্ভব হলে Type ২, আগে ঘটেনি হলে Type ৩।"
+    ],
+    "traps": [
+      {
+        "trap": "If I was rich, I would buy... — was বসানো",
+        "fix": "Type ২-এ if-এর পরে were; পরীক্ষায় were-ই শুদ্ধ উত্তর।"
+      },
+      {
+        "trap": "would have দেখে if-এ would বসানো",
+        "fix": "would have থাকলে if-এ had + V3 বসে।"
+      },
+      {
+        "trap": "if-এর অংশে will বসানো (If it will rain)",
+        "fix": "if-এর অংশে will বসে না; বর্তমান কাল বসে।"
+      }
+    ],
+    "story": {
+      "title": "রফিকের সাইকেল",
+      "kind": "fiction",
+      "text": "গ্রামের ছেলে রফিক প্রতিদিন নদীর ধার দিয়ে হেঁটে স্কুলে যায়। স্কুল অনেক দূরে, আর তার সাইকেল নেই। সে প্রায়ই ভাবে, যদি তার একটা সাইকেল থাকত, সে সময়মতো ক্লাসে পৌঁছে যেত। এই 'যদি থাকত' ভাবনা বাস্তবে নেই, এটা কল্পনা। একদিন সে ঠিক করে টাকা জমাবে। তখন ভাবনাটা বদলে যায়: যদি সে টাকা জমায়, তবে সাইকেল কিনবে। এটা সম্ভব, তাই এখানে বর্তমান কাল আর will বসে।",
+      "lesson": "'যদি থাকত' (Type ২) মানে এখন নেই; 'যদি জমাই' (Type ১) মানে সম্ভব।",
+      "source": null
+    },
+    "mcq": [
+      {
+        "q": "If I ___ a lot of money, I would help my village. কোনটি শুদ্ধ?",
+        "o": [
+          "have",
+          "had",
+          "will have",
+          "would have"
+        ],
+        "a": 1,
+        "ex": "মূল বাক্যে would থাকায় এটা Type ২। Type ২-এ if-এর পরে Past Simple বসে, have-এর Past Simple হলো had। will have বা would have if-এর ভেতরে বসে না।",
+        "elim": [
+          0,
+          2,
+          3
+        ],
+        "trick": "মূল অংশে would দেখলে if-এর ভেতরে Past Simple। have হলে had, তাই had।",
+        "vo": "দেখো, এখানে if-এর পরে have বসবে, না had? অনেকে তাড়াহুড়োয় have লিখে ফেলে। কিন্তু মূল বাক্যে would আছে, মানে কথাটা কল্পনার। তাই if-এর ভেতরে কাল একটু পেছনে যাবে। will have আর would have-কে বাদ দাও, কারণ এ দুটো if-এর ভেতরে বসে না। বাকি রইল had।"
+      },
+      {
+        "q": "If she ___ hard, she will pass the exam. কোনটি শুদ্ধ?",
+        "o": [
+          "studied",
+          "will study",
+          "studies",
+          "would study"
+        ],
+        "a": 2,
+        "ex": "মূল বাক্যে will থাকায় এটা Type ১ (বাস্তব ভবিষ্যৎ)। Type ১-এর if-clause-এ Present Simple বসে, তাই studies।",
+        "elim": [
+          0,
+          1,
+          3
+        ],
+        "trick": "Type ১-এ if-এর ভেতরে present, মূল অংশে will। if-এর ভেতরে will কখনো বসে না।",
+        "vo": "দেখো, এখানে ঘটনাটা ভবিষ্যতের, তবুও if-এর ভেতরে will বসবে না। এটা অনেকের বড় ভুল। if-এর ভেতরে বর্তমান কাল বসে, যেমন studies। মূল বাক্যে বসে will। studied আর would study দুটোই এখানে ভুল, কারণ কাল আর ধরন মিলছে না।"
+      },
+      {
+        "q": "If you call me, I will call you back. কোন ফাঁকা জায়গায় শুদ্ধ শব্দ বসবে? (If you ___ me, I will call you back)",
+        "o": [
+          "will call",
+          "called",
+          "call",
+          "would call"
+        ],
+        "a": 2,
+        "ex": "Type ১-এর if-clause-এ Present Simple বসে। তাই call। will call বা would call if-এর ভেতরে বসে না, called হলে কাল ভুল।",
+        "elim": [
+          0,
+          1,
+          3
+        ],
+        "trick": "if-এর ভেতরে যদি will বা would দেখো, তাহলে সেটা ভুল।",
+        "vo": "দেখো, if-এর ভেতরে কোন শব্দ বসবে? অনেকে will call লিখে দেয়, কিন্তু if-এর ভেতরে will চলে না। called আর would call-ও এখানে খাটে না। কাজটা এখনো হয়নি, তাই if-এর ভেতরে বসবে সাধারণ বর্তমান call।"
+      },
+      {
+        "q": "If he ___ earlier, he would have caught the train. কোনটি শুদ্ধ?",
+        "o": [
+          "left",
+          "would leave",
+          "has left",
+          "had left"
+        ],
+        "a": 3,
+        "ex": "মূল অংশে would have থাকায় এটা Type ৩ (অতীতের অবাস্তব শর্ত)। Type ৩-এর if-clause-এ Past Perfect (had + তৃতীয় রূপ) বসে। তাই had left।",
+        "elim": [
+          0,
+          1,
+          2
+        ],
+        "trick": "would have দেখলে if-এর ভেতরে had + তৃতীয় রূপ।",
+        "vo": "দেখো, মূল বাক্যে would have আছে, তাই এটা Type তিন। অতীতে যা ঘটেনি তার কল্পনা। if-এর ভেতরে তাই had বসে। left একা হলে কাল মেলে না, আর has left বর্তমানের কাজ বোঝায়। would leave-ও if-এর ভেতরে চলে না।"
+      },
+      {
+        "q": "Which sentence is correct?",
+        "o": [
+          "If it rains, we will stay home.",
+          "If it will rain, we stay home.",
+          "If it rains, we will staying home.",
+          "If it rain, we will stay home."
+        ],
+        "a": 0,
+        "ex": "Type ১-এর গঠন: If + Present Simple, মূল অংশে will + verb1। শুধু প্রথম বাক্যটি এই গঠন মানে। দ্বিতীয়টিতে if-এর ভেতরে will, তৃতীয়টিতে will-এর পরে -ing, চতুর্থটিতে if-এর ভেতরে bare verb ভুল।",
+        "elim": [
+          1,
+          2,
+          3
+        ],
+        "trick": "if-এর ভেতরে will থাকলে ভুল, will-এর পরে সবসময় verb1 (ing ছাড়া)।",
+        "vo": "এখানে চারটার মধ্যে কোনটি ঠিক? প্রথমে দ্বিতীয়টা দেখো। if-এর ভেতরে will আছে, তাই ওটা বাদ। তৃতীয়টায় will-এর পরে staying বসেছে, এটাও ভুল, কারণ will-এর পরে verb1 বসে। চতুর্থটায় if-এর ভেতরে rain একা, সেটা ভুল। বাকি রইল প্রথমটি।"
+      },
+      {
+        "q": "I wish I ___ more time now. কোনটি শুদ্ধ?",
+        "o": [
+          "have",
+          "had",
+          "would have",
+          "having"
+        ],
+        "a": 1,
+        "ex": "এখন বর্তমানের অপূর্ণ ইচ্ছা বোঝাতে wish-এর পরে Past Simple বসে। have-এর Past Simple হলো had। would have বা having wish-এর পরে বসে না।",
+        "elim": [
+          0,
+          2,
+          3
+        ],
+        "trick": "wish + বর্তমানের আফসোস = Past Simple।",
+        "vo": "দেখো, এখানে ইচ্ছাটা এখনকার, তাই কালটা পেছনে সরে যাবে। have দিলে ভুল হয়, কারণ wish-এর পরে বর্তমান কাল আসে না। would have আর having-ও ভুল। বাকি রইল had, মানে হাতে এখন সময় নেই, কিন্তু চাই।"
+      },
+      {
+        "q": "The doctor advised him ___ more water. কোনটি শুদ্ধ?",
+        "o": [
+          "drink",
+          "drinking",
+          "to drink",
+          "drank"
+        ],
+        "a": 2,
+        "ex": "advise + object + to-infinitive গঠনে লেখা হয়। তাই advised him to drink। drinking বা drank এখানে খাটে না।",
+        "elim": [
+          0,
+          1,
+          3
+        ],
+        "trick": "advise, tell, ask-এর পরে object আর তারপর to + verb1।",
+        "vo": "দেখো, advised him-এর পরে কী বসবে? অনেকে drink বা drinking লিখে দেয়। কিন্তু advise-এর পরে object আসে, তারপর to দিয়ে verb। drank তো অতীতের কাল, এখানে মানে মেলে না। তাই to drink।"
+      },
+      {
+        "q": "If we had left on time, we ___ the flight. কোনটি শুদ্ধ?",
+        "o": [
+          "would catch",
+          "would have caught",
+          "will catch",
+          "had caught"
+        ],
+        "a": 1,
+        "ex": "if-clause-এ had left থাকায় এটা Type ৩। মূল অংশে would have + তৃতীয় রূপ বসে। তাই would have caught।",
+        "elim": [
+          0,
+          2,
+          3
+        ],
+        "trick": "if-এ had + V3, মূল অংশে would have + V3।",
+        "vo": "দেখো, if-এর ভেতরে had left আছে, তাই এটা Type তিন। মূল অংশে তাই would have বসবে। would catch দিলে কাল মেলে না, কারণ অতীতের ঘটনা। will catch আর had caught-ও এখানে ভুল।"
+      },
+      {
+        "q": "নিচের কোনটি Type ৩ conditional-এর সঠিক বাক্য?",
+        "o": [
+          "If I study, I will pass.",
+          "If I studied, I would pass.",
+          "If I had studied, I would have passed.",
+          "If I will study, I will pass."
+        ],
+        "a": 2,
+        "ex": "Type ৩ বোঝায় অতীতে ঘটেনি এমন অবাস্তব শর্ত। গঠন: if + had + তৃতীয় রূপ, মূল অংশে would have + তৃতীয় রূপ। শুধু তৃতীয় অপশনটি এই গঠনে আছে।",
+        "elim": [
+          0,
+          1,
+          3
+        ],
+        "trick": "Type ৩ = if-এ had + V3, মূল অংশে would have + V3।",
+        "vo": "দেখো, Type তিন চিনতে হলে দুটো জায়গা মিলিয়ে নাও। if-এর ভেতরে had studied আর মূল অংশে would have passed। প্রথম অপশন Type এক, দ্বিতীয়টি Type দুই। চতুর্থটায় if-এর ভেতরে will থাকায় ভুল। বাকি রইল তৃতীয়টি।"
+      },
+      {
+        "q": "কোনটি সঠিক নয়?",
+        "o": [
+          "If I were rich, I would travel.",
+          "If I had gone, I would have seen it.",
+          "If he studies, he will pass.",
+          "If I will go, I would see."
+        ],
+        "a": 3,
+        "ex": "প্রথম তিনটি বাক্য সঠিক: প্রথমটি Type ২, দ্বিতীয়টি Type ৩, তৃতীয়টি Type ১। চতুর্থটিতে if-এর ভেতরে will আছে, তাই এটি সঠিক নয়।",
+        "elim": [
+          0,
+          1,
+          2
+        ],
+        "trick": "if-এর ভেতরে will দেখলে সাথে সাথে সন্দেহ করো।",
+        "vo": "এখানে তিনটা ঠিক, একটা ভুল খুঁজতে হবে। প্রথমটা Type দুই, ঠিক আছে। দ্বিতীয়টা Type তিন, ঠিক। তৃতীয়টা Type এক, সেটাও ঠিক। চতুর্থটায় if-এর ভেতরে I will go লেখা আছে, আর সেখানেই ভুল। তাই এটাই সঠিক নয়।"
+      }
+    ],
+    "diag": [
+      {
+        "q": "Type ২ conditional-এ if-এর পরে কোন কাল বসে?",
+        "o": [
+          "Present Simple",
+          "Future Simple",
+          "Past Simple",
+          "Past Perfect"
+        ],
+        "a": 2,
+        "ex": "Type ২ conditional (কল্পনামূলক বর্তমান/ভবিষ্যৎ) বোঝায় বাস্তব নয় এমন ঘটনা। এতে if-এর পরে Past Simple বসে, আর মূল বাক্যে would + verb1 বসে। যেমন: If I had wings, I would fly.",
+        "vo_q": "বলো তো, Type দুই conditional-এ if-এর পরে কোন কাল বসে? অপশন দেখার আগে নিজে একবার ভাবো।",
+        "vo_a": "উত্তর হলো Past Simple। মনে রাখার চাবি: কল্পনা তো বাস্তব নয়, তাই if-এর ভেতরে কালটা একটু পেছনে সরে যায়। যেমন: If I had wings, I would fly। এখানে had হলো Past Simple, আর মূল বাক্যে would বসেছে।"
+      },
+      {
+        "q": "They wish they ___ the match yesterday. কোনটি শুদ্ধ?",
+        "o": [
+          "won",
+          "had won",
+          "would win",
+          "will win"
+        ],
+        "a": 1,
+        "ex": "অতীতের কোনো ঘটনা নিয়ে আফসোস বোঝাতে wish-এর পরে Past Perfect (had + তৃতীয় রূপ) বসে। তাই had won। won একা হলে সময় বোঝা যায় না, would win আর will win wish-এর পরে বসে না।",
+        "vo_q": "থামো, একটু ভাবো। গতকালের খেলা নিয়ে আফসোস করতে চাইলে wish-এর পরে কোন কাল আসবে?",
+        "vo_a": "উত্তর had won। দেখো, খেলাটা গতকাল শেষ হয়ে গেছে, তাই এটা অনেক আগের অতীত। তাই had আর তৃতীয় রূপ won মিলে বসল। won একা থাকলে আফসোসের সময় বোঝা যায় না, তাই ওটা ভুল। would win আর will win-ও wish-এর পরে বসে না।"
+      }
+    ]
+  },
+  "review": {
+    "checks_failed": [],
+    "blind": []
+  },
+  "engine": 2,
+  "track": "adm-eng",
+  "map": [
+    "Tense চেনার চাবি শব্দ",
+    "Conditional ও Subjunctive"
+  ],
+  "no": 1,
+  "voice": "VixjjTLMa0rgjbAS8LTX",
+  "bookins": "ssc-english-2#11",
+  "reviewed": true
+}

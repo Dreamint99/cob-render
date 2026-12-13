@@ -1,0 +1,248 @@
+{
+  "title": "অনলাইনে আয়কর রিটার্ন: ই-রিটার্ন পোর্টাল চেনা",
+  "scenes": [
+    {
+      "type": "title",
+      "img": "etax-home.png",
+      "vo": "আজকের পাঠে আমরা শিখব এনবিআরের ই-রিটার্ন পোর্টাল কীভাবে চিনতে হয়। প্রথমে দেখব পাতায় কোন কোন সেবা আছে, তারপর প্রতিটা সেবা কী কাজে, পাতায় যেমন লেখা আছে সেভাবে বুঝব। এটি একটি শিক্ষামূলক কোর্স, তাই আসল কাজের আগে অফিসিয়াল পাতা নিজে একবার দেখে নেবেন।",
+      "frames": 578
+    },
+    {
+      "type": "browser",
+      "page": "etax-home",
+      "marks": [
+        {
+          "box": [
+            165,
+            297,
+            350,
+            221
+          ],
+          "label": "করদাতা হিসেবে নিবন্ধন (eTIN)",
+          "at": 0.15,
+          "click": true
+        },
+        {
+          "box": [
+            545,
+            297,
+            350,
+            221
+          ],
+          "label": "রিটার্ন দাখিলের বাক্স (eReturn)",
+          "at": 0.55,
+          "click": true
+        }
+      ],
+      "vo": "একটা বড় সরকারি অফিস ভাবুন, যেখানে নানা জানালা আছে। প্রতিটা জানালার আলাদা কাজ। প্রথম বাক্সটি eTIN, পাতায় লেখা Register as a taxpayer, অর্থাৎ করদাতা হিসেবে নিবন্ধন। তার পাশে eReturn, যার লেখা File your tax return, অর্থাৎ আপনার কর রিটার্ন দাখিল। এই বাক্সের ভেতরেই Download Express Certificate লেখাটিও আছে।",
+      "img": "etax-home-full.png",
+      "url": "https://etaxnbr.gov.bd/#/landing-page",
+      "H": 900,
+      "fills": [],
+      "frames": 742
+    },
+    {
+      "type": "steps",
+      "head": "প্রথম তিন জানালা",
+      "items": [
+        {
+          "t": "eTIN",
+          "d": "পাতার লেখা: Register as a taxpayer, অর্থাৎ করদাতা হিসেবে নিবন্ধন।",
+          "icon": "id-card"
+        },
+        {
+          "t": "eReturn",
+          "d": "পাতার লেখা: File your tax return। এখানে Download Express Certificate-ও দেখানো হয়েছে।",
+          "icon": "file-text"
+        },
+        {
+          "t": "ReturnVerify/PSR",
+          "d": "পাতার লেখা: Verify your Return, অর্থাৎ রিটার্ন যাচাই।",
+          "icon": "shield-check"
+        }
+      ],
+      "src": "https://etaxnbr.gov.bd/#/landing-page",
+      "vo": "এবার প্রথম তিনটি জানালা এক নজরে দেখি। eTIN দিয়ে করদাতা হিসেবে নিবন্ধন। eReturn দিয়ে রিটার্ন দাখিল। আর ReturnVerify বা PSR দিয়ে আপনার রিটার্ন যাচাই করা, পাতার ভাষায় Verify your Return। নামগুলো মুখস্থ করার সহজ উপায় হলো প্রতিটার পাশে কাজটা লিখে রাখা।",
+      "frames": 604
+    },
+    {
+      "type": "browser",
+      "page": "etax-home",
+      "marks": [
+        {
+          "box": [
+            925,
+            297,
+            350,
+            221
+          ],
+          "label": "রিটার্ন যাচাই (ReturnVerify/PSR)",
+          "at": 0.2,
+          "click": true
+        },
+        {
+          "box": [
+            165,
+            542,
+            350,
+            200
+          ],
+          "label": "কর প্রতিনিধি ব্যবস্থাপনা (TRMS)",
+          "at": 0.6,
+          "click": true
+        }
+      ],
+      "vo": "এবার নিচের সারির দিকে যাই। এখানে ReturnVerify বা PSR-এর বাক্স, যার লেখা Verify your Return। তার পাশে TRMS, পুরো নাম Tax Representative Management System, অর্থাৎ কর প্রতিনিধি ব্যবস্থাপনা ব্যবস্থা। প্রতিটা বাক্স আলাদা, তাই কোনটা কোন কাজের জন্য তা পাতার লেখা পড়ে বাছাই করবেন।",
+      "img": "etax-home-full.png",
+      "url": "https://etaxnbr.gov.bd/#/landing-page",
+      "H": 900,
+      "fills": [],
+      "frames": 684
+    },
+    {
+      "type": "steps",
+      "head": "পরের তিন জানালা",
+      "items": [
+        {
+          "t": "TRMS",
+          "d": "পাতার লেখা: Tax Representative Management System।",
+          "icon": "users"
+        },
+        {
+          "t": "eTaxPayment(eTDS)",
+          "d": "পাতার লেখা: Manage your source tax, অর্থাৎ উৎসে কর ব্যবস্থাপনা।",
+          "icon": "banknote"
+        },
+        {
+          "t": "eTaxService",
+          "d": "পাতার লেখা: Interact online with tax support team, অর্থাৎ কর সহায়তা টিমের সাথে অনলাইনে যোগাযোগ।",
+          "icon": "phone"
+        }
+      ],
+      "src": "https://etaxnbr.gov.bd/#/landing-page",
+      "vo": "বাকি তিনটি সেবা হলো TRMS, eTaxPayment বা eTDS, আর eTaxService। eTaxPayment-এর পাতার লেখা হলো Manage your source tax, অর্থাৎ উৎসে কর ব্যবস্থাপনা। eTaxService-এ আছে কর সহায়তা টিমের সাথে অনলাইনে যোগাযোগের কথা। উপমা এখানে খাটে: প্রতিটি জানালার নাম পড়ে ঠিক জানালায় যাওয়া।",
+      "frames": 708
+    },
+    {
+      "type": "browser",
+      "page": "etax-home",
+      "marks": [
+        {
+          "box": [
+            545,
+            542,
+            350,
+            200
+          ],
+          "label": "উৎসে কর ব্যবস্থাপনা (eTaxPayment)",
+          "at": 0.2,
+          "click": true
+        },
+        {
+          "box": [
+            925,
+            542,
+            350,
+            200
+          ],
+          "label": "কর সহায়তা টিমের যোগাযোগ (eTaxService)",
+          "at": 0.6,
+          "click": true
+        }
+      ],
+      "vo": "এখন দেখুন eTaxPayment বা eTDS-এর বাক্স, লেখা Manage your source tax। পাশে eTaxService, যার লেখা Interact online with tax support team। দুটোই পাতার শেষ সারিতে আছে। পাতায় এর বেশি কিছু লেখা নেই, তাই আরও বিস্তারিত জানতে সরাসরি অফিসিয়াল সাইট দেখুন।",
+      "img": "etax-home-full.png",
+      "url": "https://etaxnbr.gov.bd/#/landing-page",
+      "H": 900,
+      "fills": [],
+      "frames": 622
+    },
+    {
+      "type": "steps",
+      "head": "সাধারণ ভুল",
+      "items": [
+        {
+          "t": "সব সেবা একই জায়গায় একবারে হবে ভাবা",
+          "d": "পাতায় প্রতিটি সেবার আলাদা বাক্স আছে। কোনটা কী কাজে, লেখা পড়ে বাছাই করুন।",
+          "icon": "triangle-alert"
+        },
+        {
+          "t": "বাক্সের নাম দেখেই কাজ ধরে নেওয়া",
+          "d": "নাম একটু আলাদা হলেও কাজ আলাদা হতে পারে। পাতার বিবরণের লেখাটাই পড়ুন।",
+          "icon": "search"
+        }
+      ],
+      "src": "https://etaxnbr.gov.bd/#/landing-page",
+      "vo": "অনেকে ভাবেন সব কাজ একই বাক্সে হয়ে যাবে। আসলে পাতায় প্রতিটা সেবার আলাদা বাক্স আছে, তাই ভুল বাক্সে ঢুকলে কাজ হবে না। আরেকটি ভুল হলো বাক্সের নাম দেখে ধরে নেওয়া। পাতার ছোট বিবরণ পড়লে কাজটা পরিষ্কার বোঝা যায়।",
+      "frames": 482
+    },
+    {
+      "type": "browser",
+      "page": "etax-home",
+      "marks": [
+        {
+          "box": [
+            545,
+            297,
+            350,
+            221
+          ],
+          "label": "eReturn বাক্সের ভেতরে Express Certificate",
+          "at": 0.2,
+          "click": false
+        },
+        {
+          "box": [
+            165,
+            297,
+            350,
+            221
+          ],
+          "label": "eTIN বাক্স আগে দেখুন",
+          "at": 0.6,
+          "click": false
+        }
+      ],
+      "vo": "একটা শেষবার পাতাটা দেখে নিই। eReturn বাক্সের ভেতরে Download Express Certificate লেখাটি আছে। সেটি আসলে কী এবং কখন দরকার, পাতায় তার বিস্তারিত নেই। তাই এই বিষয়ে কোনো সিদ্ধান্ত নেওয়ার আগে অফিসিয়াল সাইট থেকে মিলিয়ে নেবেন।",
+      "img": "etax-home-full.png",
+      "url": "https://etaxnbr.gov.bd/#/landing-page",
+      "H": 900,
+      "fills": [],
+      "frames": 486
+    },
+    {
+      "type": "recap",
+      "items": [
+        "ই-রিটার্ন পোর্টাল হলো নানা জানালার মতো, প্রতিটার আলাদা কাজ।",
+        "eTIN মানে Register as a taxpayer, eReturn মানে File your tax return।",
+        "ReturnVerify/PSR মানে Verify your Return, TRMS মানে কর প্রতিনিধি ব্যবস্থাপনা।",
+        "eTaxPayment(eTDS) মানে Manage your source tax, eTaxService মানে কর সহায়তা টিমের সাথে যোগাযোগ।"
+      ],
+      "vo": "সংক্ষেপে মনে রাখুন। পোর্টালে নানা জানালা আছে, প্রতিটার আলাদা কাজ। eTIN করদাতা হিসেবে নিবন্ধনের জন্য, eReturn রিটার্ন দাখিলের জন্য, ReturnVerify বা PSR রিটার্ন যাচাইয়ের জন্য। TRMS কর প্রতিনিধি ব্যবস্থাপনার জন্য। eTaxPayment বা eTDS উৎসে কর ব্যবস্থাপনার জন্য, আর eTaxService কর সহায়তা টিমের সাথে যোগাযোগের জন্য। পরের পাঠ ড্রাইভিং লাইসেন্স নিয়ে: বিআরটিএ সার্ভিস পোর্টাল।",
+      "frames": 873
+    },
+    {
+      "type": "outro",
+      "vo": "পরের পাঠে আমরা দেখব ড্রাইভিং লাইসেন্সের জন্য বিআরটিএ সার্ভিস পোর্টাল। পাতার সূত্রটি আপনি নিজে খুলে মিলিয়ে নেবেন। এটি সরকারি অ্যাপ বা সাইট নয়, এটি একটি শিক্ষামূলক কোর্স। এটি সরকারি অ্যাপ/সাইট নয় — অফিসিয়াল তথ্যের জন্য সংশ্লিষ্ট সরকারি সাইট দেখুন।",
+      "frames": 560
+    }
+  ],
+  "sources": [
+    {
+      "t": "ই-রিটার্ন পোর্টাল (এনবিআর)",
+      "url": "https://etaxnbr.gov.bd/#/landing-page"
+    }
+  ],
+  "id": "gs-07",
+  "course": "সরকারি অনলাইন সেবা হাতে-কলমে",
+  "lessonNo": "7",
+  "site": "etaxnbr.gov.bd",
+  "shotDate": "2026-12-07",
+  "pages": [
+    "etax-home"
+  ],
+  "next": "ড্রাইভিং লাইসেন্স: বিআরটিএ সার্ভিস পোর্টাল",
+  "review": {
+    "checked": "2026-12-07"
+  }
+}

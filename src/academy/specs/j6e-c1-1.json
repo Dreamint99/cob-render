@@ -1,0 +1,606 @@
+{
+  "id": "j6e-c1-1",
+  "course": "৬ষ্ঠ শ্রেণির English Grammar",
+  "chapter": "Parts of Speech",
+  "lessonNo": "পাঠ ১",
+  "title": "Noun ও Countable and Uncountable Nouns",
+  "next": "Pronouns ও Adjectives",
+  "checks": [
+    [
+      "2 + 8",
+      10,
+      "বইয়ের বিভাগ: পৃষ্ঠা ১-এ দুটো, পৃষ্ঠা ২-এ আটটা"
+    ],
+    [
+      "2 + 1",
+      3,
+      "দুটো pencil + একটা eraser = তিনটা গোনা যাওয়া জিনিস"
+    ],
+    [
+      "5 + 3",
+      8,
+      "৫টা pencil + ৩টা eraser = ৮টা"
+    ],
+    [
+      "3",
+      3,
+      "বহুবচনের তিনটা প্রধান চিহ্ন: s, es, ies"
+    ],
+    [
+      "5",
+      5,
+      "সংলাপে পাঁচটা আলাদা জিনিস: pencil, eraser, toothpaste, soap, oil"
+    ],
+    [
+      "1",
+      1,
+      "বইয়ের পৃষ্ঠা এক"
+    ],
+    [
+      "2",
+      2,
+      "Shanta ও Rajshahi — দুটো Noun"
+    ],
+    [
+      "3",
+      3,
+      "উদ্দীপকে তিনটা egg"
+    ],
+    [
+      "2",
+      2,
+      "উদ্দীপকে দুই bottle of milk"
+    ]
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "ভাবো তো…",
+      "q": "দুধ কিনতে গেলে 'দুটো দুধ' না বলে 'দুই গ্লাস দুধ' বলো কেন?",
+      "vo": "ধরো, তুমি দোকানে গেলে। দুধ চাইতে গিয়ে কি বলো, দুটো দুধ? না তো। বলো, দুই গ্লাস দুধ। কেন এমন বলো, জানো? আজকের পাঠে সেই রহস্যটাই খুঁজব।",
+      "frames": 358
+    },
+    {
+      "type": "title",
+      "kicker": "ষষ্ঠ শ্রেণি · English Grammar · অধ্যায় ১",
+      "title": "Noun — নামবাচক শব্দ",
+      "sub": "কোনটা গোনা যায়, কোনটা যায় না",
+      "vo": "আজকের পাঠ Noun। যে শব্দ কোনো নাম বোঝায়, সেটাই noun। আর noun-এর ভেতরেও একটা মজার ভাগ আছে: countable আর uncountable। দুটোর তফাত বুঝলে ইংরেজি বাক্য অনেক সহজ লাগবে।",
+      "frames": 411
+    },
+    {
+      "type": "predict",
+      "q": "কোনটি শহরের নাম?",
+      "o": [
+        "Padma",
+        "Rajshahi",
+        "Jamuna"
+      ],
+      "a": 1,
+      "hold": 120,
+      "vo": "একটু ভাবো। তিনটা নাম: Padma, Rajshahi, Jamuna। কোনটা শহরের নাম? মনে মনে একটা বেছে নাও। ভাবার জন্য একটু থামো।",
+      "frames": 289
+    },
+    {
+      "type": "mindmap",
+      "head": "Noun-এর ঘর",
+      "center": "Noun",
+      "branches": [
+        {
+          "t": "মানুষ",
+          "items": [
+            "Shanta",
+            "father"
+          ]
+        },
+        {
+          "t": "জায়গা",
+          "items": [
+            "Rajshahi",
+            "school"
+          ]
+        },
+        {
+          "t": "খাবার",
+          "items": [
+            "rice",
+            "mango"
+          ]
+        },
+        {
+          "t": "প্রাণী ও ফুল",
+          "items": [
+            "cow",
+            "rose"
+          ]
+        },
+        {
+          "t": "গুণ",
+          "items": [
+            "honesty",
+            "courage"
+          ]
+        }
+      ],
+      "vo": "দেখো, সব নামের শব্দ এই মানচিত্রের ঘরে বসে। Rajshahi পড়ল জায়গার ঘরে। তাই Rajshahi একটা Noun। মানুষ, জায়গা, খাবার, প্রাণী, গুণ — সবই Noun।",
+      "frames": 394
+    },
+    {
+      "type": "book",
+      "page": 1,
+      "book": "English Grammar and Composition — ষষ্ঠ শ্রেণি",
+      "title": "Parts of Speech · Noun",
+      "marks": [
+        {
+          "phrase": "They are called nouns",
+          "kind": "hl",
+          "c": "y",
+          "note": "যারা নাম বোঝায়, তারাই noun",
+          "n": 1,
+          "at": 0.3,
+          "boxes": [
+            [
+              0.4082,
+              0.833,
+              0.2364,
+              0.0163
+            ]
+          ],
+          "score": 1.0
+        },
+        {
+          "phrase": "Names of people",
+          "kind": "underline",
+          "c": "b",
+          "note": "মানুষের নাম — noun-এর প্রথম ঘর",
+          "n": 2,
+          "at": 0.7,
+          "boxes": [
+            [
+              0.1699,
+              0.8852,
+              0.1743,
+              0.0163
+            ]
+          ],
+          "score": 1.0
+        }
+      ],
+      "vo": "তোমার English Grammar and Composition বইটা খোলো, পৃষ্ঠা এক। বইয়ের এই লাইনটা দেখো। এরা সবাই naming words, তাই এদের বলা হয় nouns। এরপর Names of people। মানুষের নাম হলো noun-এর প্রথম ঘর।",
+      "frames": 454,
+      "img": "book/p6.jpg",
+      "ar": 0.7632,
+      "pdf": 6
+    },
+    {
+      "type": "table",
+      "head": "Singular থেকে Plural: কোন ছাঁচে?",
+      "cols": [
+        "Singular",
+        "Plural",
+        "কীভাবে"
+      ],
+      "rows": [
+        [
+          "cat",
+          "cats",
+          "সাধারণত s"
+        ],
+        [
+          "box",
+          "boxes",
+          "x-এ es"
+        ],
+        [
+          "watch",
+          "watches",
+          "ch-এ es"
+        ],
+        [
+          "baby",
+          "babies",
+          "y → ies"
+        ],
+        [
+          "man",
+          "men",
+          "অনিয়মিত — মুখস্থ"
+        ]
+      ],
+      "hl": [
+        [
+          3,
+          1
+        ]
+      ],
+      "note": "s, x, ch → es · y → ies (y-এর আগে ব্যঞ্জন)",
+      "vo": "এবার বহুবচন। ছাঁচগুলো দেখো। box হলে boxes, কারণ x-এ es বসে। baby হলে babies, কারণ y-কে ies বানাতে হয়। আর man হলে men। এটা অনিয়মিত, তাই আলাদা করে মুখস্থ করতে হবে।",
+      "frames": 484
+    },
+    {
+      "type": "compare",
+      "head": "গোনা যায় বনাম গোনা যায় না",
+      "left": {
+        "title": "Countable — গোনা যায়",
+        "items": [
+          "one pencil, two pencils",
+          "How many pens?",
+          "eraser → erasers"
+        ],
+        "tone": "good"
+      },
+      "right": {
+        "title": "Uncountable — গোনা যায় না",
+        "items": [
+          "toothpaste, soap, oil",
+          "plural নেই — oils ভুল",
+          "মাপতে measure word: a tube of"
+        ],
+        "tone": "plain"
+      },
+      "vo": "বাঁ দিকে গোনা যায় এমন শব্দ। pencil একটা, pencil দুটো, তাই plural হয়। How many দিয়ে প্রশ্ন করা যায়। ডান দিকে toothpaste আর soap। এদের গোনা যায় না, তাই plural নেই। বলতে হবে a tube of toothpaste।",
+      "frames": 477
+    },
+    {
+      "type": "morph",
+      "head": "গোনা যায় না? measure word বসাও",
+      "size": 100,
+      "rows": [
+        [
+          "soap"
+        ],
+        [
+          "a",
+          "bar",
+          "of",
+          "soap"
+        ],
+        [
+          "three",
+          "bars",
+          "of",
+          "soap"
+        ]
+      ],
+      "notes": [
+        "soap একা থাকলে গোনা যায় না",
+        "a bar of দিয়ে মাপা হলো",
+        "সংখ্যা বদলালে শুধু bar → bars"
+      ],
+      "vo": "সাবান গোনা যায় না, তাই একা soap বললে চলে না। সামনে বসাও a bar of। এখন soap একই থাকল। তিনটা হলে bar শব্দটা bars হলো, কিন্তু soap ঠিক একই রইল।",
+      "frames": 371
+    },
+    {
+      "type": "mistake",
+      "head": "সাবধান!",
+      "wrong": "I need two advices.",
+      "right": "I need some advice.",
+      "why": "advice গোনা যায় না, তাই এর plural নেই। some বা a piece of ব্যবহার করো।",
+      "vo": "সাবধান! অনেকে ভাবে advice গোনা যায়, তাই advices লেখে। এটা ভুল। Advice গোনা যায় না, তাই এর plural নেই। বলতে হবে some advice।",
+      "frames": 319
+    },
+    {
+      "type": "cards",
+      "head": "একই শব্দ, দুই রকম মানে",
+      "cards": [
+        {
+          "front": "chicken",
+          "sub": "মুরগি / মাংস",
+          "back": "মুরগি: two chickens। মাংস: গোনা যায় না — rice and chicken",
+          "c": "y"
+        },
+        {
+          "front": "hair",
+          "sub": "চুল",
+          "back": "সাধারণ চুল: Her hair is long। গাছি: two hairs",
+          "c": "p"
+        }
+      ],
+      "vo": "এই দুটো শব্দ দেখো। chicken জীবন্ত মুরগি হলে গোনা যায়, তাই two chickens। খাবার হিসেবে মাংস হলে গোনা যায় না। Hair-ও তাই। সাধারণ চুল গোনা যায় না, কিন্তু একটা-একটা গাছি গোনা যায়।",
+      "frames": 407
+    },
+    {
+      "type": "story",
+      "title": "রাশেদের বাজার",
+      "kind": "fiction",
+      "panels": [
+        {
+          "text": "রাশেদ মায়ের কথায় বাজারে গেল। দোকানি জিজ্ঞেস করল, কয়টা ডিম?",
+          "draw": "person"
+        },
+        {
+          "text": "রাশেদ বলল, দুটো ডিম আর দুই গ্লাস দুধ। দোকানি খুশি হলো।",
+          "draw": [
+            "food",
+            "cart"
+          ]
+        },
+        {
+          "text": "পরদিন তাড়াহুড়োয় রাশেদ বলল, দুটো দুধ। দোকানি হাসল।",
+          "draw": "person"
+        }
+      ],
+      "lesson": "ডিম গোনা যায়, তাই দুটো ডিম। দুধ গোনা যায় না, তাই মাপের শব্দ লাগে।",
+      "lessonAt": 0.8,
+      "vo": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। এটা একটা কাল্পনিক গল্প। রাশেদ নামের এক ছেলে বাজারে গেল। ডিম আর দুধ কিনতে গিয়ে সে একটা ভুল করল। দোকানির হাসির কারণটা বুঝতে পারলে, তুমিও তফাতটা বুঝে যাবে।",
+      "frames": 450
+    },
+    {
+      "type": "quizQ",
+      "q": "নিচের কোনটি Uncountable noun?",
+      "o": [
+        "pencil",
+        "chair",
+        "rice",
+        "bag"
+      ],
+      "a": 2,
+      "hold": 150,
+      "vo": "এবার তোমার পালা। চারটা শব্দ: pencil, chair, rice, bag। কোনটা গোনা যায় না? একটু ভাবো। মনে মনে উত্তর ঠিক করো।",
+      "frames": 301
+    },
+    {
+      "type": "quizA",
+      "q": "নিচের কোনটি Uncountable noun?",
+      "o": [
+        "pencil",
+        "chair",
+        "rice",
+        "bag"
+      ],
+      "a": 2,
+      "ex": "rice গোনা যায় না, তাই a bowl of rice বলো। two rices ভুল।",
+      "vo": "সঠিক উত্তর গ, rice। চাল গুনে শেষ করা যায় না, তাই এর plural নেই। pencil, chair আর bag গোনা যায়।",
+      "frames": 259
+    },
+    {
+      "type": "recap",
+      "items": [
+        "Noun = নামবাচক শব্দ: মানুষ, জায়গা, জিনিস, গুণ",
+        "গোনা যায় (Countable): one pen, two pens",
+        "গোনা যায় না (Uncountable): plural নেই, a bar of soap",
+        "বহুবচন: s / es (s, x, ch) / ies (y)"
+      ],
+      "vo": "আজ শিখলাম: Noun মানে নামবাচক শব্দ। গোনা যায় এমন noun-এর plural হয়। গোনা যায় না এমন noun-এর আগে measure word লাগে। বহুবচনের চিহ্ন s, es, আর y থাকলে ies।",
+      "frames": 457
+    },
+    {
+      "type": "outro",
+      "head": "পরের পাঠ: Pronouns ও Adjectives",
+      "vo": "পরের পাঠে দেখব, বারবার একই noun না বলে কীভাবে he, she, they বসে। আর কোন শব্দ noun-কে সুন্দর করে বর্ণনা করে।",
+      "frames": 283
+    }
+  ],
+  "page": {
+    "lede": "এই পাঠ শেষে তুমি বলতে পারবে Noun কাকে বলে, আর কোন noun গোনা যায় এবং কোনটা যায় না।",
+    "explain": [
+      "ধরো তুমি লিখছ: Rahim, Dhaka, rice, cow, honesty। এগুলো সবই নামের শব্দ। মানুষ, জায়গা, খাবার, প্রাণী বা গুণের নাম বোঝায় যে শব্দ, তাকে বলে Noun।",
+      "অনেকে ভাবে Noun মানে শুধু মানুষের নাম। আসলে তা নয়। বইয়ের তালিকায় মানুষ, দেশ, শহর, খাবার, ফল, ফুল, প্রাণী, গুণ, প্রতিষ্ঠান আর সম্পর্ক — এই সবই Noun।",
+      "Noun দুই রকম: Countable আর Uncountable। pencil একটা, দুটো, তিনটা — গোনা যায়। কিন্তু toothpaste বা soap গোনা যায় না। তাই এদের আগে a tube of, a bar of-এর মতো measure word লাগে।",
+      "একই শব্দ বাক্য অনুযায়ী দুই রকম হতে পারে। chicken যখন মুরগি, গোনা যায়। খাবার হিসেবে মাংস হলে গোনা যায় না। তাই বাক্য দেখে ঠিক করতে হয়।",
+      "গোনা যায় এমন noun-এর বহুবচন হয়। সাধারণত s, es বা ies যোগ হয়। কিছু শব্দ আলাদা রূপ নেয়, যেমন man → men।"
+    ],
+    "terms": [
+      {
+        "t": "Noun",
+        "d": "নামবাচক শব্দ — মানুষ, প্রাণী, জায়গা, জিনিস, গুণ বা ধারণার নাম।"
+      },
+      {
+        "t": "Singular",
+        "d": "এক জন বা একটা জিনিসের রূপ, যেমন cat।"
+      },
+      {
+        "t": "Plural",
+        "d": "একের বেশি জিনিসের রূপ, যেমন cats। সাধারণত s, es বা ies যোগ করে।"
+      },
+      {
+        "t": "Countable Noun",
+        "d": "যে noun গোনা যায়; এর singular ও plural দুটো রূপই আছে।"
+      },
+      {
+        "t": "Uncountable Noun",
+        "d": "যে noun গোনা যায় না; এর plural নেই, তাই measure word দিয়ে মাপতে হয়।"
+      }
+    ],
+    "formulas": [
+      "Plural = Singular + s / es / ies (y-এর আগে ব্যঞ্জন হলে y → ies)",
+      "মাপ: measure word + of + Uncountable noun (a bar of soap)"
+    ],
+    "examples": [
+      {
+        "q": "box, baby ও man-এর বহুবচন লেখো।",
+        "steps": [
+          "box শেষ হয় x-এ, তাই es যোগ: boxes",
+          "baby শেষ হয় ব্যঞ্জন + y-তে, তাই y বাদ দিয়ে ies: babies",
+          "man অনিয়মিত, তাই বইয়ের ছাঁচে হয় না — মুখস্থ: men"
+        ],
+        "ans": "boxes, babies, men"
+      },
+      {
+        "q": "sugar দিয়ে দুই কিলোগ্রাম চিনি বোঝানো বাক্য লেখো।",
+        "steps": [
+          "sugar গোনা যায় না, তাই plural নেই",
+          "মাপের জন্য measure word লাগবে: kilograms of",
+          "সংখ্যা আগে বসাও: two kilograms of sugar"
+        ],
+        "ans": "She bought two kilograms of sugar."
+      }
+    ],
+    "tips": [
+      "s, x, ch → es; y → ies — বইয়ের এই ছাঁচ দুটো মনে রাখো।",
+      "advice, information, furniture, money, hair — এগুলো সাধারণত গোনা যায় না। advices বা informations লিখবে না।",
+      "একই শব্দ দুই রকম হলে বাক্যের অর্থ দেখো: two chickens মানে মুরগি, rice and chicken মানে মাংস।"
+    ],
+    "story": {
+      "title": "রাশেদের বাজার",
+      "kind": "fiction",
+      "text": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। এটা একটা কাল্পনিক গল্প। রাশেদ নামে এক ছেলে মায়ের কথায় পাড়ার বাজারে গেল। দোকানি জিজ্ঞেস করল, কয়টা ডিম লাগবে? রাশেদ বলল, দুটো ডিম আর দুই গ্লাস দুধ। দোকানি খুশি হয়ে বলল, ঠিক বলেছ! পরদিন রাশেদ তাড়াহুড়োয় বলল, দুটো দুধ দিন। দোকানি হাসল, বলল, দুধ গোনা যায় না, মাপতে হয়। তখন রাশেদ বুঝল, ডিম গোনা যায়, কিন্তু দুধ মাপতে হয়।",
+      "lesson": "ডিম গোনা যায় (countable), তাই দুটো ডিম। দুধ গোনা যায় না (uncountable), তাই মাপের শব্দ লাগে।",
+      "source": ""
+    },
+    "mcq": [
+      {
+        "q": "বাক্যটিতে কয়টি Noun আছে? Shanta lives in Rajshahi.",
+        "o": [
+          "১",
+          "২",
+          "৩",
+          "৪"
+        ],
+        "a": 1,
+        "ex": "Shanta ও Rajshahi — দুটো নামের শব্দ, তাই দুটো Noun।"
+      },
+      {
+        "q": "watch-এর বহুবচন কোনটি?",
+        "o": [
+          "watchs",
+          "watches",
+          "watchies",
+          "watchees"
+        ],
+        "a": 1,
+        "ex": "ch-এ শেষ হওয়া শব্দে es বসে: watches।"
+      },
+      {
+        "q": "কোনটি গোনা যায় না?",
+        "o": [
+          "pen",
+          "soap",
+          "pencil",
+          "eraser"
+        ],
+        "a": 1,
+        "ex": "soap-এর plural নেই; বলতে হয় a bar of soap।"
+      },
+      {
+        "q": "আসলাম দুটো pencil আর একটা eraser কিনল। গোনা যায় এমন জিনিস মোট কয়টি?",
+        "o": [
+          "২",
+          "৪",
+          "৫",
+          "৩"
+        ],
+        "a": 3,
+        "ex": "2 + 1 = 3; pencil ও eraser দুটোই গোনা যায়।"
+      }
+    ],
+    "multi": [
+      {
+        "stmts": [
+          "Noun মানে মানুষ, জায়গা, জিনিস বা গুণের নাম",
+          "Uncountable noun-এর বহুবচন হয়, যেমন soaps",
+          "box-এর বহুবচন boxes"
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও ii",
+          "i ও iii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "a": 1,
+        "ex": "ii ভুল — Uncountable noun-এর plural হয় না। i ও iii সঠিক।"
+      },
+      {
+        "stmts": [
+          "advice-এর বহুবচন advices",
+          "pencil গোনা যায়: two pencils",
+          "bus-এর বহুবচন buses"
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও ii",
+          "i ও iii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "a": 2,
+        "ex": "i ভুল — advice গোনা যায় না, তাই plural নেই। ii ও iii সঠিক।"
+      }
+    ],
+    "shared": {
+      "stem": "Rahim went to the market. He bought three eggs, two bottles of milk and a bag of rice. He also bought some sugar.",
+      "items": [
+        {
+          "q": "উদ্দীপকের কোনটি Uncountable noun?",
+          "o": [
+            "eggs",
+            "bottles",
+            "bag",
+            "sugar"
+          ],
+          "a": 3,
+          "ex": "sugar গোনা যায় না, তাই এর plural নেই।"
+        },
+        {
+          "q": "rice-এর আগে সঠিক measure word কোনটি?",
+          "o": [
+            "a bag of",
+            "a bottle of",
+            "a pair of",
+            "a sheet of"
+          ],
+          "a": 0,
+          "ex": "rice-এর জন্য a bag of rice ঠিক; bottle তরলের জন্য, pair জোড়ার জন্য।"
+        }
+      ]
+    },
+    "cq": {
+      "stem": "সুমি স্কুলের পাশের দোকানে গেল। দোকানে ৫টা pencil আর ৩টা eraser ছিল। সে two bottles of coconut oil-ও কিনল।",
+      "parts": [
+        {
+          "k": "ক",
+          "q": "Countable noun কাকে বলে?",
+          "marks": 1,
+          "ans": "যে noun গোনা যায় এবং যার singular ও plural দুটো রূপই আছে।"
+        },
+        {
+          "k": "খ",
+          "q": "coconut oil কেন Uncountable? ব্যাখ্যা করো।",
+          "marks": 2,
+          "ans": "coconut oil গোনা যায় না; এর plural নেই। তাই two bottles of coconut oil বলে মাপ দিতে হয়।"
+        },
+        {
+          "k": "গ",
+          "q": "দোকানে মোট কয়টি pencil ও eraser আছে?",
+          "marks": 3,
+          "ans": "প্রদত্ত: pencil = ৫টা, eraser = ৩টা\nআমরা জানি: pencil ও eraser দুটোই countable\nসমাধান: মোট = ৫ + ৩ = ৮টা\nউত্তর: ৮টা"
+        },
+        {
+          "k": "ঘ",
+          "q": "এক দোকানদার বলে 'two rices', আরেকজন বলে 'a bag of rice'। কোনটি সঠিক? যুক্তি ও তুলনা দাও।",
+          "marks": 4,
+          "ans": "তুলনা: rice সাধারণ অর্থে গোনা যায় না, তাই এর plural নেই; 'two rices' ভুল। a bag of rice মাপের নিয়মে ঠিক। সিদ্ধান্ত: দ্বিতীয় দোকানদারের কথা সঠিক।"
+        }
+      ]
+    },
+    "diag": [
+      {
+        "q": "কোনটি Countable noun?",
+        "o": [
+          "rice",
+          "soap",
+          "pen",
+          "oil"
+        ],
+        "a": 2,
+        "ex": "pen গোনা যায়: one pen, two pens।"
+      },
+      {
+        "q": "information-এর সঠিক ব্যবহার কোনটি?",
+        "o": [
+          "two informations",
+          "an information",
+          "some information",
+          "informations"
+        ],
+        "a": 2,
+        "ex": "information গোনা যায় না, তাই some বা a piece of information বলো।"
+      }
+    ]
+  },
+  "review": {
+    "checks_failed": [],
+    "blind": []
+  }
+}

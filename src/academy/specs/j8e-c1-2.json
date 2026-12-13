@@ -1,0 +1,663 @@
+{
+  "id": "j8e-c1-2",
+  "course": "৮ম শ্রেণির English Grammar",
+  "chapter": "Parts of Speech",
+  "lessonNo": "পাঠ ২",
+  "title": "Nouns",
+  "next": "Countable and Uncountable Nouns",
+  "checks": [
+    [
+      "8",
+      8,
+      "ইংরেজির পার্টস অফ স্পিচ ৮টি"
+    ],
+    [
+      "5",
+      5,
+      "বিশেষ্যের ৫টি ভাগ: Common, Proper, Abstract, Concrete, Collective"
+    ],
+    [
+      "1",
+      1,
+      "খাতার ক অংশের নম্বর ১"
+    ],
+    [
+      "1 + 1",
+      2,
+      "খাতার খ অংশের নম্বর ২"
+    ],
+    [
+      "1 + 1 + 1",
+      3,
+      "খাতার গ অংশের নম্বর ৩"
+    ],
+    [
+      "1 + 1 + 2",
+      4,
+      "খাতার ঘ অংশের নম্বর ৪ (যুক্তি ১ + তুলনা ১ + সিদ্ধান্ত ২)"
+    ],
+    [
+      "1 + 2 + 3 + 4",
+      10,
+      "সৃজনশীল প্রশ্নের মোট নম্বর ১০"
+    ]
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "ভাবো তো…",
+      "q": "কলম, ঢাকা, সততা — তিনটাই নাম, কিন্তু একই রকম?",
+      "stage": {
+        "zoom": 1.2,
+        "lanes": [
+          560
+        ],
+        "ground": "plain",
+        "ents": [
+          {
+            "id": "p1",
+            "kind": "person",
+            "x": 640,
+            "y": 560,
+            "label": "তুমি"
+          }
+        ]
+      },
+      "vo": "বলো তো, কলম, ঢাকা আর সততা। তিনটা শব্দই কোনো না কোনো কিছুর নাম। কিন্তু কলমটা হাতে ধরা যায়, সততাকে ধরা যায় না। তাহলে এরা কি একই জাতের নাম? আজ এই প্রশ্নের উত্তরই খুঁজব।",
+      "frames": 414
+    },
+    {
+      "type": "title",
+      "kicker": "ইংরেজি ব্যাকরণ · অষ্টম শ্রেণি · অধ্যায় ১",
+      "title": "Nouns — বিশেষ্য",
+      "sub": "কোনো কিছুর নাম বলা শব্দ",
+      "vo": "আজকের পাঠ Noun, বাংলায় বিশেষ্য। ইংরেজিতে শব্দ আটটা ভাগে পড়ে, তার একটা হলো বিশেষ্য। আগে বইয়ের পাতা খুলব, তারপর ছবি দেখে ধরে ফেলব।",
+      "frames": 352
+    },
+    {
+      "type": "book",
+      "page": 3,
+      "book": "English Grammar and Composition — ৮ম শ্রেণি",
+      "title": "Parts of Speech",
+      "marks": [
+        {
+          "phrase": "A noun is a word used to name something",
+          "kind": "hl",
+          "c": "y",
+          "note": "বিশেষ্য মানে যে শব্দ কিছুর নাম বলে",
+          "n": 1,
+          "at": 0.25,
+          "boxes": [
+            [
+              0.1028,
+              0.1641,
+              0.4257,
+              0.0163
+            ]
+          ],
+          "score": 1.0
+        },
+        {
+          "phrase": "Rahul, Ann, Hamida, Malek",
+          "kind": "circle",
+          "c": "b",
+          "note": "মানুষের নাম — সবই বিশেষ্য",
+          "n": 2,
+          "at": 0.6,
+          "boxes": [
+            [
+              0.242,
+              0.2139,
+              0.2715,
+              0.0153
+            ]
+          ],
+          "score": 1.0
+        }
+      ],
+      "vo": "তোমার ইংরেজি ব্যাকরণ বইটা খোলো, পৃষ্ঠা তিন। এখানে লেখা আছে, বিশেষ্য হলো এমন শব্দ, যা কোনো কিছুর নাম বলে। সেটা মানুষ, প্রাণী, জায়গা, জিনিস কিংবা কোনো ভাব হতে পারে। এই যে Rahul, Ann, Hamida, Malek, এরা সবাই মানুষের নাম, তাই বিশেষ্য।",
+      "frames": 593,
+      "img": "book/p8.jpg",
+      "ar": 0.7632,
+      "pdf": 8
+    },
+    {
+      "type": "predict",
+      "q": "'Honesty' বা সততা কি হাতে ধরা যায়?",
+      "o": [
+        "হ্যাঁ, হাতে ধরা যায়",
+        "না, এটা একটা ভাব",
+        "শুধু চোখে দেখা যায়"
+      ],
+      "a": 1,
+      "hold": 120,
+      "vo": "থামো। আগে নিজে ভাবো। সততা কি হাতে ধরা যায়? নাকি এটা শুধু একটা ভাব? মনে মনে একটা উত্তর ঠিক করে নাও।",
+      "frames": 233
+    },
+    {
+      "type": "compare",
+      "head": "দেখা যায় বনাম ভাব",
+      "left": {
+        "title": "Concrete — দেখা-ছোঁয়া যায়",
+        "items": [
+          "pencil",
+          "table",
+          "cow"
+        ],
+        "tone": "good"
+      },
+      "right": {
+        "title": "Abstract — ভাব, ছোঁয়া যায় না",
+        "items": [
+          "honesty — সততা",
+          "courage — সাহস",
+          "kindness — দয়া"
+        ],
+        "tone": "plain"
+      },
+      "vo": "বিশেষ্যকে ভাবো জিনিসের গায়ে নাম-ট্যাগের মতো। দেখো, বাঁ দিকে pencil, table, cow। এগুলো চোখে দেখা যায়, ছোঁয়া যায়। এরা Concrete noun। ডান দিকে honesty, courage, kindness। এগুলো হাতে ধরা যায় না, এরা ভাব। এরা Abstract noun। তাই সততা হাতে ধরা যায় না, সঠিক উত্তর ছিল দুই নম্বর। উপমাটা এখানে পুরো খাটে না, কারণ ভাবেরও নাম আছে, অথচ গায়ে ট্যাগ ঝোলানো যায় না।",
+      "frames": 896
+    },
+    {
+      "type": "table",
+      "head": "Common আর Proper",
+      "cols": [
+        "Common noun (সাধারণ নাম)",
+        "Proper noun (নির্দিষ্ট নাম)"
+      ],
+      "rows": [
+        [
+          "writer",
+          "Humayun Ahamed"
+        ],
+        [
+          "city",
+          "Khulna"
+        ],
+        [
+          "school",
+          "Ideal High School"
+        ]
+      ],
+      "hl": [
+        [
+          1,
+          1
+        ]
+      ],
+      "note": "Proper noun সবসময় বড় হাতে শুরু হয়",
+      "vo": "এবার দুই ধরনের নাম। বাঁ দিকে writer, city, school। এগুলো সাধারণ নাম, যে কোনো লেখক বা যে কোনো শহর বোঝায়। ডান দিকে Humayun Ahamed, Khulna, Ideal High School। এরা একটাই নির্দিষ্ট মানুষ, শহর বা স্কুল। এই হলুদ ঘরের Khulna দেখো। মনে রাখার চাবি: Proper মানে নির্দিষ্ট, তাই এর শুরু বড় হাতে। khulna ছোট হাতে লিখলে ভুল হবে।",
+      "frames": 821
+    },
+    {
+      "type": "mindmap",
+      "head": "বিশেষ্যের পাঁচ ভাগ",
+      "center": "Noun (বিশেষ্য)",
+      "branches": [
+        {
+          "t": "Common",
+          "c": "y",
+          "items": [
+            "writer, city, school"
+          ]
+        },
+        {
+          "t": "Proper",
+          "c": "p",
+          "items": [
+            "Khulna, Ideal High School"
+          ]
+        },
+        {
+          "t": "Abstract",
+          "c": "b",
+          "items": [
+            "honesty, courage"
+          ]
+        },
+        {
+          "t": "Concrete",
+          "c": "g",
+          "items": [
+            "pencil, cow, table"
+          ]
+        },
+        {
+          "t": "Collective",
+          "c": "o",
+          "items": [
+            "team, family, class"
+          ]
+        }
+      ],
+      "vo": "এখন পুরো ছবিটা এক জায়গায় দেখো। বিশেষ্যের পাঁচটা ভাগ: Common, Proper, Abstract, Concrete আর Collective। Collective মানে একদল জিনিসের নাম, যেমন team, family, class। একটা শব্দ একসাথে দুই ভাগেও পড়তে পারে, cow হলো Common আর Concrete দুটোই। শ্রেণি ঠিক করতে প্রশ্ন করো: এটা কি নির্দিষ্ট? দেখা যায়? নাকি দলের নাম?",
+      "frames": 808
+    },
+    {
+      "type": "steps",
+      "head": "বাক্যে বিশেষ্যের কাজ",
+      "given": "Maya kicked the ball to Joya.",
+      "lines": [
+        {
+          "t": "Maya = কর্তা (Subject)",
+          "why": "কে কাজ করল?"
+        },
+        {
+          "t": "the ball = কর্ম (Direct object)",
+          "why": "কী-কে কাজ হলো?"
+        },
+        {
+          "t": "Joya = Object of preposition",
+          "why": "to-র পরের বিশেষ্য"
+        },
+        {
+          "t": "তিনটা বিশেষ্য, তিন রকম কাজ",
+          "why": "ধাপে ধাপে মেলালাম"
+        }
+      ],
+      "vo": "একটা বাক্য দেখো: Maya kicked the ball to Joya। প্রথমে প্রশ্ন করো, কে কাজটা করল? Maya। সে হলো কর্তা বা Subject। এরপর কী-কে কাজ হলো? the ball, এটা Direct object। আর to-র পরে Joya, এটা Object of preposition। একই বাক্যে তিনটা বিশেষ্য, তিনটার কাজ আলাদা।",
+      "frames": 670
+    },
+    {
+      "type": "story",
+      "title": "রাফি ও দলের নাম",
+      "kind": "fiction",
+      "panels": [
+        {
+          "text": "রাফি অষ্টম শ্রেণিতে পড়ে। দলের নাম Dhanmondi Stars।",
+          "draw": "people"
+        },
+        {
+          "text": "কোচ বললেন, 'Our team needs courage.' রাফি ভাবল।",
+          "draw": "star"
+        },
+        {
+          "text": "team মানে একদল খেলোয়াড়। courage হাতে ধরা যায় না।",
+          "draw": "heart"
+        },
+        {
+          "text": "খাতায় লিখল: নির্দিষ্ট নাম বড় হাতে, ভাবও বিশেষ্য।",
+          "draw": "book"
+        }
+      ],
+      "lesson": "team=Collective, Dhanmondi Stars=Proper, courage=Abstract",
+      "lessonAt": 0.8,
+      "vo": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। এটা একটা কাল্পনিক গল্প। রাফি অষ্টম শ্রেণিতে পড়ে, তাদের দলের নাম Dhanmondi Stars। কোচ বললেন, Our team needs courage। রাফি বুঝল, team হলো একদল, আর courage হলো একটা ভাব। গল্পের শিক্ষা: নির্দিষ্ট নাম বড় হাতে শুরু হয়, আর ভাবও বিশেষ্য।",
+      "frames": 676
+    },
+    {
+      "type": "khata",
+      "stem": "'Dhanmondi Stars' জিতেছে। রাফি বলল, 'Our team needs courage.' কোচ শিরিন একটি নতুন বল দিলেন।",
+      "parts": [
+        {
+          "k": "ক",
+          "m": 1,
+          "q": "'Dhanmondi Stars' কোন ধরনের বিশেষ্য?",
+          "lines": [
+            {
+              "t": "উত্তর: Proper noun (নির্দিষ্ট নাম)",
+              "k": "ans",
+              "tick": 1
+            }
+          ],
+          "miss": {
+            "line": 0,
+            "t": "কারণ না লিখলে এখানে নম্বর কাটে"
+          }
+        },
+        {
+          "k": "খ",
+          "m": 2,
+          "q": "'courage' কেন Abstract noun?",
+          "lines": [
+            {
+              "t": "সংজ্ঞা: হাতে ধরা যায় না, শুধু ভাব",
+              "tick": 1
+            },
+            {
+              "t": "উত্তর: courage — Abstract noun",
+              "k": "ans",
+              "tick": 1
+            }
+          ]
+        },
+        {
+          "k": "গ",
+          "m": 3,
+          "q": "উদ্দীপকের 'team' ও 'courage' কোন ধরনের বিশেষ্য?",
+          "lines": [
+            {
+              "t": "প্রদত্ত: Our team needs courage.",
+              "k": "label"
+            },
+            {
+              "t": "আমরা জানি: Collective = দলের নাম",
+              "k": "label"
+            },
+            {
+              "t": "team → দলের নাম → Collective",
+              "k": "box",
+              "tick": 1
+            },
+            {
+              "t": "courage → ভাব → Abstract",
+              "tick": 1
+            },
+            {
+              "t": "উত্তর: team (Collective), courage (Abstract)",
+              "k": "ans",
+              "tick": 1
+            }
+          ],
+          "miss": {
+            "line": 2,
+            "t": "কারণ না লিখলে এখানে নম্বর কাটে"
+          }
+        },
+        {
+          "k": "ঘ",
+          "m": 4,
+          "q": "'team' ও 'Dhanmondi Stars' তুলনা করে কোনটি কী এবং কেন বলো।",
+          "lines": [
+            {
+              "t": "যুক্তি: team = অনেক খেলোয়াড়ের এক দল",
+              "tick": 1
+            },
+            {
+              "t": "তুলনা: Dhanmondi Stars = একটাই নির্দিষ্ট দল",
+              "tick": 1
+            },
+            {
+              "t": "সিদ্ধান্ত: নির্দিষ্ট নাম → Proper, বড় হাতে",
+              "k": "ans",
+              "tick": 2
+            }
+          ],
+          "miss": {
+            "line": 2,
+            "t": "তুলনা ছাড়া শুধু সিদ্ধান্ত লিখলে নম্বর কাটে"
+          }
+        }
+      ],
+      "key": {
+        "title": "যেকোনো প্রশ্নে খাটে",
+        "items": [
+          "১) নাম বলছে? → বিশেষ্য",
+          "২) একটাই নির্দিষ্ট? → Proper, বড় হাতে",
+          "৩) ধরা যায় না, ভাব? → Abstract",
+          "৪) দল বোঝায়? → Collective"
+        ],
+        "at": 0.84
+      },
+      "vo": "এবার খাতায় লেখার মতো করে উত্তর দেখাই। ক-তে এক লাইনে উত্তর। খ-তে সংজ্ঞা আর ব্যাখ্যা। গ-তে প্রদত্ত, আমরা জানি, সমাধান, উত্তর, এই ক্রমে লেখো। ঘ-তে যুক্তি, তুলনা, তারপর সিদ্ধান্ত। প্রতিটা অংশে কোথায় নম্বর কাটে, সেটাও খেয়াল রাখো।",
+      "frames": 584
+    },
+    {
+      "type": "quizQ",
+      "q": "নিচের কোন শব্দটি Collective noun?",
+      "o": [
+        "pencil",
+        "Kushtia",
+        "family",
+        "kindness"
+      ],
+      "a": 2,
+      "hold": 150,
+      "vo": "এবার তোমার পালা। চারটা শব্দের মধ্যে কোনটি Collective noun? একটা দল বা গোষ্ঠীর নাম খুঁজে বের করো। ভাবার জন্য একটু সময় নাও।",
+      "frames": 284
+    },
+    {
+      "type": "quizA",
+      "q": "নিচের কোন শব্দটি Collective noun?",
+      "o": [
+        "pencil",
+        "Kushtia",
+        "family",
+        "kindness"
+      ],
+      "a": 2,
+      "ex": "family একটা পরিবারের দল, তাই Collective noun। বাকিগুলো যথাক্রমে Concrete, Proper, Abstract।",
+      "vo": "সঠিক উত্তর গ, family। family একটা পরিবারের দল, তাই Collective। pencil দেখা যায়, Kushtia নির্দিষ্ট জায়গার নাম, kindness একটা ভাব। ভুল হলে মাইন্ডম্যাপে ফিরে গিয়ে আবার দেখে নাও।",
+      "frames": 423
+    }
+  ],
+  "page": {
+    "lede": "এই পাঠ শেষে তুমি বলতে পারবে বিশেষ্য কাকে বলে, এর পাঁচটা ভাগ কী কী, আর বাক্যে বিশেষ্য কী কী কাজ করে।",
+    "explain": [
+      "বিশেষ্য (Noun) হলো সেই শব্দ, যা কোনো ব্যক্তি, প্রাণী, স্থান, বস্তু বা ভাবের নাম বলে। যেমন Rahul, Dhaka, pencil, honesty সবই বিশেষ্য।",
+      "সব বিশেষ্য একরকম নয়। যে নাম যে কোনো একই জাতের জিনিস বোঝায়, তা সাধারণ নাম (Common noun)। আর যে নাম একটাই নির্দিষ্ট মানুষ বা জায়গাকে বোঝায়, তা নির্দিষ্ট নাম (Proper noun)। Proper noun-এর প্রথম অক্ষর সবসময় বড় হাতে লেখা হয়, বাক্যের মাঝখানে থাকলেও।",
+      "যা হাতে ধরা বা চোখে দেখা যায় তা Concrete noun, যেমন table, cow। যা শুধু অনুভব করা যায়, যেমন courage, kindness, তা Abstract noun। দল বোঝালে তা Collective noun, যেমন team, family, class।",
+      "বাক্যে বিশেষ্য নানা কাজ করে। যে কাজ করে সে কর্তা (Subject)। যার উপর কাজ হয় সে কর্ম (Direct object)। আর to, with-এর মতো শব্দের পরের বিশেষ্য হলো Object of preposition।"
+    ],
+    "terms": [
+      {
+        "t": "Noun (বিশেষ্য)",
+        "d": "কোনো ব্যক্তি, প্রাণী, স্থান, বস্তু বা ভাবের নাম বলে এমন শব্দ।"
+      },
+      {
+        "t": "Common noun (সাধারণ বিশেষ্য)",
+        "d": "যে নাম একই জাতের যে কোনো জিনিস বোঝায়, যেমন writer, city।"
+      },
+      {
+        "t": "Proper noun (নির্দিষ্ট বিশেষ্য)",
+        "d": "একটাই নির্দিষ্ট মানুষ, জায়গা বা জিনিসের নাম, শুরু বড় হাতের অক্ষরে।"
+      },
+      {
+        "t": "Abstract noun (ভাববাচক বিশেষ্য)",
+        "d": "যা পাঁচ ইন্দ্রিয়ে ধরা যায় না, শুধু ভাব বা গুণ, যেমন honesty।"
+      },
+      {
+        "t": "Collective noun (সমষ্টিবাচক বিশেষ্য)",
+        "d": "যে নাম একদল বা গোষ্ঠীকে বোঝায়, যেমন team, family।"
+      }
+    ],
+    "formulas": [],
+    "examples": [
+      {
+        "q": "'Rafi bought milk from the shop.' বাক্যের noun গুলো কোন ধরনের?",
+        "steps": [
+          "Rafi = নির্দিষ্ট মানুষের নাম → Proper noun",
+          "milk = দেখা ও ছোঁয়া যায় → Concrete noun",
+          "shop = যে কোনো দোকান → Common noun"
+        ],
+        "ans": "Proper: Rafi; Concrete: milk; Common: shop"
+      },
+      {
+        "q": "'kindness' ও 'family' — কোনটি Abstract, কোনটি Collective?",
+        "steps": [
+          "kindness = হাতে ধরা যায় না, ভাব → Abstract",
+          "family = পরিবারের দল → Collective"
+        ],
+        "ans": "kindness = Abstract noun; family = Collective noun"
+      }
+    ],
+    "tips": [
+      "Proper noun-এর প্রথম অক্ষর বড় হাতে লেখো, বাক্যের মাঝখানে থাকলেও।",
+      "অনেকে ভাবে যা চোখে দেখা যায় না তা বিশেষ্য নয়। এটা ভুল; ভাবও বিশেষ্য (Abstract noun)।",
+      "একটা শব্দ একাধিক ভাগে পড়তে পারে। শ্রেণি ঠিক করতে বাক্যে শব্দটার কাজ দেখো।"
+    ],
+    "story": {
+      "title": "রাফি ও দলের নাম",
+      "kind": "fiction",
+      "text": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। এটা একটা কাল্পনিক গল্প। রাফি অষ্টম শ্রেণিতে পড়ে। তাদের স্কুলের ক্রিকেট দলের নাম Dhanmondi Stars। একদিন ম্যাচের আগে কোচ বললেন, 'Our team needs courage.' রাফি ভাবল, team তো একদল খেলোয়াড়ের নাম, আর courage হাতে ধরা যায় না, এটা একটা ভাব। ম্যাচে তারা জিতল। রাফি খাতায় লিখে রাখল: নির্দিষ্ট নাম বড় হাতে শুরু হয়, আর ভাবও বিশেষ্য।",
+      "lesson": "Team হলো Collective, Dhanmondi Stars হলো Proper, আর courage হলো Abstract noun।",
+      "source": ""
+    },
+    "mcq": [
+      {
+        "q": "নিচের কোনটি Proper noun?",
+        "o": [
+          "Padma",
+          "river",
+          "teacher",
+          "happiness"
+        ],
+        "a": 0,
+        "ex": "Padma একটি নির্দিষ্ট নদীর নাম, তাই বড় হাতে শুরু হয়।"
+      },
+      {
+        "q": "'courage' কোন ধরনের বিশেষ্য?",
+        "o": [
+          "Concrete",
+          "Abstract",
+          "Collective",
+          "Proper"
+        ],
+        "a": 1,
+        "ex": "courage হাতে ধরা বা চোখে দেখা যায় না, এটি একটি ভাব।"
+      },
+      {
+        "q": "কোন শব্দটি Collective noun?",
+        "o": [
+          "pencil",
+          "Kushtia",
+          "kindness",
+          "family"
+        ],
+        "a": 3,
+        "ex": "family একটি দলকে বোঝায়; pencil হলো Concrete, Kushtia Proper, kindness Abstract।"
+      },
+      {
+        "q": "'The boy kicked the ball to Rafi.' বাক্যে Rafi কী?",
+        "o": [
+          "Subject",
+          "Direct object",
+          "Indirect object",
+          "Object of preposition"
+        ],
+        "a": 3,
+        "ex": "Rafi আসে 'to'-এর পরে, তাই Object of preposition।"
+      }
+    ],
+    "multi": [
+      {
+        "stmts": [
+          "'Rahul' একটি Proper noun।",
+          "'table' একটি Abstract noun।",
+          "'Dhaka' বড় হাতের অক্ষরে শুরু হয়।"
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও ii",
+          "i ও iii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "a": 1,
+        "ex": "Rahul ও Dhaka সঠিক; table হলো Concrete noun, তাই ii ভুল।"
+      },
+      {
+        "stmts": [
+          "'family' একটি Collective noun।",
+          "'pencil' একটি Concrete noun।",
+          "'Khulna' একটি Common noun।"
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও ii",
+          "i ও iii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "a": 0,
+        "ex": "family ও pencil সঠিক; Khulna নির্দিষ্ট শহরের নাম, তাই Proper noun।"
+      }
+    ],
+    "shared": {
+      "stem": "রিমা বলল, 'Tanvir scored a century for the Bangladesh team.' মা বললেন, 'Courage always wins.' ঘরের সবাই খুশি হলো।",
+      "items": [
+        {
+          "q": "'team' শব্দটি কোন ধরনের বিশেষ্য?",
+          "o": [
+            "Abstract",
+            "Collective",
+            "Proper",
+            "Concrete"
+          ],
+          "a": 1,
+          "ex": "team একটি দলের নাম, তাই Collective noun।"
+        },
+        {
+          "q": "'courage' কেন Abstract noun?",
+          "o": [
+            "এটি হাতে ধরা যায় না, একটি ভাব",
+            "এটি একটি জায়গার নাম",
+            "এটি একদল মানুষের নাম",
+            "এটি একটি জিনিসের নাম"
+          ],
+          "a": 0,
+          "ex": "courage একটি গুণ বা ভাব, যা ছোঁয়া বা দেখা যায় না।"
+        }
+      ]
+    },
+    "cq": {
+      "stem": "স্কুলের 'Green Team' জেলা পর্যায়ে ভালো করেছে। অধিনায়ক মিতা বলল, 'Our team needs courage and honesty.' কোচ আমিনুল স্যার দলকে একটি নতুন ব্যাট উপহার দিলেন।",
+      "parts": [
+        {
+          "k": "ক",
+          "q": "'Green Team' কোন ধরনের বিশেষ্য? এক লাইনে লেখো।",
+          "marks": 1,
+          "ans": "Proper noun — এটি একটি নির্দিষ্ট দলের নাম।"
+        },
+        {
+          "k": "খ",
+          "q": "'courage' ও 'honesty' কেন Abstract noun? ব্যাখ্যা করো।",
+          "marks": 2,
+          "ans": "courage ও honesty হাতে ধরা বা চোখে দেখা যায় না; এগুলো গুণ বা ভাব। তাই এরা Abstract noun।"
+        },
+        {
+          "k": "গ",
+          "q": "উদ্দীপকের 'team' ও 'ব্যাট' কোন ধরনের বিশেষ্য? ধাপে ধাপে লেখো।",
+          "marks": 3,
+          "ans": "ধাপ ১: team = একদল খেলোয়াড়ের নাম → Collective noun। ধাপ ২: ব্যাট = দেখা ও ছোঁয়া যায় → Concrete noun। উত্তর: team (Collective), ব্যাট (Concrete)।"
+        },
+        {
+          "k": "ঘ",
+          "q": "'Green Team' ও 'team' তুলনা করে কোনটি কী এবং কেন, সিদ্ধান্ত দাও।",
+          "marks": 4,
+          "ans": "যুক্তি: Green Team একটাই নির্দিষ্ট দলের নাম; team শব্দটি যে কোনো দলকে বোঝায়। তুলনা: প্রথমটি Proper noun, দ্বিতীয়টি Collective noun। সিদ্ধান্ত: নির্দিষ্ট নাম হলে Proper, আর দলের সাধারণ নাম হলে Collective।"
+        }
+      ]
+    },
+    "diag": [
+      {
+        "q": "'friendship' (বন্ধুত্ব) কোন ধরনের বিশেষ্য?",
+        "o": [
+          "Concrete",
+          "Abstract",
+          "Proper",
+          "Collective"
+        ],
+        "a": 1,
+        "ex": "বন্ধুত্ব হাতে ধরা যায় না, এটি একটি ভাব।"
+      },
+      {
+        "q": "নিচের কোনটি Common noun?",
+        "o": [
+          "Rabindranath",
+          "Dhaka",
+          "river",
+          "Bangladesh"
+        ],
+        "a": 2,
+        "ex": "river যে কোনো নদী বোঝায়; বাকিগুলো নির্দিষ্ট নাম।"
+      }
+    ]
+  },
+  "review": {
+    "checks_failed": [],
+    "blind": [
+      {
+        "where": "mcq:3",
+        "q": "'The boy kicked the ball to Rafi.' বাক্যে Rafi কী?",
+        "unclear": true
+      }
+    ],
+    "judged": true,
+    "judge": {
+      "kept": 1,
+      "fixed": [],
+      "open": []
+    }
+  }
+}

@@ -1,0 +1,682 @@
+{
+  "id": "adm-eng-c6-1",
+  "course": "English (ভর্তি)",
+  "chapter": "Voice & Narration",
+  "lessonNo": "পাঠ ১",
+  "title": "Passive voice-এর সব রূপ",
+  "next": "Direct থেকে Indirect",
+  "checks": [
+    [
+      "10",
+      10,
+      "page.mcq ঠিক ১০টা"
+    ],
+    [
+      "2",
+      2,
+      "page.diag ঠিক ২টা"
+    ],
+    [
+      "3",
+      3,
+      "predict অপশন ৩টা"
+    ],
+    [
+      "4",
+      4,
+      "quizQ, quizA ও pyq-এর অপশন ৪টা"
+    ],
+    [
+      "3",
+      3,
+      "pyq elim: ভুল অপশন ৩টা কাটা হয়"
+    ],
+    [
+      "3*3",
+      9,
+      "table: তিন ধরন × তিন কাল"
+    ],
+    [
+      "36",
+      36,
+      "speed দৃশ্যের ঘড়ি ৩৬ সেকেন্ড"
+    ],
+    [
+      "16",
+      16,
+      "মোট দৃশ্য সংখ্যা"
+    ]
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "q": "'রহিম চিঠি লেখে' — এটা ঘুরিয়ে বললে কেমন হয়?",
+      "vo": "ভাবো তো, রহিম একটা চিঠি লিখেছে। বাংলায় বললে বলি, রহিম চিঠি লেখে। এখন একই ঘটনাটা অন্যভাবে বলি: চিঠিটা লেখা হয়, রহিম দ্বারা। একই খবর, কিন্তু বাক্যের মুখ ঘুরে গেল। ইংরেজিতে এই মুখ ঘোরানোর নামই প্যাসিভ ভয়েস।",
+      "frames": 543
+    },
+    {
+      "type": "title",
+      "kicker": "English (ভর্তি) · Voice & Narration · পাঠ ১",
+      "title": "Passive voice — কাজ যখন নায়ক নয়",
+      "formula": "O + be + V3 (+ by S)",
+      "sub": "কর্তা না, কর্ম সামনে আনলে কী বদলায় আর কী থাকে",
+      "vo": "আজকের পাঠ প্যাসিভ ভয়েস। ভয় পেয়ো না। আগে দেখো, তারপর সূত্র। তিনটা জিনিস মাথায় রাখলেই সব রূপ বেরিয়ে আসে: কর্ম সামনে আসে, বি-এর রূপ কাল অনুযায়ী বদলায়, আর ক্রিয়া বসে ভি থ্রি রূপে।",
+      "frames": 454
+    },
+    {
+      "type": "predict",
+      "q": "Rahim writes a letter — এর Passive কোনটি?",
+      "o": [
+        "Rahim is written a letter.",
+        "A letter is written by Rahim.",
+        "A letter writes by Rahim."
+      ],
+      "a": 1,
+      "hold": 120,
+      "vo": "নিজে আগে অনুমান করো। রহিম রাইটস আ লেটার। এর প্যাসিভ কোনটা? এক, রহিম ইজ রিটন আ লেটার। দুই, আ লেটার ইজ রিটন বাই রহিম। তিন, আ লেটার রাইটস বাই রহিম। মনে মনে একটা বেছে নাও।",
+      "frames": 464
+    },
+    {
+      "type": "grammar",
+      "head": "Active থেকে Passive — চিপগুলো সরে যায়",
+      "rows": [
+        [
+          "Rahim|s",
+          "writes|v",
+          "a letter|o"
+        ],
+        [
+          "A letter|s",
+          "is written|v",
+          "by Rahim|x"
+        ]
+      ],
+      "labels": [
+        "Active (সক্রিয়)",
+        "Passive (নিষ্ক্রিয়)"
+      ],
+      "notes": [
+        "কর্তা Rahim, কর্ম a letter",
+        "কর্ম এখন কর্তা; writes → is written"
+      ],
+      "lang": "en",
+      "vo": "দেখো, আগের প্রেডিকশনে দুই নম্বর ঠিক ছিল। রহিম, রাইটস, আ লেটার — এই তিনটা চিপ একসাথে সরে গেল। চিঠিটা এখন সামনে, কর্তা হয়ে। রহিম গেল বাই-এর পেছনে। আর ক্রিয়া রাইটস বদলে হলো ইজ রিটন।",
+      "frames": 477
+    },
+    {
+      "type": "table",
+      "head": "Passive-এর কাল: তিন ধরন, তিন কাল",
+      "cols": [
+        "ধরন",
+        "Present",
+        "Past",
+        "Future"
+      ],
+      "rows": [
+        [
+          "সাধারণ (Simple)",
+          "is/am/are + V3",
+          "was/were + V3",
+          "will be + V3"
+        ],
+        [
+          "ঘটমান (Continuous)",
+          "is/am/are being + V3",
+          "was/were being + V3",
+          "—"
+        ],
+        [
+          "পূর্ণ (Perfect)",
+          "has/have been + V3",
+          "had been + V3",
+          "will have been + V3"
+        ]
+      ],
+      "hl": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "note": "প্রথম সারি আগে মুখস্থ করো; '—' ঘর মানে এই রূপ প্রায় লেখা হয় না",
+      "vo": "এবার সব কাল একসাথে। তিনটা সারি, তিনটা কাল। সাধারণ, ঘটমান আর পূর্ণ। প্রথম সারির হাইলাইট করা ঘরগুলো সবচেয়ে বেশি চোখে পড়ে, আগে ওগুলো মাথায় গেঁথে নাও। ঘটমান আর পূর্ণও একই নিয়মে চলে, শুধু be-এর রূপ বদলায়।",
+      "frames": 502
+    },
+    {
+      "type": "book",
+      "page": 185,
+      "book": "English Grammar & Composition — 9-10",
+      "title": "অধ্যায় ১২: The Passive",
+      "marks": [
+        {
+          "phrase": "if the action itself is important, then we use passive form",
+          "kind": "hl",
+          "note": "কর্মের গুরুত্ব বেশি হলে প্যাসিভ ব্যবহার হয়",
+          "n": 1,
+          "at": 0,
+          "boxes": [
+            [
+              0.7643,
+              0.6225,
+              0.1204,
+              0.0134
+            ],
+            [
+              0.1034,
+              0.6488,
+              0.4621,
+              0.0148
+            ]
+          ],
+          "score": 1.0
+        },
+        {
+          "phrase": "Sometimes we use by+agent",
+          "kind": "box",
+          "note": "কর্তা ও কর্ম দুটোই জরুরি হলে by+agent বসে",
+          "n": 1,
+          "at": 0,
+          "boxes": [
+            [
+              0.1028,
+              0.69,
+              0.3204,
+              0.0163
+            ]
+          ],
+          "score": 1.0
+        }
+      ],
+      "vo": "নবম-দশম শ্রেণির English Grammar & Composition বইটা খোলো, পৃষ্ঠা একশো পঁচাশি। এখানে পাঠের মূল নিয়মটা বোল্ড করা আছে। দেখো, কর্মের গুরুত্ব বেশি হলে প্যাসিভ ব্যবহার হয়, এই লাইনটা মনে রাখো। তারপর দেখো, কর্তা ও কর্ম দুটোই জরুরি হলে by+agent বসে, এই লাইনটাও ভর্তি পরীক্ষায় কাজে আসে। শেষে Present perfect প্যাসিভের সূত্র have/has been + V3 দেখো। এই সূত্রটা মিলিয়ে নিলে কাল অনুযায়ী প্যাসিভ বাক্য বানানো সহজ হয়।",
+      "img": "book/p190.jpg",
+      "ar": 0.7632,
+      "pdf": 190,
+      "src": "ssc-english-2#12",
+      "frames": 946
+    },
+    {
+      "type": "steps",
+      "head": "উদাহরণ — ধাপে ধাপে",
+      "given": "Rahim writes a letter (সাধারণ বর্তমান) → Passive বানাও",
+      "lines": [
+        {
+          "t": "কর্ম a letter সামনে আনো",
+          "why": "কর্তা হবে"
+        },
+        {
+          "t": "কর্তা Rahim → by Rahim",
+          "why": "by-র পরে যায়"
+        },
+        {
+          "t": "writes → is written",
+          "why": "present simple → is + V3"
+        },
+        {
+          "t": "= A letter is written by Rahim."
+        }
+      ],
+      "vo": "এবার ধাপে ধাপে বানাই। প্রথমে দেখো কর্ম কোনটা: আ লেটার। ওটা সামনে যাবে কর্তা হয়ে। রহিম যাবে বাই-এর পেছনে। এখন ক্রিয়া রাইটস। এটা সাধারণ বর্তমান, তাই বি-এর রূপ হবে ইজ, আর ভি থ্রি হবে রিটন। শেষে জোড়া লাগাও: আ লেটার ইজ রিটন বাই রহিম।",
+      "frames": 596
+    },
+    {
+      "type": "mistake",
+      "head": "সাবধান — ক্রিয়ার তৃতীয় রূপ",
+      "wrong": "The letter was wrote by Rahim.",
+      "right": "The letter was written by Rahim.",
+      "why": "be-র পরে V3 বসে, V2 নয়। wrote হলো V2, written হলো V3।",
+      "vo": "সাবধান! অনেকে লেখে was wrote। এটা ভুল। রোট হলো ভি টু, অতীত রূপ। প্যাসিভে বি-এর পরে বসে ভি থ্রি, অর্থাৎ রিটন।",
+      "frames": 306
+    },
+    {
+      "type": "trap",
+      "head": "দুটো প্রায় এক দেখতে — কোনটা ফাঁদ",
+      "q": "The letter ___ by Rahim yesterday.",
+      "bait": "is written",
+      "right": "was written",
+      "diff": "is বনাম was — yesterday বলছে অতীত",
+      "why": "is written চোখে পড়ে, কিন্তু yesterday মানে গতকাল, তাই অতীত কাল লাগবে।",
+      "vo": "এখানে দুটো প্রায় একই দেখতে। is written চোখে পড়ে, কিন্তু ভুল। কারণ yesterday মানে গতকাল, অর্থাৎ অতীত। তাই লাগবে was written। ইজ আর ওয়াজের পার্থক্যেই ফাঁদ।",
+      "frames": 382
+    },
+    {
+      "type": "pyq",
+      "tag": "ভর্তি-ধাঁচ",
+      "q": "The house ___ by the workers last year.",
+      "o": [
+        "built",
+        "was built",
+        "has built",
+        "is building"
+      ],
+      "a": 1,
+      "elim": [
+        "is building",
+        "has built",
+        "built"
+      ],
+      "chapter": "Voice & Narration — Passive voice",
+      "trick": "by থাকলে be + V3; last year = অতীত, তাই was",
+      "vo": "ভর্তি ধাঁচের প্রশ্ন। প্রথমেই is building বাদ, কারণ এটা অ্যাক্টিভ আর by-এর কর্তা আছে। has built-ও বাদ, এটাও অ্যাক্টিভ। built একা থাকলে be নেই, তাই ওটাও বাদ। বাকি থাকে was built। last year দেখলেই বুঝবে অতীত।",
+      "frames": 523
+    },
+    {
+      "type": "speed",
+      "head": "৩৬ সেকেন্ডের চেক",
+      "q": "একটা বাক্য দেখে ছত্রিশ সেকেন্ডে Passive কিনা কীভাবে চিনবে?",
+      "secs": 36,
+      "lines": [
+        "১. be খোঁজো: is/was/will be",
+        "২. তার পরে V3 — ed বা অনিয়মিত",
+        "৩. by + কর্তা থাকলে আরও পাকা",
+        "৪. be-এর রূপ দেখে কাল ঠিক করো"
+      ],
+      "ans": "be + V3 ✓",
+      "vo": "স্পিড চেক। ঘড়ি চলছে ছত্রিশ সেকেন্ড। একটা বাক্য পেলে চারটা জিনিস খোঁজো। be আছে কিনা, তারপর V3, by আছে কিনা, আর be-এর রূপ থেকে কাল। এই চারটা ধরে বললেই হলো।",
+      "frames": 405
+    },
+    {
+      "type": "story",
+      "title": "ঢাকার বাবলু আর তার চিঠি",
+      "kind": "fiction",
+      "panels": [
+        {
+          "text": "বাবলু ঢাকায় থাকে। তার মামা লন্ডনে থাকেন।",
+          "draw": [
+            "home",
+            "person"
+          ]
+        },
+        {
+          "text": "বাবলু মামাকে চিঠি লিখল। শিক্ষক বললেন কর্ম আগে আনতে।",
+          "draw": [
+            "pen",
+            "book"
+          ]
+        },
+        {
+          "text": "বাবলু লিখল: A letter was written by Babul. মামা খুশি।",
+          "draw": "globe"
+        }
+      ],
+      "lesson": "কর্ম সামনে এলে বাক্য প্যাসিভ; be-এর কাল ঠিক রাখো।",
+      "lessonAt": 0.8,
+      "vo": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। এটা একটা কাল্পনিক গল্প, ঢাকার বাবলুকে নিয়ে। বাবলু মামাকে একটা চিঠি লিখল, আর শিক্ষক বললেন কর্মটা সামনে এনে লিখতে। বাবলু লিখল, এ লেটার ওয়াজ রিটন বাই বাবলু। এই গল্প থেকে পাঠের কথাটা হলো, কর্ম সামনে এলে বাক্য প্যাসিভ হয়।",
+      "frames": 622
+    },
+    {
+      "type": "memory",
+      "head": "মনে রাখার চাবি",
+      "big": "বি বলে কাল, ভি থ্রি বলে কাজ",
+      "lines": [
+        "বি বদলায় কাল অনুযায়ী: is · was · will be",
+        "ভি থ্রি নির্দিষ্ট রূপে বসে: written, taken"
+      ],
+      "vo": "মনে রাখার একটা চাবি: বি বলে কাল, ভি থ্রি বলে কাজ। বি বদলায় — ইজ, ওয়াজ, উইল বি। কিন্তু ভি থ্রি নির্দিষ্ট রূপে বসে, যেমন রিটন।",
+      "frames": 366
+    },
+    {
+      "type": "quizQ",
+      "q": "They make tea every morning. এর Passive কোনটি?",
+      "o": [
+        "Tea makes by them.",
+        "Tea is making by them.",
+        "Tea is made by them.",
+        "Tea was made by them."
+      ],
+      "a": 2,
+      "hold": 150,
+      "vo": "এবার তোমার পালা। They make tea every morning — ইংরেজি ক্রিয়াটা সাধারণ বর্তমান। এর Passive কোনটা? ভাবার জন্য একটু সময় নাও।",
+      "frames": 291
+    },
+    {
+      "type": "quizA",
+      "q": "They make tea every morning. এর Passive কোনটি?",
+      "o": [
+        "Tea makes by them.",
+        "Tea is making by them.",
+        "Tea is made by them.",
+        "Tea was made by them."
+      ],
+      "a": 2,
+      "ex": "every morning = present simple → is + made (make-এর V3)",
+      "vo": "সঠিক উত্তর তৃতীয়টা: Tea is made by them। every morning বলছে বর্তমান সাধারণ, তাই বি হবে ইজ। make-এর ভি থ্রি মেড। was লিখলে কাল ভুল, আর makes লিখলে be আর V3-র ভুল।",
+      "frames": 468
+    },
+    {
+      "type": "recap",
+      "items": [
+        "Passive = be + V3 (চাইলে by + কর্তা)",
+        "কর্ম বাক্যের শুরুতে কর্তা হয়ে আসে",
+        "be-এর রূপ মূল বাক্যের কাল দেখে ঠিক হয়",
+        "V3 মুখস্থ: write-written, take-taken, eat-eaten"
+      ],
+      "vo": "আজ শিখলাম: প্যাসিভ হলো বি আর ভি থ্রি, চাইলে সঙ্গে বাই-কর্তা। কর্ম কর্তা হয়ে সামনে আসে। বি-এর রূপ কাল অনুযায়ী বদলায়। আর ভি থ্রি মুখস্থ রাখো।",
+      "frames": 360
+    },
+    {
+      "type": "outro",
+      "head": "পরের পাঠ: Direct থেকে Indirect",
+      "vo": "পরের পাঠে দেখব Direct থেকে Indirect। বাক্য বদলালে বলার অংশটা কীভাবে বদলায়, সেটাই হবে আলোচনা। আজকের কর্ম সামনে আনার ধারণাটা সেখানেও কাজে লাগবে।",
+      "frames": 358
+    }
+  ],
+  "page": {
+    "lede": "এই পাঠ শেষে তুমি Active বাক্যকে Passive-এ বদলাতে পারবে আর প্রধান কালে be-এর রূপ ঠিক বসাতে পারবে।",
+    "explain": [
+      "Active voice-এ কর্তা কাজ করে, কর্ম সেই কাজ পায়। যেমন Rahim writes a letter — এখানে রহিম কাজটা করছে। Passive voice-এ জোর পড়ে কর্মের ওপর: A letter is written by Rahim।",
+      "Passive বানানোর তিনটা ধাপ: কর্ম বাক্যের শুরুতে আসে; মূল কর্তা by-র পরে বসে বা বাদ যায়; ক্রিয়া হয় be + V3। be-এর রূপ মূল বাক্যের কাল দেখে ঠিক হয়।",
+      "V3 মানে past participle, অর্থাৎ ক্রিয়ার তৃতীয় রূপ। নিয়মিত ক্রিয়ায় ed যোগ হয় (cook → cooked), অনিয়মিত ক্রিয়ায় আলাদা রূপ হয় (write → written)। V2 বসালে উত্তর ভুল।",
+      "কালভেদে be বদলায়: সাধারণ বর্তমানে is/am/are, অতীতে was/were, ভবিষ্যতে will be। ঘটমানে being যোগ হয় (is being written), পূর্ণে been (has/have/had been written)।",
+      "Modal (can, must, should) থাকলে modal-এর পরে be বসে: must be finished। Let-এর বাক্যে Let + কর্ম + be + V3: Let the work be done। প্রশ্নে be বাক্যের শুরুতে আসে: Was this written by Rahim?",
+      "কর্তা যদি অজানা বা গুরুত্বহীন হয় (someone, people), তবে by-সহ কর্তা বাদ দাও: The room is cleaned every day।"
+    ],
+    "terms": [
+      {
+        "t": "Active voice (সক্রিয় বাচ্য)",
+        "d": "কর্তা নিজে কাজ করে, যেমন Rahim writes a letter।"
+      },
+      {
+        "t": "Passive voice (নিষ্ক্রিয় বাচ্য)",
+        "d": "কর্ম কাজ পায়, কর্তা by-র পেছনে যায় বা বাদ যায়।"
+      },
+      {
+        "t": "Past participle (V3)",
+        "d": "ক্রিয়ার তৃতীয় রূপ, যেমন written, done, taken।"
+      },
+      {
+        "t": "be-form",
+        "d": "is, am, are, was, were, been, being — কাল বোঝায়।"
+      },
+      {
+        "t": "Agent (কর্তা, by-এর পরে)",
+        "d": "যে কাজটা করেছে, Passive-এ by দিয়ে সামনে আনা হয়।"
+      }
+    ],
+    "formulas": [
+      "Present: is/am/are + V3",
+      "Past: was/were + V3",
+      "Future: will be + V3",
+      "Modal: must/can + be + V3"
+    ],
+    "examples": [
+      {
+        "q": "Convert: She cooks rice every day. (Passive)",
+        "steps": [
+          "কর্ম rice বাক্যের শুরুতে আনো",
+          "কর্তা She → by her",
+          "cooks (সাধারণ বর্তমান) → is cooked",
+          "= Rice is cooked by her every day."
+        ],
+        "ans": "Rice is cooked by her every day."
+      },
+      {
+        "q": "Convert: Someone has stolen my bag. (Passive)",
+        "steps": [
+          "কর্তা someone অজানা, তাই বাদ",
+          "কর্ম my bag শুরুতে আনো",
+          "has stolen → has been stolen",
+          "= My bag has been stolen."
+        ],
+        "ans": "My bag has been stolen."
+      }
+    ],
+    "tips": [
+      "বাক্যে by + কর্তা দেখলে আগে be + V3 খোঁজো।",
+      "কাল ঠিক করতে আসল বাক্যের ক্রিয়া দেখো, তারপর be-এর রূপ বসাও।",
+      "অনিয়মিত V3 মুখস্থ করো: write-wrote-written, take-took-taken, eat-ate-eaten।",
+      "Passive-এর প্রশ্নে be-কে বাক্যের শুরুতে আনো।"
+    ],
+    "traps": [
+      {
+        "trap": "was wrote বা is written-এর মতো V2 আর V3 গুলিয়ে ফেলা",
+        "fix": "be-এর পরে সবসময় V3; wrote হলো V2, written হলো V3"
+      },
+      {
+        "trap": "be-এর রূপ পুরোনো কর্তার সাথে মেলানো",
+        "fix": "be নতুন কর্তার (আগের কর্ম) সাথে মেলে: A letter is, Two letters are"
+      },
+      {
+        "trap": "is flowing দেখে Passive ভাবা",
+        "fix": "be + ing হলে সাধারণত active ঘটমান; passive ঘটমানে being থাকে"
+      }
+    ],
+    "story": {
+      "title": "ঢাকার বাবলু আর তার চিঠি",
+      "kind": "fiction",
+      "text": "বাবলু ঢাকার একটা বাসায় থাকে। তার মামা লন্ডনে থাকেন। একদিন বাবলু মামাকে একটা চিঠি লিখল। ইংরেজি শিক্ষক বললেন, বাক্যটা এভাবে লেখো যেন কর্ম আগে আসে। বাবলু লিখল, A letter was written by Babul. শিক্ষক হাসলেন। বাবলু বুঝল, কর্তা পেছনে গেলে কর্ম সামনে আসে, আর be-এর রূপ কাল বুঝিয়ে দেয়।",
+      "lesson": "কর্ম সামনে এলে বাক্য প্যাসিভ হয়; be-এর কাল ঠিক রাখতে হয়।"
+    },
+    "mcq": [
+      {
+        "q": "Rahim writes a letter every day. Passive কোনটি?",
+        "o": [
+          "A letter has been written by Rahim every day.",
+          "A letter is written by Rahim every day.",
+          "A letter was written by Rahim every day.",
+          "A letter writes by Rahim every day."
+        ],
+        "a": 1,
+        "ex": "Every day মানে বর্তমান অভ্যাস, তাই simple present। Passive-এ be-এর রূপ is, এরপর V3 written।",
+        "elim": [
+          0,
+          2,
+          3
+        ],
+        "trick": "every day দেখলে simple present: am/is/are + V3।",
+        "vo": "দেখো, Rahim writes a letter, প্রতিদিন। প্রতিদিন মানে বর্তমান অভ্যাস, তাই simple present। Passive-এ be হবে is, আর ক্রিয়া হবে written। প্রথমে has been বাদ দাও, কারণ ওটা present perfect। was বাদ দাও, কারণ every day মানে অতীত না। writes by বলাটাও ভুল, কারণ be নেই। বাকি থাকে একটাই।"
+      },
+      {
+        "q": "The boy is playing football. Passive কোনটি?",
+        "o": [
+          "Football is played by the boy.",
+          "Football has been played by the boy.",
+          "Football is being played by the boy.",
+          "Football was being played by the boy."
+        ],
+        "a": 2,
+        "ex": "is playing হলো present continuous। Passive-এ be-এর সাথে being যোগ হয়: is being played।",
+        "elim": [
+          0,
+          1,
+          3
+        ],
+        "trick": "is/am/are playing দেখলে Passive-এ is/am/are being + V3।",
+        "vo": "এখানে বাক্যটা হলো The boy is playing football। এখন চলছে, তাই present continuous। Passive-এ be-এর পরে being বসাতে হবে, মনে রাখো। প্রথম অপশনে being নেই, তাই ওটা বাদ। has been বাদ, কারণ এখনকার কাজ, অতীতে শেষ হয়ে যাওয়া না। was being বাদ, কারণ সময় অতীত। তিনটা বাদ গেলে তৃতীয়টাই ঠিক।"
+      },
+      {
+        "q": "Workers repaired the road last month. Passive কোনটি?",
+        "o": [
+          "The road is repaired by workers last month.",
+          "The road has been repaired by workers last month.",
+          "The road was being repaired by workers last month.",
+          "The road was repaired by workers last month."
+        ],
+        "a": 3,
+        "ex": "last month দিয়ে নির্দিষ্ট অতীত সময় বোঝায়, তাই simple past। Passive-এ was + V3: was repaired।",
+        "elim": [
+          0,
+          1,
+          2
+        ],
+        "trick": "last month, yesterday, ago দেখলে simple past: was/were + V3।",
+        "vo": "দেখো, Workers repaired the road, গত মাসে। গত মাস মানে নির্দিষ্ট অতীত, তাই simple past। Passive-এ be হবে was, ক্রিয়া হবে repaired। is repaired বাদ, কারণ present। has been বাদ, কারণ ওটা বর্তমানের সাথে সম্পর্কিত। was being বাদ, কারণ ওটা চলমান কাজ। শেষেরটাই ঠিক।"
+      },
+      {
+        "q": "Someone has broken the window. Passive কোনটি?",
+        "o": [
+          "The window has been broken by someone.",
+          "The window had been broken by someone.",
+          "The window has broken by someone.",
+          "The window was broken by someone."
+        ],
+        "a": 0,
+        "ex": "has/have বসলে Passive-এ has/have been + V3। এখানে has been broken।",
+        "elim": [
+          1,
+          2,
+          3
+        ],
+        "trick": "has/have দেখলে has been/have been, had দেখলে had been।",
+        "vo": "এখানে has broken আছে, তাই present perfect। Passive-এ has been লাগবে, তারপর broken। had been বাদ, কারণ had হলো past perfect। has broken বাদ, কারণ be নেই। was broken বাদ, কারণ has-এর সাথে was মেলে না। প্রথমটা ঠিক।"
+      },
+      {
+        "q": "কোন বাক্যটি Passive voice?",
+        "o": [
+          "Ma baked the cake.",
+          "Ma is baking the cake.",
+          "The cake was baked by Ma.",
+          "Ma smiled while baking the cake."
+        ],
+        "a": 2,
+        "ex": "Passive voice-এ be + V3 থাকে এবং কর্তা by দিয়ে আসে। The cake was baked by Ma. এখানে be (was) ও V3 (baked) দুটোই আছে।",
+        "elim": [
+          0,
+          1,
+          3
+        ],
+        "trick": "বাক্যে be + V3 জোড়া খোঁজো। না পেলে Passive না।",
+        "vo": "দেখো, Passive চেনার চাবি হলো be আর V3 এক সাথে। প্রথম বাক্যে baked আছে, কিন্তু be নেই। দ্বিতীয়টায় is baking, এটা V3 না, তাই Active। চতুর্থটায় কোনো be-V3 জোড়া নেই। তৃতীয়টায় was baked আছে, আর by Ma আছে। এটাই Passive।"
+      },
+      {
+        "q": "Let the letter ___ written today.",
+        "o": [
+          "is",
+          "be",
+          "been",
+          "being"
+        ],
+        "a": 1,
+        "ex": "Let-এর পরে object এলে তার পরে be + V3 বসে: Let the letter be written।",
+        "elim": [
+          0,
+          2,
+          3
+        ],
+        "trick": "Let-এর পরে সবসময় be (কোনো বাড়তি রূপ নয়)।",
+        "vo": "এখানে Let দিয়ে বাক্য শুরু, তাই Let-এর পরে আসবে the letter, তারপর be। is বাদ, কারণ Let-এর পরে আলাদা is বসে না। been বাদ, কারণ been বসে have-এর পরে। being বাদ, কারণ ওটা এখানে মানায় না। be-ই ঠিক।"
+      },
+      {
+        "q": "The room must ___ cleaned before evening.",
+        "o": [
+          "be",
+          "is",
+          "been",
+          "being"
+        ],
+        "a": 0,
+        "ex": "Modal verb (must, can, should) এর পরে Passive-এ be + V3 বসে: must be cleaned।",
+        "elim": [
+          1,
+          2,
+          3
+        ],
+        "trick": "modal (must/can/should/will) এর পরে সবসময় be।",
+        "vo": "দেখো, must একটা modal verb। Modal-এর পরে ক্রিয়ার মূল রূপ আসে, আর Passive-এ সেটা be। is বাদ, কারণ modal-এর পরে is বসে না। been বাদ, কারণ been লাগে have-এর পরে। being বাদ, কারণ being লাগে চলমান কাজে। সুতরাং be।"
+      },
+      {
+        "q": "The shop ___ opened by the manager every morning.",
+        "o": [
+          "was",
+          "has been",
+          "is",
+          "had been"
+        ],
+        "a": 2,
+        "ex": "every morning দিয়ে নিয়মিত অভ্যাস বোঝায়, তাই simple present। Passive-এ is opened।",
+        "elim": [
+          0,
+          1,
+          3
+        ],
+        "trick": "every দিয়ে শুরু হলে সাধারণত simple present।",
+        "vo": "এখানে every morning আছে, মানে রোজকার নিয়ম। রোজকার নিয়ম simple present। তাই is। was বাদ, কারণ ওটা অতীত। has been বাদ, কারণ ওটা অতীতের সাথে যুক্ত একটা অবস্থা। had been বাদ, কারণ ওটা আরও আগের অতীত। is-ই ঠিক।"
+      },
+      {
+        "q": "Someone will build a bridge next year. Passive কোনটি?",
+        "o": [
+          "A bridge will build next year.",
+          "A bridge will be built next year.",
+          "A bridge is built next year.",
+          "A bridge will have built next year."
+        ],
+        "a": 1,
+        "ex": "will-এর পরে Passive-এ will be + V3: will be built।",
+        "elim": [
+          0,
+          2,
+          3
+        ],
+        "trick": "will দেখলে will be + V3।",
+        "vo": "দেখো, will হলো ভবিষ্যৎ। Passive-এ will-এর পরে be, তারপর built। will build বাদ, কারণ be নেই। is built বাদ, কারণ will হারিয়ে গেছে। will have built বাদ, কারণ ওটা Active আর perfect। মাঝেরটাই ঠিক।"
+      },
+      {
+        "q": "Did Karim close the gate? Passive প্রশ্ন কোনটি?",
+        "o": [
+          "Is the gate closed by Karim?",
+          "Did the gate be closed by Karim?",
+          "Was Karim closed the gate?",
+          "Was the gate closed by Karim?"
+        ],
+        "a": 3,
+        "ex": "Did (অতীত) প্রশ্ন হলে Passive-এ Was/Were + object + V3 + by + কর্তা। Was the gate closed by Karim?",
+        "elim": [
+          0,
+          1,
+          2
+        ],
+        "trick": "Did দেখলে Passive প্রশ্নে Was/Were, আর object শুরুতে।",
+        "vo": "এখানে Did আছে, মানে অতীত প্রশ্ন। Passive প্রশ্নে তাই Was বসবে, আর gate সামনে আসবে। Is বাদ, কারণ ওটা বর্তমান। Did the gate be closed বাদ, কারণ Did আর be একসাথে যায় না। Was Karim closed বাদ, কারণ কর্তা আর কর্ম জায়গা বদলাতে ভুলেছে। শেষেরটাই ঠিক।"
+      }
+    ],
+    "diag": [
+      {
+        "q": "Active বাক্য: 'Rahim writes a letter.' Passive বানালে 'a letter' কোথায় বসে?",
+        "o": [
+          "Active-এর মতোই শেষে থাকে",
+          "বাক্য থেকে বাদ পড়ে",
+          "বাক্যের শুরুতে কর্তার জায়গায় যায়",
+          "শুধু by-এর পরে বসে"
+        ],
+        "a": 2,
+        "ex": "Passive-এ Active-এর কর্ম (object) বাক্যের শুরুতে কর্তার জায়গায় বসে: A letter is written by Rahim. Active-এর কর্তা Rahim তখন by-এর পরে যায়।",
+        "vo_q": "Active বাক্যটা দেখো: Rahim writes a letter। এখন প্রশ্ন হলো, এটাকে Passive বানালে a letter কোথায় বসবে?",
+        "vo_a": "উত্তর হলো বাক্যের শুরুতে, কর্তার জায়গায়। A letter is written by Rahim। Active-এর কর্ম এখানে বিষয় হয়ে যায়। অনেকে ভাবে কর্ম যেখানে ছিল সেখানেই থাকবে, কিন্তু Passive-এ সেটা হয় না। মনে রাখো, Passive মানে কর্মটাই সামনে আসে।"
+      },
+      {
+        "q": "Passive বাক্যে 'by' শব্দের পরে সাধারণত কী বসে?",
+        "o": [
+          "ক্রিয়ার মূল রূপ (V1)",
+          "Active বাক্যের কর্তা",
+          "Active বাক্যের কর্ম",
+          "সহায়ক ক্রিয়া (be)"
+        ],
+        "a": 1,
+        "ex": "Passive বাক্যে by-এর পরে Active বাক্যের কর্তা বসে। যেমন: The letter is written by Rahim, এখানে Rahim আসলে Active-এর কর্তা।",
+        "vo_q": "Passive বাক্যে by শব্দটা কোথায় বসে? আর by-এর পরে ঠিক কী আসে, সেটা বলো তো?",
+        "vo_a": "by-এর পরে বসে Active বাক্যের কর্তা। যেমন written by Rahim, এখানে Rahim আসলে Active-এর কর্তা। অনেকে এখানে by-এর পরে কর্মটা বসিয়ে ফেলে, সেটা ভুল। মনে রাখো: by-এর পরে কর্তা, আর কর্ম সবসময় সামনে থাকে।"
+      }
+    ]
+  },
+  "review": {
+    "checks_failed": [],
+    "blind": []
+  },
+  "engine": 2,
+  "track": "adm-eng",
+  "map": [
+    "Passive voice-এর সব রূপ",
+    "Direct থেকে Indirect"
+  ],
+  "no": 0,
+  "voice": "VixjjTLMa0rgjbAS8LTX",
+  "bookins": "ssc-english-2#12",
+  "reviewed": true
+}

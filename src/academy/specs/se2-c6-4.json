@@ -1,0 +1,595 @@
+{
+  "id": "se2-c6-4",
+  "course": "এসএসসি English 2nd Paper (Grammar)",
+  "chapter": "Kinds of Verbs",
+  "lessonNo": "পাঠ ৪",
+  "title": "-ing form: Gerund — ক্রিয়ার সঙ্গে v+ing ও অর্থের পরিবর্তন",
+  "next": "-ing form: Participle — বিশেষণ হিসেবে -ing ও Gerund বনাম Participle",
+  "checks": [
+    [
+      "8",
+      8,
+      "শুধু v+ing নেয় এমন ক্রিয়া: finish, deny, risk, delay, avoid, enjoy, suggest, miss — মোট আট"
+    ],
+    [
+      "3",
+      3,
+      "start, like, love — এই তিনটি ক্রিয়ার পরে ing ও to দুটোই চলে, অর্থ একই থাকে"
+    ],
+    [
+      "3",
+      3,
+      "অর্থ বদলের তিনটি জোড়া বইয়ে আছে: remember, forget, stop"
+    ]
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "ভাবো তো…",
+      "q": "'বিল দিতে ভুলে গেছি' আর 'বিল দেওয়ার কথা ভুলে গেছি' — একই?",
+      "stage": {
+        "zoom": 1.35,
+        "lanes": [
+          560
+        ],
+        "ground": "plain",
+        "ents": [
+          {
+            "id": "p1",
+            "kind": "person",
+            "x": 300,
+            "y": 560,
+            "label": "রাফি"
+          },
+          {
+            "id": "b1",
+            "kind": "box",
+            "x": 700,
+            "y": 560,
+            "w": 70,
+            "label": "বিল"
+          }
+        ]
+      },
+      "vo": "ভাবো তো। রাফি বলল, আমি বিল দিতে ভুলে গেছি। আরেকজন বলল, আমি বিল দেওয়ার কথা ভুলে গেছি। দুটো বাক্যেই ভুলে যাওয়ার কথা আছে, কিন্তু একটায় বিল এখনো বাকি, আরেকটায় বিল হয়ে গেছে। এই ফারাকটা ধরতেই আজকের পাঠ।",
+      "frames": 487
+    },
+    {
+      "type": "title",
+      "kicker": "ইংরেজি ব্যাকরণ · Kinds of Verbs · পাঠ ৪",
+      "title": "Gerund: ক্রিয়ার সঙ্গে ing",
+      "formula": "verb + ing",
+      "sub": "ing জুড়লে ক্রিয়া কখন noun হয়, আর অর্থ কেন বদলায়",
+      "vo": "আজকের পাঠ Gerund। আগের পাঠে তুমি to-র পরে ক্রিয়ামূল দেখেছ। আজ দেখব ক্রিয়ার সঙ্গে ing জুড়লে কী হয়। তখন ক্রিয়াটা noun-এর মতো কাজ করে।",
+      "frames": 333
+    },
+    {
+      "type": "predict",
+      "q": "I enjoy ___ stories for children. কোনটা বসবে?",
+      "o": [
+        "to write",
+        "writing",
+        "both"
+      ],
+      "a": 1,
+      "hold": 120,
+      "vo": "আগে নিজে অনুমান করো। I enjoy ___ stories for children. ফাঁকে বসবে to write, writing, নাকি দুটোই? মনে মনে একটা বেছে নাও।",
+      "frames": 305
+    },
+    {
+      "type": "table",
+      "head": "enjoy-এর পরে শুধু ing",
+      "cols": [
+        "বাক্য",
+        "ব্যাখ্যা"
+      ],
+      "rows": [
+        [
+          "I enjoy writing.",
+          "enjoy + ing ✓"
+        ],
+        [
+          "I enjoy to write.",
+          "enjoy + to ✗"
+        ],
+        [
+          "I suggest going.",
+          "suggest + ing ✓"
+        ]
+      ],
+      "hlRow": 0,
+      "note": "শুধু ing নেয়: finish, deny, risk, delay, avoid, enjoy, suggest, miss",
+      "vo": "দেখো, এই সারির ঘরটা জ্বলে উঠল। I enjoy writing — enjoy-এর পরে writing বসে। I enjoy to write লিখলে ভুল। suggest-এর বেলায়ও একই নিয়ম, শুধু ing।",
+      "frames": 376
+    },
+    {
+      "type": "compare",
+      "head": "ing না to — অর্থ কখন বদলায়?",
+      "left": {
+        "title": "অর্থ একই থাকে",
+        "items": [
+          "I love to read poetry.",
+          "I love reading poetry.",
+          "start, like, love-এ দুটোই চলে",
+          "দুই বাক্যের অর্থ একই"
+        ],
+        "tone": "plain"
+      },
+      "right": {
+        "title": "অর্থ বদলায়",
+        "items": [
+          "forget paying ≠ forget to pay",
+          "stopped buying ≠ stopped to buy",
+          "forget + ing: কাজটা আগে হয়েছে",
+          "stop + to: থামার উদ্দেশ্য"
+        ],
+        "tone": "plain"
+      },
+      "vo": "অনেকে ভাবে ing বসলেও অর্থ যা, to বসলেও তাই। বাঁ দিকে দেখো, love-এর বেলায় অর্থ একই। কিন্তু ডান দিকে forget আর stop-এর বেলায় অর্থ বদলায়। তাই বাক্য বোঝার আগে ক্রিয়াটা চিনতে হবে।",
+      "frames": 468
+    },
+    {
+      "type": "book",
+      "page": 104,
+      "book": "English Grammar and Composition — ৯ম-১০ম শ্রেণি",
+      "title": "Kinds of Verbs",
+      "marks": [
+        {
+          "phrase": "forgot paying the electricity bill",
+          "kind": "hl",
+          "c": "y",
+          "note": "বিল আগেই দেওয়া হয়ে গেছে",
+          "n": 1,
+          "at": 0.4,
+          "boxes": [
+            [
+              0.3172,
+              0.823,
+              0.3223,
+              0.0163
+            ]
+          ],
+          "score": 1.0
+        },
+        {
+          "phrase": "forgot to pay the bill",
+          "kind": "underline",
+          "note": "বিল এখনো দেওয়া হয়নি",
+          "n": 2,
+          "at": 0.7,
+          "boxes": [
+            [
+              0.3172,
+              0.8885,
+              0.2094,
+              0.0167
+            ]
+          ],
+          "score": 1.0
+        }
+      ],
+      "vo": "তোমার English Grammar and Composition বইটা খোলো, পৃষ্ঠা একশো চার। এখানে দুটো বাক্য পাশাপাশি। প্রথমটায় forgot paying মানে বিলটা আগেই দেওয়া হয়ে গেছে। দ্বিতীয়টায় forgot to pay মানে বিলটা এখনো দেওয়া হয়নি।",
+      "frames": 482,
+      "img": "book/p109.jpg",
+      "ar": 0.7632,
+      "pdf": 109
+    },
+    {
+      "type": "steps",
+      "head": "ধাপে ধাপে: suggest দিয়ে বাক্য",
+      "given": "রাফি বন্ধুকে ফুটবল খেলার প্রস্তাব দিতে চায়। suggest ব্যবহার করে ইংরেজিতে লেখো।",
+      "lines": [
+        {
+          "t": "suggest + v+ing",
+          "why": "এই ক্রিয়ার পরে শুধু ing বসে"
+        },
+        {
+          "t": "play → playing",
+          "why": "play-এর শেষে ing জুড়লাম"
+        },
+        {
+          "t": "Rafi suggested playing football.",
+          "why": "কর্তা, ক্রিয়া, কর্ম মিলিয়ে বাক্য"
+        },
+        {
+          "t": "[g:Rafi suggested playing football.]",
+          "why": "এটাই সঠিক বাক্য"
+        }
+      ],
+      "vo": "ধাপে ধাপে করি। রাফি প্রস্তাব দিচ্ছে, তাই suggest। suggest-এর পরে শুধু ing, তাই play হয়ে গেল playing। পুরো বাক্য দাঁড়াল: Rafi suggested playing football। কেন ing, সেটা প্রতিটা ধাপে মনে রেখো।",
+      "frames": 469
+    },
+    {
+      "type": "mistake",
+      "head": "সাবধান!",
+      "wrong": "I suggest to hire a cook.",
+      "right": "[g:I suggest hiring a cook.]",
+      "why": "suggest-এর পরে to নয়, শুধু v+ing বসে",
+      "vo": "সাবধান! অনেকে লেখে, I suggest to hire a cook। এটা ভুল। suggest-এর পরে শুধু ing বসে, তাই হবে I suggest hiring a cook। to বসালেই বাক্য ভুল হয়ে যায়।",
+      "frames": 386
+    },
+    {
+      "type": "story",
+      "title": "ভুলে যাওয়া বিলের গল্প",
+      "kind": "fiction",
+      "panels": [
+        {
+          "text": "রাফি সপ্তাহ আগে মোবাইলে বিদ্যুতের বিল দিয়েছিল।",
+          "draw": [
+            "phone",
+            "doc"
+          ]
+        },
+        {
+          "text": "মা: বিল দিয়েছিস? রাফি: I forgot paying the bill.",
+          "draw": "person"
+        },
+        {
+          "text": "মা বললেন, আবার দিস না। forget + ing = কাজ আগেই হয়েছে।",
+          "draw": [
+            "book"
+          ]
+        }
+      ],
+      "lesson": "forget + ing = আগে হয়েছে; forget + to = এখনো বাকি।",
+      "lessonAt": 0.8,
+      "vo": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। এটা একটা কাল্পনিক গল্প। রাফি সপ্তাহ আগে বিল দিয়েছিল, কিন্তু মাকে বলল, I forgot paying the bill। মা বললেন আবার যেন না দেয়। গল্পটা থেকে শিখলাম, forget-এর পরে ing বসলে কাজটা আগেই হয়ে গেছে।",
+      "frames": 539
+    },
+    {
+      "type": "quizQ",
+      "q": "'She suggested ___ to the new restaurant.' ফাঁকে কী বসবে?",
+      "o": [
+        "go",
+        "going",
+        "to go",
+        "gone"
+      ],
+      "a": 1,
+      "hold": 150,
+      "vo": "এবার তোমার পালা। She suggested ___ to the new restaurant। ফাঁকে কী বসবে? উত্তর দেওয়ার আগে একটু ভাবার সময় নাও।",
+      "frames": 249
+    },
+    {
+      "type": "quizA",
+      "q": "'She suggested ___ to the new restaurant.' ফাঁকে কী বসবে?",
+      "o": [
+        "go",
+        "going",
+        "to go",
+        "gone"
+      ],
+      "a": 1,
+      "ex": "suggest + ing: suggested going। to go বা gone লিখলে ভুল।",
+      "vo": "সঠিক উত্তর খ, going। suggest-এর পরে শুধু ing বসে। to go লিখলে তুমি to infinitive-এর ফাঁদে পড়েছ। নিয়মটা মনে রাখো।",
+      "frames": 287
+    },
+    {
+      "type": "khata",
+      "stem": "তানিয়া ইংরেজি খাতায় লিখেছে: I forgot paying the electricity bill.",
+      "parts": [
+        {
+          "k": "ক",
+          "m": 1,
+          "q": "Gerund কী? এক লাইনে লেখো।",
+          "lines": [
+            {
+              "t": "Gerund = ক্রিয়া + ing, noun-এর কাজ করে",
+              "tick": 1
+            }
+          ]
+        },
+        {
+          "k": "খ",
+          "m": 2,
+          "q": "'I enjoy writing stories' বাক্যে writing-এর ভূমিকা কী?",
+          "lines": [
+            "writing = enjoy-এর কর্ম, কী উপভোগ করে",
+            {
+              "t": "তাই ক্রিয়াটি noun-এর মতো কাজ করছে — Gerund",
+              "tick": 2
+            }
+          ]
+        },
+        {
+          "k": "গ",
+          "m": 3,
+          "q": "paying-কে to pay দিয়ে বদলালে অর্থ কী হবে?",
+          "lines": [
+            {
+              "t": "প্রদত্ত: I forgot paying the bill",
+              "k": "label"
+            },
+            {
+              "t": "আমরা জানি: forget + ing = আগে হয়েছে",
+              "k": "label"
+            },
+            {
+              "t": "সমাধান: forget + to pay = এখনো বাকি",
+              "tick": 1
+            },
+            {
+              "t": "উত্তর: বিলটি এখনো দেওয়া হয়নি।",
+              "k": "ans",
+              "tick": 2
+            }
+          ],
+          "miss": {
+            "line": 0,
+            "t": "'প্রদত্ত' ও 'আমরা জানি' না লিখলে এখানে নম্বর কাটে"
+          }
+        },
+        {
+          "k": "ঘ",
+          "m": 4,
+          "q": "(২) ও (৩) নম্বর বাক্যে ing-এর ব্যবহার তুলনা করে সিদ্ধান্ত দাও।",
+          "lines": [
+            "তুলনা: avoid শুধু v+ing নেয়, তাই সবসময় ing",
+            "forget-এ ing ও to অর্থ বদলায়, তাই অর্থ দেখে বাছো",
+            {
+              "t": "সিদ্ধান্ত: আগে ক্রিয়াটি দেখো, তারপর অর্থ",
+              "k": "ans",
+              "tick": 4
+            }
+          ],
+          "miss": {
+            "line": 1,
+            "t": "শুধু 'ing লেখো' বললে যুক্তি না থাকায় নম্বর কাটে"
+          }
+        }
+      ],
+      "key": {
+        "title": "যেকোনো প্রশ্নে খাটে",
+        "items": [
+          "ক্রিয়ার পরে দেখো: শুধু ing, নাকি to, নাকি দুটোই",
+          "দুটো রূপই চললে অর্থ বদলায় কিনা দেখো",
+          "ing = কাজ আগে হয়েছে/বন্ধ; to = বাকি/উদ্দেশ্য",
+          "অচেনা ক্রিয়াতেও এই তিন প্রশ্ন করো"
+        ],
+        "at": 0.84
+      },
+      "vo": "এবার খাতায় উত্তর কীভাবে লেখে দেখো। ক নম্বরের উত্তর এক লাইনে। খ-তে আগে কর্মটা চিনে, তারপর কারণ। গ-তে প্রথমে প্রদত্ত, তারপর আমরা জানি, তারপর সমাধান আর উত্তর। সমাধান না লিখে শুধু উত্তর দিলে নম্বর কাটে। ঘ-তে তুলনা করে সিদ্ধান্ত দিতে হয়।",
+      "frames": 586
+    },
+    {
+      "type": "recap",
+      "items": [
+        "ক্রিয়া + ing noun-এর কাজ করে — এটাই Gerund",
+        "enjoy, avoid, suggest, finish, deny, risk, delay, miss — শুধু ing",
+        "start, like, love-এ ing ও to দুটোই চলে, অর্থ একই",
+        "forget, remember, stop-এ ing আর to অর্থ বদলায়"
+      ],
+      "vo": "আজ শিখলাম, ক্রিয়ার সঙ্গে ing জুড়ে তৈরি হয় Gerund। enjoy, avoid, suggest-এর পরে শুধু ing। forget আর stop-এ ing আর to অর্থ বদলায়।",
+      "frames": 364
+    }
+  ],
+  "page": {
+    "lede": "এই পাঠ শেষে তুমি ক্রিয়ার সঙ্গে ing জুড়ে Gerund চিনবে, কোন ক্রিয়ার পরে শুধু ing বসে তা জানবে, আর কোথায় ing বা to বসালে অর্থ বদলায় তা বুঝবে।",
+    "explain": [
+      "ক্রিয়ার শেষে ing জুড়লে যে শব্দ হয়, তার নাম Gerund। যেমন play থেকে playing, write থেকে writing। এখানে ক্রিয়াটা আর কাজ করা বোঝায় না, একটা কাজ বা বিষয় বোঝায়, তাই বাক্যে noun-এর মতো বসে।",
+      "Gerund বাক্যের কর্তা বা কর্ম হতে পারে। যেমন Swimming is good exercise। আর I enjoy writing-এ writing হলো enjoy-এর কর্ম, অর্থাৎ কী উপভোগ করে তা বলে।",
+      "কিছু ক্রিয়ার পরে শুধু ing বসে — finish, deny, risk, delay, avoid, enjoy, suggest, miss। যেমন I've finished writing the letter। এখানে to বসালে বাক্য ভুল হয়।",
+      "start, like, love-এর পরে ing ও to দুটোই চলে, অর্থ একই থাকে। কিন্তু remember, forget, stop-এর পরে ing আর to বসালে অর্থ বদলায়। তাই এই জোড়াগুলো আলাদা করে মনে রাখতে হয়।"
+    ],
+    "terms": [
+      {
+        "t": "Gerund",
+        "d": "ক্রিয়ার সঙ্গে -ing জুড়ে তৈরি হওয়া verbal noun; বাক্যে noun-এর মতো কাজ করে।"
+      },
+      {
+        "t": "Verbal noun",
+        "d": "ক্রিয়া থেকে তৈরি, কিন্তু বিশেষ্যের ভূমিকায় বসা শব্দ।"
+      },
+      {
+        "t": "v+ing-only ক্রিয়া",
+        "d": "যে ক্রিয়ার পরে শুধু -ing বসে, to বসে না — যেমন enjoy, avoid, suggest।"
+      },
+      {
+        "t": "অর্থ পরিবর্তন",
+        "d": "একই ক্রিয়ার পরে ing বা to বসালে বাক্যের মানে বদলে যাওয়া।"
+      }
+    ],
+    "formulas": [
+      "verb + v+ing = Gerund",
+      "enjoy / avoid / suggest / finish / deny / risk / delay / miss + v+ing",
+      "forget / remember + ing = কাজটা আগে হয়ে গেছে; + to = কাজটা এখনো বাকি",
+      "stop + ing = কাজ বন্ধ করা; stop + to = থামার উদ্দেশ্য"
+    ],
+    "examples": [
+      {
+        "q": "'Farooq ___ the electricity bill.' — বিল আগেই দেওয়া হয়েছে। ফাঁকে কী বসবে: to pay না paying?",
+        "steps": [
+          "অর্থ দেখি: বিল আগেই দেওয়া হয়েছে",
+          "forget + ing = কাজটা আগে হয়ে গেছে",
+          "তাই ing বসবে: paying"
+        ],
+        "ans": "paying — Farooq forgot paying the electricity bill।"
+      },
+      {
+        "q": "'Masum stopped ___ fruits from the market.' — মাসুম আগে কিনত, এখন কেনে না। ফাঁকে কী বসবে?",
+        "steps": [
+          "অর্থ দেখি: আগে কিনত, এখন বন্ধ",
+          "stop + ing = কাজ বন্ধ করা",
+          "তাই ing বসবে: buying"
+        ],
+        "ans": "buying — Masum stopped buying fruits from the market।"
+      }
+    ],
+    "tips": [
+      "enjoy, avoid, suggest-এর পরে to লিখলে ভুল। I enjoy swimming ✓, I enjoy to swim ✗।",
+      "remember, forget, stop-এর আগে অর্থ দেখো: কাজটা আগে হয়েছে নাকি এখনো বাকি বা উদ্দেশ্য — সেটা দেখে ing বা to বাছো।",
+      "start, like, love-এ দুটো রূপই চলে, তাই এখানে ভুল ধরার চিন্তা নেই; কিন্তু অর্থ বদলের জোড়াগুলো আলাদা মনে রাখো।"
+    ],
+    "story": {
+      "title": "ভুলে যাওয়া বিলের গল্প",
+      "kind": "fiction",
+      "text": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। এটা একটা কাল্পনিক গল্প। রাফি সপ্তাহ আগে মোবাইলে বিদ্যুতের বিল দিয়েছিল। আজ মা জিজ্ঞেস করলেন, বিল দিয়েছিস? রাফি হেসে বলল, I forgot paying the bill। অর্থাৎ বিল দেওয়ার কাজটা সে আগেই করেছে, কিন্তু কথাটা মনে নেই। মা বললেন, তাহলে আবার দিস না। রাফি বুঝল, forget-এর পরে ing বসলে কাজটা আগে হয়ে গেছে। আর to বসালে কাজটা এখনো বাকি।",
+      "lesson": "forget + ing = আগে হয়েছে; forget + to = এখনো বাকি।",
+      "source": ""
+    },
+    "mcq": [
+      {
+        "q": "কোন বাক্যটি শুদ্ধ?",
+        "o": [
+          "I enjoy to swim.",
+          "I enjoy swim.",
+          "I enjoy swimming.",
+          "I enjoy to swimming."
+        ],
+        "a": 2,
+        "ex": "enjoy-এর পরে শুধু v+ing বসে — swimming।"
+      },
+      {
+        "q": "'Masum stopped ___ fruits from the market.' — মানে: সে আর ফল কেনে না। সঠিক রূপ কোনটি?",
+        "o": [
+          "to buy",
+          "buying",
+          "buy",
+          "bought"
+        ],
+        "a": 1,
+        "ex": "stop + ing = কাজ বন্ধ করা; আগে কিনত, এখন কেনে না।"
+      },
+      {
+        "q": "'Farooq forgot ___ the electricity bill.' — বিল আগেই দেওয়া হয়ে গেছে। সঠিক রূপ কোনটি?",
+        "o": [
+          "paying",
+          "to pay",
+          "pay",
+          "paid"
+        ],
+        "a": 0,
+        "ex": "forget + ing = কাজটা আগে হয়ে গেছে, তাই paying।"
+      },
+      {
+        "q": "নিচের কোন ক্রিয়ার পরে শুধু v+ing বসে?",
+        "o": [
+          "want",
+          "hope",
+          "decide",
+          "avoid"
+        ],
+        "a": 3,
+        "ex": "avoid শুধু v+ing নেয়; want, hope, decide-এর পরে to বসে।"
+      }
+    ],
+    "multi": [
+      {
+        "stmts": [
+          "enjoy-এর পরে to infinitive বসে।",
+          "enjoy-এর পরে শুধু v+ing বসে।",
+          "avoid-এর পরে v+ing বসে।"
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও ii",
+          "i ও iii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "a": 2,
+        "ex": "enjoy শুধু v+ing নেয় (ii), avoid-ও v+ing নেয় (iii); i ভুল।"
+      },
+      {
+        "stmts": [
+          "forget + ing = কাজটা আগেই হয়ে গেছে।",
+          "forget + to = কাজটা এখনো বাকি।",
+          "start-এর পরে শুধু to infinitive বসে।"
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও ii",
+          "i ও iii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "a": 0,
+        "ex": "start-এর পরে ing ও to দুটোই চলে, তাই iii ভুল; i ও ii সঠিক।"
+      }
+    ],
+    "shared": {
+      "stem": "Rafi suggested ___ football to his friends. Sumon said he enjoys ___ football in the evening.",
+      "items": [
+        {
+          "q": "প্রথম ফাঁকে কোন রূপ বসবে?",
+          "o": [
+            "to play",
+            "playing",
+            "play",
+            "played"
+          ],
+          "a": 1,
+          "ex": "suggest-এর পরে শুধু ing বসে — playing।"
+        },
+        {
+          "q": "দ্বিতীয় ফাঁকে কোন রূপ বসবে?",
+          "o": [
+            "playing",
+            "to play",
+            "play",
+            "played"
+          ],
+          "a": 0,
+          "ex": "enjoy-এর পরে শুধু ing বসে — playing।"
+        }
+      ]
+    },
+    "cq": {
+      "stem": "তানিয়া ইংরেজি খাতায় তিনটি বাক্য লিখেছে: (১) I enjoy writing stories. (২) I avoid eating oily food. (৩) I forgot paying the electricity bill. শিক্ষক বললেন, তৃতীয় বাক্যের ing-এর জায়গায় to pay বসালে অর্থ কী হবে, তা ভাবতে।",
+      "parts": [
+        {
+          "k": "ক",
+          "q": "Gerund কী? এক লাইনে লেখো।",
+          "marks": 1,
+          "ans": "ক্রিয়ার সঙ্গে ing জুড়ে তৈরি এবং noun-এর কাজ করে এমন verbal noun।"
+        },
+        {
+          "k": "খ",
+          "q": "'I enjoy writing stories' বাক্যে writing শব্দটির ভূমিকা ব্যাখ্যা করো।",
+          "marks": 2,
+          "ans": "writing হলো enjoy-এর কর্ম (কী উপভোগ করে)। ক্রিয়াটি noun-এর মতো কাজ করছে, তাই Gerund।"
+        },
+        {
+          "k": "গ",
+          "q": "তৃতীয় বাক্যের paying-কে to pay দিয়ে বদলে বাক্যের অর্থ লেখো।",
+          "marks": 3,
+          "ans": "প্রদত্ত: I forgot paying the bill (বিল আগেই দেওয়া)। আমরা জানি: forget + to = এখনো বাকি। সমাধান: I forgot to pay the bill। উত্তর: বিলটি এখনো দেওয়া হয়নি।"
+        },
+        {
+          "k": "ঘ",
+          "q": "(২) ও (৩) নম্বর বাক্যে ing-এর ব্যবহার তুলনা করে সিদ্ধান্ত দাও।",
+          "marks": 4,
+          "ans": "তুলনা: avoid একটি শুধু v+ing নেওয়া ক্রিয়া, তাই পরে সবসময় ing। forget-এর পরে ing ও to অর্থ বদলায়, তাই অর্থ বুঝে বাছতে হয়। সিদ্ধান্ত: আগে দেখো ক্রিয়াটি শুধু ing নেয় কিনা; না হলে অর্থ বুঝে ing বা to বেছে নাও।"
+        }
+      ]
+    },
+    "diag": [
+      {
+        "q": "Gerund বলতে কী বোঝায়?",
+        "o": [
+          "ক্রিয়া + ing, যা noun-এর কাজ করে",
+          "শুধু বিশেষণের রূপ",
+          "ক্রিয়ামূল",
+          "ক্রিয়ার অতীত রূপ"
+        ],
+        "a": 0,
+        "ex": "Gerund হলো ক্রিয়া থেকে তৈরি verbal noun।"
+      },
+      {
+        "q": "'Farooq forgot to pay the bill.' — বাক্যের অর্থ কী?",
+        "o": [
+          "বিল আগেই দেওয়া হয়েছে",
+          "বিল এখনো দেওয়া হয়নি",
+          "বিল নিয়ে কথা হয়নি",
+          "বিল দুবার দেওয়া হয়েছে"
+        ],
+        "a": 1,
+        "ex": "forget + to = কাজটা এখনো বাকি।"
+      }
+    ]
+  },
+  "review": {
+    "checks_failed": [],
+    "blind": []
+  }
+}

@@ -1,0 +1,551 @@
+{
+  "id": "adm-eng-c2-1",
+  "course": "English (ভর্তি)",
+  "chapter": "Subject–Verb Agreement",
+  "lessonNo": "পাঠ ১",
+  "title": "Each, Either, Neither, Number of",
+  "next": "Collective noun ও along with/as well as",
+  "checks": [
+    [
+      "36",
+      36,
+      "speed: প্রশ্নপ্রতি ৩৬ সেকেন্ড"
+    ],
+    [
+      "3",
+      3,
+      "Each of the three rooms: তিনটা ঘর"
+    ],
+    [
+      "2",
+      2,
+      "Either/Neither-এর দুটো কর্তা"
+    ],
+    [
+      "1",
+      1,
+      "Each একা কর্তা হলে একবচন, অর্থাৎ ১ জন ধরে"
+    ]
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "ভাবো তো…",
+      "q": "Each passenger pays — যাত্রী অনেকজন, তবু pays কেন?",
+      "vo": "ভাবো তো, ইংরেজিতে লিখছ: Each passenger pays the fare। যাত্রী তো অনেকজন, তাহলে pays কেন, pay কেন নয়? এই কেন-র উত্তরটাই আজকের পাঠ।",
+      "frames": 357
+    },
+    {
+      "type": "title",
+      "kicker": "ইংরেজি ভর্তি · Subject–Verb Agreement · পাঠ ১",
+      "title": "Each, Either, Neither, Number of",
+      "sub": "কর্তা একবচন না বহুবচন — verb কোনটার সাথে মিলবে?",
+      "vo": "আজ Subject-Verb Agreement-এর একটা ছোট অংশ। কর্তা একবচন না বহুবচন, সেটা বুঝলে verb ঠিক বসে। আজকের চারটা শব্দ: Each, Either, Neither আর Number of। ভয় পেয়ো না, নিয়মগুলো ছোট।",
+      "frames": 469
+    },
+    {
+      "type": "predict",
+      "q": "Each of the boys ___ ready. খালি জায়গায় কোনটা?",
+      "o": [
+        "are",
+        "is",
+        "have"
+      ],
+      "a": 1,
+      "hold": 120,
+      "vo": "আগে নিজে অনুমান করো। Each of the boys ___ ready। খালি জায়গায় are, is, নাকি have? মনে মনে একটা বেছে নাও। পরের দৃশ্যে উত্তরটা চোখের সামনে দেখাব।",
+      "frames": 368
+    },
+    {
+      "type": "grammar",
+      "head": "Each কর্তা হয় — of-এর পরের শব্দ নয়",
+      "rows": [
+        [
+          "Each|s",
+          "boy|s",
+          "is|v",
+          "ready|a"
+        ],
+        [
+          "Each|s",
+          "of|p",
+          "the boys|x",
+          "is|v",
+          "ready|a"
+        ]
+      ],
+      "notes": [
+        "Each একা কর্তা, তাই verb একবচন: is",
+        "of-এর পরে boys এলেও verb এখনও is"
+      ],
+      "labels": [
+        "সরল",
+        "of-সহ"
+      ],
+      "lang": "en",
+      "vo": "দেখো, প্রথম লাইনে Each একা কর্তা, তার পরে boy। verb is। দ্বিতীয় লাইনে Each-এর পরে of, তারপর the boys। boys বহুবচন, কিন্তু verb এখনও is। কেন? কারণ কর্তা Each, of-এর পরের শব্দ নয়। তাই উত্তর is, তোমার অনুমানের দ্বিতীয় অপশন।",
+      "frames": 643
+    },
+    {
+      "type": "table",
+      "head": "Number of — কোন গঠনে verb কী হয়",
+      "cols": [
+        "বাক্যের গঠন",
+        "Verb",
+        "উদাহরণ"
+      ],
+      "rows": [
+        [
+          "Each / Each of + noun",
+          "একবচন",
+          "Each of them is..."
+        ],
+        [
+          "Either…or / Neither…nor",
+          "কাছের কর্তা",
+          "Either Rahim or we are"
+        ],
+        [
+          "The number of + noun",
+          "একবচন",
+          "The number of boys is"
+        ],
+        [
+          "A number of + noun",
+          "বহুবচন",
+          "A number of boys are"
+        ]
+      ],
+      "hl": [
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "note": "The number of → কর্তা number; A number of → কর্তা বহুবচন শব্দ",
+      "vo": "এবার চারটা গঠন পাশাপাশি দেখো। The number of থাকলে কর্তা হয় number, তাই verb একবচন। A number of থাকলে কর্তা হয় বহুবচন শব্দটা, তাই verb বহুবচন। দুটোর পার্থক্য শুধু প্রথম শব্দে — The না A।",
+      "frames": 484
+    },
+    {
+      "type": "grammar",
+      "head": "Either / Neither — verb মেলে কাছের কর্তার সাথে",
+      "rows": [
+        [
+          "Either|x",
+          "Rahim|s",
+          "or|x",
+          "the boys|s",
+          "are|v",
+          "late|a"
+        ],
+        [
+          "Either|x",
+          "the boys|s",
+          "or|x",
+          "Rahim|s",
+          "is|v",
+          "late|a"
+        ],
+        [
+          "Neither|x",
+          "Rahim|s",
+          "nor|x",
+          "the boys|s",
+          "are|v",
+          "late|a"
+        ]
+      ],
+      "notes": [
+        "verb-এর ঠিক আগের কর্তা the boys, তাই are",
+        "শব্দ দুটো জায়গা বদলাল — এবার কাছে Rahim, তাই is",
+        "Neither…nor-ও একই নিয়ম: কাছের কর্তা the boys"
+      ],
+      "labels": [
+        "Either…or",
+        "জায়গা বদলালে",
+        "Neither…nor"
+      ],
+      "lang": "en",
+      "vo": "এবার Either আর Neither। এখানে verb মেলে কাছের কর্তার সাথে, অর্থাৎ verb-এর ঠিক আগের কর্তাটা। প্রথম লাইনে the boys কাছে, তাই are। দ্বিতীয় লাইনে শব্দ দুটো জায়গা বদলাল, এবার কাছে Rahim, তাই is। তৃতীয় লাইনে Neither…nor, নিয়ম একই।",
+      "frames": 578
+    },
+    {
+      "type": "mistake",
+      "head": "সাবধান!",
+      "wrong": "Each of the boys are ready.",
+      "right": "Each of the boys is ready.",
+      "why": "কর্তা Each, of-এর পরের boys নয়। 'কে ready?' — প্রতিটা একজন একজন করে, তাই একবচন।",
+      "vo": "সাবধান! অনেকে boys দেখে are লেখে, এটা ভুল। এখানে কর্তা Each, of-এর পরের boys নয়। নিজেকে একটা প্রশ্ন করো: প্রতিটা জন কি ready? হ্যাঁ, একজন একজন করে। তাই verb is।",
+      "frames": 427
+    },
+    {
+      "type": "story",
+      "title": "নোটিশ বোর্ড",
+      "kind": "fiction",
+      "panels": [
+        {
+          "text": "রাফি স্কুলের নোটিশে পড়ল: Each of the students brings an ID card.",
+          "draw": "book"
+        },
+        {
+          "text": "পাশে বসা সাদী বলল: Each একা কর্তা। of-এর পরের students-এ ঠকো না।",
+          "draw": [
+            "person",
+            "person"
+          ]
+        },
+        {
+          "text": "রাফি বুঝল: Each কর্তা হলে verb একবচন বসাতে হয়।",
+          "draw": "bulb"
+        }
+      ],
+      "lesson": "Each কর্তা একবচন — of-এর পরের বহুবচন শব্দ দেখে verb ঠিক কোরো না",
+      "lessonAt": 0.8,
+      "vo": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। এটা একটা কাল্পনিক গল্প। রাফি স্কুলের নোটিশ বোর্ডে একটা ইংরেজি নোটিশ পড়ল। সাদী বলল, Each একা কর্তা, of-এর পরের students-এ ঠকো না। গল্প থেকে শিক্ষা: Each দেখলে verb একবচনের সাথে মেলাও।",
+      "frames": 561
+    },
+    {
+      "type": "trap",
+      "head": "দুটো উত্তর প্রায় এক",
+      "q": "The number of students ___ large.",
+      "bait": "are",
+      "right": "is",
+      "diff": "কর্তা: number (একবচন), students নয়",
+      "why": "students বহুবচন দেখে মন বলে are। কিন্তু The number of-এর কর্তা number। 'সংখ্যাটি বড়' — তাই is।",
+      "vo": "এখানে একটা ফাঁদ আছে। The number of students is large। students বহুবচন, তাই মন বলে are। কিন্তু কর্তা হলো number, একবচন। তাই is। চোখে পড়ে students, কিন্তু কর্তা number।",
+      "frames": 457
+    },
+    {
+      "type": "pyq",
+      "tag": "ভর্তি-ধাঁচ",
+      "q": "Neither the teacher nor the students ___ present.",
+      "o": [
+        "is",
+        "has",
+        "are",
+        "am"
+      ],
+      "a": 2,
+      "elim": [
+        "am",
+        "has",
+        "is"
+      ],
+      "chapter": "Subject–Verb Agreement · Either/Neither",
+      "trick": "nor-এর পরের শব্দ দেখো — verb সেটার সাথে মেলে",
+      "vo": "প্রথমে am বাদ, কারণ am শুধু I-এর সাথে বসে। has-ও বাদ, কারণ কাছের কর্তা the students বহুবচন। is-ও বাদ, কারণ কাছের কর্তা students, is নয়। শেষে are। চাবি: nor-এর পরের শব্দ দেখো।",
+      "frames": 487
+    },
+    {
+      "type": "speed",
+      "head": "৩৬ সেকেন্ডে Number of-এর চাবি",
+      "q": "The number of / A number of — কোনটায় verb কী?",
+      "secs": 36,
+      "lines": [
+        "The number of → 'number' → একবচন",
+        "A number of → 'students' → বহুবচন",
+        "দেখো প্রথম শব্দ The না A"
+      ],
+      "ans": "The→is · A→are",
+      "vo": "৩৬ সেকেন্ড। The number of দেখলেই মাথায় আসবে: কর্তা number, একবচন, verb is। A number of দেখলেই: কর্তা বহুবচন শব্দটা, verb are। চাবি একটাই — প্রথম শব্দ The না A।",
+      "frames": 496
+    },
+    {
+      "type": "memory",
+      "head": "মনে রাখার চাবি",
+      "big": "কাছের জন, verb তার সাথে",
+      "lines": [
+        "Either বা Neither দেখলে or বা nor-এর পরের শব্দ খোঁজো",
+        "Each এলে verb একবচন — of দেখে বিভ্রান্ত হয়ো না"
+      ],
+      "vo": "একটা মনে রাখার চাবি: কাছের জন, verb তার সাথে। Either বা Neither দেখলে or বা nor-এর পরের শব্দটা খোঁজো। আর Each এলে verb একবচন, of দেখে বিভ্রান্ত হয়ো না।",
+      "frames": 409
+    },
+    {
+      "type": "quizQ",
+      "q": "Neither the boys nor Rahim ___ coming today.",
+      "o": [
+        "is",
+        "are",
+        "have",
+        "be"
+      ],
+      "a": 0,
+      "hold": 150,
+      "vo": "এবার তোমার পালা। Neither the boys nor Rahim ___ coming today। খালি জায়গায় কোন verb বসবে? nor-এর পরের শব্দটা দেখো, তারপর উত্তর বলো। ভাবার জন্য একটু সময় নাও।",
+      "frames": 383
+    },
+    {
+      "type": "quizA",
+      "q": "Neither the boys nor Rahim ___ coming today.",
+      "o": [
+        "is",
+        "are",
+        "have",
+        "be"
+      ],
+      "a": 0,
+      "ex": "nor-এর পরে Rahim একবচন, তাই is",
+      "vo": "সঠিক উত্তর ক, is। nor-এর পরে Rahim একবচন, তাই is। are লিখলে তুমি the boys-কে কাছে ধরে নিয়েছ, সেটা ভুল।",
+      "frames": 280
+    },
+    {
+      "type": "recap",
+      "items": [
+        "Each সবসময় একবচন — verb একবচন বসাও",
+        "Each of + বহুবচন হলেও verb একবচন থাকে",
+        "Either / Neither: verb-এর ঠিক আগের কর্তার সাথে মেলাও",
+        "The number of → is; A number of → are"
+      ],
+      "vo": "আজ শিখলাম: Each সবসময় একবচন ধরে verb বসাও। Either বা Neither হলে verb-এর ঠিক আগের কর্তা দেখো। The number of একবচন, A number of বহুবচন।",
+      "frames": 375
+    },
+    {
+      "type": "outro",
+      "head": "পরের পাঠ: Collective noun ও along with/as well as",
+      "vo": "পরের পাঠে দেখব, team বা committee-র মতো দলের নাম কর্তা হলে verb কী হয়। আর along with বা as well as যোগ হলে কর্তা বদলায় কি না।",
+      "frames": 283
+    }
+  ],
+  "page": {
+    "lede": "এই পাঠ শেষে তুমি Each, Either/Neither, আর The number of / A number of দেখে ঠিক verb বসাতে পারবে।",
+    "explain": [
+      "Subject-Verb Agreement মানে কর্তা একবচন হলে verb একবচন, বহুবচন হলে verb বহুবচন। বাংলায় এই নিয়ম সহজ, কিন্তু ইংরেজিতে কর্তা আর verb-এর মাঝে অনেক শব্দ এসে বিভ্রান্ত করে।",
+      "Each এবং Every সবসময় একবচন। Each একা কর্তা হলে verb একবচন: Each boy is ready। Each-এর পর of আর বহুবচন শব্দ এলেও verb একবচনই থাকে: Each of the boys is ready, কারণ কর্তা Each।",
+      "Either … or এবং Neither … nor-এ verb মেলে verb-এর ঠিক আগের কর্তার সাথে। Either Rahim or the boys are; Either the boys or Rahim is।",
+      "The number of + বহুবচন শব্দ হলে কর্তা হলো number, তাই verb একবচন: The number of students is large। A number of + বহুবচন শব্দ হলে verb বহুবচন: A number of students are present। The আর A-এর পার্থক্য খেয়াল করো।",
+      "নিশ্চিত না হলে কর্তাটা আলাদা করে ভাবো: এটা একজন নাকি অনেকজন? কর্তা ঠিক করার পর verb বসাও।"
+    ],
+    "terms": [
+      {
+        "t": "Subject (কর্তা)",
+        "d": "বাক্যে যে কাজ করে, বা যার সম্পর্কে বলা হয়।"
+      },
+      {
+        "t": "Verb (ক্রিয়া)",
+        "d": "কর্তার কাজ বা অবস্থা বোঝায়; কর্তার সংখ্যার সাথে মিলতে হয়।"
+      },
+      {
+        "t": "Each / Every",
+        "d": "প্রতিটি। সবসময় একবচন ধরে verb বসে।"
+      },
+      {
+        "t": "Either / Neither",
+        "d": "Either = দুটোর যেকোনো একটি; Neither = দুটোর কোনোটিই নয়।"
+      },
+      {
+        "t": "The number of / A number of",
+        "d": "The number of = সংখ্যাটি (একবচন); A number of = অনেক (বহুবচন)।"
+      },
+      {
+        "t": "কাছের কর্তা (nearer subject)",
+        "d": "verb-এর ঠিক আগের কর্তা; Either/Neither…or/nor-এ verb এর সাথে মেলে।"
+      }
+    ],
+    "formulas": [
+      "Each + একবচন noun + একবচন verb",
+      "Each of + বহুবচন noun + একবচন verb",
+      "Either/Neither … or/nor → verb কাছের কর্তা অনুসারে",
+      "The number of → একবচন verb; A number of → বহুবচন verb"
+    ],
+    "examples": [
+      {
+        "q": "Each of the boys ___ ready. (is / are)",
+        "steps": [
+          "কর্তা কে? Each (of-এর আগে)",
+          "Each একবচন, তাই verb একবচন",
+          "of-এর পরের boys verb ঠিক করে না"
+        ],
+        "ans": "is"
+      },
+      {
+        "q": "Either Rahim or the boys ___ late. (is / are)",
+        "steps": [
+          "দুটো কর্তা: Rahim আর the boys",
+          "verb-এর ঠিক আগের কর্তা: the boys (বহুবচন)",
+          "তাই verb are"
+        ],
+        "ans": "are"
+      }
+    ],
+    "tips": [
+      "Each দেখলে মনে মনে বলো 'একজন একজন' — verb একবচন।",
+      "Either বা Neither দেখলে or/nor-এর পরের শব্দে টোকা দাও।",
+      "The number of → is; A number of → are। প্রথম শব্দটাই চাবি।",
+      "নিশ্চিত না হলে of-এর আগের শব্দটাই কর্তা কি না দেখো।"
+    ],
+    "traps": [
+      {
+        "trap": "Each of the boys are ready",
+        "fix": "কর্তা Each; of-এর পরের শব্দ verb ঠিক করে না। verb is।"
+      },
+      {
+        "trap": "The number of students are large",
+        "fix": "কর্তা number (একবচন)। verb is। A number of হলেই are।"
+      },
+      {
+        "trap": "Neither Rahim nor the boys is late",
+        "fix": "nor-এর ঠিক আগের কর্তা the boys — verb are।"
+      }
+    ],
+    "story": {
+      "title": "নোটিশ বোর্ড",
+      "kind": "fiction",
+      "text": "রাফি স্কুলের নোটিশ বোর্ডে একটা ইংরেজি নোটিশ পড়ল: Each of the students brings an ID card। পাশে দাঁড়িয়ে থাকা বন্ধু সাদী বলল, Each হলো আসল কর্তা। of-এর পরে অনেক students থাকলেও তা verb ঠিক করে না। রাফি এবার নোটিশের verb-টা খেয়াল করল: brings, একবচন। সে বুঝল, Each দেখলে কর্তা একবচন ধরে নিতে হয়। এরপর থেকে সে ইংরেজি লেখার সময় আর of দেখে বিভ্রান্ত হয় না।",
+      "lesson": "Each কর্তা একবচন — of-এর পরের বহুবচন শব্দ দেখে verb ঠিক কোরো না"
+    },
+    "mcq": [
+      {
+        "q": "Each of the students ___ present.",
+        "o": [
+          "are",
+          "is",
+          "were",
+          "be"
+        ],
+        "a": 1,
+        "ex": "কর্তা Each (একবচন), তাই is"
+      },
+      {
+        "q": "Neither Rahim nor his friends ___ going.",
+        "o": [
+          "is",
+          "am",
+          "has",
+          "are"
+        ],
+        "a": 3,
+        "ex": "nor-এর ঠিক আগের কর্তা his friends (বহুবচন), তাই are"
+      },
+      {
+        "q": "The number of players ___ large.",
+        "o": [
+          "are",
+          "were",
+          "have",
+          "is"
+        ],
+        "a": 3,
+        "ex": "The number of-এর কর্তা number (একবচন), তাই is"
+      },
+      {
+        "q": "A number of books ___ on the table.",
+        "o": [
+          "are",
+          "was",
+          "has",
+          "is"
+        ],
+        "a": 0,
+        "ex": "A number of-এর পরে বহুবচন; verb বহুবচন are"
+      },
+      {
+        "q": "Either the teacher or the students ___ responsible.",
+        "o": [
+          "am",
+          "is",
+          "have",
+          "are"
+        ],
+        "a": 3,
+        "ex": "verb-এর ঠিক আগের কর্তা the students (বহুবচন), তাই are"
+      },
+      {
+        "q": "Either the boys or Rahim ___ late.",
+        "o": [
+          "are",
+          "be",
+          "is",
+          "have"
+        ],
+        "a": 2,
+        "ex": "verb-এর ঠিক আগের কর্তা Rahim (একবচন), তাই is"
+      },
+      {
+        "q": "Every student ___ a pen.",
+        "o": [
+          "have",
+          "has",
+          "had",
+          "are"
+        ],
+        "a": 1,
+        "ex": "Every একবচন ধরে verb has"
+      },
+      {
+        "q": "কোনটি ভুল বাক্য?",
+        "o": [
+          "Each of them is ready.",
+          "Neither of us is late.",
+          "The number of boys are large.",
+          "A number of boys are here."
+        ],
+        "a": 2,
+        "ex": "The number of-এর কর্তা number, তাই verb is হওয়া উচিত"
+      },
+      {
+        "q": "Each of the three rooms ___ clean.",
+        "o": [
+          "is",
+          "are",
+          "have",
+          "were"
+        ],
+        "a": 0,
+        "ex": "Each একবচন কর্তা, তাই is"
+      },
+      {
+        "q": "Either you or I ___ going.",
+        "o": [
+          "is",
+          "am",
+          "are",
+          "be"
+        ],
+        "a": 1,
+        "ex": "verb-এর ঠিক আগের কর্তা I, তাই am"
+      }
+    ],
+    "diag": [
+      {
+        "q": "Each boy ___ tall.",
+        "o": [
+          "is",
+          "are",
+          "be",
+          "have"
+        ],
+        "a": 0,
+        "ex": "Each একা কর্তা, তাই verb একবচন is"
+      },
+      {
+        "q": "A number of cars ___ parked here.",
+        "o": [
+          "is",
+          "are",
+          "was",
+          "has"
+        ],
+        "a": 1,
+        "ex": "A number of-এর পরে বহুবচন, তাই verb are"
+      }
+    ]
+  },
+  "review": {
+    "checks_failed": [],
+    "blind": []
+  },
+  "engine": 2,
+  "track": "adm-eng",
+  "map": [
+    "Each, Either, Neither, Number of",
+    "Collective noun ও along with/as well as"
+  ],
+  "no": 0,
+  "voice": "VixjjTLMa0rgjbAS8LTX",
+  "bookins": "none"
+}

@@ -1,0 +1,687 @@
+{
+  "id": "j8e-c3-3",
+  "course": "৮ম শ্রেণির English Grammar",
+  "chapter": "Articles, linking words and Possessives",
+  "lessonNo": "পাঠ ৩",
+  "title": "Possessives",
+  "next": "অধ্যায়ের যাচাই ও সৃজনশীল অনুশীলন",
+  "checks": [
+    [
+      "3+4",
+      7,
+      "possessive adjective: my, your, his, her, its, our, their — ৭টি"
+    ],
+    [
+      "3+4",
+      7,
+      "possessive pronoun: mine, yours, his, hers, its, ours, theirs — ৭টি"
+    ],
+    [
+      "5+3",
+      8,
+      "Lesson 4, Exercise 1 — ৮টি বাক্য"
+    ],
+    [
+      "2+4",
+      6,
+      "Lesson 4, Exercise 2 — ৬টি ফাঁকা"
+    ],
+    [
+      "82+6",
+      88,
+      "পৃষ্ঠা ৮৮ — possessive pronoun-এ অ্যাপোস্ট্রফি লাগে না"
+    ],
+    [
+      "2*2",
+      4,
+      "প্রতিটি MCQ-তে ৪টি অপশন"
+    ]
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "ভাবো তো…",
+      "q": "'Rahim book' নাকি 'Rahim's book'?",
+      "vo": "ধরো, তোমার বন্ধু রহিমের একটা বই আছে। ইংরেজিতে বলতে চাও, এটা রহিমের বই। তুমি কী লিখবে? Rahim book, নাকি Rahim's book? মনে মনে একটা বেছে নাও। পাঠের শেষে আবার ফিরে আসব।",
+      "frames": 405
+    },
+    {
+      "type": "title",
+      "kicker": "ইংরেজি ব্যাকরণ · অধ্যায় ৩ · পাঠ ৩",
+      "title": "Possessives — কার জিনিস?",
+      "sub": "কার বই, কার গাড়ি, কার বাড়ি — ইংরেজিতে কীভাবে বলবে",
+      "vo": "আজকের পাঠ Possessives। সহজ কথায়, কার জিনিস, সেটা বোঝানোর ইংরেজি। এটা তিন ধাপে শিখব: আগে নামের রূপ বদলানো, তারপর বিশেষণ আর সর্বনাম।",
+      "frames": 346
+    },
+    {
+      "type": "predict",
+      "q": "রহিমের বই বোঝাতে কোনটা ঠিক?",
+      "o": [
+        "Rahim book",
+        "Rahim's book",
+        "Rahims book"
+      ],
+      "a": 1,
+      "hold": 120,
+      "vo": "থামো, আগে নিজে ভাবো। এক নম্বর, Rahim book। দুই নম্বর, Rahim's book। তিন নম্বর, Rahims book। রহিমের বই বোঝাতে কোনটা? উত্তরটা মনে মনে ঠিক করে ফেলো।",
+      "frames": 391
+    },
+    {
+      "type": "table",
+      "head": "নামের রূপ বদলায় — এক নজরে",
+      "cols": [
+        "শব্দ",
+        "Possessive",
+        "নিয়ম"
+      ],
+      "rows": [
+        [
+          "Rahim",
+          "Rahim's",
+          "একক noun → 's"
+        ],
+        [
+          "boys",
+          "boys'",
+          "s-শেষ বহুবচন → শুধু '"
+        ],
+        [
+          "children",
+          "children's",
+          "অনিয়মিত বহুবচন → 's"
+        ],
+        [
+          "men",
+          "men's",
+          "অনিয়মিত বহুবচন → 's"
+        ]
+      ],
+      "hl": [
+        [
+          0,
+          1
+        ]
+      ],
+      "note": "এই নতুন রূপকে বলি possessive noun",
+      "vo": "দেখো, Rahim-এর শেষে অ্যাপোস্ট্রফি আর s বসে গেল, Rahim's। নাম বা একক noun-এর জন্য এটাই নিয়ম। নিচের সারিতে boys। s-এ শেষ বহুবচনে শুধু অ্যাপোস্ট্রফি বসে। বলো তো, boys's লিখলে কী হয়? ভুল হয়। children আর men-এর মতো অনিয়মিত বহুবচনে আবার 's।",
+      "frames": 642
+    },
+    {
+      "type": "steps",
+      "head": "উদাহরণ — ফাঁকা ভরো",
+      "given": "I met ___ sister yesterday. (Moin)",
+      "lines": [
+        {
+          "t": "কার বোন? — Moin-এর",
+          "why": "মালিক কে, আগে বের করো"
+        },
+        {
+          "t": "Moin একক নাম",
+          "why": "একক noun → 's"
+        },
+        {
+          "t": "Moin's sister",
+          "why": "ফাঁকায় বসাও"
+        },
+        {
+          "t": "I met Moin's sister yesterday.",
+          "why": "বাক্য সম্পূর্ণ"
+        }
+      ],
+      "vo": "উদাহরণে আসি। ফাঁকায় কী বসবে? প্রথমে প্রশ্ন করো, বোনটা কার? মইনের। মইন একজন মানুষ, একক নাম। তাই শেষে 's বসবে। ধাপে ধাপে ভাবলে ভুল হবে না।",
+      "frames": 383
+    },
+    {
+      "type": "compare",
+      "head": "বিশেষণ না সর্বনাম? পার্থক্য দেখো",
+      "left": {
+        "title": "Possessive Adjective",
+        "items": [
+          "পরে একটা noun থাকে",
+          "my book, her bag, our house",
+          "noun-এর আগে বসে মালিক বোঝায়"
+        ],
+        "tone": "plain"
+      },
+      "right": {
+        "title": "Possessive Pronoun",
+        "items": [
+          "noun-এর জায়গায় একা বসে",
+          "This book is mine.",
+          "পরে কোনো noun থাকে না"
+        ],
+        "tone": "plain"
+      },
+      "vo": "এবার দুটো আলাদা দল। প্রথম দল, possessive adjective: my, your, his, her, its, our, their। এদের পরে সবসময় একটা noun থাকে, যেমন my book। দ্বিতীয় দল, possessive pronoun: mine, yours, his, hers, its, ours, theirs। এরা noun-এর জায়গায় একা দাঁড়ায়। his আর its দুই দলেই আছে, তাই বাক্য দেখে ঠিক করবে।",
+      "frames": 821
+    },
+    {
+      "type": "predict",
+      "q": "'Is that Jalal's car?' — উত্তরে কোনটি ঠিক?",
+      "o": [
+        "No, it's my car.",
+        "No, it's mine.",
+        "No, it's me."
+      ],
+      "a": 1,
+      "hold": 120,
+      "vo": "থামো, ভাবো। প্রশ্ন হলো, ওটা কি জালালের গাড়ি? উত্তর কী হবে? এক নম্বর, No, it's my car। দুই নম্বর, No, it's mine। তিন নম্বর, No, it's me। মনে মনে বেছে নাও।",
+      "frames": 433
+    },
+    {
+      "type": "steps",
+      "head": "উত্তর ধাপে ধাপে",
+      "given": "Is that Jalal's car? — pronoun দিয়ে উত্তর দাও",
+      "lines": [
+        {
+          "t": "Jalal's car = জালালের গাড়ি",
+          "why": "পুরো কথাটা একটা noun phrase"
+        },
+        {
+          "t": "এর জায়গায় pronoun",
+          "why": "বারবার noun বললে বাক্য ভারী"
+        },
+        {
+          "t": "mine (= my car)",
+          "why": "car বাদ, mine বসাও"
+        },
+        {
+          "t": "No, it's mine.",
+          "why": "it's মানে it is"
+        }
+      ],
+      "vo": "এই প্রশ্নের উত্তর দিই ধাপে ধাপে। জালালের গাড়ি, পুরো কথাটা একটা noun phrase। এর জায়গায় বসাও একটা pronoun। my car না বলে বলো mine। তাই উত্তর: No, it's mine। এখানে it's মানে it is।",
+      "frames": 462
+    },
+    {
+      "type": "story",
+      "title": "একই রঙের দুটো ব্যাগ",
+      "kind": "fiction",
+      "panels": [
+        {
+          "text": "ক্লাস শেষে রহিম আর করিমের হাতে একই রঙের দুটো ব্যাগ।",
+          "draw": [
+            "person",
+            "person"
+          ]
+        },
+        {
+          "text": "ব্যাগের খাতায় লেখা Rahim's book — মানে বইটা রহিমের।",
+          "draw": "book"
+        },
+        {
+          "text": "করিম বুঝল, নামের শেষে 's মানে মালিকানা।",
+          "draw": "question"
+        }
+      ],
+      "lesson": "নামের শেষে 's বসালে মালিকানা বোঝায়।",
+      "lessonAt": 0.8,
+      "vo": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। এটা একটা কাল্পনিক গল্প। রহিম আর করিমের দুটো একই রঙের ব্যাগ। খাতার ওপর লেখা Rahim's book। করিম বুঝল, নামের পরে 's মানে এটা রহিমের। এই গল্প থেকে আমরা পাই, নামের পরে 's বসালে জিনিসটা কার, তা বোঝা যায়।",
+      "frames": 609
+    },
+    {
+      "type": "memory",
+      "head": "মনে রাখার চাবি",
+      "big": "noun আছে? adjective · নেই? pronoun",
+      "lines": [
+        "This is my book. — book আছে, তাই adjective",
+        "This book is mine. — noun নেই, তাই pronoun"
+      ],
+      "vo": "একটা চাবি মনে রাখো। বাক্যে পরে যদি noun থাকে, তাহলে possessive adjective, যেমন my book। আর noun না থাকলে একা বসে আছে, তাহলে possessive pronoun, যেমন This book is mine। আরেকটা কথা: it's মানে it is, আর its মানে তার।",
+      "frames": 556
+    },
+    {
+      "type": "book",
+      "page": 88,
+      "book": "English Grammar — অষ্টম শ্রেণি",
+      "title": "Possessives",
+      "marks": [
+        {
+          "phrase": "Possessive pronouns generally do not use an apostrophe to indicate possession.",
+          "kind": "underline",
+          "note": "pronoun-এ অ্যাপোস্ট্রফি লাগে না",
+          "n": 1,
+          "c": "r",
+          "at": 0.3,
+          "boxes": [
+            [
+              0.1047,
+              0.4239,
+              0.7762,
+              0.0163
+            ],
+            [
+              0.1041,
+              0.4493,
+              0.1122,
+              0.0158
+            ]
+          ],
+          "score": 1.0
+        },
+        {
+          "phrase": "mine, yours, his, hers, its, ours, theirs",
+          "kind": "hl",
+          "note": "এগুলো possessive pronoun",
+          "n": 2,
+          "c": "y",
+          "at": 0.7,
+          "boxes": [
+            [
+              0.2182,
+              0.2062,
+              0.3994,
+              0.0163
+            ]
+          ],
+          "score": 1.0
+        }
+      ],
+      "vo": "তোমার বই খোলো, পৃষ্ঠা অষ্টাশি। প্রথম লাইনটা দেখো, pronoun-এ অ্যাপোস্ট্রফি লাগে না। এরপর হলুদ দাগ দেওয়া শব্দগুলো: mine, yours, his, hers, its, ours, theirs। এরা possessive pronoun। এদের নাম মনে রাখো।",
+      "frames": 556,
+      "img": "book/p93.jpg",
+      "ar": 0.7632,
+      "pdf": 93
+    },
+    {
+      "type": "khata",
+      "stem": "রহিম ও নাদিয়া ভাইবোন। তাদের বাবা একজন শিক্ষক। রহিমের বই নীল, নাদিয়ার বই লাল। বাড়িটা তাদের।",
+      "parts": [
+        {
+          "k": "ক",
+          "m": 1,
+          "q": "'Rahim's' কী ধরনের possessive?",
+          "lines": [
+            {
+              "t": "possessive noun",
+              "k": "ans",
+              "tick": 1
+            }
+          ]
+        },
+        {
+          "k": "খ",
+          "m": 2,
+          "q": "'their' কেন possessive adjective? ব্যাখ্যা করো।",
+          "lines": [
+            {
+              "t": "Their father is a teacher.",
+              "k": "label"
+            },
+            {
+              "t": "পরে 'father' noun আছে",
+              "tick": 1
+            },
+            {
+              "t": "তাই possessive adjective",
+              "k": "ans",
+              "tick": 1
+            }
+          ],
+          "miss": {
+            "line": 1,
+            "t": "পরের noun-এর উল্লেখ না থাকলে এখানে নম্বর কাটে"
+          }
+        },
+        {
+          "k": "গ",
+          "m": 3,
+          "q": "'The house is theirs' — 'theirs' কী ধরনের?",
+          "lines": [
+            {
+              "t": "The house is theirs.",
+              "k": "label"
+            },
+            {
+              "t": "পরে কোনো noun নেই",
+              "tick": 1
+            },
+            {
+              "t": "noun-এর জায়গায় বসেছে",
+              "tick": 1
+            },
+            {
+              "t": "possessive pronoun",
+              "k": "ans",
+              "tick": 1
+            }
+          ],
+          "miss": {
+            "line": 1,
+            "t": "'noun নেই' যুক্তি না দিলে এখানে নম্বর কাটে"
+          }
+        },
+        {
+          "k": "ঘ",
+          "m": 4,
+          "q": "Rahim's, their ও theirs — তিনটির তুলনা করো।",
+          "lines": [
+            {
+              "t": "Rahim's — noun + 's (একক নাম)",
+              "tick": 1
+            },
+            {
+              "t": "their — adjective, পরে noun আছে",
+              "tick": 1
+            },
+            {
+              "t": "theirs — pronoun, পরে noun নেই",
+              "tick": 1
+            },
+            {
+              "t": "সিদ্ধান্ত: মালিকানা এক, রূপ আলাদা",
+              "k": "ans",
+              "tick": 1
+            }
+          ],
+          "miss": {
+            "line": 2,
+            "t": "তুলনা না করে শুধু সংজ্ঞা লিখলে নম্বর কাটে"
+          }
+        }
+      ],
+      "key": {
+        "title": "যেকোনো প্রশ্নে খাটে",
+        "items": [
+          "পেছনে noun আছে? → possessive adjective",
+          "noun নেই, একা বসেছে? → possessive pronoun",
+          "একক noun → 's, s-শেষ বহুবচন → শুধু '",
+          "it's = it is; its = তার"
+        ],
+        "at": 0.84
+      },
+      "vo": "এবার খাতার পাতায় উত্তর লিখে দেখাই। উদ্দীপকটা ভালো করে পড়ো। ক-তে এক লাইনে উত্তর, এক নম্বর। খ-তে কারণসহ ব্যাখ্যা, দুই নম্বর। গ-তে ধাপে ধাপে যুক্তি, তিন নম্বর। ঘ-তে তুলনা করে সিদ্ধান্ত, চার নম্বর। যুক্তি না লিখলে পরীক্ষক নম্বর কাটেন।",
+      "frames": 581
+    },
+    {
+      "type": "quizQ",
+      "q": "'The ___ room is upstairs.' (children) — ফাঁকে কোনটি বসবে?",
+      "o": [
+        "children",
+        "childrens",
+        "children's",
+        "childrens'"
+      ],
+      "a": 2,
+      "hold": 150,
+      "vo": "এবার তোমার পালা। বাক্যটা পড়ো: The ___ room is upstairs। ফাঁকে children বসাতে হবে, তবে মালিকানা বোঝাতে। চারটার মধ্যে সঠিক কোনটি? একটু ভাবো।",
+      "frames": 346
+    },
+    {
+      "type": "quizA",
+      "q": "'The ___ room is upstairs.' (children) — ফাঁকে কোনটি বসবে?",
+      "o": [
+        "children",
+        "childrens",
+        "children's",
+        "childrens'"
+      ],
+      "a": 2,
+      "ex": "children অনিয়মিত বহুবচন, শেষে s নেই → 's",
+      "vo": "সঠিক উত্তর তৃতীয়টি, children's। Children একটা অনিয়মিত বহুবচন, এর শেষে s নেই। তাই 's বসে। childrens লিখলে বা childrens' লিখলে ভুল হবে।",
+      "frames": 350
+    },
+    {
+      "type": "recap",
+      "items": [
+        "একক noun-এর শেষে 's: Rahim's book",
+        "s-শেষ বহুবচনে শুধু ': boys' bag",
+        "পেছনে noun → possessive adjective (my book)",
+        "noun নেই, একা → possessive pronoun (mine)"
+      ],
+      "vo": "আজ চারটা কথা মনে রাখো। নামে 's বসিয়ে মালিকানা বোঝাও। s-শেষ বহুবচনে শুধু অ্যাপোস্ট্রফি। পেছনে noun থাকলে adjective, না থাকলে pronoun। পরের পাঠে অধ্যায়টা একসাথে ঝালিয়ে নেব।",
+      "frames": 419
+    }
+  ],
+  "page": {
+    "lede": "এই পাঠ শেষে তুমি বুঝবে কার জিনিস বোঝাতে noun, বিশেষণ আর সর্বনামের কোন রূপ বসাতে হয়।",
+    "explain": [
+      "ধরো, রহিমের একটা নীল বই আছে। ইংরেজিতে 'রহিমের বই' বলতে গেলে শব্দের মধ্যেই মালিকানা বোঝাতে হয়। এর জন্য ইংরেজিতে বিশেষ রূপ আছে, একে বলে Possessives।",
+      "প্রথমে noun-এর রূপ। একক noun বা নাম হলে শেষে অ্যাপোস্ট্রফি আর s বসে: Rahim's book। s-এ শেষ বহুবচনে শুধু অ্যাপোস্ট্রফি: boys' bag। অনিয়মিত বহুবচনে আবার 's: children's room।",
+      "এরপর শব্দ দুটো দল: possessive adjective আর possessive pronoun। দুটোই 'কার' বোঝায়, কিন্তু কাজ আলাদা। Adjective-এর পরে একটা noun থাকে, যেমন my book। Pronoun নিজে দাঁড়ায়, যেমন This book is mine।",
+      "একটা ভুলও ভাঙি। অনেকে ভাবে it's আর its একই। আসলে it's মানে it is বা it has, আর its মানে তার। তাই লিখবে The cat wagged its tail, it's নয়।",
+      "বইয়ের অনুশীলনে দেখবে বাক্যে ফাঁকা জায়গা থাকে আর কয়েকটা শব্দ দেওয়া থাকে। কোন রূপ বসবে, তা ঠিক করো পেছনে noun আছে কি না দেখে।"
+    ],
+    "terms": [
+      {
+        "t": "Possessive noun",
+        "d": "নামের বা noun-এর শেষে 's (বা শুধু ') যোগ করে যে রূপ মালিকানা বোঝায়।"
+      },
+      {
+        "t": "Possessive adjective",
+        "d": "my, your, his, her, its, our, their — পরের noun-এর আগে বসে তার মালিক বোঝায়।"
+      },
+      {
+        "t": "Possessive pronoun",
+        "d": "mine, yours, his, hers, its, ours, theirs — noun-এর জায়গায় একা বসে।"
+      },
+      {
+        "t": "Apostrophe ( ' )",
+        "d": "শব্দের শেষে বা মাঝে বসা ছোট উপরের চিহ্ন; possessive noun বানাতে ব্যবহার হয়।"
+      },
+      {
+        "t": "Irregular plural",
+        "d": "এমন বহুবচন যার শেষে s নেই, যেমন children, men, women। এদের possessive-এ 's বসে।"
+      }
+    ],
+    "formulas": [
+      "একক noun: noun + 's → Rahim's book",
+      "s-শেষ বহুবচন: noun-s + ' → boys' bag",
+      "অনিয়মিত বহুবচন: children + 's → children's room"
+    ],
+    "examples": [
+      {
+        "q": "'The ___ bag is heavy.' (girls) — ফাঁকে কী বসবে?",
+        "steps": [
+          "girls হলো বহুবচন, শেষে s আছে",
+          "তাই শুধু অ্যাপোস্ট্রফি যোগ করি",
+          "girls' bag"
+        ],
+        "ans": "girls' bag"
+      },
+      {
+        "q": "'Whose bag is this?' — উত্তর: এটা নাদিয়ার ব্যাগ। pronoun দিয়ে বলো।",
+        "steps": [
+          "Nadia's bag = noun phrase",
+          "noun phrase-এর জায়গায় pronoun: hers (মেয়েলি)",
+          "উত্তর: It is hers."
+        ],
+        "ans": "It is hers."
+      }
+    ],
+    "tips": [
+      "অনেকে boys's লেখে। s-এ শেষ বহুবচনে শুধু অ্যাপোস্ট্রফি বসে: boys'।",
+      "it's মানে it is বা it has; its মানে তার। দুটো এক নয়।",
+      "Pronoun-এ অ্যাপোস্ট্রফি বসে না: hers, ours, theirs — hers' লেখা ভুল।"
+    ],
+    "story": {
+      "title": "একই রঙের দুটো ব্যাগ",
+      "kind": "fiction",
+      "text": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। এটা একটা কাল্পনিক গল্প। ক্লাস শেষে রহিম আর করিমের হাতে একই রঙের দুটো ব্যাগ। বাড়ি ফিরে রহিম ব্যাগ খুলে দেখে খাতার ওপর নাম লেখা, Rahim's book। কোন বই কার, তা বোঝাতে নামের শেষে 's বসানো হয়েছে। করিম সেটা দেখে নিজের খাতায় লিখল Karim's book। পরদিন দুজনেই নিজের নিজের ব্যাগ ঠিক করে নিল। এই গল্প থেকে শিখলাম, নামের পরে 's বসালে বোঝা যায় জিনিসটা কার।",
+      "lesson": "একক নামের শেষে 's বসালে তা মালিকানা বোঝায়, এটাই possessive noun-এর মূল কথা।",
+      "source": ""
+    },
+    "mcq": [
+      {
+        "q": "'Rahim's' কী ধরনের শব্দ?",
+        "o": [
+          "possessive noun",
+          "possessive adjective",
+          "possessive pronoun",
+          "article"
+        ],
+        "a": 0,
+        "ex": "নামের সাথে 's যোগ হয়েছে, তাই possessive noun।"
+      },
+      {
+        "q": "'___ mother is a doctor.' (she) — ফাঁকে কোনটি?",
+        "o": [
+          "She",
+          "Her",
+          "Hers",
+          "Her's"
+        ],
+        "a": 1,
+        "ex": "Her mother — পরে mother noun আছে, তাই possessive adjective।"
+      },
+      {
+        "q": "কোনটি সঠিক?",
+        "o": [
+          "the boy's bags",
+          "the boy' bag",
+          "the boys's bag",
+          "the boys' bag"
+        ],
+        "a": 3,
+        "ex": "boys বহুবচন ও s-এ শেষ, তাই শুধু অ্যাপোস্ট্রফি।"
+      },
+      {
+        "q": "'The cat wagged ___ tail.' — ফাঁকে কোনটি?",
+        "o": [
+          "it's",
+          "its",
+          "it",
+          "it is"
+        ],
+        "a": 1,
+        "ex": "its = তার (possessive); it's = it is, তাই এখানে বসে না।"
+      }
+    ],
+    "multi": [
+      {
+        "stmts": [
+          "Rahim's ও Karim's দুটোই possessive noun।",
+          "Mine ও yours possessive adjective।",
+          "Their father possessive adjective।"
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও ii",
+          "i ও iii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "a": 1,
+        "ex": "mine ও yours pronoun, তাই ii ভুল।"
+      },
+      {
+        "stmts": [
+          "its ও it's একই অর্থ বোঝায়।",
+          "theirs-এর পরে কোনো noun বসে না।",
+          "children's অনিয়মিত বহুবচনের possessive।"
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও ii",
+          "i ও iii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "a": 2,
+        "ex": "its = তার, it's = it is; তাই i ভুল।"
+      }
+    ],
+    "shared": {
+      "stem": "Nadia, Rima and Tanvir are classmates. Nadia's pen is red. Their teacher's name is Mr. Karim. Their bags are on the bench.",
+      "items": [
+        {
+          "q": "কোন শব্দটি possessive noun?",
+          "o": [
+            "Nadia",
+            "Nadia's",
+            "red",
+            "pen"
+          ],
+          "a": 1,
+          "ex": "Nadia's — নামের শেষে 's আছে, তাই possessive noun।"
+        },
+        {
+          "q": "'Their teacher' — 'their' কী ধরনের শব্দ?",
+          "o": [
+            "possessive pronoun",
+            "possessive adjective",
+            "possessive noun",
+            "article"
+          ],
+          "a": 1,
+          "ex": "পরে teacher noun আছে, তাই possessive adjective।"
+        }
+      ]
+    },
+    "cq": {
+      "stem": "রহিম, নাদিয়া ও তানভীর তিন ভাইবোন। তাদের মা একজন ডাক্তার। রহিমের স্কুলব্যাগ নীল, নাদিয়ার ব্যাগ লাল। তানভীর বলল, 'বইটা আমারই'।",
+      "parts": [
+        {
+          "k": "ক",
+          "q": "Possessive noun কাকে বলে?",
+          "marks": 1,
+          "ans": "যে noun-এর শেষে 's বা শুধু ' যোগ করে মালিকানা বোঝানো হয়, তাকে possessive noun বলে।"
+        },
+        {
+          "k": "খ",
+          "q": "'তাদের মা' বাক্যাংশে 'their' কেন possessive adjective?",
+          "marks": 2,
+          "ans": "'their' পরের noun 'mother'-এর আগে বসে মালিকানা বোঝায়। পরে noun আছে, তাই possessive adjective।"
+        },
+        {
+          "k": "গ",
+          "q": "'রহিমের স্কুলব্যাগ' ইংরেজিতে লেখো।",
+          "marks": 3,
+          "ans": "প্রদত্ত: রহিম, স্কুলব্যাগ। আমরা জানি: একক noun-এর শেষে 's। সমাধান: Rahim + 's + school bag। উত্তর: Rahim's school bag।"
+        },
+        {
+          "k": "ঘ",
+          "q": "'বইটা আমারই' ও 'এটা আমার বই' — দুটোর তুলনা করো।",
+          "marks": 4,
+          "ans": "তুলনা: 'আমার বই' = my book; my-এর পরে noun আছে, তাই possessive adjective। 'আমারই' = mine; পরে noun নেই, তাই possessive pronoun। সিদ্ধান্ত: মালিকানা একই, ব্যবহার আলাদা।"
+        }
+      ]
+    },
+    "diag": [
+      {
+        "q": "'Rahim's book' — 's যোগ হয়ে কী বোঝানো হয়েছে?",
+        "o": [
+          "মালিকানা",
+          "সংখ্যা",
+          "কাল",
+          "প্রশ্ন"
+        ],
+        "a": 0,
+        "ex": "নামের শেষে 's মালিকানা বোঝায়।"
+      },
+      {
+        "q": "'My' কী ধরনের শব্দ?",
+        "o": [
+          "article",
+          "possessive pronoun",
+          "possessive adjective",
+          "linking word"
+        ],
+        "a": 2,
+        "ex": "my পরের noun-এর আগে বসে মালিকানা বোঝায়, তাই possessive adjective।"
+      }
+    ]
+  },
+  "review": {
+    "checks_failed": [],
+    "blind": [
+      {
+        "where": "mcq:2",
+        "q": "কোনটি সঠিক?",
+        "unclear": true
+      }
+    ],
+    "judged": true,
+    "judge": {
+      "kept": 0,
+      "fixed": [],
+      "open": [
+        {
+          "where": "mcq:2",
+          "q": "কোনটি সঠিক?",
+          "why": "'the boys' bag' (একাধিক ছেলের একটি ব্যাগ) ব্যাকরণগতভাবে সঠিক, কিন্তু 'the boy's bags' (একটি ছেলের একাধিক ব্যাগ)-ও সঠিক, তাই প্রশ্নটি অস্পষ্ট।"
+        }
+      ]
+    }
+  }
+}

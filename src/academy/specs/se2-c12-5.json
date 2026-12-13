@@ -1,0 +1,539 @@
+{
+  "id": "se2-c12-5",
+  "course": "এসএসসি English 2nd Paper (Grammar)",
+  "chapter": "The Passive",
+  "lessonNo": "পাঠ ৫",
+  "title": "Passive প্রয়োগ — নির্দেশনা, ব্রোশিউর ও প্রশ্নোত্তর",
+  "next": "অধ্যায়ের যাচাই ও সৃজনশীল অনুশীলন",
+  "checks": [
+    [
+      "12",
+      12,
+      "অধ্যায় ১২"
+    ],
+    [
+      "5",
+      5,
+      "পাঠ ৫"
+    ],
+    [
+      "10",
+      10,
+      "দশম শ্রেণি"
+    ],
+    [
+      "181",
+      181,
+      "বইয়ের পৃষ্ঠা ১৮১"
+    ],
+    [
+      "5 * 100000",
+      500000,
+      "৫,০০,০০০ = পাঁচ লাখ"
+    ],
+    [
+      "20000 * 10",
+      200000,
+      "প্রতিদিন ২০,০০০ × ১০ দিন"
+    ],
+    [
+      "3 * 100",
+      300,
+      "৩০০ = তিন শ"
+    ],
+    [
+      "2",
+      2,
+      "শুক্রবার ও শনিবার, দুই দিন"
+    ]
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "ভাবো তো…",
+      "q": "দোকানের সাইনবোর্ড: 'Shoes are not allowed.' কে নিষেধ করল?",
+      "vo": "দোকানের দরজায় লেখা, Shoes are not allowed। জুতা পরে ঢোকা নিষেধ, এটুকু বুঝতে কোনো অসুবিধা হয় না। কিন্তু কে নিষেধ করল, সেটা লেখা নেই। তবু কথাটা একদম পরিষ্কার। কেন এমন হয়? আজ সেটাই দেখব।",
+      "frames": 458
+    },
+    {
+      "type": "title",
+      "kicker": "অধ্যায় ১২ · The Passive · পাঠ ৫",
+      "title": "Passive প্রয়োগ",
+      "formula": "Object + be + V3",
+      "sub": "নির্দেশনা, ব্রোশিউর আর প্রশ্নোত্তরে passive",
+      "vo": "আজকের পাঠ passive-এর ব্যবহার। কাঠামো আগেই শিখেছ। এবার দেখব খবরে, ব্রোশিউরে আর প্রশ্নোত্তরে কীভাবে বসাতে হয়। মনে রাখো, যেখানে কাজটাই বড় কথা, সেখানে passive খাটে।",
+      "frames": 418
+    },
+    {
+      "type": "predict",
+      "q": "'তিনজন চোর ধরা পড়েছিল' — ইংরেজিতে কোনটি ঠিক?",
+      "o": [
+        "Three thieves arrested.",
+        "Three thieves was arrest.",
+        "Three thieves were arrested."
+      ],
+      "a": 2,
+      "hold": 120,
+      "vo": "আগে নিজে বেছে নাও। তিনজন চোর ধরা পড়েছিল, অর্থাৎ কাজটা অতীতে হয়েছে আর কাজটা অন্য কেউ করেছে। ইংরেজিতে কোনটি ঠিক? একটা মনে মনে ঠিক করো।",
+      "frames": 339
+    },
+    {
+      "type": "grammar",
+      "head": "একই ঘটনা, দুই রূপ",
+      "rows": [
+        [
+          "Police|s",
+          "arrested|v",
+          "three thieves|o"
+        ],
+        [
+          "Three thieves|s",
+          "were arrested|v",
+          "by police|x"
+        ]
+      ],
+      "labels": [
+        "সক্রিয় (Active)",
+        "নিষ্ক্রিয় (Passive)"
+      ],
+      "notes": [
+        "কর্তা পুলিশ, কর্ম চোর",
+        "কর্ম এখন কর্তার জায়গায়; ক্রিয়া were + arrested"
+      ],
+      "lang": "en",
+      "vo": "দেখো, উপরের লাইনে পুলিশ কর্তা, চোর কর্ম। নিচের লাইনে চোর কর্তার জায়গায় এসেছে। ক্রিয়া হলো were arrested, কারণ ঘটনাটা অতীতের আর কথাটা বহুবচনের। পুলিশের নাম খবরে না বললেও চলে, তাই by police শেষে বসল।",
+      "frames": 527
+    },
+    {
+      "type": "book",
+      "page": 181,
+      "book": "ইংরেজি ব্যাকরণ ও রচনা — ৯ম-১০ম শ্রেণি",
+      "title": "The Passive",
+      "marks": [
+        {
+          "phrase": "media reports and public information",
+          "kind": "hl",
+          "note": "খবর আর সরকারি তথ্যে passive বেশি",
+          "n": 1,
+          "c": "y",
+          "at": 0.3,
+          "boxes": [
+            [
+              0.6953,
+              0.8364,
+              0.1887,
+              0.0163
+            ],
+            [
+              0.1135,
+              0.8636,
+              0.1887,
+              0.0167
+            ]
+          ],
+          "score": 1.0
+        },
+        {
+          "phrase": "object is used as subject in the sentence",
+          "kind": "underline",
+          "note": "কর্ম এখানে কর্তার জায়গায়",
+          "n": 2,
+          "c": "r",
+          "at": 0.7,
+          "boxes": [
+            [
+              0.7241,
+              0.5976,
+              0.1605,
+              0.0167
+            ],
+            [
+              0.1129,
+              0.6254,
+              0.2376,
+              0.0167
+            ]
+          ],
+          "score": 1.0
+        }
+      ],
+      "vo": "তোমার ইংরেজি ব্যাকরণ ও রচনা বইটা খোলো, পৃষ্ঠা একশো একাশি। প্রথম দাগে দেখো, খবর আর সরকারি তথ্যে passive বেশি ব্যবহার হয়। দ্বিতীয় দাগে, কর্ম এখানে কর্তার জায়গায় বসে। এই দুটো কথা মনে রাখো।",
+      "frames": 437,
+      "img": "book/p186.jpg",
+      "ar": 0.7632,
+      "pdf": 186
+    },
+    {
+      "type": "steps",
+      "head": "ব্রোশিউরের একটা বাক্য",
+      "given": "We send students to different institutions home and abroad.",
+      "lines": [
+        {
+          "t": "Students are sent",
+          "why": "কর্ম students কর্তা; are + sent"
+        },
+        {
+          "t": "to different institutions",
+          "why": "এই অংশ বদলায় না"
+        },
+        {
+          "t": "home and abroad",
+          "why": "স্থান — যেমন ছিল তেমনই"
+        },
+        {
+          "t": "by us — বাদ",
+          "why": "কর্তা জরুরি নয়, তাই বাদ"
+        }
+      ],
+      "vo": "ব্রোশিউরে লেখা আছে, আমরা শিক্ষার্থীদের দেশে বিদেশে পাঠাই। passive বানাতে আগে কর্মটা খোঁজো। শিক্ষার্থী এখন কর্তা, তারপর are sent। বাকি অংশ একই থাকে। কর্তা আমরা বাদ গেল, কারণ ব্রোশিউরে সেটা জরুরি নয়।",
+      "frames": 498
+    },
+    {
+      "type": "mistake",
+      "head": "সাবধান!",
+      "wrong": "Facilities are had by us.",
+      "right": "Facilities are provided by us.",
+      "why": "'have' দিয়ে এভাবে passive হয় না; অর্থ ঠিক রেখে 'provide' বসাও",
+      "vo": "সাবধান! অনেকে ভাবে যেকোনো বাক্যকেই passive বানানো যায়। 'have' দিয়ে এভাবে passive হয় না, শুনতেও অদ্ভুত লাগে। অর্থ ঠিক রাখতে ক্রিয়াটা বদলাও: provided।",
+      "frames": 357
+    },
+    {
+      "type": "steps",
+      "head": "প্রশ্নোত্তরে passive",
+      "given": "Who built the Taj Mahal?",
+      "lines": [
+        {
+          "t": "It",
+          "why": "আগের কথা: Taj Mahal"
+        },
+        {
+          "t": "was built",
+          "why": "অতীত, V3 = built"
+        },
+        {
+          "t": "by Shah Jahan",
+          "why": "প্রশ্নে 'কে', তাই by"
+        },
+        {
+          "t": "[g:It was built by Shah Jahan.]",
+          "why": "পূর্ণ উত্তর"
+        }
+      ],
+      "vo": "প্রশ্ন, কে তাজমহল বানাল? এখানে কর্তার নাম জানাই উদ্দেশ্য। তাই উত্তরে by দিয়ে নাম আনতে হবে। তাজমহল আগে বলা হয়েছে, তাই এখানে it। ফলে উত্তর: It was built by Shah Jahan।",
+      "frames": 441
+    },
+    {
+      "type": "story",
+      "title": "নোটিশ বোর্ডের গল্প",
+      "kind": "fiction",
+      "panels": [
+        {
+          "text": "স্কুলের ক্লাস ক্যাপ্টেন রফিক, নোটিশ লিখবে।",
+          "draw": [
+            "person",
+            "book"
+          ]
+        },
+        {
+          "text": "প্রথম লেখা: We will clean the field.",
+          "draw": [
+            "doc",
+            "check"
+          ]
+        },
+        {
+          "text": "শিক্ষক: কাজটাই বড়। লেখো The field will be cleaned।",
+          "draw": [
+            "building",
+            "bulb"
+          ]
+        }
+      ],
+      "lesson": "কাজটাই বড় হলে passive বসাও; কর্তা জরুরি না হলে by বাদ দাও।",
+      "lessonAt": 0.8,
+      "vo": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। এটা একটা কাল্পনিক গল্প, রফিক নামের এক ক্লাস ক্যাপ্টেনের। শিক্ষক বললেন, নোটিশে মাঠ পরিষ্কার হওয়াটাই আসল কথা। তাই লেখা হলো, The field will be cleaned। এই গল্প থেকে মিলল: কাজটাই যখন বড়, তখন passive বসাও।",
+      "frames": 564
+    },
+    {
+      "type": "quizQ",
+      "q": "'৫,০০,০০০টি চারা লাগানো হয়েছে' — সঠিক passive কোনটি?",
+      "o": [
+        "500000 saplings planted.",
+        "500000 saplings are planting.",
+        "500000 saplings were planted.",
+        "500000 saplings has been planted."
+      ],
+      "a": 2,
+      "hold": 150,
+      "vo": "এবার তোমার পালা। পাঁচ লাখ চারা লাগানো হয়েছে, অতীত কাল। চারটা বাক্যের মধ্যে কোনটি ঠিক? ভাবার জন্য একটু সময় নাও।",
+      "frames": 273
+    },
+    {
+      "type": "quizA",
+      "q": "'৫,০০,০০০টি চারা লাগানো হয়েছে' — সঠিক passive কোনটি?",
+      "o": [
+        "500000 saplings planted.",
+        "500000 saplings are planting.",
+        "500000 saplings were planted.",
+        "500000 saplings has been planted."
+      ],
+      "a": 2,
+      "ex": "saplings বহুবচন আর কাজটা অতীতে, তাই were planted। has been বহুবচনের সাথে মেলে না।",
+      "vo": "সঠিক উত্তর গ, পাঁচ লাখ চারা were planted। saplings বহুবচন, তাই were। planted হলো V3। has been লিখলে বহুবচনের সাথে ক্রিয়া মেলে না।",
+      "frames": 341
+    },
+    {
+      "type": "outro",
+      "head": "পরের পাঠ: অধ্যায়ের যাচাই ও সৃজনশীল অনুশীলন",
+      "vo": "আজ দেখলে, খবর, ব্রোশিউর আর প্রশ্নোত্তরে passive কীভাবে কাজ করে। পরের পাঠে পুরো অধ্যায় যাচাই করব, তারপর সৃজনশীল অনুশীলন। অনুশীলন আর এআই শিক্ষক পাবে এআই ইউনিভার্সিটি একাডেমিতে।",
+      "frames": 434
+    }
+  ],
+  "page": {
+    "lede": "এই পাঠ শেষে তুমি খবর, নির্দেশনা, ব্রোশিউর আর প্রশ্নোত্তরে passive ঠিকভাবে বসাতে পারবে।",
+    "explain": [
+      "খবর, সরকারি বিজ্ঞপ্তি আর ব্রোশিউর — এসব জায়গায় ঘটনা বা তথ্যটাই আসল কথা। কে কাজটা করল, সেটা অনেক সময় গুরুত্বপূর্ণ নয়, বা জানাও থাকে না। তাই এখানে passive বেশি লাগে।",
+      "নির্দেশনার দুটো রূপ আছে। সরাসরি আদেশ হলে লেখা হয় 'Fold the paper.' — একে command বলে। ধাপ বর্ণনা করলে লেখা হয় 'The paper is folded.' — passive। দুটোই ঠিক; লেখার উদ্দেশ্য দেখে বেছে নাও।",
+      "প্রশ্নোত্তরে প্রশ্ন যদি 'কে' দিয়ে শুরু হয়, তবে উত্তরে by + কর্তা লাগে। বাক্য বদলানোর সময় মনে রাখো: কর্ম এখন কর্তার জায়গায় যায়, আর ক্রিয়া হয় be + V3।",
+      "একটা সতর্কতা: 'take place' বা 'have'-এর মতো কিছু ক্রিয়ার passive হয় না, বা হলেও অদ্ভুত শোনায়। তাই সন্দেহ হলে অর্থ ঠিক রেখে অন্য ক্রিয়া বসাও, নয়তো active রাখো।"
+    ],
+    "terms": [
+      {
+        "t": "Passive voice",
+        "d": "যে বাক্যে কর্ম কর্তার জায়গায় বসে এবং ক্রিয়া be + V3 রূপে আসে।"
+      },
+      {
+        "t": "by + agent",
+        "d": "যিনি কাজটি করেছেন, তার নাম by দিয়ে লেখা হয়; প্রয়োজন না থাকলে বাদ দেওয়া যায়।"
+      },
+      {
+        "t": "Command (আদেশ)",
+        "d": "সরাসরি নির্দেশ, যেমন Fold the paper। এখানে কর্তা 'you' ধরা থাকে।"
+      },
+      {
+        "t": "Headline (শিরোনাম)",
+        "d": "খবরের কাগজের বড় শিরোনাম। সংক্ষিপ্ত রাখতে অনেক সময় be-ক্রিয়া বাদ পড়ে।"
+      }
+    ],
+    "formulas": [
+      "কর্ম + is/are + V3 (Present simple)",
+      "কর্ম + was/were + V3 (Past simple)",
+      "কর্ম + has/have been + V3 (Present perfect)"
+    ],
+    "examples": [
+      {
+        "q": "Who built the Taj Mahal? — উত্তরটি passive-এ লেখো।",
+        "steps": [
+          "প্রশ্নে 'কে' আছে, তাই উত্তরে by + কর্তার নাম লাগবে",
+          "আগের কথা Taj Mahal, তাই উত্তর শুরু হবে It দিয়ে",
+          "কাজটা অতীতে, build-এর V3 = built, তাই was built",
+          "It was built by Shah Jahan."
+        ],
+        "ans": "It was built by Shah Jahan."
+      },
+      {
+        "q": "শিরোনাম: '5,00,000 saplings planted for roadside afforestation.' — সম্পূর্ণ passive বাক্যে লেখো।",
+        "steps": [
+          "৫,০০,০০০ = 500000 = পাঁচ লাখ",
+          "saplings কর্ম, তাই এটা কর্তার জায়গায় যাবে",
+          "অতীত ও বহুবচন: were + planted",
+          "Five lakh saplings were planted for roadside afforestation."
+        ],
+        "ans": "Five lakh saplings were planted for roadside afforestation."
+      }
+    ],
+    "tips": [
+      "'Fold the paper.' সরাসরি আদেশ (command)। ধাপ বর্ণনায় 'The paper is folded.' লিখলে বাক্য ফরমাল শোনায়। দুটোই ঠিক, উদ্দেশ্য বুঝে বেছে নাও।",
+      "'300 hundred' লেখা ভুল। লেখো '300' বা 'three hundred'। headline-এ এই ভুল খুব চোখে পড়ে।",
+      "'take place'-এর passive হয় না। লেখো 'is going to take place', 'is going to be taken place' নয়।"
+    ],
+    "story": {
+      "title": "নোটিশ বোর্ডের গল্প",
+      "kind": "fiction",
+      "text": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। এটা একটা কাল্পনিক গল্প। স্কুলের ক্লাস ক্যাপ্টেন রফিক মাঠ পরিষ্কারের নোটিশ লিখতে বসল। প্রথমে সে লিখল, We will clean the field. শিক্ষক বললেন, নোটিশ পড়বে সবাই, তাই আসল কথা হলো মাঠটা পরিষ্কার হওয়া। রফিক বুঝল, কর্তা কে সেটা জরুরি নয়। সে বদলে লিখল, The field will be cleaned। নোটিশটা বোর্ডে টাঙানো হলো, আর সবাই এক নজরেই বুঝে গেল কী করতে হবে।",
+      "lesson": "কাজটাই বড় হলে passive বসাও; কর্তা জরুরি না হলে by বাদ দাও।",
+      "source": ""
+    },
+    "mcq": [
+      {
+        "q": "Active বাক্য 'Rahim writes the letter.' — passive কোনটি?",
+        "o": [
+          "The letter is writing by Rahim.",
+          "The letter is written by Rahim.",
+          "The letter written by Rahim.",
+          "Rahim is written the letter."
+        ],
+        "a": 1,
+        "ex": "কর্ম the letter কর্তার জায়গায় যায়; বর্তমান কালে is + written।"
+      },
+      {
+        "q": "খবরের শিরোনামে passive বেশি বসার মূল কারণ কোনটি?",
+        "o": [
+          "বাক্য ছোট হওয়ার জন্য",
+          "কর্তার নাম বেশি জরুরি",
+          "ঘটনাটাই গুরুত্বপূর্ণ, কর্তা জানা না থাকতে পারে",
+          "শুধু বাংলাদেশে ব্যবহার হয়"
+        ],
+        "a": 2,
+        "ex": "খবরে কর্মই মুখ্য, তাই কর্ম আগে আসে।"
+      },
+      {
+        "q": "'Somebody repaired the road yesterday.' — সঠিক passive কোনটি?",
+        "o": [
+          "The road is repaired yesterday.",
+          "The road was repairing yesterday.",
+          "The road repaired yesterday.",
+          "The road was repaired yesterday."
+        ],
+        "a": 3,
+        "ex": "yesterday বলে অতীত কাল, তাই was + repaired।"
+      },
+      {
+        "q": "'The programme takes place on 13th of May.' — 'going to' সহ সঠিক কোনটি?",
+        "o": [
+          "The programme takes placed.",
+          "The programme is going to be taken place.",
+          "The programme is going to take place.",
+          "The programme is going to placed."
+        ],
+        "a": 2,
+        "ex": "take place-এর কর্ম নেই, তাই passive হয় না; is going to take place লেখা ঠিক।"
+      }
+    ],
+    "multi": [
+      {
+        "stmts": [
+          "খবরের কাগজ ও সরকারি তথ্যে passive বেশি ব্যবহার হয়",
+          "কর্তা যত জরুরি হোক, passive সবসময় ভালো",
+          "'have' ক্রিয়ার সাধারণত passive হয় না"
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও ii",
+          "i ও iii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "a": 1,
+        "ex": "i সত্য; ii ভুল, কারণ কর্তা খুব জরুরি হলে active রাখা ভালো; iii সত্য।"
+      },
+      {
+        "stmts": [
+          "Command (Fold the paper) হলো সরাসরি নির্দেশ",
+          "Passive বাক্যে কর্তা (by + agent) প্রায়ই বাদ দেওয়া হয়",
+          "Command-এ কর্তা হিসেবে সবসময় 'I' লিখতে হয়"
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও ii",
+          "i ও iii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "a": 0,
+        "ex": "i ও ii সত্য; iii ভুল, কারণ command-এ কর্তা 'you' ধরে নেওয়া হয়।"
+      }
+    ],
+    "shared": {
+      "stem": "একটি স্কুলের ব্রোশিউরে লেখা আছে: 'Our school buses come to the city on Friday and Saturday. We send students to different institutions home and abroad.'",
+      "items": [
+        {
+          "q": "ব্রোশিউর অনুযায়ী স্কুলের বাস শহরে কয় দিন আসে?",
+          "o": [
+            "এক দিন",
+            "দুই দিন",
+            "তিন দিন",
+            "সাত দিন"
+          ],
+          "a": 1,
+          "ex": "শুক্রবার ও শনিবার, মোট দুই দিন।"
+        },
+        {
+          "q": "'We send students to different institutions home and abroad.' — এর সঠিক passive কোনটি?",
+          "o": [
+            "Students are sent to different institutions home and abroad.",
+            "Students send to different institutions home and abroad.",
+            "Students is sent by us home and abroad.",
+            "Students were send abroad."
+          ],
+          "a": 0,
+          "ex": "কর্ম students কর্তার জায়গায় গেছে; are sent ঠিক আছে।"
+        }
+      ]
+    },
+    "cq": {
+      "stem": "একটি স্থানীয় বৃক্ষরোপণ কর্মসূচিতে প্রতিদিন ২০,০০০টি চারা লাগানো হচ্ছে। একটি খবরের কাগজ লিখল: 'Saplings are being planted for roadside afforestation.' এই খবরটি নিয়ে প্রশ্ন।",
+      "parts": [
+        {
+          "k": "ক",
+          "q": "'Five lakh saplings were planted' বাক্যে কর্ম কোনটি?",
+          "marks": 1,
+          "ans": "five lakh saplings (চারা) — এটাই কর্ম, passive বাক্যে কর্তার জায়গায় এসেছে।"
+        },
+        {
+          "k": "খ",
+          "q": "খবরের কাগজে passive বেশি ব্যবহার হয় কেন?",
+          "marks": 2,
+          "ans": "খবরে ঘটনাটা মুখ্য। কে করছে তা জরুরি না হলে বা জানা না থাকলে, কর্ম আগে বসিয়ে বাক্য লেখা হয়।"
+        },
+        {
+          "k": "গ",
+          "q": "প্রতিদিন ২০,০০০ চারা লাগানো হলে ১০ দিনে মোট কত চারা লাগানো হবে? passive-এ লেখো।",
+          "marks": 3,
+          "ans": "প্রদত্ত: প্রতিদিন ২০,০০০ চারা, ১০ দিন। আমরা জানি: মোট = প্রতিদিনের সংখ্যা × দিন। সমাধান: 20000 × 10 = 200000 টি। উত্তর: 200000 saplings were planted in ten days."
+        },
+        {
+          "k": "ঘ",
+          "q": "একটি ব্রোশিউরের জন্য active না passive বেশি উপযোগী? যুক্তিসহ লেখো।",
+          "marks": 4,
+          "ans": "তুলনা: 'We plant saplings' active-এ আমরা মুখ্য; 'Saplings are planted' passive-এ চারা মুখ্য। যুক্তি: ব্রোশিউরে স্কুল নিজের সুবিধা দেখাতে চায়, তাই 'We' রেখে active বেশি উপযোগী। সিদ্ধান্ত: যেখানে কর্তা মুখ্য সেখানে active, যেখানে ঘটনা মুখ্য সেখানে passive।"
+        }
+      ]
+    },
+    "diag": [
+      {
+        "q": "Active বাক্য: 'People grow rice in Bangladesh.' — passive কোনটি?",
+        "o": [
+          "Rice is grown in Bangladesh by people.",
+          "Rice grows by people.",
+          "Rice is growing by people.",
+          "Rice has grown by people."
+        ],
+        "a": 0,
+        "ex": "কর্ম rice কর্তার জায়গায়; is grown ঠিক।"
+      },
+      {
+        "q": "'Ahmed wrote a letter.' — passive কোনটি?",
+        "o": [
+          "A letter wrote by Ahmed.",
+          "A letter was written by Ahmed.",
+          "A letter is writing by Ahmed.",
+          "A letter has write by Ahmed."
+        ],
+        "a": 1,
+        "ex": "অতীত কাল, তাই was + written (V3)।"
+      }
+    ]
+  },
+  "review": {
+    "checks_failed": [],
+    "blind": [
+      {
+        "where": "scene:quizQ",
+        "q": "'৫,০০,০০০টি চারা লাগানো হয়েছে' — সঠিক passive কোনটি?",
+        "unclear": true
+      }
+    ],
+    "judged": true,
+    "judge": {
+      "kept": 0,
+      "fixed": [],
+      "open": [
+        {
+          "where": "scene:quizQ",
+          "why": "scene or missing"
+        }
+      ]
+    }
+  }
+}

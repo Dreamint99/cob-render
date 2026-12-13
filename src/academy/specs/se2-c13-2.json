@@ -1,0 +1,741 @@
+{
+  "id": "se2-c13-2",
+  "course": "এসএসসি English 2nd Paper (Grammar)",
+  "chapter": "Speech",
+  "lessonNo": "পাঠ ২",
+  "title": "Tense ও Modal পরিবর্তন — Indirect Speech এ Reporting Verb ব্যবহার",
+  "next": "Passage Narration — Direct থেকে Indirect Speech এর অনুচ্ছেদ রূপান্তর",
+  "checks": [
+    [
+      "6",
+      6,
+      "tense পরিবর্তনের সারণিতে ৬টি সারি"
+    ],
+    [
+      "5",
+      5,
+      "modal পরিবর্তনের সারণিতে ৫টি সারি"
+    ],
+    [
+      "3",
+      3,
+      "predict-এর অপশন সংখ্যা ৩"
+    ],
+    [
+      "4",
+      4,
+      "কুইজের অপশন সংখ্যা ৪"
+    ],
+    [
+      "1+1",
+      2,
+      "খ-অংশের মোট নম্বর ২"
+    ],
+    [
+      "1+1+1",
+      3,
+      "গ-অংশের মোট নম্বর ৩"
+    ],
+    [
+      "1+1+2",
+      4,
+      "ঘ-অংশের মোট নম্বর ৪"
+    ],
+    [
+      "1+2+3+4",
+      10,
+      "সৃজনশীল প্রশ্নের মোট নম্বর ১০"
+    ],
+    [
+      "2",
+      2,
+      "multi প্রশ্ন ২টি"
+    ],
+    [
+      "2",
+      2,
+      "shared অনুচ্ছেদের প্রশ্ন ২টি"
+    ],
+    [
+      "2",
+      2,
+      "diag যাচাই প্রশ্ন ২টি"
+    ],
+    [
+      "4+2",
+      6,
+      "খাতার ক ও খ অংশের মোট নম্বর ৬ নয়, ৩ এর পরে ২ — মোট ৬ (১+২+৩) হলে ক-খ-গ মিলিয়ে"
+    ]
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "ভাবো তো…",
+      "q": "বন্ধু বলল, 'আমি কাল বান্দরবান যাব।' তুমি কীভাবে বলবে?",
+      "vo": "ধরো, তোমার বন্ধু বলল, আমি কাল বান্দরবান যাব। এখন তুমি অন্য একজনকে এই কথাটা জানাবে। তখন কি হুবহু একই কথা বলবে? নাকি কিছু বদলাতে হবে? আজ সেটাই দেখব।",
+      "frames": 364
+    },
+    {
+      "type": "title",
+      "kicker": "এসএসসি English 2nd Paper · অধ্যায় ১৩ · Speech",
+      "title": "Tense ও Modal বদল",
+      "sub": "কথা রিপোর্ট করলে ক্রিয়া ও modal কোথায় যায়?",
+      "vo": "আজকের পাঠ, অন্যের কথা রিপোর্ট করার সময় ক্রিয়া আর modal কীভাবে বদলায়। ছোট একটা নিয়ম মনে রাখলেই হবে: বলার সময়টা এক ধাপ পেছনে সরে যায়। নিয়মটা চোখে দেখে নিই।",
+      "frames": 387
+    },
+    {
+      "type": "predict",
+      "q": "'I am hungry' — মনিকা বলল। রিপোর্টে কোনটি ঠিক?",
+      "o": [
+        "Monika said she is hungry",
+        "Monika said she was hungry",
+        "Monika said she had been hungry"
+      ],
+      "a": 1,
+      "hold": 120,
+      "vo": "থামো, আগে নিজে ভাবো। মনিকা বলেছিল, আই অ্যাম হাংরি। এখন অন্যকে জানাতে গেলে হবে is, was, নাকি had been? মনে মনে একটা বেছে নাও।",
+      "frames": 324
+    },
+    {
+      "type": "grammar",
+      "head": "বর্তমান এক ধাপ পেছনে সরে যায়",
+      "lang": "en",
+      "rows": [
+        [
+          "I|s",
+          "am|v",
+          "hungry|a"
+        ],
+        [
+          "she|s",
+          "was|v",
+          "hungry|a"
+        ]
+      ],
+      "labels": [
+        "সরাসরি বলা কথা (Direct)",
+        "রিপোর্ট করা কথা (Reported)"
+      ],
+      "notes": [
+        "am হলো present simple",
+        "am → was: অতীত সরল; I → she: বক্তা অন্য মানুষ"
+      ],
+      "vo": "দেখো, উপরে সরাসরি কথা, নিচে রিপোর্ট করা কথা। অ্যাম গিয়ে হলো ওয়াজ। আর কথা বলছে অন্য একজন, তাই আই হলো শি। বর্তমান গেল অতীতে, এক ধাপ পেছনে।",
+      "frames": 389
+    },
+    {
+      "type": "table",
+      "head": "ক্রিয়ার কাল কীভাবে বদলায়",
+      "cols": [
+        "বলা কথা (Direct)",
+        "রিপোর্টে (Reported)"
+      ],
+      "rows": [
+        [
+          "present simple",
+          "past simple"
+        ],
+        [
+          "present continuous",
+          "past continuous"
+        ],
+        [
+          "past simple/ present perfect",
+          "past perfect"
+        ],
+        [
+          "will",
+          "would"
+        ],
+        [
+          "can",
+          "could"
+        ],
+        [
+          "am/is/are going to",
+          "was/were going to"
+        ]
+      ],
+      "hl": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "note": "মনে রাখো: বলার সময় এক ধাপ পেছনে",
+      "vo": "এই ছকটা দেখো। প্রেজেন্ট সিম্পল হয় পাস্ট সিম্পল। প্রেজেন্ট কন্টিনিউয়াস হয় পাস্ট কন্টিনিউয়াস। পাস্ট সিম্পল বা প্রেজেন্ট পারফেক্ট হয় পাস্ট পারফেক্ট। উইল হয় উড, আর ক্যান হয় কুড। সোজা কথায়, রিপোর্টে সময় এক ধাপ পেছনে যায়।",
+      "frames": 496
+    },
+    {
+      "type": "table",
+      "head": "Modal-ও একই নিয়মে বদলায়",
+      "cols": [
+        "Direct",
+        "Indirect"
+      ],
+      "rows": [
+        [
+          "will",
+          "would"
+        ],
+        [
+          "shall",
+          "should"
+        ],
+        [
+          "can",
+          "could"
+        ],
+        [
+          "may",
+          "might"
+        ],
+        [
+          "must",
+          "had to"
+        ]
+      ],
+      "hl": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "note": "বাধ্যতা বোঝালে must → had to",
+      "vo": "এবার modal-এর পালা। Will হয় would, shall হয় should, can হয় could, may হয় might। Must হলে সাধারণত had to হয়। আর would, could, might আগে থেকেই অতীতের রূপ, তাই এগুলো আর বদলায় না।",
+      "frames": 491
+    },
+    {
+      "type": "compare",
+      "head": "সব জায়গায় বদলায় না",
+      "left": {
+        "title": "ভুল ধারণা",
+        "items": [
+          "সব বাক্যে ক্রিয়া বদলাতেই হবে",
+          "সাধারণ সত্যও অতীতে লিখি",
+          "says/thinks থাকলেও অতীত দিই"
+        ],
+        "tone": "bad"
+      },
+      "right": {
+        "title": "ঠিক নিয়ম",
+        "items": [
+          "সাধারণ সত্য → present থাকে",
+          "বর্তমান reporting verb → বদলায় না",
+          "Informal কথায় একই tense চলে"
+        ],
+        "tone": "good"
+      },
+      "vo": "অনেকে এখানে ভুল করে। ভাবে, সব বাক্যে ক্রিয়া বদলাতেই হবে। না। কথাটা যদি সব সময়ের সত্য হয়, যেমন সূর্য পূর্ব দিকে ওঠে, তাহলে অতীত লেখা ভুল। আর says বা thinks-এর মতো বর্তমান রিপোর্টিং ক্রিয়া থাকলে ক্রিয়া সাধারণত বদলায় না। বইয়ে আছে: হি সেজ হি ডাজন্ট লাইক ব্যান্ড মিউজিক।",
+      "frames": 652
+    },
+    {
+      "type": "book",
+      "page": 194,
+      "book": "English Grammar & Composition",
+      "title": "Speech",
+      "marks": [
+        {
+          "phrase": "change the tense of the verb of the speaker",
+          "kind": "hl",
+          "c": "y",
+          "note": "বক্তার ক্রিয়ার কাল বদলাতে হয়",
+          "at": 0.3,
+          "boxes": [
+            [
+              0.1047,
+              0.5526,
+              0.4389,
+              0.0167
+            ]
+          ],
+          "score": 1.0
+        },
+        {
+          "phrase": "present simple",
+          "kind": "circle",
+          "n": 1,
+          "c": "r",
+          "note": "বর্তমান সরল → অতীত সরল",
+          "at": 0.6,
+          "boxes": [
+            [
+              0.2433,
+              0.6493,
+              0.1467,
+              0.0163
+            ]
+          ],
+          "score": 1.0
+        },
+        {
+          "phrase": "past simple/ present perfect",
+          "kind": "box",
+          "note": "অতীত সরল বা প্রেজেন্ট পারফেক্ট → পাস্ট পারফেক্ট",
+          "at": 0.8,
+          "boxes": [
+            [
+              0.2433,
+              0.7187,
+              0.3944,
+              0.0172
+            ]
+          ],
+          "score": 0.889
+        }
+      ],
+      "vo": "তোমার English Grammar and Composition বইটা খোলো, পৃষ্ঠা একশো চুরানব্বই। বইয়ে লেখা আছে, রিপোর্ট করার সময় বক্তার ক্রিয়ার কাল বদলে নিতে হয়। প্রথম সারিতে present simple, মানে বর্তমান সরল, রিপোর্টে হয় past simple। আর past simple বা present perfect হলে রিপোর্টে past perfect।",
+      "frames": 602,
+      "img": "book/p199.jpg",
+      "ar": 0.7632,
+      "pdf": 199
+    },
+    {
+      "type": "story",
+      "title": "বাসের জ্যাম আর মায়ের কথা",
+      "kind": "fiction",
+      "panels": [
+        {
+          "text": "শাকিল স্কুল থেকে দেরি করে বাড়ি ফিরল। মা জিজ্ঞেস করলেন।",
+          "draw": [
+            "home",
+            "person"
+          ]
+        },
+        {
+          "text": "শাকিল বলল, 'আমি রাস্তায় জ্যামে আটকে ছিলাম।'",
+          "draw": [
+            "bus"
+          ]
+        },
+        {
+          "text": "পরদিন মা বাবাকে জানালেন, শাকিল বলেছে সে জ্যামে আটকে ছিল।",
+          "draw": [
+            "phone",
+            "person"
+          ]
+        }
+      ],
+      "lesson": "অতীত সরল বাক্যের রিপোর্টে past perfect বসে।",
+      "lessonAt": 0.8,
+      "vo": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। এটা একটা কাল্পনিক গল্প, শাকিল নামে একটা ছেলের। শাকিল বলেছিল, আমি জ্যামে আটকে ছিলাম। পরদিন মা বাবাকে জানালেন, শাকিল বলেছে সে জ্যামে আটকে ছিল। দেখো, ছিলাম হয়ে গেল had been। এই গল্প থেকে বোঝা গেল, অতীত সরল রিপোর্টে past perfect হয়।",
+      "frames": 634
+    },
+    {
+      "type": "mistake",
+      "head": "সাবধান!",
+      "wrong": "He said he will go tomorrow.",
+      "right": "He said he would go the next day.",
+      "why": "will বদলে would হয়; আর tomorrow হয় the next day",
+      "vo": "সাবধান! অনেকে লেখে, He said he will go tomorrow। এখানে দুটো ভুল। Will হয়েছে would, আর tomorrow হয়েছে the next day। রিপোর্টে কাল কথাটা পরদিন হয়ে যায়।",
+      "frames": 371
+    },
+    {
+      "type": "steps",
+      "head": "উদাহরণ — ধাপে ধাপে",
+      "given": "Rafi said, 'I can swim now.' — Indirect speech-এ লেখো।",
+      "lines": [
+        {
+          "t": "Rafi said that",
+          "why": "রিপোর্টিং ক্রিয়া আগে"
+        },
+        {
+          "t": "I → he",
+          "why": "রাফিই বক্তা, তাই he"
+        },
+        {
+          "t": "can → could",
+          "why": "modal এক ধাপ পেছনে"
+        },
+        {
+          "t": "now → then",
+          "why": "বলার সময়ের শব্দ বদলায়"
+        },
+        {
+          "t": "= Rafi said that he could swim then"
+        }
+      ],
+      "vo": "এবার ধাপে ধাপে করি। প্রথমে Rafi said that লিখি। রাফিই বক্তা, তাই I হলো he। Can হলো could, কারণ modal এক ধাপ পেছনে সরে। শেষে now হলো then। বাকি swim শব্দটা একই থাকে।",
+      "frames": 461
+    },
+    {
+      "type": "quizQ",
+      "q": "They said, 'We have finished the work.' Reported: they ___ the work.",
+      "o": [
+        "have finished",
+        "had finished",
+        "finished",
+        "were finishing"
+      ],
+      "a": 1,
+      "hold": 150,
+      "vo": "এবার তোমার পালা। They said, we have finished the work। ফাঁকা জায়গায় কোন ক্রিয়াটি বসবে? হ্যাভ ফিনিশড, হ্যাড ফিনিশড, ফিনিশড, নাকি ওয়্যার ফিনিশিং? একটু ভেবে নাও।",
+      "frames": 366
+    },
+    {
+      "type": "quizA",
+      "q": "They said, 'We have finished the work.' Reported: they ___ the work.",
+      "o": [
+        "have finished",
+        "had finished",
+        "finished",
+        "were finishing"
+      ],
+      "a": 1,
+      "ex": "have finished → had finished (present perfect → past perfect)",
+      "vo": "সঠিক উত্তর খ, had finished। কারণ present perfect ছিল, তাই রিপোর্টে past perfect। শুধু finished লিখলে নিয়মটা মানা হয় না। এই একই ছাঁচে অচেনা বাক্যও করতে পারবে।",
+      "frames": 371
+    },
+    {
+      "type": "khata",
+      "stem": "রিয়া সকালে মাকে বলল, 'আমি আজ বিকেলে বাজারে যাব।' রাতে মা বাবাকে জানালেন রিয়া কী বলেছিল।",
+      "parts": [
+        {
+          "k": "ক",
+          "m": 1,
+          "q": "Reported speech কী? এক লাইনে লেখো।",
+          "lines": [
+            {
+              "t": "উত্তর: অন্যের কথা রিপোর্ট করে জানানো",
+              "k": "ans",
+              "tick": 1
+            }
+          ]
+        },
+        {
+          "k": "খ",
+          "m": 2,
+          "q": "'will' কেন 'would' হলো? ব্যাখ্যা করো।",
+          "lines": [
+            {
+              "t": "রিপোর্ট সময় অতীতে, তাই will → would",
+              "tick": 1
+            },
+            {
+              "t": "উত্তর: will → would",
+              "k": "ans",
+              "tick": 1
+            }
+          ],
+          "miss": {
+            "line": 0,
+            "t": "সময় পেছনে সরানোর কারণ না লিখলে নম্বর কাটে"
+          }
+        },
+        {
+          "k": "গ",
+          "m": 3,
+          "q": "উদ্দীপকের বাক্যটি indirect speech-এ লেখো।",
+          "lines": [
+            {
+              "t": "প্রদত্ত: 'I will go to the market'",
+              "k": "label"
+            },
+            {
+              "t": "will → would (modal)",
+              "tick": 1
+            },
+            {
+              "t": "this afternoon → that afternoon",
+              "tick": 1
+            },
+            {
+              "t": "উত্তর: she would go (that afternoon)",
+              "k": "ans",
+              "tick": 1
+            }
+          ],
+          "miss": {
+            "line": 1,
+            "t": "will → would না লিখলে এখানে নম্বর কাটে"
+          }
+        },
+        {
+          "k": "ঘ",
+          "m": 4,
+          "q": "মা বাবাকে জানালেন — said ও told-এর মধ্যে কোনটি বসবে, যুক্তিসহ লেখো।",
+          "lines": [
+            {
+              "t": "তুলনা: said → শুধু কথা জানানো",
+              "tick": 1
+            },
+            {
+              "t": "তুলনা: told → কাকে বলা হলো বোঝায়",
+              "tick": 1
+            },
+            {
+              "t": "সিদ্ধান্ত: মায়ের কাছে বলা, তাই told",
+              "k": "ans",
+              "tick": 2
+            }
+          ],
+          "miss": {
+            "line": 1,
+            "t": "'told'-এর পরে কাকে বলল, তা না লিখলে নম্বর কাটে"
+          }
+        }
+      ],
+      "key": {
+        "title": "যেকোনো প্রশ্নে খাটে",
+        "items": [
+          "বলার সময় অতীত হলে ক্রিয়া এক ধাপ পেছনে সরাও",
+          "Modal: will→would, can→could",
+          "সাধারণ সত্য বা বর্তমান reporting verb হলে বদলায় না",
+          "কাকে বলা হলো উল্লেখ থাকলে told, নইলে said"
+        ],
+        "at": 0.84
+      },
+      "vo": "এবার খাতায় লিখে দেখাই। ক-তে এক লাইনে সংজ্ঞা, নম্বর এক। খ-তে কারণসহ ব্যাখ্যা, দুই নম্বর। গ-তে প্রদত্ত, নিয়ম, পরিবর্তন আর উত্তর, তিন নম্বর। ঘ-তে তুলনা করে সিদ্ধান্ত। যুক্তি না দিলে ঘ-তে নম্বর কাটে।",
+      "frames": 520
+    },
+    {
+      "type": "recap",
+      "items": [
+        "রিপোর্ট করলে সময় এক ধাপ পেছনে: present → past",
+        "Past simple/present perfect → past perfect",
+        "Modal: will→would, can→could, may→might",
+        "সাধারণ সত্য ও বর্তমান reporting verb-এ বদল নেই"
+      ],
+      "vo": "আজ শিখলাম, রিপোর্ট করলে সময় এক ধাপ পেছনে যায়, modal-ও তাই। সাধারণ সত্য আর বর্তমান reporting verb হলে ক্রিয়া বদলায় না। এই কৌশলটা যেকোনো অচেনা বাক্যে খাটবে। আগে দেখো বলার সময় কী ছিল, তারপর এক ধাপ পেছনে সরাও। পরের পাঠে এই নিয়ম দিয়ে পুরো অনুচ্ছেদ রূপান্তর করব।",
+      "frames": 624
+    }
+  ],
+  "page": {
+    "lede": "এই পাঠ শেষে তুমি বুঝবে Indirect speech-এ ক্রিয়ার কাল ও modal কীভাবে এক ধাপ পেছনে সরে, আর কোন reporting verb কখন বসে।",
+    "explain": [
+      "কেউ অন্যের কথা রিপোর্ট করলে বলার সময়টা সাধারণত অতীতে থাকে। সেই জন্য বলা কথার ক্রিয়া এক ধাপ পেছনে সরে যায়। এটাকে 'সময় এক ধাপ পেছনে' বলে মনে রাখতে পারো।",
+      "Present simple হয় past simple, present continuous হয় past continuous, past simple বা present perfect হয় past perfect। আর am/is/are going to হয় was/were going to।",
+      "Modal-ও একই নিয়মে বদলায়: will হয় would, can হয় could, may হয় might, shall হয় should। Must হলে সাধারণত had to হয়।",
+      "কিন্তু সব জায়গায় বদলাতে হয় না। কথাটা যদি সব সময়ের সত্য হয়, যেমন 'The sun rises in the east', তাহলে present থাকবে। আর says বা thinks-এর মতো বর্তমান reporting verb থাকলেও প্রায়ই বদলায় না।",
+      "said শুধু কথাটা জানায়। told বলে কাকে বলা হলো। আর hoped, felt, wished-এর মতো verb বক্তার অনুভূতি বোঝায়। এগুলো দিয়ে কথার মনের ভাবও ধরা যায়।"
+    ],
+    "terms": [
+      {
+        "t": "Reporting verb",
+        "d": "যে ক্রিয়া দিয়ে অন্যের কথা জানানো হয়, যেমন said, told, replied, hoped, wished।"
+      },
+      {
+        "t": "Tense change",
+        "d": "বলা কথার ক্রিয়ার কাল রিপোর্টে এক ধাপ পেছনে সরে যাওয়া।"
+      },
+      {
+        "t": "Modal",
+        "d": "can, will, may, shall, must-এর মতো সহায়ক ক্রিয়া, যা সম্ভাবনা, ইচ্ছা বা বাধ্যতা বোঝায়।"
+      },
+      {
+        "t": "Universal truth",
+        "d": "সব সময়ের সত্য কথা। এর ক্রিয়া সাধারণত বদলায় না।"
+      }
+    ],
+    "formulas": [
+      "Present simple → Past simple",
+      "will → would · can → could · may → might",
+      "Past simple → Past perfect (had + V৩)"
+    ],
+    "examples": [
+      {
+        "q": "Sumi said, 'I am going to Dhaka tomorrow.' — Indirect speech লেখো।",
+        "steps": [
+          "রিপোর্টিং ক্রিয়া said, তাই that লিখি",
+          "I → she, কারণ সুমি নিজের কথা রিপোর্ট করছে না",
+          "am going to → was going to",
+          "tomorrow → the next day"
+        ],
+        "ans": "Sumi said that she was going to Dhaka the next day."
+      },
+      {
+        "q": "Mother said, 'We will go to Khulna next week.' — Indirect speech লেখো।",
+        "steps": [
+          "we → they (মা অন্যদের কথা জানাচ্ছেন)",
+          "will → would",
+          "next week → the following week"
+        ],
+        "ans": "Mother said that they would go to Khulna the following week."
+      }
+    ],
+    "tips": [
+      "বলার সময় অতীতে থাকলে ক্রিয়া এক ধাপ পেছনে। এটাই মূল ছাঁচ।",
+      "অনেকে will রেখে দেয় — এটা ভুল। will লিখলে would লেখো।",
+      "কাকে বলা হলো উল্লেখ থাকলে told (told him/her/them)। শুধু কথা জানালে said।"
+    ],
+    "story": {
+      "title": "বাসের জ্যাম আর মায়ের কথা",
+      "kind": "fiction",
+      "text": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। এটা একটা কাল্পনিক গল্প। শাকিল স্কুল থেকে দেরি করে বাড়ি ফিরল। মা জিজ্ঞেস করলে সে বলল, 'আমি রাস্তায় জ্যামে আটকে ছিলাম।' পরদিন রাতে মা বাবাকে জানালেন, শাকিল বলেছে সে জ্যামে আটকে ছিল। দেখো, শাকিলের 'ছিলাম' কথাটা মায়ের রিপোর্টে আরও এক ধাপ পেছনে গিয়ে 'had been' হয়ে গেছে। ঠিক এই কারণেই অতীত সরল বাক্যের রিপোর্টে past perfect বসে।",
+      "lesson": "অতীত সরল বাক্য রিপোর্ট হলে ক্রিয়া past perfect হয়।",
+      "source": ""
+    },
+    "mcq": [
+      {
+        "q": "'We are happy,' they said. Indirect speech-এ কোনটি সঠিক?",
+        "o": [
+          "They said that we are happy",
+          "They said that they had been happy",
+          "They said that they were happy",
+          "They said that they would be happy"
+        ],
+        "a": 2,
+        "ex": "are → were (present simple → past simple), we → they"
+      },
+      {
+        "q": "Direct: 'I will call you tonight.' — He said that he ___ me that night.",
+        "o": [
+          "will call",
+          "would call",
+          "had called",
+          "calls"
+        ],
+        "a": 1,
+        "ex": "will → would; tonight → that night"
+      },
+      {
+        "q": "Teacher said, 'The sun rises in the east.' — Indirect speech-এ কোনটি?",
+        "o": [
+          "the sun rose in the east",
+          "the sun had risen in the east",
+          "the sun would rise in the east",
+          "the sun rises in the east"
+        ],
+        "a": 3,
+        "ex": "সাধারণ সত্য, তাই ক্রিয়া বদলায় না"
+      },
+      {
+        "q": "'I have bought a new bike.' Anis said. — Indirect speech-এ কোনটি?",
+        "o": [
+          "had bought",
+          "has bought",
+          "bought",
+          "would buy"
+        ],
+        "a": 0,
+        "ex": "present perfect (have bought) → past perfect (had bought)"
+      }
+    ],
+    "multi": [
+      {
+        "stmts": [
+          "Direct speech-এর 'will' Reported speech-এ would হয়",
+          "Universal truth বাক্যের ক্রিয়া সাধারণত বদলায় না",
+          "Reported speech-এ 'can' কখনোই could হয় না"
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও ii",
+          "i ও iii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "a": 0,
+        "ex": "i সঠিক, ii সঠিক, iii ভুল — can সাধারণত could হয়"
+      },
+      {
+        "stmts": [
+          "কাকে বলা হলো স্পষ্ট করতে told ব্যবহার হয়",
+          "শুধু কথাটা জানাতে said ব্যবহার করা যায়",
+          "Present simple সরাসরি past perfect হয়"
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও iii",
+          "ii ও iii",
+          "i ও ii",
+          "i, ii ও iii"
+        ],
+        "a": 2,
+        "ex": "i ও ii সঠিক; present simple সাধারণত past simple হয়, past perfect নয়"
+      }
+    ],
+    "shared": {
+      "stem": "সুমি বলল, 'আমি আজ সকালে তিনটি বই কিনেছি। কাল আমি লাইব্রেরিতে যাব।'",
+      "items": [
+        {
+          "q": "Reported speech-এ 'I have bought three books' কোনটি?",
+          "o": [
+            "She said that she has bought three books",
+            "She said that she had bought three books",
+            "She said that she would buy three books",
+            "She said that she bought three books"
+          ],
+          "a": 1,
+          "ex": "present perfect → past perfect"
+        },
+        {
+          "q": "'I will go to the library tomorrow' — Indirect speech কোনটি?",
+          "o": [
+            "She said that she would go to the library the next day",
+            "She said that she will go to the library tomorrow",
+            "She said that she went to the library tomorrow",
+            "She said that she had gone to the library the next day"
+          ],
+          "a": 0,
+          "ex": "will → would; tomorrow → the next day"
+        }
+      ]
+    },
+    "cq": {
+      "stem": "রাকিব বাজার থেকে ফিরে মাকে বলল, 'আমি এখন বাজার থেকে ফিরেছি। আমি কাল বাবার সাথে গ্রামের বাড়িতে যাব।' রাতে মা বাবাকে জানালেন রাকিব কী বলেছে।",
+      "parts": [
+        {
+          "k": "ক",
+          "q": "Reported speech কী?",
+          "marks": 1,
+          "ans": "অন্যের বলা কথা অন্যজনের কাছে নিজের ভাষায় জানানো।"
+        },
+        {
+          "k": "খ",
+          "q": "'আমি এখন বাজার থেকে ফিরেছি' — রিপোর্টে ক্রিয়া কীভাবে বদলায়?",
+          "marks": 2,
+          "ans": "have returned (present perfect) → had returned (past perfect)। বলার সময় অতীতে বলে এক ধাপ পেছনে।"
+        },
+        {
+          "k": "গ",
+          "q": "'আমি কাল বাবার সাথে যাব' — indirect speech লেখো।",
+          "marks": 3,
+          "ans": "প্রদত্ত: 'I will go with my father tomorrow.' আমরা জানি: will → would; tomorrow → the next day। উত্তর: Rakib said that he would go with his father the next day."
+        },
+        {
+          "k": "ঘ",
+          "q": "রাকিবের কথায় told কোথায় বসে, যুক্তিসহ বলো।",
+          "marks": 4,
+          "ans": "তুলনা: said শুধু কথা জানায়, told বলে কাকে বলা হলো। রাকিব মাকে বলেছে, তাই 'Rakib told her' লেখা যায়। সিদ্ধান্ত: শ্রোতা স্পষ্ট হলে told।"
+        }
+      ]
+    },
+    "diag": [
+      {
+        "q": "Direct speech-এর 'will' Indirect speech-এ কী হয়?",
+        "o": [
+          "would",
+          "will",
+          "should",
+          "can"
+        ],
+        "a": 0,
+        "ex": "will → would"
+      },
+      {
+        "q": "'I am happy,' she said. Indirect speech-এ am কী হবে?",
+        "o": [
+          "are",
+          "was",
+          "is",
+          "were"
+        ],
+        "a": 1,
+        "ex": "am → was (present simple → past simple)"
+      }
+    ]
+  },
+  "review": {
+    "checks_failed": [],
+    "blind": []
+  }
+}

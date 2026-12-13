@@ -1,0 +1,502 @@
+{
+  "id": "se2-c11-1",
+  "course": "এসএসসি English 2nd Paper (Grammar)",
+  "chapter": "Conditionals",
+  "lessonNo": "পাঠ ১",
+  "title": "First Conditional — গঠন ও ব্যবহার",
+  "next": "First Conditional — ই-মেইল ও সংলাপে প্রয়োগ",
+  "checks": [
+    [
+      "4",
+      4,
+      "প্রথম শর্তের চারটা ব্যবহার: ভবিষ্যৎ সম্ভাবনা, might/may, উপদেশ, প্রশ্ন"
+    ],
+    [
+      "2",
+      2,
+      "প্রথম শর্তের দুটো অংশ: if-অংশ ও ফলের অংশ"
+    ],
+    [
+      "4-1",
+      3,
+      "প্রতি MCQ-তে ভুল অপশন ৩টা, সঠিক ১টা"
+    ]
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "q": "কাল বিকেলে বৃষ্টি নামলে তুমি কী করবে?",
+      "vo": "ধরো, কাল বিকেলে আকাশ কালো হয়ে গেল। তখন তুমি কী করবে? হয়তো বলবে, বৃষ্টি নামলে বাড়িতেই থাকব। এই যদি-তাহলে কথাটাই ইংরেজিতে লেখা হয় কন্ডিশনাল দিয়ে। আজ তার প্রথম ধরনটা শিখব।",
+      "frames": 429
+    },
+    {
+      "type": "title",
+      "kicker": "ইংরেজি ব্যাকরণ · অধ্যায় ১১ · Conditionals",
+      "title": "First Conditional",
+      "formula": "If + present → will + verb",
+      "sub": "এখনকার শর্ত, পরের ফল — প্রথম ধরন",
+      "vo": "আজকের পাঠ ফার্স্ট কন্ডিশনাল। বর্তমানের একটা শর্ত থেকে ভবিষ্যতে কী হতে পারে, সেটা বলার জন্য এটা লাগে। সূত্রের আগে নিজে একটা অনুমান করো।",
+      "frames": 324
+    },
+    {
+      "type": "predict",
+      "q": "If you start now, you ___ miss the train.",
+      "o": [
+        "won't",
+        "wouldn't",
+        "didn't"
+      ],
+      "a": 0,
+      "hold": 120,
+      "vo": "একটা ছোট বাক্য। যদি তুমি এখন রওনা দাও, ট্রেনটা কি মিস হবে? ফাঁকায় কোনটা বসবে: won't, wouldn't না didn't? মনে মনে একটা বেছে নাও।",
+      "frames": 316
+    },
+    {
+      "type": "grammar",
+      "head": "শর্ত আর ফল: চিপ নিয়ে খেলি",
+      "rows": [
+        [
+          "If|x",
+          "you|s",
+          "start|v",
+          "now|d"
+        ],
+        [
+          "you|s",
+          "won't|v",
+          "miss|v",
+          "the train|o"
+        ],
+        [
+          "If|x",
+          "you|s",
+          "start|v",
+          "now|d",
+          ",|x",
+          "you|s",
+          "won't|v",
+          "miss|v",
+          "the train|o"
+        ]
+      ],
+      "labels": [
+        "শর্তের অংশ",
+        "ফলের অংশ",
+        "পুরো বাক্য"
+      ],
+      "notes": [
+        "If-এর পরে বর্তমান কাল: start",
+        "ফলে will বা won't + মূলরূপ: miss",
+        "শর্ত আগে এলে মাঝখানে কমা (,)"
+      ],
+      "lang": "en",
+      "vo": "দেখো, চিপগুলো নড়ছে। প্রথম লাইনে If you start now। এখানে start বর্তমান কালে। দ্বিতীয় লাইনে you won't miss the train। won't মানে will not, ফলে will আর ক্রিয়ার মূলরূপ miss। তৃতীয় লাইনে দুটো জুড়লাম। if-এর অংশ আগে এলে মাঝখানে একটা কমা বসে। তাহলে তোমার অনুমান, won't, ঠিক ছিল।",
+      "frames": 695
+    },
+    {
+      "type": "points",
+      "head": "প্রথম শর্তের চার ব্যবহার",
+      "items": [
+        "ভবিষ্যৎ সম্ভাবনা: If it rains, I'll stay home.",
+        "অনিশ্চিত হলে will-এর বদলে may/might: She might help.",
+        "উপদেশ: If you need help, just call me.",
+        "প্রশ্নেও চলে: What will you do if you fail?"
+      ],
+      "vo": "প্রথম শর্ত ঠিক কোথায় বসে? চারটা কাজে। এক, ভবিষ্যতের সম্ভাবনা: If it rains, I'll stay home। দুই, অনিশ্চিত হলে will-এর বদলে may বা might: she might help। তিন, উপদেশে ফলের অংশে আদেশের মতো ক্রিয়া: If you need help, just call me। চার, প্রশ্নেও চলে।",
+      "frames": 647
+    },
+    {
+      "type": "compare",
+      "head": "if-এর ভেতরে will?",
+      "left": {
+        "title": "ভুল বাক্য",
+        "items": [
+          "If it will rain, I'll stay home.",
+          "If I will go, I'll call you.",
+          "If I'll go, I'll call you."
+        ],
+        "tone": "bad"
+      },
+      "right": {
+        "title": "ঠিক বাক্য",
+        "items": [
+          "If it rains, I'll stay home.",
+          "If I go, I'll call you.",
+          "If you go now, you'll catch it."
+        ],
+        "tone": "good"
+      },
+      "vo": "পাশাপাশি দেখো। বাঁ দিকে ভুল, ডান দিকে ঠিক। if-এর ভেতরে যখনই will দেখবে, থামো আর ভাবো। ডান দিকে দেখো, if-এর ভেতরে শুধু বর্তমান কাল বসেছে। ফলের অংশেই will আসে।",
+      "frames": 414
+    },
+    {
+      "type": "mistake",
+      "head": "সাবধান!",
+      "wrong": "If it will rain, I'll stay home.",
+      "right": "If it rains, I'll stay home.",
+      "why": "if-এর ভেতরে বর্তমান কাল; will শুধু ফলের অংশে বসে",
+      "vo": "সাবধান! অনেকে ভাবে ভবিষ্যতের কথা বলছি, তাই if-এর ভেতরেও will লাগবে। এটা ভুল। শর্ত তো এখনকার ব্যাপার, তাই if-এর ভেতরে থাকবে বর্তমান কাল: rains। ঠিক বাক্যটা হলো: If it rains, I'll stay home।",
+      "frames": 464
+    },
+    {
+      "type": "memory",
+      "head": "মনে রাখার চাবি",
+      "big": "If = এখন · Will = পরে",
+      "lines": [
+        "If-এর পরে বর্তমান কাল: শর্ত",
+        "will-এর পরে মূলরূপ: ফল"
+      ],
+      "vo": "মনে রাখার চাবি: If হলো এখনকার শর্ত, will হলো পরের ফল। নতুন বাক্য বানানোর আগে দুটো প্রশ্ন করো: শর্তটা কী? ফলটা কী? দুটো উত্তর মিললে বাক্য ঠিক।",
+      "frames": 389
+    },
+    {
+      "type": "book",
+      "page": 173,
+      "book": "English Grammar and Composition — ৯ম-১০ম শ্রেণি",
+      "title": "Conditionals",
+      "marks": [
+        {
+          "phrase": "can be used in affirmative, negative, and question sentences",
+          "kind": "hl",
+          "c": "y",
+          "note": "হ্যাঁ, না আর প্রশ্ন — তিনটাতেই চলে",
+          "n": 1,
+          "at": 0.3,
+          "boxes": [
+            [
+              0.2734,
+              0.3388,
+              0.6119,
+              0.0167
+            ]
+          ],
+          "score": 1.0
+        },
+        {
+          "phrase": "a comma",
+          "kind": "circle",
+          "c": "r",
+          "note": "শর্ত আগে এলে এখানে কমা",
+          "n": 2,
+          "at": 0.7,
+          "boxes": [
+            [
+              0.5586,
+              0.3766,
+              0.0922,
+              0.0096
+            ]
+          ],
+          "score": 1.0
+        }
+      ],
+      "vo": "তোমার English Grammar and Composition বইটা খোলো, পৃষ্ঠা একশো তিয়াত্তর। এখানে লেখা আছে, ফার্স্ট কন্ডিশনাল হ্যাঁ-বাচক, না-বাচক আর প্রশ্ন, তিনটাতেই চলে। এই লাইনটা হাইলাইট করো। পরের দাগটা কমার কথা: শর্ত আগে এলে একটা কমা বসাতেই হবে।",
+      "frames": 545,
+      "img": "book/p178.jpg",
+      "ar": 0.7632,
+      "pdf": 178
+    },
+    {
+      "type": "story",
+      "title": "রহিমের বাস ধরার গল্প",
+      "kind": "fiction",
+      "panels": [
+        {
+          "text": "রহিম ঘড়ি দেখল। বাস ছাড়তে আর দশ মিনিট বাকি।",
+          "draw": "person"
+        },
+        {
+          "text": "সে ভাবল, এখনই দৌড়ালে বাসটা ধরতে পারব।",
+          "draw": [
+            "person",
+            "bus"
+          ]
+        },
+        {
+          "text": "সে দৌড় দিল। ঠিক সময়ে বাসের দরজায় পৌঁছাল।",
+          "draw": "bus"
+        }
+      ],
+      "lesson": "এখন দৌড়ানো শর্ত, বাস ধরা ফল — প্রথম শর্তের মতো",
+      "lessonAt": 0.8,
+      "vo": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। এটা একটা কাল্পনিক গল্প, রহিমের। সে ভাবল, এখনই দৌড়ালে বাসটা ধরতে পারবে। আর সত্যিই সে বাসটা ধরল। এই গল্পে এখন দৌড়ানো শর্ত, বাস ধরা ফল। ঠিক প্রথম শর্তের মতো।",
+      "frames": 494
+    },
+    {
+      "type": "quizQ",
+      "q": "কোন বাক্যটি প্রথম শর্তের ঠিক গঠন?",
+      "o": [
+        "If it will rain, I'll stay",
+        "If it rains, I'll stay",
+        "If it rained, I'll stay",
+        "If it rain, I'll stay"
+      ],
+      "a": 1,
+      "hold": 150,
+      "vo": "এবার তোমার পালা। চারটা বাক্যের মধ্যে কোনটা প্রথম শর্তের ঠিক গঠন? একটু ভাবার সময় নাও।",
+      "frames": 199
+    },
+    {
+      "type": "quizA",
+      "q": "কোন বাক্যটি প্রথম শর্তের ঠিক গঠন?",
+      "o": [
+        "If it will rain, I'll stay",
+        "If it rains, I'll stay",
+        "If it rained, I'll stay",
+        "If it rain, I'll stay"
+      ],
+      "a": 1,
+      "ex": "If it rains (বর্তমান কাল) → I'll (will) stay (মূলরূপ)",
+      "vo": "সঠিক উত্তর দ্বিতীয় বাক্যটি। If-এর ভেতরে rains, বর্তমান কাল। ফলে I'll stay, মানে will-এর সাথে মূলরূপ stay। প্রথমটায় শর্তের ভেতরে will ঢুকেছে, তৃতীয়টায় শর্তে অতীত কাল, চতুর্থটায় rains-এর s বাদ গেছে।",
+      "frames": 487
+    },
+    {
+      "type": "recap",
+      "items": [
+        "If + বর্তমান কাল; ফলে will/may/might + মূলরূপ",
+        "শর্ত আগে এলে কমা: If it rains, I'll stay",
+        "শর্তের ভেতরে will বসে না",
+        "উপদেশে ফলে আদেশের ক্রিয়া: If you need help, call me"
+      ],
+      "vo": "আজ শিখলাম। If-এর ভেতরে বর্তমান কাল। ফলে will, may বা might আর ক্রিয়ার মূলরূপ। শর্ত আগে এলে কমা। আর শর্তের ভেতরে will বসে না।",
+      "frames": 339
+    },
+    {
+      "type": "outro",
+      "head": "পরের পাঠ: ই-মেইল ও সংলাপে প্রয়োগ",
+      "vo": "পরের পাঠে এই ফার্স্ট কন্ডিশনাল দিয়ে ই-মেইল আর কথোপকথনের ফাঁকা অংশ পূরণ করব। আজকের ছাঁচটা মনে রাখো: if বর্তমান, will ভবিষ্যৎ।",
+      "frames": 331
+    }
+  ],
+  "page": {
+    "lede": "এই পাঠ শেষে তুমি if-অংশ আর will-অংশ আলাদা করে চিনে প্রথম শর্তের ঠিক বাক্য বানাতে পারবে।",
+    "explain": [
+      "প্রথম শর্ত (First Conditional) বলে: বর্তমানে একটা শর্ত থাকলে ভবিষ্যতে কী হতে পারে। যেমন, বৃষ্টি নামলে আমি বাড়িতে থাকব।",
+      "গঠনটা খুব সোজা। if-এর অংশে বর্তমান কাল বসে, আর ফলের অংশে will, may বা might-এর সাথে ক্রিয়ার মূলরূপ বসে। দুই অংশ মিলে একটা বাক্য হয়।",
+      "শর্তের অংশ আগে এলে মাঝখানে কমা দিতে হয়। ফল আগে এলে কমা লাগে না: I'll stay home if it rains.",
+      "এই ধরনের বাক্য দিয়ে ভবিষ্যতের সম্ভাবনা বলা যায়। অনিশ্চিত হলে will-এর বদলে may বা might বসে। উপদেশ দিতে ফলের অংশে আদেশের মতো ক্রিয়া বসে, যেমন call me।",
+      "এই পাঠে শুধু গঠন আর ব্যবহার বোঝা হলো। ই-মেইল আর সংলাপে এগুলো কীভাবে প্রয়োগ হয়, সেটা পরের পাঠে।"
+    ],
+    "terms": [
+      {
+        "t": "First Conditional",
+        "d": "বর্তমান শর্ত আর ভবিষ্যতের সম্ভাব্য ফল জোড়া দেওয়া বাক্য।"
+      },
+      {
+        "t": "If-clause (শর্তের অংশ)",
+        "d": "if দিয়ে শুরু হওয়া অংশ, যেখানে শর্তটা বলা হয়।"
+      },
+      {
+        "t": "Result clause (ফলের অংশ)",
+        "d": "will/may/might সহ অংশ, যা শর্ত পূরণ হলে কী ঘটবে সেটা বলে।"
+      },
+      {
+        "t": "Imperative (আদেশসূচক ক্রিয়া)",
+        "d": "কাউকে আদেশ বা উপদেশ দিতে ক্রিয়ার মূলরূপ দিয়ে বাক্য, যেমন call me।"
+      },
+      {
+        "t": "Possibility (সম্ভাবনা)",
+        "d": "কিছু ঘটতে পারে, তবে নিশ্চিত নয়, এমন অবস্থা।"
+      }
+    ],
+    "formulas": [
+      "If + বর্তমান কাল (present), + subject + will/may/might + ক্রিয়ার মূলরূপ"
+    ],
+    "examples": [
+      {
+        "q": "If it rains tomorrow, we ___ (stay) at home. ফাঁকায় সঠিক রূপ লেখো।",
+        "steps": [
+          "if-অংশে বর্তমান কাল: it rains (কারণ শর্ত এখনকার)",
+          "ফলের অংশে will + মূলরূপ: will stay (ভবিষ্যৎ ফল)",
+          "পুরো বাক্য: If it rains tomorrow, we will stay at home."
+        ],
+        "ans": "we will stay at home"
+      },
+      {
+        "q": "বাক্যটি ঠিক করো: If she will call me, I will answer.",
+        "steps": [
+          "if-অংশে will আছে — এখানে ভুল, কারণ শর্ত এখনকার",
+          "if-অংশে বর্তমান কাল আনি: she calls (she-এর সাথে s)",
+          "ফলের অংশ ঠিক আছে: I will answer"
+        ],
+        "ans": "If she calls me, I will answer."
+      }
+    ],
+    "tips": [
+      "if-এর ভেতরে will লিখলে বাক্য ভুল হয়। অনেকে এখানে ভুল করে, তাই if-এর পরে সবসময় বর্তমান কাল দেখো।",
+      "শর্তের অংশ আগে এলে কমা দিতে ভুলো না: If it rains, I will stay.",
+      "may বা might সাধারণত ফলের অংশে বসে, will-এর জায়গায়। if-এর ভেতরে নয়।"
+    ],
+    "story": {
+      "title": "বৃষ্টির দিনে ফাহিমের লাইব্রেরি",
+      "kind": "fiction",
+      "text": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। এটা একটা কাল্পনিক গল্প। ফাহিম ঢাকার একটা কলেজে পড়ে। সে ঠিক করেছিল, যদি আজ বিকেলে লাইব্রেরিতে যায়, তাহলে ইংরেজি গ্রামারের বইটা পেয়ে যাবে। কিন্তু বিকেলে আকাশ কালো হয়ে গেল। ফাহিম বন্ধুকে বলল, যদি বৃষ্টি থামে, আমি ঠিক যাব। আধঘণ্টা পর বৃষ্টি থামল। সে লাইব্রেরিতে গিয়ে বইটা পেল। গল্পটা থেকে বোঝা গেল, বৃষ্টি থামা ছিল শর্ত, আর বই পাওয়া ছিল ফল।",
+      "lesson": "এখনকার অবস্থা শর্ত, পরের ফল will দিয়ে বলা — এটাই প্রথম শর্ত।",
+      "source": ""
+    },
+    "mcq": [
+      {
+        "q": "'If it rains, I will stay home.' — এখানে ফলের অংশ কোনটি?",
+        "o": [
+          "If it rains",
+          "I will stay home",
+          "it rains",
+          "If I stay"
+        ],
+        "a": 1,
+        "ex": "if দিয়ে শুরু অংশটা শর্ত; will দিয়ে বলা অংশটা ফল।"
+      },
+      {
+        "q": "If you ___ early, you will catch the bus. ফাঁকায় সঠিক রূপ কোনটি?",
+        "o": [
+          "will leave",
+          "to leave",
+          "left",
+          "leave"
+        ],
+        "a": 3,
+        "ex": "if-অংশে বর্তমান কাল বসে: you leave।"
+      },
+      {
+        "q": "কোন বাক্যে কমা সঠিক জায়গায় আছে?",
+        "o": [
+          "If it rains I will stay home.",
+          "If, it rains I will stay home.",
+          "If it rains, I will stay home.",
+          "If it rains I, will stay home."
+        ],
+        "a": 2,
+        "ex": "শর্তের অংশ শেষ হলে কমা বসে: If it rains, ..."
+      },
+      {
+        "q": "কোন বাক্যটি উপদেশ বোঝায়?",
+        "o": [
+          "If you are sick, you will rest.",
+          "If you are sick, rest at home.",
+          "If you are sick, you rest.",
+          "If you are sick, you rested."
+        ],
+        "a": 1,
+        "ex": "ফলের অংশে rest (আদেশের মতো মূলরূপ) — উপদেশ বোঝাচ্ছে।"
+      }
+    ],
+    "multi": [
+      {
+        "stmts": [
+          "প্রথম শর্তে if-অংশে বর্তমান কাল বসে",
+          "ফলের অংশে will, may বা might বসতে পারে",
+          "শর্ত আগে এলে কমা লাগে না"
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও ii",
+          "i ও iii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "a": 0,
+        "ex": "i ও ii সঠিক; iii ভুল, কারণ শর্ত আগে এলে কমা লাগে।"
+      },
+      {
+        "stmts": [
+          "if-অংশে will বসালে বাক্যটি ঠিক হয়",
+          "প্রশ্নেও প্রথম শর্ত ব্যবহার করা যায়",
+          "ফলের অংশে may/might বসতে পারে সম্ভাবনা বোঝাতে"
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও ii",
+          "i ও iii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "a": 2,
+        "ex": "i ভুল, কারণ if-অংশে will বসে না; ii ও iii সঠিক।"
+      }
+    ],
+    "shared": {
+      "stem": "Rima is planning a trip. If it is sunny tomorrow, she will go to Cox's Bazar. If it rains, she might visit her aunt in Comilla. Her brother says, 'If you are late, we will miss the bus.'",
+      "items": [
+        {
+          "q": "In 'If it is sunny tomorrow', which tense is used in the if-clause?",
+          "o": [
+            "Past tense",
+            "Present tense",
+            "Future tense",
+            "Past perfect"
+          ],
+          "a": 1,
+          "ex": "if-অংশে বর্তমান কাল (is) বসেছে।"
+        },
+        {
+          "q": "What does 'might' show in 'she might visit her aunt'?",
+          "o": [
+            "Certainty",
+            "Command",
+            "Possibility",
+            "Past action"
+          ],
+          "a": 2,
+          "ex": "might দিয়ে অনিশ্চিত সম্ভাবনা বোঝানো হয়েছে।"
+        }
+      ]
+    },
+    "cq": {
+      "stem": "রাফি একটা প্রতিযোগিতায় অংশ নিতে চায়। সে ভাবছে, যদি সে ভালোভাবে প্রস্তুতি নেয়, তবে সে জিততে পারে। রাফির নিজের বাক্য: If I prepare well, I might win. তার বন্ধু বলল, 'If you start now, you will finish on time.'",
+      "parts": [
+        {
+          "k": "ক",
+          "q": "প্রথম শর্তে if-অংশে কোন কাল বসে?",
+          "marks": 1,
+          "ans": "বর্তমান কাল (present tense)।"
+        },
+        {
+          "k": "খ",
+          "q": "বন্ধুর বাক্যে শর্ত ও ফল আলাদা করে দেখাও।",
+          "marks": 2,
+          "ans": "শর্ত: If you start now (বর্তমান কাল)। ফল: you will finish on time (will + মূলরূপ)। শর্তের অংশ আগে বলায় মাঝখানে কমা বসেছে।"
+        },
+        {
+          "k": "গ",
+          "q": "'Rafi studies daily' শর্ত ধরে ফল বসিয়ে প্রথম শর্তের বাক্য লেখো।",
+          "marks": 3,
+          "ans": "প্রদত্ত: শর্ত = Rafi studies daily। আমরা জানি: প্রথম শর্ত = If + বর্তমান কাল, + will + মূলরূপ। সমাধান: ফল = he will pass। উত্তর: If Rafi studies daily, he will pass।"
+        },
+        {
+          "k": "ঘ",
+          "q": "রাফির বাক্য ও বন্ধুর বাক্যের তুলনা করো এবং কোনটি সম্ভাবনা বোঝায় সিদ্ধান্ত দাও।",
+          "marks": 4,
+          "ans": "তুলনা: দুটোই প্রথম শর্ত, দুটোতেই if-অংশে বর্তমান কাল। রাফির বাক্যে might দিয়ে অনিশ্চিত সম্ভাবনা বোঝানো হয়েছে। বন্ধুর বাক্যে will দিয়ে ফল সরাসরি বলা হয়েছে। সিদ্ধান্ত: রাফির কথা সম্ভাবনা, বন্ধুর কথা পরামর্শমূলক ফল।"
+        }
+      ]
+    },
+    "diag": [
+      {
+        "q": "If it rains, I ___ stay home. ফাঁকায় কোন শব্দ বসবে?",
+        "o": [
+          "would",
+          "had",
+          "will",
+          "am"
+        ],
+        "a": 2,
+        "ex": "প্রথম শর্তের ফলের অংশে will বসে।"
+      },
+      {
+        "q": "কোন বাক্যে প্রথম শর্তের গঠন ঠিক আছে?",
+        "o": [
+          "If it rain, I will go.",
+          "If it rains, I will go.",
+          "If it will rain, I go.",
+          "If it rained, I will go."
+        ],
+        "a": 1,
+        "ex": "if-অংশে বর্তমান কাল (rains), ফলে will + মূলরূপ (go)।"
+      }
+    ]
+  },
+  "review": {
+    "checks_failed": [],
+    "blind": []
+  }
+}

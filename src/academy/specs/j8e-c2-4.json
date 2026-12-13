@@ -1,0 +1,519 @@
+{
+  "id": "j8e-c2-4",
+  "course": "৮ম শ্রেণির English Grammar",
+  "chapter": "Modals",
+  "lessonNo": "পাঠ ৪",
+  "title": "Lesson 4: Uses of should, must and have to",
+  "next": "Lesson 5: Uses of shall, will and would",
+  "checks": [
+    [
+      "4",
+      4,
+      "সারণিতে চারটি সারি: must, have to, should, ought to"
+    ],
+    [
+      "2",
+      2,
+      "must not (নিষেধ) ও don't have to (দরকার নেই) — দুটি আলাদা অর্থ"
+    ],
+    [
+      "4",
+      4,
+      "প্রতিটি MCQ-তে চারটি অপশন, একটি সঠিক"
+    ]
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "ভাবো তো…",
+      "q": "স্কুলে যাওয়া বাধ্যতামূলক, নাকি শুধু ভালো পরামর্শ?",
+      "vo": "ধরো তোমার মা বললেন, তোমার এখন পড়তে বসা উচিত। আরেকবার বললেন, তোমাকে এখনই বাসায় ফিরতে হবে। দুটো কথার জোর কি একই? আজ এটাই খুঁজে বের করব।",
+      "frames": 300
+    },
+    {
+      "type": "title",
+      "kicker": "অষ্টম শ্রেণি · Modals · পাঠ ৪",
+      "title": "Should, Must আর Have to",
+      "formula": "should / must / have to",
+      "sub": "কোনটা পরামর্শ, কোনটা বাধ্যতা, কোনটা নিষেধ",
+      "vo": "আজকের পাঠ should, must আর have to। তিনটাই সাহায্যকারী ক্রিয়া, কিন্তু জোর এক নয়। কোনটা কখন বলবে, সেটা শিখব।",
+      "frames": 300
+    },
+    {
+      "type": "predict",
+      "q": "দেয়ালে লেখা: বাইক চালালে হেলমেট পরা বাধ্যতামূলক। You ___ wear a helmet.",
+      "o": [
+        "must",
+        "might",
+        "need not"
+      ],
+      "a": 0,
+      "hold": 120,
+      "vo": "একটু ভাবো। রাস্তার দেয়ালে লেখা, বাইক চালালে হেলমেট পরা বাধ্যতামূলক। বাক্যটা হবে: You ___ wear a helmet। খালি জায়গায় কোনটা বসবে? মনে মনে একটা বেছে নাও।",
+      "frames": 300
+    },
+    {
+      "type": "table",
+      "head": "কোনটা কতটা জোরালো?",
+      "cols": [
+        "Modal",
+        "অর্থ",
+        "উদাহরণ"
+      ],
+      "rows": [
+        [
+          "must",
+          "বাধ্যতা / নিশ্চিত অনুমান",
+          "You must wear a helmet."
+        ],
+        [
+          "have to",
+          "বাইরের নিয়ম বা প্রয়োজন",
+          "I have to catch the bus."
+        ],
+        [
+          "should",
+          "পরামর্শ, ভালো কাজ",
+          "You should sleep early."
+        ],
+        [
+          "ought to",
+          "পরামর্শ (should-এর মতো)",
+          "You ought to say sorry."
+        ]
+      ],
+      "hlRow": 0,
+      "vo": "দেখো, সারণিতে must-এর সারিটা জ্বলে উঠল। Must মানে জোরালো বাধ্যতা। Have to-ও বাধ্যতা, তবে নিয়মটা বাইর থেকে আসে। Should আর ought to মানে পরামর্শ।",
+      "frames": 300
+    },
+    {
+      "type": "compare",
+      "head": "অনেকে এখানে ভুল করে",
+      "left": {
+        "title": "must not — নিষেধ",
+        "items": [
+          "You must not eat that.",
+          "খাওয়া যাবে না",
+          "কঠোরভাবে নিষেধ"
+        ],
+        "tone": "bad"
+      },
+      "right": {
+        "title": "don't have to — দরকার নেই",
+        "items": [
+          "You don't have to eat that.",
+          "চাইলে খেতে পারো",
+          "বাধ্য নও"
+        ],
+        "tone": "good"
+      },
+      "vo": "অনেকে এখানে ভুল করে। Must not মানে নিষেধ, করা যাবে না। Don't have to মানে দরকার নেই, চাইলে করতে পারো। দুটো এক নয়। মনে রেখো: একটায় না করতেই হবে, অন্যটায় না করলেও চলে।",
+      "frames": 300
+    },
+    {
+      "type": "grammar",
+      "head": "শব্দের রূপ বদলায় না",
+      "rows": [
+        [
+          "He|s",
+          "must|v",
+          "go|v"
+        ],
+        [
+          "They|s",
+          "must|v",
+          "go|v"
+        ],
+        [
+          "She|s",
+          "should|v",
+          "rest|v"
+        ]
+      ],
+      "notes": [
+        "must-এর সাথে s বা ed বসে না",
+        "They-এর সাথেও একই রূপ",
+        "should-এর পরেও মূল ক্রিয়া"
+      ],
+      "labels": [
+        "কর্তা অনুযায়ী বদল নেই",
+        "সব কর্তায় একই",
+        "মূল ক্রিয়া বসে"
+      ],
+      "lang": "en",
+      "vo": "এবার শব্দের রূপ দেখো। He-এর সাথে must, They-এর সাথেও must। কোনো s বা ed বসেনি। Modal সবসময় একই থাকে, তার পরে বসে মূল ক্রিয়া।",
+      "frames": 300
+    },
+    {
+      "type": "steps",
+      "head": "উদাহরণ — পরামর্শ বাক্য",
+      "given": "বন্ধুর মাথা ব্যথা — ডাক্তার দেখানো ভালো পরামর্শ।",
+      "lines": [
+        {
+          "t": "কর্তা + should + মূল ক্রিয়া",
+          "why": "সূত্র"
+        },
+        {
+          "t": "He should see a doctor.",
+          "why": "see = মূল রূপ"
+        },
+        {
+          "t": "[g:পরামর্শ]",
+          "why": "ভালো কাজের কথা বলা হচ্ছে"
+        }
+      ],
+      "vo": "একটা উদাহরণ। তোমার বন্ধুর মাথা ব্যথা। ডাক্তার দেখানো ভালো। সূত্র মনে রাখো: কর্তা, তারপর should, তারপর মূল ক্রিয়া। তাই হবে: He should see a doctor।",
+      "frames": 300
+    },
+    {
+      "type": "story",
+      "title": "রাফির পড়ার পরামর্শ",
+      "kind": "fiction",
+      "panels": [
+        {
+          "text": "রাফির মা বললেন, তোমার পড়া শুরু করা উচিত।",
+          "draw": [
+            "person",
+            "book"
+          ]
+        },
+        {
+          "text": "রাফি বলল, আজ তো ছুটি!",
+          "draw": "person"
+        },
+        {
+          "text": "মা জোর করলেন না, শুধু পরামর্শ দিলেন।",
+          "draw": "bulb"
+        }
+      ],
+      "lesson": "should হলো পরামর্শ, must-এর মতো জোর নয়",
+      "lessonAt": 0.8,
+      "vo": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। রাফির মা বললেন, তোমার পড়া শুরু করা উচিত। রাফি বলল, আজ তো ছুটি। মা জোর করলেন না, শুধু পরামর্শ দিলেন। এই গল্প থেকে বুঝলাম, should মানে পরামর্শ।",
+      "frames": 300
+    },
+    {
+      "type": "book",
+      "page": 64,
+      "book": "English Grammar and Composition — অষ্টম শ্রেণি",
+      "title": "Must not vs. Do not have to",
+      "marks": [
+        {
+          "phrase": "Must not suggests that you are prohibited from doing something",
+          "kind": "hl",
+          "note": "নিষেধ — করা যাবে না",
+          "c": "y",
+          "at": 0.35,
+          "boxes": [
+            [
+              0.1047,
+              0.323,
+              0.6558,
+              0.0167
+            ]
+          ],
+          "score": 1.0
+        },
+        {
+          "phrase": "is most commonly used to make recommendations or give advice",
+          "kind": "hl",
+          "note": "should = পরামর্শ",
+          "c": "g",
+          "at": 0.7,
+          "boxes": [
+            [
+              0.2163,
+              0.5077,
+              0.6652,
+              0.0163
+            ]
+          ],
+          "score": 1.0
+        }
+      ],
+      "vo": "তোমার English Grammar and Composition বইটা খোলো, পৃষ্ঠা চৌষট্টি। এই লাইনটা হলুদ করে দাগাও: must not মানে নিষেধ। আর এই লাইনে should-এর কাজ দেখো, পরামর্শ দেওয়া।",
+      "frames": 300,
+      "img": "book/p69.jpg",
+      "ar": 0.7632,
+      "pdf": 69
+    },
+    {
+      "type": "quizQ",
+      "q": "দেয়ালে লেখা: 'You ___ park your bike here.' (এখানে বাইক রাখা যাবে না)",
+      "o": [
+        "might",
+        "must not",
+        "need not",
+        "could"
+      ],
+      "a": 1,
+      "hold": 150,
+      "vo": "এবার তোমার পালা। দেয়ালে লেখা, এখানে বাইক রাখা যাবে না। খালি জায়গায় কোন modal বসবে? একটু ভাবার সময় নাও।",
+      "frames": 300
+    },
+    {
+      "type": "quizA",
+      "q": "দেয়ালে লেখা: 'You ___ park your bike here.' (এখানে বাইক রাখা যাবে না)",
+      "o": [
+        "might",
+        "must not",
+        "need not",
+        "could"
+      ],
+      "a": 1,
+      "ex": "must not = নিষেধ; need not = দরকার নেই",
+      "vo": "সঠিক উত্তর খ, must not। এখানে নিষেধ, তাই must not। Need not বসালে অর্থ হতো বাইক রাখার দরকার নেই, যা এখানে ভুল।",
+      "frames": 300
+    },
+    {
+      "type": "recap",
+      "items": [
+        "must, have to: বাধ্যতা; must not: নিষেধ",
+        "should, ought to: পরামর্শ",
+        "don't have to / need not: দরকার নেই",
+        "Modal-এর পরে সবসময় মূল ক্রিয়া — s বা ed নয়"
+      ],
+      "vo": "আজ শিখলাম। Must আর have to বাধ্যতা বোঝায়। Should আর ought to পরামর্শ দেয়। Must not নিষেধ, আর don't have to দরকার নেই। Modal-এর পরে সবসময় মূল ক্রিয়া বসে।",
+      "frames": 300
+    }
+  ],
+  "voice": "6fKdJFZHa5oCXNSVGieE",
+  "map": [
+    "Introducing Modals",
+    "Uses of can and could",
+    "Uses of may and might",
+    "Uses of should, must and have to",
+    "Uses of shall, will and would"
+  ],
+  "no": 4,
+  "page": {
+    "lede": "এই পাঠ শেষে তুমি should, must, have to আর ought to-এর পার্থক্য বুঝে ঠিক জায়গায় বসাতে পারবে।",
+    "explain": [
+      "Modal verb-এর পরে সবসময় মূল ক্রিয়া বসে, এবং modal নিজে বদলায় না।",
+      "Must বাধ্যতা বা জোরালো প্রয়োজন বোঝায়। Have to-ও বাধ্যতা, তবে সাধারণত বাইরের নিয়ম বা পরিস্থিতি থেকে আসে।",
+      "Should আর ought to পরামর্শ দেয়। নিয়ম ভাঙার মতো জোর এখানে থাকে না।",
+      "Must not নিষেধ বোঝায়। Don't have to বা need not বোঝায় দরকার নেই। দুটোকে গুলিয়ো না।"
+    ],
+    "terms": [
+      {
+        "t": "Must",
+        "d": "বাধ্যতামূলক কাজ, বা খুব নিশ্চিত অনুমান।"
+      },
+      {
+        "t": "Have to",
+        "d": "বাইরের নিয়ম বা প্রয়োজনে কিছু করতেই হওয়া।"
+      },
+      {
+        "t": "Should",
+        "d": "ভালো কাজের পরামর্শ বা উচিত কাজের কথা।"
+      },
+      {
+        "t": "Ought to",
+        "d": "Should-এর মতো পরামর্শ দেওয়ার modal।"
+      },
+      {
+        "t": "Need not",
+        "d": "কিছু করার প্রয়োজন নেই।"
+      }
+    ],
+    "formulas": [
+      "Subject + must / should / have to / ought to + base verb",
+      "Subject + don't/doesn't have to + base verb (দরকার নেই)"
+    ],
+    "examples": [
+      {
+        "q": "বাবা বললেন, কাল সকালে স্কুলে যেতে হবে। ইংরেজিতে লেখো।",
+        "steps": [
+          "বাধ্যতা বোঝাতে have to নিই",
+          "কর্তা I, সময় কাল সকাল",
+          "I have to go to school tomorrow morning."
+        ],
+        "ans": "I have to go to school tomorrow morning."
+      },
+      {
+        "q": "মাথা ব্যথায় ভুগছে এমন বন্ধুকে ডাক্তার দেখানোর পরামর্শ দাও।",
+        "steps": [
+          "পরামর্শ বোঝাতে should নিই",
+          "কর্তা You, তারপর should + see",
+          "You should see a doctor."
+        ],
+        "ans": "You should see a doctor."
+      }
+    ],
+    "tips": [
+      "Must not আর don't have to-এর অর্থ আলাদা। একটা নিষেধ, অন্যটা দরকার নেই।",
+      "Modal-এর পরে s, ed বা ing বসাবে না। ভুল: musts go। ঠিক: must go।",
+      "Should পরামর্শে, have to বাইরের নিয়মে — এই ছাঁচ মনে রাখো।"
+    ],
+    "story": {
+      "title": "রাফির পড়ার পরামর্শ",
+      "kind": "fiction",
+      "text": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। ঢাকার রাফি সন্ধ্যায় বন্ধুদের সাথে খেলতে চায়। মা বললেন, তোমার আগে বাড়ির কাজটা শেষ করা উচিত। রাফি মন খারাপ করে বলল, আজ তো ছুটি! মা জোর করলেন না, শুধু পরামর্শ দিলেন। রাফি ভাবল, কাজ শেষ করলে মা খুশি হবেন। সে আগে কাজ করল, তারপর খেলতে গেল। এই গল্প থেকে বুঝলাম, should মানে পরামর্শ, জোর নয়।",
+      "lesson": "Should হলো পরামর্শ, must-এর মতো জোর নয়",
+      "source": ""
+    },
+    "mcq": [
+      {
+        "q": "কোনটি নিষেধ বোঝায়?",
+        "o": [
+          "You don't have to run.",
+          "You must not run.",
+          "You should run.",
+          "You can run."
+        ],
+        "a": 1,
+        "ex": "Must not = করা যাবে না, এটাই নিষেধ।"
+      },
+      {
+        "q": "কোন বাক্যে পরামর্শ বোঝানো হয়েছে?",
+        "o": [
+          "You should drink water.",
+          "You must not drink water.",
+          "You don't have to drink water.",
+          "You have to drink water."
+        ],
+        "a": 0,
+        "ex": "Should দিয়ে ভালো কাজের পরামর্শ দেওয়া হয়।"
+      },
+      {
+        "q": "She ___ wear a uniform at school; the rule is strict. (নিয়ম বাইরে থেকে আসছে)",
+        "o": [
+          "should",
+          "have to",
+          "ought not",
+          "need not"
+        ],
+        "a": 1,
+        "ex": "বাইরের নিয়মে বাধ্যতা বোঝাতে have to ব্যবহার হয়।"
+      },
+      {
+        "q": "You ___ buy a book; you already have one. (দরকার নেই)",
+        "o": [
+          "must",
+          "should",
+          "need not",
+          "must not"
+        ],
+        "a": 2,
+        "ex": "Need not = কিছু করার প্রয়োজন নেই।"
+      }
+    ],
+    "multi": [
+      {
+        "stmts": [
+          "Must বাধ্যতা বা জোরালো অনুমান বোঝাতে পারে।",
+          "Should পরামর্শ দেয়।",
+          "Must-এর পরে to বসে।"
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও ii",
+          "i ও iii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "a": 0,
+        "ex": "iii ভুল, modal-এর পরে to বসে না।"
+      },
+      {
+        "stmts": [
+          "Ought to পরামর্শ দেয়।",
+          "Must not মানে দরকার নেই।",
+          "Need not মানে দরকার নেই।"
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও ii",
+          "i ও iii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "a": 1,
+        "ex": "ii ভুল, must not নিষেধ বোঝায়।"
+      }
+    ],
+    "shared": {
+      "stem": "রিয়ার মা বললেন, রাস্তা পার হওয়ার সময় তোমার সাবধান থাকা উচিত। তিনি আরও বললেন, রাস্তায় দৌড়ানো নিষেধ। তবে বাড়ি ফিরতে তোমাকে রিকশা নিতে হবে না, হেঁটে গেলেই চলে।",
+      "items": [
+        {
+          "q": "'রাস্তায় দৌড়ানো নিষেধ' — কোন modal বসবে?",
+          "o": [
+            "should",
+            "must not",
+            "need not",
+            "might"
+          ],
+          "a": 1,
+          "ex": "নিষেধ বোঝাতে must not।"
+        },
+        {
+          "q": "'সাবধান থাকা উচিত' — কোন modal?",
+          "o": [
+            "can",
+            "must not",
+            "should",
+            "might"
+          ],
+          "a": 2,
+          "ex": "উচিত কাজের পরামর্শে should।"
+        }
+      ]
+    },
+    "cq": {
+      "stem": "রাকিব ও নাবিল পরীক্ষার আগে সময় নষ্ট করছে। রাকিবের বাবা বললেন, তোমার এখন পড়া শুরু করা উচিত। নাবিলের শিক্ষক বললেন, পরীক্ষার হলে মোবাইল নেওয়া নিষেধ।",
+      "parts": [
+        {
+          "k": "ক",
+          "q": "Should কী ধরনের অর্থ বোঝায়?",
+          "marks": 1,
+          "ans": "পরামর্শ বা উচিত কাজ।"
+        },
+        {
+          "k": "খ",
+          "q": "must not ও don't have to-এর পার্থক্য লেখো।",
+          "marks": 2,
+          "ans": "Must not = নিষেধ, করা যাবে না; don't have to = দরকার নেই, চাইলে করা যায়।"
+        },
+        {
+          "k": "গ",
+          "q": "'আমাকে কাল স্কুলে যেতে হবে' ইংরেজিতে লেখো।",
+          "marks": 3,
+          "ans": "প্রদত্ত: বাধ্যতা। আমরা জানি: have to + মূল ক্রিয়া। উত্তর: I have to go to school tomorrow."
+        },
+        {
+          "k": "ঘ",
+          "q": "শিক্ষকের বাক্যে must not কেন উপযুক্ত? যুক্তিসহ লেখো।",
+          "marks": 4,
+          "ans": "পরীক্ষার হলের নিয়ম স্পষ্ট নিষেধ। Should not বললে পরামর্শের মতো শোনাত। তাই must not ঠিক, আর নিয়ম ভাঙলে সমস্যা হবে।"
+        }
+      ]
+    },
+    "diag": [
+      {
+        "q": "'I ___ go to the bank today.' (বাইরের কারণে যাওয়া বাধ্যতামূলক)",
+        "o": [
+          "might",
+          "have to",
+          "need not",
+          "can't"
+        ],
+        "a": 1,
+        "ex": "বাইরের প্রয়োজনে বাধ্যতা বোঝায় have to।"
+      },
+      {
+        "q": "'You ___ eat too much sugar.' (পরামর্শ: বেশি না খাওয়া ভালো)",
+        "o": [
+          "must",
+          "should not",
+          "have to",
+          "may"
+        ],
+        "a": 1,
+        "ex": "পরামর্শ দিতে should not ব্যবহার হয়।"
+      }
+    ]
+  },
+  "review": {
+    "checks_failed": [],
+    "blind": []
+  }
+}

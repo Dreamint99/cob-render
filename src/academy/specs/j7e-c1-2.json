@@ -1,0 +1,579 @@
+{
+  "id": "j7e-c1-2",
+  "course": "৭ম শ্রেণির English Grammar",
+  "chapter": "Parts of Speech",
+  "lessonNo": "পাঠ ২",
+  "title": "Lesson 2: Pronouns",
+  "next": "Lesson 3: Adjectives",
+  "checks": [
+    [
+      "7",
+      7,
+      "Subject form-এর সর্বনাম: I, we, you, they, he, she, it"
+    ],
+    [
+      "3",
+      3,
+      "সর্বনামের তিন রূপ: subject, object, possessive"
+    ],
+    [
+      "8",
+      8,
+      "পাঠের বক্সে ৮টি সর্বনাম: I, you, she, they, we, nobody, it, who"
+    ],
+    [
+      "2",
+      2,
+      "উদাহরণ: দুজন মানুষ → একাধিক → they / them"
+    ],
+    [
+      "2",
+      2,
+      "'She often takes them to school' — ২টি Pronoun (She, them)"
+    ],
+    [
+      "1 + 2 + 3 + 4",
+      10,
+      "খাতার সৃজনশীলের মোট নম্বর (ক ১, খ ২, গ ৩, ঘ ৪)"
+    ]
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "ভাবো তো…",
+      "q": "একই মানুষের নাম বারবার লিখলে লেখা কেমন শোনায়?",
+      "vo": "ধরো, একটা লেখায় অনিকার নাম দশবার এলো। Anika is in class seven. Anika lives in a village. শুনতে কেমন লাগে? একঘেয়ে, তাই না? এই একঘেয়েমি কাটাতে ইংরেজিতে একটা ছোট শব্দ বসে — তার নাম Pronoun।",
+      "frames": 471
+    },
+    {
+      "type": "title",
+      "kicker": "ইংরেজি ব্যাকরণ · সপ্তম শ্রেণি · অধ্যায় ১: Parts of Speech",
+      "title": "Lesson 2: Pronouns",
+      "formula": "Noun → Pronoun",
+      "sub": "নামের বদলে বসা শব্দ — he, she, it, they",
+      "vo": "আজকের পাঠ Pronoun, বাংলায় সর্বনাম। আগের পাঠে Noun শিখেছ — মানুষ, জায়গা, জিনিসের নাম। আজ দেখব, সেই Noun-এর জায়গায় কোন ছোট শব্দ বসে, আর কখন কোনটা বসে।",
+      "frames": 418
+    },
+    {
+      "type": "predict",
+      "q": "'It is very interesting' — It কার বদলে বসেছে?",
+      "o": [
+        "Mr Ahmed",
+        "a book",
+        "Students"
+      ],
+      "a": 1,
+      "hold": 120,
+      "vo": "আগে নিজে ভাবো। Mr Ahmed is reading a book. It is very interesting. এখানে It শব্দটা কার জায়গায় বসেছে? Mr Ahmed-এর জায়গায়? নাকি a book-এর জায়গায়? মনে মনে একটা বেছে নাও।",
+      "frames": 407
+    },
+    {
+      "type": "grammar",
+      "head": "উত্তর চোখে দেখো",
+      "lang": "en",
+      "rows": [
+        [
+          "a book|o",
+          "→",
+          "It|s"
+        ],
+        [
+          "Students|s",
+          "→",
+          "They|s"
+        ],
+        [
+          "players|o",
+          "→",
+          "nobody|s"
+        ]
+      ],
+      "labels": [
+        "বই",
+        "ছাত্রছাত্রী",
+        "খেলোয়াড়"
+      ],
+      "notes": [
+        "'a book'-এর জায়গায় It বসেছে",
+        "'Students'-এর জায়গায় They বসেছে",
+        "'players'-এর জায়গায় nobody বসেছে"
+      ],
+      "vo": "দেখো, a book একবার বলা হয়েছে। তারপর It বসল তার জায়গায়। Students-এর জায়গায় They, আর players-এর জায়গায় nobody। যে শব্দ noun-এর বদলে বসে, তার নাম Pronoun। সোজা কথায়, Pronoun মানে noun-এর বিকল্প।",
+      "frames": 498
+    },
+    {
+      "type": "table",
+      "head": "সর্বনামের তিন রূপ",
+      "cols": [
+        "Subject",
+        "Object",
+        "Possessive"
+      ],
+      "rows": [
+        [
+          "I",
+          "me",
+          "my, mine"
+        ],
+        [
+          "we",
+          "us",
+          "our, ours"
+        ],
+        [
+          "you",
+          "you",
+          "your, yours"
+        ],
+        [
+          "they",
+          "them",
+          "their, theirs"
+        ],
+        [
+          "he",
+          "him",
+          "his"
+        ],
+        [
+          "she",
+          "her",
+          "her, hers"
+        ]
+      ],
+      "hlCol": 2,
+      "note": "it-এর তিন রূপ: it · it · its",
+      "vo": "এই টেবিলে তিনটা কলাম দেখো। Subject form বসে বাক্যের শুরুতে, যেমন I play cricket। Object form বসে কাজের পরে, যেমন Rahim calls me। Possessive form বলে কার জিনিস, যেমন This pen is mine। it-এর তিন রূপ একটু আলাদা — it, it, its।",
+      "frames": 613
+    },
+    {
+      "type": "mistake",
+      "head": "সাবধান!",
+      "wrong": "Me am a student.",
+      "right": "I am a student.",
+      "why": "বাক্যের শুরুতে কর্তা বসে — তাই Subject form, I",
+      "vo": "অনেকে এখানে ভুল করে। Me am a student লিখে ফেলে। কিন্তু me হলো Object form, বাক্যের শুরুতে বসে না। শুরুতে বসবে I। আর কাজের পরে কেউ এলে তখন me বসে — যেমন Mother called me।",
+      "frames": 432
+    },
+    {
+      "type": "steps",
+      "head": "উদাহরণ — ধাপে ধাপে",
+      "given": "Rahim and Karim are my friends. I invite Rahim and Karim home.",
+      "lines": [
+        {
+          "t": "Rahim and Karim = দুজন মানুষ",
+          "why": "একাধিক → they বা them"
+        },
+        {
+          "t": "Rahim and Karim → They are my friends.",
+          "why": "প্রথম বাক্যে কর্তা → Subject form"
+        },
+        {
+          "t": "I invite Rahim and Karim home.",
+          "why": "এখানে ওরা কাজের পরে আছে"
+        },
+        {
+          "t": "I invite them home.",
+          "why": "কাজের পরে → Object form: them"
+        },
+        {
+          "t": "[g:They are my friends. I invite them home.]"
+        }
+      ],
+      "vo": "উদাহরণটা ধাপে ধাপে করি। Rahim আর Karim দুজন, তাই একাধিক — They। প্রথম বাক্যে ওরা কর্তা, তাই They are। দ্বিতীয় বাক্যে ওদের কাজের পরে পাচ্ছি, তাই them। নিজেকে তিনটা প্রশ্ন করো: কে? কতজন? কোথায় বসছে?",
+      "frames": 518
+    },
+    {
+      "type": "khata",
+      "stem": "Anika lives in a village. Her father is a small businessman. She takes her sisters to school.",
+      "parts": [
+        {
+          "k": "ক",
+          "m": 1,
+          "q": "Pronoun কাকে বলে?",
+          "lines": [
+            {
+              "t": "Noun-এর বিকল্প শব্দ হলো Pronoun।",
+              "tick": 1
+            }
+          ]
+        },
+        {
+          "k": "খ",
+          "m": 2,
+          "q": "উদ্দীপকে 'She' কীসের বদলে বসেছে? কেন?",
+          "lines": [
+            {
+              "t": "She — Anika-র বদলে বসেছে।",
+              "tick": 1
+            },
+            {
+              "t": "কারণ, Anika একজন মেয়ে ও বাক্যের কর্তা।",
+              "tick": 1
+            }
+          ]
+        },
+        {
+          "k": "গ",
+          "m": 3,
+          "q": "উদ্দীপকের 'Her father'-এর 'Her' কোন রূপ? ধাপে লেখো।",
+          "lines": [
+            {
+              "t": "প্রদত্ত: Her father is a small businessman.",
+              "k": "label"
+            },
+            {
+              "t": "আমরা জানি: কার জিনিস বোঝালে → Possessive",
+              "k": "label",
+              "tick": 1
+            },
+            {
+              "t": "সমাধান: এর পরে father (noun) আছে",
+              "tick": 1
+            },
+            {
+              "t": "উত্তর: Her — Possessive form",
+              "k": "ans",
+              "tick": 1
+            }
+          ],
+          "miss": {
+            "line": 2,
+            "t": "কারণ না লিখলে এখানে নম্বর কাটে।"
+          }
+        },
+        {
+          "k": "ঘ",
+          "m": 4,
+          "q": "'Anika' বারবার না লিখে Pronoun ব্যবহার করলে লেখা ভালো হয় কেন? যুক্তি দাও।",
+          "lines": [
+            {
+              "t": "তুলনা: নাম বারবার → লেখা একঘেয়ে",
+              "tick": 1
+            },
+            {
+              "t": "Pronoun → বাক্য ছোট ও সহজ পড়া যায়",
+              "tick": 1
+            },
+            {
+              "t": "সিদ্ধান্ত: Pronoun ব্যবহার ভালো",
+              "k": "ans",
+              "tick": 2
+            }
+          ],
+          "miss": {
+            "line": 2,
+            "t": "যুক্তি ছাড়া শুধু 'ভালো' লিখলে এখানে নম্বর কাটে।"
+          }
+        }
+      ],
+      "key": {
+        "title": "যেকোনো প্রশ্নে খাটে",
+        "items": [
+          "কোন noun-এর বদলে বসছে?",
+          "একজন না একাধিক? পুরুষ না মহিলা?",
+          "কর্তা না কর্ম? → Subject বা Object",
+          "কার জিনিস? → Possessive"
+        ],
+        "at": 0.84
+      },
+      "vo": "এবার খাতায় লিখে দেখি। ক-তে এক লাইন, খ-তে সংজ্ঞা আর কারণ। গ-তে ধাপে ধাপে — প্রদত্ত, আমরা জানি, সমাধান, উত্তর। ঘ-তে তুলনা করে সিদ্ধান্ত দাও। যুক্তি না লিখলে এখানে নম্বর কাটে।",
+      "frames": 448
+    },
+    {
+      "type": "story",
+      "title": "রুমানার ডায়েরি",
+      "kind": "fiction",
+      "panels": [
+        {
+          "text": "রুমানা লেখে: সোহেল ভালো ছেলে। সোহেল সাহায্য করে।",
+          "draw": "person"
+        },
+        {
+          "text": "তামিম বলল, 'আপু, একই নাম এত বার কেন?'",
+          "draw": [
+            "person",
+            "question"
+          ]
+        },
+        {
+          "text": "এবার লেখা হলো: সোহেল ভালো ছেলে। সে সবাইকে সাহায্য করে।",
+          "draw": [
+            "book",
+            "heart"
+          ]
+        }
+      ],
+      "lesson": "একবার নাম, তারপর he/she/it/they — এটাই Pronoun।",
+      "lessonAt": 0.8,
+      "vo": "আচ্ছা, এবার তোমাকে একটা গল্প শোনাই — এটা একটা কাল্পনিক গল্প। রুমানা ডায়েরিতে সোহেল নাম বারবার লিখছিল, আর তামিম বলল, আপু, একই নাম এত বার কেন? তখন রুমানা লিখল, সোহেল ভালো ছেলে, সে সবাইকে সাহায্য করে। এই ছোট্ট 'সে'-ই হলো Pronoun।",
+      "frames": 571
+    },
+    {
+      "type": "quizQ",
+      "q": "Rahim is my friend. ____ lives near our school. ফাঁকা জায়গায় কোনটি বসবে?",
+      "o": [
+        "Him",
+        "They",
+        "He",
+        "Its"
+      ],
+      "a": 2,
+      "hold": 150,
+      "vo": "এবার তোমার পালা। Rahim is my friend. ____ lives near our school. ফাঁকা জায়গায় কোন শব্দ বসবে? Him, They, He, নাকি Its? ভাবার জন্য একটু সময় নাও।",
+      "frames": 393
+    },
+    {
+      "type": "quizA",
+      "q": "Rahim is my friend. ____ lives near our school. ফাঁকা জায়গায় কোনটি বসবে?",
+      "o": [
+        "Him",
+        "They",
+        "He",
+        "Its"
+      ],
+      "a": 2,
+      "ex": "Rahim একজন ছেলে ও বাক্যের কর্তা → He (Subject form)।",
+      "vo": "সঠিক উত্তর গ, He। Rahim একজন ছেলে, আর বাক্যের শুরুতে কর্তা হয়ে আছে, তাই Subject form He। Him লিখলে তুমি Object form নিয়েছ — Him বসে কাজের পরে।",
+      "frames": 371
+    },
+    {
+      "type": "recap",
+      "items": [
+        "Pronoun = Noun-এর বদলে বসা শব্দ",
+        "Subject (বাক্যের শুরুতে): I, we, he, she, it, they",
+        "Object (কাজের পরে): me, us, him, her, them",
+        "Possessive (কার জিনিস): my/mine, his, its, their"
+      ],
+      "vo": "আজ শিখলাম: Pronoun হলো Noun-এর বিকল্প শব্দ। বাক্যের শুরুতে কর্তা হলে Subject form, কাজের পরে কর্ম হলে Object form। কার জিনিস বোঝাতে Possessive form। পরের পাঠে যাব Lesson 3, Adjectives-এ।",
+      "frames": 475
+    }
+  ],
+  "page": {
+    "lede": "এই পাঠ শেষে তুমি Subject, Object ও Possessive pronoun চিনে বাক্যে ঠিক জায়গায় বসাতে পারবে।",
+    "explain": [
+      "লেখায় একই মানুষ বা জিনিসের নাম বারবার এলে লেখা একঘেয়ে লাগে। তাই আগে নাম বলা হলে পরে তার বদলে একটা ছোট শব্দ বসানো হয়। সেই শব্দই Pronoun।",
+      "Pronoun হলো noun-এর বিকল্প। মানুষ, প্রাণী, জিনিস — সবার জায়গায় বসতে পারে। যেমন 'Mr Ahmed is reading a book. It is very interesting.' এখানে It হলো a book-এর বদলে।",
+      "Pronoun তিন রূপে বসে। বাক্যের শুরুতে কর্তা হলে Subject form (I, we, you, they, he, she, it)। কাজের পরে কর্ম হলে Object form (me, us, you, them, him, her, it)। কার জিনিস বোঝালে Possessive form (my/mine, our/ours, your/yours, their/theirs, his, her/hers, its)।",
+      "In English 'he' and 'she' normally refer to people, but they often refer to animals too। অর্থাৎ গল্পে বা ছড়ায় পশুর জন্যও এই শব্দ বসতে দেখা যায়।",
+      "'nobody' আর 'who'-ও পাঠ্যবইয়ের pronoun-এর তালিকায় আছে। 'nobody' মানে কেউ না — এটাও noun-এর বদলে বসে।"
+    ],
+    "terms": [
+      {
+        "t": "Pronoun (সর্বনাম)",
+        "d": "Noun-এর বদলে ব্যবহৃত শব্দ, যাতে বাক্য ছোট ও সহজ হয়।"
+      },
+      {
+        "t": "Subject form",
+        "d": "বাক্যের কর্তা হিসেবে বসা রূপ — I, we, you, they, he, she, it।"
+      },
+      {
+        "t": "Object form",
+        "d": "কাজের পরে কর্ম হিসেবে বসা রূপ — me, us, you, them, him, her, it।"
+      },
+      {
+        "t": "Possessive form",
+        "d": "কার জিনিস, তা বোঝানোর রূপ — my/mine, his, her/hers, its।"
+      }
+    ],
+    "formulas": [],
+    "examples": [
+      {
+        "q": "Sharmin has a new bicycle. She rides ____ to school every day. ফাঁকায় কোনটি?",
+        "steps": [
+          "bicycle = একটা জিনিস → it",
+          "শব্দটি কাজের পরে আছে (rides ____) → Object form",
+          "it-এর Object form-ও it",
+          "উত্তর: it"
+        ],
+        "ans": "it"
+      },
+      {
+        "q": "Anika has two sisters. She often takes them to school. 'them' কীসের বদলে বসেছে?",
+        "steps": [
+          "them = two sisters (দুজন)",
+          "দুজন মানে একাধিক → them (plural)",
+          "শব্দটি কাজের পরে আছে → Object form",
+          "উত্তর: two sisters-এর বদলে them"
+        ],
+        "ans": "two sisters-এর বদলে them"
+      }
+    ],
+    "tips": [
+      "Me am, Him is — এমন ভুল এড়াতে: বাক্যের শুরুতে কর্তা বসাও (I, he, she, they)।",
+      "it's মানে it is; its মানে 'তার/এর' (Possessive)। দুটো আলাদা শব্দ।",
+      "her-এর পরে noun থাকলে Possessive (her book); একা কাজের পরে থাকলে Object (I see her)।"
+    ],
+    "story": {
+      "title": "রুমানার ডায়েরি",
+      "kind": "fiction",
+      "text": "আচ্ছা, এবার তোমাকে একটা গল্প শোনাই। এটা একটা কাল্পনিক গল্প। রুমানা ক্লাসের ডায়েরিতে লিখছিল। প্রথম লাইনে লিখল, সোহেল ভালো ছেলে। দ্বিতীয় লাইনে লিখল, সোহেল সবাইকে সাহায্য করে। তৃতীয় লাইনে আবার লিখল, সোহেল গণিতে ভালো। ছোট ভাই তামিম পড়ে হেসে বলল, আপু, একই নাম এত বার কেন? রুমানা একটু ভেবে লেখা বদলাল। এবার লিখল, সোহেল ভালো ছেলে। সে সবাইকে সাহায্য করে। গণিতেও সে ভালো। এই ছোট্ট 'সে' শব্দটাই হলো Pronoun — নামের জায়গায় বসা শব্দ।",
+      "lesson": "একবার নাম, তারপর he/she/it/they — এটাই Pronoun-এর কাজ।",
+      "source": ""
+    },
+    "mcq": [
+      {
+        "q": "নিচের কোনটি Pronoun?",
+        "o": [
+          "book",
+          "Anika",
+          "she",
+          "school"
+        ],
+        "a": 2,
+        "ex": "book, Anika, school — তিনটাই noun; she হলো Pronoun।"
+      },
+      {
+        "q": "'The students are late. ____ must run.' ফাঁকায় কোনটি বসবে?",
+        "o": [
+          "Them",
+          "They",
+          "Their",
+          "Theirs"
+        ],
+        "a": 1,
+        "ex": "বাক্যের শুরুতে কর্তা বসে → Subject form They।"
+      },
+      {
+        "q": "'This pen is ____.' (পেনটি আমার) — ফাঁকায় কোনটি সঠিক?",
+        "o": [
+          "my",
+          "me",
+          "mine",
+          "I"
+        ],
+        "a": 2,
+        "ex": "পরে কোনো noun নেই, তাই mine। 'my' এর পরে noun লাগে (my pen)।"
+      },
+      {
+        "q": "'Mother gave ____ a gift.' (Rahim-কে উপহার দিল) — ফাঁকায় কোনটি?",
+        "o": [
+          "he",
+          "his",
+          "them",
+          "him"
+        ],
+        "a": 3,
+        "ex": "একজন পুরুষ, কাজের পরে বসেছে → Object form him।"
+      }
+    ],
+    "multi": [
+      {
+        "stmts": [
+          "Pronoun noun-এর বিকল্প হিসেবে বসে।",
+          "I, we, you, they, he, she, it — এগুলো Object form।",
+          "'its' একটি Possessive form।"
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও ii",
+          "i ও iii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "a": 1,
+        "ex": "ii ভুল, কারণ I, we, they এগুলো Subject form। i ও iii সঠিক।"
+      },
+      {
+        "stmts": [
+          "'me' বাক্যের শুরুতে কর্তা হিসেবে বসে।",
+          "'them' কাজের পরে বসে — Object form।",
+          "'hers' একটি Possessive form।"
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও ii",
+          "i ও iii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "a": 2,
+        "ex": "i ভুল — me হলো Object form, শুরুতে বসে না। ii ও iii সঠিক।"
+      }
+    ],
+    "shared": {
+      "stem": "Anika lives in a village with her parents. She has two sisters. She often takes them to school.",
+      "items": [
+        {
+          "q": "উদ্দীপকে 'them' কীসের বদলে বসেছে?",
+          "o": [
+            "Anika",
+            "two sisters",
+            "her parents",
+            "school"
+          ],
+          "a": 1,
+          "ex": "'them' = দুই বোন → একাধিক, কাজের পরে বসেছে।"
+        },
+        {
+          "q": "উদ্দীপকের 'her parents'-এর 'her' কোন রূপ?",
+          "o": [
+            "Subject form",
+            "Object form",
+            "Possessive form",
+            "Noun"
+          ],
+          "a": 2,
+          "ex": "'her' কার? — Anika-র। পরে noun (parents) আছে, তাই Possessive form।"
+        }
+      ]
+    },
+    "cq": {
+      "stem": "Riyad and Sabina are in class seven. They play football in the school field every day. Sabina is a very good player. Riyad admires her skill and often praises her.",
+      "parts": [
+        {
+          "k": "ক",
+          "q": "'They' কোন ধরনের Pronoun? কোন রূপ?",
+          "marks": 1,
+          "ans": "Subject form — Riyad and Sabina-র বদলে বসেছে; বাক্যের শুরুতে কর্তা।"
+        },
+        {
+          "k": "খ",
+          "q": "'Riyad admires her skill' — 'her' কোন রূপের এবং কীসের বদলে?",
+          "marks": 2,
+          "ans": "Possessive form। Sabina-র বদলে বসেছে; 'her skill' মানে Sabina-র দক্ষতা, পরে noun (skill) আছে।"
+        },
+        {
+          "k": "গ",
+          "q": "'Riyad praises her.' — দ্বিতীয় 'her' কোন রূপ? ধাপে লেখো।",
+          "marks": 3,
+          "ans": "প্রদত্ত: Riyad praises her। আমরা জানি: কাজের পরে আসা শব্দ → Object form। সমাধান: 'her' praises-এর পরে আছে। উত্তর: Object form (Sabina-র বদলে)।"
+        },
+        {
+          "k": "ঘ",
+          "q": "Riyad 'Sabina' নাম বারবার না লিখে Pronoun ব্যবহার করলে লেখার কী সুবিধা হয়? যুক্তিসহ লেখো।",
+          "marks": 4,
+          "ans": "তুলনা: নাম বারবার লিখলে লেখা একঘেয়ে; Pronoun দিলে বাক্য ছোট ও সহজ। সিদ্ধান্ত: Pronoun ব্যবহার করলে লেখা সাবলীল হয়। শুধু সিদ্ধান্ত লিখলে যুক্তির নম্বর কাটে।"
+        }
+      ]
+    },
+    "diag": [
+      {
+        "q": "Pronoun কী?",
+        "o": [
+          "Noun-এর বিকল্প শব্দ",
+          "কাজ বোঝায় এমন শব্দ",
+          "স্থান বোঝায় এমন শব্দ",
+          "দুটি শব্দ জোড়া দেয় এমন শব্দ"
+        ],
+        "a": 0,
+        "ex": "Pronoun হলো noun-এর বদলে বসা শব্দ।"
+      },
+      {
+        "q": "'The boy is late. ____ is tired.' ফাঁকায় কোনটি বসবে?",
+        "o": [
+          "It",
+          "He",
+          "Him",
+          "His"
+        ],
+        "a": 1,
+        "ex": "boy একজন পুরুষ এবং বাক্যের কর্তা → He।"
+      }
+    ]
+  },
+  "review": {
+    "checks_failed": [],
+    "blind": []
+  }
+}

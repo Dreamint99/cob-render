@@ -1,0 +1,606 @@
+{
+  "id": "adm-eng-c5-2",
+  "course": "English (ভর্তি)",
+  "chapter": "Sentence Correction",
+  "lessonNo": "পাঠ ২",
+  "title": "Parallelism ও Comparison",
+  "next": "অধ্যায়ের ভর্তি-ধাঁচ এমসিকিউ টেস্ট",
+  "checks": [
+    [
+      "16",
+      16,
+      "দৃশ্য সংখ্যা (১৩–১৬ সীমার মধ্যে)"
+    ],
+    [
+      "(440+400+330+620+620+600+580+520+600+440+520+760+360+500+380+340)",
+      8010,
+      "মোট ফ্রেম (scenes-এর যোগফল)"
+    ],
+    [
+      "round(8010/30/60, 2)",
+      4.45,
+      "মোট সময় মিনিটে (৩০ fps ধরে) — ৫–৭ মিনিটের মধ্যে"
+    ],
+    [
+      "4",
+      4,
+      "pyq-এর অপশন সংখ্যা"
+    ],
+    [
+      "3",
+      3,
+      "pyq-এর ভুল অপশনের সংখ্যা (elim-এ তিনটাই, অপশনের নামেই)"
+    ],
+    [
+      "2",
+      2,
+      "pyq-এর সঠিক অপশনের index (০ থেকে; তৃতীয়টা)"
+    ],
+    [
+      "36",
+      36,
+      "speed-এর সেকেন্ড"
+    ],
+    [
+      "3",
+      3,
+      "quizQ ও quizA-র সঠিক অপশনের index (০ থেকে; চতুর্থটা)"
+    ],
+    [
+      "10",
+      10,
+      "page.mcq-এর প্রশ্ন সংখ্যা"
+    ],
+    [
+      "2",
+      2,
+      "page.diag-এর প্রশ্ন সংখ্যা"
+    ],
+    [
+      "4",
+      4,
+      "page.mcq প্রতিটা প্রশ্নের অপশন সংখ্যা"
+    ]
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "ভাবো তো…",
+      "q": "বন্ধুর লেখা বাক্যে কোথায় খটকা লাগে?",
+      "vo": "ধরো, তোমার এক বন্ধু লিখেছে: She likes singing, dancing and to paint. বাক্যটা পড়ে কান কী বলছে? একটা কিছু খচখচ করছে, তাই না? আজ ঠিক সেই খচখচানিটা ধরতে শিখব।",
+      "frames": 393
+    },
+    {
+      "type": "title",
+      "kicker": "English (ভর্তি) · Sentence Correction · পাঠ ২",
+      "title": "Parallelism ও Comparison",
+      "formula": "like ↔ like",
+      "sub": "তালিকা, জোড়া শব্দ আর তুলনা — সবখানে একই ধাঁচ",
+      "vo": "আজকের বিষয় দুটো। প্রথমটা Parallelism, মানে তালিকা আর জোড়া শব্দে একই ধাঁচ মেলানো। দ্বিতীয়টা Comparison, মানে তুলনার বাক্য ঠিক রাখা। দুটোই Sentence Correction-এর খুব চেনা ফাঁদ।",
+      "frames": 416
+    },
+    {
+      "type": "predict",
+      "q": "She likes ___ — কোন তালিকাটা ঠিক?",
+      "o": [
+        "swimming, reading and to draw",
+        "swimming, reading and drawing",
+        "to swim, reading and drawing"
+      ],
+      "a": 1,
+      "hold": 120,
+      "vo": "আগে নিজে বেছে নাও। She likes-এর পরে তিনটা সম্ভাব্য তালিকা। কোনটা কানে ঠিক শোনায়? মনে মনে একটা নাম ঠিক করো, তারপর এগোও।",
+      "frames": 267
+    },
+    {
+      "type": "grammar",
+      "head": "একই ধাঁচ, একই চিপ",
+      "rows": [
+        [
+          "swimming|x",
+          "reading|x",
+          "drawing|x"
+        ],
+        [
+          "to swim|x",
+          "to read|x",
+          "to draw|x"
+        ],
+        [
+          "swimming|x",
+          "to read|x",
+          "drawing|x"
+        ]
+      ],
+      "labels": [
+        "সবগুলো ing",
+        "সবগুলো to + ক্রিয়ামূল",
+        "মিশ্র — ভুল"
+      ],
+      "notes": [
+        "তিনটাই ing দিয়ে শেষ: ধাঁচ এক, তাই ঠিক।",
+        "তিনটাই to + ক্রিয়ামূল: এটাও ঠিক।",
+        "এক জায়গায় to, অন্যখানে ing — কান খচখচ করে।"
+      ],
+      "lang": "en",
+      "vo": "দেখো, প্রথম সারিতে তিনটা শব্দই ing দিয়ে শেষ। দ্বিতীয় সারিতে তিনটাই to আর ক্রিয়ামূল দিয়ে শুরু। তৃতীয় সারিতে এক জায়গায় to, আরেক জায়গায় ing। তালিকায় এক রূপ থাকলে বাক্য কানে ঠিক শোনায়। গোলমালটা ওই তৃতীয় সারিতেই।",
+      "frames": 538
+    },
+    {
+      "type": "compare",
+      "head": "ভুল বনাম সঠিক — তালিকা ও জোড়া শব্দ",
+      "left": {
+        "title": "ভুল",
+        "items": [
+          "to swim, reading and drawing",
+          "clever, works hard and honest",
+          "not only smart but also he works"
+        ],
+        "tone": "bad"
+      },
+      "right": {
+        "title": "সঠিক",
+        "items": [
+          "swimming, reading and drawing",
+          "clever, hardworking and honest",
+          "not only smart but also hardworking"
+        ],
+        "tone": "good"
+      },
+      "vo": "বাঁ দিকে ভুল, ডান দিকে ঠিক। বাঁয়ের প্রথম লাইনে to swim, তারপর reading, তারপর drawing — ধাঁচ মিলল না। ডান দিকে তিনটাই একই রূপে। দ্বিতীয় লাইনে works hard একটা ক্রিয়া, বাকি দুটো বিশেষণ। ডান দিকে hardworking করে সমান করা হয়েছে। নিচের লাইনে not only আর but also-এর পরের রূপও একই হতে হবে।",
+      "frames": 724
+    },
+    {
+      "type": "table",
+      "head": "তুলনা: like with like",
+      "cols": [
+        "তুলনা",
+        "ঠিক?",
+        "কারণ"
+      ],
+      "rows": [
+        [
+          "রাস্তা than শহর",
+          "ভুল",
+          "রাস্তা ↔ শহর"
+        ],
+        [
+          "রাস্তা than those of",
+          "ঠিক",
+          "রাস্তা ↔ রাস্তা"
+        ],
+        [
+          "দাম than মাংস",
+          "ভুল",
+          "দাম ↔ মাংস"
+        ],
+        [
+          "দাম than that of",
+          "ঠিক",
+          "দাম ↔ দাম"
+        ]
+      ],
+      "hl": [
+        [
+          1,
+          1
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "note": "তুলনার দুই পাশে একই জাতের জিনিস বসবে",
+      "vo": "তুলনায় মনে রাখো: দুই পাশে একই জাতের জিনিস বসবে। রাস্তা আর শহর এক জাতের নয়, তাই প্রথম সারি ভুল। রাস্তার সাথে রাস্তা তুলনা হলে তার প্রতিনিধি শব্দ those of। দামের সাথে মাংস নয়, মাংসের দামের সাথে তুলনা হয়, তাই that of।",
+      "frames": 549
+    },
+    {
+      "type": "steps",
+      "head": "উদাহরণ — ধাপে ধাপে",
+      "given": "বাক্য: Dhaka's population is larger than Chittagong. ভুল কোথায়?",
+      "lines": [
+        {
+          "t": "তুলনা হচ্ছে population-এর",
+          "why": "than দিয়ে তুলনা"
+        },
+        {
+          "t": "ডান পাশে Chittagong লেখা",
+          "why": "ভুল — শহর, জনসংখ্যা নয়"
+        },
+        {
+          "t": "that of বসাই",
+          "why": "that of = the population of"
+        },
+        {
+          "t": "than that of Chittagong",
+          "why": "ঠিক — like with like"
+        }
+      ],
+      "vo": "ধাপে ধাপে দেখো। আগে খোঁজো কী কী তুলনা হচ্ছে। এখানে ঢাকার জনসংখ্যা আর চট্টগ্রাম শহর। দুটো এক জাতের নয়, তাই ডান পাশে that of বসাও, যার মানে the population of। এবার than that of Chittagong — ঠিক হলো।",
+      "frames": 500
+    },
+    {
+      "type": "trap",
+      "head": "ফাঁদ",
+      "q": "ঢাকার রাস্তা নিয়ে কোন তুলনা ঠিক?",
+      "bait": "busier than Chittagong",
+      "right": "busier than those of Chittagong",
+      "diff": "those of — বহুবচনের প্রতিনিধি",
+      "why": "রাস্তা (roads) বহুবচন, তাই প্রতিনিধি শব্দ those of। Chittagong শুধু শহরের নাম — রাস্তার সাথে তুলনা হয় না।",
+      "vo": "এখানেই ফাঁদ। দুটো লাইন প্রায় একই দেখতে। বাঁ দিকে শুধু Chittagong, ডান দিকে those of Chittagong। খেয়াল করো, রাস্তা হলো roads — বহুবচন। তাই প্রতিনিধি শব্দও বহুবচন, those। কানে ঠিক না লাগলে ভাবো, দুই পাশে কী আছে?",
+      "frames": 550
+    },
+    {
+      "type": "pyq",
+      "tag": "ভর্তি-ধাঁচ",
+      "q": "He is brave, ___, and wise. কোন শব্দ বসবে?",
+      "o": [
+        "kindness",
+        "kindly",
+        "kind",
+        "is kind"
+      ],
+      "a": 2,
+      "elim": [
+        "kindness",
+        "kindly",
+        "is kind"
+      ],
+      "chapter": "Sentence Correction — Parallelism",
+      "trick": "brave আর wise বিশেষণ — তাই তৃতীয়টাও বিশেষণ হবে",
+      "vo": "ভাবো, brave আর wise — দুটোই বিশেষণ। তাহলে তৃতীয় ফাঁকটাও বিশেষণ হতে হবে। প্রথমে kindness বাদ, কারণ ওটা বিশেষ্য। kindly-ও বাদ, ওটা ক্রিয়াবিশেষণ। is kind-ও বাদ, কারণ ওখানে ক্রিয়া ঢুকে গেছে। বাকি রইল kind — সেটাই উত্তর।",
+      "frames": 554
+    },
+    {
+      "type": "speed",
+      "head": "ছত্রিশ সেকেন্ডের চোখ বোলানো",
+      "q": "বাক্যে and, or, than বা জোড়া শব্দ দেখলে কী করবে?",
+      "secs": 36,
+      "lines": [
+        "and/or/than/but also দেখো",
+        "দুই পাশের রূপ মেলাও",
+        "ing, to + verb, বিশেষণ চেনো",
+        "না মিললে ওটাই ভুল"
+      ],
+      "ans": "ধাঁচ না মিললে বাদ",
+      "vo": "এখন ঘড়ি চালাও, ছত্রিশ সেকেন্ড। প্রথমে and, or, than বা but also খোঁজো। তারপর দুই পাশের প্রথম রূপটা মেলাও। ing, to আর বিশেষণ — এই চেনা রূপগুলো চোখে ধরা পড়ে। না মিললে সোজা বাদ।",
+      "frames": 493
+    },
+    {
+      "type": "memory",
+      "head": "মনে রাখার চাবি",
+      "big": "জোড়ার দুই পা একই সাইজের",
+      "lines": [
+        "both…and / either…or / not only…but also: দুই পাশ এক ধাঁচ",
+        "than বা as-এর দুই পাশ: একই জাতের জিনিস (that of / those of)"
+      ],
+      "vo": "জুতো কিনলে দুই পাটি একই সাইজের হয়, তাই না? এক পা বড়, আরেক পা ছোট হলে হাঁটা যায় না। কথার জোড়াও তাই। not only, but also, either, or — এদের দুই পাশ একই ধাঁচে বসবে। than-এর দুই পাশে থাকবে একই জাতের জিনিস।",
+      "frames": 542
+    },
+    {
+      "type": "story",
+      "title": "রাফির ভর্তি ফর্ম",
+      "kind": "fiction",
+      "panels": [
+        {
+          "text": "রাফি ভর্তির ফর্মে নিজের শখ লিখছে। সে তিনটা শখ লিখবে।",
+          "draw": [
+            "person",
+            "pen"
+          ]
+        },
+        {
+          "text": "সে লিখল: My hobbies are football, to paint and singing.",
+          "draw": [
+            "book"
+          ]
+        },
+        {
+          "text": "বন্ধু রিয়া পড়ে বলল, শুনতে কেমন যেন লাগছে।",
+          "draw": [
+            "person",
+            "question"
+          ]
+        },
+        {
+          "text": "রাফি ঠিক করল: playing football, painting and singing। এবার তিনটাই একই রূপে।",
+          "draw": [
+            "check"
+          ]
+        }
+      ],
+      "lesson": "তালিকার সব জিনিস এক ধাঁচে হলে বাক্য ঠিক শোনায়",
+      "lessonAt": 0.8,
+      "vo": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। এটা একটা কাল্পনিক গল্প, রাফি আর রিয়া বানানো চরিত্র। রাফি ভর্তির ফর্মে শখ লিখল মিশ্র তালিকায়। রিয়া কানে খটকা পেল। রাফি তিনটাকে ing দিয়ে সমান করল। গল্প থেকে শিখলাম, তালিকার সবগুলো এক ধাঁচে হওয়া চাই।",
+      "frames": 592
+    },
+    {
+      "type": "quizQ",
+      "q": "কোন তালিকাটা সমান ধাঁচের?",
+      "o": [
+        "to read, writing, to sing",
+        "reading, writing, sing",
+        "read, to write, singing",
+        "reading, writing, singing"
+      ],
+      "a": 3,
+      "hold": 150,
+      "vo": "এবার তোমার পালা। চারটা তালিকার মধ্যে কোনটা এক ধাঁচের? নিজে বেছে নাও। ভাবার জন্য একটু সময় দাও।",
+      "frames": 217
+    },
+    {
+      "type": "quizA",
+      "q": "কোন তালিকাটা সমান ধাঁচের?",
+      "o": [
+        "to read, writing, to sing",
+        "reading, writing, sing",
+        "read, to write, singing",
+        "reading, writing, singing"
+      ],
+      "a": 3,
+      "ex": "reading, writing, singing — তিনটাই ing; বাকিগুলোতে ধাঁচ ভাঙে",
+      "vo": "সঠিক উত্তর চতুর্থটা। reading, writing আর singing তিনটাই ing দিয়ে শেষ। প্রথমটায় to আর ing মিশে আছে। দ্বিতীয়টায় sing একা। তৃতীয়টায় read, to write, singing — তিনরকম রূপ। ভুল বেছে থাকলে দেখো কোন জায়গায় ধাঁচ ভাঙল।",
+      "frames": 560
+    },
+    {
+      "type": "recap",
+      "items": [
+        "তালিকা: সব আইটেম একই রূপে — ing, to + ক্রিয়ামূল বা বিশেষণ",
+        "জোড়া শব্দ: both…and, either…or, not only…but also — দুই পাশ এক ধাঁচ",
+        "তুলনা: like with like — than-এর দুই পাশে একই জাতের জিনিস",
+        "চাবি: জোড়া বা than দেখলে আগে দুই পাশ মেলাও"
+      ],
+      "vo": "আজকের চারটা কথা। তালিকায় সব আইটেম এক রূপে। জোড়া শব্দের দুই পাশ এক ধাঁচে। তুলনায় like with like — দুই পাশে একই জাতের জিনিস। জোড়া বা than দেখলে আগে দুই পাশ মেলাও।",
+      "frames": 414
+    },
+    {
+      "type": "outro",
+      "head": "পরের পাঠ: অধ্যায়ের ভর্তি-ধাঁচ এমসিকিউ টেস্ট",
+      "vo": "পরের ধাপে অধ্যায়ের সব ভর্তি-ধাঁচ প্রশ্ন একসাথে অনুশীলন করবে। আজকের ধাঁচ মেলানোর চাবিটা সাথে রেখো। ভুল হলে ঘাবড়িও না, কোন দুই পাশ মিলল না, সেটাই খুঁজবে।",
+      "frames": 362
+    }
+  ],
+  "page": {
+    "lede": "এই পাঠ শেষে তুমি তালিকা, জোড়া শব্দ আর তুলনার বাক্যে ধাঁচ মিলিয়ে ভুল ধরতে পারবে।",
+    "explain": [
+      "Parallelism মানে বাক্যের একই ধরনের অংশগুলো একই ব্যাকরণিক রূপে থাকা। তালিকা, জোড়া শব্দ আর তুলনা — এই তিন জায়গাতেই এটা ভুলের চেনা জায়গা।",
+      "কেন ধাঁচ মেলাতে হয়? পাঠক কানে বা চোখে একই ধাঁচ আশা করে। হঠাৎ অন্য রূপ এলে বাক্য খটকা লাগায় আর অর্থও ধোঁয়াটে হয়।",
+      "তালিকায় প্রথমে একটা আইটেমের রূপ ধরো, যেমন ing। তারপর বাকি সবগুলো সেই রূপের সাথে মেলাও।",
+      "জোড়া শব্দ: both…and, either…or, neither…nor, not only…but also। জোড়ার দুই পাশে যা বসবে তা একই ধাঁচের হবে। not only-র পরে বিশেষণ থাকলে but also-র পরেও বিশেষণ।",
+      "তুলনা: দুটো জিনিস তুলনা করলে দুই পাশে একই জাতের জিনিস বসবে — দাম আর দাম, রাস্তা আর রাস্তা। than-এর পরে জিনিসটার নাম না বসিয়ে that of বা those of বসে।",
+      "নিয়মগুলো আলাদা আলাদা মনে না রেখে একটা প্রশ্ন করো: দুই পাশে কী কী আছে, আর তারা কি একই জাতের?"
+    ],
+    "terms": [
+      {
+        "t": "Parallelism (প্যারালেলিজম) — ধাঁচের মিল",
+        "d": "একই ধরনের অংশগুলো একই ব্যাকরণিক রূপে থাকা।"
+      },
+      {
+        "t": "Correlative conjunction — জোড়া সংযোজক",
+        "d": "both…and, either…or, neither…nor, not only…but also — জোড়ায় আসে, দুই পাশ একই ধাঁচ।"
+      },
+      {
+        "t": "Comparison (কম্প্যারিসন) — তুলনা",
+        "d": "দুটো বা তার বেশি জিনিসের মিল বা অমিল দেখানো।"
+      },
+      {
+        "t": "Like with like — একই জাতের তুলনা",
+        "d": "তুলনার দুই পাশে একই শ্রেণির জিনিস থাকবে; দাম↔দাম, রাস্তা↔রাস্তা।"
+      },
+      {
+        "t": "that of / those of — প্রতিনিধি শব্দ",
+        "d": "তুলনায় আগের বিশেষ্যের জায়গা নেয়: একবচনে that of, বহুবচনে those of।"
+      },
+      {
+        "t": "Faulty comparison — ত্রুটিপূর্ণ তুলনা",
+        "d": "যখন বাক্য দুটো অসম্পর্কিত জিনিস তুলনা করে। ভর্তি প্রশ্নে এটা প্রায়ই ফাঁদ হিসেবে আসে।"
+      }
+    ],
+    "formulas": [
+      "তালিকা: A, B and C — A, B, C একই রূপে",
+      "both A and B / either A or B / not only A but also B — A ও B একই ধাঁচে",
+      "X than Y — X ও Y একই জাতের (that of / those of)"
+    ],
+    "examples": [
+      {
+        "q": "শুদ্ধ করো: She likes reading, writing and to sing.",
+        "steps": [
+          "তালিকার প্রথম দুটো: reading, writing — ing রূপ",
+          "তৃতীয়টা: to sing — to + ক্রিয়ামূল",
+          "ধাঁচ মেলাতে তৃতীয়টাকে ing করি",
+          "She likes reading, writing and singing."
+        ],
+        "ans": "She likes reading, writing and singing."
+      },
+      {
+        "q": "শুদ্ধ করো: The traffic in Dhaka is worse than Chittagong.",
+        "steps": [
+          "তুলনা: traffic (যানজট) আর Chittagong (শহর)",
+          "তুলনার দুই পাশ একই জাতের হতে হবে — traffic-এর সাথে traffic",
+          "traffic-এর জায়গায় that of বসাই (that of = the traffic of)",
+          "The traffic in Dhaka is worse than that of Chittagong."
+        ],
+        "ans": "The traffic in Dhaka is worse than that of Chittagong."
+      }
+    ],
+    "tips": [
+      "তালিকা দেখলে প্রথম আইটেমের রূপ ধরো, বাকিগুলো তার সাথে মেলাও।",
+      "ing, to + verb, বিশেষণ, that of/those of — এই রূপগুলো চেনো; একটা বদলালে বাকিগুলোও বদলাতে হবে।",
+      "both, either, not only দেখলে দুই পাশের প্রথম শব্দ আলাদা করে দেখো।",
+      "than দেখলে আগের আর পরের জিনিসের নাম বলো — একই জাত হলে ঠিক।"
+    ],
+    "traps": [
+      {
+        "trap": "Dhaka roads busier than Chittagong — কানে স্বাভাবিক লাগে",
+        "fix": "than-এর আগে রাস্তা, পরে শহর। those of বসিয়ে রাস্তা↔রাস্তা করো।"
+      },
+      {
+        "trap": "that of আর those of-এর গোলমাল",
+        "fix": "আগের বিশেষ্যটা একবচন না বহুবচন, তা দেখো।"
+      },
+      {
+        "trap": "তালিকা ভেবে চোখ বুলিয়ে চলে যাওয়া — কোথাও to, কোথাও ing",
+        "fix": "প্রতিটা আইটেম আলাদা করে পড়ো।"
+      },
+      {
+        "trap": "not only…but also-এর পরে শুধু অর্থ মিললেই হবে ভাবা",
+        "fix": "not only-র পরের রূপ দেখে but also-র পরেও সেই রূপ আনো।"
+      }
+    ],
+    "story": {
+      "title": "রাফির ভর্তি ফর্ম",
+      "kind": "fiction",
+      "text": "রাফি ভর্তির ফর্মে নিজের শখ লিখছিল। সে লিখল: My hobbies are football, to paint and singing. বন্ধু রিয়া পড়ে বলল, বাক্যটা কানে খটকা লাগছে। কারণ তিনটা শখ তিন রকম ধাঁচে লেখা। রাফি তখন তিনটাকে একই রূপে আনল: playing football, painting and singing। এবার বাক্যটা ঠিক শোনাল। রিয়া বলল, তালিকার সব জিনিস এক ধাঁচে থাকলেই বাক্য মসৃণ লাগে। রাফি মাথা নেড়ে নিজের ফর্মটা আবার পড়ল।",
+      "lesson": "তালিকার সব আইটেম এক ধাঁচে হলে বাক্য ঠিক শোনায় — এটাই Parallelism।"
+    },
+    "mcq": [
+      {
+        "q": "She likes ____.",
+        "o": [
+          "swimming, reading and to draw",
+          "to swim, reading and drawing",
+          "swimming, reading and drawing",
+          "to swim, to read and drawing"
+        ],
+        "a": 2,
+        "ex": "তিনটাই ing দিয়ে শেষ — ধাঁচ এক।"
+      },
+      {
+        "q": "He is intelligent, honest and ____.",
+        "o": [
+          "hardworking",
+          "has courage",
+          "working hard",
+          "to be kind"
+        ],
+        "a": 0,
+        "ex": "intelligent ও honest বিশেষণ, তাই তৃতীয়টাও বিশেষণ।"
+      },
+      {
+        "q": "She is not only clever but also ____.",
+        "o": [
+          "works hard",
+          "working hard",
+          "hardworking",
+          "to work hard"
+        ],
+        "a": 2,
+        "ex": "not only-র পরে বিশেষণ, তাই but also-র পরেও বিশেষণ।"
+      },
+      {
+        "q": "The roads of Dhaka are busier than ____.",
+        "o": [
+          "Chittagong",
+          "those of Chittagong",
+          "that of Chittagong",
+          "Chittagong city"
+        ],
+        "a": 1,
+        "ex": "roads বহুবচন, তাই প্রতিনিধি শব্দ those of।"
+      },
+      {
+        "q": "Which is NOT parallel?",
+        "o": [
+          "He is tall, handsome and kind.",
+          "She reads and writes well.",
+          "He runs, jumps and swims.",
+          "He runs, jumps and is swimming."
+        ],
+        "a": 3,
+        "ex": "runs, jumps ক্রিয়ারূপ, কিন্তু is swimming ভিন্ন রূপ।"
+      },
+      {
+        "q": "She can either sing or ____.",
+        "o": [
+          "dance",
+          "to dance",
+          "dancing",
+          "dances"
+        ],
+        "a": 0,
+        "ex": "can-এর পরে base verb, either-or-এর দুই পাশও একই ধাঁচে।"
+      },
+      {
+        "q": "Samira likes ____.",
+        "o": [
+          "to cook, to sing, and dancing",
+          "cooking, singing and dance",
+          "to cook, singing and dance",
+          "cooking, singing, and dancing"
+        ],
+        "a": 3,
+        "ex": "তিনটাই ing — তাই সবগুলো একই রূপে।"
+      },
+      {
+        "q": "The class is not only long but also ____.",
+        "o": [
+          "tiredly",
+          "tiring",
+          "is tiring",
+          "tire"
+        ],
+        "a": 1,
+        "ex": "long বিশেষণ, তাই but also-র পরেও বিশেষণ tiring।"
+      },
+      {
+        "q": "Of the three boys in our class, Karim is the ____.",
+        "o": [
+          "tall",
+          "taller",
+          "more tall",
+          "tallest"
+        ],
+        "a": 3,
+        "ex": "তিনের বেশি জিনিসের মধ্যে সবচেয়ে বেশি গুণ বোঝাতে superlative লাগে: tall → tallest। 'the' বসেছে, আর শেষে '-est'। 'taller' দুইজনের তুলনায় হতো, তাই এখানে ভুল। 'tall' মূল রূপ, কোনো তুলনা নেই। সিক্রেট: 'of three' বা 'among all' দেখলে -est বসাও।"
+      },
+      {
+        "q": "The boy was calm, polite, and ____.",
+        "o": [
+          "friendliness",
+          "friendlily",
+          "friendly",
+          "being friendly"
+        ],
+        "a": 2,
+        "ex": "calm ও polite বিশেষণ, তাই তৃতীয়টাও বিশেষণ।"
+      }
+    ],
+    "diag": [
+      {
+        "q": "He is kind, honest and ____.",
+        "o": [
+          "bravery",
+          "brave",
+          "bravely",
+          "is brave"
+        ],
+        "a": 1,
+        "ex": "kind ও honest বিশেষণ — brave-ও বিশেষণ।"
+      },
+      {
+        "q": "Our school ground is ____ than our courtyard.",
+        "o": [
+          "big",
+          "bigger",
+          "biggest",
+          "more big"
+        ],
+        "a": 1,
+        "ex": "দুইটা জিনিসের তুলনা করলে বিশেষণের তুলনামূলক রূপ (comparative) লাগে: big → bigger। 'than' শব্দটা থাকলে সবসময় comparative বসে। 'biggest' বসে তিনের বেশি জিনিসের মধ্যে সবচেয়ে বড়টা বোঝাতে। 'more big' ভুল, কারণ ছোট শব্দের comparative-এ '-er' যোগ হয়। মনে রাখো: 'than' দেখলে -er."
+      }
+    ]
+  },
+  "review": {
+    "checks_failed": [],
+    "blind": []
+  },
+  "engine": 2,
+  "track": "adm-eng",
+  "map": [
+    "Error detection: পাঁচটা ধাপ",
+    "Parallelism ও Comparison"
+  ],
+  "no": 1,
+  "voice": "VixjjTLMa0rgjbAS8LTX",
+  "bookins": "none"
+}

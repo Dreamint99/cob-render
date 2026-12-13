@@ -1,0 +1,497 @@
+{
+  "id": "se2-c13-5",
+  "course": "এসএসসি English 2nd Paper (Grammar)",
+  "chapter": "Speech",
+  "lessonNo": "পাঠ ৫",
+  "title": "Imperative, Exclamatory ও Let বাক্যের Reported Speech — said এর বিকল্প শব্দ",
+  "next": "Fine Tuning ও Story Rewriting — Indirect Speech এর স্বাভাবিক প্রয়োগ",
+  "checks": [],
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "ভাবো তো…",
+      "q": "বন্ধু বলল, 'চল, আজ খেলাটা দেখি!' — এটা অন্যকে কীভাবে জানাবে?",
+      "stage": {
+        "zoom": 1.35,
+        "lanes": [
+          560
+        ],
+        "ground": "none",
+        "ents": [
+          {
+            "id": "p1",
+            "kind": "person",
+            "x": 300,
+            "y": 560,
+            "label": "রাহিম"
+          },
+          {
+            "id": "p2",
+            "kind": "person",
+            "x": 1000,
+            "y": 560,
+            "label": "করিম"
+          }
+        ]
+      },
+      "vo": "ধরো, রাহিম করিমকে বলল, চল, আজ খেলাটা দেখি। এখন এই কথাটা যদি তুমি অন্যকে জানাও, শুধু said লিখলেই কি হবে? বলো তো, কেন হবে না? আজ এই প্রশ্নের উত্তর খুঁজব।",
+      "frames": 389
+    },
+    {
+      "type": "title",
+      "kicker": "English Grammar · Speech · পাঠ ৫",
+      "title": "said-এর বিকল্প শব্দ",
+      "sub": "আদেশ, আবেগ আর প্রস্তাব — বাক্যের মেজাজ ধরো, শব্দ বাছো",
+      "vo": "আজকের পাঠ Imperative, Exclamatory আর Let বাক্যের রিপোর্টেড স্পিচ। আগের পাঠে তুমি Direct আর Indirect-এর মূল নিয়ম দেখেছ। আজ দেখব, বাক্যের ধরন বদলালে said-এর জায়গায় কোন শব্দ বসে।",
+      "frames": 455
+    },
+    {
+      "type": "predict",
+      "q": "রাহিম বলল, 'দয়া করে দরজাটা বন্ধ করো।' — সঠিক রূপ কোনটি?",
+      "o": [
+        "Rahim said that close the door.",
+        "Rahim asked me to close the door.",
+        "Rahim said me to close the door."
+      ],
+      "a": 1,
+      "hold": 120,
+      "vo": "আগে নিজে ভাবো। রাহিম বলল, দয়া করে দরজাটা বন্ধ করো। এটা একটা আদেশ, তাই কথা বলার ঢঙও বদলাতে হবে। তিনটার মধ্যে কোনটা ঠিক, মনে মনে একটা বেছে নাও। পরের দৃশ্যে উত্তরটা চোখে দেখাব।",
+      "frames": 425
+    },
+    {
+      "type": "grammar",
+      "head": "আদেশের বাক্য: said থেকে asked + me + to",
+      "rows": [
+        [
+          "Rahim|s",
+          "said,|v",
+          "“Please|x",
+          "close|v",
+          "the|x",
+          "door.”|o"
+        ],
+        [
+          "Rahim|s",
+          "asked|v",
+          "me|o",
+          "to|x",
+          "close|v",
+          "the|x",
+          "door.|o"
+        ]
+      ],
+      "labels": [
+        "সরাসরি উক্তি",
+        "পরোক্ষ উক্তি"
+      ],
+      "notes": [
+        "উপরের said সরাসরি উক্তির শব্দ, আদেশের মেজাজ ধরে না",
+        "asked + কাকে + to + verb — আদেশের পরোক্ষ ছাঁচ"
+      ],
+      "lang": "en",
+      "vo": "দেখো, চিপগুলো সরে যাচ্ছে। ওপরের said সরাসরি উক্তির, কিন্তু নিচে সেটা বদলে যায় asked-এ। কাকে বলা হলো, সেই me মাঝখানে ঢুকল। তারপর to, আর শেষে close। আদেশের বাক্যে এই ছাঁচটাই মনে রাখো।",
+      "frames": 487
+    },
+    {
+      "type": "table",
+      "head": "বাক্যের ধরন দেখে শব্দ বাছো",
+      "cols": [
+        "বাক্যের ধরন",
+        "সরাসরি উক্তি",
+        "পরোক্ষে শব্দ"
+      ],
+      "rows": [
+        [
+          "আদেশ / অনুরোধ",
+          "“Sit down.”",
+          "asked/told + to"
+        ],
+        [
+          "খুশির আবেগ",
+          "“What a fine day!”",
+          "exclaimed with joy"
+        ],
+        [
+          "দুঃখের আবেগ",
+          "“Alas! I lost it.”",
+          "exclaimed with sorrow"
+        ],
+        [
+          "প্রস্তাব (Let)",
+          "“Let's go out.”",
+          "suggested that"
+        ]
+      ],
+      "hlCol": 2,
+      "note": "সাধারণ বিবৃতিতে said চললেও আদেশ, আবেগ বা প্রস্তাব ধরে না",
+      "vo": "দেখো টেবিলটা। আদেশ হলে asked বা told লাগে, আর পরে to। খুশির কথা হলে exclaimed with joy। দুঃখের খবরে exclaimed with sorrow। Let দিয়ে শুরু হলে suggested বা proposed। said সব সময় বাক্যের মেজাজ ধরতে পারে না, এটাই মূল কথা।",
+      "frames": 603
+    },
+    {
+      "type": "book",
+      "page": 205,
+      "book": "ইংরেজি ব্যাকরণ ও রচনা — ৯ম-১০ম শ্রেণি",
+      "title": "Speech",
+      "marks": [
+        {
+          "phrase": "we use proposed instead of said in the indirect speech",
+          "kind": "hl",
+          "c": "g",
+          "n": 2,
+          "note": "প্রস্তাব (Let) হলে said-এর বদলে proposed",
+          "at": 0.6,
+          "boxes": [
+            [
+              0.7987,
+              0.8565,
+              0.0483,
+              0.0067
+            ],
+            [
+              0.6897,
+              0.8722,
+              0.1712,
+              0.0115
+            ],
+            [
+              0.6984,
+              0.8909,
+              0.153,
+              0.0115
+            ]
+          ],
+          "score": 1.0
+        }
+      ],
+      "vo": "তোমার ইংরেজি ব্যাকরণ ও রচনা বইটা খোলো, পৃষ্ঠা দুইশো পাঁচ। এখানে তিনটা জরুরি জায়গা দাগানো আছে। প্রথমটা দেখো, কেউ কিছু করতে চাইলে said-এর বদলে desired বসানো যায়। দ্বিতীয়টা: Let us run একটা প্রস্তাব, তাই এখানে proposed। তৃতীয়টা: একই লোক বারবার বললে added বা also said।",
+      "frames": 663,
+      "img": "book/p210.jpg",
+      "ar": 0.7632,
+      "pdf": 210
+    },
+    {
+      "type": "mistake",
+      "head": "সাবধান!",
+      "wrong": "He said me to close the door.",
+      "right": "He told me to close the door.",
+      "why": "said-এর পরে সরাসরি কাউকে object বসে না; আদেশে told বা asked + কাকে + to লাগে।",
+      "vo": "সাবধান! অনেকে আদেশ রিপোর্ট করতে গিয়ে said লিখে তার পরে me বসিয়ে দেয়। এটা ভুল। said-এর পরে সরাসরি কাউকে ধরে বলা যায় না। তাই told লেখো, তারপর me, তারপর to close।",
+      "frames": 412
+    },
+    {
+      "type": "memory",
+      "head": "বাক্যের মেজাজ ধরো",
+      "big": "মেজাজ আগে, শব্দ পরে",
+      "lines": [
+        "আদেশ → tell/ask · আবেগ → exclaim · প্রস্তাব (Let) → suggest",
+        "বাক্য শুনেই আগে ধরো, এটা আদেশ, আবেগ না প্রস্তাব?"
+      ],
+      "vo": "এবার মনে রাখার একটা চাবি। বাক্য শুনেই আগে মেজাজটা ধরো। আদেশ হলে tell বা ask। আবেগ হলে exclaim। Let দিয়ে প্রস্তাব হলে suggest। মেজাজ আগে, শব্দ পরে, এইটুকুই।",
+      "frames": 425
+    },
+    {
+      "type": "story",
+      "title": "বৃষ্টির দিনের ছাতা",
+      "kind": "fiction",
+      "panels": [
+        {
+          "text": "সকালে মা ব্যস্ত ছিলেন। তিনি বললেন, ছাতাটা নিয়ে যাও।",
+          "draw": [
+            "person",
+            "rain"
+          ],
+          "c": "b"
+        },
+        {
+          "text": "রাফি ছাতা ভুলে গেল। বিকেলে বৃষ্টি নামল।",
+          "draw": [
+            "rain"
+          ],
+          "c": "b"
+        },
+        {
+          "text": "করিম জিজ্ঞেস করল। রাফি বলল, মা ছাতা নিতে বলেছিলেন।",
+          "draw": [
+            "person"
+          ],
+          "c": "g"
+        }
+      ],
+      "lesson": "আদেশ রিপোর্ট করতে told/asked + কাকে + to + verb",
+      "lessonAt": 0.8,
+      "vo": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। এটা একটা কাল্পনিক গল্প, রাফি নামের একটা ছেলেকে নিয়ে। মা সকালে আদেশ দিলেন, ছাতাটা নিয়ে যাও। রাফি ভুলে গেল। বিকেলে করিম জিজ্ঞেস করল। রাফি বলল, মা আমাকে ছাতা নিতে বলেছিলেন। দেখো, বলেছিলেন মানে told, said নয়। গল্পের শিক্ষা, আদেশ বোঝাতে told বেশি মানানসই।",
+      "frames": 719
+    },
+    {
+      "type": "quizQ",
+      "q": "মা রাফিকে বললেন, 'বৃষ্টিতে বাইরে যেও না।' — পরোক্ষে সঠিক কোনটি?",
+      "o": [
+        "Mother said Rafi not go out in the rain.",
+        "Mother told Rafi not to go out in the rain.",
+        "Mother exclaimed Rafi not to go out in the rain.",
+        "Mother told Rafi that don't go out in the rain."
+      ],
+      "a": 1,
+      "hold": 150,
+      "vo": "এবার তোমার পালা। মা রাফিকে বললেন, বৃষ্টিতে বাইরে যেও না। চারটার মধ্যে কোনটি ঠিক? একটু ভেবে নাও। নিষেধের কথাটা মনে রেখো।",
+      "frames": 277
+    },
+    {
+      "type": "quizA",
+      "q": "মা রাফিকে বললেন, 'বৃষ্টিতে বাইরে যেও না।' — পরোক্ষে সঠিক কোনটি?",
+      "o": [
+        "Mother said Rafi not go out in the rain.",
+        "Mother told Rafi not to go out in the rain.",
+        "Mother exclaimed Rafi not to go out in the rain.",
+        "Mother told Rafi that don't go out in the rain."
+      ],
+      "a": 1,
+      "ex": "নিষেধ = told + কাকে + not to + verb। exclaimed আবেগের শব্দ, don't থাকলে ব্যাকরণ ভাঙে।",
+      "vo": "সঠিক উত্তর খ। Mother told Rafi not to go out in the rain। বাক্যে আদেশ আছে, তাই told। কাকে বলা হলো, তাই Rafi। আর নিষেধে not to। গ লিখলে exclaimed বসে যায়, যেটা আবেগের শব্দ। ঘ-তে don't থেকে গেছে, সেটা ভুল।",
+      "frames": 559
+    },
+    {
+      "type": "recap",
+      "items": [
+        "আদেশ → asked/told + কাকে + to + verb (নেতিবাচক: not to)",
+        "খুশি বা দুঃখের আবেগ → exclaimed with joy/sorrow + that",
+        "Let দিয়ে প্রস্তাব → suggested/proposed that we should",
+        "said-এর পরে সরাসরি object বসে না; মেজাজ দেখে শব্দ বাছো"
+      ],
+      "vo": "আজ শিখলাম, said সব জায়গায় চলে না। আদেশে told বা asked লাগে। আবেগে exclaimed। আর Let দিয়ে শুরু হলে suggested বা proposed। বাক্যের মেজাজ ধরো, তারপর শব্দ বাছো।",
+      "frames": 433
+    }
+  ],
+  "page": {
+    "lede": "এই পাঠ শেষে তুমি Imperative, Exclamatory আর Let বাক্যের রিপোর্টেড স্পিচে said-এর সঠিক বিকল্প শব্দ বেছে নিতে পারবে।",
+    "explain": [
+      "অনেকে ভাবে, রিপোর্ট করতে সব জায়গায় said বসালেই হয়। কিন্তু বাক্যটা যদি আদেশ, আবেগ বা প্রস্তাব হয়, তাহলে শুধু said যথেষ্ট নয়। তখন বাক্যের মেজাজটা শব্দে ফুটিয়ে তুলতে হয়।",
+      "আদেশ বা অনুরোধ (Imperative) রিপোর্ট করলে সাধারণত asked, requested, told বা ordered বসে। কাকে বলা হলো, তার object (me, him, us) লাগে, তারপর to + verb। নেতিবাচক আদেশে not to বসে।",
+      "আবেগ প্রকাশের বাক্য (Exclamatory), যেমন How fantastic! বা What a fine day! — এগুলোকে সাধারণ বিবৃতিতে বদলাই আর exclaimed with joy বা exclaimed with sorrow বসাই। বইয়ের উদাহরণে আনন্দে expressed her joy বা exclaimed in joy লেখা আছে।",
+      "Let দিয়ে শুরু হলে সেটা প্রস্তাব। তাই suggested বা proposed লাগে, আর পরে that we should বা to + verb। বইয়ের উদাহরণ: 'Let us run' → proposed to run।",
+      "পাঠ্যবইয়ের Activity 6 আর Activity 8-এর box-এ এই শব্দগুলোর কথা আছে। সেখান থেকেই মূল নিয়ম মিলিয়ে নাও।"
+    ],
+    "terms": [
+      {
+        "t": "Imperative বাক্য",
+        "d": "আদেশ, অনুরোধ বা নিষেধ প্রকাশ করা বাক্য। সাধারণত ক্রিয়া দিয়ে শুরু হয়, যেমন Close the door."
+      },
+      {
+        "t": "Exclamatory বাক্য",
+        "d": "আনন্দ, দুঃখ বা বিস্ময়ের আবেগ প্রকাশ করা বাক্য। শেষে সাধারণত ! থাকে।"
+      },
+      {
+        "t": "Let বাক্য",
+        "d": "Let দিয়ে শুরু হওয়া প্রস্তাব বা অনুমতির বাক্য, যেমন Let's go."
+      },
+      {
+        "t": "Reporting verb (বিকল্প)",
+        "d": "said-এর জায়গায় বসা শব্দ, যা বক্তার মেজাজ বোঝায়, যেমন asked, exclaimed, suggested।"
+      }
+    ],
+    "formulas": [
+      "Imperative: S + asked/told + object + to + verb (নেতিবাচক: not to + verb)",
+      "Exclamatory: S + exclaimed (with joy/sorrow) + that + statement",
+      "Let (প্রস্তাব): S + suggested/proposed + that + we should + verb",
+      "Let (বইয়ের ছাঁচ): S + proposed + to + verb"
+    ],
+    "examples": [
+      {
+        "q": "Rahim said, 'Please help me with my homework.' — পরোক্ষে লেখো। (বক্তা রাহিম, শ্রোতা তুমি)",
+        "steps": [
+          "বাক্যটা অনুরোধ, তাই said-এর জায়গায় asked",
+          "শ্রোতা 'me' — রিপোর্টে আমাকে = me",
+          "my → his, me (রাহিমের কাছে তুমি) → him",
+          "help-এর আগে to বসাই"
+        ],
+        "ans": "Rahim asked me to help him with his homework."
+      },
+      {
+        "q": "Ruma said, 'Let's watch a movie tonight.' — পরোক্ষে লেখো।",
+        "steps": [
+          "Let's = Let us, এটা প্রস্তাব, তাই said → suggested",
+          "Let's-এর জায়গায় that we should বসাই",
+          "watch-এর ক্রিয়ারূপ থাকে, শুধু should-এর পরে বসে",
+          "tonight → that night (সময়ের বদল)"
+        ],
+        "ans": "Ruma suggested that we should watch a movie that night."
+      }
+    ],
+    "tips": [
+      "said-এর পরে সরাসরি কাউকে object হিসেবে বসিও না (said me ভুল); told বা asked ব্যবহার করো।",
+      "নিষেধে Don't → not to। 'Do not disturb us' → told us not to disturb.",
+      "আবেগের বাক্যে ! দেখে exclaimed বেছে নাও; দুঃখের খবরে with sorrow যোগ করো।"
+    ],
+    "story": {
+      "title": "বৃষ্টির দিনের ছাতা",
+      "kind": "fiction",
+      "text": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। এটা একটা কাল্পনিক গল্প। রাফির মা সকালে ব্যস্ত ছিলেন। যাওয়ার সময় তিনি বললেন, 'ছাতাটা নিয়ে যাও, আজ বৃষ্টি হতে পারে।' রাফি হেসে 'আচ্ছা' বলল, কিন্তু ছাতা ভুলে স্কুলে গেল। বিকেলে বৃষ্টি নামল, আর রাফি ভিজে বাড়ি ফিরল। বন্ধু করিম জিজ্ঞেস করল, মা কী বলেছিলেন? রাফি বলল, মা আমাকে ছাতা নিতে বলেছিলেন। এখানে 'বলেছিলেন' মানে told, said নয়। আদেশ বোঝাতে told বা asked-ই মানানসই। গল্পটা এইটুকুই শেখায়।",
+      "lesson": "আদেশ রিপোর্ট করতে told/asked + কাকে + to + verb ব্যবহার হয়।",
+      "source": ""
+    },
+    "mcq": [
+      {
+        "q": "কাউকে 'দরজাটা বন্ধ করো' বললে পরোক্ষ উক্তিতে কোন শব্দটি সবচেয়ে উপযোগী?",
+        "o": [
+          "explained",
+          "asked",
+          "exclaimed",
+          "wished"
+        ],
+        "a": 1,
+        "ex": "আদেশ বা অনুরোধে asked বা told বসে; exclaimed আবেগের শব্দ।"
+      },
+      {
+        "q": "'Let's go to the park.' — পরোক্ষ উক্তির সঠিক রূপ কোনটি?",
+        "o": [
+          "He exclaimed that we go to the park.",
+          "He told us that go to the park.",
+          "He said us to go to the park.",
+          "He suggested that we should go to the park."
+        ],
+        "a": 3,
+        "ex": "Let দিয়ে প্রস্তাব হলে suggested/proposed + that we should + verb।"
+      },
+      {
+        "q": "'What a beautiful sunset!' — Ruma সন্ধ্যায় বলল। সঠিক রিপোর্টেড বাক্য কোনটি?",
+        "o": [
+          "Ruma exclaimed that it was a beautiful sunset.",
+          "Ruma said that what a beautiful sunset!",
+          "Ruma asked that it is a beautiful sunset.",
+          "Ruma told that it was a beautiful sunset."
+        ],
+        "a": 0,
+        "ex": "আবেগের বাক্য exclaimed দিয়ে বলা হয়; বিস্ময়ের বাক্য বিবৃতিতে বদলায় (was)।"
+      },
+      {
+        "q": "'Don't be late,' the teacher said to Karim. — পরোক্ষ উক্তি কোনটি?",
+        "o": [
+          "The teacher said Karim not be late.",
+          "The teacher told Karim don't be late.",
+          "The teacher told Karim not to be late.",
+          "The teacher asked that Karim don't be late."
+        ],
+        "a": 2,
+        "ex": "নেতিবাচক আদেশ = told + object + not to + verb।"
+      }
+    ],
+    "multi": [
+      {
+        "stmts": [
+          "Let দিয়ে শুরু প্রস্তাবের বাক্যে পরোক্ষে suggested বা proposed বসে।",
+          "দুঃখের খবরের আবেগের বাক্যে exclaimed with sorrow বসতে পারে।",
+          "আদেশের বাক্যে said-এর পরে সরাসরি object বসিয়ে said me to close লেখা ঠিক।"
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও ii",
+          "i ও iii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "a": 0,
+        "ex": "i ও ii সঠিক; iii ভুল, কারণ said-এর পরে সরাসরি object বসে না।"
+      },
+      {
+        "stmts": [
+          "আদেশের পরোক্ষ রূপে told/asked + object + to + verb ব্যবহার হয়।",
+          "আবেগের (Exclamatory) বাক্য কখনো পরোক্ষে রিপোর্ট করা যায় না।",
+          "Let-বাক্যের প্রস্তাবে proposed বসতে পারে।"
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও ii",
+          "i ও iii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "a": 1,
+        "ex": "i ও iii সঠিক; ii ভুল, কারণ আবেগের বাক্যও exclaimed দিয়ে রিপোর্ট হয়।"
+      }
+    ],
+    "shared": {
+      "stem": "Ruma আর Karim এক সন্ধ্যায় মাঠে গেল। Ruma বলল, 'What a wonderful evening!' তারপর Karim বলল, 'Let's play cricket.' একটু পরে Ruma আবার বলল, 'Please wait for me.'",
+      "items": [
+        {
+          "q": "Ruma-র প্রথম উক্তি পরোক্ষে বলতে কোন শব্দটি উপযোগী?",
+          "o": [
+            "said",
+            "exclaimed",
+            "asked",
+            "suggested"
+          ],
+          "a": 1,
+          "ex": "আনন্দের আবেগের বাক্য, তাই exclaimed বা expressed joy।"
+        },
+        {
+          "q": "Karim-এর 'Let's play cricket.' পরোক্ষে কীভাবে বলা যায়?",
+          "o": [
+            "Karim suggested that they should play cricket.",
+            "Karim exclaimed that they play cricket.",
+            "Karim told that they play cricket.",
+            "Karim asked them play cricket."
+          ],
+          "a": 0,
+          "ex": "Let-এর প্রস্তাব বোঝাতে suggested + that we/they should।"
+        }
+      ]
+    },
+    "cq": {
+      "stem": "শিক্ষক ক্লাসে বললেন, 'Don't talk in the class.' রাহিম বিরক্ত হয়ে বলল, 'What a boring class!' শিক্ষক আরও বললেন, 'Let us start the exercise.'",
+      "parts": [
+        {
+          "k": "ক",
+          "q": "উদ্দীপকের প্রথম বাক্যটির ধরন কী?",
+          "marks": 1,
+          "ans": "বাক্যটি নেতিবাচক আদেশ (Imperative)।"
+        },
+        {
+          "k": "খ",
+          "q": "'What a boring class!' কে পরোক্ষ উক্তিতে বদলাও এবং শব্দ নির্বাচনের কারণ লেখো।",
+          "marks": 2,
+          "ans": "Rahim exclaimed that it was a boring class। বাক্যটি আবেগের, তাই exclaimed; What a boring class → it was a boring class।"
+        },
+        {
+          "k": "গ",
+          "q": "শিক্ষকের তৃতীয় বাক্যটি (Let বাক্য) পরোক্ষে লেখো।",
+          "marks": 3,
+          "ans": "The teacher suggested that we should start the exercise. Let বাক্য প্রস্তাব বোঝায়, তাই suggested; Let us → that we should।"
+        },
+        {
+          "k": "ঘ",
+          "q": "শিক্ষকের প্রথম বাক্য ও রাহিমের দ্বিতীয় বাক্য দুটোই পরোক্ষে লিখে তুলনা করো। কোন জায়গায় said অনুপযোগী, কেন?",
+          "marks": 4,
+          "ans": "প্রথমটি: The teacher told us not to talk in the class। আদেশ, তাই told + object + not to। দ্বিতীয়টি: Rahim exclaimed that it was a boring class। আবেগ, তাই exclaimed। দুই জায়গায়ই said অনুপযোগী: প্রথমটিতে said-এর পরে object সরাসরি বসে না, দ্বিতীয়টিতে said আবেগ বোঝায় না।"
+        }
+      ]
+    },
+    "diag": [
+      {
+        "q": "Imperative বাক্য রিপোর্ট করার সময় said-এর জায়গায় সাধারণত কোন শব্দটি বসে?",
+        "o": [
+          "asked",
+          "exclaimed",
+          "suggested",
+          "wished"
+        ],
+        "a": 0,
+        "ex": "আদেশ বা অনুরোধে asked বা told বসে।"
+      },
+      {
+        "q": "'Let us go home.' — পরোক্ষে said-এর বদলে কোন শব্দ উপযোগী?",
+        "o": [
+          "exclaimed",
+          "told",
+          "proposed",
+          "cried"
+        ],
+        "a": 2,
+        "ex": "Let দিয়ে শুরু হলে প্রস্তাব বোঝায়, তাই proposed বা suggested।"
+      }
+    ]
+  },
+  "review": {
+    "checks_failed": [],
+    "blind": []
+  }
+}

@@ -1,0 +1,712 @@
+{
+  "id": "j6e-c1-3",
+  "course": "৬ষ্ঠ শ্রেণির English Grammar",
+  "chapter": "Parts of Speech",
+  "lessonNo": "পাঠ ৩",
+  "title": "Verbs ও Auxiliary Verbs",
+  "next": "Adverbs ও Prepositions",
+  "checks": [
+    [
+      "10 + 5",
+      15,
+      "পাঠ্যবইয়ের অনিয়মিত ক্রিয়ার অনুশীলনে ১৫টি base form"
+    ],
+    [
+      "3 + 5 + 3",
+      11,
+      "Do (৩ রূপ) + Be (৫ রূপ) + Have (৩ রূপ)"
+    ],
+    [
+      "1",
+      1,
+      "খাতার ক অংশের একটি tick"
+    ],
+    [
+      "1 + 1",
+      2,
+      "খাতার খ অংশের দুটি tick"
+    ],
+    [
+      "1 + 1 + 1",
+      3,
+      "খাতার গ অংশের তিনটি tick"
+    ],
+    [
+      "1 + 1 + 1 + 1",
+      4,
+      "খাতার ঘ অংশের চারটি tick"
+    ]
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "ভাবো তো…",
+      "q": "'Rafi plays' আর 'Rafi is playing' — তফাত কোথায়?",
+      "stage": {
+        "zoom": 1.35,
+        "lanes": [
+          560
+        ],
+        "ground": "plain",
+        "ents": [
+          {
+            "id": "p1",
+            "kind": "person",
+            "x": 560,
+            "y": 560,
+            "label": "Rafi"
+          },
+          {
+            "id": "b1",
+            "kind": "ball",
+            "x": 820,
+            "y": 520
+          }
+        ]
+      },
+      "vo": "তোমার বন্ধু রাফি বল নিয়ে খেলছে। তুমি বলো তো, Rafi plays আর Rafi is playing, দুটো কথার মানে কি একই? অনেকে এখানে ছোট্ট একটা শব্দ দেখে আটকে যায়। আজ সেই শব্দগুলোই চিনে ফেলব।",
+      "frames": 423
+    },
+    {
+      "type": "title",
+      "kicker": "English Grammar · ষষ্ঠ শ্রেণি · Parts of Speech",
+      "title": "Verbs ও Auxiliary Verbs",
+      "sub": "কাজ, অবস্থা আর সহায়ক verb — তিনটা চিনলেই অর্ধেক কাজ শেষ",
+      "vo": "আজকের পাঠ Verbs আর Auxiliary Verbs। Verb মানে কাজ বা অবস্থার শব্দ। আর Auxiliary verb হলো সহায়ক শব্দ, যারা অন্য verb-এর পাশে দাঁড়িয়ে সাহায্য করে। ধাপে ধাপে দেখে নেব।",
+      "frames": 397
+    },
+    {
+      "type": "predict",
+      "q": "'I ____ a student.' — ফাঁকে কোনটি বসবে?",
+      "o": [
+        "am",
+        "play",
+        "go"
+      ],
+      "a": 0,
+      "hold": 120,
+      "vo": "আগে নিজে ভাবো। I ____ a student, মানে আমি একজন ছাত্র। ফাঁকে am, play, না go বসবে? মনে মনে একটা বেছে নাও।",
+      "frames": 313
+    },
+    {
+      "type": "grammar",
+      "head": "ক্রিয়া দুই রকম কাজ করে",
+      "rows": [
+        [
+          "I|s",
+          "am|v",
+          "a student|x"
+        ],
+        [
+          "I|s",
+          "eat|v",
+          "rice|o"
+        ],
+        [
+          "I|s",
+          "am|x",
+          "eating|v",
+          "rice|o"
+        ]
+      ],
+      "labels": [
+        "অবস্থা",
+        "কাজ",
+        "সহায়ক + কাজ"
+      ],
+      "notes": [
+        "am একা থাকলে 'to be' verb — অবস্থা বোঝায়",
+        "eat নিজে কাজ বোঝায় — action verb",
+        "এখানে am সহায়ক, আসল কাজ eating-এ"
+      ],
+      "lang": "en",
+      "vo": "দেখো, তিনটা লাইন। প্রথম লাইনে am একা দাঁড়িয়ে আছে। I am a student — এখানে am কাজ বলছে না, অবস্থা বা পরিচয় বলছে। তাই predict-এর উত্তর ছিল am। দ্বিতীয় লাইনে eat নিজেই কাজ। তৃতীয় লাইনে am সহায়ক হয়ে eating-এর আগে বসেছে, আসল কাজ eating।",
+      "frames": 643
+    },
+    {
+      "type": "book",
+      "page": 15,
+      "book": "English Grammar — ষষ্ঠ শ্রেণি",
+      "title": "Parts of Speech",
+      "marks": [
+        {
+          "phrase": "An auxiliary verb does not have any meaning of its own",
+          "kind": "hl",
+          "c": "y",
+          "note": "সহায়ক verb-এর নিজের আলাদা মানে নেই",
+          "n": 1,
+          "at": 0.3,
+          "boxes": [
+            [
+              0.5737,
+              0.8804,
+              0.3204,
+              0.0163
+            ],
+            [
+              0.1448,
+              0.9053,
+              0.232,
+              0.0163
+            ]
+          ],
+          "score": 1.0
+        },
+        {
+          "phrase": "used with a principal verb",
+          "kind": "underline",
+          "c": "r",
+          "note": "মূল verb-এর সাথে বসে",
+          "n": 2,
+          "at": 0.7,
+          "boxes": [
+            [
+              0.4702,
+              0.9053,
+              0.2633,
+              0.0163
+            ]
+          ],
+          "score": 1.0
+        }
+      ],
+      "vo": "তোমার ইংরেজি ব্যাকরণ বইটা খোলো, পৃষ্ঠা পনেরো। এখানে Auxiliary Verb-এর সংজ্ঞা লেখা আছে। প্রথমে হলুদ লাইনটা দেখো: সহায়ক verb-এর নিজের আলাদা কোনো মানে নেই। তারপর লাল দাগটা: এটা সবসময় মূল verb-এর সাথে বসে।",
+      "frames": 465,
+      "img": "book/p20.jpg",
+      "ar": 0.7632,
+      "pdf": 20
+    },
+    {
+      "type": "grammar",
+      "head": "প্রশ্ন আর না-বাচকে Do সামনে আসে",
+      "rows": [
+        [
+          "You|s",
+          "like|v",
+          "music|o"
+        ],
+        [
+          "Do|x",
+          "you|s",
+          "like|v",
+          "music|o",
+          "?|x"
+        ],
+        [
+          "You|s",
+          "do|x",
+          "not|x",
+          "like|v",
+          "music|o"
+        ]
+      ],
+      "labels": [
+        "সাধারণ বাক্য",
+        "প্রশ্ন",
+        "না-বাচক"
+      ],
+      "notes": [
+        "like মূল কাজ — তার আগে কিছু বসেনি",
+        "Do সামনে এলো, তাই প্রশ্ন হলো",
+        "do not যোগ হলো; like একই থাকে"
+      ],
+      "lang": "en",
+      "vo": "দেখো কী হলো। প্রথম লাইনে সাধারণ বাক্য, You like music। প্রশ্ন বানাতে Do-কে সামনে আনলাম, তাই হলো Do you like music? না-বাচকে do not বসল। আর খেয়াল করো, like-এর কোনো পরিবর্তন হয়নি।",
+      "frames": 447
+    },
+    {
+      "type": "table",
+      "head": "Verb-এর past: নিয়মিত না অনিয়মিত?",
+      "cols": [
+        "Base form",
+        "Past",
+        "Past Participle",
+        "ধরন"
+      ],
+      "rows": [
+        [
+          "play",
+          "played",
+          "played",
+          "নিয়মিত"
+        ],
+        [
+          "ask",
+          "asked",
+          "asked",
+          "নিয়মিত"
+        ],
+        [
+          "go",
+          "went",
+          "gone",
+          "অনিয়মিত"
+        ],
+        [
+          "write",
+          "wrote",
+          "written",
+          "অনিয়মিত"
+        ]
+      ],
+      "hl": [
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "note": "নিয়মিত: শেষে ed; অনিয়মিত: মুখস্থ করতে হয়",
+      "vo": "এবার verb-এর past form। play আর ask-এর মতো নিয়মিত verb-এর শেষে ed যোগ হয়: played, asked। কিন্তু go আর write অনিয়মিত। এদের past নিয়ম মানে না, তাই মুখস্থ করতে হয়। অনিয়মিত ঘরগুলো এখন জ্বলে উঠবে।",
+      "frames": 487
+    },
+    {
+      "type": "steps",
+      "head": "উদাহরণ — ফাঁকে কোন verb?",
+      "given": "Tipu ____ a letter yesterday. (write-এর past form)",
+      "lines": [
+        {
+          "t": "yesterday — অতীত সময়",
+          "why": "সময় চিহ্ন দেখো"
+        },
+        {
+          "t": "write → wrote",
+          "why": "অনিয়মিত verb, ed লাগে না"
+        },
+        {
+          "t": "Tipu wrote a letter yesterday.",
+          "why": "বাক্যটা মিলিয়ে নাও"
+        }
+      ],
+      "vo": "প্রথম উদাহরণ। Tipu ____ a letter yesterday, ফাঁকে write-এর past বসাতে হবে। প্রথমে দেখো, yesterday বলছে আগের দিনের কথা, মানে অতীত। তারপর write অনিয়মিত verb, তাই wrote। ed লাগাতে গেলে ভুল হয়।",
+      "frames": 490
+    },
+    {
+      "type": "mistake",
+      "head": "সাবধান!",
+      "wrong": "Does you like music?",
+      "right": "Do you like music?",
+      "why": "you-এর সাথে Do বসে; Does শুধু he, she, it-এর সাথে বসে",
+      "vo": "সাবধান! অনেকে লেখে Does you like music? এটা ভুল। you-এর সাথে বসে do, আর does বসে he, she, it-এর সাথে। তাই ঠিক বাক্যটা হবে Do you like music?",
+      "frames": 398
+    },
+    {
+      "type": "memory",
+      "head": "মনে রাখার চাবি",
+      "big": "Do · Be · Have — তিন সহায়ক দল",
+      "lines": [
+        "Do: do, does, did",
+        "Be: am, is, are, was, were",
+        "Have: have, has, had"
+      ],
+      "vo": "একটা সহজ চাবি। তিনটা দল মনে রাখো: Do, Be, Have। Do-র রূপ do, does, did। Be-এর রূপ am, is, are, was, were। Have-এর রূপ have, has, had। সহায়ক verb-এর বড় একটা অংশ এই তিন দলের।",
+      "frames": 590
+    },
+    {
+      "type": "story",
+      "title": "রিমার ডায়েরি",
+      "kind": "fiction",
+      "panels": [
+        {
+          "text": "রিমা ক্লাস সিক্সে পড়ে। ডায়েরিতে ইংরেজি লেখে।",
+          "draw": [
+            "book",
+            "person"
+          ]
+        },
+        {
+          "text": "একদিন লিখল: I was sad yesterday।",
+          "draw": "question"
+        },
+        {
+          "text": "শিমু জিজ্ঞেস করল, Why were you sad?",
+          "draw": "person"
+        },
+        {
+          "text": "রিমা বলল, I lost my pen। পরদিন নতুন কলম কিনে লিখল: I bought a new pen।",
+          "draw": "check"
+        }
+      ],
+      "lesson": "was, were অবস্থা বোঝায়; lost আর bought অনিয়মিত past",
+      "lessonAt": 0.8,
+      "vo": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। রিমা ডায়েরিতে লিখল, I was sad yesterday। শিমু জিজ্ঞেস করল, Why were you sad? রিমা বলল, কলম হারিয়ে গিয়েছিল। এটা একটা কাল্পনিক গল্প। গল্পে was, were আর lost, এখানেই আজকের পাঠের দুটো দিক আছে।",
+      "frames": 592
+    },
+    {
+      "type": "khata",
+      "stem": "একটি ইংরেজি বাক্য: 'She is reading a story book.' আরেকটি: 'She wrote a letter yesterday.'",
+      "parts": [
+        {
+          "k": "ক",
+          "m": 1,
+          "q": "Verb কাকে বলে? এক লাইনে লেখো।",
+          "lines": [
+            {
+              "t": "Verb হলো কাজ বা অবস্থা বোঝানো শব্দ।",
+              "tick": 1
+            }
+          ]
+        },
+        {
+          "k": "খ",
+          "m": 2,
+          "q": "Auxiliary verb-এর কাজ কী? উদাহরণসহ বোঝাও।",
+          "lines": [
+            {
+              "t": "সহায়ক verb মূল verb-কে সাহায্য করে।",
+              "tick": 1
+            },
+            {
+              "t": "যেমন: is reading — continuous গঠনে।",
+              "tick": 1
+            }
+          ]
+        },
+        {
+          "k": "গ",
+          "m": 3,
+          "q": "'You like music.' বাক্যটিকে প্রশ্নে রূপান্তর করো।",
+          "lines": [
+            {
+              "t": "প্রদত্ত: You like music.",
+              "k": "label"
+            },
+            {
+              "t": "আমরা জানি: প্রশ্নে সহায়ক Do সামনে আসে",
+              "k": "label",
+              "tick": 1
+            },
+            {
+              "t": "Do + you + like + music ?",
+              "k": "box",
+              "tick": 1
+            },
+            {
+              "t": "উত্তর: Do you like music?",
+              "k": "ans",
+              "tick": 1
+            }
+          ],
+          "miss": {
+            "line": 2,
+            "t": "সূত্র না লিখলে এখানে নম্বর কাটে"
+          }
+        },
+        {
+          "k": "ঘ",
+          "m": 4,
+          "q": "দুটো বাক্যের verb তুলনা করে সিদ্ধান্ত দাও।",
+          "lines": [
+            {
+              "t": "তুলনা: is reading-এ is সহায়ক verb",
+              "tick": 1
+            },
+            {
+              "t": "তুলনা: wrote-এ কোনো সহায়ক নেই",
+              "tick": 1
+            },
+            {
+              "t": "মিল: দুটোই verb, কাজের সময় বোঝায়",
+              "tick": 1
+            },
+            {
+              "t": "উত্তর: continuous-এ সহায়ক verb দরকার।",
+              "k": "ans",
+              "tick": 1
+            }
+          ],
+          "miss": {
+            "line": 1,
+            "t": "তুলনা না করে শুধু লিখলে এখানে নম্বর কাটে"
+          }
+        }
+      ],
+      "key": {
+        "title": "যেকোনো প্রশ্নে খাটে",
+        "items": [
+          "কোন শব্দ কাজ বোঝায়? — action verb",
+          "কোন শব্দ অবস্থা বোঝায়? — am, is, are",
+          "অন্য verb-এর আগে বসে সাহায্য করে? — auxiliary",
+          "প্রশ্ন বা না-বাচকে Do/Does/Did সামনে আসে"
+        ],
+        "at": 0.84
+      },
+      "vo": "এবার খাতায় লেখার মতো উত্তর। ক-তে এক লাইনে সংজ্ঞা। খ-তে কারণ সহ ব্যাখ্যা। গ-তে প্রশ্নে রূপান্তর, Do সামনে আসবে। ঘ-তে দুটো বাক্যের তুলনা করে সিদ্ধান্ত লেখো। যেখানে নম্বর কাটে, লাল নোটে সেটাও দেখে নাও।",
+      "frames": 502
+    },
+    {
+      "type": "quizQ",
+      "q": "'They ____ playing football now.' — ফাঁকে কোনটি বসবে?",
+      "o": [
+        "am",
+        "is",
+        "are",
+        "was"
+      ],
+      "a": 2,
+      "hold": 150,
+      "vo": "এবার তোমার পালা। They ____ playing football now। ফাঁকে am, is, are নাকি was বসবে? একটু ভাবার সময় নাও।",
+      "frames": 258
+    },
+    {
+      "type": "quizA",
+      "q": "'They ____ playing football now.' — ফাঁকে কোনটি বসবে?",
+      "o": [
+        "am",
+        "is",
+        "are",
+        "was"
+      ],
+      "a": 2,
+      "ex": "They are playing — এখন চলছে, তাই are",
+      "vo": "সঠিক উত্তর গ, are। They-এর সাথে are বসে, আর now বলছে এখন চলছে। was বসালে কাজটা অতীতে চলে যায়, তাই ওটা ভুল।",
+      "frames": 299
+    },
+    {
+      "type": "recap",
+      "items": [
+        "Action verb: কাজ; state verb: অবস্থা (am, is, are)",
+        "Auxiliary verb: নিজের মানে নেই, মূল verb-এর সাথে বসে",
+        "Regular verb: ed যোগ; irregular verb: তালিকা মুখস্থ",
+        "প্রশ্ন ও না-বাচকে Do/Does/Did সামনে, তারপর base form"
+      ],
+      "vo": "আজ শিখলাম, কাজ বোঝায় action verb, অবস্থা বোঝায় am, is, are। সহায়ক verb একা অর্থ দেয় না, মূল verb-এর সাথে বসে। অনিয়মিত verb-এর past মুখস্থ করতে হয়। পরের পাঠে যাবো Adverbs ও Prepositions-এ।",
+      "frames": 484
+    }
+  ],
+  "page": {
+    "lede": "এই পাঠ শেষে তুমি চিনবে কোন শব্দ কাজ বোঝায়, কোনটা অবস্থা বোঝায়, আর কোন verb অন্য verb-এর সহায়ক হয়।",
+    "explain": [
+      "Verb হলো সেই শব্দ, যা কাজ বা অবস্থা বোঝায়। যেমন 'Rafi plays football.'-এ plays একটা কাজ বলছে। অনেকে ভাবে সব verb মানেই কাজ, কিন্তু am, is, are কাজ বোঝায় না; এরা অবস্থা বা পরিচয় বোঝায়।",
+      "eat, buy, write-এর মতো verb কাজ বোঝায়, এদের বলে action verb। am, is, are, was, were-এর মতো verb অবস্থা বোঝায়, এদের বলে state বা 'to be' verb। একই শব্দ কখনো মূল verb, কখনো সহায়ক হতে পারে, তাই বাক্য দেখে বুঝতে হয়।",
+      "Auxiliary verb বা সহায়ক verb অন্য verb-এর সাথে বসে তাকে সাহায্য করে। নিজের আলাদা কোনো অর্থ থাকে না। do, does, did, am, is, are, have, has, had এগুলো সহায়ক হতে পারে। can, may, should, will, must-এর মতো modal auxiliary-ও সামর্থ্য, অনুমতি বা পরামর্শ বোঝাতে মূল verb-এর আগে বসে।",
+      "নিয়মিত verb-এর past-এ শেষে d বা ed যোগ হয়। অনিয়মিত verb-এর past নিয়ম মানে না, তাই তালিকা দেখে মুখস্থ করতে হয়। পরের পাঠে এই verb-গুলোর সময় (tense) নিয়ে আরও জানবে।"
+    ],
+    "terms": [
+      {
+        "t": "Action verb",
+        "d": "কোনো কাজ বোঝায় এমন verb, যেমন eat, write।"
+      },
+      {
+        "t": "State বা 'to be' verb",
+        "d": "অবস্থা বা পরিচয় বোঝায়, যেমন am, is, are, was, were।"
+      },
+      {
+        "t": "Auxiliary verb",
+        "d": "মূল verb-এর সাহায্যকারী verb; নিজের আলাদা অর্থ নেই।"
+      },
+      {
+        "t": "Regular verb",
+        "d": "past-এ শেষে d বা ed যোগ হয়, যেমন play-played।"
+      },
+      {
+        "t": "Irregular verb",
+        "d": "past বা past participle-এ নিয়ম মানে না, যেমন go-went-gone।"
+      }
+    ],
+    "formulas": [
+      "নিয়মিত verb: base + ed/d = past (play → played)",
+      "প্রশ্ন: Do/Does/Did + subject + base verb ?",
+      "না-বাচক: subject + do not/does not/did not + base verb"
+    ],
+    "examples": [
+      {
+        "q": "'Tipu ____ a letter yesterday.' — write-এর past form কোনটি?",
+        "steps": [
+          "yesterday বলছে আগের দিনের কথা, তাই অতীত",
+          "write একটি অনিয়মিত verb, ed লাগে না",
+          "write-এর past form হলো wrote"
+        ],
+        "ans": "wrote"
+      },
+      {
+        "q": "'You like music.' বাক্যটিকে প্রশ্নে বদলাও।",
+        "steps": [
+          "প্রশ্নে সহায়ক verb সামনে আসে",
+          "you-এর সাথে Do বসে",
+          "মূল verb like আগের মতো base form থাকে"
+        ],
+        "ans": "Do you like music?"
+      }
+    ],
+    "tips": [
+      "he, she, it-এর সাথে is; I-এর সাথে am; you, we, they-এর সাথে are বসে।",
+      "Do, does, did-এর পরে মূল verb-এর base form বসে: Does he go? (Does he goes? ভুল)।",
+      "অনিয়মিত verb ছোট দলে মুখস্থ করো: go-went-gone, eat-ate-eaten।"
+    ],
+    "story": {
+      "title": "রিমার ডায়েরি",
+      "kind": "fiction",
+      "text": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। রিমা ক্লাস সিক্সে পড়ে। ওর ইংরেজি ডায়েরিতে একদিন লেখা ছিল, I was sad yesterday। পাশের বেঞ্চের শিমু জিজ্ঞেস করল, Why were you sad? রিমা বলল, Because I lost my pen। শিমু খেয়াল করল, ডায়েরির প্রতিটা verb একটু আলাদা। was আর were অবস্থা বোঝাচ্ছে, আর lost একটা অনিয়মিত verb। পরদিন রিমা নতুন কলম কিনে লিখল: I bought a new pen। এটা একটা কাল্পনিক গল্প। গল্পের শিক্ষা হলো, was, were অবস্থা বোঝায়, আর lost, bought অনিয়মিত past-এর উদাহরণ।",
+      "lesson": "was, were অবস্থা বোঝায়; lost আর bought অনিয়মিত past",
+      "source": ""
+    },
+    "mcq": [
+      {
+        "q": "কোনটি action verb?",
+        "o": [
+          "am",
+          "eat",
+          "is",
+          "are"
+        ],
+        "a": 1,
+        "ex": "eat কাজ বোঝায়; am, is, are অবস্থা বোঝায়।"
+      },
+      {
+        "q": "They ____ football yesterday.",
+        "o": [
+          "playing",
+          "plays",
+          "played",
+          "play"
+        ],
+        "a": 2,
+        "ex": "yesterday অতীত; play নিয়মিত verb, তাই played।"
+      },
+      {
+        "q": "'Do you like music?'-এ 'Do' কোন ধরনের verb?",
+        "o": [
+          "action verb",
+          "state verb",
+          "modal verb",
+          "auxiliary verb"
+        ],
+        "a": 3,
+        "ex": "Do প্রশ্ন বানায় এবং like-কে সাহায্য করে।"
+      },
+      {
+        "q": "He ____ not come yesterday.",
+        "o": [
+          "did",
+          "does",
+          "do",
+          "is"
+        ],
+        "a": 0,
+        "ex": "yesterday অতীত, তাই did; does ও do বর্তমানে ব্যবহার হয়।"
+      }
+    ],
+    "multi": [
+      {
+        "stmts": [
+          "am, is, are সবসময় সহায়ক verb",
+          "eat একটি action verb",
+          "did একটি সহায়ক verb হতে পারে"
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও ii",
+          "i ও iii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "a": 2,
+        "ex": "am, is, are একা থাকলে অবস্থা বোঝায়, তাই i ভুল।"
+      },
+      {
+        "stmts": [
+          "Regular verb-এর past-এ সাধারণত d বা ed যোগ হয়",
+          "go-এর past form হলো goed",
+          "write-এর past participle হলো written"
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও ii",
+          "i ও iii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "a": 1,
+        "ex": "go-এর past went, goed ভুল; written সঠিক।"
+      }
+    ],
+    "shared": {
+      "stem": "Rakib and his friends played football yesterday. Rakib scored a goal. Now he is resting at home. His friends are going to the field tomorrow.",
+      "items": [
+        {
+          "q": "'is resting'-এ 'is' কোন ধরনের verb?",
+          "o": [
+            "action verb",
+            "auxiliary verb",
+            "modal verb",
+            "irregular verb"
+          ],
+          "a": 1,
+          "ex": "is পরের resting-কে সাহায্য করছে, তাই সহায়ক।"
+        },
+        {
+          "q": "stem-এর 'played' কোন ধরনের verb?",
+          "o": [
+            "অনিয়মিত (irregular) verb",
+            "modal verb",
+            "নিয়মিত (regular) verb",
+            "state verb"
+          ],
+          "a": 2,
+          "ex": "play-played: শেষে ed যোগ হয়েছে।"
+        }
+      ]
+    },
+    "cq": {
+      "stem": "স্কুলের ইংরেজি ক্লাসে শিক্ষক বললেন, 'Rafi plays cricket.' তারপর লিখলেন, 'Rafi is playing cricket now.' আর একটি বাক্য, 'Rafi wrote a poem yesterday.' সবাই বুঝতে চাইল কোন verb কী কাজ করছে।",
+      "parts": [
+        {
+          "k": "ক",
+          "q": "'plays' কী ধরনের verb?",
+          "marks": 1,
+          "ans": "Action verb — কাজ বোঝায়।"
+        },
+        {
+          "k": "খ",
+          "q": "'is' ও 'is playing'-এ 'is'-এর ভূমিকা আলাদা কেন ব্যাখ্যা করো।",
+          "marks": 2,
+          "ans": "'is playing'-এ is সহায়ক verb; playing-এর সাথে বসে continuous গঠন করে। 'Rafi is happy'-এর মতো একা 'is' অবস্থা বোঝায়।"
+        },
+        {
+          "k": "গ",
+          "q": "'Rafi wrote a poem yesterday.' বাক্যটিকে প্রশ্নে রূপান্তর করো এবং ধাপে ধাপে দেখাও।",
+          "marks": 3,
+          "ans": "প্রদত্ত: Rafi wrote a poem yesterday. আমরা জানি: প্রশ্নে সহায়ক did বসে, তার পরে base form write। সমাধান: Did + Rafi + write + a poem yesterday ? উত্তর: Did Rafi write a poem yesterday?"
+        },
+        {
+          "k": "ঘ",
+          "q": "'Rafi plays cricket' ও 'Rafi wrote a poem yesterday' তুলনা করে কোনটিতে সহায়ক দরকার এবং কেন, সিদ্ধান্ত দাও।",
+          "marks": 4,
+          "ans": "তুলনা: প্রথম বাক্যে কোনো সহায়ক নেই, plays নিজেই কাজ বোঝায়। দ্বিতীয় বাক্যে wrote অনিয়মিত past; প্রশ্নে did সহায়ক লাগে। সিদ্ধান্ত: প্রশ্ন বা না-বাচকে সহায়ক দরকার; সাধারণ বিবৃতিতে verb নিজেই কাজ বলে।"
+        }
+      ]
+    },
+    "diag": [
+      {
+        "q": "কোনটি কাজ বোঝায় এমন verb?",
+        "o": [
+          "is",
+          "am",
+          "was",
+          "run"
+        ],
+        "a": 3,
+        "ex": "run কাজ বোঝায়; বাকিগুলো অবস্থা বোঝায়।"
+      },
+      {
+        "q": "'Did you go to school?'-এ 'Did' কী?",
+        "o": [
+          "কাজের verb",
+          "বিশেষ্য",
+          "সহায়ক verb",
+          "বিশেষণ"
+        ],
+        "a": 2,
+        "ex": "Did প্রশ্ন বানায়, নিজে কাজ বোঝায় না।"
+      }
+    ]
+  },
+  "review": {
+    "checks_failed": [],
+    "blind": []
+  }
+}

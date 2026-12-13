@@ -1,0 +1,647 @@
+{
+  "id": "se2-c1-5",
+  "course": "এসএসসি English 2nd Paper (Grammar)",
+  "chapter": "The Noun",
+  "lessonNo": "পাঠ ৫",
+  "title": "পাঠ ৫: Apposition — Nouns in Apposition ও Appositive",
+  "next": "অধ্যায়ের যাচাই ও সৃজনশীল অনুশীলন",
+  "checks": [
+    [
+      "13",
+      13,
+      "বইয়ে Apposition-এর সংজ্ঞার পৃষ্ঠা নম্বর"
+    ],
+    [
+      "3",
+      3,
+      "Activity 3-এ appositive তিনটি: the students of class nine, the first boy of our class, our class teacher"
+    ],
+    [
+      "2",
+      2,
+      "shared stem-এ appositive দুটি: Sakib ও Tanvir"
+    ],
+    [
+      "1",
+      1,
+      "ক অংশের টিক যোগফল = ১ নম্বর"
+    ],
+    [
+      "1+1",
+      2,
+      "খ অংশের টিক যোগফল = ২ নম্বর"
+    ],
+    [
+      "1+1+1",
+      3,
+      "গ অংশের টিক যোগফল = ৩ নম্বর"
+    ],
+    [
+      "1+1+1+1",
+      4,
+      "ঘ অংশের টিক যোগফল = ৪ নম্বর"
+    ],
+    [
+      "1+2+3+4",
+      10,
+      "সৃজনশীল প্রশ্নের মোট নম্বর ক+খ+গ+ঘ"
+    ]
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "ভাবো তো…",
+      "q": "‘আমাদের সেরা ছাত্র রহিম’ — একজন, না দুজন?",
+      "vo": "ধরো, তোমার বন্ধু বলল, আমাদের ক্লাসের সেরা ছাত্র রহিম আজ আসেনি। এখানে কি দুজন মানুষের কথা হচ্ছে, নাকি একজনই? বলো তো, কোন শব্দটা কার পরিচয় দিচ্ছে? এই ছোট্ট ধাঁধাটাই আজকের পাঠের শুরু।",
+      "frames": 447
+    },
+    {
+      "type": "title",
+      "kicker": "The Noun · পাঠ ৫",
+      "title": "Apposition — দুই নাম, এক মানুষ",
+      "formula": "Mr. Rahman, our Headmaster",
+      "sub": "পাশাপাশি বসা দুটো বিশেষ্য কখন একই মানুষ বোঝায়",
+      "vo": "আজকের পাঠ Apposition। বাংলায় বলতে পারো পাশাপাশি বসানো। আমরা দেখব কখন দুটো বিশেষ্য একই মানুষ বা বস্তুকে বোঝায়, আর দ্বিতীয়টাকে ইংরেজিতে কী বলে। আগে একটা ছবি দেখো, তারপর নাম দেব।",
+      "frames": 439
+    },
+    {
+      "type": "predict",
+      "q": "‘Mr. Rahman, our Headmaster’ — ‘our Headmaster’ কী?",
+      "o": [
+        "Rahman-এর পরিচয়",
+        "আলাদা একজন মানুষ",
+        "একটা ক্রিয়া"
+      ],
+      "a": 0,
+      "hold": 120,
+      "vo": "আগে নিজে অনুমান করো। Mr. Rahman, our Headmaster, is a nice man। এখানে our Headmaster শব্দটা কী করছে? তিনটে উত্তরের একটা মনে মনে বেছে নাও। পরের দৃশ্যে উত্তরটা নিজেই দেখা যাবে।",
+      "frames": 434
+    },
+    {
+      "type": "grammar",
+      "head": "আগে দেখো: শব্দগুলো কোথায় বসে",
+      "lang": "en",
+      "rows": [
+        [
+          "Mr. Rahman|s",
+          ",",
+          "our Headmaster|x",
+          "is|v",
+          "a nice man|o"
+        ],
+        [
+          "Rahman|s",
+          "=",
+          "Headmaster|x"
+        ]
+      ],
+      "labels": [
+        "বাক্য",
+        "একই মানুষ"
+      ],
+      "notes": [
+        "our Headmaster দ্বিতীয় বিশেষ্য — Rahman-এর পরিচয় দিচ্ছে",
+        "দুটো নাম, কিন্তু মানুষ একজন"
+      ],
+      "vo": "দেখো, পুরো বাক্যটা পর্দায়। Mr. Rahman, our Headmaster, is a nice man। our Headmaster চিপটা সরে এসে Rahman-এর পাশে বসল। দুটো শব্দ একই মানুষকে বোঝাচ্ছে। দ্বিতীয়টা শুধু বলে দিল কোন রহমান। এই পাশে বসার ধরনটাই apposition।",
+      "frames": 599
+    },
+    {
+      "type": "compare",
+      "head": "ভুল ভাবনা বনাম ঠিক বোঝা",
+      "left": {
+        "title": "ভুল ভাবনা",
+        "items": [
+          "দুটো নাম মানেই দুজন মানুষ",
+          "কমা দেখলেই apposition ধরা",
+          "দ্বিতীয় শব্দ বাদ দিলে অর্থ ভাঙে"
+        ],
+        "tone": "bad"
+      },
+      "right": {
+        "title": "ঠিক বোঝা",
+        "items": [
+          "দুটো শব্দ একই জিনিসকে বোঝায়",
+          "কমা ছাড়াও হয়; প্রশ্ন: একই কি?",
+          "বাদ দিলেও মূল বাক্য ঠিক থাকে"
+        ],
+        "tone": "good"
+      },
+      "vo": "অনেকে ভাবে দুটো নাম মানেই দুজন মানুষ। আবার অনেকে ভাবে কমা থাকলেই apposition। দুটোই ভুল। আসল কথা হলো, দ্বিতীয় বিশেষ্যটা প্রথমটারই পরিচয়। একটা সহজ পরীক্ষা করো: দ্বিতীয় শব্দটা বাদ দিলেও বাক্যের মূল অর্থ ঠিক থাকে কি না।",
+      "frames": 550
+    },
+    {
+      "type": "book",
+      "page": 13,
+      "book": "English 2nd Paper (Grammar)",
+      "title": "The Noun",
+      "marks": [
+        {
+          "phrase": "placed side by side",
+          "kind": "hl",
+          "note": "পাশাপাশি বসানো — apposition-এর মানে",
+          "n": 1,
+          "c": "y",
+          "at": 0.3,
+          "boxes": [
+            [
+              0.6527,
+              0.1694,
+              0.1937,
+              0.0163
+            ]
+          ],
+          "score": 1.0
+        },
+        {
+          "phrase": "two words referring to the same person or thing",
+          "kind": "underline",
+          "note": "একই মানুষ বা বস্তু, তাই দুটো শব্দ",
+          "n": 2,
+          "c": "b",
+          "at": 0.55,
+          "boxes": [
+            [
+              0.1028,
+              0.1694,
+              0.5016,
+              0.0163
+            ]
+          ],
+          "score": 1.0
+        },
+        {
+          "phrase": "called an appositive",
+          "kind": "circle",
+          "note": "দ্বিতীয় শব্দটির নাম",
+          "n": 3,
+          "c": "r",
+          "at": 0.8,
+          "boxes": [
+            [
+              0.8006,
+              0.5177,
+              0.089,
+              0.0129
+            ],
+            [
+              0.1028,
+              0.5426,
+              0.1116,
+              0.0163
+            ]
+          ],
+          "score": 1.0
+        }
+      ],
+      "vo": "তোমার English 2nd Paper (Grammar) বইটা খোলো, পৃষ্ঠা তেরো। এখানে Apposition-এর সংজ্ঞাটা আছে। প্রথমে দেখো placed side by side, মানে পাশাপাশি বসানো। তারপর দেখো two words referring to the same person or thing, অর্থাৎ দুটো শব্দ একই মানুষ বা জিনিসকে বোঝায়। শেষে called an appositive, দ্বিতীয় শব্দটাকে বলে appositive।",
+      "frames": 717,
+      "img": "book/p18.jpg",
+      "ar": 0.7632,
+      "pdf": 18
+    },
+    {
+      "type": "steps",
+      "head": "ধাপে ধাপে: একটা উদাহরণ",
+      "given": "Rahim, my cousin, is a doctor.",
+      "lines": [
+        {
+          "t": "প্রথম বিশেষ্য: Rahim",
+          "why": "বাক্যের শুরুর নাম"
+        },
+        {
+          "t": "দ্বিতীয় বিশেষ্য: my cousin",
+          "why": "Rahim-এর সম্পর্ক বলছে"
+        },
+        {
+          "t": "একই মানুষ? হ্যাঁ",
+          "why": "দুটোই একজন মানুষ"
+        },
+        {
+          "t": "my cousin = appositive",
+          "why": "দ্বিতীয় বিশেষ্যটি"
+        }
+      ],
+      "vo": "এবার একটা উদাহরণ ধাপে ধাপে। Rahim, my cousin, is a doctor। প্রথমে দেখো বাক্যের প্রথম বিশেষ্য Rahim। তারপর দ্বিতীয় বিশেষ্য my cousin, যে Rahim-এর পরিচয় দিচ্ছে। শেষে পরীক্ষা: my cousin বাদ দিলেও Rahim is a doctor ঠিক থাকে। তাই my cousin হলো appositive।",
+      "frames": 628
+    },
+    {
+      "type": "mistake",
+      "head": "সাবধান!",
+      "wrong": "Rahman and Headmaster are two men",
+      "right": "Rahman = Headmaster: একজনই মানুষ",
+      "why": "দ্বিতীয় বিশেষ্যটি প্রথমটির পরিচয় দেয়, আলাদা মানুষ বোঝায় না। Headmaster বলা হয়েছে কোন Rahman, তা বোঝাতে।",
+      "vo": "সাবধান! অনেকে দুটো শব্দ দেখে ভাবে দুজন মানুষ। এটা ভুল। Rahman আর Headmaster দুটো শব্দই একজনকে বোঝাচ্ছে। দ্বিতীয়টা শুধু বলে দিচ্ছে কোন রহমানের কথা হচ্ছে। তাই উত্তর হবে একজনই।",
+      "frames": 441
+    },
+    {
+      "type": "memory",
+      "head": "মনে রাখার চাবি",
+      "big": "‘এ আবার কে?’ — উত্তরটাই appositive",
+      "lines": [
+        "Mr. Rahman কে? → our Headmaster",
+        "অচেনা বাক্যেও এই প্রশ্ন খাটে"
+      ],
+      "vo": "একটা সহজ কৌশল মনে রাখো। প্রথম নামটা শোনার পরে নিজেকে জিজ্ঞেস করো, এ আবার কে? উত্তরে যে শব্দটা আসে, সেটাই appositive। Mr. Rahman কে? উত্তর our Headmaster। এই প্রশ্নটা যেকোনো নতুন বাক্যেও কাজ করবে।",
+      "frames": 484
+    },
+    {
+      "type": "story",
+      "title": "করিম নতুন এসেছে",
+      "kind": "fiction",
+      "panels": [
+        {
+          "text": "রাফি বাড়ি ফিরে বাবাকে বলল, আমাদের ক্লাসে নতুন একটা ছেলে এসেছে, করিম।",
+          "draw": [
+            "person",
+            "school"
+          ]
+        },
+        {
+          "text": "দাদি জিজ্ঞেস করলেন, কোন করিম? পাড়ায় তো অনেক করিম আছে।",
+          "draw": "people"
+        },
+        {
+          "text": "রাফি হেসে বলল, করিম, আমাদের নতুন প্রতিবেশী। এবার দাদি বুঝলেন।",
+          "draw": [
+            "home",
+            "person"
+          ]
+        }
+      ],
+      "lesson": "পাশে বসা শব্দটা পরিচয় স্পষ্ট করে — এটাই appositive।",
+      "lessonAt": 0.8,
+      "vo": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। এটা একটা কাল্পনিক গল্প। রাফি বলল, নতুন ছেলে করিম এসেছে। দাদি জিজ্ঞেস করলেন, কোন করিম? তখন রাফি বলল, করিম, আমাদের নতুন প্রতিবেশী। দ্বিতীয় কথাটা পাশে বসে একটা পরিচয় স্পষ্ট করল। এটাই আজকের appositive।",
+      "frames": 604
+    },
+    {
+      "type": "khata",
+      "stem": "Mr. Karim, our English teacher, is very kind. We met Karim's son, Nasir, yesterday.",
+      "parts": [
+        {
+          "k": "ক",
+          "m": 1,
+          "q": "Apposition কী? এক লাইনে লেখো।",
+          "lines": [
+            {
+              "t": "Apposition = একই জিনিসের দুই বিশেষ্য",
+              "tick": 1
+            }
+          ]
+        },
+        {
+          "k": "খ",
+          "m": 2,
+          "q": "‘our English teacher’ কী? ব্যাখ্যা করো।",
+          "lines": [
+            {
+              "t": "appositive: our English teacher",
+              "tick": 1
+            },
+            {
+              "t": "কারণ: Mr. Karim-এর পরিচয় বাড়ায়",
+              "tick": 1
+            }
+          ]
+        },
+        {
+          "k": "গ",
+          "m": 3,
+          "q": "‘Karim's son, Nasir’ থেকে appositive চিহ্নিত করে সূত্রসহ দেখাও।",
+          "lines": [
+            {
+              "t": "প্রদত্ত: We met Karim's son, Nasir, yesterday.",
+              "k": "label"
+            },
+            {
+              "t": "আমরা জানি: দ্বিতীয় বিশেষ্য = পরিচয়",
+              "k": "label"
+            },
+            {
+              "t": "Noun1, Noun2 = একই মানুষ",
+              "k": "box",
+              "tick": 1
+            },
+            {
+              "t": "সমাধান: appositive = Nasir",
+              "k": "label",
+              "tick": 1
+            },
+            {
+              "t": "উত্তর: Nasir (appositive)",
+              "k": "ans",
+              "tick": 1
+            }
+          ],
+          "miss": {
+            "line": 2,
+            "t": "সূত্র না লিখলে এখানে নম্বর কাটে"
+          }
+        },
+        {
+          "k": "ঘ",
+          "m": 4,
+          "q": "Karim's son আর Karim, our English teacher — তুলনা করে সিদ্ধান্ত দাও।",
+          "lines": [
+            {
+              "t": "তুলনা: Karim's son = মালিকানা/সম্পর্ক",
+              "tick": 1
+            },
+            {
+              "t": "তুলনা: Karim, our teacher = একই মানুষ",
+              "tick": 1
+            },
+            {
+              "t": "যুক্তি: একই মানুষ হলে apposition",
+              "tick": 1
+            },
+            {
+              "t": "উত্তর: পরিচয়ে apposition বেশি উপযোগী",
+              "k": "ans",
+              "tick": 1
+            }
+          ]
+        }
+      ],
+      "key": {
+        "title": "যেকোনো প্রশ্নে খাটে",
+        "items": [
+          "পাশাপাশি দুই বিশেষ্য: একই জিনিস কি?",
+          "প্রথমটির পরে ‘এ আবার কে?’ — উত্তরই appositive",
+          "'s বা of মালিকানা; কমা-পরিচয় = appositive",
+          "বাদ দিলেও বাক্য ঠিক থাকলে appositive"
+        ],
+        "at": 0.84
+      },
+      "vo": "এবার খাতায় উত্তর লিখে দেখাই। ক-তে এক লাইনে সংজ্ঞা লিখবে, এক নম্বর। খ-তে সংজ্ঞা আর ব্যাখ্যা, দুই নম্বর। গ-তে প্রদত্ত বাক্য লিখে সূত্রটা বক্সে আঁকো। সূত্র না লিখলে এখানে নম্বর কাটে। ঘ-তে দুটো বিষয়ের তুলনা করে সিদ্ধান্ত দিতে হয়।",
+      "frames": 547
+    },
+    {
+      "type": "quizQ",
+      "q": "কোন বাক্যে apposition আছে?",
+      "o": [
+        "She plays football",
+        "The class is ready",
+        "Rafi, my cousin, sings",
+        "They read at home"
+      ],
+      "a": 2,
+      "hold": 150,
+      "vo": "এবার তোমার পালা। চারটে বাক্যের কোনটিতে apposition আছে? একটা বেছে নাও, তারপর ভাবো কেন। উত্তর দেখার আগে একটু থামো।",
+      "frames": 267
+    },
+    {
+      "type": "quizA",
+      "q": "কোন বাক্যে apposition আছে?",
+      "o": [
+        "She plays football",
+        "The class is ready",
+        "Rafi, my cousin, sings",
+        "They read at home"
+      ],
+      "a": 2,
+      "ex": "Rafi আর my cousin একই মানুষ; my cousin = appositive",
+      "vo": "সঠিক উত্তর গ: Rafi, my cousin, sings। এখানে Rafi আর my cousin একই মানুষ, তাই my cousin হলো appositive। বাকি তিনটে বাক্যে পাশাপাশি দুটো বিশেষ্য একই ব্যক্তিকে বোঝায় না।",
+      "frames": 415
+    },
+    {
+      "type": "recap",
+      "items": [
+        "Apposition = পাশাপাশি বসা, একই ব্যক্তি বা বস্তুর দুটো বিশেষ্য",
+        "দ্বিতীয় বিশেষ্যটি appositive — সে পরিচয় বাড়ায়",
+        "‘এ আবার কে?’ প্রশ্নের উত্তরই appositive",
+        "কমা থাকুক বা না থাকুক, আসল প্রশ্ন: একই জিনিস কি না?"
+      ],
+      "vo": "আজ শিখলাম: দুটো বিশেষ্য পাশাপাশি বসে যখন একই জিনিসকে বোঝায়, তখন সেটা apposition। দ্বিতীয়টা appositive। নিজেকে প্রশ্ন করো, এ আবার কে? উত্তরটাই সেই শব্দ।",
+      "frames": 421
+    },
+    {
+      "type": "outro",
+      "head": "পরের পাঠ: অধ্যায়ের যাচাই ও সৃজনশীল অনুশীলন",
+      "vo": "পরের ধাপে The Noun অধ্যায়ের পাঁচটা পাঠ একসাথে যাচাই করব। তারপর একটা সৃজনশীল প্রশ্ন ধাপে ধাপে লিখে দেখব। আজকের দুটো উদাহরণ মনে রেখো, ওগুলো আবার কাজে লাগবে।",
+      "frames": 373
+    }
+  ],
+  "page": {
+    "lede": "এই পাঠ শেষে তুমি বুঝবে কখন দুটো বিশেষ্য পাশাপাশি বসে একই মানুষ বা বস্তুর পরিচয় দেয়, আর সেই দ্বিতীয় বিশেষ্যটিকে কী বলে।",
+    "explain": [
+      "ধরো বাংলায় বললে ‘আমার বন্ধু রহিম, ক্লাসের ফার্স্ট বয়’। এখানে দুটো নাম পাশাপাশি বসেছে, কিন্তু মানুষ দুজন নয়, একজনই। দ্বিতীয় অংশটি প্রথমটির পরিচয় আরও স্পষ্ট করছে। ইংরেজিতে এই বসার ধরনকে বলে Apposition।",
+      "Apposition শব্দের মানে ‘placing near’, অর্থাৎ পাশাপাশি বসানো। পাঠ্যবই বলছে, দুটো শব্দ যখন একই ব্যক্তি বা বস্তুকে বোঝায় এবং বাক্যে পাশাপাশি বসে, তখন সেটি apposition।",
+      "পাশে বসা দ্বিতীয় শব্দটিকে বলে appositive। যেমন Mr. Rahman, our Headmaster — our Headmaster হলো appositive, কারণ এটি Mr. Rahman-এর পরিচয় দিচ্ছে। এই শব্দটি বাদ দিলেও মূল বাক্যের অর্থ সাধারণত ঠিক থাকে।",
+      "অনেকে কমা দেখলেই apposition ধরে নেয়। কমা অনেক সময় থাকে, কিন্তু সব সময় লাগে না। আসল প্রশ্ন হলো, দুটো বিশেষ্য কি একই মানুষ বা জিনিস?"
+    ],
+    "terms": [
+      {
+        "t": "Apposition",
+        "d": "দুটো বিশেষ্য পাশাপাশি বসে, যেখানে দুটোই একই ব্যক্তি বা বস্তুকে বোঝায়। এটাই পাশাপাশি বসানোর ব্যাকরণগত বিন্যাস।"
+      },
+      {
+        "t": "Appositive",
+        "d": "পাশে বসা দ্বিতীয় বিশেষ্য, যে প্রথম বিশেষ্যের পরিচয় বা ব্যাখ্যা আরও স্পষ্ট করে।"
+      },
+      {
+        "t": "Nouns in Apposition",
+        "d": "একই ব্যক্তি বা বস্তুর দুটি বিশেষ্য যখন বাক্যে পাশাপাশি থাকে।"
+      }
+    ],
+    "formulas": [
+      "Noun (প্রথম) , Noun (দ্বিতীয় = appositive) — দুটোই একই ব্যক্তি বা বস্তু"
+    ],
+    "examples": [
+      {
+        "q": "Identify the appositive: ‘My neighbour, Mr. Hasan, is a farmer.’",
+        "steps": [
+          "প্রথম বিশেষ্য: My neighbour",
+          "দ্বিতীয় বিশেষ্য: Mr. Hasan — প্রথমটির পরিচয় বাড়ায়",
+          "Mr. Hasan বাদ দিলেও My neighbour is a farmer ঠিক থাকে"
+        ],
+        "ans": "Mr. Hasan (appositive)"
+      },
+      {
+        "q": "Identify the appositive: ‘Shakespeare, the greatest dramatist, was born in England.’",
+        "steps": [
+          "প্রথম বিশেষ্য: Shakespeare",
+          "দ্বিতীয় বিশেষ্য: the greatest dramatist",
+          "দুটো একই মানুষ — তাই দ্বিতীয়টি appositive"
+        ],
+        "ans": "the greatest dramatist (appositive)"
+      }
+    ],
+    "tips": [
+      "কমা থাকলেই apposition — এটা ভুল। আসল প্রশ্ন, দুটো শব্দ একই জিনিসকে বোঝায় কি না।",
+      "দুটো নাম দেখে দুজন ভেবো না। প্রথমটির পরে ‘এ আবার কে?’ জিজ্ঞেস করো, উত্তরটাই appositive।",
+      "Possessive আর apposition গুলিয়ো না: Karim's son (মালিকানা/সম্পর্ক) বনাম Karim, my teacher (পরিচয়)।"
+    ],
+    "story": {
+      "title": "করিম নতুন এসেছে",
+      "kind": "fiction",
+      "text": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। এটা একটা কাল্পনিক গল্প। রাফি স্কুল থেকে ফিরে বাবাকে বলল, আমাদের ক্লাসে নতুন একটা ছেলে এসেছে, করিম। দাদি রান্নাঘর থেকে জিজ্ঞেস করলেন, কোন করিম? পাড়ায় তো অনেক করিম আছে। রাফি হেসে বলল, করিম, আমাদের নতুন প্রতিবেশী। এবার দাদি বুঝলেন। দ্বিতীয় কথাটা পাশে বসে প্রথম শব্দটির পরিচয় স্পষ্ট করে দিল। ঠিক এভাবেই apposition কাজ করে।",
+      "lesson": "পাশে বসা দ্বিতীয় শব্দটি প্রথমটির পরিচয় স্পষ্ট করে — এটাই appositive।",
+      "source": ""
+    },
+    "mcq": [
+      {
+        "q": "Apposition শব্দের মানে কী?",
+        "o": [
+          "পাশাপাশি বসানো",
+          "শব্দের শেষে যোগ করা",
+          "ক্রিয়ার রূপ বদলানো",
+          "মালিকানা বোঝানো"
+        ],
+        "a": 0,
+        "ex": "Apposition-এর আক্ষরিক অর্থ placing near — পাশাপাশি বসানো।"
+      },
+      {
+        "q": "‘Dhaka, the capital, is crowded.’ — appositive কোনটি?",
+        "o": [
+          "Dhaka",
+          "the capital",
+          "is",
+          "crowded"
+        ],
+        "a": 1,
+        "ex": "the capital শব্দটি Dhaka-এর পরিচয় বাড়াচ্ছে, তাই এটি appositive।"
+      },
+      {
+        "q": "কোন বাক্যে apposition নেই?",
+        "o": [
+          "My brother Rafi is a player",
+          "Mr. Haque, our teacher, is kind",
+          "Karim's book is new",
+          "Nasir, my friend, sings well"
+        ],
+        "a": 2,
+        "ex": "Karim's book মালিকানা বোঝায়; এখানে একই ব্যক্তির দুটো নাম নেই।"
+      },
+      {
+        "q": "‘We, the students of class nine, will publish a magazine.’ — appositive কোনটি?",
+        "o": [
+          "magazine",
+          "We",
+          "the students of class nine",
+          "publish"
+        ],
+        "a": 2,
+        "ex": "the students of class nine পুরো বাক্যাংশটি We-এর পরিচয় দিচ্ছে।"
+      }
+    ],
+    "multi": [
+      {
+        "stmts": [
+          "Apposition-এ দ্বিতীয় বিশেষ্যটি প্রথমটির পরিচয় দেয়",
+          "দুটো বিশেষ্য সব সময় দুজন আলাদা মানুষকে বোঝায়",
+          "Appositive বাদ দিলেও মূল বাক্যের অর্থ সাধারণত ঠিক থাকে"
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও ii",
+          "i ও iii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "a": 1,
+        "ex": "i সঠিক, ii ভুল (একই মানুষ বোঝায়), iii সঠিক — তাই i ও iii।"
+      },
+      {
+        "stmts": [
+          "কমা না থাকলে apposition হতে পারে না",
+          "‘Nasir, my friend’ বাক্যে my friend হলো appositive",
+          "‘Karim's son’ একটি possessive form"
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও ii",
+          "i ও iii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "a": 2,
+        "ex": "কমা ছাড়াও apposition হয়, তাই i ভুল; ii ও iii সঠিক।"
+      }
+    ],
+    "shared": {
+      "stem": "Rafi has two best friends. His classmate, Sakib, is the captain of the football team. Another friend, Tanvir, is a good singer.",
+      "items": [
+        {
+          "q": "‘His classmate, Sakib’ — appositive কোনটি?",
+          "o": [
+            "His classmate",
+            "classmate",
+            "the captain",
+            "Sakib"
+          ],
+          "a": 3,
+          "ex": "Sakib প্রথম বিশেষ্য His classmate-এর পরিচয় বাড়াচ্ছে।"
+        },
+        {
+          "q": "অনুচ্ছেদে কয়টি appositive আছে?",
+          "o": [
+            "এক",
+            "দুই",
+            "তিন",
+            "চার"
+          ],
+          "a": 1,
+          "ex": "Sakib ও Tanvir — দুটি appositive।"
+        }
+      ]
+    },
+    "cq": {
+      "stem": "Mr. Karim, our English teacher, is very kind. We met Karim's son, Nasir, yesterday. Our school's best athlete, Rafi, won a gold medal.",
+      "parts": [
+        {
+          "k": "ক",
+          "q": "জ্ঞানমূলক",
+          "marks": 1,
+          "ans": "Apposition হলো পাশাপাশি বসা দুটো বিশেষ্য, যেখানে দুটোই একই ব্যক্তি বা বস্তুকে বোঝায়।"
+        },
+        {
+          "k": "খ",
+          "q": "অনুধাবনমূলক",
+          "marks": 2,
+          "ans": "‘our English teacher’ হলো appositive। এটি Mr. Karim-এর পরিচয় বাড়ায়, তাই পাশে বসেছে।"
+        },
+        {
+          "k": "গ",
+          "q": "প্রয়োগমূলক (বাক্য-গঠন)",
+          "marks": 3,
+          "ans": "প্রদত্ত: We met Karim's son, Nasir, yesterday। সূত্র: Noun1, Noun2 = একই ব্যক্তি। appositive = Nasir। নতুন বাক্য: We met Rafi, our best athlete, yesterday। উত্তর: Nasir হলো appositive।"
+        },
+        {
+          "k": "ঘ",
+          "q": "উচ্চতর দক্ষতা (তুলনা ও মতামত)",
+          "marks": 4,
+          "ans": "Karim's son-এ মালিকানা বা সম্পর্ক বোঝানো হয়েছে। Karim, our English teacher-এ একই মানুষের পরিচয় দেওয়া হয়েছে। কোনো ব্যক্তিকে চিনিয়ে দিতে হলে appositive বেশি উপযোগী, কারণ এতে পরিচয় সরাসরি স্পষ্ট হয়।"
+        }
+      ]
+    },
+    "diag": [
+      {
+        "q": "দুটো বিশেষ্য পাশাপাশি বসে একই মানুষ বা বস্তুকে বোঝালে এমন বিন্যাসকে ইংরেজিতে কী বলে?",
+        "o": [
+          "ক্রিয়ার কাল",
+          "সংখ্যার পরিবর্তন",
+          "Apposition",
+          "মালিকানা বোঝানো"
+        ],
+        "a": 2,
+        "ex": "পাঠের শুরুতে জানা থাকলে ভালো; না জানলেও সমস্যা নেই, পাঠে এটাই শিখবে।"
+      },
+      {
+        "q": "‘Mr. Haque, our teacher, is kind.’ — ‘our teacher’ কী?",
+        "o": [
+          "Mr. Haque-এর পরিচয়",
+          "একটা ক্রিয়া",
+          "একটা জায়গার নাম",
+          "একটা সংখ্যা"
+        ],
+        "a": 0,
+        "ex": "our teacher পাশে বসে Mr. Haque-এর পরিচয় দিচ্ছে।"
+      }
+    ]
+  },
+  "review": {
+    "checks_failed": [],
+    "blind": []
+  }
+}

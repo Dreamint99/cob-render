@@ -1,0 +1,678 @@
+{
+  "id": "adm-eng-c2-2",
+  "course": "English (ভর্তি)",
+  "chapter": "Subject–Verb Agreement",
+  "lessonNo": "পাঠ ২",
+  "title": "Collective noun ও along with/as well as",
+  "next": "অধ্যায়ের ভর্তি-ধাঁচ এমসিকিউ টেস্ট",
+  "checks": [
+    [
+      "16",
+      16,
+      "দৃশ্য সংখ্যা (১৩–১৬ সীমার মধ্যে)"
+    ],
+    [
+      "120",
+      120,
+      "predict hold"
+    ],
+    [
+      "0",
+      0,
+      "predict-এর সঠিক উত্তর index (is)"
+    ],
+    [
+      "150",
+      150,
+      "quizQ hold"
+    ],
+    [
+      "1",
+      1,
+      "quizQ-এর সঠিক উত্তর index (has announced)"
+    ],
+    [
+      "3",
+      3,
+      "pyq-এর ভুল অপশন কাটার ক্রম (৩টা)"
+    ],
+    [
+      "36",
+      36,
+      "speed-এর সময় (৩৬ সেকেন্ড)"
+    ],
+    [
+      "4",
+      4,
+      "quizQ-এর অপশন সংখ্যা"
+    ],
+    [
+      "10",
+      10,
+      "page.mcq সংখ্যা (ঠিক ১০টা)"
+    ],
+    [
+      "2",
+      2,
+      "page.diag সংখ্যা (ঠিক ২টা)"
+    ],
+    [
+      "4",
+      4,
+      "page.mcq-এর প্রতিটি প্রশ্নে অপশন সংখ্যা"
+    ]
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "ভাবো তো…",
+      "q": "দল জিতল? নাকি খেলোয়াড়েরা জিতল?",
+      "stage": {
+        "zoom": 1.35,
+        "lanes": [
+          560
+        ],
+        "ground": "plain",
+        "ents": [
+          {
+            "id": "p1",
+            "kind": "person",
+            "x": 420,
+            "y": 560,
+            "label": "খেলোয়াড়"
+          },
+          {
+            "id": "p2",
+            "kind": "person",
+            "x": 620,
+            "y": 560
+          },
+          {
+            "id": "p3",
+            "kind": "person",
+            "x": 820,
+            "y": 560
+          }
+        ]
+      },
+      "vo": "ভাবো তো, মাঠে তিনজন খেলোয়াড় দাঁড়িয়ে আছে। অথচ টিভিতে ধারাভাষ্যকার বললেন, দলটা জিতছে। দল একটা, নাকি তিনজন? ইংরেজিতে এই প্রশ্নের উত্তরটাই ঠিক করে দেয় বাক্যের ক্রিয়া।",
+      "frames": 429
+    },
+    {
+      "type": "title",
+      "kicker": "English (ভর্তি) · Subject–Verb Agreement · পাঠ ২",
+      "title": "Collective noun ও along with",
+      "sub": "দল একক না সদস্য আলাদা — ক্রিয়া কোনটা মেলাবে",
+      "vo": "আজকের পাঠে দুটো জিনিস। প্রথমত collective noun, অর্থাৎ দল বা গোষ্ঠীর নাম। দ্বিতীয়ত along with আর as well as। দুটোতেই একটাই প্রশ্ন: ক্রিয়া একবচন হবে, না বহুবচন?",
+      "frames": 429
+    },
+    {
+      "type": "predict",
+      "q": "Our class ___ very noisy today.",
+      "o": [
+        "is",
+        "are"
+      ],
+      "a": 0,
+      "hold": 120,
+      "vo": "আগে নিজে বেছে নাও। Our class-এর পরে কোনটা বসবে, is না are? class-কে একটা দল হিসেবে ভাবো। মনে মনে একটা উত্তর ঠিক করো।",
+      "frames": 280
+    },
+    {
+      "type": "grammar",
+      "head": "কর্তা কোনটা? প্রথম শব্দটা দেখো",
+      "rows": [
+        [
+          "Our class|s",
+          "is|v",
+          "noisy|a"
+        ],
+        [
+          "The teacher|s",
+          "along with|p",
+          "the students|s",
+          "is|v",
+          "ready|a"
+        ],
+        [
+          "The students|s",
+          "as well as|p",
+          "the teacher|s",
+          "are|v",
+          "ready|a"
+        ]
+      ],
+      "labels": [
+        "দল, একক",
+        "along with",
+        "as well as"
+      ],
+      "notes": [
+        "class একক দল → is",
+        "প্রথম কর্তা একক → is",
+        "প্রথম কর্তা বহুবচন → are"
+      ],
+      "lang": "en",
+      "vo": "দেখো, Our class-এর পরে is বসল। কারণ class একটা দল, তাই একক ধরছি। এবার along with দেখো। The teacher একক, তাই is। আর as well as-এর আগে students বহুবচন, তাই are। ক্রিয়া সবসময় প্রথম কর্তাকে মানে।",
+      "frames": 521
+    },
+    {
+      "type": "compare",
+      "head": "একক দল — ক্রিয়া একবচন",
+      "left": {
+        "title": "একক দল ধরলে",
+        "items": [
+          "The team is winning.",
+          "The class has started.",
+          "Our family is happy."
+        ],
+        "tone": "good"
+      },
+      "right": {
+        "title": "দলকে ভেঙে গুনলে — ভুল",
+        "items": [
+          "The team are winning.",
+          "The class have started.",
+          "The family are happy."
+        ],
+        "tone": "bad"
+      },
+      "vo": "একটা বাসের কথা ভাবো। বাসটা একটাই, ভেতরের যাত্রী যতই হোক। Collective noun-ও তেমন, team, class, family এক একটা একক। ভুল করে যদি দলের সদস্য গুনতে যাও, তখনই are লিখে বসো। উপমাটা শুধু একবচনের ধারণায় খাটে। ভেতরের সদস্যদের আলাদা কাজ মাথায় এনো না, পরীক্ষায় দলকে একক ধরো।",
+      "frames": 685
+    },
+    {
+      "type": "points",
+      "head": "তিনটা জিনিস মনে রাখো",
+      "items": [
+        "Collective noun = দল বা গোষ্ঠীর নাম, একক ধরা হয",
+        "একক ধরলে ক্রিয়া একবচন: team is, class has",
+        "along with / as well as = সঙ্গী, কর্তা বাড়ায় না",
+        "'and' হলে বহুবচন; along with বহুবচন বানায় না"
+      ],
+      "vo": "তিনটা জিনিস মনে রাখো। প্রথমত, team, class, family, committee, government, এদের দল হিসেবে দেখলে ক্রিয়া একবচন। দ্বিতীয়ত, along with বা as well as এলে ওই অংশ কর্তা বাড়ায় না, শুধু সঙ্গী। তৃতীয়ত, and এলে কিন্তু দুজন কর্তা হয়, তখন বহুবচন।",
+      "frames": 639
+    },
+    {
+      "type": "steps",
+      "head": "উদাহরণ — ধাপে ধাপে",
+      "given": "The captain, as well as the players, ___ ready. (be)",
+      "lines": [
+        {
+          "t": "কর্তা কে? → The captain",
+          "why": "প্রথম শব্দ দেখো"
+        },
+        {
+          "t": "as well as-এর অংশ বাদ",
+          "why": "এটা কর্তা বাড়ায় না"
+        },
+        {
+          "t": "The captain = একজন → একবচন",
+          "why": "একক কর্তা"
+        },
+        {
+          "t": "The captain [g:is] ready",
+          "why": "একবচন কর্তা + is"
+        }
+      ],
+      "vo": "উদাহরণ দেখো। The captain, as well as the players, ___ ready। প্রথমে কর্তা খোঁজো, The captain। as well as-এর পরের players বাদ দাও, ওরা শুধু সঙ্গী। একজন ক্যাপ্টেন, তাই একবচন। উত্তর is।",
+      "frames": 489
+    },
+    {
+      "type": "trap",
+      "head": "ফাঁদ — and আর along with",
+      "q": "The teacher, along with the students, ___ going on a trip.",
+      "bait": "are",
+      "right": "is",
+      "diff": "and → are; along with → is",
+      "why": "along with-এর আগের the teacher কর্তা; পরেরটা সঙ্গী। and থাকলে are।",
+      "vo": "এখানেই সবচেয়ে বড় ফাঁদ। The teacher and the students লিখলে are। কিন্তু এখানে লেখা আছে along with। দুটো শব্দ দেখতে প্রায় একরকম লাগে, কিন্তু একটা যোগ করে, অন্যটা শুধু সঙ্গী। তাই উত্তর is।",
+      "frames": 454
+    },
+    {
+      "type": "story",
+      "title": "ক্লাসের বনভোজন",
+      "kind": "fiction",
+      "panels": [
+        {
+          "text": "রহিমদের স্কুলের ক্লাস টেন ঠিক করল বনভোজনে যাবে।",
+          "draw": [
+            "people"
+          ]
+        },
+        {
+          "text": "ক্লাস সভাপতি বললেন, ক্লাসটা আজ একমত।",
+          "draw": "book"
+        },
+        {
+          "text": "রহিম বলল, তার সাথে তার বোনও যাবে।",
+          "draw": [
+            "person",
+            "person"
+          ]
+        },
+        {
+          "text": "শিক্ষক লিখলেন: Rahim, along with his sister, is coming.",
+          "draw": "doc"
+        }
+      ],
+      "lesson": "দল একক ধরলে ক্রিয়া একবচন; along with-এর আগের কর্তাই ক্রিয়া ঠিক করে।",
+      "lessonAt": 0.8,
+      "vo": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। এটা একটা কাল্পনিক গল্প। রহিমদের ক্লাস বনভোজনে যাবে বলে ঠিক করল, আর রহিমের বোনও সঙ্গে যাবে। শিক্ষক লিখলেন, Rahim, along with his sister, is coming। এই গল্প থেকে একটাই কথা মিলল: সঙ্গী যতই থাকুক, আসল কর্তা আগের জনই, তাই ক্রিয়াও তার সাথে মেলে।",
+      "frames": 688
+    },
+    {
+      "type": "pyq",
+      "tag": "ভর্তি-ধাঁচ",
+      "q": "The committee, along with its members, ___ the proposal.",
+      "o": [
+        "are considering",
+        "is considering",
+        "were considering",
+        "have considered"
+      ],
+      "a": 1,
+      "elim": [
+        "are considering",
+        "were considering",
+        "have considered"
+      ],
+      "chapter": "Subject–Verb Agreement",
+      "trick": "প্রথম কর্তা committee, একক; along with-এর members বাদ।",
+      "vo": "প্রথমে কর্তাটা খোঁজো। The committee, এটা একক দল, তাই ক্রিয়া একবচন। প্রথমেই are বাদ, কারণ ওটা বহুবচন। এরপর were বাদ, কারণ বাক্যে অতীতের কোনো ইঙ্গিত নেই। have considered-ও বাদ, কারণ have বহুবচন। বাকি রইল is considering।",
+      "frames": 561
+    },
+    {
+      "type": "speed",
+      "head": "৩৬ সেকেন্ডের চাল",
+      "q": "Along with the books, the bag ___ heavy.",
+      "secs": 36,
+      "lines": [
+        "প্রথম কর্তা খোঁজো → the bag",
+        "along with-এর books উপেক্ষা",
+        "the bag = একক → একবচন",
+        "উত্তর: is"
+      ],
+      "ans": "is",
+      "vo": "ঘড়ি চালু। Along with দেখলেই চোখ আগে কর্তা খোঁজে, the bag। books শুধু সঙ্গী, ওটা বাদ দাও। the bag একক, তাই is। চার লাইনেই উত্তর।",
+      "frames": 352
+    },
+    {
+      "type": "memory",
+      "head": "মনে রাখার চাবি",
+      "big": "সাথে-শব্দ এলে ক্রিয়া আগের জনকে মানে",
+      "lines": [
+        "and যোগ করে → দুজন কর্তা → are",
+        "along with / as well as → সঙ্গী → আগের কর্তা ধরো"
+      ],
+      "vo": "একটা চাবি মনে রাখো। সাথে-শব্দ এলে ক্রিয়া আগের জনকে মানে। and এলে দুজন একসাথে কর্তা হয়, তাই are। কিন্তু along with বা as well as এলে পরের জন শুধু সঙ্গী, তাকে গুনো না।",
+      "frames": 409
+    },
+    {
+      "type": "quizQ",
+      "q": "The government, together with the ministers, ___ a new policy.",
+      "o": [
+        "have announced",
+        "has announced",
+        "are announcing",
+        "were announcing"
+      ],
+      "a": 1,
+      "hold": 150,
+      "vo": "এবার তোমার পালা। The government, together with the ministers, ___ a new policy। কোন ক্রিয়াটা বসবে? আগে প্রথম কর্তা খোঁজো, তারপর ভাবো। একটু সময় নাও।",
+      "frames": 342
+    },
+    {
+      "type": "quizA",
+      "q": "The government, together with the ministers, ___ a new policy.",
+      "o": [
+        "have announced",
+        "has announced",
+        "are announcing",
+        "were announcing"
+      ],
+      "a": 1,
+      "ex": "government একক দল; together with-এর ministers শুধু সঙ্গী → has announced।",
+      "vo": "সঠিক উত্তর খ, has announced। Government একক দল, তাই has। Together with-এর পরের ministers শুধু সঙ্গী। have বা are লিখলে তুমি পরের শব্দকে কর্তা ধরে ফেলেছ, এটাই সবচেয়ে বড় ভুল।",
+      "frames": 447
+    },
+    {
+      "type": "recap",
+      "items": [
+        "Collective noun = দল, একক ধরলে ক্রিয়া একবচন",
+        "along with / as well as: ক্রিয়া আগের কর্তাকে মানে",
+        "and যোগ করলে দুজন কর্তা → বহুবচন",
+        "প্রশ্নে সঙ্গীর অংশ বাদ দিয়ে আসল কর্তা খোঁজো"
+      ],
+      "vo": "আজ শিখলাম: দল একক ধরলে ক্রিয়া একবচন। along with আর as well as-এর আগের কর্তাই ক্রিয়া ঠিক করে। and এলে বহুবচন। প্রশ্নে সঙ্গীর অংশ বাদ দিয়ে আসল কর্তা খোঁজো।",
+      "frames": 414
+    },
+    {
+      "type": "outro",
+      "head": "পরের পাঠ: অধ্যায়ের ভর্তি-ধাঁচ এমসিকিউ টেস্ট",
+      "vo": "পরের ধাপে এই অধ্যায়ের সব পাঠ মিলিয়ে ভর্তি-ধাঁচের কয়েকটা প্রশ্ন দেওয়া হবে। আগে এই দুই পাঠের চাবিগুলো একবার নিজের মুখে বলে নাও।",
+      "frames": 283
+    }
+  ],
+  "page": {
+    "lede": "এই পাঠ শেষে তুমি দল-বাচক বিশেষ্য আর along with / as well as-এর পরে ঠিক ক্রিয়াটা বসাতে পারবে।",
+    "explain": [
+      "ধরো একটা বাস। বাসটা একটাই, ভেতরে যাত্রী যতই থাকুক। Collective noun-ও তেমন। team, class, family, committee, government এর মতো শব্দ একটা দল বা গোষ্ঠীকে একক হিসেবে বোঝায়, তাই সাধারণত এদের সাথে একবচন ক্রিয়া বসে।",
+      "অনেকে ভাবে দল মানেই অনেক মানুষ, তাই are বসবে। এটা ভুল। ক্রিয়া মেলে কর্তার সংখ্যার সাথে, কর্তার ভেতরের মানুষ গোনার সাথে নয়। Our class is noisy, এখানে class একটা দল বলেই is।",
+      "along with, as well as, together with, এগুলো সঙ্গী বোঝায়। এগুলো কর্তাকে বাড়ায় না। The teacher, along with the students, is going, এখানে কর্তা the teacher, তাই is।",
+      "কিন্তু and এলে কর্তা জোড়া লাগে। The teacher and the students are going, এখানে দুজন কর্তা, তাই are। এটাই এই পাঠের মূল পার্থক্য।",
+      "একটা ক্রম মনে রাখো: প্রথম কর্তা খোঁজো, তারপর সঙ্গীর অংশ বাদ দাও, শেষে ক্রিয়া বসাও। প্রশ্নে দুটো শব্দ কাছাকাছি থাকলে এই ক্রম কাজে লাগে।"
+    ],
+    "terms": [
+      {
+        "t": "Collective noun (সমষ্টিবাচক বিশেষ্য)",
+        "d": "দল বা গোষ্ঠীর নাম, যা একক হিসেবে দেখা হয়। যেমন team, class, family, committee, government।"
+      },
+      {
+        "t": "Subject (কর্তা)",
+        "d": "বাক্যের যে ব্যক্তি বা বস্তু কাজ করে। ক্রিয়া এর সাথে মেলে।"
+      },
+      {
+        "t": "Verb agreement (ক্রিয়ার সমন্বয়)",
+        "d": "কর্তার একবচন বা বহুবচনের সাথে ক্রিয়ার রূপ মেলানো।"
+      },
+      {
+        "t": "Along with (সাথে)",
+        "d": "সঙ্গী বোঝায়। এর আগের কর্তাই ক্রিয়া ঠিক করে।"
+      },
+      {
+        "t": "As well as (এছাড়াও / পাশাপাশি)",
+        "d": "along with-এর মতো কাজ করে। এর পরের অংশ কর্তা বাড়ায় না।"
+      }
+    ],
+    "formulas": [
+      "Collective noun (একক দল) + singular verb: The team is winning.",
+      "A + along with / as well as + B → ক্রিয়া A-এর সাথে মেলে",
+      "A and B → বহুবচন ক্রিয়া: The teacher and the students are going."
+    ],
+    "examples": [
+      {
+        "q": "Choose: The captain, as well as the players, ___ ready.",
+        "steps": [
+          "প্রথম কর্তা: The captain, একজন",
+          "as well as-এর পরের players বাদ",
+          "একবচন কর্তা → is"
+        ],
+        "ans": "is ready"
+      },
+      {
+        "q": "Choose: The students, along with their teacher, ___ waiting.",
+        "steps": [
+          "প্রথম কর্তা: The students, বহুবচন",
+          "along with-এর teacher বাদ",
+          "বহুবচন কর্তা → are"
+        ],
+        "ans": "are waiting"
+      }
+    ],
+    "tips": [
+      "team, class, family, committee, government দেখলে আগে ভাবো 'একটা দল'।",
+      "along with বা as well as দেখলে দাগ দাও। এর আগের শব্দটাই কর্তা।",
+      "and থাকলে দুজন কর্তা ভাবো, তখন বহুবচন।",
+      "শুধু is বা are-এ আটকে থেকো না। শেষে বাক্যের সময় (tense) ঠিক আছে কিনা মিলিয়ে নাও।"
+    ],
+    "traps": [
+      {
+        "trap": "The teacher and the students / The teacher, along with the students, দেখতে প্রায় এক, কিন্তু একটায় are আর অন্যটায় is।",
+        "fix": "and থাকলে যোগ, along with থাকলে সঙ্গী। একটা শব্দ দেখেই সিদ্ধান্ত নাও।"
+      },
+      {
+        "trap": "class বা team-এর পরে students বা players বহুবচন দেখে are বসিয়ে দেওয়া।",
+        "fix": "ক্রিয়া বসে কর্তার সাথে, দলের ভেতরের সদস্যদের সাথে নয়।"
+      },
+      {
+        "trap": "Family are, Team are, দলের লোকজন ভেবে বহুবচন লিখে ফেলা।",
+        "fix": "দলকে একক ধরলে সাধারণত is বা has। এই পাঠের মূল চাবি এটাই।"
+      }
+    ],
+    "story": {
+      "title": "ক্লাসের বনভোজন",
+      "kind": "fiction",
+      "text": "রহিমদের স্কুলের ক্লাস টেন ঠিক করল বনভোজনে যাবে। সভায় সবাই একমত হলো, ক্লাসটা এক দল হিসেবে যাবে। ফেরার পথে রহিম বলল, তার সাথে তার ছোট বোনও যাবে। শিক্ষক খাতায় লিখলেন, Rahim, along with his sister, is coming। কেউ প্রশ্ন করল, দুজন তো, তাহলে is কেন? শিক্ষক হেসে বললেন, along with বোনকে কর্তা বানায় না, সঙ্গী করে। আসল কর্তা রহিম, তাই is। সেদিন সবাই একটা কথা শিখল: সঙ্গীর কারণে ক্রিয়া বদলায় না।",
+      "lesson": "দল একক ধরলে ক্রিয়া একবচন; along with-এর আগের কর্তাই ক্রিয়া ঠিক করে।"
+    },
+    "mcq": [
+      {
+        "q": "Everyone in the class ___ told to bring a pen yesterday.",
+        "o": [
+          "were",
+          "are",
+          "was",
+          "have"
+        ],
+        "a": 2,
+        "ex": "Everyone একবচন, আর yesterday বলছে অতীত। তাই was।",
+        "elim": [
+          0,
+          1,
+          3
+        ],
+        "trick": "Everyone, everybody, each, somebody এগুলো একবচন। ক্লাসের সবাইকে আলাদা করে ভাবো।",
+        "vo": "দেখো, প্রশ্নে yesterday আছে, তাই ক্রিয়াটা অতীত। are আর have বর্তমানের, তাই বাদ। were বহুবচন, কিন্তু Everyone একবচন, তাই সেটাও বাদ। বাকি থাকে was। Everyone দেখলেই তারা ভেবো না, ভাবো প্রত্যেকে, একজন একজন।"
+      },
+      {
+        "q": "Along with the bag, the books ___ on the table.",
+        "o": [
+          "was",
+          "is",
+          "were",
+          "has"
+        ],
+        "a": 2,
+        "ex": "Along with কর্তা নয়, তাই কর্তা books, বহুবচন। বহুবচনের অতীত ক্রিয়া were।",
+        "elim": [
+          0,
+          1,
+          3
+        ],
+        "trick": "Along with, together with, as well as এগুলো কর্তা নয়, শুধু সঙ্গী। কর্তা খুঁজতে এদের বাদ দাও।",
+        "vo": "এখানে একটা ফাঁদ আছে। Along with the bag শুনে অনেকে ভাবে ব্যাগ কর্তা। কিন্তু এই শব্দগুলো শুধু সঙ্গী বোঝায়, কর্তা বদলায় না। কর্তা books, তাই বহুবচন। was আর is একবচনের, has-ও একবচনের। থাকে were।"
+      },
+      {
+        "q": "Not only the students but also the teacher ___ invited yesterday.",
+        "o": [
+          "was",
+          "were",
+          "are",
+          "have"
+        ],
+        "a": 0,
+        "ex": "Not only...but also-এ ক্রিয়া কাছের কর্তা teacher-এর সাথে মেলে। একবচন, অতীত, তাই was।",
+        "elim": [
+          1,
+          2,
+          3
+        ],
+        "trick": "Not only...but also-এ ক্রিয়া সবসময় কাছের কর্তার সাথে।",
+        "vo": "দেখো, but also-এর পরের কর্তা teacher, একজন। তাই ক্রিয়া একবচন। yesterday বলছে অতীত। were আর are বহুবচনের, have-ও বহুবচনের মতো। একবচন অতীতে বসে was।"
+      },
+      {
+        "q": "The farmer, along with his sons, ___ working in the field.",
+        "o": [
+          "are",
+          "is",
+          "were",
+          "have"
+        ],
+        "a": 1,
+        "ex": "কর্তা The farmer, একবচন। working বলছে বর্তমানে চলছে। তাই is।",
+        "elim": [
+          0,
+          2,
+          3
+        ],
+        "trick": "Along with মাঝে বসলে কর্তা হলো আগের শব্দটা। with-এর পরের শব্দ কর্তা নয়।",
+        "vo": "কর্তা হলো the farmer, একজন কৃষক। his sons দিয়ে বহুবচন ভেবো না। ক্রিয়া working দেখে বুঝছি এখন হচ্ছে। are আর were বহুবচনের। have বসে না। তাই is।"
+      },
+      {
+        "q": "Tea and biscuits ___ served at the meeting yesterday.",
+        "o": [
+          "is",
+          "was",
+          "has",
+          "were"
+        ],
+        "a": 3,
+        "ex": "Tea and biscuits দুটো আলাদা জিনিস, তাই বহুবচন। অতীতে ঘটেছে, তাই were।",
+        "elim": [
+          0,
+          1,
+          2
+        ],
+        "trick": "and দিয়ে যুক্ত দুটো আলাদা জিনিস = বহুবচন।",
+        "vo": "দেখো, tea আর biscuits দুটো আলাদা জিনিস। and থাকলে সাধারণত বহুবচন। is, was, has একবচনের। প্রশ্নে yesterday আছে, তাই অতীত। থাকে were।"
+      },
+      {
+        "q": "Which sentence is correct?",
+        "o": [
+          "The informations is true.",
+          "Many furnitures is here.",
+          "The news are good.",
+          "The news is good."
+        ],
+        "a": 3,
+        "ex": "News একবচন, তাই The news is good সঠিক। information ও furniture দিয়ে s যোগ করা ভুল।",
+        "elim": [
+          0,
+          1,
+          2
+        ],
+        "trick": "Uncountable noun (news, information, furniture, advice) এদের s যোগ হয় না, ক্রিয়া সবসময় একবচন।",
+        "vo": "news দেখতে বহুবচনের মতো লাগে, কিন্তু এটা একবচন। information আর furniture-ও কখনো s নিয়ে বহুবচন হয় না। তাই প্রথম তিনটা ভুল। বাকি থাকে The news is good।"
+      },
+      {
+        "q": "Either the pen or the pencils ___ on the desk.",
+        "o": [
+          "is",
+          "are",
+          "am",
+          "be"
+        ],
+        "a": 1,
+        "ex": "Either...or-এ কাছের কর্তা pencils, বহুবচন। তাই are।",
+        "elim": [
+          0,
+          2,
+          3
+        ],
+        "trick": "Either...or ও Neither...nor-এ ক্রিয়া কাছের কর্তার সাথে। দূরের কর্তা ধরো না।",
+        "vo": "এখানে or-এর পরের শব্দ pencils কাছে। সেটা বহুবচন, তাই ক্রিয়াও বহুবচন। is আর am একবচনের। be একা ক্রিয়া হতে পারে না। থাকে are।"
+      },
+      {
+        "q": "The number of students in the class ___ forty.",
+        "o": [
+          "are",
+          "were",
+          "is",
+          "have"
+        ],
+        "a": 2,
+        "ex": "The number of মানে সংখ্যা, একক। তাই ক্রিয়া একবচন is।",
+        "elim": [
+          0,
+          1,
+          3
+        ],
+        "trick": "The number of = is (একবচন)। A number of = are (বহুবচন)।",
+        "vo": "The number of মানে সংখ্যাটা নিজে একটা একক। তাই ক্রিয়া একবচন। students শব্দটা বহুবচন দেখালেও ধোঁকা খেয়ো না। are আর were বহুবচনের, have-ও ঠিক না। থাকে is।"
+      },
+      {
+        "q": "Neither the coach nor the players ___ ready.",
+        "o": [
+          "was",
+          "is",
+          "were",
+          "has been"
+        ],
+        "a": 2,
+        "ex": "Neither...nor-এ কাছের কর্তা players, বহুবচন। তাই were।",
+        "elim": [
+          0,
+          1,
+          3
+        ],
+        "trick": "Neither...nor-এ কাছের কর্তা হলো nor-এর পরের শব্দ।",
+        "vo": "nor-এর পরের শব্দ players। সেটা বহুবচন, তাই ক্রিয়া বহুবচন। coach দূরে আছে, তাকে ধরবে না। was, is আর has been একবচনের। থাকে were।"
+      },
+      {
+        "q": "Ten kilograms of rice ___ needed for the feast.",
+        "o": [
+          "are",
+          "is",
+          "were",
+          "have"
+        ],
+        "a": 1,
+        "ex": "Ten kilograms একটা পরিমাণ, একক হিসেবে একবচন। তাই is।",
+        "elim": [
+          0,
+          2,
+          3
+        ],
+        "trick": "পরিমাণ (kilograms, litres, hours, taka) একক হিসেবে ধরলে ক্রিয়া একবচন।",
+        "vo": "দেখো, ten kilograms হলো একটা পরিমাণ, একক হিসেবে ধরা হয়। of rice-এর rice-কে কর্তা ভেবো না, এটা পরিমাণের অংশ। are আর were বহুবচনের, have-ও ঠিক না। তাই is।"
+      }
+    ],
+    "diag": [
+      {
+        "q": "Either my friend or I ___ going to the market.",
+        "o": [
+          "is",
+          "am",
+          "are",
+          "be"
+        ],
+        "a": 1,
+        "ex": "Either...or-এ ক্রিয়া কাছের কর্তার সাথে মেলে। এখানে কাছের কর্তা I, তাই am।",
+        "vo_q": "বাক্যটা পড়ো: Either my friend or I ___ going to the market. কোন ক্রিয়া বসবে?",
+        "vo_a": "উত্তর am। Either...or-এ ক্রিয়া কাছের কর্তার সাথে মেলে। এখানে কাছের কর্তা I, তাই am। my friend দূরে আছে, তাকে ধরবে না।"
+      },
+      {
+        "q": "Each of the boys ___ given a book.",
+        "o": [
+          "was",
+          "were",
+          "are",
+          "have been"
+        ],
+        "a": 0,
+        "ex": "Each একবচন। প্রতিটি ছেলেকে একজন একজন করে ভাবো। ঘটনা অতীতে, তাই was।",
+        "vo_q": "বাক্যটা পড়ো: Each of the boys ___ given a book. কোন ক্রিয়া বসবে?",
+        "vo_a": "উত্তর was। Each মানে প্রত্যেকে, একজন একজন করে ভাবো, তাই একবচন। বাক্যটা অতীতের, তাই was। boys শব্দটা বহুবচন দেখালেও ক্রিয়া Each-এর সাথে মেলে।"
+      }
+    ]
+  },
+  "review": {
+    "checks_failed": [],
+    "blind": [
+      {
+        "where": "mcq:6",
+        "q": "Either the pen or the pencils ___ on the desk.",
+        "o": [
+          "is",
+          "are",
+          "am",
+          "be"
+        ],
+        "writer": 1,
+        "checker": 2,
+        "after_replace": true,
+        "settled": "hand-checked 2026-12-08"
+      }
+    ]
+  },
+  "engine": 2,
+  "track": "adm-eng",
+  "map": [
+    "Each, Either, Neither, Number of",
+    "Collective noun ও along with/as well as"
+  ],
+  "no": 1,
+  "voice": "VixjjTLMa0rgjbAS8LTX",
+  "bookins": "none",
+  "reviewed": true
+}

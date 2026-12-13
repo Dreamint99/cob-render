@@ -1,0 +1,573 @@
+{
+  "id": "se2-c2-2",
+  "course": "এসএসসি English 2nd Paper (Grammar)",
+  "chapter": "Pronouns and Possessives",
+  "lessonNo": "পাঠ ২",
+  "title": "Possessive Adjective ও Possessive Pronoun — অধিকার বোঝানোর সর্বনাম",
+  "next": "Possessive ব্যবহারের অনুশীলন — Activity 1 থেকে 4",
+  "checks": [
+    [
+      "7",
+      7,
+      "possessive adjective: my, your, his, her, its, our, their"
+    ],
+    [
+      "6",
+      6,
+      "possessive pronoun: mine, yours, his, hers, ours, theirs (its বাদ)"
+    ],
+    [
+      "1+2+3+4",
+      10,
+      "সৃজনশীল প্রশ্নের মোট নম্বর (ক+খ+গ+ঘ)"
+    ],
+    [
+      "4",
+      4,
+      "বহুনির্বাচনি প্রশ্নের অপশন সংখ্যা"
+    ]
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "ভাবো তো…",
+      "q": "একই রকম দুটো ব্যাগ — কার কোনটা, ইংরেজিতে কীভাবে বলবে?",
+      "stage": {
+        "zoom": 1.35,
+        "lanes": [
+          560
+        ],
+        "ground": "none",
+        "ents": [
+          {
+            "id": "b1",
+            "kind": "box",
+            "x": 420,
+            "y": 560,
+            "w": 90,
+            "label": "আমার",
+            "color": "y"
+          },
+          {
+            "id": "b2",
+            "kind": "box",
+            "x": 980,
+            "y": 560,
+            "w": 90,
+            "label": "তোমার",
+            "color": "p"
+          }
+        ]
+      },
+      "vo": "ভাবো তো, টেবিলে দুটো একই রকম ব্যাগ পাশাপাশি রাখা। একটা তোমার, একটা আমার। কার কোনটা, সেটা ইংরেজিতে বলতে গেলে কোন শব্দ বসাবে? আজকের পাঠে সেটাই শিখব।",
+      "frames": 368
+    },
+    {
+      "type": "title",
+      "kicker": "অধ্যায় ২ · Pronouns and Possessives · পাঠ ২",
+      "title": "অধিকার বোঝানোর সর্বনাম",
+      "formula": "my → mine",
+      "sub": "কার? — এই প্রশ্নের দুই রকম উত্তর",
+      "vo": "আজকের বিষয় Possessive adjective আর possessive pronoun। সহজ কথায়, এগুলো দিয়ে বলা হয় জিনিসটা কার। দুটো আলাদা রূপ আছে, আর এদের গুলিয়ে ফেলা খুব সাধারণ একটা ভুল।",
+      "frames": 380
+    },
+    {
+      "type": "predict",
+      "q": "This is ___ bag. — ফাঁকায় কোনটি বসবে?",
+      "o": [
+        "my",
+        "mine",
+        "me"
+      ],
+      "a": 0,
+      "hold": 120,
+      "vo": "আগে নিজে অনুমান করো। This is ফাঁকা bag, অর্থাৎ ব্যাগটা আমার। my, mine নাকি me? মনে মনে একটা বেছে নাও। একটু পরেই ছবিতে উত্তর দেখাচ্ছি।",
+      "frames": 352
+    },
+    {
+      "type": "grammar",
+      "head": "একই মালিকানা, দুই রূপ",
+      "rows": [
+        [
+          "This|s",
+          "is|v",
+          "my|a",
+          "bag|o"
+        ],
+        [
+          "Here|d",
+          "is|v",
+          "mine|o"
+        ]
+      ],
+      "notes": [
+        "my বসেছে bag-এর আগে — তাই adjective",
+        "mine নিজেই পুরো 'আমারটা' — bag লাগে না"
+      ],
+      "labels": [
+        "Possessive adjective",
+        "Possessive pronoun"
+      ],
+      "lang": "en",
+      "vo": "দেখো, প্রথম লাইনে my বসেছে bag-এর আগে। তাই predict-এর উত্তর ছিল my। দ্বিতীয় লাইনে mine একাই পুরো আমারটা বোঝাচ্ছে, পরে আর bag লাগছে না।",
+      "frames": 339
+    },
+    {
+      "type": "table",
+      "head": "কোন সর্বনাম কোন রূপে",
+      "cols": [
+        "Subject",
+        "Possessive adjective",
+        "Possessive pronoun"
+      ],
+      "rows": [
+        [
+          "I",
+          "my",
+          "mine"
+        ],
+        [
+          "you",
+          "your",
+          "yours"
+        ],
+        [
+          "he",
+          "his",
+          "his"
+        ],
+        [
+          "she",
+          "her",
+          "hers"
+        ],
+        [
+          "we",
+          "our",
+          "ours"
+        ],
+        [
+          "they",
+          "their",
+          "theirs"
+        ]
+      ],
+      "hl": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "note": "its শুধু adjective হিসেবে বসে",
+      "vo": "এবার পুরো ছকটা দেখো। I-এর জন্য my আর mine, you-এর জন্য your আর yours, we-এর জন্য our আর ours। he-এর his দুই জায়গাতেই একই রূপে থাকে। she-এর her আর hers আলাদা। its-এর কোনো আলাদা pronoun রূপ নেই।",
+      "frames": 542
+    },
+    {
+      "type": "book",
+      "page": 16,
+      "book": "English Grammar and Composition — ৯ম-১০ম শ্রেণি",
+      "title": "Pronouns and Possessives",
+      "marks": [
+        {
+          "phrase": "The navy blue T-shirt is mine",
+          "kind": "hl",
+          "c": "y",
+          "note": "টি-শার্টটা আমার — আলাদা noun লাগে না",
+          "n": 1,
+          "at": 0.3,
+          "boxes": [
+            [
+              0.1129,
+              0.1871,
+              0.2878,
+              0.0163
+            ]
+          ],
+          "score": 1.0
+        },
+        {
+          "phrase": "without repeating the noun",
+          "kind": "underline",
+          "note": "noun বারবার না বলে pronoun বসাও",
+          "n": 2,
+          "at": 0.7,
+          "boxes": [
+            [
+              0.6702,
+              0.1053,
+              0.2213,
+              0.0144
+            ],
+            [
+              0.1147,
+              0.1325,
+              0.0489,
+              0.0091
+            ]
+          ],
+          "score": 1.0
+        }
+      ],
+      "vo": "তোমার English Grammar and Composition বইটা খোলো, পৃষ্ঠা ষোল। হলুদ দাগ দেওয়া লাইনটা দেখো: The navy blue T-shirt is mine। টি-শার্টটা আমার, তাই আলাদা করে my T-shirt বলার দরকার নেই। নিচের দাগের কথাটা খেয়াল করো: without repeating the noun, মানে বিশেষ্য বারবার না বলে।",
+      "frames": 584,
+      "img": "book/p21.jpg",
+      "ar": 0.7632,
+      "pdf": 21
+    },
+    {
+      "type": "compare",
+      "head": "its না it's?",
+      "left": {
+        "title": "its (তার)",
+        "items": [
+          "কোনো বস্তু বা প্রাণীর মালিকানা",
+          "বিশেষ্যের আগে বসে: its paws",
+          "apostrophe নেই"
+        ],
+        "tone": "good"
+      },
+      "right": {
+        "title": "it's (it is)",
+        "items": [
+          "it আর is-এর সংক্ষিপ্ত রূপ",
+          "মালিকানা বোঝায় না",
+          "is থেকে i বাদ গেছে"
+        ],
+        "tone": "plain"
+      },
+      "vo": "সবচেয়ে বেশি গোলমাল হয় its আর it's নিয়ে। বাঁ দিকের its মালিকানা বোঝায়, যেমন The cat licked its paws। ডান দিকের it's মানে it is। is থেকে i বাদ গেছে, সেখানে apostrophe বসেছে।",
+      "frames": 479
+    },
+    {
+      "type": "mistake",
+      "head": "সাবধান!",
+      "wrong": "This is mine bag.",
+      "right": "This is my bag.",
+      "why": "mine নিজেই 'আমারটা'; পরে আর noun বসালে দুবার মালিকানা হয়ে যায়",
+      "vo": "সাবধান! অনেকে লেখে This is mine bag। এটা ভুল। mine নিজেই মানে আমারটা, ওর পরে আর bag বসে না। bag-এর আগে বসবে my: This is my bag।",
+      "frames": 368
+    },
+    {
+      "type": "steps",
+      "head": "উদাহরণ — ধাপে ধাপে",
+      "given": "Sumi forgot ___ umbrella at school.",
+      "lines": [
+        {
+          "t": "কে? Sumi — মেয়ে, নাম 'she'",
+          "why": "প্রথমে কার জিনিস, ঠিক করো"
+        },
+        {
+          "t": "ছাতাটা কার? সুমির → her",
+          "why": "মালিক সুমি"
+        },
+        {
+          "t": "her umbrella",
+          "why": "umbrella-র আগে বসে: adjective"
+        },
+        {
+          "t": "[g:Sumi forgot her umbrella at school.]"
+        }
+      ],
+      "vo": "এবার ধাপে ধাপে একটা উদাহরণ। Sumi forgot ফাঁকা umbrella at school। প্রথমে প্রশ্ন করো, ছাতাটা কার? সুমির। সুমি মেয়ে, তাই her। ছাতার আগে বসেছে, তাই এটা adjective। উত্তর: her umbrella।",
+      "frames": 479
+    },
+    {
+      "type": "story",
+      "title": "একই রঙের দুটো ব্যাগ",
+      "kind": "fiction",
+      "panels": [
+        {
+          "text": "দুটো একই রঙের ব্যাগ। নাদিয়ার মা জিজ্ঞেস করলেন, 'কার ব্যাগ?'",
+          "draw": [
+            "book",
+            "question"
+          ]
+        },
+        {
+          "text": "রুমি বলল: 'This is my bag. That one is yours.'",
+          "draw": "person"
+        },
+        {
+          "text": "দুজনেই বুঝে গেল: নামের আগে my, নামের জায়গায় yours।",
+          "draw": "check"
+        }
+      ],
+      "lesson": "নামের আগে my/your, নামের জায়গায় mine/yours।",
+      "lessonAt": 0.8,
+      "vo": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। এটা একটা কাল্পনিক গল্প। টেবিলে দুটো একই রঙের ব্যাগ দেখে নাদিয়ার মা জিজ্ঞেস করলেন, কার ব্যাগ? রুমি ইংরেজিতে উত্তর দিল। গল্পটা থেকে মিলল একটা কথা: নামের আগে বসে my আর your, নামের জায়গায় বসে mine আর yours।",
+      "frames": 600
+    },
+    {
+      "type": "quizQ",
+      "q": "This book is ___. (বইটা আমাদের)",
+      "o": [
+        "our",
+        "ours",
+        "we",
+        "us"
+      ],
+      "a": 1,
+      "hold": 150,
+      "vo": "এবার তোমার পালা। বাক্যটা পড়ো: This book is ফাঁকা। ফাঁকায় 'আমাদের' বোঝাতে কোন শব্দ বসবে? ভাবার জন্য একটু সময় নাও।",
+      "frames": 289
+    },
+    {
+      "type": "quizA",
+      "q": "This book is ___. (বইটা আমাদের)",
+      "o": [
+        "our",
+        "ours",
+        "we",
+        "us"
+      ],
+      "a": 1,
+      "ex": "our হলে পরে noun লাগত (our book); book আগেই আছে, তাই ours",
+      "vo": "সঠিক উত্তর খ, ours। our লিখলে এর পরে একটা noun লাগত, যেমন our book। এখানে book আগেই বলা হয়েছে, তাই নামের জায়গায় বসেছে ours। we বা us লিখলে ব্যাকরণ ভুল হতো।",
+      "frames": 441
+    },
+    {
+      "type": "recap",
+      "items": [
+        "my, your, his, her, its, our, their — noun-এর আগে (adjective)",
+        "mine, yours, his, hers, ours, theirs — noun-এর জায়গায় (pronoun)",
+        "pronoun-এর পরে আর noun বসে না: mine bag ভুল",
+        "it's = it is; its = তার (কোনো বস্তু বা প্রাণীর)"
+      ],
+      "vo": "আজ শিখলাম: noun-এর আগে বসে my, your, her। noun-এর জায়গায় বসে mine, yours, hers। mine-এর পরে bag লাগে না। আর its মানে তার, it's মানে it is।",
+      "frames": 411
+    },
+    {
+      "type": "outro",
+      "head": "পরের পাঠ: Possessive ব্যবহারের অনুশীলন",
+      "vo": "পরের পাঠে এই সর্বনামগুলো নিয়ে সংলাপ আর অনুশীলন করব। মূল কথাটা মনে রাখো: noun-এর আগে বসলে adjective, noun-এর জায়গায় বসলে pronoun।",
+      "frames": 313
+    }
+  ],
+  "page": {
+    "lede": "এই পাঠ শেষে তুমি my আর mine, your আর yours-এর পার্থক্য বুঝে ঠিক জায়গায় বসাতে পারবে।",
+    "explain": [
+      "ধরো কেউ জিজ্ঞেস করল, 'বইটা কার?' উত্তরে বলতে পারো 'আমার বই' বা 'এটা আমারটা'। দুটোতেই মালিকানা একই, কিন্তু শব্দের রূপ আলাদা। ইংরেজিতে এই দুই রূপকে দুই নামে ডাকা হয়।",
+      "noun-এর আগে বসলে সেটা possessive adjective: my bag, your pen। এটা বলে দেয় জিনিসটা কার। তবে এটা একা অর্থ দেয় না, পরে একটা noun লাগবেই। বাবা, মা, বন্ধু বা নিজের জিনিস, সব বোঝাতে এটাই বসে।",
+      "noun-এর জায়গায় বসলে সেটা possessive pronoun: mine, yours, ours। এখানে noun আর আলাদা করে বলতে হয় না, কারণ সেটা আগেই বোঝা গেছে। যেমন The navy blue T-shirt is mine, অর্থাৎ my T-shirt-এর বদলে mine।",
+      "বাংলার সাথে তুলনা করলে সুবিধা হয়। 'আমার বই' আর 'এটা আমারটা' একই মালিকানা, দুই রূপ। তবে বাংলায় 'টা' যোগ হয়, ইংরেজিতে আলাদা একটা শব্দ। তাই mine-কে my আর 'টা' জোড়া দিয়ে ভেবো না।"
+    ],
+    "terms": [
+      {
+        "t": "Possessive Adjective",
+        "d": "বিশেষ্যের আগে বসে মালিকানা বা সম্পর্ক বোঝায় এমন শব্দ, যেমন my, your, his, her, its, our, their। এর পরে অবশ্যই একটা noun বসে।"
+      },
+      {
+        "t": "Possessive Pronoun",
+        "d": "noun-এর জায়গায় বসে মালিকানা বোঝায় এমন সর্বনাম, যেমন mine, yours, his, hers, ours, theirs। আগের noun পুনরাবৃত্তি এড়াতে এটি ব্যবহার হয়।"
+      },
+      {
+        "t": "Possessive",
+        "d": "কার জিনিস বা কার সাথে সম্পর্ক, তা বোঝানোর ধারণা। এর জন্যই এই দুই ধরনের শব্দ আলাদা ভাবে কাজ করে।"
+      }
+    ],
+    "formulas": [
+      "Possessive adjective + noun: my bag",
+      "Possessive pronoun = noun বাদ দিয়ে: my bag → mine"
+    ],
+    "examples": [
+      {
+        "q": "Dipa ___ book is new. (দীপার বইটা নতুন)",
+        "steps": [
+          "কে? Dipa — মেয়ে; বইটা কার? দীপার",
+          "book-এর আগে বসবে, তাই adjective",
+          "মেয়ের জন্য his নয়, her"
+        ],
+        "ans": "her (her book is new)"
+      },
+      {
+        "q": "Is this pen ___? (কলমটা কি তোমার?)",
+        "steps": [
+          "কলমটা কার? তোমার",
+          "pen বাক্যে আগেই আছে, তাই আবার pen বসবে না",
+          "your-এর পরে noun লাগে, তাই এখানে yours"
+        ],
+        "ans": "yours (Is this pen yours?)"
+      }
+    ],
+    "tips": [
+      "নিজেকে জিজ্ঞেস করো: শব্দটার পরে কি noun আছে? থাকলে adjective (my bag), না থাকলে pronoun (mine)।",
+      "mine, yours-এর পরে আর noun বসে না। 'mine bag' লিখলে ভুল হবে।",
+      "its আর it's আলাদা: its মানে তার, it's মানে it is। apostrophe থাকলে ধরে নাও it is।"
+    ],
+    "story": {
+      "title": "একই রঙের দুটো ব্যাগ",
+      "kind": "fiction",
+      "text": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। এটা একটা কাল্পনিক গল্প। নাদিয়া আর রুমি একই ক্লাসে পড়ে। একদিন রুমি নাদিয়াদের বাসায় বেড়াতে এলো। টেবিলে দুটো একই রঙের ব্যাগ রাখা ছিল। নাদিয়ার মা জিজ্ঞেস করলেন, এই ব্যাগটা কার? রুমি ইংরেজিতে উত্তর দিল, This is my bag. That one is yours. মা হেসে বললেন, নামের আগে বসে my আর your, আর নামের জায়গায় বসে mine আর yours। দুজনেই বুঝে গেল কোন শব্দটা কোথায় বসে।",
+      "lesson": "নামের আগে বসে my ও your, নামের জায়গায় বসে mine ও yours।",
+      "source": ""
+    },
+    "mcq": [
+      {
+        "q": "Rahim lost ___ bag at the bus stop. (রহিম বাস স্টপে তার ব্যাগ হারিয়েছে)",
+        "o": [
+          "him",
+          "his",
+          "he",
+          "hers"
+        ],
+        "a": 1,
+        "ex": "bag-এর আগে বসেছে, তাই possessive adjective 'his'"
+      },
+      {
+        "q": "Mina ___ sister lives in Sylhet.",
+        "o": [
+          "she",
+          "hers",
+          "her",
+          "she's"
+        ],
+        "a": 2,
+        "ex": "sister-এর আগে বসেছে, মেয়ের মালিকানা: her"
+      },
+      {
+        "q": "The cat licked ___ paws.",
+        "o": [
+          "it's",
+          "it",
+          "itself",
+          "its"
+        ],
+        "a": 3,
+        "ex": "its = তার (বিড়ালের); it's মানে it is, এখানে খাটে না"
+      },
+      {
+        "q": "'Ours' কোন ধরনের সর্বনাম?",
+        "o": [
+          "Possessive pronoun",
+          "Subject pronoun",
+          "Object pronoun",
+          "Possessive adjective"
+        ],
+        "a": 0,
+        "ex": "noun-এর জায়গায় বসে মালিকানা বোঝায়, তাই possessive pronoun"
+      }
+    ],
+    "multi": [
+      {
+        "stmts": [
+          "my, your, his, her, its, our, their — এগুলো possessive adjective",
+          "mine শব্দটি সবসময় noun-এর আগে বসে",
+          "'Here is mine' — এখানে mine একাই 'আমারটা' বোঝায়"
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও ii",
+          "i ও iii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "a": 1,
+        "ex": "ii ভুল, কারণ mine noun-এর জায়গায় বসে; i ও iii সঠিক"
+      },
+      {
+        "stmts": [
+          "'Mine bag' ভুল, কারণ possessive pronoun-এর পরে noun বসে না",
+          "its আর it's একই অর্থের শব্দ",
+          "theirs noun-এর জায়গায় বসতে পারে: The house is theirs"
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও ii",
+          "ii ও iii",
+          "i ও iii",
+          "i, ii ও iii"
+        ],
+        "a": 2,
+        "ex": "ii ভুল, কারণ its মালিকানা আর it's মানে it is; i ও iii সঠিক"
+      }
+    ],
+    "shared": {
+      "stem": "রাহিমা আর সুমি স্কুলের মাঠে গেল। রাহিমার নীল ছাতা আর সুমির লাল ছাতা। ওইটা দেখে রাহিমা বলল, 'এটা আমার ছাতা, ওইটা তোমারটা।'",
+      "items": [
+        {
+          "q": "'ওইটা তোমারটা' ইংরেজিতে কোনটি?",
+          "o": [
+            "That is your",
+            "That one is yours",
+            "That is you",
+            "That one is mine"
+          ],
+          "a": 1,
+          "ex": "noun-এর জায়গায় বসেছে, তাই possessive pronoun yours"
+        },
+        {
+          "q": "'এটা আমার ছাতা' — ইংরেজিতে কোন বাক্যাংশ সঠিক?",
+          "o": [
+            "my umbrella",
+            "mine umbrella",
+            "I umbrella",
+            "umbrella mine"
+          ],
+          "a": 0,
+          "ex": "ছাতার আগে বসবে possessive adjective my"
+        }
+      ]
+    },
+    "cq": {
+      "stem": "রহিম আর করিম একই ক্লাসে পড়ে। রহিমের খাতা নীল, করিমের খাতা সবুজ। শিক্ষক জিজ্ঞেস করলেন, 'এই নীল খাতাটা কার?' রহিম বলল, 'ওটা আমার।' করিম বলল, 'আমারটা সবুজ।'",
+      "parts": [
+        {
+          "k": "ক",
+          "q": "Possessive adjective কাকে বলে? একটি উদাহরণ দাও।",
+          "marks": 1,
+          "ans": "যে possessive শব্দ বিশেষ্যের আগে বসে মালিকানা বোঝায়, যেমন my book।"
+        },
+        {
+          "k": "খ",
+          "q": "Possessive adjective ও possessive pronoun-এর একটি পার্থক্য লেখো।",
+          "marks": 2,
+          "ans": "adjective বিশেষ্যের আগে বসে (my pen), pronoun বিশেষ্যের জায়গায় বসে (mine); pronoun-এর পরে noun বসে না।"
+        },
+        {
+          "k": "গ",
+          "q": "রহিম যা বলল ('ওটা আমার') সেটা ইংরেজিতে লেখো।",
+          "marks": 3,
+          "ans": "প্রদত্ত: খাতা আগেই উল্লেখ আছে, মালিক রহিম। সূত্র: noun বাদ দিলে possessive pronoun। সমাধান: খাতা আগেই বলা, তাই noun বাদ। উত্তর: That copy is mine।"
+        },
+        {
+          "k": "ঘ",
+          "q": "রহিম 'my copy' না বলে 'mine' বলল কেন? তুলনা ও সিদ্ধান্ত লেখো।",
+          "marks": 4,
+          "ans": "তুলনা: 'That is my copy' বললে copy শব্দটি দুবার আসত; 'mine' বললে একবারেই কাজ হয়। সিদ্ধান্ত: noun আগেই বোঝা গেলে possessive pronoun স্বাভাবিক; নতুন করে বিশেষ্য বলতে হলে possessive adjective।"
+        }
+      ]
+    },
+    "diag": [
+      {
+        "q": "'Mine' শব্দটি বাক্যে কোথায় বসে?",
+        "o": [
+          "বিশেষ্যের আগে",
+          "বিশেষ্যের জায়গায়",
+          "ক্রিয়ার আগে",
+          "বিশেষণের পরে"
+        ],
+        "a": 1,
+        "ex": "mine নিজেই পুরো মালিকানা বহন করে, তাই noun-এর জায়গায় বসে"
+      },
+      {
+        "q": "it's শব্দটির অর্থ কী?",
+        "o": [
+          "তার",
+          "তাদের",
+          "it is",
+          "সে নিজে"
+        ],
+        "a": 2,
+        "ex": "it's = it is; is থেকে i বাদ গেছে"
+      }
+    ]
+  },
+  "review": {
+    "checks_failed": [],
+    "blind": []
+  }
+}

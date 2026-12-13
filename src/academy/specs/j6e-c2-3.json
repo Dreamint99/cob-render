@@ -1,0 +1,540 @@
+{
+  "id": "j6e-c2-3",
+  "course": "৬ষ্ঠ শ্রেণির English Grammar",
+  "chapter": "The Tenses",
+  "lessonNo": "পাঠ ৩",
+  "title": "Present Continuous and Present Perfect Tense",
+  "next": "Present Perfect Continuous and Past Simple Tense",
+  "checks": [
+    [
+      "12",
+      12,
+      "মোট দৃশ্য সংখ্যা"
+    ],
+    [
+      "5*60",
+      300,
+      "ভিডিও প্রায় পাঁচ মিনিট"
+    ],
+    [
+      "3",
+      3,
+      "predict-এর অপশন সংখ্যা"
+    ],
+    [
+      "4",
+      4,
+      "quizQ-এর অপশন সংখ্যা"
+    ],
+    [
+      "4",
+      4,
+      "mcq-এর প্রতিটিতে ৪টা অপশন"
+    ],
+    [
+      "2",
+      2,
+      "multi-এর সংখ্যা"
+    ],
+    [
+      "3",
+      3,
+      "multi-এর প্রতিটিতে ৩টা বাক্য"
+    ],
+    [
+      "2",
+      2,
+      "shared-এর প্রশ্ন সংখ্যা"
+    ],
+    [
+      "2",
+      2,
+      "diag-এর প্রশ্ন সংখ্যা"
+    ],
+    [
+      "1+2+3+4",
+      10,
+      "cq-এর মোট নম্বর"
+    ]
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "q": "এখন বই পড়ছ — ইংরেজিতে কী বলবে?",
+      "vo": "একটা প্রশ্ন দিয়ে শুরু করি। তুমি এখন এই মুহূর্তে বই পড়ছ। ইংরেজিতে বলবে আই রিড, নাকি আই অ্যাম রিডিং? উত্তরটা মনে মনে ভাবো, একটু পরেই মিলিয়ে দেখব।",
+      "frames": 339
+    },
+    {
+      "type": "title",
+      "kicker": "ইংরেজি ব্যাকরণ · ষষ্ঠ শ্রেণি · The Tenses",
+      "title": "Present Continuous ও Present Perfect",
+      "formula": "am/is/are + ing · have/has + তৃতীয় রূপ",
+      "sub": "একটা এখন চলছে, আরেকটা শেষ হয়ে ছাপ রেখে গেছে",
+      "vo": "আজকের পাঠ দুটো টেন্স নিয়ে। একটা হলো এখন যা চলছে। আরেকটা হলো যে কাজ শেষ হয়ে গেছে, কিন্তু তার ফল এখনো আছে। আগে ছবিতে দেখব, তারপর নিয়ম বানাব।",
+      "frames": 364
+    },
+    {
+      "type": "predict",
+      "q": "এখন তুমি হোমওয়ার্ক করছ — কোনটি ঠিক?",
+      "o": [
+        "I do homework now.",
+        "I am doing homework now.",
+        "I have done homework now."
+      ],
+      "a": 1,
+      "hold": 120,
+      "vo": "আগে নিজে অনুমান করো। তুমি এখন হোমওয়ার্ক করছ, কাজটা চলছে। তিনটার মধ্যে কোন বাক্যটা ঠিক? একটা বেছে নাও। পরের দৃশ্যে উত্তরটা চোখে দেখাব।",
+      "frames": 324
+    },
+    {
+      "type": "grammar",
+      "head": "ডু বদলে গেল অ্যাম আর ডুইং-এ",
+      "rows": [
+        [
+          "I|s",
+          "do|v",
+          "homework|o"
+        ],
+        [
+          "I|s",
+          "am|v",
+          "doing|v",
+          "homework|o"
+        ]
+      ],
+      "labels": [
+        "সাধারণ কথা",
+        "এখন চলছে"
+      ],
+      "notes": [
+        "do-এর জায়গায় বসল am আর doing",
+        "am/is/are + verb+ing মানে কাজটা এখন চলছে"
+      ],
+      "lang": "en",
+      "vo": "দেখো, ডু বদলে গেল অ্যাম আর ডুইং-এ। অ্যাম, ইজ, আর হলো সহায়ক ক্রিয়া। আর মূল ক্রিয়ার সাথে ইং লাগে। আই অ্যাম ডুইং মানে আমি এখন করছি, কাজটা এখনো শেষ হয়নি।",
+      "frames": 426
+    },
+    {
+      "type": "grammar",
+      "head": "লেখা শেষ, ফল আছে — Present Perfect",
+      "rows": [
+        [
+          "I|s",
+          "write|v",
+          "a letter|o"
+        ],
+        [
+          "I|s",
+          "have|v",
+          "written|v",
+          "a letter|o"
+        ],
+        [
+          "I|s",
+          "have|v",
+          "not|x",
+          "written|v",
+          "a letter|o"
+        ]
+      ],
+      "labels": [
+        "সাধারণ",
+        "Present Perfect",
+        "নেতিবাচক"
+      ],
+      "notes": [
+        "write-এর তৃতীয় রূপ written লাগবে",
+        "have + past participle মানে কাজ শেষ, ফল আছে",
+        "not বসল have-এর পরে"
+      ],
+      "lang": "en",
+      "vo": "এবার দেখো তৃতীয় সারিতে। রাইট বদলে হলো রিটন, আর তার আগে বসল হ্যাভ। এটা হলো পার্ফেক্ট। কাজ শেষ হয়ে গেছে, কিন্তু তার প্রভাব এখনো আছে। নেতিবাচক করতে not বসে have-এর পরে।",
+      "frames": 436
+    },
+    {
+      "type": "book",
+      "page": 32,
+      "book": "English Grammar and Composition — ষষ্ঠ শ্রেণি",
+      "title": "Present Perfect Tense",
+      "marks": [
+        {
+          "phrase": "have/has + past participle form of the verb",
+          "kind": "box",
+          "c": "b",
+          "note": "have/has + তৃতীয় রূপ",
+          "n": 1,
+          "at": 0.35,
+          "boxes": [
+            [
+              0.353,
+              0.5392,
+              0.4408,
+              0.0172
+            ]
+          ],
+          "score": 1.0
+        },
+        {
+          "phrase": "the action is over but there is still some effect of the action now",
+          "kind": "hl",
+          "c": "y",
+          "note": "কাজ শেষ, কিন্তু প্রভাব এখনো আছে",
+          "at": 0.7,
+          "boxes": [
+            [
+              0.8633,
+              0.3866,
+              0.032,
+              0.0134
+            ],
+            [
+              0.1542,
+              0.4115,
+              0.6326,
+              0.0134
+            ]
+          ],
+          "score": 1.0
+        }
+      ],
+      "vo": "তোমার English Grammar and Composition বইটা খোলো, পৃষ্ঠা বত্রিশ। এখানে লেখা আছে have বা has, তার পরে past participle। আর এই লাইনটা পড়ো: কাজটা শেষ হয়ে গেছে, কিন্তু তার প্রভাবটা এখনো আছে। এটাই পার্ফেক্ট টেন্সের মূল কথা।",
+      "frames": 525,
+      "img": "book/p37.jpg",
+      "ar": 0.7632,
+      "pdf": 37
+    },
+    {
+      "type": "compare",
+      "head": "কোনটা কখন?",
+      "left": {
+        "title": "Present Continuous",
+        "items": [
+          "এখন চলছে, শেষ হয়নি",
+          "am/is/are + verb+ing",
+          "সাথে থাকে: now, at present"
+        ],
+        "tone": "plain"
+      },
+      "right": {
+        "title": "Present Perfect",
+        "items": [
+          "শেষ হয়েছে, ফল এখনো আছে",
+          "have/has + past participle",
+          "সাথে থাকে: already, yet"
+        ],
+        "tone": "plain"
+      },
+      "vo": "দুটো পাশাপাশি রাখো। বাম দিকে কাজ এখনো চলছে। ডান দিকে কাজ শেষ, কিন্তু ফল আছে। মনে রেখো, চলমান কাজে ইং আর শেষ হয়ে ফল রাখলে তৃতীয় রূপ।",
+      "frames": 357
+    },
+    {
+      "type": "mistake",
+      "head": "সাবধান!",
+      "wrong": "She is read the book.",
+      "right": "She is reading the book.",
+      "why": "is-এর পরে verb+ing লাগবে, read নয়",
+      "vo": "সাবধান। অনেকে লেখে সি ইজ রিড দ্য বুক। এটা ভুল। ইজ-এর পরে ক্রিয়ার সাথে ইং লাগবে। তাই হবে সি ইজ রিডিং দ্য বুক।",
+      "frames": 316
+    },
+    {
+      "type": "story",
+      "title": "রিনার বৃষ্টির বিকেল",
+      "kind": "fiction",
+      "panels": [
+        {
+          "text": "বাইরে বৃষ্টি পড়ছে। রিনা জানালার পাশে বই পড়ছে।",
+          "draw": "rain"
+        },
+        {
+          "text": "তানভীর জিজ্ঞেস করল, আপু, হোমওয়ার্ক শেষ?",
+          "draw": [
+            "person",
+            "book"
+          ]
+        },
+        {
+          "text": "রিনা বলল, হ্যাঁ, সকালেই লিখে ফেলেছি।",
+          "draw": [
+            "pen",
+            "check"
+          ]
+        }
+      ],
+      "lesson": "কাজ শেষ হয়েছে আর ফল আছে — পার্ফেক্ট। বৃষ্টি এখন চলছে — কন্টিনিউয়াস।",
+      "lessonAt": 0.8,
+      "vo": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। এটা একটা কাল্পনিক গল্প। ঢাকার এক বিকেলে বৃষ্টি পড়ছে, রিনা বই পড়ছে। ভাই এসে জিজ্ঞেস করল হোমওয়ার্ক শেষ কি না। রিনা বলল, সকালেই শেষ করে ফেলেছি। বৃষ্টিটা এখন চলছে, আর হোমওয়ার্কের কাজটা শেষ হয়ে তার ফল এখন দেখা যাচ্ছে।",
+      "frames": 579
+    },
+    {
+      "type": "quizQ",
+      "q": "'সে ইতিমধ্যে ভাত খেয়ে ফেলেছে' — ইংরেজিতে কোনটি ঠিক?",
+      "o": [
+        "She is eating rice already.",
+        "She eats rice already.",
+        "She has eaten rice already.",
+        "She has eat rice already."
+      ],
+      "a": 2,
+      "hold": 150,
+      "vo": "এবার তোমার পালা। সে ইতিমধ্যে ভাত খেয়ে ফেলেছে। ইংরেজিতে কোন বাক্যটি ঠিক? চারটার মধ্যে একটা বেছে নাও। ভাবার জন্য একটু সময় নাও।",
+      "frames": 288
+    },
+    {
+      "type": "quizA",
+      "q": "'সে ইতিমধ্যে ভাত খেয়ে ফেলেছে' — ইংরেজিতে কোনটি ঠিক?",
+      "o": [
+        "She is eating rice already.",
+        "She eats rice already.",
+        "She has eaten rice already.",
+        "She has eat rice already."
+      ],
+      "a": 2,
+      "ex": "কাজ শেষ, ফল আছে: has + eaten (eat-এর তৃতীয় রূপ)",
+      "vo": "সঠিক উত্তর গ, শি হ্যাজ ঈটন রাইস অ্যালরেডি। খাওয়া কাজ শেষ হয়েছে, তাই পার্ফেক্ট। হ্যাজ-এর পরে ঈটন লাগে, ইট নয়।",
+      "frames": 281
+    },
+    {
+      "type": "recap",
+      "items": [
+        "am/is/are + verb+ing — কাজ এখন চলছে",
+        "have/has + তৃতীয় রূপ — কাজ শেষ, ফল আছে",
+        "not বসে am/is/are বা have/has-এর পরে",
+        "go → went → gone; write → wrote → written"
+      ],
+      "vo": "আজ শিখলাম: এখন চলছে মানে অ্যাম, ইজ, আর, সাথে ইং। শেষ হয়ে ফল আছে মানে হ্যাভ বা হ্যাজ, সাথে তৃতীয় রূপ। দুটো আলাদা, তাই গুলিয়ে ফেলো না।",
+      "frames": 398
+    }
+  ],
+  "page": {
+    "lede": "এই পাঠ শেষে তুমি বলতে পারবে কোন কাজ এখন চলছে আর কোনটা শেষ হয়ে তার ফল আছে, আর দুটো বাক্য ঠিকভাবে বানাতে পারবে।",
+    "explain": [
+      "ধরো তুমি এখন বই পড়ছ। কাজটা এখনো চলছে, শেষ হয়নি। ইংরেজিতে এমন কাজের জন্য Present Continuous ব্যবহার হয়। গঠন হলো am/is/are + verb + ing।",
+      "এবার অন্য পরিস্থিতি। তুমি দশ মিনিট আগে হোমওয়ার্ক শেষ করেছ। কাজটা শেষ, কিন্তু ফল এখনো আছে — এখন তুমি খেলতে যেতে পারো। এটা Present Perfect। গঠন হলো have/has + past participle।",
+      "দুটোর পার্থক্য মনে রাখো। চলতে থাকা কাজ বোঝাতে continuous, আর শেষ হয়ে প্রভাব রাখলে perfect। দুটোই বর্তমানের সাথে যুক্ত, তাই বাক্যে এখনকার ছাপ থাকে।",
+      "সাবধান: শুধু ক্রিয়ার সাথে ইং লাগালেই continuous হয় না। সহায়ক ক্রিয়া am/is/are থাকতে হবে। আর perfect-এ go বা write-এর শেষের রূপ লাগে: gone, written।"
+    ],
+    "terms": [
+      {
+        "t": "Present Continuous",
+        "d": "এখন চলছে, এখনো শেষ হয়নি এমন কাজ বোঝায়। গঠন am/is/are + verb+ing।"
+      },
+      {
+        "t": "সহায়ক ক্রিয়া (Auxiliary verb)",
+        "d": "মূল ক্রিয়ার সাথে বসে সময় বা রূপ বোঝায়, যেমন am, is, are, have, has।"
+      },
+      {
+        "t": "Present Participle (verb+ing)",
+        "d": "ক্রিয়ার সাথে ইং যোগ করা রূপ, যেমন doing, reading।"
+      },
+      {
+        "t": "Past Participle (তৃতীয় রূপ)",
+        "d": "ক্রিয়ার তৃতীয় রূপ, যা have/has-এর পরে বসে; যেমন done, written, gone।"
+      },
+      {
+        "t": "Present Perfect",
+        "d": "কাজ শেষ হয়েছে, কিন্তু তার প্রভাব এখন আছে। গঠন have/has + past participle।"
+      }
+    ],
+    "formulas": [
+      "Present Continuous: am/is/are + verb + ing",
+      "Present Perfect: have/has + past participle",
+      "নেতিবাচক: am/is/are + not + verb+ing; have/has + not + past participle"
+    ],
+    "examples": [
+      {
+        "q": "'সে এখন গান গাইছে' — Present Continuous-এ লেখো (sing)।",
+        "steps": [
+          "She তৃতীয় পুরুষ একবচন, তাই সহায়ক ক্রিয়া is",
+          "sing + ing = singing",
+          "She + is + singing"
+        ],
+        "ans": "She is singing."
+      },
+      {
+        "q": "'আমরা খাবার শেষ করেছি' — Present Perfect-এ লেখো (finish)।",
+        "steps": [
+          "We-এর সাথে সহায়ক ক্রিয়া have",
+          "finish-এর তৃতীয় রূপ finished",
+          "We + have + finished + our food"
+        ],
+        "ans": "We have finished our food."
+      }
+    ],
+    "tips": [
+      "নিজেকে দুটো প্রশ্ন করো: কাজটা এখনো চলছে? হ্যাঁ হলে am/is/are + ing। কাজটা শেষ হয়ে ফল আছে? হ্যাঁ হলে have/has + তৃতীয় রূপ।",
+      "go-এর তৃতীয় রূপ gone, went নয়। have went লিখলে ভুল হবে।",
+      "বাক্যে already বা yet থাকলে সাধারণত Present Perfect ভাবো।"
+    ],
+    "story": {
+      "title": "রিনার বৃষ্টির বিকেল",
+      "kind": "fiction",
+      "text": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। ঢাকার এক বিকেল। বাইরে ঝিরঝির করে বৃষ্টি পড়ছে। রিনা জানালার পাশে বসে বই পড়ছে। ছোট ভাই তানভীর ঘরে ঢুকে জিজ্ঞেস করল, আপু, হোমওয়ার্ক শেষ? রিনা হেসে বলল, হ্যাঁ, সকালেই লিখে ফেলেছি। তানভীর খাতা খুলে দেখল, সব ঠিক আছে। সে অবাক হয়ে বলল, তুমি তো অনেক আগেই কাজ শেষ করে ফেলেছ! এই গল্পে বৃষ্টি এখন চলছে, আর রিনার কাজ শেষ হয়ে তার ফল এখন দেখা যাচ্ছে।",
+      "lesson": "চলতে থাকা কাজ এখন বোঝায় continuous, আর শেষ হয়ে ফল থাকা কাজ বোঝায় perfect।",
+      "source": ""
+    },
+    "mcq": [
+      {
+        "q": "'এখন আমি ভাত খাচ্ছি' — সঠিক বাক্য কোনটি?",
+        "o": [
+          "I eat rice now.",
+          "I am eating rice now.",
+          "I have eating rice now.",
+          "I eaten rice now."
+        ],
+        "a": 1,
+        "ex": "এখন চলছে বোঝাতে am + verb+ing"
+      },
+      {
+        "q": "'সে তার হোমওয়ার্ক শেষ করেছে' — সঠিক বাক্য কোনটি?",
+        "o": [
+          "She has finished her homework.",
+          "She is finish her homework.",
+          "She finished has her homework.",
+          "She has finish her homework."
+        ],
+        "a": 0,
+        "ex": "শেষ হয়েছে, ফল আছে: has + finished"
+      },
+      {
+        "q": "go ক্রিয়াটির তৃতীয় রূপ কোনটি?",
+        "o": [
+          "goed",
+          "went",
+          "goes",
+          "gone"
+        ],
+        "a": 3,
+        "ex": "went হলো দ্বিতীয় রূপ (past), gone তৃতীয় রূপ"
+      },
+      {
+        "q": "কোনটি নেতিবাচক Present Perfect?",
+        "o": [
+          "I not have done it.",
+          "I have did not it.",
+          "I have not done it.",
+          "I am not have done it."
+        ],
+        "a": 2,
+        "ex": "have + not + past participle"
+      }
+    ],
+    "multi": [
+      {
+        "stmts": [
+          "Present Continuous-এ verb-এর আগে am/is/are বসে",
+          "Present Perfect-এ have/has-এর পরে past participle বসে",
+          "'She is go to school' বাক্যটি সঠিক"
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও iii",
+          "i ও ii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "a": 1,
+        "ex": "i ও ii সঠিক; iii ভুল, সঠিক হবে She is going to school"
+      },
+      {
+        "stmts": [
+          "gone হলো go-এর তৃতীয় রূপ",
+          "write-এর তৃতীয় রূপ wrote",
+          "Present Continuous-এ ক্রিয়ার সাথে ing লাগে"
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও iii",
+          "i ও ii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "a": 0,
+        "ex": "i ও iii সঠিক; write-এর তৃতীয় রূপ written, wrote নয়"
+      }
+    ],
+    "shared": {
+      "stem": "এখন বিকেল চারটা। রিয়া বারান্দায় একটা বই পড়ছে। সে আজ দুপুরে তার ডায়েরি লেখা শেষ করেছে।",
+      "items": [
+        {
+          "q": "রিয়া এখন কী করছে?",
+          "o": [
+            "She reads a book now.",
+            "She is reading a book now.",
+            "She has read a book now.",
+            "She is read a book now."
+          ],
+          "a": 1,
+          "ex": "এখন চলছে: is + reading"
+        },
+        {
+          "q": "ডায়েরি লেখা নিয়ে কোন বাক্যটি সঠিক?",
+          "o": [
+            "She writes her diary now.",
+            "She has written her diary today.",
+            "She has wrote her diary today.",
+            "She is wrote her diary today."
+          ],
+          "a": 1,
+          "ex": "কাজ শেষ, ফল আছে: has + written"
+        }
+      ]
+    },
+    "cq": {
+      "stem": "ফারহানা আর তার ছোট ভাই ঈদের আগে নতুন জুতা কিনতে দোকানে গেছে। এখন ফারহানা দাম নিয়ে দোকানদারের সাথে কথা বলছে। সে আগেই তার পছন্দের একজোড়া জুতা কিনে ফেলেছে।",
+      "parts": [
+        {
+          "k": "ক",
+          "q": "'ফারহানা এখন দাম নিয়ে কথা বলছে' — এই বাক্যের Present Continuous গঠন কী?",
+          "marks": 1,
+          "ans": "am/is/are + verb+ing। এখানে is + talking।"
+        },
+        {
+          "k": "খ",
+          "q": "'সে আগেই জুতা কিনে ফেলেছে' — কোন টেন্স, কেন?",
+          "marks": 2,
+          "ans": "Present Perfect। কাজ শেষ হয়েছে, এখন জুতা হাতে আছে তাই ফল আছে। গঠন has bought।"
+        },
+        {
+          "k": "গ",
+          "q": "'Farhana has bought shoes' বাক্যটিকে নেতিবাচক করো।",
+          "marks": 3,
+          "ans": "Farhana has not bought shoes। have/has-এর পরে not বসে।"
+        },
+        {
+          "k": "ঘ",
+          "q": "'কাজটা এখনো শেষ হয়নি' — এই অর্থ প্রকাশে Present Continuous না Present Perfect বেছে নেবে? যুক্তি দাও।",
+          "marks": 4,
+          "ans": "Present Continuous বেছে নেব, কারণ কাজটা এখনো চলছে। Present Perfect ব্যবহার করলে কাজ শেষ হয়েছে বোঝাত, তাই এখানে মেলে না।"
+        }
+      ]
+    },
+    "diag": [
+      {
+        "q": "'I am watching TV' — এখানে কোন টেন্স?",
+        "o": [
+          "Present Simple",
+          "Present Continuous",
+          "Past Simple",
+          "Future Simple"
+        ],
+        "a": 1,
+        "ex": "am + verb+ing, এখন চলছে"
+      },
+      {
+        "q": "Present Perfect-এ কোন সহায়ক ক্রিয়া বসে?",
+        "o": [
+          "was/were",
+          "will/shall",
+          "am/is/are",
+          "have/has"
+        ],
+        "a": 3,
+        "ex": "have/has + past participle"
+      }
+    ]
+  },
+  "review": {
+    "checks_failed": [],
+    "blind": []
+  }
+}

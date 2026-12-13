@@ -1,0 +1,629 @@
+{
+  "id": "se2-c13-4",
+  "course": "এসএসসি English 2nd Paper (Grammar)",
+  "chapter": "Speech",
+  "lessonNo": "পাঠ ৪",
+  "title": "Question রূপান্তর — ask + object + if/whether ও Question Word",
+  "next": "Imperative, Exclamatory ও Let বাক্যের Reported Speech — said এর বিকল্প শব্দ",
+  "checks": [
+    [
+      "5+3",
+      8,
+      "Activity 4-এ মোট ৮টি প্রশ্ন: ৫টি হ্যাঁ/না, ৩টি তথ্যের (What time, How much, How long)"
+    ],
+    [
+      "199-1",
+      198,
+      "বইয়ের পৃষ্ঠা ১৯৮ — ask + object + question word ও if/whether-এর ছাঁচ"
+    ],
+    [
+      "1+2+3+4",
+      10,
+      "সৃজনশীল প্রশ্নের মোট নম্বর: ক১ + খ২ + গ৩ + ঘ৪"
+    ],
+    [
+      "1+1",
+      2,
+      "প্রশ্নের দুটি ধরন: হ্যাঁ/না (if/whether) ও তথ্যের (question word)"
+    ]
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "ভাবো তো…",
+      "q": "বন্ধু বলল, 'তুই কাল স্কুলে আসবি?' — মাকে কীভাবে বলবে?",
+      "vo": "ধরো, রাকিব তোমাকে জিজ্ঞেস করল, তুই কাল স্কুলে আসবি? এবার এই কথাটা তুমি মাকে গিয়ে বলবে। কীভাবে বলবে? প্রশ্নের চিহ্নটা তো আর থাকে না, তাই না? আজ এই প্রশ্নকে অন্যের কথায় বদলানোর ছাঁচটা শিখব।",
+      "frames": 452
+    },
+    {
+      "type": "title",
+      "kicker": "এসএসসি English 2nd Paper · অধ্যায় ১৩ · Speech",
+      "title": "Question রূপান্তর",
+      "formula": "ask + object + if / whether",
+      "sub": "হ্যাঁ-না প্রশ্ন আর তথ্যের প্রশ্ন — দুই রকম ছাঁচ",
+      "vo": "আজকের পাঠ: Question রূপান্তর। অন্যের প্রশ্ন নিজের কথায় বলতে গেলে দুটো ভাগ মনে রাখতে হয়। এক, হ্যাঁ বা না দিয়ে উত্তর হয় যে প্রশ্ন। দুই, কী, কখন, কোথায় দিয়ে শুরু হওয়া তথ্যের প্রশ্ন। দুটোর ছাঁচ আলাদা, তাই আগে এটা ধরে নাও।",
+      "frames": 550
+    },
+    {
+      "type": "book",
+      "page": 198,
+      "book": "English Grammar and Composition — ৯ম-১০ম শ্রেণি",
+      "title": "Speech",
+      "marks": [
+        {
+          "phrase": "ask + object + question word",
+          "kind": "hl",
+          "c": "y",
+          "note": "তথ্য চাইলে — what, when, where…",
+          "n": 1,
+          "at": 0.25,
+          "boxes": [
+            [
+              0.2176,
+              0.4842,
+              0.2871,
+              0.0167
+            ]
+          ],
+          "score": 1.0
+        },
+        {
+          "phrase": "ask + object + if/whether",
+          "kind": "hl",
+          "c": "p",
+          "note": "হ্যাঁ বা না উত্তর হলে — if বা whether",
+          "n": 2,
+          "at": 0.6,
+          "boxes": [
+            [
+              0.2176,
+              0.5292,
+              0.2502,
+              0.0172
+            ]
+          ],
+          "score": 1.0
+        }
+      ],
+      "vo": "তোমার English Grammar and Composition বইটা খোলো, পৃষ্ঠা ১৯৮। প্রথম হলুদ দাগটা দেখো: ask, প্লাস অবজেক্ট, প্লাস কোয়েশ্চেন ওয়ার্ড। তথ্য চাইলে এই ছাঁচ। এবার গোলাপি দাগ: ask, প্লাস অবজেক্ট, প্লাস if বা whether। হ্যাঁ বা না উত্তর হলে এটা লাগবে।",
+      "frames": 579,
+      "img": "book/p203.jpg",
+      "ar": 0.7632,
+      "pdf": 203
+    },
+    {
+      "type": "predict",
+      "q": "'Are you coming?' — পরোক্ষ উক্তিতে কোনটি ঠিক?",
+      "o": [
+        "He asked me if I was coming.",
+        "He asked me are I coming?",
+        "He asked me that I was coming."
+      ],
+      "a": 0,
+      "hold": 120,
+      "vo": "আগে নিজে ভাবো। প্রশ্নটা হলো, তুমি কি আসছ? পরোক্ষ উক্তিতে তিনটার মধ্যে কোনটা শুদ্ধ? মনে মনে একটা বেছে নাও। এক সেকেন্ড থামো, তারপর পরের দৃশ্যে মিলিয়ে নাও।",
+      "frames": 371
+    },
+    {
+      "type": "grammar",
+      "head": "হ্যাঁ/না প্রশ্ন কীভাবে বদলায়",
+      "lang": "en",
+      "rows": [
+        [
+          "Are|v",
+          "you|s",
+          "coming|x",
+          "?|x"
+        ],
+        [
+          "He|s",
+          "asked|v",
+          "me|o",
+          "if|p",
+          "I|s",
+          "was|v",
+          "coming|x"
+        ]
+      ],
+      "labels": [
+        "সরল প্রশ্ন",
+        "পরোক্ষ উক্তি"
+      ],
+      "notes": [
+        "হ্যাঁ/না প্রশ্নে Are শুরুতে, শেষে প্রশ্নচিহ্ন",
+        "Are সরে if এলো; you হলো I; Are হলো was; প্রশ্নচিহ্ন উধাও"
+      ],
+      "vo": "দেখো, বাঁ দিকে সরল প্রশ্ন। হ্যাঁ বা না উত্তর, তাই শুরুতে Are। ডান দিকে পরোক্ষ উক্তি। Are সরে গেল, তার জায়গায় এলো if। you হলো I। Are হলো was। আর প্রশ্নচিহ্নটা উধাও। তাহলে এখন মেলাও: উত্তর ছিল ক, He asked me if I was coming।",
+      "frames": 638
+    },
+    {
+      "type": "steps",
+      "head": "হ্যাঁ/না প্রশ্ন — ধাপে ধাপে",
+      "given": "Direct: 'Can you guide us to the local museum?'",
+      "lines": [
+        {
+          "t": "A tourist asked me",
+          "why": "ask + object (আমাকে)"
+        },
+        {
+          "t": "whether",
+          "why": "হ্যাঁ/না → whether বা if"
+        },
+        {
+          "t": "I could guide them",
+          "why": "can → could; you → I; us → them"
+        },
+        {
+          "t": "to the local museum.",
+          "why": "প্রশ্নচিহ্ন বাদ, সাধারণ ক্রম"
+        }
+      ],
+      "vo": "উদাহরণ দিয়ে দেখি। একজন টুরিস্ট জিজ্ঞেস করল, তুমি কি আমাদের লোকাল মিউজিয়ামে নিয়ে যেতে পারবে? এটা হ্যাঁ বা না উত্তরের প্রশ্ন, তাই whether। Can হলো could, you হলো I, us হলো them। প্রশ্নচিহ্ন বাদ, বাকিটা সাধারণ বাক্যের মতো। উত্তর হলো: A tourist asked me whether I could guide them to the local museum.",
+      "frames": 702
+    },
+    {
+      "type": "steps",
+      "head": "তথ্যের প্রশ্ন — ধাপে ধাপে",
+      "given": "Direct: 'What time does the museum open?'",
+      "lines": [
+        {
+          "t": "He also asked me",
+          "why": "ask + object"
+        },
+        {
+          "t": "what time",
+          "why": "question word আগেরটাই রাখি"
+        },
+        {
+          "t": "the museum opened",
+          "why": "does open → opened"
+        },
+        {
+          "t": "(? আর does বাদ)",
+          "why": "তথ্যের প্রশ্নেও ক্রম সাধারণ"
+        }
+      ],
+      "vo": "এবার তথ্যের প্রশ্ন। মিউজিয়াম কখন খোলে? এখানে কখন মানে what time। তাই ওয়ার্ডটা জায়গায় রাখো। does open হয়ে যায় opened, কারণ বর্ণনাটা অতীতে যাচ্ছে। does বাদ, প্রশ্নচিহ্নও বাদ। উত্তর হলো: He also asked me what time the museum opened.",
+      "frames": 603
+    },
+    {
+      "type": "mistake",
+      "head": "সাবধান!",
+      "wrong": "He asked me what time does the museum open?",
+      "right": "He asked me what time the museum opened.",
+      "why": "প্রশ্নের ক্রম আর does রাখলে বাক্যটা প্রশ্নই থেকে যায়; পরোক্ষ উক্তিতে ক্রম সাধারণ হবে।",
+      "vo": "সাবধান! অনেকে ভাবে, প্রশ্ন তো, তাই ক্রমটা একই থাকুক। এটা ভুল। ওয়ার্ড ঠিক থাকে, কিন্তু বাকি অংশ সাধারণ ক্রমে চলবে। does আর প্রশ্নচিহ্ন বাদ, opened বসবে। নইলে এখানে নম্বর কাটা যায়।",
+      "frames": 455
+    },
+    {
+      "type": "compare",
+      "head": "দুই ধরনের প্রশ্ন পাশাপাশি",
+      "left": {
+        "title": "হ্যাঁ/না প্রশ্ন",
+        "items": [
+          "Can you…? → whether I could…",
+          "Is there…? → whether there was…",
+          "ওয়ার্ড নেই → if/whether"
+        ],
+        "tone": "plain"
+      },
+      "right": {
+        "title": "তথ্যের প্রশ্ন",
+        "items": [
+          "What time…? → what time…",
+          "Where do you go? → where I went",
+          "ওয়ার্ড আছে → ওয়ার্ডই জোড়া"
+        ],
+        "tone": "plain"
+      },
+      "vo": "দুটো পাশাপাশি রাখো। বাঁ দিকে হ্যাঁ-না প্রশ্ন, তাই whether বা if। ডান দিকে তথ্যের প্রশ্ন, তাই ওয়ার্ডটাই জোড়া লাগে। মনে রেখো, ওয়ার্ড থাকলে ওয়ার্ড ধরে রাখো। ওয়ার্ড না থাকলে if বা whether ডাকো।",
+      "frames": 444
+    },
+    {
+      "type": "story",
+      "title": "রিয়াদের দুটো প্রশ্ন",
+      "kind": "fiction",
+      "panels": [
+        {
+          "text": "স্কুল থেকে ফিরে রিয়াদ দেখে দিদি সোফায় বসে আছে। দিদি জিজ্ঞেস করল, তুই কি হোমওয়ার্ক শেষ করেছিস?",
+          "draw": [
+            "person",
+            "book"
+          ]
+        },
+        {
+          "text": "রিয়াদ মাকে গিয়ে বলল, দিদি জানতে চাইল আমি হোমওয়ার্ক শেষ করেছি কি না।",
+          "draw": [
+            "person",
+            "home"
+          ]
+        },
+        {
+          "text": "মা জিজ্ঞেস করলেন, আজ ছুটি কখন হলো? রিয়াদ বলল, মা জানতে চাইলেন আজ ছুটি কখন হয়েছিল।",
+          "draw": [
+            "clock"
+          ]
+        }
+      ],
+      "lesson": "হ্যাঁ/না প্রশ্নে if বা whether, তথ্যের প্রশ্নে question word — রিয়াদের দুই কথাতেই এই ছাঁচ।",
+      "lessonAt": 0.8,
+      "vo": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। এটা একটা কাল্পনিক গল্প। রিয়াদ স্কুল থেকে ফিরে শুনল, দিদি জানতে চেয়েছে সে হোমওয়ার্ক করেছে কি না। মা জিজ্ঞেস করলেন, ছুটি কখন হলো? রিয়াদ দুটো কথাই ঠিকভাবে বলল। এই গল্পে যা পেলে, সেটাই আজকের পাঠ: হ্যাঁ-না হলে whether, তথ্য হলে question word।",
+      "frames": 672
+    },
+    {
+      "type": "khata",
+      "stem": "সুমন রাকিবকে জিজ্ঞেস করল, 'তুই কাল সকালে বাসে উঠবি?' রাকিব জানতে চাইল, 'বাসটা কখন ছাড়ে?'",
+      "parts": [
+        {
+          "k": "ক",
+          "m": 1,
+          "q": "সুমনের প্রশ্নটি কোন ধরনের?",
+          "lines": [
+            {
+              "t": "হ্যাঁ/না উত্তরের প্রশ্ন (Yes/No)",
+              "k": "ans",
+              "tick": 1
+            }
+          ]
+        },
+        {
+          "k": "খ",
+          "m": 2,
+          "q": "রাকিবের প্রশ্নটি পরোক্ষ উক্তিতে কীভাবে লিখবে? কারণও লেখো।",
+          "lines": [
+            {
+              "t": "রাকিব জানতে চাইল বাসটা কখন ছাড়ে।",
+              "tick": 1
+            },
+            {
+              "t": "কারণ: 'কখন' তথ্য চায়, তাই question word।",
+              "tick": 1
+            }
+          ]
+        },
+        {
+          "k": "গ",
+          "m": 3,
+          "q": "'তুই কাল সকালে বাসে উঠবি?' — পরোক্ষ উক্তি লেখো।",
+          "lines": [
+            {
+              "t": "প্রদত্ত: Will you take the bus tomorrow?",
+              "k": "label"
+            },
+            {
+              "t": "আমরা জানি: হ্যাঁ/না → whether",
+              "k": "label",
+              "tick": 1
+            },
+            {
+              "t": "ask + object + whether",
+              "k": "box",
+              "tick": 1
+            },
+            {
+              "t": "He asked me whether I would take the bus.",
+              "k": "ans",
+              "tick": 1
+            }
+          ],
+          "miss": {
+            "line": 3,
+            "t": "whether ছাড়া বা প্রশ্নের ক্রম রাখলে এখানে নম্বর কাটে"
+          }
+        },
+        {
+          "k": "ঘ",
+          "m": 4,
+          "q": "কোন পরোক্ষ উক্তিটি বেশি তথ্য দেয়? যুক্তি ও তুলনাসহ লেখো।",
+          "lines": [
+            {
+              "t": "যুক্তি: কখন → তথ্য; উঠবি? → হ্যাঁ/না",
+              "tick": 1
+            },
+            {
+              "t": "তুলনা: একটায় সময়, অন্যটায় শুধু হ্যাঁ/না।",
+              "tick": 1
+            },
+            {
+              "t": "সিদ্ধান্ত: কখন-প্রশ্নটি বেশি তথ্য দেয়।",
+              "k": "ans",
+              "tick": 2
+            }
+          ]
+        }
+      ],
+      "key": {
+        "title": "যেকোনো প্রশ্নে খাটে",
+        "items": [
+          "প্রশ্নটা কী ধরনের? হ্যাঁ/না → if/whether",
+          "তথ্য চাইলে প্রশ্নের প্রথম ওয়ার্ড ধরে রাখো",
+          "প্রশ্নচিহ্ন বাদ, ক্রম সাধারণ বাক্যের মতো",
+          "tense ও pronoun বদলাও — আগের পাঠের নিয়ম"
+        ],
+        "at": 0.84
+      },
+      "vo": "এবার খাতায় লিখে দেখাই। ক-তে এক লাইনে উত্তর: হ্যাঁ-না প্রশ্ন। খ-তে দুই নম্বর, তাই কারণটাও লিখতে হবে। গ-তে প্রদত্ত, আমরা জানি, সূত্র, তারপর উত্তর। প্রশ্নের ক্রম রাখলে এখানে নম্বর কাটে। ঘ-তে যুক্তি, তুলনা, সিদ্ধান্ত।",
+      "frames": 568
+    },
+    {
+      "type": "quizQ",
+      "q": "'Where do you live?' — পরোক্ষ উক্তি কোনটি?",
+      "o": [
+        "He asked me where do I live.",
+        "He asked me where I lived.",
+        "He asked me if I lived.",
+        "He asked me that I lived."
+      ],
+      "a": 1,
+      "hold": 150,
+      "vo": "এবার তোমার পালা। প্রশ্নটা হলো, তুমি কোথায় থাকো? এখানে ওয়ার্ড where আছে। তাই কোনটা ঠিক? একটু ভাবার সময় নাও।",
+      "frames": 258
+    },
+    {
+      "type": "quizA",
+      "q": "'Where do you live?' — পরোক্ষ উক্তি কোনটি?",
+      "o": [
+        "He asked me where do I live.",
+        "He asked me where I lived.",
+        "He asked me if I lived.",
+        "He asked me that I lived."
+      ],
+      "a": 1,
+      "ex": "where ধরে রাখো; do live → lived; you → I",
+      "vo": "সঠিক উত্তর খ: He asked me where I lived। Where ঠিক আছে। do live হলো lived, কারণ বর্ণনাটা অতীতে যাচ্ছে। you হলো I। if লিখলে ভুল, কারণ এখানে তথ্য চাওয়া হয়েছে।",
+      "frames": 436
+    },
+    {
+      "type": "recap",
+      "items": [
+        "হ্যাঁ/না প্রশ্ন → ask + object + if/whether",
+        "তথ্যের প্রশ্ন → ask + object + question word",
+        "প্রশ্নচিহ্ন বাদ, ক্রম সাধারণ বাক্যের মতো",
+        "মনে রাখার চাবি: ওয়ার্ড থাকলে ওয়ার্ড, না থাকলে if/whether"
+      ],
+      "vo": "আজ শিখলাম: হ্যাঁ বা না উত্তরের প্রশ্নে if বা whether। তথ্যের প্রশ্নে ওয়ার্ডটাই ধরে রাখো। প্রশ্নচিহ্ন বাদ, ক্রম সাধারণ। মনে রাখার চাবি: ওয়ার্ড থাকলে ওয়ার্ড, না থাকলে if বা whether।",
+      "frames": 458
+    },
+    {
+      "type": "outro",
+      "head": "পরের পাঠ: Imperative, Exclamatory ও Let",
+      "vo": "পরের পাঠে দেখব, আদেশের বাক্য, আবেগের বাক্য আর Let দিয়ে শুরু হওয়া বাক্য কীভাবে বদলায়, আর said-এর বদলে কোন শব্দ বসে।",
+      "frames": 278
+    }
+  ],
+  "page": {
+    "lede": "এই পাঠ শেষে তুমি হ্যাঁ/না প্রশ্ন আর তথ্যের প্রশ্ন — দুটোকেই পরোক্ষ উক্তিতে ঠিকঠাক বদলাতে পারবে।",
+    "explain": [
+      "অন্যের প্রশ্ন যখন নিজের কথায় বলো, তখন সেটা আর প্রশ্ন থাকে না, হয়ে যায় একটা বিবৃতি। তাই প্রশ্নচিহ্ন বাদ যায় আর বাক্যের ক্রম সাধারণ বাক্যের মতো হয়।",
+      "প্রশ্ন দুই রকম। এক, হ্যাঁ বা না দিয়ে উত্তর হয় এমন প্রশ্ন (Yes/No)। দুই, what, when, where, why, how দিয়ে শুরু হওয়া প্রশ্ন, যা তথ্য চায় (Wh-question)। Yes/No প্রশ্নে কোনো question word থাকে না, তাই if বা whether আনতে হয়।",
+      "Wh-প্রশ্নে question word নিজেই জায়গা নেয়। প্রশ্নের শুরুর ওই শব্দটা পরোক্ষ উক্তিতেও ধরে রাখো। ask-এর পরে যাকে জিজ্ঞেস করা হলো, সেই object বসে — me, him, her, us ইত্যাদি।",
+      "পাঠ্যবইয়ের Activity 4-এ মোট ৮টি প্রশ্ন আছে; তার ৫টি হ্যাঁ/না আর ৩টি তথ্যের। দুই ধরন মিলিয়ে দেখলে ছাঁচটা সহজে মনে থাকে।",
+      "tense আর pronoun বদলের নিয়ম আগের পাঠে পড়েছ। এখানে সেটাই প্রয়োগ হবে, কিন্তু প্রশ্নের গঠনটা আলাদা করে মনে রাখতে হবে।"
+    ],
+    "terms": [
+      {
+        "t": "Yes/No প্রশ্ন",
+        "d": "যে প্রশ্নের উত্তর হ্যাঁ বা না। পরোক্ষ উক্তিতে এর আগে if বা whether বসে।"
+      },
+      {
+        "t": "Wh-প্রশ্ন (তথ্যমূলক প্রশ্ন)",
+        "d": "what, where, when, why, who, how দিয়ে শুরু হওয়া প্রশ্ন, যা কোনো তথ্য জানতে চায়।"
+      },
+      {
+        "t": "Question word",
+        "d": "প্রশ্নের শুরুর সেই শব্দ, যা পরোক্ষ উক্তিতেও ধরে রাখা হয়।"
+      },
+      {
+        "t": "Object",
+        "d": "ask-এর পরে যাকে জিজ্ঞেস করা হয়, যেমন me বা him।"
+      },
+      {
+        "t": "Reporting verb",
+        "d": "যে ক্রিয়া দিয়ে অন্যের কথা বলা হয়, যেমন ask, enquire, wanted to know।"
+      }
+    ],
+    "formulas": [
+      "ask + object + if/whether + বাক্য (হ্যাঁ/না প্রশ্নে)",
+      "ask + object + question word + বাক্য (তথ্যের প্রশ্নে)",
+      "প্রশ্নচিহ্ন (?) বাদ; বাক্যের ক্রম সাধারণ"
+    ],
+    "examples": [
+      {
+        "q": "Direct: 'Did you finish the homework?' — পরোক্ষ উক্তি লেখো।",
+        "steps": [
+          "প্রশ্নের ধরন: হ্যাঁ/না → whether",
+          "ask + object: He asked me",
+          "did finish → had finished (past simple → past perfect)",
+          "did বাদ, প্রশ্নচিহ্ন বাদ"
+        ],
+        "ans": "He asked me whether I had finished the homework."
+      },
+      {
+        "q": "Direct: 'Why are you late?' — পরোক্ষ উক্তি লেখো।",
+        "steps": [
+          "প্রশ্নের ধরন: তথ্য (কেন) → why ধরে রাখো",
+          "ask + object: She asked me",
+          "are → was (you → I)",
+          "প্রশ্নচিহ্ন বাদ, ক্রম সাধারণ"
+        ],
+        "ans": "She asked me why I was late."
+      }
+    ],
+    "tips": [
+      "হ্যাঁ/না প্রশ্নে whether বা if লাগবেই। 'He asked me are you coming' লিখলে ক্রম ভুল হয় এবং নম্বর কাটে।",
+      "প্রশ্নে wh-word (what, where, when…) থাকলে ওয়ার্ডটাই ধরে রাখো; সেখানে if/whether বসাবে না।",
+      "do/does/did বাদ দাও। শুধু tense বদলাও।"
+    ],
+    "story": {
+      "title": "রিয়াদের দুটো প্রশ্ন",
+      "kind": "fiction",
+      "text": "আচ্ছা, এবার তোমাকে একটা গল্প শোনাই। এটা একটা কাল্পনিক গল্প। স্কুল থেকে ফিরে রিয়াদ দেখল দিদি সোফায় বসে আছে। দিদি জিজ্ঞেস করল, তুই কি হোমওয়ার্ক শেষ করেছিস? রিয়াদ মাকে গিয়ে বলল, দিদি জানতে চাইল আমি হোমওয়ার্ক শেষ করেছি কি না। মা হাসতে হাসতে জিজ্ঞেস করলেন, আজ ছুটি কখন হলো? রিয়াদ বলল, মা জানতে চাইলেন আজ ছুটি কখন হয়েছিল। মা বললেন, তুই তো দুটো প্রশ্নই ঠিক ঠিক বললি।",
+      "lesson": "হ্যাঁ/না প্রশ্নে if বা whether, তথ্যের প্রশ্নে question word — রিয়াদের কথাতেও এই ছাঁচ।",
+      "source": ""
+    },
+    "mcq": [
+      {
+        "q": "'Do you like football?' — পরোক্ষ উক্তি কোনটি?",
+        "o": [
+          "He asked me do I like football.",
+          "He asked me if I liked football.",
+          "He asked me that I liked football.",
+          "He asked me what I liked football."
+        ],
+        "a": 1,
+        "ex": "হ্যাঁ/না প্রশ্ন → if; do বাদ; like → liked"
+      },
+      {
+        "q": "'When will the bus leave?' — পরোক্ষ উক্তি কোনটি?",
+        "o": [
+          "He asked me if the bus would leave.",
+          "He asked me when will the bus leave.",
+          "He asked me when the bus would leave.",
+          "He asked me when the bus will leave."
+        ],
+        "a": 2,
+        "ex": "তথ্যের প্রশ্ন → when ধরে রাখো; will → would; ক্রম সাধারণ"
+      },
+      {
+        "q": "'How much is the ticket?' — পরোক্ষ উক্তি কোনটি?",
+        "o": [
+          "He asked me if the ticket was how much.",
+          "He asked me how much is the ticket.",
+          "He asked me that the ticket was how much.",
+          "He asked me how much the ticket was."
+        ],
+        "a": 3,
+        "ex": "how much ধরে রাখো; is → was; ক্রম সাধারণ"
+      },
+      {
+        "q": "'Have you purchased the ticket?' — পরোক্ষ উক্তি কোনটি?",
+        "o": [
+          "He asked me whether I have purchased the ticket.",
+          "He asked me whether I had purchased the ticket.",
+          "He asked me if had I purchased the ticket.",
+          "He asked me what the ticket I had purchased."
+        ],
+        "a": 1,
+        "ex": "হ্যাঁ/না → whether; have purchased → had purchased"
+      }
+    ],
+    "multi": [
+      {
+        "stmts": [
+          "Yes/No প্রশ্নের পরোক্ষ উক্তিতে if বা whether বসে",
+          "তথ্যের প্রশ্নে question word জোড়া লাগে",
+          "পরোক্ষ উক্তিতে প্রশ্নচিহ্ন রাখতে হয়"
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও ii",
+          "i ও iii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "a": 0,
+        "ex": "iii ভুল: পরোক্ষ উক্তিতে প্রশ্নচিহ্ন বাদ যায়"
+      },
+      {
+        "stmts": [
+          "'Did you see him?' → He asked me whether I had seen him.",
+          "'Where is the bus?' → He asked me where is the bus.",
+          "'How old are you?' → He asked me how old I was."
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও ii",
+          "i ও iii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "a": 1,
+        "ex": "ii-তে ক্রম সাধারণ হয়নি; সঠিক হতো where the bus was"
+      }
+    ],
+    "shared": {
+      "stem": "একটি বাস ঢাকা থেকে সকাল সাতটায় ছাড়ে। যাত্রী কন্ডাক্টরকে জিজ্ঞেস করল, বাসটা কখন পৌঁছাবে? আর জানতে চাইল, বাসে জায়গা আছে কি না।",
+      "items": [
+        {
+          "q": "প্রথম প্রশ্নের পরোক্ষ উক্তি কোনটি?",
+          "o": [
+            "He asked me when did the bus arrive.",
+            "He asked me if the bus would arrive.",
+            "He asked me when the bus would arrive.",
+            "He asked me that the bus arrives."
+          ],
+          "a": 2,
+          "ex": "তথ্যের প্রশ্ন → when; will → would; ক্রম সাধারণ"
+        },
+        {
+          "q": "দ্বিতীয় প্রশ্নের পরোক্ষ উক্তি কোনটি?",
+          "o": [
+            "He asked me whether there was a seat.",
+            "He asked me there was a seat?",
+            "He asked me what there was a seat.",
+            "He asked me whether there is a seat."
+          ],
+          "a": 0,
+          "ex": "হ্যাঁ/না প্রশ্ন → whether; is → was"
+        }
+      ]
+    },
+    "cq": {
+      "stem": "রিফাত একটি মোবাইল অপারেটরের হেল্পলাইনে ফোন করল। সে জানতে চাইল, তার ডেটা প্যাক কবে শেষ হবে। কর্মী জিজ্ঞেস করল, আপনি কি আগে কোনো প্যাক কিনেছেন? রিফাত পরে বন্ধুকে বলল, কর্মী জানতে চাইল আমি আগে প্যাক কিনেছি কি না।",
+      "parts": [
+        {
+          "k": "ক",
+          "q": "'ডেটা প্যাক কবে শেষ হবে?' — এটি কোন ধরনের প্রশ্ন? কোন question word আসে?",
+          "marks": 1,
+          "ans": "এটি তথ্যমূলক (Wh) প্রশ্ন। 'কবে' বোঝায় when, তাই পরোক্ষ উক্তিতে when ধরে রাখতে হবে।"
+        },
+        {
+          "k": "খ",
+          "q": "'আপনি কি আগে কোনো প্যাক কিনেছেন?' — পরোক্ষ উক্তিতে if/whether কেন বসে? ব্যাখ্যা করো।",
+          "marks": 2,
+          "ans": "এটি হ্যাঁ/না উত্তরের প্রশ্ন। এতে কোনো question word নেই। তাই ask + object + if/whether ব্যবহার করতে হয়।"
+        },
+        {
+          "k": "গ",
+          "q": "'When will my data pack expire?' — পরোক্ষ উক্তি লেখো।",
+          "marks": 3,
+          "ans": "প্রদত্ত: When will my data pack expire? → ask + object + question word (when) → will → would; my → his → Rifat asked the staff when his data pack would expire."
+        },
+        {
+          "k": "ঘ",
+          "q": "উদ্দীপকের দুটি প্রশ্নের মধ্যে কোনটির পরোক্ষ উক্তি বেশি তথ্য দেয়? যুক্তিসহ লেখো।",
+          "marks": 4,
+          "ans": "তথ্যের প্রশ্ন (কবে শেষ হবে) → when রাখে, তাই সময় জানা যায়। হ্যাঁ/না প্রশ্ন (প্যাক কিনেছেন কি না) → if/whether; শুধু হ্যাঁ বা না পাওয়া যায়। সিদ্ধান্ত: প্রথমটি বেশি তথ্য দেয়।"
+        }
+      ]
+    },
+    "diag": [
+      {
+        "q": "'Can you help me?' — পরোক্ষ উক্তিতে কোনটি ঠিক?",
+        "o": [
+          "He asked me can I help him.",
+          "He asked me if I could help him.",
+          "He asked me that I could help him.",
+          "He asked me if can I help him."
+        ],
+        "a": 1,
+        "ex": "হ্যাঁ/না → if; can → could; you → I; me → him"
+      },
+      {
+        "q": "'What is your name?' — পরোক্ষ উক্তি কোনটি?",
+        "o": [
+          "He asked me what my name was.",
+          "He asked me what is my name.",
+          "He asked me if my name was what.",
+          "He asked me that my name was what."
+        ],
+        "a": 0,
+        "ex": "নাম জানতে চায় → what ধরে রাখো; is → was; your → my"
+      }
+    ]
+  },
+  "review": {
+    "checks_failed": [],
+    "blind": []
+  }
+}

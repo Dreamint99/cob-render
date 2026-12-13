@@ -1,0 +1,557 @@
+{
+  "id": "se2-c6-2",
+  "course": "এসএসসি English 2nd Paper (Grammar)",
+  "chapter": "Kinds of Verbs",
+  "lessonNo": "পাঠ ২",
+  "title": "To-Infinitive: to + ক্রিয়ামূল",
+  "next": "Infinitive without to — modal, make ও let-এর পরে",
+  "checks": [
+    [
+      "360+320+340+640+680+600+400+560+680+340+380+320",
+      5620,
+      "সব দৃশ্যের frames যোগফল"
+    ],
+    [
+      "12",
+      12,
+      "দৃশ্য সংখ্যা"
+    ],
+    [
+      "3",
+      3,
+      "predict-এর অপশন সংখ্যা"
+    ],
+    [
+      "4",
+      4,
+      "quizQ-এর অপশন সংখ্যা"
+    ],
+    [
+      "1+2+3+4",
+      10,
+      "সৃজনশীলের মোট নম্বর: ক ১ + খ ২ + গ ৩ + ঘ ৪"
+    ],
+    [
+      "10",
+      10,
+      "দশ শব্দের সংখ্যা — বাক্যে ব্যবহৃত অংশ নয়, শুধু ক্রস-চেক"
+    ]
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "ভাবো তো…",
+      "q": "'আমি যেতে চাই' — want-এর পরে go না to go?",
+      "vo": "ধরো তুমি বলতে চাও, আমি বাড়ি যেতে চাই। ইংরেজিতে want-এর পরে কি সরাসরি go বসবে? অনেকে এখানে একটু থমকে যায়। আজ সেই থমকানোটাই ঠিক করে দেব।",
+      "frames": 333
+    },
+    {
+      "type": "title",
+      "kicker": "ইংরেজি দ্বিতীয় পত্র · Grammar · অধ্যায় ৬",
+      "title": "To-Infinitive: to + ক্রিয়ামূল",
+      "formula": "verb + to + ক্রিয়ামূল",
+      "sub": "যে ক্রিয়ার পরে to বসে, তার পরে আসে মূল ক্রিয়া",
+      "vo": "আজকের পাঠ To-Infinitive। সহজ কথায়, to আর একটা ক্রিয়ার মূল রূপ মিলে একটা জোড়া। মূল রূপ মানে go, pay, learn-এর মতো সাদা চেহারার ক্রিয়া। এই জোড়াটাকেই বলে to-infinitive।",
+      "frames": 427
+    },
+    {
+      "type": "predict",
+      "q": "I want ___ to Dhaka. কোনটা বসবে?",
+      "o": [
+        "go",
+        "to go",
+        "going"
+      ],
+      "a": 1,
+      "hold": 120,
+      "vo": "আগে নিজে ভাবো। I want ___ to Dhaka। ফাঁকে go বসবে, to go বসবে, নাকি going? একটা বেছে নাও, মনে মনে। এরপর দেখো উত্তর।",
+      "frames": 321
+    },
+    {
+      "type": "grammar",
+      "head": "তিনটা লাইনে একই ছাঁচ",
+      "rows": [
+        [
+          "I|s",
+          "want|v",
+          "to go|o"
+        ],
+        [
+          "She|s",
+          "plans|v",
+          "to visit|o"
+        ],
+        [
+          "They|s",
+          "decided|v",
+          "to leave|o"
+        ]
+      ],
+      "notes": [
+        "want-এর পরে to go",
+        "plan-এর পরে to visit",
+        "decide-এর পরে to leave"
+      ],
+      "labels": [
+        "চাওয়া",
+        "পরিকল্পনা",
+        "সিদ্ধান্ত"
+      ],
+      "lang": "en",
+      "vo": "দেখো, তিনটা লাইনেই একই ছাঁচ। প্রথমে কর্তা, তারপর ক্রিয়া, তারপর to আর মূল ক্রিয়া। want-এর পরে to go, plan-এর পরে to visit, decide-এর পরে to leave। ক্রিয়া বদলাচ্ছে, কিন্তু to আর ক্রিয়ামূলের জোড়াটা একই থাকছে।",
+      "frames": 521
+    },
+    {
+      "type": "mindmap",
+      "head": "কোন ক্রিয়ার পরে to বসে?",
+      "center": "to + ক্রিয়ামূল",
+      "branches": [
+        {
+          "t": "চাওয়া ও আশা",
+          "items": [
+            "want",
+            "hope",
+            "expect"
+          ]
+        },
+        {
+          "t": "পরিকল্পনা",
+          "items": [
+            "plan",
+            "intend",
+            "try"
+          ]
+        },
+        {
+          "t": "ব্যবস্থা ও ফল",
+          "items": [
+            "arrange",
+            "manage",
+            "fail"
+          ]
+        },
+        {
+          "t": "মনে রাখা ও ভোলা",
+          "items": [
+            "remember",
+            "forget"
+          ]
+        },
+        {
+          "t": "সিদ্ধান্ত",
+          "items": [
+            "decide"
+          ]
+        },
+        {
+          "t": "কথা ও রাজি",
+          "items": [
+            "agree",
+            "promise",
+            "refuse"
+          ]
+        }
+      ],
+      "vo": "এবার ক্রিয়াগুলোকে কয়েকটা দলে ভাগ করে দেখো। চাওয়া আর আশার ক্রিয়া: want, hope, expect। পরিকল্পনার: plan, intend, try। মনে রাখা আর ভোলা: remember, forget। কথা দেওয়া আর রাজি হওয়া: agree, promise, refuse। সব দলেই একই ছাঁচ: to, তারপর ক্রিয়ামূল।",
+      "frames": 709
+    },
+    {
+      "type": "steps",
+      "head": "উদাহরণ — ধাপে ধাপে",
+      "given": "Rafi promised ___ (pay) the fees next week. ফাঁকটা পূরণ করো।",
+      "lines": [
+        {
+          "t": "promised ___ the fees",
+          "why": "promise-এর পরে to বসবে"
+        },
+        {
+          "t": "to + [b:pay]",
+          "why": "pay = ক্রিয়ামূল"
+        },
+        {
+          "t": "Rafi promised [y:to pay] the fees",
+          "why": "সঠিক রূপ"
+        },
+        {
+          "t": "[g:Rafi promised to pay the fees next week.]"
+        }
+      ],
+      "vo": "ধাপে ধাপে করি। Rafi promised ___ the fees next week। promise-এর পরে বসে to, তারপর ক্রিয়ামূল pay। তাই হলো to pay। পুরো বাক্য দাঁড়াল: Rafi promised to pay the fees next week।",
+      "frames": 436
+    },
+    {
+      "type": "mistake",
+      "head": "সাবধান!",
+      "wrong": "She decided going home.",
+      "right": "She decided [g:to go] home.",
+      "why": "decide-এর পরে to + ক্রিয়ামূল বসে। -ing বা অন্য রূপ বসালে ব্যাকরণ ভাঙে।",
+      "vo": "সাবধান! অনেকে লেখে She decided going home। এটা ভুল। decide-এর পরে to বসাতে হবে, তারপর মূল ক্রিয়া go। ঠিক বাক্যটা She decided to go home।",
+      "frames": 379
+    },
+    {
+      "type": "book",
+      "page": 99,
+      "book": "English Grammar and Composition — ৯ম-১০ম শ্রেণি",
+      "title": "Kinds of Verbs",
+      "marks": [
+        {
+          "phrase": "verb + to infinitive",
+          "kind": "hl",
+          "c": "y",
+          "n": 1,
+          "note": "এই ছাঁচ মনে রাখো: verb + to + ক্রিয়ামূল",
+          "at": 0.25,
+          "boxes": [
+            [
+              0.3022,
+              0.8435,
+              0.1875,
+              0.0206
+            ]
+          ],
+          "score": 1.0
+        },
+        {
+          "phrase": "want, hope, intend",
+          "kind": "circle",
+          "c": "r",
+          "n": 2,
+          "note": "এই ক্রিয়ার পরে to বসে",
+          "at": 0.6,
+          "boxes": [
+            [
+              0.1097,
+              0.8794,
+              0.1912,
+              0.0163
+            ]
+          ],
+          "score": 1.0
+        }
+      ],
+      "vo": "তোমার English Grammar and Composition বইটা খোলো, পৃষ্ঠা নিরানব্বই। এখানে বই লিখেছে verb plus to infinitive। অর্থাৎ ক্রিয়া, তারপর to, তারপর মূল ক্রিয়া। এর পাশেই কয়েকটা ক্রিয়ার নাম আছে: want, hope, intend। এগুলো পরে to নেয়।",
+      "frames": 564,
+      "img": "book/p104.jpg",
+      "ar": 0.7632,
+      "pdf": 104
+    },
+    {
+      "type": "story",
+      "title": "রাফির ইংরেজি বক্তৃতা",
+      "kind": "fiction",
+      "panels": [
+        {
+          "text": "রাফি ঠিক করল স্কুলের ইংরেজি বক্তৃতায় যোগ দেবে। এটা কাল্পনিক গল্প।",
+          "draw": "person"
+        },
+        {
+          "text": "সে মাকে কথা দিল, রাতের খাবারে শুধু ইংরেজিতে কথা বলবে।",
+          "draw": [
+            "person",
+            "book"
+          ]
+        },
+        {
+          "text": "একটা শব্দ ভুলে গেলে সে আবার চেষ্টা করল মনে রাখতে।",
+          "draw": "book"
+        },
+        {
+          "text": "প্রতিযোগিতার দিন ভালো বলল, বন্ধুরা অবাক।",
+          "draw": "star"
+        }
+      ],
+      "lesson": "want, decide, promise, try-এর পরে to + ক্রিয়ামূল।",
+      "lessonAt": 0.8,
+      "vo": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। এটা একটা কাল্পনিক গল্প, রাফি নামের এক ছাত্রের। সে চাইল, সে ঠিক করল, সে কথা দিল, সে চেষ্টা করল। প্রতিবার তার পরে বসেছে to আর মূল ক্রিয়া। গল্প থেকে পাঠটা মিলল: এই ক্রিয়াগুলোর পরে to + ক্রিয়ামূল।",
+      "frames": 611
+    },
+    {
+      "type": "quizQ",
+      "q": "Rahim hopes ___ a doctor one day. ফাঁকে কোনটা বসবে?",
+      "o": [
+        "became",
+        "becoming",
+        "to become",
+        "to became"
+      ],
+      "a": 2,
+      "hold": 150,
+      "vo": "এবার তোমার পালা। Rahim hopes ___ a doctor one day। ফাঁকে কোন রূপ বসবে? চারটা অপশন দেখো। ভাবার জন্য একটু সময় নাও।",
+      "frames": 264
+    },
+    {
+      "type": "quizA",
+      "q": "Rahim hopes ___ a doctor one day. ফাঁকে কোনটা বসবে?",
+      "o": [
+        "became",
+        "becoming",
+        "to become",
+        "to became"
+      ],
+      "a": 2,
+      "ex": "hope + to + ক্রিয়ামূল: to become",
+      "vo": "সঠিক উত্তর গ, to become। hope-এর পরে to, তারপর মূল ক্রিয়া become। became বা becoming লিখলে তুমি ভুল রূপ বসিয়েছ।",
+      "frames": 287
+    },
+    {
+      "type": "recap",
+      "items": [
+        "verb + to + ক্রিয়ামূল — to-এর পরে মূল ক্রিয়া",
+        "want, hope, decide, promise, plan — এদের পরে to বসে",
+        "নেগেটিভ: not + to + ক্রিয়ামূল (not to be late)",
+        "to-এর পরে ক্রিয়ার -ing বা অতীত রূপ বসে না"
+      ],
+      "vo": "আজ শিখলাম, verb, to, তারপর ক্রিয়ামূল। want, hope, decide, promise-এর পরে এই ছাঁচ। নেগেটিভে বসে not, তারপর to, তারপর ক্রিয়ামূল, যেমন not to be late।",
+      "frames": 439
+    }
+  ],
+  "voice": "6fKdJFZHa5oCXNSVGieE",
+  "map": [
+    "Kinds of Verbs",
+    "To-Infinitive",
+    "Infinitive without to",
+    "-ing form: Gerund",
+    "-ing form: Participle"
+  ],
+  "no": 2,
+  "page": {
+    "lede": "এই পাঠ শেষে তুমি verb + to + ক্রিয়ামূল গঠনটা চিনে ঠিক জায়গায় বসাতে পারবে।",
+    "explain": [
+      "ধরো তুমি লিখতে চাও 'আমি বাড়ি যেতে চাই'। ইংরেজিতে want-এর পরে সরাসরি go বসে না, বসে to go।",
+      "to + ক্রিয়ামূল-কে বলে to-infinitive। ক্রিয়ামূল মানে ক্রিয়ার মূল রূপ, যেমন go, pay, learn, visit। এখানে কোনো -ing বা অতীত রূপ বসে না।",
+      "অনেক ক্রিয়ার পরে এই জোড়াটা বসে: want, hope, plan, intend, try, manage, arrange, fail, wish, expect, decide, remember, forget, agree, promise, refuse ইত্যাদি। বইয়ের গঠন: verb + to + ক্রিয়ামূল।",
+      "খেয়াল করো, এখানে to মানে গন্তব্য নয়। go to school-এর to আর এই to আলাদা। এই to-এর পরে সবসময় একটা ক্রিয়ামূল আসে।",
+      "নেগেটিভ করতে not বসে to-এর আগে: decided not to go। গঠন দাঁড়ায় not + to + ক্রিয়ামূল।"
+    ],
+    "terms": [
+      {
+        "t": "to-infinitive",
+        "d": "to + ক্রিয়ার মূল রূপ, যেমন to go। ক্রিয়ার পরে এটি বসলে তাকে বলে to-infinitive।"
+      },
+      {
+        "t": "ক্রিয়ামূল (base form)",
+        "d": "ক্রিয়ার সাদা, মূল রূপ, যেমন go, pay, learn। -ing বা অতীত রূপ নয়।"
+      },
+      {
+        "t": "Negative infinitive",
+        "d": "to-এর আগে not বসিয়ে তৈরি রূপ, যেমন not to be late।"
+      },
+      {
+        "t": "Verb pattern",
+        "d": "কোনো ক্রিয়ার পরে কোন রূপ বসবে, সেই নির্দিষ্ট ছাঁচ, যেমন verb + to + ক্রিয়ামূল।"
+      }
+    ],
+    "formulas": [
+      "verb + to + ক্রিয়ামূল (want to go)",
+      "not + to + ক্রিয়ামূল (decided not to go)"
+    ],
+    "examples": [
+      {
+        "q": "Rahela decided ___ (sell) her bike. ফাঁকটা পূরণ করো।",
+        "steps": [
+          "decide-এর পরে to বসে",
+          "sell = ক্রিয়ামূল",
+          "তাই to sell"
+        ],
+        "ans": "Rahela decided to sell her bike."
+      },
+      {
+        "q": "Sohail promised ___ (be) late. নেগেটিভ গঠনে বাক্য লেখো।",
+        "steps": [
+          "promise-এর পরে নেগেটিভ: not + to + ক্রিয়ামূল",
+          "be = ক্রিয়ামূল",
+          "তাই not to be"
+        ],
+        "ans": "Sohail promised not to be late."
+      }
+    ],
+    "tips": [
+      "to-এর পরে ক্রিয়া যেন মূল রূপে থাকে: to go, to pay। to goes, to went লিখলে ভুল।",
+      "want, decide, promise-এর পরে -ing বসালে ভুল, to-ই বসাতে হবে।",
+      "নেগেটিভে not থাকে to-এর আগে: not to go। to not go লিখবে না।"
+    ],
+    "story": {
+      "title": "রাফির ইংরেজি বক্তৃতা",
+      "kind": "fiction",
+      "text": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। এটা একটা কাল্পনিক গল্প। ঢাকার এক স্কুলে রাফি ক্লাস টেনে পড়ে। সে স্কুলের ইংরেজি বক্তৃতা প্রতিযোগিতায় জিততে চায়। তাই সে ঠিক করল প্রতিদিন রাতে আধা ঘণ্টা অনুশীলন করবে। মাকে সে কথা দিল, রাতের খাবারে শুধু ইংরেজিতে কথা বলবে। একদিন একটা শব্দ ভুলে গেল। তখন সে অভিধান খুলে শব্দটা মনে রাখতে চেষ্টা করল। প্রতিযোগিতার দিন রাফি ভালো বলল, আর বন্ধুরা অবাক। গল্পটা থেকে পাঠটা মিলল: want, decide, promise, try-এর পরে to + ক্রিয়ামূল।",
+      "lesson": "want, decide, promise, try-এর পরে to + ক্রিয়ামূল বসে।",
+      "source": ""
+    },
+    "mcq": [
+      {
+        "q": "Rahim decided ___ his cousin in Sylhet next week.",
+        "o": [
+          "to visit",
+          "visiting",
+          "visit",
+          "visited"
+        ],
+        "a": 0,
+        "ex": "decide-এর পরে to + ক্রিয়ামূল: to visit।"
+      },
+      {
+        "q": "The farmer tried ___ fresh vegetables at the market.",
+        "o": [
+          "sell",
+          "selling",
+          "to sell",
+          "sold"
+        ],
+        "a": 2,
+        "ex": "try-এর পরে to + ক্রিয়ামূল: to sell।"
+      },
+      {
+        "q": "I promised ___ late for the match.",
+        "o": [
+          "be not",
+          "not be",
+          "to not be",
+          "not to be"
+        ],
+        "a": 3,
+        "ex": "নেগেটিভ গঠন not + to + ক্রিয়ামূল: not to be।"
+      },
+      {
+        "q": "Which sentence is correct?",
+        "o": [
+          "She wants buy a bike.",
+          "She wants to buy a bike.",
+          "She wants buying a bike.",
+          "She wants to buying a bike."
+        ],
+        "a": 1,
+        "ex": "want-এর পরে to + ক্রিয়ামূল: to buy।"
+      }
+    ],
+    "multi": [
+      {
+        "stmts": [
+          "want, hope, plan, decide-এর পরে সাধারণত to + ক্রিয়ামূল বসে।",
+          "to-এর পরে ক্রিয়ার -ing রূপ বসে, যেমন to going।",
+          "নেগেটিভ গঠন হয় not + to + ক্রিয়ামূল।"
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও ii",
+          "i ও iii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "a": 1,
+        "ex": "i ও iii সঠিক; ii ভুল, কারণ to-এর পরে ক্রিয়ামূল বসে।"
+      },
+      {
+        "stmts": [
+          "She agreed to help me.",
+          "He refused to not come.",
+          "I promised not to tell anyone."
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i, ii ও iii",
+          "ii ও iii",
+          "i ও iii",
+          "i ও ii"
+        ],
+        "a": 2,
+        "ex": "i ও iii সঠিক; ii-তে to not ভুল, হবে not to come।"
+      }
+    ],
+    "shared": {
+      "stem": "রাফি একটা নতুন সাইকেল কিনতে চায়। সে বাবাকে কথা দিয়েছে পরীক্ষায় ভালো করবে। সে ঠিক করেছে প্রতিদিন নিয়ম করে পড়বে।",
+      "items": [
+        {
+          "q": "সাইকেল কেনার ইচ্ছা বোঝাতে কোনটি সঠিক?",
+          "o": [
+            "wants to buy",
+            "wants buy",
+            "wants buying",
+            "want buy"
+          ],
+          "a": 0,
+          "ex": "want-এর পরে to + ক্রিয়ামূল: to buy।"
+        },
+        {
+          "q": "নিয়ম করে পড়ার সিদ্ধান্ত বোঝাতে কোনটি সঠিক?",
+          "o": [
+            "decided study regularly",
+            "decided to study regularly",
+            "decided studying regularly",
+            "decided to studies regularly"
+          ],
+          "a": 1,
+          "ex": "decide-এর পরে to + ক্রিয়ামূল: to study।"
+        }
+      ]
+    },
+    "cq": {
+      "stem": "রিয়া একটা ইংরেজি বক্তৃতা প্রতিযোগিতায় অংশ নিতে চায়। সে বন্ধু মিতাকে কথা দিয়েছে, প্রতিদিন ইংরেজি অনুশীলন করবে। কিন্তু সে প্রায়ই অনুশীলন করতে ভুলে যায়।",
+      "parts": [
+        {
+          "k": "ক",
+          "q": "to-infinitive-এর গঠন কী?",
+          "marks": 1,
+          "ans": "to + ক্রিয়ামূল (মূল রূপ), যেমন to learn।"
+        },
+        {
+          "k": "খ",
+          "q": "'রিয়া বন্ধুকে কথা দিয়েছে' — এখানে promise-এর পরে to কেন বসল, ব্যাখ্যা করো।",
+          "marks": 2,
+          "ans": "promise একটি ক্রিয়া, যার পরে to + ক্রিয়ামূল বসে। তাই promised to practise লিখতে হয়।"
+        },
+        {
+          "k": "গ",
+          "q": "শূন্যস্থান পূরণ করো: Riya wants ___ (join) the contest; she forgot ___ (practise) daily.",
+          "marks": 3,
+          "ans": "প্রদত্ত: want ও forget ক্রিয়া; ক্রিয়ামূল join ও practise। আমরা জানি: verb + to + ক্রিয়ামূল। সমাধান: wants to join; forgot to practise। উত্তর: Riya wants to join the contest; she forgot to practise daily।"
+        },
+        {
+          "k": "ঘ",
+          "q": "(ক) Riya promised to learn daily এবং (খ) Riya promised learning daily — তুলনা করে কোনটি সঠিক, যুক্তিসহ লেখো।",
+          "marks": 4,
+          "ans": "তুলনা: (ক)-তে promise-এর পরে to + ক্রিয়ামূল (learn) আছে; (খ)-তে -ing বসেছে, যা এই ছাঁচে চলে না। সিদ্ধান্ত: (ক) সঠিক, (খ) ভুল।"
+        }
+      ]
+    },
+    "diag": [
+      {
+        "q": "To-infinitive-এর গঠন কোনটি?",
+        "o": [
+          "to + ক্রিয়ামূল",
+          "to + ক্রিয়ার -ing রূপ",
+          "to + বিশেষ্য",
+          "to + অতীত ক্রিয়া"
+        ],
+        "a": 0,
+        "ex": "to go, to pay — to-এর পরে মূল ক্রিয়া।"
+      },
+      {
+        "q": "নেগেটিভ to-infinitive কোনটি?",
+        "o": [
+          "to not + ক্রিয়ামূল",
+          "not + to + ক্রিয়ামূল",
+          "to + ক্রিয়ামূল + not",
+          "don't + to + ক্রিয়ামূল"
+        ],
+        "a": 1,
+        "ex": "not বসে to-এর আগে: not to go।"
+      }
+    ]
+  },
+  "review": {
+    "checks_failed": [],
+    "blind": [
+      {
+        "where": "multi:1",
+        "q": "i. She agreed to help me.\nii. He refused to not come.\niii. I promised not to tell anyone.\nনিচের কোনটি সঠিক?",
+        "unclear": true
+      }
+    ],
+    "judged": true,
+    "judge": {
+      "kept": 1,
+      "fixed": [],
+      "open": []
+    }
+  }
+}

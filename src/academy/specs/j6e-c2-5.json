@@ -1,0 +1,504 @@
+{
+  "id": "j6e-c2-5",
+  "course": "৬ষ্ঠ শ্রেণির English Grammar",
+  "chapter": "The Tenses",
+  "lessonNo": "পাঠ ৫",
+  "title": "Past Continuous and Future Simple Tense",
+  "next": "অধ্যায়ের যাচাই ও সৃজনশীল অনুশীলন",
+  "checks": [
+    [
+      "12 * 300",
+      3600,
+      "১২টা দৃশ্য × ৩০০ ফ্রেম (প্লেসহোল্ডার)"
+    ],
+    [
+      "3 + 1",
+      4,
+      "quiz-এর অপশন সংখ্যা ৪"
+    ],
+    [
+      "1 + 1",
+      2,
+      "এই পাঠে দুটো tense: Past Continuous ও Future Simple"
+    ]
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "q": "গতকাল রাত দশটায় তুমি কী করছিলে?",
+      "stage": {
+        "zoom": 1.35,
+        "lanes": [
+          560
+        ],
+        "ground": "plain",
+        "ents": [
+          {
+            "id": "p1",
+            "kind": "person",
+            "x": 600,
+            "y": 560,
+            "label": "তুমি"
+          }
+        ]
+      },
+      "vo": "ধরো, গতকাল রাত ঠিক দশটা। তুমি তখন কী করছিলে? পড়ছিলে, নাকি টেলিভিশন দেখছিলে? এখন ভাবো, কাল বিকেলে তুমি কী করবে। এই দুটো প্রশ্নের উত্তরই আজকের পাঠ।",
+      "frames": 384
+    },
+    {
+      "type": "title",
+      "kicker": "ইউনিট ২ · The Tenses · পাঠ ৫",
+      "title": "Past Continuous ও Future Simple",
+      "formula": "was/were + verb+ing",
+      "sub": "অতীতের চলমান কাজ আর ভবিষ্যতের সরল কাজ",
+      "vo": "আজ দুটো tense শিখব। প্রথমটা Past Continuous। অতীতের একটা নির্দিষ্ট মুহূর্তে কাজ চলছিল, সেটা বোঝাতে এটা ব্যবহার হয়। দ্বিতীয়টা Future Simple, ভবিষ্যতের কাজের জন্য। আগে একটা অনুমান করো।",
+      "frames": 452
+    },
+    {
+      "type": "predict",
+      "q": "'At 10 pm I was reading.' — এখানে কী বোঝানো হচ্ছে?",
+      "o": [
+        "কাজটা শুরু হয়ে শেষ হয়ে গেছে",
+        "রাত দশটায় কাজটা চলছিল",
+        "কাজটা আগামীকাল হবে"
+      ],
+      "a": 1,
+      "hold": 120,
+      "vo": "বাক্যটা দেখো। রাত দশটায় আমি পড়ছিলাম। এখানে কী বোঝাচ্ছে? কাজটা শুরু হয়ে শেষ হয়ে গেছে? নাকি ঐ মুহূর্তে চলছিল? একটা বেছে নাও। একটু ভাবার সময় দিলাম।",
+      "frames": 364
+    },
+    {
+      "type": "timeline",
+      "head": "রাতের একটা ছবি",
+      "events": [
+        {
+          "y": "রাত ৯টা",
+          "t": "বাবা খবর দেখছেন"
+        },
+        {
+          "y": "রাত ১০টা",
+          "t": "আমি পড়ছি",
+          "d": "ঠিক এই মুহূর্তে কাজ চলছে",
+          "c": "y"
+        },
+        {
+          "y": "রাত ১১টা",
+          "t": "আমি ঘুমিয়ে পড়ি"
+        }
+      ],
+      "vo": "দেখো রেখাটা। রাত দশটায় হলুদ দাগ পড়ল, ঐ মুহূর্তে আমি পড়ছি। কাজটা আগে শুরু হয়েছিল, আর ঐ সময়ে চলছিল, শেষ হয়নি। এই চলমান অবস্থাই Past Continuous। তাই তোমার অনুমানটা ঠিক ছিল কি না, এবার মিলিয়ে নাও।",
+      "frames": 479
+    },
+    {
+      "type": "book",
+      "page": 38,
+      "book": "English Grammar and Composition — ৬ষ্ঠ শ্রেণি",
+      "title": "The Tenses",
+      "marks": [
+        {
+          "phrase": "was/were+verb+ing",
+          "kind": "hl",
+          "c": "y",
+          "note": "was/were + verb + ing",
+          "n": 1,
+          "at": 0.3,
+          "boxes": [
+            [
+              0.6082,
+              0.1292,
+              0.2094,
+              0.0172
+            ]
+          ],
+          "score": 0.938
+        },
+        {
+          "phrase": "So the verb form is",
+          "kind": "circle",
+          "note": "এই গঠনটা মুখস্থ রাখো",
+          "n": 2,
+          "at": 0.7,
+          "boxes": [
+            [
+              0.4056,
+              0.1301,
+              0.1944,
+              0.0129
+            ]
+          ],
+          "score": 1.0
+        }
+      ],
+      "vo": "তোমার বইটা খোলো, পৃষ্ঠা আটত্রিশ। বইয়ের নিয়মটা এখানে আছে। দেখো, হলুদ দাগ দেওয়া জায়গা। ওয়াজ বা ওয়্যার, প্লাস verb, প্লাস ing। এই সূত্রটাই Past Continuous-এর মূল কথা।",
+      "frames": 433,
+      "img": "book/p43.jpg",
+      "ar": 0.7632,
+      "pdf": 43
+    },
+    {
+      "type": "steps",
+      "head": "উদাহরণ: রাত দশটায় তুমি কী করছিলে?",
+      "given": "verb: read (পড়া)",
+      "lines": [
+        {
+          "t": "Subject: I",
+          "why": "I-এর সাথে was বসে"
+        },
+        {
+          "t": "was + read + ing",
+          "why": "অতীত চলমানে was + verb + ing"
+        },
+        {
+          "t": "read + ing = reading",
+          "why": "সাধারণ নিয়মে শুধু ing যোগ"
+        },
+        {
+          "t": "[g:I was reading at 10 pm.]"
+        }
+      ],
+      "vo": "একটা উদাহরণ। read শব্দটা দিয়ে বাক্য বানাও। প্রথমে subject, I। I-এর সাথে বসে was। তারপর verb-এর ing রূপ, reading। শেষে সময় যোগ করো, অ্যাট টেন পি এম। হয়ে গেল: আই ওয়াজ রিডিং অ্যাট টেন পি এম।",
+      "frames": 487
+    },
+    {
+      "type": "mistake",
+      "head": "সাবধান!",
+      "wrong": "I will reading.",
+      "right": "I will read.",
+      "why": "will-এর পরে verb-এর base form বসে, ing নয়",
+      "vo": "সাবধান, এখানে অনেকে ভুল করে। ভবিষ্যতের কথা বলতে গিয়ে লেখে I will reading। এটা ভুল। will-এর পরে verb-এর মূল রূপ বসে, ing নয়। ঠিকটা হবে I will read।",
+      "frames": 397
+    },
+    {
+      "type": "grammar",
+      "head": "Future Simple — will + base form",
+      "lang": "en",
+      "rows": [
+        [
+          "I|s",
+          "will|x",
+          "read|v",
+          "tomorrow|x"
+        ],
+        [
+          "They|s",
+          "will|x",
+          "not|x",
+          "play|v"
+        ],
+        [
+          "Will|x",
+          "you|s",
+          "come|v",
+          "?"
+        ]
+      ],
+      "labels": [
+        "ইতিবাচক",
+        "নেতিবাচক",
+        "প্রশ্ন"
+      ],
+      "notes": [
+        "will + base form — কাল কী করবে",
+        "will-এর পরে not বসে",
+        "প্রশ্নে will আগে, তারপর subject"
+      ],
+      "vo": "এবার ভবিষ্যৎ। Future Simple-এর সূত্র হলো উইল প্লাস verb-এর মূল রূপ। দেখো, will সব জায়গায় একই থাকে। নেতিবাচকে will-এর পরে not বসে। প্রশ্নে will আগে আসে। I আর We-এর সাথে shall-ও চলে, বইয়েও আছে। আজ will দিয়ে শুরু করি, কারণ এটা সবচেয়ে সহজ।",
+      "frames": 603
+    },
+    {
+      "type": "story",
+      "title": "রাতের পড়া ও কালকের পরিকল্পনা",
+      "kind": "fiction",
+      "panels": [
+        {
+          "text": "রিয়াদ রাত দশটায় বাংলা বইয়ের পাতা খুলে বসেছিল।",
+          "draw": [
+            "book",
+            "person"
+          ]
+        },
+        {
+          "text": "ঠিক তখনই বোন এসে জানাল, তার বন্ধুরা কাল বিকেলে আসবে।",
+          "draw": "people"
+        },
+        {
+          "text": "রিয়াদ ঠিক করল, কাল বিকেলে সে সবার সাথে মাঠে খেলবে।",
+          "draw": "home"
+        }
+      ],
+      "lesson": "রিয়াদ রাতে পড়ছিল, তাই was/were + ing। কালকের পরিকল্পনায় will + base form।",
+      "lessonAt": 0.8,
+      "vo": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। এটা একটা কাল্পনিক গল্প। রিয়াদ নামে একটা ছেলে রাত দশটায় পড়তে বসেছিল। ঐ সময় তার কাজ চলছিল, তাই লিখবে was reading। কাল বিকেলের প্ল্যান সে ঠিক করল, লিখবে will play। এই গল্প থেকে দুটো tense-এর ফারাকটা মিলল।",
+      "frames": 581
+    },
+    {
+      "type": "quizQ",
+      "q": "গতকাল বিকেল চারটায় আমি ক্রিকেট খেলছিলাম। ইংরেজিতে কোনটি সঠিক?",
+      "o": [
+        "I played cricket at 4 pm.",
+        "I was playing cricket at 4 pm.",
+        "I will play cricket at 4 pm.",
+        "I am playing cricket at 4 pm."
+      ],
+      "a": 1,
+      "hold": 150,
+      "vo": "এবার তোমার পালা। গতকাল বিকেল চারটায় আমি ক্রিকেট খেলছিলাম। ইংরেজিতে কোনটা ঠিক? একটু ভেবে নাও। সময়ের দিকে খেয়াল রাখো।",
+      "frames": 269
+    },
+    {
+      "type": "quizA",
+      "q": "গতকাল বিকেল চারটায় আমি ক্রিকেট খেলছিলাম। ইংরেজিতে কোনটি সঠিক?",
+      "o": [
+        "I played cricket at 4 pm.",
+        "I was playing cricket at 4 pm.",
+        "I will play cricket at 4 pm.",
+        "I am playing cricket at 4 pm."
+      ],
+      "a": 1,
+      "ex": "অতীতের নির্দিষ্ট সময়ে কাজ চলছিল: was/were + verb + ing।",
+      "vo": "সঠিক উত্তর খ। I was playing। অতীতের একটা নির্দিষ্ট সময়ে কাজ চলছিল, তাই was বসল আর verb-এর ing। গ-তে will আছে, সেটা ভবিষ্যতের জন্য। ক-তে played শুধু বোঝায় কাজটা হয়েছিল, চলছিল না।",
+      "frames": 486
+    },
+    {
+      "type": "recap",
+      "items": [
+        "was/were + verb + ing — অতীতের মুহূর্তে কাজ চলছিল",
+        "will + verb-এর base form — ভবিষ্যতের কাজ",
+        "নেতিবাচক: was not / were not / will not",
+        "প্রশ্ন: Was/Were/Will দিয়ে শুরু, তারপর subject"
+      ],
+      "vo": "আজকের কথা মনে রাখো। অতীতে চলছিল মানে was বা were আর verb-এর ing। ভবিষ্যতে হবে মানে will আর verb-এর মূল রূপ। নেতিবাচকে not বসে, প্রশ্নে সহায়ক শব্দ আগে আসে।",
+      "frames": 422
+    }
+  ],
+  "page": {
+    "lede": "এই পাঠ শেষে তুমি অতীতের চলমান কাজ আর ভবিষ্যতের সরল কাজ, দুটোই সঠিক বাক্যে লিখতে পারবে।",
+    "explain": [
+      "অতীতের একটা নির্দিষ্ট মুহূর্তে কোনো কাজ চলছিল, সেটা বোঝাতে Past Continuous Tense ব্যবহার হয়। যেমন: 'At 10 pm, I was studying.' রাত দশটায় পড়া শুরু হয়েছিল, আর ঐ মুহূর্তে সেটা চলছিল।",
+      "'তখন', 'ঐ সময়' বা নির্দিষ্ট অতীত সময়ের কথা থাকলে এই tense বসে। was/were হলো সহায়ক ক্রিয়া, আর মূল ক্রিয়ার সাথে ing লাগে।",
+      "ভবিষ্যতের কাজের কথা বলতে Future Simple Tense ব্যবহার হয়। যেমন: 'I will call you tomorrow.' এখানে will-এর পরে verb-এর base form বসে।",
+      "I ও We-এর সাথে shall-ও চলে, বইয়েও এটা আছে। এই পাঠে আমরা will দিয়ে শুরু করছি, কারণ এটা সবচেয়ে সহজ।"
+    ],
+    "terms": [
+      {
+        "t": "Past Continuous",
+        "d": "অতীতের কোনো নির্দিষ্ট সময়ে যে কাজ চলছিল, তা বোঝায়।"
+      },
+      {
+        "t": "Future Simple",
+        "d": "ভবিষ্যতে কোনো কাজ হবে, তা বোঝায়।"
+      },
+      {
+        "t": "সহায়ক ক্রিয়া (Auxiliary verb)",
+        "d": "মূল ক্রিয়ার সাথে বসে tense বা অর্থ ঠিক করে, যেমন was, were, will।"
+      },
+      {
+        "t": "মূল রূপ (Base form)",
+        "d": "ক্রিয়ার সাধারণ রূপ, যেমন read, play, go।"
+      }
+    ],
+    "formulas": [
+      "Past Continuous: was/were + verb + ing",
+      "Future Simple: will/shall + verb (base form)",
+      "নেতিবাচক: was not / were not / will not",
+      "প্রশ্ন: Was/Were/Will + subject + ..."
+    ],
+    "examples": [
+      {
+        "q": "'সে গতকাল সকাল আটটায় ভাত খাচ্ছিল' — ইংরেজিতে লেখো। (eat)",
+        "steps": [
+          "গতকাল সকাল আটটা — অতীতের নির্দিষ্ট মুহূর্ত",
+          "কাজটা চলছিল — was/were + verb + ing",
+          "সে = He, তাই was",
+          "eat + ing = eating"
+        ],
+        "ans": "He was eating rice at 8 am yesterday."
+      },
+      {
+        "q": "'আমি কাল বাড়ি যাব' — Future Simple-এ লেখো।",
+        "steps": [
+          "কাল = ভবিষ্যৎ",
+          "will + verb-এর base form",
+          "I + will + go + home + tomorrow"
+        ],
+        "ans": "I will go home tomorrow."
+      }
+    ],
+    "tips": [
+      "was/were-এর পরে verb-এর সাথে ing লাগবে। read লিখে থেমে গেলে ভুল হবে।",
+      "will-এর পরে verb-এর মূল রূপ বসে, যেমন will play। will playing বা will played লেখা ভুল।",
+      "বাক্যে 'তখন' বা নির্দিষ্ট অতীত সময় থাকলে Past Continuous ভাবো, তবে কাজটা শেষ হয়েছে কি না খেয়াল রাখো।"
+    ],
+    "story": {
+      "title": "রাতের পড়া ও কালকের পরিকল্পনা",
+      "kind": "fiction",
+      "text": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। এটা একটা কাল্পনিক গল্প। রিয়াদ নামে একটা ছেলে রাত দশটায় বাংলা বই খুলে পড়তে বসেছিল। ঠিক সেই সময় তার বোন এসে বলল, বন্ধুরা কাল বিকেলে আসবে। রিয়াদ তখনও পড়ছিল, কাজটা তখন চলছিল। পরে সে ঠিক করল, কাল বিকেলে সবার সাথে মাঠে খেলবে। তুমি লক্ষ করো, পড়াটা অতীতের একটা মুহূর্তে চলছিল, আর খেলাটা হবে ভবিষ্যতে।",
+      "lesson": "রিয়াদ রাতে পড়ছিল, তাই was/were + ing। কালকের খেলার পরিকল্পনায় will + base form।",
+      "source": ""
+    },
+    "mcq": [
+      {
+        "q": "She ___ TV when I came home. (watch)",
+        "o": [
+          "watches",
+          "watched",
+          "was watching",
+          "will watch"
+        ],
+        "a": 2,
+        "ex": "অতীতের একটা মুহূর্তে চলছিল, তাই was watching।"
+      },
+      {
+        "q": "They ___ football at 5 pm yesterday.",
+        "o": [
+          "will play",
+          "were playing",
+          "play",
+          "are playing"
+        ],
+        "a": 1,
+        "ex": "গতকাল পাঁচটা অতীতের নির্দিষ্ট সময়, তাই were playing।"
+      },
+      {
+        "q": "I ___ you tomorrow.",
+        "o": [
+          "called",
+          "am calling",
+          "was calling",
+          "will call"
+        ],
+        "a": 3,
+        "ex": "tomorrow ভবিষ্যৎ বোঝায়, তাই will call।"
+      },
+      {
+        "q": "We ___ lunch when the power went off.",
+        "o": [
+          "had",
+          "were having",
+          "have",
+          "will have"
+        ],
+        "a": 1,
+        "ex": "বিদ্যুৎ যাওয়ার মুহূর্তে খাওয়া চলছিল, তাই were having।"
+      }
+    ],
+    "multi": [
+      {
+        "stmts": [
+          "Past Continuous-এ was/were থাকে।",
+          "Future Simple-এ will-এর পরে verb-এর ing বসে।",
+          "Past Continuous অতীতের একটা নির্দিষ্ট সময়ে চলা কাজ বোঝায়।"
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও ii",
+          "i ও iii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "a": 1,
+        "ex": "ii ভুল, কারণ will-এর পরে verb-এর base form বসে।"
+      },
+      {
+        "stmts": [
+          "'I will go home.' বাক্যে go মূল রূপে আছে।",
+          "'Was she reading?' প্রশ্নে Was বাক্যের শুরুতে বসেছে।",
+          "'They not will come' সঠিক নেতিবাচক বাক্য।"
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও ii",
+          "i ও iii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "a": 0,
+        "ex": "iii ভুল, সঠিক হবে 'They will not come.'"
+      }
+    ],
+    "shared": {
+      "stem": "রাকিব গতকাল বিকেল পাঁচটায় মাঠে ফুটবল খেলছিল। তখন তার মা রান্নাঘরে রান্না করছিলেন। আগামী সপ্তাহে তারা সবাই মিলে বনভোজনে যাবে।",
+      "items": [
+        {
+          "q": "গতকাল বিকেল পাঁচটায় রাকিব কী করছিল?",
+          "o": [
+            "ঘুমাচ্ছিল",
+            "ফুটবল খেলছিল",
+            "বাড়ি ফিরছিল",
+            "পড়ছিল"
+          ],
+          "a": 1,
+          "ex": "স্টেমে লেখা আছে, গতকাল পাঁচটায় সে ফুটবল খেলছিল।"
+        },
+        {
+          "q": "'তারা বনভোজনে যাবে' — Future Simple-এ কোনটি সঠিক?",
+          "o": [
+            "They will going on a picnic next week.",
+            "They was going on a picnic next week.",
+            "They will go on a picnic next week.",
+            "They went on a picnic next week."
+          ],
+          "a": 2,
+          "ex": "will + base form: will go।"
+        }
+      ]
+    },
+    "cq": {
+      "stem": "নুসরাত গতকাল সন্ধ্যা সাতটায় হোমওয়ার্ক করছিল। তখন তার ছোট ভাই টেলিভিশন দেখছিল। আগামী শনিবার নুসরাত তার বান্ধবীর বাড়িতে বেড়াতে যাবে।",
+      "parts": [
+        {
+          "k": "ক",
+          "q": "Past Continuous-এর গঠন কী?",
+          "marks": 1,
+          "ans": "was/were + verb + ing।"
+        },
+        {
+          "k": "খ",
+          "q": "'নুসরাত গতকাল সন্ধ্যা সাতটায় হোমওয়ার্ক করছিল' বাক্যটি Past Continuous কেন?",
+          "marks": 2,
+          "ans": "বাক্যে অতীতের একটা নির্দিষ্ট সময় (সন্ধ্যা সাতটা) আছে, আর ঐ সময়ে কাজটা চলছিল। তাই was + verb + ing বসেছে: She was doing her homework at 7 pm yesterday."
+        },
+        {
+          "k": "গ",
+          "q": "'নুসরাত আগামী শনিবার বেড়াতে যাবে' বাক্যটি Future Simple-এ লেখো এবং নেতিবাচক করো।",
+          "marks": 3,
+          "ans": "ধাপ: ভবিষ্যৎ → will + base form (go)। ইতিবাচক: She will go to her friend's house next Saturday. নেতিবাচক: She will not go to her friend's house next Saturday."
+        },
+        {
+          "k": "ঘ",
+          "q": "নুসরাত ও তার ভাই একই সময়ে দুটো কাজ করছিল। এটা Past Continuous দিয়ে বোঝানো হয় কেন? যুক্তি ও সিদ্ধান্ত দাও।",
+          "marks": 4,
+          "ans": "যুক্তি: সন্ধ্যা সাতটায় দুটো কাজই চলছিল, অর্থাৎ একই অতীত মুহূর্তে অসমাপ্ত দুটি কাজ। তুলনা: Past Simple 'did' বললে কাজটা শেষ হয়েছে বোঝাত। সিদ্ধান্ত: একই সময়ে চলা কাজ বোঝাতে দুটো বাক্যেই was/were + verb + ing সঠিক।"
+        }
+      ]
+    },
+    "diag": [
+      {
+        "q": "কোন tense দিয়ে অতীতে চলছিল এমন কাজ বোঝানো হয়?",
+        "o": [
+          "Past Simple",
+          "Past Continuous",
+          "Future Simple",
+          "Present Simple"
+        ],
+        "a": 1,
+        "ex": "was/were + verb + ing দিয়ে অতীতের চলমান কাজ বোঝায়।"
+      },
+      {
+        "q": "Future Simple-এর সূত্র কোনটি?",
+        "o": [
+          "will + verb (base form)",
+          "will + verb + ing",
+          "was + verb + ing",
+          "verb + s"
+        ],
+        "a": 0,
+        "ex": "will-এর পরে verb-এর মূল রূপ বসে।"
+      }
+    ]
+  },
+  "review": {
+    "checks_failed": [],
+    "blind": []
+  }
+}

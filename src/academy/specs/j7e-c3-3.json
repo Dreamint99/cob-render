@@ -1,0 +1,561 @@
+{
+  "id": "j7e-c3-3",
+  "course": "৭ম শ্রেণির English Grammar",
+  "chapter": "The Tense",
+  "lessonNo": "পাঠ ৩",
+  "title": "Present Perfect ও Past Continuous",
+  "next": "অধ্যায়ের যাচাই ও সৃজনশীল অনুশীলন",
+  "checks": [
+    [
+      "3",
+      3,
+      "পাঠ ৩"
+    ],
+    [
+      "26",
+      26,
+      "বইয়ের পৃষ্ঠা — Present Perfect সংজ্ঞা"
+    ],
+    [
+      "28",
+      28,
+      "বইয়ের পৃষ্ঠা — Past Continuous"
+    ],
+    [
+      "3",
+      3,
+      "predict-এর অপশন সংখ্যা"
+    ],
+    [
+      "4",
+      4,
+      "quiz-এর অপশন সংখ্যা"
+    ],
+    [
+      "8 * 60 + 10 - 8 * 60",
+      10,
+      "timeline: আটটা দশ = আটটা থেকে ১০ মিনিট পরে"
+    ],
+    [
+      "4",
+      4,
+      "MCQ সংখ্যা (ঠিক ৪টা)"
+    ],
+    [
+      "2",
+      2,
+      "multi, shared, diag — প্রতিটায় ঠিক ২টা"
+    ],
+    [
+      "15",
+      15,
+      "দৃশ্য সংখ্যা"
+    ]
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "ভাবো তো…",
+      "q": "মা জিজ্ঞেস করলেন, 'খাওয়া হয়েছে?' — তুমি কী বলবে?",
+      "vo": "ধরো, মা রান্নাঘর থেকে জিজ্ঞেস করলেন, খাওয়া হয়েছে? তুমি যদি বলো, খেয়েছি — সেটা এক রকম কথা। আর বলো, খাচ্ছিলাম — সেটা আরেক রকম। আজ দেখব, দুটোর তফাত কোথায়।",
+      "frames": 405
+    },
+    {
+      "type": "title",
+      "kicker": "ইংরেজি ব্যাকরণ · ৭ম শ্রেণি · The Tense",
+      "title": "Present Perfect ও Past Continuous",
+      "formula": "have/has + V3 | was/were + V-ing",
+      "sub": "একটা কাজ শেষ, একটা কাজ চলছিল — তফাতটা ধরবে কীভাবে?",
+      "vo": "আজকের পাঠ Present Perfect আর Past Continuous। দুটোই অতীতের কথা বলে, কিন্তু দুটোর ঢং আলাদা। একটা বলে কাজ শেষ হয়ে গেছে। আরেকটা বলে কাজ তখন চলছিল।",
+      "frames": 364
+    },
+    {
+      "type": "predict",
+      "q": "'হোমওয়ার্ক শেষ করেছি, এখন দেখাতে পারি' — কোনটা?",
+      "o": [
+        "I have done my homework.",
+        "I was doing my homework.",
+        "I am doing my homework."
+      ],
+      "a": 0,
+      "hold": 120,
+      "vo": "থামো, আগে নিজে ভাবো। তোমার হোমওয়ার্ক শেষ, এখন সেটা দেখাতে পারো। ইংরেজিতে কোন বাক্যটা? তিনটার মধ্যে একটা বেছে নাও। ভাবার জন্য একটু সময় নাও।",
+      "frames": 314
+    },
+    {
+      "type": "grammar",
+      "head": "শেষ হওয়া কাজের গঠন",
+      "lang": "en",
+      "rows": [
+        [
+          "I|s",
+          "have|v",
+          "done|v",
+          "my homework|o"
+        ],
+        [
+          "She|s",
+          "has|v",
+          "done|v",
+          "her homework|o"
+        ]
+      ],
+      "notes": [
+        "I, we, you, they-এর সাথে have",
+        "she, he, it-এর সাথে has — দুটোর পরেই done"
+      ],
+      "vo": "দেখো, have আর has পাশাপাশি বসেছে, তার পরে done। done হলো 'কাজ' শব্দের তৃতীয় রূপ, বইয়ে যাকে বলে past participle, আমরা বলি V3। মনে রাখো, have বা has-এর পরে সবসময় V3 আসে। তাই সঠিক উত্তরটা ছিল I have done।",
+      "frames": 565
+    },
+    {
+      "type": "book",
+      "page": 26,
+      "book": "ইংরেজি ব্যাকরণ — ৭ম শ্রেণি",
+      "title": "Present Perfect Tense",
+      "marks": [
+        {
+          "phrase": "Present Perfect expresses the completion of an action by now.",
+          "kind": "hl",
+          "note": "এখন পর্যন্ত কাজটা শেষ — এটাই মূল কথা",
+          "n": 1,
+          "c": "y",
+          "at": 0.3,
+          "boxes": [
+            [
+              0.1053,
+              0.3981,
+              0.6508,
+              0.0167
+            ]
+          ],
+          "score": 1.0
+        },
+        {
+          "phrase": "this tense must never be used",
+          "kind": "underline",
+          "note": "নির্দিষ্ট অতীত সময় থাকলে এই tense চলবে না",
+          "n": 2,
+          "c": "r",
+          "at": 0.7,
+          "boxes": [
+            [
+              0.1348,
+              0.511,
+              0.306,
+              0.0129
+            ]
+          ],
+          "score": 1.0
+        }
+      ],
+      "vo": "তোমার ইংরেজি ব্যাকরণ বইটা খোলো, পৃষ্ঠা ছাব্বিশ। প্রথম দাগটা দেখো। সেখানে লেখা, Present Perfect বলে কাজ এখন পর্যন্ত শেষ হয়েছে। এবার দ্বিতীয় দাগ। নির্দিষ্ট অতীত সময় বললে এই tense ব্যবহার হয় না।",
+      "frames": 451,
+      "img": "book/p31.jpg",
+      "ar": 0.7632,
+      "pdf": 31
+    },
+    {
+      "type": "steps",
+      "head": "ধাপে ধাপে: সুপ্তার চিঠি",
+      "given": "সুপ্তা চিঠি লিখে শেষ করেছে। বাক্যটা ইংরেজিতে লেখো।",
+      "lines": [
+        {
+          "t": "Shupta + write + letter",
+          "why": "কাজ: লেখা শেষ হয়েছে"
+        },
+        {
+          "t": "write → written (V3)",
+          "why": "অনিয়মিত ক্রিয়া — V3 মুখস্থ রাখতে হয়"
+        },
+        {
+          "t": "Shupta has written her letter.",
+          "why": "Shupta একজন, তাই has"
+        }
+      ],
+      "vo": "ধাপে ধাপে করি। সুপ্তা চিঠি লিখে শেষ করেছে, তাই কাজটা এখন শেষ। লেখা ক্রিয়ার তৃতীয় রূপ হলো written। এটা আলাদা করে মুখস্থ রাখতে হয়। সুপ্তা একজন, তাই has বসল। সুপ্তা has written her letter।",
+      "frames": 486
+    },
+    {
+      "type": "mistake",
+      "head": "সাবধান!",
+      "wrong": "I have seen him yesterday.",
+      "right": "I saw him yesterday.",
+      "why": "'yesterday' নির্দিষ্ট অতীত সময়; এখানে have seen নয়, saw বসবে।",
+      "vo": "সাবধান! অনেকে ভাবে, কাল দেখেছি মানেই have seen। এটা ভুল। যেখানে yesterday বা গতকাল বলা থাকে, সেখানে Present Perfect চলে না। সঠিক বাক্য: I saw him yesterday।",
+      "frames": 401
+    },
+    {
+      "type": "grammar",
+      "head": "চলতে থাকা কাজের গঠন",
+      "lang": "en",
+      "rows": [
+        [
+          "I|s",
+          "was|v",
+          "eating|v",
+          "dinner|o",
+          "when you called|x"
+        ],
+        [
+          "They|s",
+          "were|v",
+          "playing|v",
+          "football|o"
+        ]
+      ],
+      "notes": [
+        "I, he, she, it-এর সাথে was",
+        "you, we, they-এর সাথে were — তারপর ing-যুক্ত ক্রিয়া"
+      ],
+      "vo": "এখন Past Continuous-এর গঠন দেখো। was বা were, তারপর ক্রিয়ার সঙ্গে ing। আমি, সে, এটা — এদের সাথে was। তুমি, আমরা, তারা — এদের সাথে were। 'খাচ্ছিলাম' বলার মানে, কাজটা তখন চলছিল, শেষ হয়নি।",
+      "frames": 547
+    },
+    {
+      "type": "timeline",
+      "head": "একটা রাতের ঘটনা",
+      "events": [
+        {
+          "y": "রাত আটটা",
+          "t": "খাচ্ছিলাম",
+          "d": "আমি ভাত খাচ্ছিলাম — লম্বা কাজ"
+        },
+        {
+          "y": "আটটা দশ",
+          "t": "ফোন এলো",
+          "d": "ঠিক তখন ফোন বাজল — হঠাৎ ঘটনা"
+        }
+      ],
+      "vo": "রাত আটটায় আমি ভাত খাচ্ছিলাম। খাওয়া তখনো চলছিল। ঠিক তখন ফোন বাজল। লম্বা কাজটা Past Continuous-এ যায়, আর হঠাৎ ঘটনাটা Past Simple-এ। তাই বলবে, I was eating when the phone rang।",
+      "frames": 441
+    },
+    {
+      "type": "book",
+      "page": 28,
+      "book": "ইংরেজি ব্যাকরণ — ৭ম শ্রেণি",
+      "title": "Past Continuous Tense",
+      "marks": [
+        {
+          "phrase": "Any action that was happening at a certain time in the past",
+          "kind": "hl",
+          "note": "অতীতের নির্দিষ্ট সময়ে চলছিল এমন কাজ",
+          "n": 1,
+          "c": "g",
+          "at": 0.3,
+          "boxes": [
+            [
+              0.2182,
+              0.4043,
+              0.6056,
+              0.0163
+            ]
+          ],
+          "score": 1.0
+        }
+      ],
+      "vo": "তোমার ইংরেজি ব্যাকরণ বইটা খোলো, পৃষ্ঠা আটাশ। প্রথম দাগটা Past Continuous-এর সংজ্ঞা। অতীতের কোনো নির্দিষ্ট সময়ে যে কাজ চলছিল। নিচের বাক্সে গঠনটা লেখা আছে। সাবজেক্ট, তারপর was বা were, তারপর ing।",
+      "frames": 500,
+      "img": "book/p33.jpg",
+      "ar": 0.7632,
+      "pdf": 33
+    },
+    {
+      "type": "story",
+      "title": "লোডশেডিংয়ের রাতে",
+      "kind": "fiction",
+      "panels": [
+        {
+          "text": "রহিম তখন রাতের খাবার খাচ্ছিল।",
+          "draw": "home"
+        },
+        {
+          "text": "হঠাৎ লোডশেডিং — সব আলো নিভে গেল।",
+          "draw": "bolt"
+        },
+        {
+          "text": "বাবা বললেন, 'খেয়েছ?' রহিম বলল, 'খাচ্ছিলাম বাবা।'",
+          "draw": "person"
+        },
+        {
+          "text": "আলো ফিরলে রহিম বলল, 'এখন খাওয়া শেষ করেছি।'",
+          "draw": "check"
+        }
+      ],
+      "lesson": "চলতে থাকা কাজে was/were, শেষ হওয়া কাজে have/has।",
+      "lessonAt": 0.8,
+      "vo": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। এটা একটা কাল্পনিক গল্প। রাতে রহিম ভাত খাচ্ছিল, হঠাৎ লোডশেডিং হলো। বাবা জিজ্ঞেস করলেন, খেয়েছ? রহিম বলল, খাচ্ছিলাম বাবা। আলো ফিরলে সে বলল, এখন খাওয়া শেষ করেছি। গল্পটা থেকে মনে রাখো: চলতে থাকা কাজে was বা were, আর শেষ হওয়া কাজে have বা has।",
+      "frames": 726
+    },
+    {
+      "type": "quizQ",
+      "q": "Ruma ___ TV when the power went off. (watch)",
+      "o": [
+        "has watched",
+        "was watching",
+        "is watching",
+        "watch"
+      ],
+      "a": 1,
+      "hold": 150,
+      "vo": "এবার তোমার পালা। রুমা টিভি দেখছিল, ঠিক তখন বিদ্যুৎ চলে গেল। শূন্যস্থানে কোন রূপটা বসবে? একটু ভাবো। উত্তর দেওয়ার জন্য সময় নাও।",
+      "frames": 284
+    },
+    {
+      "type": "quizA",
+      "q": "Ruma ___ TV when the power went off. (watch)",
+      "o": [
+        "has watched",
+        "was watching",
+        "is watching",
+        "watch"
+      ],
+      "a": 1,
+      "ex": "কাজটা তখন চলছিল — তাই was + watching",
+      "vo": "সঠিক উত্তর খ, was watching। বিদ্যুৎ যাওয়ার সময় রুমার টিভি দেখা চলছিল। has watched লিখলে তুমি শেষ হওয়া কাজ ধরেছ, যেটা এখানে মেলে না।",
+      "frames": 323
+    },
+    {
+      "type": "recap",
+      "items": [
+        "Present Perfect: have/has + V3 — এখন পর্যন্ত কাজ শেষ",
+        "নির্দিষ্ট অতীত সময় (yesterday, গতকাল) থাকলে Present Perfect নয়",
+        "Past Continuous: was/were + V-ing — অতীতে কাজটা চলছিল",
+        "হঠাৎ ঘটনা Past Simple-এ, আর লম্বা কাজ Past Continuous-এ"
+      ],
+      "vo": "আজ শিখলাম: have বা has, তারপর V3, মানে এখন পর্যন্ত কাজ শেষ। was বা were, তারপর ing, মানে অতীতে কাজটা চলছিল। দুটোর তফাতটা মনে রাখো।",
+      "frames": 402
+    },
+    {
+      "type": "outro",
+      "head": "পরের পাঠ: অধ্যায়ের যাচাই ও সৃজনশীল অনুশীলন",
+      "vo": "পরের পাঠে সব tense একসাথে যাচাই করব, আর একটা ছোট সৃজনশীল অনুশীলন করব। আজকের গঠনগুলো মনে থাকলে ওটা সহজ লাগবে।",
+      "frames": 263
+    }
+  ],
+  "page": {
+    "lede": "এই পাঠ শেষে তুমি Present Perfect আর Past Continuous চিনে ঠিক জায়গায় বসাতে পারবে।",
+    "explain": [
+      "Present Perfect বলে, কাজটা এখন পর্যন্ত শেষ হয়েছে, আর তার ফল এখনো আছে। যেমন, 'আমি হোমওয়ার্ক শেষ করেছি' — এখন খাতা আমার হাতে, দেখাতে পারি। এখানে কখন শেষ হলো তা জরুরি নয়, জরুরি হলো এখনকার অবস্থা।",
+      "কিন্তু কোনো নির্দিষ্ট অতীত সময় বললে, যেমন yesterday বা গতকাল, তখন Present Perfect চলে না। বইয়ে এটাই স্পষ্ট বলা আছে।",
+      "Past Continuous বলে, অতীতের কোনো একটা সময়ে কাজ চলছিল। যেমন, রাত আটটায় আমি ভাত খাচ্ছিলাম। কাজটা তখন শুরু হয়েছিল এবং তখনো শেষ হয়নি।",
+      "দুটো tense-এর মধ্যে মূল তফাত হলো, একটা শেষ হওয়া কাজ আর একটা চলতে থাকা কাজ। এই পার্থক্যটা মনে থাকলে বাকিটা সহজ হয়ে যায়।"
+    ],
+    "terms": [
+      {
+        "t": "Present Perfect",
+        "d": "কাজ এখন পর্যন্ত শেষ হয়েছে বোঝায়। গঠন have/has + V3।"
+      },
+      {
+        "t": "Past Participle (V3)",
+        "d": "ক্রিয়ার তৃতীয় রূপ, যা have বা has-এর পরে বসে। যেমন do → done, write → written।"
+      },
+      {
+        "t": "Past Continuous",
+        "d": "অতীতের কোনো নির্দিষ্ট সময়ে কাজ চলছিল, এমন বোঝায়। গঠন was/were + V-ing।"
+      },
+      {
+        "t": "নির্দিষ্ট অতীত সময়",
+        "d": "যেমন yesterday, গতকাল, last week। এগুলো থাকলে Present Perfect বসে না।"
+      }
+    ],
+    "formulas": [
+      "have/has + V3 (past participle)",
+      "was/were + V-ing (চলমান ক্রিয়া)"
+    ],
+    "examples": [
+      {
+        "q": "Shupta ___ (finish) her homework. — সুপ্তা হোমওয়ার্ক শেষ করেছে, এখন বই খুলে দেখাতে পারে।",
+        "steps": [
+          "কাজটা এখন শেষ, তার ফল আছে — তাই Present Perfect",
+          "finish-এর V3 হলো finished",
+          "Shupta একজন, তাই has"
+        ],
+        "ans": "Shupta has finished her homework."
+      },
+      {
+        "q": "When the bell rang, the students ___ (sing) a song. — ঘণ্টা বাজার সময় গান চলছিল।",
+        "steps": [
+          "'ঘণ্টা বাজল' — ছোট হঠাৎ ঘটনা, Past Simple",
+          "গান গাওয়া চলছিল — লম্বা কাজ, Past Continuous",
+          "students-এর জন্য were"
+        ],
+        "ans": "the students were singing."
+      }
+    ],
+    "tips": [
+      "Present Perfect-এ yesterday, last week বা নির্দিষ্ট সাল বসাবে না।",
+      "V3 মুখস্থ রাখো: do → done, write → written, go → gone।",
+      "Past Continuous-এ 'তখন' বা 'ঠিক সেই সময়' ধরনের শব্দ থাকলে সেটা চলতে থাকা কাজের ইঙ্গিত দেয়।"
+    ],
+    "story": {
+      "title": "লোডশেডিংয়ের রাতে",
+      "kind": "fiction",
+      "text": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। এটা একটা কাল্পনিক গল্প। রহিম তার ছোট বাসায় রাতের খাবার খাচ্ছিল। ঠিক তখন লোডশেডিং হয়ে সব আলো নিভে গেল। অন্ধকারে বাবা জিজ্ঞেস করলেন, খেয়েছ? রহিম বলল, খাচ্ছিলাম বাবা। কিছুক্ষণ পর আলো ফিরল। রহিম হেসে বলল, এখন খাওয়া শেষ করেছি। গল্পটা থেকে আমরা দেখলাম, চলতে থাকা কাজে was বা were লাগে, আর শেষ হওয়া কাজে have বা has।",
+      "lesson": "চলতে থাকা কাজে was/were, শেষ হওয়া কাজে have/has।",
+      "source": ""
+    },
+    "mcq": [
+      {
+        "q": "Present Perfect-এর সঠিক গঠন কোনটি?",
+        "o": [
+          "have/has + V1",
+          "was/were + V-ing",
+          "have/has + V3",
+          "will + V1"
+        ],
+        "a": 2,
+        "ex": "have/has-এর পরে V3 (past participle) বসে: have done।"
+      },
+      {
+        "q": "Rahim ___ his lunch. (খাওয়া এখন শেষ, ফল আছে)",
+        "o": [
+          "has finished",
+          "was finishing",
+          "is finishing",
+          "finishes"
+        ],
+        "a": 0,
+        "ex": "কাজটা এখন শেষ — তাই has + finished (V3)।"
+      },
+      {
+        "q": "I ___ my homework when Mom called me.",
+        "o": [
+          "have done",
+          "was doing",
+          "am doing",
+          "do"
+        ],
+        "a": 1,
+        "ex": "মা ডাকার সময় কাজটা চলছিল — তাই was + doing।"
+      },
+      {
+        "q": "Rafi ___ his bag. Now it is ready.",
+        "o": [
+          "was packing",
+          "is packing",
+          "packs",
+          "has packed"
+        ],
+        "a": 3,
+        "ex": "ব্যাগ এখন গোছানো শেষ, ফল আছে — has packed (Present Perfect)।"
+      }
+    ],
+    "multi": [
+      {
+        "stmts": [
+          "Present Perfect-এ কাজটা এখন পর্যন্ত শেষ হয়েছে বোঝায়",
+          "Present Perfect-এ yesterday-র মতো নির্দিষ্ট অতীত সময় বসানো যায়",
+          "Past Continuous-এ অতীতের কোনো সময়ে কাজ চলছিল বোঝায়"
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও ii",
+          "i ও iii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "a": 1,
+        "ex": "i ও iii সঠিক; ii ভুল, কারণ নির্দিষ্ট অতীত সময় থাকলে Present Perfect চলে না।"
+      },
+      {
+        "stmts": [
+          "Past Continuous-এ কাজের ফল বর্তমানে থাকে",
+          "Present Perfect-এর গঠন have/has + V3",
+          "Past Continuous-এর গঠন was/were + V-ing"
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও ii",
+          "i ও iii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "a": 2,
+        "ex": "ii ও iii সঠিক; i ভুল, ফলের কথা Present Perfect-এর বৈশিষ্ট্য।"
+      }
+    ],
+    "shared": {
+      "stem": "সুমি এখন বলছে, 'আমি আমার ছবি আঁকা শেষ করেছি।' আর রিমা বলছে, 'কাল বিকেলে আমি ছবি আঁকছিলাম, তখন বৃষ্টি এলো।'",
+      "items": [
+        {
+          "q": "সুমির বাক্যটি কোন tense?",
+          "o": [
+            "Present Perfect",
+            "Past Continuous",
+            "Present Simple",
+            "Future Simple"
+          ],
+          "a": 0,
+          "ex": "কাজটা শেষ হয়েছে এবং তার ফল এখনো আছে — have finished।"
+        },
+        {
+          "q": "রিমার বাক্যে 'was' কেন?",
+          "o": [
+            "কাজটা এখন শেষ হয়েছে",
+            "কাজটা অতীতের একটা সময়ে চলছিল",
+            "কাজটা ভবিষ্যতে হবে",
+            "কাজটা সবসময় হয়"
+          ],
+          "a": 1,
+          "ex": "কাল বিকেলে ছবি আঁকা চলছিল — তাই was + V-ing।"
+        }
+      ]
+    },
+    "cq": {
+      "stem": "রাত ৮টায় রহিম পড়ছিল। তখন তার বাবা বললেন, 'তুমি কি হোমওয়ার্ক শেষ করেছ?' রহিম বলল, 'হ্যাঁ, আমি হোমওয়ার্ক শেষ করেছি।'",
+      "parts": [
+        {
+          "k": "ক",
+          "q": "'আমি হোমওয়ার্ক শেষ করেছি' — ইংরেজিতে Present Perfect গঠনটি কী?",
+          "marks": 1,
+          "ans": "have/has + V3। যেমন: I have finished my homework."
+        },
+        {
+          "k": "খ",
+          "q": "রহিমের উত্তরে Present Perfect কেন ব্যবহার হলো?",
+          "marks": 2,
+          "ans": "কাজটা এখন শেষ হয়েছে এবং তার ফল এখনো আছে। কোনো নির্দিষ্ট অতীত সময় বলা হয়নি, তাই Present Perfect ঠিক আছে।"
+        },
+        {
+          "k": "গ",
+          "q": "রাত ৮টায় রহিম কী করছিল? Past Continuous-এ লেখো।",
+          "marks": 3,
+          "ans": "প্রদত্ত: রাত ৮টা, রহিম পড়ছিল। সূত্র: was/were + V-ing। উত্তর: Rahim was studying at 8 p.m."
+        },
+        {
+          "k": "ঘ",
+          "q": "'রাত ৮টায় পড়া চলছিল' ও 'হোমওয়ার্ক এখন শেষ' — দুটো বাক্যের tense তুলনা করো।",
+          "marks": 4,
+          "ans": "তুলনা: Past Continuous-এ অতীতের একটা সময়ে কাজ চলছিল। Present Perfect-এ কাজ এখন শেষ এবং তার ফল আছে। সিদ্ধান্ত: একটা চলমান, একটা শেষ — তাই দুটো tense আলাদা।"
+        }
+      ]
+    },
+    "diag": [
+      {
+        "q": "Present Perfect কোন ধরনের কাজ বোঝায়?",
+        "o": [
+          "এখন পর্যন্ত শেষ হওয়া কাজ",
+          "শুধু ভবিষ্যতের কাজ",
+          "একটা নির্দিষ্ট অতীতের সময়ের কাজ",
+          "কোনো অভ্যাসহীন কাজ"
+        ],
+        "a": 0,
+        "ex": "Present Perfect কাজটা এখন পর্যন্ত শেষ হয়েছে, এই অর্থ দেয়।"
+      },
+      {
+        "q": "Past Continuous-এর সঠিক গঠন কোনটি?",
+        "o": [
+          "have/has + V3",
+          "will + V1",
+          "was/were + V-ing",
+          "do/does + V1"
+        ],
+        "a": 2,
+        "ex": "Past Continuous-এ was বা were-এর সাথে ing-যুক্ত ক্রিয়া বসে।"
+      }
+    ]
+  },
+  "review": {
+    "checks_failed": [],
+    "blind": []
+  }
+}

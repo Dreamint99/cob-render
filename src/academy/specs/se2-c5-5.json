@@ -1,0 +1,544 @@
+{
+  "id": "se2-c5-5",
+  "course": "এসএসসি English 2nd Paper (Grammar)",
+  "chapter": "Verbs: Modals",
+  "lessonNo": "পাঠ ৫",
+  "title": "Must, Mustn't ও Need — বাধ্যবাধকতা ও প্রয়োজন",
+  "next": "Should, Ought to ও Modals পুনরালোচনা — পরামর্শ ও মতামত",
+  "checks": [
+    [
+      "19 - 8",
+      11,
+      "তথ্যডেস্ক সকাল ৮টা থেকে সন্ধ্যা ৭টা (২৪ ঘণ্টার ঘড়িতে ১৯) — ১৯ − ৮ = ১১ ঘণ্টা"
+    ],
+    [
+      "1 + 2 + 3 + 4",
+      10,
+      "সৃজনশীল প্রশ্নের ক, খ, গ, ঘ-এর মোট নম্বর ১০"
+    ],
+    [
+      "4",
+      4,
+      "বহুনির্বাচনি প্রতিটি প্রশ্নে ঠিক ৪টা অপশন"
+    ]
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "ভাবো তো…",
+      "q": "'সময়মতো আসতেই হবে' আর 'দেরি করা যাবে না' — ইংরেজিতে একই শব্দ?",
+      "vo": "ধরো, দুটো বাক্য: সময়মতো আসতেই হবে, আর দেরি করা যাবে না। দুটোই নিয়ম, কিন্তু কাজ আলাদা। ইংরেজিতে কি দুটোর জন্য একই শব্দ লাগবে? বলো তো, কী মনে হয়?",
+      "frames": 375
+    },
+    {
+      "type": "title",
+      "kicker": "English Grammar · অধ্যায় ৫ · Modals",
+      "title": "Must, Mustn't ও Need",
+      "formula": "must · mustn't · need to · needn't",
+      "sub": "বাধ্যতা, নিষেধ আর প্রয়োজন — চারটে শব্দ, চারটে আলাদা কাজ",
+      "vo": "আজকের পাঠ মডাল ক্রিয়ার পঞ্চম পাঠ। আজ নিয়ে কথা বলব must, mustn't, need to আর needn't নিয়ে। চারটে শব্দ চার রকম কাজ করে। আগে বাক্যে দেখি, তারপর নিয়ম বানাব।",
+      "frames": 412
+    },
+    {
+      "type": "predict",
+      "q": "'তোমাকে সময়মতো আসতেই হবে' — ইংরেজিতে কোন শব্দ বসবে?",
+      "o": [
+        "must",
+        "mustn't",
+        "needn't"
+      ],
+      "a": 0,
+      "hold": 120,
+      "vo": "থামো, আগে নিজে ভাবো। তোমাকে সময়মতো আসতেই হবে — এটা বাধ্যতা। তাহলে ইংরেজিতে must, mustn't, না needn't? একটা বেছে নাও। উত্তর পরের দৃশ্যেই দেখাচ্ছি।",
+      "frames": 355
+    },
+    {
+      "type": "grammar",
+      "head": "বাধ্যতা, নিষেধ, প্রয়োজন — একই কাঠামো, তিন অর্থ",
+      "rows": [
+        [
+          "You|s",
+          "must|v",
+          "come on time|o"
+        ],
+        [
+          "You|s",
+          "mustn't|v",
+          "be late|x"
+        ],
+        [
+          "You|s",
+          "needn't|v",
+          "bring a pen|o"
+        ]
+      ],
+      "labels": [
+        "বাধ্যতা",
+        "নিষেধ",
+        "প্রয়োজন নেই"
+      ],
+      "notes": [
+        "must — সময়মতো আসতেই হবে (বাধ্যতা)",
+        "mustn't — দেরি করা যাবে না (নিষেধ)",
+        "needn't — কলম আনার দরকার নেই"
+      ],
+      "lang": "en",
+      "vo": "দেখো, প্রথম লাইনে must। You must come on time, মানে সময়মতো আসতেই হবে। এবার must-এর সাথে not জুড়লাম, mustn't। এখন অর্থ নিষেধ, দেরি করা যাবে না। তৃতীয় লাইনে needn't, মানে কলম আনার দরকার নেই। একই কাঠামো, শুধু শব্দ বদলেছে, অর্থও বদলে গেছে।",
+      "frames": 659
+    },
+    {
+      "type": "table",
+      "head": "চার শব্দের এক নজরে তালিকা",
+      "cols": [
+        "শব্দ",
+        "মানে",
+        "পরে কী বসে?",
+        "উদাহরণ"
+      ],
+      "rows": [
+        [
+          "must",
+          "বাধ্যতা (নিয়ম, জরুরি)",
+          "base verb",
+          "You must come on time."
+        ],
+        [
+          "mustn't",
+          "নিষেধ (করা যাবে না)",
+          "base verb",
+          "You mustn't be late."
+        ],
+        [
+          "need to",
+          "দরকার (প্রয়োজনীয়)",
+          "to + base verb",
+          "You need to sign here."
+        ],
+        [
+          "needn't",
+          "প্রয়োজন নেই",
+          "base verb (to ছাড়া)",
+          "You needn't bring a pen."
+        ]
+      ],
+      "hlCol": 1,
+      "note": "must ও mustn't-এর পরে to বসে না",
+      "vo": "টেবিলটা ভালো করে দেখো। must আর mustn't-এর পরে কোনো to বসে না। need to-এর to আছে, তারপর মূল ক্রিয়া। needn't-এর পরেও to নেই। need শব্দটা কখনো পূর্ণ ক্রিয়া হয়, কখনো মডাল। আজ আমরা মডালের রূপ নিয়ে কথা বলছি।",
+      "frames": 480
+    },
+    {
+      "type": "book",
+      "page": 88,
+      "book": "English Grammar and Composition — ৯ম-১০ম শ্রেণি",
+      "title": "Verbs : Modals",
+      "marks": [
+        {
+          "phrase": "to express obligation",
+          "kind": "circle",
+          "c": "r",
+          "note": "বাধ্যতা বোঝাতে must",
+          "n": 1,
+          "at": 0.3,
+          "boxes": [
+            [
+              0.2539,
+              0.5301,
+              0.2194,
+              0.0163
+            ]
+          ],
+          "score": 1.0
+        },
+        {
+          "phrase": "prohibition or something that is not allowed",
+          "kind": "hl",
+          "c": "y",
+          "note": "নিষেধ বা যা করা যাবে না — mustn't",
+          "n": 2,
+          "at": 0.7,
+          "boxes": [
+            [
+              0.7411,
+              0.5301,
+              0.1461,
+              0.0163
+            ],
+            [
+              0.1041,
+              0.5522,
+              0.306,
+              0.0163
+            ]
+          ],
+          "score": 1.0
+        }
+      ],
+      "vo": "তোমার ইংরেজি ব্যাকরণ ও রচনা বইটা খোলো, পৃষ্ঠা অষ্টাশি। প্রথম দাগটা দেখো, to express obligation। বাধ্যতা বোঝাতে must। এবার হলুদ দাগটা, prohibition, মানে নিষেধ। সেখানে mustn't। বইয়ের ভাষাটাই নিজের চোখে মিলিয়ে নাও।",
+      "frames": 525,
+      "img": "book/p93.jpg",
+      "ar": 0.7632,
+      "pdf": 93
+    },
+    {
+      "type": "steps",
+      "head": "উদাহরণ — বাংলা থেকে ইংরেজি",
+      "given": "মা বললেন: 'তোমাকে প্রতিদিন স্কুলে যেতেই হবে।' ইংরেজিতে লেখো।",
+      "lines": [
+        {
+          "t": "মা: যেতেই হবে → বাধ্যতা",
+          "why": "আগে অর্থ ধরো"
+        },
+        {
+          "t": "You [y:must] go",
+          "why": "must + মূল ক্রিয়া, to নেই"
+        },
+        {
+          "t": "… to school every day.",
+          "why": "বাকি অংশ যোগ করো"
+        },
+        {
+          "t": "[g:You must go to school every day.]"
+        }
+      ],
+      "vo": "প্রথম উদাহরণ। মা বললেন, তোমাকে যেতেই হবে। এটা বাধ্যতা, তাই must। must-এর পরে মূল ক্রিয়া, go। সেখানে to লাগাবে না। শেষে পুরো বাক্য: You must go to school every day।",
+      "frames": 433
+    },
+    {
+      "type": "mistake",
+      "head": "সাবধান!",
+      "wrong": "You must to go to school.",
+      "right": "[g:You must go to school.]",
+      "why": "Modal-এর পরে to বসে না; মূল ক্রিয়া (base form) আসে। মডালের কোনো infinitive নেই।",
+      "vo": "সাবধান! অনেকে লেখে, You must to go। এটা ভুল। must-এর পরে to বসে না। বইয়েও লেখা আছে, মডাল ক্রিয়ার কোনো infinitive নেই। তাই to can বা to must বলা হয় না।",
+      "frames": 401
+    },
+    {
+      "type": "compare",
+      "head": "mustn't বনাম needn't",
+      "left": {
+        "title": "ভুল ধারণা",
+        "items": [
+          "mustn't মানে: দরকার নেই",
+          "needn't মানে: করা যাবে না",
+          "দুটো একই অর্থের"
+        ],
+        "tone": "bad"
+      },
+      "right": {
+        "title": "সঠিক",
+        "items": [
+          "mustn't = নিষেধ, করা যাবে না",
+          "needn't = দরকার নেই, করতে হবে না",
+          "দুটো সম্পূর্ণ আলাদা অর্থ"
+        ],
+        "tone": "good"
+      },
+      "vo": "অনেকে এখানে ভুল করে। ভাবে mustn't আর needn't একই। আসলে mustn't মানে নিষেধ, করা যাবে না। needn't মানে দরকার নেই, করতে হবে না। মনে রাখো: একটায় দরজা বন্ধ, অন্যটায় শুধু ছাড়।",
+      "frames": 440
+    },
+    {
+      "type": "story",
+      "title": "রাফির ক্লাসের দিন",
+      "kind": "fiction",
+      "panels": [
+        {
+          "text": "রাফি ক্লাস নাইনে পড়ে। স্যার বললেন, 'Rafi, you mustn't use your phone in class.' রাফি বুঝল, এটা নিষেধ।",
+          "draw": [
+            "person",
+            "phone"
+          ]
+        },
+        {
+          "text": "স্যার আরও বললেন, 'You needn't bring a pen tomorrow.' অর্থাৎ কলম আনার দরকার নেই।",
+          "draw": "pen"
+        },
+        {
+          "text": "রাফি ভাবল, নিষেধে mustn't, আর দরকার না থাকলে needn't। দুটো এক জিনিস নয়।",
+          "draw": "book"
+        }
+      ],
+      "lesson": "mustn't = নিষেধ, needn't = প্রয়োজন নেই — দুটো এক নয়।",
+      "lessonAt": 0.8,
+      "vo": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। এটা একটা কাল্পনিক গল্প। রাফি ক্লাস নাইনে পড়ে। স্যার বললেন, ক্লাসে ফোন ব্যবহার নিষেধ, তাই mustn't। পরে বললেন কলম আনার দরকার নেই, তাই needn't। গল্পটা থেকে শিখলাম, নিষেধে mustn't, দরকার না থাকলে needn't।",
+      "frames": 577
+    },
+    {
+      "type": "quizQ",
+      "q": "একজন শিক্ষক বললেন: 'Students ___ use mobile phones in the exam hall.' খালি জায়গায় কোনটি বসবে?",
+      "o": [
+        "must",
+        "needn't",
+        "mustn't",
+        "need to"
+      ],
+      "a": 2,
+      "hold": 150,
+      "vo": "এবার তোমার পালা। পরীক্ষার হলে মোবাইল ফোন ব্যবহার করা যাবে না। খালি জায়গায় কোন শব্দ বসবে? চারটা অপশন থেকে বেছে নাও। উত্তর ভাবার জন্য একটু সময় নাও।",
+      "frames": 314
+    },
+    {
+      "type": "quizA",
+      "q": "একজন শিক্ষক বললেন: 'Students ___ use mobile phones in the exam hall.' খালি জায়গায় কোনটি বসবে?",
+      "o": [
+        "must",
+        "needn't",
+        "mustn't",
+        "need to"
+      ],
+      "a": 2,
+      "ex": "নিষেধ বোঝায় mustn't। needn't বসালে অর্থ হয় 'ফোন ব্যবহারের দরকার নেই'।",
+      "vo": "সঠিক উত্তর গ, mustn't। নিষেধ বোঝাতে mustn't। needn't বা need to বসালে অর্থ বদলে যায়, তাই সাবধান।",
+      "frames": 245
+    },
+    {
+      "type": "recap",
+      "items": [
+        "must = বাধ্যতা; mustn't = নিষেধ",
+        "need to = দরকার; needn't = দরকার নেই",
+        "মডালের পরে to নেই — base form বসে",
+        "অনুমানে must be; অসম্ভব হলে can't be"
+      ],
+      "vo": "আজ শিখলাম চারটে কথা। must মানে বাধ্যতা, mustn't মানে নিষেধ। need to মানে দরকার, needn't মানে দরকার নেই। মডালের পরে to বসে না। আর অনুমানে must be, অসম্ভব হলে can't be।",
+      "frames": 479
+    },
+    {
+      "type": "outro",
+      "head": "পরের পাঠ: Should, Ought to — পরামর্শ ও মতামত",
+      "vo": "পরের পাঠে দেখব, কাউকে পরামর্শ দিতে should আর ought to কীভাবে কাজ করে। আজকের পাতাগুলো একবার খুলে দেখে নিও।",
+      "frames": 249
+    }
+  ],
+  "page": {
+    "lede": "এই পাঠ শেষে তুমি must, mustn't, need to আর needn't আলাদা করে চিনে বাক্যে সঠিক জায়গায় বসাতে পারবে।",
+    "explain": [
+      "Must হলো এমন modal, যা বাধ্যবাধকতা বোঝায়। কেউ নিয়ম বা দায়িত্বের কারণে কাজটি করতে বাধ্য, তখন must বসে। যেমন: You must submit your essays tomorrow.",
+      "Mustn't মানে must not। এটা নিষেধ বোঝায়, অর্থাৎ কাজটি করা যাবে না বা অনুমোদিত নয়। যেমন: You mustn't copy from any book.",
+      "Need দুটো কাজ করে। পূর্ণ ক্রিয়া হিসেবে need, needs, needed হয়। আবার modal হিসেবে needn't আসে, তখন তার পরে to বসে না। Need to দিয়ে বোঝায় কাজটা দরকারী, আর needn't দিয়ে বোঝায় কাজটা দরকার নেই।",
+      "Must দিয়ে অনুমানও করা যায়। কোনো ঘটনার যৌক্তিক সিদ্ধান্ত বোঝাতে must be বলা হয়, আর অসম্ভব মনে হলে can't be। যেমন: He must be crazy। It can't be true।"
+    ],
+    "terms": [
+      {
+        "t": "বাধ্যবাধকতা (Obligation)",
+        "d": "নিয়ম বা দায়িত্বের কারণে কিছু করতেই হওয়া। বোঝাতে must ব্যবহার হয়।"
+      },
+      {
+        "t": "নিষেধ (Prohibition)",
+        "d": "কাজটি করা যাবে না বা অনুমোদিত নয়। বোঝাতে mustn't ব্যবহার হয়।"
+      },
+      {
+        "t": "প্রয়োজন (Necessity)",
+        "d": "কাজটি করা দরকার। বোঝাতে need to ব্যবহার হয়।"
+      },
+      {
+        "t": "প্রয়োজন নেই (Absence of obligation)",
+        "d": "কাজটি করার দরকার নেই। বোঝাতে needn't (to ছাড়া) ব্যবহার হয়।"
+      },
+      {
+        "t": "যৌক্তিক অনুমান (Deduction)",
+        "d": "ঘটনা দেখে সবচেয়ে যুক্তিসংগত সিদ্ধান্ত। must be বা can't be ব্যবহার হয়।"
+      }
+    ],
+    "formulas": [
+      "must + base verb (to ছাড়া)",
+      "mustn't = must not + base verb",
+      "need to + base verb (দরকার)",
+      "needn't + base verb (to ছাড়া) — প্রয়োজন নেই"
+    ],
+    "examples": [
+      {
+        "q": "খালি জায়গায় বসাও: 'You ___ pay the fee now; it has already been paid.'",
+        "steps": [
+          "ফি আগেই দেওয়া হয়েছে, তাই এখন কাজটির দরকার নেই।",
+          "দরকার নেই বোঝায় needn't।",
+          "to ছাড়া মূল ক্রিয়া pay বসে।"
+        ],
+        "ans": "needn't"
+      },
+      {
+        "q": "'It is necessary for you to finish the homework.' বাক্যটি need to দিয়ে লেখো।",
+        "steps": [
+          "necessary মানে দরকার।",
+          "দরকার বোঝাতে need to।",
+          "মূল ক্রিয়া finish, তার আগে to আছে।"
+        ],
+        "ans": "You need to finish the homework."
+      }
+    ],
+    "tips": [
+      "Must বা mustn't-এর পরে to বসাবে না। You must go সঠিক, You must to go ভুল।",
+      "Mustn't আর needn't এক নয়। mustn't নিষেধ, needn't দরকার নেই। প্রশ্নে আগে বোঝো বাক্যটা নিষেধ না কি ছাড়।",
+      "অনুমান বোঝাতে must be বা can't be। নিষেধের mustn't এখানে ব্যবহার হয় না।"
+    ],
+    "story": {
+      "title": "সাইফের স্যান্ডেল",
+      "kind": "fiction",
+      "text": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। এটা একটা কাল্পনিক গল্প। সাইফ নবম শ্রেণিতে পড়ে। বন্ধু তানভীর বলল, 'Saif, you must come early tomorrow, the sports teacher will check attendance.' সাইফ বুঝল, এটা বাধ্যতা, তাকে আগে আসতেই হবে। পরদিন স্যার বললেন, 'Students mustn't leave the field before the bell.' অর্থাৎ ঘণ্টা না পড়লে মাঠ ছাড়া নিষেধ। তারপর স্যার বললেন, 'You needn't bring your shoes today, sandals are fine.' সাইফ হেসে স্যান্ডেল পরেই এল। গল্পটা থেকে শিখলাম, বাধ্যতা আর নিষেধে must বসে, কিন্তু দরকার না থাকলে needn't।",
+      "lesson": "বাধ্যতায় must, নিষেধে mustn't, আর দরকার না থাকলে needn't বসে।",
+      "source": ""
+    },
+    "mcq": [
+      {
+        "q": "Rahim ___ wear the school uniform. (স্কুলে ইউনিফর্ম পরা বাধ্যতামূলক)",
+        "o": [
+          "must",
+          "mustn't",
+          "needn't",
+          "can't"
+        ],
+        "a": 0,
+        "ex": "বাধ্যতা বোঝায় must।"
+      },
+      {
+        "q": "You ___ go to the doctor; the fever is gone now.",
+        "o": [
+          "must",
+          "mustn't",
+          "needn't",
+          "can't"
+        ],
+        "a": 2,
+        "ex": "জ্বর সেরে গেছে, তাই যাওয়ার দরকার নেই — needn't।"
+      },
+      {
+        "q": "It ___ be Habib; he is in Chittagong now.",
+        "o": [
+          "must",
+          "can't",
+          "mustn't",
+          "needn't"
+        ],
+        "a": 1,
+        "ex": "হাবিব চট্টগ্রামে আছে, তাই এটা হওয়া অসম্ভব — can't be।"
+      },
+      {
+        "q": "The doctor says Rima ___ smoke at all.",
+        "o": [
+          "needn't",
+          "need to",
+          "must",
+          "mustn't"
+        ],
+        "a": 3,
+        "ex": "ডাক্তার নিষেধ করছেন, তাই mustn't।"
+      }
+    ],
+    "multi": [
+      {
+        "stmts": [
+          "Must দিয়ে বাধ্যতা বোঝায়।",
+          "Mustn't দিয়ে প্রয়োজন নেই বোঝায়।",
+          "Need to দিয়ে দরকার বোঝায়।"
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও ii",
+          "i ও iii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "a": 1,
+        "ex": "ii ভুল — প্রয়োজন নেই বোঝায় needn't, mustn't নয়।"
+      },
+      {
+        "stmts": [
+          "Must-এর কোনো অতীত রূপ নেই।",
+          "Mustn't দিয়ে কাজটি করা নিষেধ বোঝায়।",
+          "Needn't দিয়ে নিষেধ বোঝায়।"
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও ii",
+          "i ও iii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "a": 0,
+        "ex": "iii ভুল — needn't প্রয়োজন নেই বোঝায়, নিষেধ নয়।"
+      }
+    ],
+    "shared": {
+      "stem": "একটি স্কুলের নোটিশ: 'সব অংশগ্রহণকারীকে সকাল ৯টার মধ্যে নিবন্ধন শেষ করতে হবে। স্বেচ্ছাসেবকরা সন্ধ্যা ৬টার আগে স্থান ছাড়তে পারবেন না। তথ্যডেস্ক সকাল ৮টা থেকে সন্ধ্যা ৭টা পর্যন্ত খোলা থাকবে।'",
+      "items": [
+        {
+          "q": "তথ্যডেস্ক কত ঘণ্টা খোলা থাকবে?",
+          "o": [
+            "10 ঘণ্টা",
+            "11 ঘণ্টা",
+            "12 ঘণ্টা",
+            "13 ঘণ্টা"
+          ],
+          "a": 1,
+          "ex": "সন্ধ্যা ৭টা = ১৯ (২৪ ঘণ্টার ঘড়ি); ১৯ − ৮ = ১১ ঘণ্টা।"
+        },
+        {
+          "q": "নোটিশ অনুযায়ী স্বেচ্ছাসেবকদের বিষয়ে সঠিক বাক্য কোনটি?",
+          "o": [
+            "Volunteers needn't leave before 6 p.m.",
+            "Volunteers must leave at 9 a.m.",
+            "Volunteers mustn't leave before 6 p.m.",
+            "Volunteers need to register by 9 a.m."
+          ],
+          "a": 2,
+          "ex": "স্বেচ্ছাসেবকরা সন্ধ্যা ৬টার আগে স্থান ছাড়তে পারবেন না — mustn't।"
+        }
+      ]
+    },
+    "cq": {
+      "stem": "স্কুল মিলনায়তনে একটি নোটিশ: 'All students must wear their ID cards. Students mustn't use mobile phones during the exam. Students needn't bring their lunch boxes on the exam day.' রিফাত নোটিশটা পড়ে ভাবছে, কোনটি বাধ্যতা, কোনটি নিষেধ আর কোনটি প্রয়োজন নেই।",
+      "parts": [
+        {
+          "k": "ক",
+          "q": "Must-এর ব্যবহার কী? একটি উদাহরণ দাও।",
+          "marks": 1,
+          "ans": "Must বাধ্যবাধকতা বোঝায়। উদাহরণ: All students must wear their ID cards."
+        },
+        {
+          "k": "খ",
+          "q": "Mustn't ও needn't-এর পার্থক্য বুঝিয়ে লেখো।",
+          "marks": 2,
+          "ans": "Mustn't নিষেধ (করা যাবে না): mustn't use mobile phones। Needn't প্রয়োজন নেই (করার দরকার নেই): needn't bring lunch boxes। দুটোর অর্থ আলাদা।"
+        },
+        {
+          "k": "গ",
+          "q": "রিফাতের স্যার বললেন, 'You need to submit the form by Monday.' বাক্যটি must দিয়ে লেখো।",
+          "marks": 3,
+          "ans": "প্রদত্ত: You need to submit the form by Monday.\nসূত্র: need to + verb → must + verb (একই বাধ্যতা)\nসমাধান: You must submit the form by Monday."
+        },
+        {
+          "k": "ঘ",
+          "q": "নোটিশের তিনটি বাক্যের মধ্যে কোনটি সবচেয়ে কঠোর নিয়ম? যুক্তি দিয়ে বিশ্লেষণ করো।",
+          "marks": 4,
+          "ans": "তুলনা: must wear ID — বাধ্যতা; needn't bring lunch boxes — ছাড়; mustn't use mobile phones — সরাসরি নিষেধ। সিদ্ধান্ত: mustn't use mobile phones বাক্যটি সবচেয়ে কঠোর, কারণ এখানে কাজটি একেবারেই অনুমোদিত নয়।"
+        }
+      ]
+    },
+    "diag": [
+      {
+        "q": "'তোমার জ্বর খুব বেশি — তোমাকে ডাক্তার দেখাতেই হবে।' খালি জায়গায় কোনটি বসবে? 'You ___ see a doctor.'",
+        "o": [
+          "mustn't",
+          "needn't",
+          "must",
+          "can"
+        ],
+        "a": 2,
+        "ex": "বাধ্যতা বোঝাতে must।"
+      },
+      {
+        "q": "কোন বাক্যটি ব্যাকরণগতভাবে সঠিক?",
+        "o": [
+          "You must to go.",
+          "You must go.",
+          "You musts go.",
+          "You must goes."
+        ],
+        "a": 1,
+        "ex": "Must-এর পরে to ও -s বসে না; base form go আসে।"
+      }
+    ]
+  },
+  "review": {
+    "checks_failed": [],
+    "blind": []
+  }
+}

@@ -1,0 +1,602 @@
+{
+  "id": "se1-c4-1",
+  "course": "এসএসসি English 1st Paper (English for Today)",
+  "chapter": "Events and Festivals",
+  "lessonNo": "পাঠ ১",
+  "title": "Mother's Day — মায়ের প্রতি সম্মান",
+  "next": "May Day — আট ঘণ্টা কর্মদিবসের সংগ্রাম",
+  "no": 1,
+  "map": [
+    "Mother's Day",
+    "May Day",
+    "International Mother Language Day ১",
+    "International Mother Language Day ২",
+    "Independence Day",
+    "Pahela Boishakh"
+  ],
+  "checks": [
+    [
+      "2",
+      2,
+      "মে মাসের দ্বিতীয় রবিবার — 'দ্বিতীয়' = ২"
+    ],
+    [
+      "1914",
+      1914,
+      "Mother's Day-কে আমেরিকায় প্রথম আনুষ্ঠানিক ছুটি ঘোষণার বছর (পাঠ্যবই)"
+    ],
+    [
+      "2026 - 1914",
+      112,
+      "১৯১৪ থেকে ২০২৬ পর্যন্ত ১১২ বছর (ধাপের হিসাব)"
+    ],
+    [
+      "1914 - 1905",
+      9,
+      "ভুল অপশন ১৯০৫ — ১৯১৪ নয়, ফারাক ৯"
+    ],
+    [
+      "1914 - 1910",
+      4,
+      "ভুল অপশন ১৯১০ — ১৯১৪ নয়, ফারাক ৪"
+    ],
+    [
+      "1914 - 1872",
+      42,
+      "ভুল অপশন ১৮৭২ — ১৯১৪ নয়, ফারাক ৪২"
+    ],
+    [
+      "4 * 30",
+      120,
+      "cq গ: দৈনিক ৪ ঘণ্টা × ৩০ দিন = ১২০ ঘণ্টা"
+    ]
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "ভাবো তো…",
+      "q": "মা রোজ রাঁধেন, তুমি কবে ধন্যবাদ দিয়েছ?",
+      "stage": {
+        "zoom": 1.35,
+        "lanes": [
+          560
+        ],
+        "ground": "none",
+        "ents": [
+          {
+            "id": "m",
+            "kind": "person",
+            "x": 520,
+            "y": 560,
+            "label": "মা"
+          },
+          {
+            "id": "c",
+            "kind": "person",
+            "x": 760,
+            "y": 560,
+            "label": "তুমি"
+          }
+        ]
+      },
+      "vo": "ভাবো তো, মা রোজ ভোরে উঠে রান্না করেন। রাতে সবার শেষে ঘুমান। তুমি কি কখনো তাঁকে আলাদা করে ধন্যবাদ দিয়েছ? আজ দেখব, পৃথিবীতে মায়ের জন্য একটা বিশেষ দিন কেন পালন হয়।",
+      "frames": 393
+    },
+    {
+      "type": "title",
+      "kicker": "ইংরেজি · অধ্যায় ৪ · Events and Festivals",
+      "title": "Mother's Day — মায়ের সম্মান",
+      "sub": "একটা দিন, একটা ধন্যবাদ, আর অনেক ইতিহাস",
+      "vo": "আজকের পাঠ Mother's Day, বাংলায় মায়ের প্রতি সম্মান। এখানে পাবে একটা সময়রেখা, একটা ছোট্ট গল্প, আর কিছু নতুন শব্দ। সব এক এক করে দেখব।",
+      "frames": 339
+    },
+    {
+      "type": "predict",
+      "q": "বেশির ভাগ দেশে মায়ের দিবস কখন পালিত হয়?",
+      "o": [
+        "১ জানুয়ারি",
+        "মে মাসের দ্বিতীয় রবিবার",
+        "২১ ফেব্রুয়ারি"
+      ],
+      "a": 1,
+      "hold": 120,
+      "vo": "আগে নিজে একটা অনুমান করো। বেশির ভাগ দেশে মায়ের দিবস কখন পালিত হয়? প্রথম অপশন, এক জানুয়ারি। দ্বিতীয়টা, মে মাসের দ্বিতীয় রবিবার। তৃতীয়টা, একুশে ফেব্রুয়ারি। মনে মনে একটা বেছে নাও।",
+      "frames": 448
+    },
+    {
+      "type": "timeline",
+      "head": "Mother's Day — ঘটনাক্রম",
+      "events": [
+        {
+          "y": "গ্রিক পুরাণ",
+          "t": "রিয়া",
+          "d": "দেবতাদের মা",
+          "icon": "person"
+        },
+        {
+          "y": "১৯১৪",
+          "t": "প্রথম সরকারি ছুটি",
+          "d": "মার্কিন যুক্তরাষ্ট্রে ঘোষণা",
+          "icon": "flag"
+        },
+        {
+          "y": "এখন",
+          "t": "দ্বিতীয় রবিবার",
+          "d": "মে মাসের, বেশির ভাগ দেশে",
+          "icon": "heart"
+        }
+      ],
+      "vo": "এবার উত্তর মিলিয়ে নাও। বেশির ভাগ দেশে এখন Mother's Day পড়ে মে মাসের দ্বিতীয় রবিবারে। এবার পেছনে তাকাও। গ্রিক পুরাণে দেবতাদের মা ছিলেন রিয়া। উনিশ শো চৌদ্দ সালে আমেরিকায় এটাকে প্রথম আনুষ্ঠানিক ছুটির দিন হিসেবে ঘোষণা করা হয়।",
+      "frames": 505
+    },
+    {
+      "type": "map",
+      "head": "কোথায়, কীভাবে?",
+      "view": "world",
+      "pins": [
+        {
+          "lon": -95,
+          "lat": 38,
+          "t": "মার্কিন যুক্তরাষ্ট্র",
+          "c": "y",
+          "at": 0.3
+        },
+        {
+          "place": "লন্ডন",
+          "t": "যুক্তরাজ্য",
+          "c": "p",
+          "at": 0.65,
+          "side": "r"
+        }
+      ],
+      "focus": [
+        -30,
+        40,
+        1.2,
+        0.1
+      ],
+      "note": "সব দেশে একই দিন নয়",
+      "vo": "এবার পৃথিবীর মানচিত্রে দেখো। প্রথম পিনটা মার্কিন যুক্তরাষ্ট্র, যেখানে এই দিনকে সরকারি ছুটির স্বীকৃতি দেওয়া হয়েছিল। দ্বিতীয় পিনটা লন্ডন। যুক্তরাজ্যে এই দিনটা মে মাসের দ্বিতীয় রবিবারে নয়। তাই সব দেশে একই তারিখ ধরো না।",
+      "frames": 487
+    },
+    {
+      "type": "poem",
+      "title": "English for Today — কবিতার দুটো লাইন",
+      "lines": [
+        "She can be compared with no other;",
+        "This lovely lady is none but my mother."
+      ],
+      "glow": [
+        {
+          "line": 0,
+          "w": "no other",
+          "note": "আর কারও সঙ্গে নয়",
+          "c": "y",
+          "at": 0.3
+        },
+        {
+          "line": 1,
+          "w": "none but",
+          "note": "ছাড়া আর কেউ নয়",
+          "c": "p",
+          "at": 0.6
+        }
+      ],
+      "lang": "en",
+      "vo": "এবার কবিতার দুটো লাইন। আগে মানে বুঝে নাও। প্রথম লাইনে no other মানে আর কারও সঙ্গে নয়। দ্বিতীয় লাইনে none but মানে ছাড়া আর কেউ নয়। অর্থাৎ, এই মধুর নারী আমার মা ছাড়া আর কেউ নয়।",
+      "frames": 480
+    },
+    {
+      "type": "mistake",
+      "head": "সাবধান!",
+      "wrong": "সব দেশে একই দিনে",
+      "right": "মে-র দ্বিতীয় রবিবার (বেশির ভাগ)",
+      "why": "যুক্তরাজ্যের মতো কিছু দেশে এই দিন মেলে না",
+      "vo": "সাবধান! অনেকে ভাবে Mother's Day সব দেশে একই তারিখে হয়। এটা ভুল ধারণা। বেশির ভাগ দেশে মে মাসের দ্বিতীয় রবিবার, কিন্তু সব দেশে নয়। তাই পরীক্ষায় most আর all শব্দ দুটো খেয়াল করো।",
+      "frames": 423
+    },
+    {
+      "type": "book",
+      "page": 40,
+      "book": "English For Today — ৯ম-১০ম",
+      "title": "Events and Festivals",
+      "marks": [
+        {
+          "phrase": "observe",
+          "kind": "circle",
+          "note": "observe = পালন করা",
+          "n": 1,
+          "c": "r",
+          "at": 0.3,
+          "boxes": [
+            [
+              0.4119,
+              0.2278,
+              0.0759,
+              0.0134
+            ]
+          ],
+          "score": 1.0
+        },
+        {
+          "phrase": "How is Mother's Day usually observed?",
+          "kind": "underline",
+          "note": "কীভাবে সাধারণত পালিত হয়?",
+          "c": "b",
+          "at": 0.65,
+          "boxes": [
+            [
+              0.2489,
+              0.2005,
+              0.3969,
+              0.0172
+            ]
+          ],
+          "score": 1.0
+        }
+      ],
+      "vo": "তোমার English for Today বইটা খোলো, পৃষ্ঠা চল্লিশ। এখানে একটা শব্দ দেখো, observe। এর মানে পালন করা। তারপর প্রশ্নটা পড়ো: Why should we observe Mother's Day? কেন আমরা মায়ের দিবস পালন করব? আর নিচের প্রশ্নটা: How is Mother's Day usually observed? কীভাবে সাধারণত পালিত হয়?",
+      "frames": 629,
+      "img": "book/p45.jpg",
+      "ar": 0.7632,
+      "pdf": 45
+    },
+    {
+      "type": "story",
+      "title": "অ্যানা জার্ভিসের সাদা ফুল",
+      "kind": "legend",
+      "panels": [
+        {
+          "text": "আমেরিকার অ্যানা জার্ভিস তাঁর মাকে খুব ভালোবাসতেন।",
+          "draw": [
+            "person",
+            "heart"
+          ]
+        },
+        {
+          "text": "মায়ের মৃত্যুর পর তিনি মায়েদের জন্য একটা বিশেষ দিন চাইলেন।",
+          "draw": [
+            "person"
+          ]
+        },
+        {
+          "text": "বলা হয়, স্মরণসভায় তিনি সাদা কার্নেশন ফুল দিয়েছিলেন।",
+          "draw": "sprout"
+        }
+      ],
+      "lesson": "মায়ের প্রতি সম্মানই এই দিনের আসল কথা",
+      "source": "Encyclopaedia Britannica — জনপ্রচলিত বিবরণ",
+      "lessonAt": 0.8,
+      "vo": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। আমেরিকার অ্যানা জার্ভিস তাঁর মাকে খুব ভালোবাসতেন। মায়ের মৃত্যুর পর তিনি চাইলেন, মায়েদের জন্য যেন একটা বিশেষ দিন থাকে। বলা হয়, একটা স্মরণসভায় তিনি সাদা ফুল দিয়েছিলেন। এই গল্প থেকে আমরা পেলাম, মায়ের প্রতি সম্মানই এই দিনের আসল কথা।",
+      "frames": 627
+    },
+    {
+      "type": "table",
+      "head": "একনজরে তথ্য",
+      "cols": [
+        "বিষয়",
+        "তথ্য"
+      ],
+      "rows": [
+        [
+          "প্রথম সরকারি ছুটি",
+          "মার্কিন যুক্তরাষ্ট্র"
+        ],
+        [
+          "বেশির ভাগ দেশে কবে",
+          "মে-র দ্বিতীয় রবিবার"
+        ],
+        [
+          "সরকারি ঘোষণা",
+          "১৯১৪"
+        ],
+        [
+          "বাংলায় অর্থ",
+          "মায়ের প্রতি সম্মান"
+        ]
+      ],
+      "hl": [
+        [
+          2,
+          1
+        ]
+      ],
+      "note": "পরীক্ষার আগে এই চার লাইন মনে রাখো",
+      "vo": "এই টেবিলে পাঠের চারটা মূল তথ্য। প্রথম সারিতে দেখো, প্রথম সরকারি ছুটি মার্কিন যুক্তরাষ্ট্রে। দ্বিতীয় সারিটা কাজে লাগবে, বেশির ভাগ দেশে মে মাসের দ্বিতীয় রবিবার। আর হলুদ ঘরের বছরটা মনে রেখো, উনিশ শো চৌদ্দ।",
+      "frames": 469
+    },
+    {
+      "type": "steps",
+      "head": "একটা ছোট হিসাব",
+      "given": "১৯১৪ সালের ঘোষণা। ২০২৬ সাল ধরে কত বছর আগে?",
+      "lines": [
+        {
+          "t": "২০২৬ − ১৯১৪",
+          "why": "বর্তমান বছর − ঘোষণার বছর"
+        },
+        {
+          "t": "= [b:১১২]",
+          "why": "বিয়োগ করে হিসাব করো"
+        },
+        {
+          "t": "= [g:১১২ বছর আগে]"
+        }
+      ],
+      "vo": "এবার ছোট একটা হিসাব। ১৯১৪ সালে ঘোষণা হলো। ২০২৬ সাল থেকে বিয়োগ করো। পাবে একশো বারো। অর্থাৎ, একশো বারো বছর আগের ঘটনা। বিয়োগের সময় বড় সংখ্যাটা আগে বসাও।",
+      "frames": 434
+    },
+    {
+      "type": "quizQ",
+      "q": "Mother's Day-কে প্রথম আনুষ্ঠানিক ছুটি হিসেবে কোন বছরে ঘোষণা করা হয়?",
+      "o": [
+        "১৮৭২",
+        "১৯০৫",
+        "১৯১৪",
+        "১৯১০"
+      ],
+      "a": 2,
+      "hold": 150,
+      "vo": "এবার তোমার পালা। Mother's Day-কে প্রথম আনুষ্ঠানিক ছুটি হিসেবে কোন বছরে ঘোষণা করা হয়েছিল? একটু ভাবো, তারপর উত্তর বেছে নাও।",
+      "frames": 278
+    },
+    {
+      "type": "quizA",
+      "q": "Mother's Day-কে প্রথম আনুষ্ঠানিক ছুটি হিসেবে কোন বছরে ঘোষণা করা হয়?",
+      "o": [
+        "১৮৭২",
+        "১৯০৫",
+        "১৯১৪",
+        "১৯১০"
+      ],
+      "a": 2,
+      "ex": "১৯১৪ — পাঠ্যবইয়ের তথ্য। ১৯১০-এর সাথে ফারাক মাত্র ৪ বছর।",
+      "vo": "সঠিক উত্তর গ, উনিশ শো চৌদ্দ। উনিশ শো পাঁচ বা উনিশ শো দশ লিখলে বছরটা গুলিয়ে গেছে। তাই একটা ছোট সময়রেখা বানিয়ে নাও, তাহলে মনে থাকবে।",
+      "frames": 327
+    },
+    {
+      "type": "recap",
+      "items": [
+        "Mother's Day — মায়ের প্রতি সম্মানের দিন",
+        "বেশির ভাগ দেশে মে মাসের দ্বিতীয় রবিবার",
+        "১৯১৪ সালে আমেরিকায় প্রথম সরকারি ছুটির ঘোষণা",
+        "সব দেশে একই তারিখ নয় — most আর all আলাদা"
+      ],
+      "vo": "আজ চারটা কথা শিখলাম। দিবসটির মূল অর্থ মায়ের প্রতি সম্মান। বেশির ভাগ দেশে মে মাসের দ্বিতীয় রবিবার। উনিশ শো চৌদ্দ সালে আমেরিকায় প্রথম সরকারি ছুটি। আর সব দেশে একই তারিখ নয়।",
+      "frames": 443
+    },
+    {
+      "type": "outro",
+      "head": "পরের পাঠ: May Day — আট ঘণ্টা কর্মদিবসের সংগ্রাম",
+      "vo": "পরের পাঠে যাবো May Day-তে। দেখব, শ্রমিকেরা কেন আট ঘণ্টা কাজের দাবিতে রাস্তায় নেমেছিলেন। আজ মাকে একটা ছোট ধন্যবাদ দিয়ো।",
+      "frames": 276
+    }
+  ],
+  "page": {
+    "lede": "এই পাঠ শেষে তুমি বলতে পারবে Mother's Day কেন ও কোন দিনে পালিত হয়, আর মায়ের প্রতি সম্মান নিয়ে ইংরেজিতে ছোট অনুচ্ছেদ লিখতে পারবে।",
+    "explain": [
+      "Mother's Day হলো মায়ের প্রতি ভালোবাসা ও সম্মান জানানোর একটা বিশেষ দিন। বেশির ভাগ দেশে এটা মে মাসের দ্বিতীয় রবিবারে পালিত হয়।",
+      "এর ইতিহাস অনেক প্রাচীন। প্রাচীন গ্রিসের পুরাণে রিয়া ছিলেন দেবতাদের মা। যিশুখ্রিস্টের মা ছিলেন মেরি। মায়ের প্রতি শ্রদ্ধার কথা তাই বহু পুরোনো।",
+      "আধুনিক ইতিহাসে ১৯১৪ সালে আমেরিকায় এই দিনটিকে প্রথম আনুষ্ঠানিক ছুটির দিন হিসেবে ঘোষণা করা হয়। জুলিয়া ওয়ার্ড হাউ নামে একজন আমেরিকান নারীর নামও এই প্রসঙ্গে আসে।",
+      "সব দেশে একই দিনে এটা পালিত হয় না। যেমন যুক্তরাজ্যে এটা মে মাসের দ্বিতীয় রবিবারে নয়। সাধারণত কার্ড, ফুল বা শুভেচ্ছা দিয়ে দিনটি পালিত হয়।"
+    ],
+    "terms": [
+      {
+        "t": "observe",
+        "d": "কোনো দিন বা অনুষ্ঠান মেনে চলা, পালন করা"
+      },
+      {
+        "t": "national holiday",
+        "d": "সরকার ঘোষিত জাতীয় ছুটির দিন"
+      },
+      {
+        "t": "formal holiday",
+        "d": "আনুষ্ঠানিকভাবে স্বীকৃত বা ঘোষিত ছুটি"
+      },
+      {
+        "t": "compare",
+        "d": "দুটো জিনিসের মিল বা অমিল খোঁজা; তুলনা করা"
+      },
+      {
+        "t": "myth",
+        "d": "প্রাচীন গল্প, যেখানে দেবতা বা বীরদের কথা থাকে"
+      }
+    ],
+    "formulas": [],
+    "examples": [
+      {
+        "q": "Change into a question: 'Mother's Day is celebrated on the second Sunday of May.'",
+        "steps": [
+          "বাক্যে is আছে — প্রশ্নে সেটা শুরুতে আনো",
+          "কর্তা Mother's Day এরপর বসবে",
+          "শেষে প্রশ্নবোধক চিহ্ন দাও"
+        ],
+        "ans": "Is Mother's Day celebrated on the second Sunday of May?"
+      },
+      {
+        "q": "Arrange in time order: 'today', 'Rhea in Greek myths', '1914 in the USA'.",
+        "steps": [
+          "গ্রিক পুরাণ সবচেয়ে প্রাচীন",
+          "১৯১৪ আধুনিক ইতিহাসের ঘটনা",
+          "today বর্তমান"
+        ],
+        "ans": "Rhea in Greek myths → 1914 in the USA → today"
+      }
+    ],
+    "tips": [
+      "বছর মুখস্থ করার সময় ঘটনার ধারা ধরে রাখো — প্রাচীন গ্রিস, ১৯১৪, বর্তমান। তাহলে ভুল কম হবে।",
+      "most আর all শব্দ দুটো আলাদা। 'বেশির ভাগ দেশে' লিখলে 'সব দেশে' লেখা ভুল।",
+      "Reading প্রশ্নের উত্তর দুই-তিন লাইনে নিজের ভাষায় লিখতে পারো, কিন্তু মূল তথ্য ঠিক থাকতে হবে।"
+    ],
+    "story": {
+      "title": "অ্যানা জার্ভিসের সাদা ফুল",
+      "kind": "legend",
+      "text": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। আমেরিকার অ্যানা জার্ভিস নামে একজন নারী তাঁর মাকে খুব ভালোবাসতেন। মা মারা যাওয়ার পর তাঁর মনে হলো, মায়েরা যে ত্যাগ করেন তা স্বীকৃতি পাওয়া উচিত। তিনি চাইলেন, মায়েদের জন্য একটা বিশেষ দিন পালিত হোক। বলা হয়, একটা স্মরণসভায় তিনি সাদা কার্নেশন ফুল দিয়েছিলেন। ধীরে ধীরে তাঁর এই ভাবনা অনেক দেশে ছড়িয়ে পড়ে। এই গল্প থেকে আমরা শিখলাম, মায়ের প্রতি সম্মান প্রকাশই এই দিবসের মূল কথা।",
+      "lesson": "এই দিবসের শুরুর ভাবনা ছিল মায়ের প্রতি সম্মান প্রকাশ।",
+      "source": "Encyclopaedia Britannica — জনপ্রচলিত বিবরণ"
+    },
+    "mcq": [
+      {
+        "q": "According to ancient Greek myths, Rhea is the ___.",
+        "o": [
+          "goddess of love",
+          "mother of gods",
+          "goddess of wealth",
+          "goddess of health"
+        ],
+        "a": 1,
+        "ex": "রিয়া গ্রিক পুরাণে দেবতাদের মা; প্রেম, ধন বা স্বাস্থ্যের দেবী নন।"
+      },
+      {
+        "q": "Mother's Day was first announced as a formal holiday in the USA in ___.",
+        "o": [
+          "1872",
+          "1905",
+          "1910",
+          "1914"
+        ],
+        "a": 3,
+        "ex": "পাঠ্যবই অনুযায়ী বছরটি ১৯১৪। ১৯০৫ বা ১৯১০ লিখলে ফারাক থাকে।"
+      },
+      {
+        "q": "Julia Ward Howe was a/an ___.",
+        "o": [
+          "American",
+          "Dutch",
+          "English",
+          "Australian"
+        ],
+        "a": 0,
+        "ex": "জুলিয়া ওয়ার্ড হাউ ছিলেন আমেরিকান।"
+      },
+      {
+        "q": "Which country doesn't celebrate Mother's Day on the 2nd Sunday of May?",
+        "o": [
+          "Denmark",
+          "The UK",
+          "Italy",
+          "Turkey"
+        ],
+        "a": 1,
+        "ex": "যুক্তরাজ্যে এই দিনটি মে মাসের দ্বিতীয় রবিবারে নয়।"
+      }
+    ],
+    "multi": [
+      {
+        "stmts": [
+          "Mother's Day is celebrated on the 2nd Sunday of May in most countries.",
+          "The UK celebrates Mother's Day on the 2nd Sunday of May.",
+          "Mother's Day was first announced as a formal holiday in the USA in 1914."
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও ii",
+          "i ও iii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "a": 1,
+        "ex": "i ও iii সঠিক; ii ভুল, কারণ যুক্তরাজ্যে দিনটি মে-র দ্বিতীয় রবিবারে নয়।"
+      },
+      {
+        "stmts": [
+          "Rhea is the mother of gods in Greek myths.",
+          "Mary was the mother of Jesus Christ.",
+          "Julia Ward Howe was a British poet."
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও ii",
+          "i ও iii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "a": 0,
+        "ex": "i ও ii সঠিক; iii ভুল, কারণ জুলিয়া ওয়ার্ড হাউ আমেরিকান।"
+      }
+    ],
+    "shared": {
+      "stem": "Ruma's mother is a teacher. On the second Sunday of May, Ruma woke up early and made tea for her. She wrote a card: 'Happy Mother's Day.' Her mother was very happy.",
+      "items": [
+        {
+          "q": "What did Ruma write on the card?",
+          "o": [
+            "Happy Birthday",
+            "Happy Mother's Day",
+            "Good Morning",
+            "Happy New Year"
+          ],
+          "a": 1,
+          "ex": "কার্ডে লেখা ছিল 'Happy Mother's Day'।"
+        },
+        {
+          "q": "On which Sunday did Ruma celebrate?",
+          "o": [
+            "first Sunday of May",
+            "third Sunday of May",
+            "second Sunday of May",
+            "fourth Sunday of May"
+          ],
+          "a": 2,
+          "ex": "অনুচ্ছেদে স্পষ্ট বলা আছে — মে মাসের দ্বিতীয় রবিবার।"
+        }
+      ]
+    },
+    "cq": {
+      "stem": "Rashida Begum works in a school canteen. Every day she spends four hours cooking and cleaning at home. On the second Sunday of May, her daughter Sumi gave her a card with 'Happy Mother's Day' and helped with the housework.",
+      "parts": [
+        {
+          "k": "ক",
+          "q": "What is Mother's Day? When is it observed in most countries?",
+          "marks": 1,
+          "ans": "Mother's Day is a day to honour mothers. In most countries it is observed on the second Sunday of May."
+        },
+        {
+          "k": "খ",
+          "q": "Why did Sumi give her mother a card? Explain.",
+          "marks": 2,
+          "ans": "Sumi gave the card to show love and respect for her mother. Mother's Day gives a chance to remember a mother's sacrifice."
+        },
+        {
+          "k": "গ",
+          "q": "How many hours does Rashida Begum spend on housework in 30 days?",
+          "marks": 3,
+          "ans": "Given: 4 hours a day; 30 days. We know: Total = hours per day × days. Solution: 4 × 30 = 120 hours. Answer: 120 hours."
+        },
+        {
+          "k": "ঘ",
+          "q": "Is a card enough to show respect to mothers? Give your opinion with reasons.",
+          "marks": 4,
+          "ans": "A card is a one-day gesture, but daily help shows respect all year round. Comparison: card = one day; help = every day. Decision: both are good, but practical help is more meaningful."
+        }
+      ]
+    },
+    "diag": [
+      {
+        "q": "Mother's Day is observed on ___ in most countries.",
+        "o": [
+          "1st January",
+          "2nd Sunday of May",
+          "21 February",
+          "1st May"
+        ],
+        "a": 1,
+        "ex": "বেশির ভাগ দেশে মে মাসের দ্বিতীয় রবিবার।"
+      },
+      {
+        "q": "What does 'observe' mean?",
+        "o": [
+          "to forget",
+          "to buy",
+          "to celebrate or mark a day",
+          "to sleep"
+        ],
+        "a": 2,
+        "ex": "observe মানে কোনো দিন পালন করা বা মেনে চলা।"
+      }
+    ]
+  },
+  "review": {
+    "checks_failed": [],
+    "blind": []
+  }
+}

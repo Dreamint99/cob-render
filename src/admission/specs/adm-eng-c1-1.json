@@ -1,0 +1,607 @@
+{
+  "id": "adm-eng-c1-1",
+  "course": "English (ভর্তি)",
+  "chapter": "Right Form of Verbs & Tense",
+  "lessonNo": "পাঠ ১",
+  "title": "Tense চেনার চাবি শব্দ",
+  "next": "Conditional ও Subjunctive",
+  "checks": [
+    [
+      "4",
+      4,
+      "প্রতিটা MCQ-তে ঠিক ৪টা অপশন"
+    ],
+    [
+      "3",
+      3,
+      "মূল কাল-দিক তিনটা: অতীত, এখন, ভবিষ্যৎ"
+    ],
+    [
+      "15",
+      15,
+      "দৃশ্য সংখ্যা ১৫"
+    ],
+    [
+      "10",
+      10,
+      "page.mcq ঠিক ১০টা"
+    ],
+    [
+      "2",
+      2,
+      "page.diag ঠিক ২টা"
+    ],
+    [
+      "36",
+      36,
+      "speed দৃশ্যের সময় ৩৬ সেকেন্ড"
+    ]
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "ভাবো তো…",
+      "q": "একটা ছোট শব্দ যোগ হলেই কি ক্রিয়া বদলে যায়?",
+      "stage": {
+        "zoom": 1.35,
+        "lanes": [
+          560
+        ],
+        "ground": "plain",
+        "ents": [
+          {
+            "id": "p1",
+            "kind": "person",
+            "x": 560,
+            "y": 560,
+            "label": "তুমি"
+          }
+        ]
+      },
+      "vo": "ধরো দুটো বাক্য। I play cricket. আর Yesterday, I played cricket. শুধু একটা শব্দ যোগ হলো, আর ক্রিয়াটা বদলে গেল। এই ছোট শব্দগুলোকে বলে সময় চিহ্ন, যারা বাক্যের কাল বলে দেয়। আজ সেই চাবিগুলো চিনে ফেলবে।",
+      "frames": 514
+    },
+    {
+      "type": "title",
+      "kicker": "ইংরেজি (ভর্তি) · Right Form of Verbs & Tense · পাঠ ১",
+      "title": "Tense চেনার চাবি শব্দ",
+      "sub": "সময়ের শব্দ দেখো, কালটা ধরে ফেলো",
+      "vo": "আজকের পাঠ, Tense চেনার চাবি শব্দ। Tense মানে কাল, অর্থাৎ কাজটা কখন ঘটছে। সময় বলে দেয় এমন ছোট শব্দগুলো চিনে নিলে ক্রিয়ার সঠিক রূপ বসানো অনেক সহজ হয়।",
+      "frames": 393
+    },
+    {
+      "type": "book",
+      "page": 53,
+      "book": "English Grammar & Composition — 9-10",
+      "title": "Simple Past: সময়ের শব্দ চেনা",
+      "marks": [
+        {
+          "phrase": "We often use the simple past",
+          "kind": "underline",
+          "note": "simple past ব্যবহারের আগে এই বাক্যাংশটি দেখো।",
+          "n": 1,
+          "at": 0,
+          "boxes": [
+            [
+              0.1028,
+              0.4938,
+              0.294,
+              0.0167
+            ]
+          ],
+          "score": 1.0
+        },
+        {
+          "phrase": "at a definite time in the past",
+          "kind": "hl",
+          "note": "নির্দিষ্ট অতীত সময়ের কাজে simple past বসে।",
+          "n": 2,
+          "at": 0,
+          "boxes": [
+            [
+              0.7197,
+              0.3565,
+              0.1705,
+              0.0134
+            ],
+            [
+              0.1041,
+              0.3799,
+              0.1097,
+              0.0167
+            ]
+          ],
+          "score": 1.0
+        },
+        {
+          "phrase": "yesterday, last week, in 1952",
+          "kind": "box",
+          "note": "এই সময়ের শব্দ দেখলে ক্রিয়াটি simple past হবে।",
+          "n": 3,
+          "at": 1,
+          "boxes": [
+            [
+              0.6577,
+              0.4938,
+              0.2326,
+              0.0167
+            ],
+            [
+              0.1034,
+              0.5182,
+              0.0533,
+              0.0148
+            ]
+          ],
+          "score": 1.0
+        }
+      ],
+      "vo": "নবম-দশম শ্রেণির English Grammar & Composition বইটা খোলো, পৃষ্ঠা তিপ্পান্ন। এই পাতায় বলা আছে, simple past ব্যবহার করা হয় নির্দিষ্ট অতীত সময়ের কাজ বোঝাতে। প্রথমে 'We often use the simple past' লাইনটা দেখো, এখানেই মূল নিয়মটা আছে। তারপর 'at a definite time in the past' অংশটা দাগাও, কারণ সময়টা নির্দিষ্ট হলেই অতীত কাল ধরবে। শেষে 'yesterday, last week, in 1952' বক্সটা মিলিয়ে নাও; এই শব্দগুলো দেখলে বুঝবে কাজটি অতীতে শেষ হয়েছে। ভর্তি পরীক্ষায় এই শব্দগুলো দেখেই সঠিক ক্রিয়ারূপ বাছাই করা যায়।",
+      "img": "book/p58.jpg",
+      "ar": 0.7632,
+      "pdf": 58,
+      "src": "ssc-english-2#4",
+      "frames": 1148
+    },
+    {
+      "type": "predict",
+      "q": "Yesterday থাকলে ক্রিয়াটা কোন রূপে বসবে?",
+      "o": [
+        "write",
+        "wrote",
+        "will write"
+      ],
+      "a": 1,
+      "hold": 120,
+      "vo": "একটু থামো, আগে নিজে অনুমান করো। বাক্যটা হলো: I ___ a letter yesterday। ফাঁকায় write, wrote, নাকি will write বসবে? মনে মনে একটা বেছে নাও।",
+      "frames": 353
+    },
+    {
+      "type": "grammar",
+      "head": "সময়ের শব্দ বদলালে ক্রিয়া বদলায়",
+      "rows": [
+        [
+          "Every day|d",
+          "I|s",
+          "write|v",
+          "letters|o"
+        ],
+        [
+          "Yesterday|d",
+          "I|s",
+          "wrote|v",
+          "a letter|o"
+        ],
+        [
+          "Tomorrow|d",
+          "I|s",
+          "will write|v",
+          "a letter|o"
+        ]
+      ],
+      "labels": [
+        "সাধারণ বর্তমান · অভ্যাস",
+        "সাধারণ অতীত · গত",
+        "সাধারণ ভবিষ্যৎ · আগামী"
+      ],
+      "notes": [
+        "Every day → write (অভ্যাস, বর্তমান)",
+        "Yesterday → wrote (অনিয়মিত V2)",
+        "Tomorrow → will + write (V1)"
+      ],
+      "lang": "en",
+      "vo": "দেখো, তিনটা লাইনে একই ক্রিয়া, শুধু সময়ের শব্দ বদলাচ্ছে। Every day মানে প্রতিদিন, তাই write। Yesterday মানে গতকাল, তাই wrote। wrote অনিয়মিত রূপ, তাই মুখস্থ রাখতে হবে। Tomorrow মানে আগামীকাল, তাই will write। সুতরাং আগের প্রশ্নের উত্তর: wrote।",
+      "frames": 617
+    },
+    {
+      "type": "timeline",
+      "head": "সময়ের রেখা — কোথায় ঘটছে?",
+      "events": [
+        {
+          "y": "অতীত",
+          "t": "Yesterday",
+          "d": "wrote",
+          "icon": "clock"
+        },
+        {
+          "y": "এখন",
+          "t": "Right now",
+          "d": "am writing",
+          "icon": "clock"
+        },
+        {
+          "y": "ভবিষ্যৎ",
+          "t": "Tomorrow",
+          "d": "will write",
+          "icon": "clock"
+        }
+      ],
+      "vo": "এখন একটা সময়ের রেখা কল্পনা করো। বাঁয়ে অতীত, মাঝে এখন, ডানে ভবিষ্যৎ। Yesterday বসে বাঁয়ে, তাই wrote। Right now মানে এই মুহূর্তে, সেটা মাঝে, তাই am writing। Tomorrow ডানে, তাই will write। শব্দটা রেখার কোথায় পড়ছে, দেখেই কাল ধরে ফেলো।",
+      "frames": 607
+    },
+    {
+      "type": "steps",
+      "head": "উদাহরণ — ধাপে ধাপে",
+      "given": "Ahmed ___ rice right now. (cook) — আহমেদ এখন ভাত রাঁধছে।",
+      "lines": [
+        {
+          "t": "সময় চিহ্ন: right now",
+          "why": "এই মুহূর্তে — এখন ঘটছে"
+        },
+        {
+          "t": "কাল: চলমান বর্তমান",
+          "why": "am/is/are + V-ing"
+        },
+        {
+          "t": "Ahmed একবচন → is + cooking",
+          "why": "Subject দেখে is বসে"
+        },
+        {
+          "t": "[g:Ahmed is cooking rice.]"
+        }
+      ],
+      "vo": "উদাহরণ, ধাপে ধাপে। প্রথমে দেখো, right now মানে এই মুহূর্তে, তাই চলমান বর্তমান। Ahmed একবচন, তাই is। cook থেকে e বাদ, cooking। উত্তর: Ahmed is cooking rice।",
+      "frames": 468
+    },
+    {
+      "type": "trap",
+      "head": "দুটো প্রায় এক দেখায়",
+      "q": "I ___ here since 2019. (live)",
+      "bait": "I lived here since 2019.",
+      "right": "I have lived here since 2019.",
+      "diff": "lived বনাম have lived — since থাকলে have + V3",
+      "why": "since মানে কোন সময় থেকে শুরু, আর সেটা এখনো চলছে। তাই present perfect। শুধু lived লিখলে মনে হয় ঘটনাটা অতীতেই শেষ।",
+      "vo": "সাবধান, এখানে অনেকেই ঠকে। lived আর have lived প্রায় একই দেখায়। কিন্তু since দুই হাজার উনিশ মানে সেই বছর থেকে শুরু, আর সেটা এখনো চলছে। তাই have lived। শুধু lived লিখলে মনে হবে কাজটা অতীতেই শেষ।",
+      "frames": 482
+    },
+    {
+      "type": "pyq",
+      "tag": "ভর্তি-ধাঁচ",
+      "q": "Look! The children ___ football in the field now.",
+      "o": [
+        "play",
+        "played",
+        "are playing",
+        "will play"
+      ],
+      "a": 2,
+      "elim": [
+        "play",
+        "played",
+        "will play"
+      ],
+      "chapter": "Right Form of Verbs & Tense",
+      "trick": "Look!, now দেখলেই am/is/are + V-ing — এক নজরে ধরা যায়",
+      "vo": "ভর্তির ধাঁচের একটা প্রশ্ন। প্রথমে দেখো Look আর now। মানে ঘটনাটা এখন চলছে। তাই play বাদ, কারণ সাধারণ বর্তমান অভ্যাস বোঝায়। played অতীত, will play ভবিষ্যৎ, দুটোও বাদ। বাকি থাকে are playing।",
+      "frames": 515
+    },
+    {
+      "type": "story",
+      "title": "রহিমের তিনটা কাল",
+      "kind": "fiction",
+      "panels": [
+        {
+          "text": "গতকাল সকালে রহিম কলেজে গিয়েছিল।",
+          "draw": "person"
+        },
+        {
+          "text": "এখন সে ঘরে বসে ইংরেজি বই খুলে পড়ছে।",
+          "draw": "book"
+        },
+        {
+          "text": "কাল ভোরে তার ভর্তি পরীক্ষা।",
+          "draw": "doc"
+        }
+      ],
+      "lesson": "গতকাল, এখন, কাল — এই সময়ের শব্দ দেখেই কাল ধরা যায়।",
+      "lessonAt": 0.8,
+      "vo": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। এটা একটা কাল্পনিক গল্প, রহিম নামের এক ছাত্রের। গতকাল সে কলেজে গিয়েছিল, এখন ঘরে বসে ইংরেজি পড়ছে, আর কাল ভোরে পরীক্ষা দেবে। একই মানুষ, তিনটা কাল। গল্পের চাবি ছিল সময়ের শব্দগুলো, যা আমরা এইমাত্র চিনলাম।",
+      "frames": 590
+    },
+    {
+      "type": "speed",
+      "head": "ছত্রিশ সেকেন্ডে চিনে নাও",
+      "q": "Last year, she ___ to Cox's Bazar. (go)",
+      "secs": 36,
+      "lines": [
+        "Last year = শেষ বছর → অতীত",
+        "go-এর অতীত রূপ: went (অনিয়মিত)",
+        "উত্তর: went"
+      ],
+      "ans": "went",
+      "vo": "ঘড়ি চালু। Last year দেখলেই মাথায় আসবে অতীত। go-এর অতীত রূপ went, এটা মুখস্থ রাখো। উত্তর went। ছত্রিশ সেকেন্ডের মধ্যে কাজ শেষ।",
+      "frames": 334
+    },
+    {
+      "type": "memory",
+      "head": "কালের তিনটা দরজা",
+      "big": "আগে · এখন · পরে",
+      "lines": [
+        "ago, yesterday, last → আগে (অতীত)",
+        "now, right now, at present → এখন (চলমান)",
+        "tomorrow, next → পরে (ভবিষ্যৎ)"
+      ],
+      "vo": "এবার একটা সিক্রেট। কালের তিনটা দরজা মনে রাখো: আগে, এখন, পরে। ago, yesterday, last যেখানে, সেটা আগের দরজা। now আর right now যেখানে, সেটা এখনের দরজা। tomorrow আর next যেখানে, সেটা পরের দরজা। যে দরজায় শব্দটা বসে, ক্রিয়াও সেখানে ঢোকে।",
+      "frames": 653
+    },
+    {
+      "type": "quizQ",
+      "q": "Look! The boy ___ a kite in the sky now.",
+      "o": [
+        "flies",
+        "flew",
+        "will fly",
+        "is flying"
+      ],
+      "a": 3,
+      "hold": 150,
+      "vo": "এবার তোমার পালা। Look আর now দেখে কালটা ধরতে পারো? চারটা অপশনের একটা বেছে নাও। ভাবার জন্য একটু সময় নাও।",
+      "frames": 249
+    },
+    {
+      "type": "quizA",
+      "q": "Look! The boy ___ a kite in the sky now.",
+      "o": [
+        "flies",
+        "flew",
+        "will fly",
+        "is flying"
+      ],
+      "a": 3,
+      "ex": "Look! ও now → ঘটনা এখন চলছে → is + flying",
+      "vo": "সঠিক উত্তর ঘ, is flying। Look আর now মানে ঘটনাটা এখন চলছে। flies লিখলে অভ্যাস বোঝায়, flew অতীত। সময় চিহ্ন মিস করলেই এই ভুল হয়।",
+      "frames": 368
+    },
+    {
+      "type": "recap",
+      "items": [
+        "ago, yesterday, last → অতীত (Past Simple)",
+        "now, right now, look → চলমান বর্তমান",
+        "since, for, just, yet → প্রায়ই Present Perfect",
+        "tomorrow, next → ভবিষ্যৎ (will + V1)"
+      ],
+      "vo": "আজ শিখলাম, সময়ের শব্দ দেখলে কাল ধরা যায়। ago আর yesterday অতীতে, now আর look এখনে, tomorrow আর next পরে। since, for, just, yet থাকলে প্রায়ই present perfect। তবে বাক্যের অর্থ মিলিয়ে নেওয়াটাই শেষ কথা।",
+      "frames": 552
+    },
+    {
+      "type": "outro",
+      "head": "পরের পাঠ: Conditional ও Subjunctive",
+      "vo": "পরের পাঠে Conditional ও Subjunctive নিয়ে কথা হবে। আজকের সময়ের শব্দগুলো মনে রেখো, ওখানেও কাজে লাগবে। অনুশীলন আর এআই শিক্ষক পাবে এআই ইউনিভার্সিটি একাডেমিতে।",
+      "frames": 355
+    }
+  ],
+  "page": {
+    "lede": "এই পাঠ শেষে তুমি বাক্যের সময় চিহ্ন শব্দ দেখে সঠিক কাল চিনে ক্রিয়ার রূপ বসাতে পারবে।",
+    "explain": [
+      "Tense মানে কাল, অর্থাৎ কাজটা কখন ঘটছে — অতীতে, এখন, না ভবিষ্যতে। ইংরেজি প্রশ্নে ক্রিয়ার সঠিক রূপ বেছে নিতে হয়, আর সেখানে কালই আসল চাবি।",
+      "বাক্যে অনেক সময় ছোট একটা শব্দ থাকে যা সময় বলে দেয়, যেমন yesterday, every day, right now, tomorrow। এগুলোকে বলে সময় চিহ্ন শব্দ বা signal word।",
+      "নিয়মটা সোজা: আগে সময় চিহ্ন দেখো, তারপর কাল ঠিক করো, শেষে ক্রিয়ার রূপ বসাও। Yesterday এলে সাধারণত অতীত, right now এলে চলমান বর্তমান, tomorrow এলে ভবিষ্যৎ।",
+      "তবে সময় চিহ্ন চাবি মাত্র, চূড়ান্ত বিচারক বাক্যের অর্থ। always বা never অনেক কালেই আসতে পারে, তাই অর্থ মিলিয়ে নেওয়া জরুরি।",
+      "অনেকে since আর for-কে একই ভাবে। since মানে কোন সময় থেকে শুরু (since 2019), আর for মানে কতক্ষণ ধরে (for two hours)। দুটো শব্দই প্রায়ই present perfect-এর সাথে আসে।"
+    ],
+    "terms": [
+      {
+        "t": "Tense (কাল)",
+        "d": "ক্রিয়াটা কখন ঘটছে তা বোঝানোর রূপ — অতীত, বর্তমান বা ভবিষ্যৎ।"
+      },
+      {
+        "t": "Signal word (সময় চিহ্ন শব্দ)",
+        "d": "বাক্যের এমন শব্দ যা কালের ইঙ্গিত দেয়, যেমন yesterday, now, tomorrow।"
+      },
+      {
+        "t": "Present Continuous (চলমান বর্তমান)",
+        "d": "এখন ঘটছে এমন কাজ; am/is/are + V-ing দিয়ে লেখা হয়।"
+      },
+      {
+        "t": "Present Perfect (পুরাঘটিত বর্তমান)",
+        "d": "অতীতে শুরু হয়ে এখনো চলছে বা এখনকার সাথে যুক্ত কাজ; has/have + V3।"
+      },
+      {
+        "t": "Since / For",
+        "d": "since = কোন সময় থেকে শুরু; for = কতক্ষণ ধরে।"
+      }
+    ],
+    "formulas": [
+      "Yesterday / ago / last → Past Simple (V2)",
+      "Right now / now / look → am/is/are + V-ing",
+      "Since / for / just / yet → have/has + V3 (প্রায়ই)",
+      "Tomorrow / next → will + V1"
+    ],
+    "examples": [
+      {
+        "q": "Ahmed ___ (cook) rice right now.",
+        "steps": [
+          "সময় চিহ্ন: right now → এই মুহূর্তে",
+          "কাল: চলমান বর্তমান → is + V-ing",
+          "Ahmed একবচন → is",
+          "cook → cooking (e বাদ)"
+        ],
+        "ans": "Ahmed is cooking rice."
+      },
+      {
+        "q": "I ___ here since 2019. (live)",
+        "steps": [
+          "since 2019 → কোন সময় থেকে শুরু",
+          "এখনো চলছে → পুরাঘটিত বর্তমান",
+          "I + have + V3 (lived)"
+        ],
+        "ans": "I have lived here since 2019."
+      }
+    ],
+    "tips": [
+      "সময় চিহ্নের তিন দরজা মনে রাখো: অতীত (yesterday, ago, last), এখন (now, right now, look), ভবিষ্যৎ (tomorrow, next)।",
+      "since দেখলে প্রশ্ন করো 'কখন থেকে'; for দেখলে 'কতক্ষণ ধরে'। এতেই অর্ধেক কাজ হয়ে যায়।",
+      "Look! বা Listen! থাকলে প্রায়ই ঘটনাটা এখন চলছে, তাই চলমান বর্তমান ধরো।",
+      "নেগেটিভ মার্কিং মনে রাখো: দুটো অপশন পরিষ্কার বাদ গেলে বাকিটা নাও; মাত্র ৫০/৫০ হলে অনুমান না করে পরের প্রশ্নে যাওয়াই ভালো।"
+    ],
+    "traps": [
+      {
+        "trap": "lived আর have lived প্রায় একই দেখায়",
+        "fix": "since থাকলে have + V3; 'কখন থেকে' শুরুর সময়টাই ইঙ্গিত"
+      },
+      {
+        "trap": "ago-কে present perfect-এর সাথে বসানো",
+        "fix": "ago সবসময় অতীত সরল-এর সাথে বসে; present perfect-এ ago আসে না"
+      },
+      {
+        "trap": "yet-কে অতীত সরলের শব্দ ভাবা",
+        "fix": "yet সাধারণত প্রশ্ন বা নেতিবাচক বাক্যে present perfect-এর সাথে আসে"
+      }
+    ],
+    "story": {
+      "title": "রহিমের তিনটা কাল",
+      "kind": "fiction",
+      "text": "রহিম গতকাল সকালে কলেজে গিয়েছিল আর ক্লাসের নোট লিখে এনেছিল। এখন সে ঘরের টেবিলে বসে ইংরেজি গ্রামারের বই খুলে পড়ছে। কাল ভোরে তার ভর্তি পরীক্ষা। সে একটা কথাই ভাবছে, সময়ের শব্দগুলো চিনে নিতে পারলে প্রশ্নের উত্তর অনেক সহজ হয়ে যাবে।",
+      "lesson": "গতকাল, এখন, কাল — এই সময়ের শব্দ দেখেই কালটা ধরা যায়।"
+    },
+    "mcq": [
+      {
+        "q": "She ___ to school every day.",
+        "o": [
+          "goes",
+          "went",
+          "is going",
+          "will go"
+        ],
+        "a": 0,
+        "ex": "every day = নিয়মিত অভ্যাস → Present Simple: goes"
+      },
+      {
+        "q": "I ___ a letter yesterday.",
+        "o": [
+          "write",
+          "wrote",
+          "have written",
+          "am writing"
+        ],
+        "a": 1,
+        "ex": "yesterday = অতীত; write-এর V2 হলো wrote"
+      },
+      {
+        "q": "Listen! Someone ___ at the door right now.",
+        "o": [
+          "knocks",
+          "knocked",
+          "is knocking",
+          "has knocked"
+        ],
+        "a": 2,
+        "ex": "Listen! ও right now → চলমান বর্তমান"
+      },
+      {
+        "q": "He ___ in Dhaka since 2019.",
+        "o": [
+          "lives",
+          "lived",
+          "has lived",
+          "will live"
+        ],
+        "a": 2,
+        "ex": "since + নির্দিষ্ট সময় → have/has + V3"
+      },
+      {
+        "q": "We have known each other ___ five years.",
+        "o": [
+          "ago",
+          "for",
+          "since",
+          "when"
+        ],
+        "a": 1,
+        "ex": "for + সময়ের দৈর্ঘ্য (five years)"
+      },
+      {
+        "q": "The train left two hours ___.",
+        "o": [
+          "since",
+          "yet",
+          "ago",
+          "already"
+        ],
+        "a": 2,
+        "ex": "ago = আগে; অতীত সরলের সাথে বসে"
+      },
+      {
+        "q": "Tomorrow at this time, I ___ for the bus.",
+        "o": [
+          "wait",
+          "waited",
+          "will be waiting",
+          "have waited"
+        ],
+        "a": 2,
+        "ex": "Tomorrow at this time → ভবিষ্যৎ চলমান: will be + V-ing"
+      },
+      {
+        "q": "By next year, she ___ her degree.",
+        "o": [
+          "will complete",
+          "will have completed",
+          "completes",
+          "completed"
+        ],
+        "a": 1,
+        "ex": "By next year → ভবিষ্যতের নির্দিষ্ট সময়ের আগে শেষ: will have + V3"
+      },
+      {
+        "q": "কোনটি Past Simple-এর সময় চিহ্ন নয়?",
+        "o": [
+          "yesterday",
+          "last night",
+          "ago",
+          "tomorrow"
+        ],
+        "a": 3,
+        "ex": "tomorrow ভবিষ্যতের শব্দ, অতীতের নয়"
+      },
+      {
+        "q": "While I ___ dinner, the lights went off.",
+        "o": [
+          "cook",
+          "cooked",
+          "had cooked",
+          "was cooking"
+        ],
+        "a": 3,
+        "ex": "While + চলছিল → Past Continuous: was/were + V-ing"
+      }
+    ],
+    "diag": [
+      {
+        "q": "I ___ my homework yet.",
+        "o": [
+          "did not finish",
+          "have not finished",
+          "do not finish",
+          "will not finish"
+        ],
+        "a": 1,
+        "ex": "yet থাকলে সাধারণত present perfect (negative): have not + V3"
+      },
+      {
+        "q": "Look! The bus ___ towards the station.",
+        "o": [
+          "is going",
+          "goes",
+          "went",
+          "will go"
+        ],
+        "a": 0,
+        "ex": "Look! → ঘটনা এখন চলছে → is + V-ing"
+      }
+    ]
+  },
+  "review": {
+    "checks_failed": [],
+    "blind": []
+  },
+  "engine": 2,
+  "track": "adm-eng",
+  "map": [
+    "Tense চেনার চাবি শব্দ",
+    "Conditional ও Subjunctive"
+  ],
+  "no": 0,
+  "voice": "VixjjTLMa0rgjbAS8LTX",
+  "bookins": "ssc-english-2#4"
+}

@@ -1,0 +1,507 @@
+{
+  "id": "se2-c13-3",
+  "course": "এসএসসি English 2nd Paper (Grammar)",
+  "chapter": "Speech",
+  "lessonNo": "পাঠ ৩",
+  "title": "Passage Narration — Direct থেকে Indirect Speech এর অনুচ্ছেদ রূপান্তর",
+  "next": "Question রূপান্তর — ask + object + if/whether ও Question Word",
+  "checks": [
+    [
+      "1 + 2 + 3 + 4",
+      10,
+      "ক+খ+গ+ঘ = ১০ নম্বর (সৃজনশীল)"
+    ],
+    [
+      "4 * 1",
+      4,
+      "সাধারণ বহুনির্বাচনিতে ঠিক চারটা অপশন"
+    ]
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "ভাবো তো…",
+      "q": "বন্ধু বলল, 'আমি কাল ঢাকা যাব' — মাকে কীভাবে বলবে?",
+      "stage": {
+        "zoom": 1.35,
+        "lanes": [
+          560
+        ],
+        "ground": "plain",
+        "ents": [
+          {
+            "id": "p1",
+            "kind": "person",
+            "x": 420,
+            "y": 560,
+            "label": "রাফি"
+          },
+          {
+            "id": "p2",
+            "kind": "person",
+            "x": 1000,
+            "y": 560,
+            "label": "মা"
+          }
+        ]
+      },
+      "vo": "ধরো তোমার বন্ধু রাফি বলল, 'আমি কাল ঢাকা যাব।' এখন এটা মাকে গিয়ে বলতে হবে। তুমি কী বলবে? হয়তো বলবে, রাফি বলল সে পরদিন ঢাকা যাবে। ঠিক এই বদলটাই আজকের পাঠ। একটা কথোপকথন থেকে পুরো অনুচ্ছেদ কীভাবে লেখে, সেটা ধাপে ধাপে দেখব।",
+      "frames": 552
+    },
+    {
+      "type": "title",
+      "kicker": "ইংরেজি ২য় পত্র · Grammar · অধ্যায় ১৩: Speech · পাঠ ৩",
+      "title": "Passage Narration",
+      "formula": "Direct → Indirect",
+      "sub": "একটা কথোপকথন থেকে গল্পের মতো একটা অনুচ্ছেদ",
+      "vo": "আজকের পাঠ Passage Narration। সোজা কথায়, একটা কথোপকথনকে পরোক্ষ উক্তিতে গল্পের মতো করে লেখা। একটা বাক্য আলাদা করে বদলালেই হয় না, পুরো কথাটা একসাথে ভাবতে হয়।",
+      "frames": 400
+    },
+    {
+      "type": "predict",
+      "q": "কথোপকথন থেকে অনুচ্ছেদ লিখতে প্রথমে কী করবে?",
+      "o": [
+        "সব উদ্ধৃতি চিহ্ন হুবহু রেখে দেব",
+        "কে কার সাথে কথা বলছে আর কে কী বলল, আগে বুঝে নেব",
+        "শুধু শেষ লাইনটা বদলাব"
+      ],
+      "a": 1,
+      "hold": 120,
+      "vo": "আগে নিজে ভাবো। একটা কথোপকথন দেখে অনুচ্ছেদ লিখতে হবে। প্রথমে কী করবে — উদ্ধৃতি চিহ্ন রেখে দেবে, নাকি আগে বুঝে নেবে কে কার সাথে কথা বলছে আর কে কী বলল? মনে মনে একটা বেছে নাও। উত্তরটা এখনই পর্দায় দেখাচ্ছি।",
+      "frames": 491
+    },
+    {
+      "type": "grammar",
+      "head": "একই কথা, দুই রূপে",
+      "rows": [
+        [
+          "Rafi|s",
+          "said|v",
+          "\"I|s",
+          "am|v",
+          "going|v",
+          "to Dhaka|x",
+          "tomorrow|d"
+        ],
+        [
+          "Rafi|s",
+          "said|v",
+          "that|x",
+          "he|s",
+          "was|v",
+          "going|v",
+          "to Dhaka|x",
+          "the next day|d"
+        ]
+      ],
+      "labels": [
+        "সরাসরি (Direct)",
+        "পরোক্ষ (Indirect)"
+      ],
+      "notes": [
+        "'আমি' → 'সে', am → was, tomorrow → the next day",
+        "উদ্ধৃতি চিহ্ন গেল, 'that' এল"
+      ],
+      "lang": "en",
+      "vo": "দেখো, মিলিয়ে দেখো। ওপরের লাইনে রফির সরাসরি কথা, নিচে সেই একই কথা পরোক্ষে। আগের প্রশ্নের উত্তর তাই দ্বিতীয় অপশন ছিল — আগে বুঝে নিতে হয় কে কার সাথে কথা বলছে। আমি হলো সে, am হলো was, আর tomorrow হলো the next day। রফি, said, going আর to Dhaka একই জায়গায় থেকে গেছে।",
+      "frames": 706
+    },
+    {
+      "type": "book",
+      "page": 197,
+      "book": "English Grammar and Composition (৯ম-১০ম)",
+      "title": "অধ্যায় ১৩: Speech",
+      "marks": [
+        {
+          "phrase": "The sales person asked the customer how she could help him",
+          "kind": "hl",
+          "c": "y",
+          "note": "How can I → how she could",
+          "n": 1,
+          "at": 0.3,
+          "boxes": [
+            [
+              0.1367,
+              0.8818,
+              0.7016,
+              0.0163
+            ]
+          ],
+          "score": 1.0
+        },
+        {
+          "phrase": "told her that he was looking for one of his friends",
+          "kind": "underline",
+          "c": "b",
+          "note": "looking → was looking",
+          "n": 2,
+          "at": 0.6,
+          "boxes": [
+            [
+              0.5674,
+              0.9048,
+              0.3273,
+              0.0163
+            ],
+            [
+              0.1373,
+              0.9273,
+              0.0972,
+              0.0134
+            ]
+          ],
+          "score": 0.907
+        }
+      ],
+      "vo": "তোমার English Grammar and Composition বইটা খোলো, পৃষ্ঠা একশো সাতানব্বই। এখানে দোকানের কথোপকথনটা এখন অনুচ্ছেদ হয়ে গেছে। প্রথম দাগটা দেখো — How can I help you, সেটা হয়েছে how she could help him। I বদলে she, can বদলে could। দ্বিতীয় দাগে looking হয়ে গেল was looking। প্রশ্নের ভেতরের নিয়ম আলাদা করে পরের পাঠে; এখন শুধু অনুচ্ছেদের কাঠামোটা লক্ষ করো।",
+      "frames": 795,
+      "img": "book/p202.jpg",
+      "ar": 0.7632,
+      "pdf": 202
+    },
+    {
+      "type": "points",
+      "head": "অনুচ্ছেদে রূপান্তরের নিয়ম",
+      "items": [
+        "said অতীত হলে কথার tense এক ধাপ পেছনে (আগের পাঠের নিয়ম)",
+        "'I' → he/she; 'you' → তাকে বা আমাকে (কে শুনছে)",
+        "এখন → তখন, কাল → পরদিন, এখানে → সেখানে",
+        "then, also, finally দিয়ে বাক্য জুড়ে গল্পের মতো লেখো",
+        "সবসময়ের সত্য কথায় tense বদলায় না"
+      ],
+      "vo": "পাঁচটা কথা মনে রাখো। এক, said অতীত হলে কথার tense এক ধাপ পেছনে সরে। দুই, 'আমি' হয় সে, আর 'তুমি' কে শুনছে তার ওপর নির্ভর করে। তিন, এখন হয় তখন, কাল হয় পরদিন। চার, then, also, finally দিয়ে বাক্যগুলো জুড়ে দাও। আর পাঁচ, সবসময়ের সত্য কথায় tense বদলায় না।",
+      "frames": 715
+    },
+    {
+      "type": "steps",
+      "head": "উদাহরণ — ধাপে ধাপে",
+      "given": "Rima said, 'I have finished my homework.' — এটা পরোক্ষে লেখো।",
+      "lines": [
+        {
+          "t": "'I have finished'",
+          "why": "সরাসরি উক্তি"
+        },
+        {
+          "t": "→ she had finished",
+          "why": "have→had; I→she"
+        },
+        {
+          "t": "→ her homework",
+          "why": "my → her"
+        },
+        {
+          "t": "[g:Rima said she had finished]",
+          "why": "said দিয়ে শুরু, উদ্ধৃতি চিহ্ন গেল"
+        }
+      ],
+      "vo": "ধরো, রিমা বলল, 'I have finished my homework.' এটাকে পরোক্ষে লিখতে হবে। প্রথমে I হলো she, my হলো her। তারপর have হলো had, কারণ said অতীত। শেষে উদ্ধৃতি চিহ্ন গেল, তাই পুরো বাক্যটা দাঁড়ায় — রিমা বলল সে তার কাজ শেষ করেছিল।",
+      "frames": 585
+    },
+    {
+      "type": "mistake",
+      "head": "সাধারণ ভুল",
+      "wrong": "Rima said that she has finished.",
+      "right": "[g:Rima said that she had finished.]",
+      "why": "said অতীত হলে has → had হবে; বর্তমান রাখা ভুল",
+      "vo": "সাধারণ ভুলটা দেখো। অনেকে লেখে, Rima said that she has finished। has কিন্তু বদলায়নি। said অতীত, তাই has হবে had। মনে রাখো, reporting verb অতীত হলে কথার tense পেছনে সরে যায়।",
+      "frames": 448
+    },
+    {
+      "type": "story",
+      "title": "রাতুলের মামার দোকান",
+      "kind": "fiction",
+      "panels": [
+        {
+          "text": "মিরপুরে রাতুলের মামার মুদি দোকান। এক বিকেলে এক বৃদ্ধ এলেন।",
+          "draw": "person"
+        },
+        {
+          "text": "বৃদ্ধ বললেন, 'I need milk for my grandson now.'",
+          "draw": "baby"
+        },
+        {
+          "text": "রাতে মামা বললেন: The old man said that he needed milk then.",
+          "draw": "person"
+        }
+      ],
+      "lesson": "now → then, my → his: সময় ও সর্বনাম বদলায়।",
+      "lessonAt": 0.8,
+      "vo": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। এটা একটা কাল্পনিক গল্প। মিরপুরে রাতুলের মামার মুদি দোকান। এক বিকেলে এক বৃদ্ধ এসে বললেন, 'I need milk for my grandson now.' রাতে মামা রাতুলকে বললেন, The old man said that he needed milk for his grandson then। দেখো, now হলো then, আর my হলো his। এই গল্প থেকে পাঠটা মনে রাখো: সময় আর সর্বনাম দুটোই বদলায়।",
+      "frames": 853
+    },
+    {
+      "type": "quizQ",
+      "q": "রহিম শুমাকে বলল, 'I will call you tomorrow.' পরোক্ষে সঠিক কোনটি?",
+      "o": [
+        "Rahim said that he will call her the next day.",
+        "Rahim said that he would call her the next day.",
+        "Rahim said that he would call you tomorrow.",
+        "Rahim said that I would call her tomorrow."
+      ],
+      "a": 1,
+      "hold": 150,
+      "vo": "এবার তোমার পালা। রহিম শুমাকে বলল, 'I will call you tomorrow.' পরোক্ষ উক্তিতে কোনটি ঠিক? চারটে অপশন দেখে নিজে বেছে নাও। একটু ভাবার সময় দিচ্ছি।",
+      "frames": 323
+    },
+    {
+      "type": "quizA",
+      "q": "রহিম শুমাকে বলল, 'I will call you tomorrow.' পরোক্ষে সঠিক কোনটি?",
+      "o": [
+        "Rahim said that he will call her the next day.",
+        "Rahim said that he would call her the next day.",
+        "Rahim said that he would call you tomorrow.",
+        "Rahim said that I would call her tomorrow."
+      ],
+      "a": 1,
+      "ex": "said অতীত → will → would; you → her; tomorrow → the next day; I → he",
+      "vo": "সঠিক উত্তর খ, অর্থাৎ দ্বিতীয়টা। will হয়েছে would, কারণ said অতীত। you হয়েছে her, কারণ শুমার সাথে কথা হচ্ছে। tomorrow হয়েছে the next day। ক-তে will থেকে গেছে, গ-তে you আর tomorrow থেকে গেছে, ঘ-তে I এসে গেছে — তাই ওগুলো ভুল।",
+      "frames": 586
+    },
+    {
+      "type": "recap",
+      "items": [
+        "অনুচ্ছেদে: আগে কে কার সাথে কথা বলছে, তারপর লেখা",
+        "said অতীত হলে tense এক ধাপ পেছনে: will → would",
+        "I, you, এখন, কাল → বক্তার চোখে বদলায়",
+        "then, also, finally দিয়ে বাক্য জুড়ে গল্পের মতো লেখো"
+      ],
+      "vo": "আজ শিখলাম: অনুচ্ছেদ লিখতে আগে বুঝতে হবে কে কার সাথে কথা বলছে। said অতীত হলে tense পেছনে সরে, will হয় would। সময় আর সর্বনাম বদলায়। শেষে then, also, finally দিয়ে জুড়ে দাও।",
+      "frames": 461
+    },
+    {
+      "type": "outro",
+      "head": "পরের পাঠ: প্রশ্ন রূপান্তর",
+      "vo": "পরের পাঠে দেখব প্রশ্ন কীভাবে বদলায়। ask + object + if বা whether, আর wh-শব্দ দিয়ে তথ্য জিজ্ঞাসা। আজকের অনুচ্ছেদের কাঠামোটা মাথায় রেখো, কারণ প্রশ্নও এই অনুচ্ছেদের ভেতরেই বসবে।",
+      "frames": 472
+    }
+  ],
+  "page": {
+    "lede": "এই পাঠ শেষে তুমি একটা সরাসরি কথোপকথনকে পরোক্ষ উক্তির ধারাবাহিক অনুচ্ছেদে ঠিকভাবে লিখতে পারবে।",
+    "explain": [
+      "একটা কথোপকথন (Direct speech) পড়ে তুমি যদি কাউকে সেটা গল্পের মতো করে জানাতে চাও, সেটাই Passage Narration। এখানে আলাদা আলাদা বাক্য নয়, একটা ধারাবাহিক অনুচ্ছেদ লিখতে হয়।",
+      "কোন শব্দ বদলাবে আর কেন? যিনি কথাটা জানাচ্ছেন, তাঁর চোখে কথা বলা হয়। reporting verb অতীতে থাকলে কথার tense এক ধাপ পেছনে সরে। কথাটা বলা হয়েছিল একসময়, আর রিপোর্ট করা হচ্ছে তার পরে — তাই 'এখন', 'কাল', 'এখানে'-ও সরে যায়।",
+      "বইয়ে দোকানদার আর ক্রেতার কথোপকথন দিয়ে দেখানো হয়েছে। প্রথমে কে কাকে কী জিজ্ঞেস করল, তারপর উত্তর, তারপর আরেকটা ধাপ — প্রতিটা ধাপ অনুচ্ছেদের একটা অংশ হয়ে যায়।",
+      "শুধু হুবহু অনুবাদ করলে অনুচ্ছেদ যান্ত্রিক শোনায়। তাই then, also, further, finally দিয়ে বাক্যগুলো জুড়ে নেওয়া হয়, যাকে বই বলে fine tuning। তবে সবসময়ের সত্য কথায় tense বদলায় না।",
+      "প্রশ্নের রূপান্তর নিয়ে আলাদা করে পরের পাঠে বলব। এখানে শুধু অনুচ্ছেদের কাঠামোটা বুঝলেই চলবে।"
+    ],
+    "terms": [
+      {
+        "t": "Passage Narration",
+        "d": "একটা কথোপকথন বা উক্তিকে পরোক্ষ উক্তিতে একটা ধারাবাহিক অনুচ্ছেদে লেখার পদ্ধতি।"
+      },
+      {
+        "t": "Reporting verb",
+        "d": "যে ক্রিয়া দিয়ে কথাটা জানানো হয় — said, told, asked, replied, added, thanked ইত্যাদি।"
+      },
+      {
+        "t": "Fine tuning",
+        "d": "হুবহু শব্দ বদলানো নয়; ভাষা স্বাভাবিক ও প্রাণবন্ত করে লেখা।"
+      },
+      {
+        "t": "Connecting words",
+        "d": "then, also, further, finally — কয়েকটা বাক্যকে গল্পের মতো জুড়ে দেওয়ার শব্দ।"
+      }
+    ],
+    "formulas": [
+      "said (অতীত) → tense এক ধাপ পেছনে: will → would, can → could",
+      "now → then · today → that day · tomorrow → the next day · here → there"
+    ],
+    "examples": [
+      {
+        "q": "Mina said, 'We are going to the Eid fair tomorrow.' — পরোক্ষে লেখো।",
+        "steps": [
+          "Reporting verb: said অতীত, তাই tense পেছনে",
+          "are going to → were going to",
+          "We → they (মিনার দলের সবাই)",
+          "tomorrow → the next day"
+        ],
+        "ans": "Mina said that they were going to the Eid fair the next day."
+      },
+      {
+        "q": "Nasima said, 'I can cook rice, but I cannot make cake.' — পরোক্ষে লেখো।",
+        "steps": [
+          "can → could",
+          "cannot → could not",
+          "I → she"
+        ],
+        "ans": "Nasima said that she could cook rice, but she could not make cake."
+      }
+    ],
+    "tips": [
+      "অনুচ্ছেদ লেখার আগে কথোপকথনটা একবার পড়ে নাও — কে কার সাথে কথা বলছে ঠিক করো, তারপর লেখো।",
+      "'এখন', 'কাল', 'এখানে' বদলাতে ভুলো না; এখানে অনেকেই ভুল করে।",
+      "said বারবার না লিখে asked, replied, added, thanked ব্যবহার করো — তবে অর্থ মিলিয়ে।"
+    ],
+    "story": {
+      "title": "রাতুলের মামার দোকান",
+      "kind": "fiction",
+      "text": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। এটা একটা কাল্পনিক গল্প। মিরপুরে রাতুলের মামার একটা ছোট মুদি দোকান আছে। এক বিকেলে এক বৃদ্ধ দোকানে এসে বললেন, 'I need milk for my grandson now.' মামা তাঁকে দুধ দিলেন। রাতে খাওয়ার সময় মামা রাতুলকে বললেন, The old man said that he needed milk for his grandson then। রাতুল মন দিয়ে শুনল। তারপর ভাবল, now কেমন করে then হলো, আর my কেমন করে his হলো? বোঝা গেল, কথাটা যিনি বলছেন তাঁর চোখ দিয়ে দেখলে সময় আর সর্বনাম বদলে যায়। এটাই আজকের পাঠের মূল কথা।",
+      "lesson": "now → then, my → his: সময় ও সর্বনাম বদলায়।",
+      "source": ""
+    },
+    "mcq": [
+      {
+        "q": "Sohel said, 'I can swim well.' — পরোক্ষে কোনটি সঠিক?",
+        "o": [
+          "Sohel said that he can swim well.",
+          "Sohel said that he could swim well.",
+          "Sohel said that he will swim well.",
+          "Sohel said that I could swim well."
+        ],
+        "a": 1,
+        "ex": "said অতীত → can → could; I → he"
+      },
+      {
+        "q": "Ayesha said, 'I was sick yesterday, but I am better now.' — পরোক্ষে কোনটি সঠিক?",
+        "o": [
+          "Ayesha said that she had been sick the day before, but she is better now.",
+          "Ayesha said that she was sick yesterday, but she was better then.",
+          "Ayesha said that I had been sick the day before, but she was better then.",
+          "Ayesha said that she had been sick the day before, but she was better then."
+        ],
+        "a": 3,
+        "ex": "was → had been; yesterday → the day before; am → was; now → then"
+      },
+      {
+        "q": "The man said, 'The bus is leaving here today.' — পরোক্ষে কোনটি সঠিক?",
+        "o": [
+          "The man said that the bus was leaving there that day.",
+          "The man said that the bus is leaving here today.",
+          "The man said that the bus was leaving here today.",
+          "The man said that the bus were leaving there that day."
+        ],
+        "a": 0,
+        "ex": "is leaving → was leaving; here → there; today → that day"
+      },
+      {
+        "q": "Ruma said, 'I'm going home now.' — পরোক্ষে কোনটি সঠিক?",
+        "o": [
+          "Ruma said that she is going home now.",
+          "Ruma said that she was going home now.",
+          "Ruma said that I was going home then.",
+          "Ruma said that she was going home then."
+        ],
+        "a": 3,
+        "ex": "am going → was going; now → then; I → she"
+      }
+    ],
+    "multi": [
+      {
+        "stmts": [
+          "said অতীত হলে কথার tense এক ধাপ পেছনে সরে",
+          "here সবসময় অপরিবর্তিত থাকে",
+          "tomorrow সাধারণত the next day হয়"
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও ii",
+          "i ও iii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "a": 1,
+        "ex": "here → there হয়, তাই ii ভুল"
+      },
+      {
+        "stmts": [
+          "সবসময়ের সত্য কথায়ও tense সবসময় বদলাতেই হবে",
+          "কথক বদলালে I বদলে he/she হতে পারে",
+          "then, also, finally দিয়ে অনুচ্ছেদের বাক্য জোড়া যায়"
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও ii",
+          "i ও iii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "a": 2,
+        "ex": "সবসময়ের সত্য কথায় tense বদলায় না, তাই i ভুল"
+      }
+    ],
+    "shared": {
+      "stem": "দোকানদার বললেন, 'I will open the shop tomorrow morning.' এক ক্রেতা শুনে পরে বন্ধুকে কথাটা অনুচ্ছেদে জানাল। ক্রেতার রিপোর্টে কিছু শব্দ বদলাল।",
+      "items": [
+        {
+          "q": "ক্রেতার রিপোর্টে 'tomorrow morning' কী হওয়া উচিত?",
+          "o": [
+            "tomorrow morning",
+            "the next morning",
+            "that morning",
+            "yesterday morning"
+          ],
+          "a": 1,
+          "ex": "tomorrow → the next day, তাই morning-এর সাথে the next morning"
+        },
+        {
+          "q": "ক্রেতার রিপোর্টে 'will' কী হওয়া উচিত?",
+          "o": [
+            "will",
+            "can",
+            "would",
+            "must"
+          ],
+          "a": 2,
+          "ex": "said অতীত হলে will → would"
+        }
+      ]
+    },
+    "cq": {
+      "stem": "স্কুল মেলায় রাহুল ফারিহাকে বলল, 'I am busy now, but I will join the fair tomorrow.' ফারিহা তখনই বলল, 'I have already bought the tickets.' পরে ফারিহা বন্ধু মায়াকে পুরো কথাটা অনুচ্ছেদ আকারে জানাল।",
+      "parts": [
+        {
+          "k": "ক",
+          "q": "Reporting speech ও reported speech কী?",
+          "marks": 1,
+          "ans": "Reporting speech হলো যিনি জানাচ্ছেন তাঁর বাক্য (যেমন: Farihah said), আর reported speech হলো যে উক্তি জানানো হচ্ছে।"
+        },
+        {
+          "k": "খ",
+          "q": "রাহুলের বাক্যে now ও tomorrow কেন বদলায়? ব্যাখ্যা করো।",
+          "marks": 2,
+          "ans": "কথাটা বলা হয়েছে একসময়, আর রিপোর্ট করা হচ্ছে পরে। তাই now হয় then, tomorrow হয় the next day। অর্থ ঠিক রাখতে এগুলো বদলাতে হয়।"
+        },
+        {
+          "k": "গ",
+          "q": "ফারিহার বাক্য 'I have already bought the tickets' পরোক্ষে লেখো।",
+          "marks": 3,
+          "ans": "প্রদত্ত: 'I have already bought the tickets.' → Farihah said that she had already bought the tickets. (have → had; I → she; said অতীত)"
+        },
+        {
+          "k": "ঘ",
+          "q": "রাহুল ও ফারিহার কথা একটা অনুচ্ছেদে কীভাবে লিখবে? যুক্তিসহ একটা ছোট অনুচ্ছেদ লেখো।",
+          "marks": 4,
+          "ans": "প্রথমে রাহুলের কথা: Rahul said that he was busy then, but he would join the fair the next day। তারপর ফারিহার কথা: Farihah also said that she had already bought the tickets। যুক্তি: দুজনের কথা একই মেলায় নিয়ে, তাই সময় ও tense মিলিয়ে একসাথে জুড়লে অনুচ্ছেদ স্বাভাবিক হয়। সিদ্ধান্ত: শুধু tense ও সময়ের শব্দ বদলালেই অনুচ্ছেদ ঠিক হয়।"
+        }
+      ]
+    },
+    "diag": [
+      {
+        "q": "Direct speech-এ inverted comma কোথায় থাকে?",
+        "o": [
+          "শুধু শুরুতে",
+          "শুধু শেষে",
+          "উক্তির আগে ও পরে",
+          "কোথাও থাকে না"
+        ],
+        "a": 2,
+        "ex": "উদ্ধৃতি চিহ্ন উক্তির শুরু ও শেষে বসে"
+      },
+      {
+        "q": "Passage Narration-এ 'yesterday' সাধারণত কী হয়?",
+        "o": [
+          "the day before",
+          "tomorrow",
+          "the next day",
+          "today"
+        ],
+        "a": 0,
+        "ex": "yesterday → the day before (পেছনের দিনের হিসাবে)"
+      }
+    ]
+  },
+  "review": {
+    "checks_failed": [],
+    "blind": []
+  }
+}

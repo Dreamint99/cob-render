@@ -1,0 +1,641 @@
+{
+  "id": "j7e-c3-1",
+  "course": "৭ম শ্রেণির English Grammar",
+  "chapter": "The Tense",
+  "lessonNo": "পাঠ ১",
+  "title": "Present Simple ও Past Simple",
+  "next": "Future Simple ও Present Continuous",
+  "checks": [
+    [
+      "round((450+400+380+500+540+480+560+560+460+520+760+420+480+450+400)/30)",
+      245,
+      "ভিডিওর মোট সময় সেকেন্ডে (৩০ ফ্রেম/সেকেন্ড) — ৪–৬ মিনিটের মধ্যে"
+    ],
+    [
+      "15",
+      15,
+      "মোট দৃশ্য সংখ্যা ১৫টি (১২–১৫-এর মধ্যে)"
+    ],
+    [
+      "4",
+      4,
+      "প্রতিটি সাধারণ MCQ-তে ঠিক ৪টি অপশন"
+    ],
+    [
+      "1+2+3+4",
+      10,
+      "সৃজনশীল প্রশ্নের মোট নম্বর ১০ (ক ১, খ ২, গ ৩, ঘ ৪)"
+    ],
+    [
+      "2",
+      2,
+      "বহুপদী সমাপ্তিসূচক ও অভিন্ন তথ্যভিত্তিক প্রশ্ন — প্রতিটির ঠিক ২টি করে"
+    ]
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "ভাবো তো…",
+      "q": "আজ I walk, কাল I walked — ক্রিয়াটা কেন বদলায়?",
+      "stage": {
+        "zoom": 1.35,
+        "lanes": [
+          560
+        ],
+        "ground": "plain",
+        "ents": [
+          {
+            "id": "p1",
+            "kind": "person",
+            "x": 620,
+            "y": 560,
+            "label": "আজ"
+          },
+          {
+            "id": "p2",
+            "kind": "person",
+            "x": 980,
+            "y": 560,
+            "label": "গতকাল"
+          }
+        ]
+      },
+      "vo": "ভাবো তো, একই শব্দ walk। একবার লেখা হলো walk, আরেকবার walked। কেন? বলো তো, শুধু সময় বদলালেই কি শব্দের রূপ বদলায়? আজ এই প্রশ্নের উত্তরই খুঁজব।",
+      "frames": 380
+    },
+    {
+      "type": "title",
+      "kicker": "ইংরেজি ব্যাকরণ · অধ্যায় ৩ · The Tense",
+      "title": "Present Simple ও Past Simple",
+      "sub": "রোজকার কাজ আর গতকালের কাজ — ক্রিয়া কীভাবে বদলায়",
+      "vo": "আজকের পাঠ Tense অধ্যায়ের প্রথম পাঠ। দুটো জিনিস শিখব: Present Simple আর Past Simple। আগে একটা ছোট্ট অনুমান করো, তারপর নিজের চোখে দেখব।",
+      "frames": 335
+    },
+    {
+      "type": "predict",
+      "q": "গতকাল ফুটবল খেলেছি — ইংরেজিতে কোনটা ঠিক?",
+      "o": [
+        "I play football yesterday.",
+        "I played football yesterday.",
+        "I playing football yesterday."
+      ],
+      "a": 1,
+      "hold": 120,
+      "vo": "নিজে আগে ভাবো। গতকাল ফুটবল খেলেছি, ইংরেজিতে কোনটা ঠিক? তিনটার মধ্যে একটা বেছে নাও। মনে মনে ঠিক করে ফেললে পরের দৃশ্যে মিলিয়ে নিও।",
+      "frames": 295
+    },
+    {
+      "type": "grammar",
+      "head": "play → played: ক্রিয়ার রূপ বদলাল",
+      "rows": [
+        [
+          "I|s",
+          "play|v",
+          "football|o",
+          "every day|d"
+        ],
+        [
+          "I|s",
+          "played|v",
+          "football|o",
+          "yesterday|d"
+        ]
+      ],
+      "labels": [
+        "রোজ — Present Simple",
+        "গতকাল — Past Simple"
+      ],
+      "notes": [
+        "রোজের অভ্যাসে verb মূল রূপে থাকে",
+        "শেষ হয়ে যাওয়া সময়ে verb-এ ed যোগ হয়"
+      ],
+      "lang": "en",
+      "vo": "দেখো, প্রথম লাইনে play। রোজ খেলি, তাই verb মূল রূপে। দ্বিতীয় লাইনে গতকাল খেলেছি, তাই play হয়ে গেল played। শেষে ed যোগ হলো। খেয়াল করেছ? সঠিক উত্তর দ্বিতীয় অপশন: I played football yesterday।",
+      "frames": 504
+    },
+    {
+      "type": "timeline",
+      "head": "রোজ আর গতকাল — আলাদা সময়",
+      "events": [
+        {
+          "y": "রোজ",
+          "t": "অভ্যাস",
+          "d": "I walk to school every day",
+          "icon": "clock"
+        },
+        {
+          "y": "গতকাল",
+          "t": "শেষ হয়ে গেছে",
+          "d": "I walked to school yesterday",
+          "icon": "check"
+        },
+        {
+          "y": "আগের বছর",
+          "t": "অতীতের ঘটনা",
+          "d": "We moved to Dhaka last year",
+          "icon": "home"
+        }
+      ],
+      "vo": "রেখাটা দেখো। রোজের কাজ, যেমন রোজ স্কুলে হাঁটি। এটা Present Simple। গতকালের কাজ, যেটা শেষ হয়ে গেছে, এটা Past Simple। আগের বছরের ঘটনাও একই দলে পড়ে। শেষ হয়ে যাওয়া কাজের verb-এর রূপ বদলাবে।",
+      "frames": 465
+    },
+    {
+      "type": "book",
+      "page": 16,
+      "book": "English Grammar — ৭ম শ্রেণি",
+      "title": "Lesson 1: Present Simple",
+      "marks": [
+        {
+          "phrase": "regular or habitual action",
+          "kind": "hl",
+          "note": "রোজকার অভ্যাস বা নিয়মিত কাজ",
+          "n": 1,
+          "c": "y",
+          "at": 0.45,
+          "boxes": [
+            [
+              0.4828,
+              0.7086,
+              0.2721,
+              0.0163
+            ]
+          ],
+          "score": 1.0
+        },
+        {
+          "phrase": "we use the present simple tense",
+          "kind": "box",
+          "note": "এখানেই Present Simple-এর জায়গা",
+          "n": 2,
+          "c": "b",
+          "at": 0.75,
+          "boxes": [
+            [
+              0.7668,
+              0.7086,
+              0.1191,
+              0.0134
+            ],
+            [
+              0.1047,
+              0.7325,
+              0.2188,
+              0.0163
+            ]
+          ],
+          "score": 1.0
+        }
+      ],
+      "vo": "তোমার English Grammar বইটা খোলো, পৃষ্ঠা ষোল। প্রথম মার্কটা দেখো: regular or habitual action। রোজকার অভ্যাস বা নিয়মিত কাজ বোঝাতে এই কথাগুলো থাকে। এরপর we use the present simple tense। অর্থাৎ এখানেই Present Simple-এর জায়গা।",
+      "frames": 521,
+      "img": "book/p21.jpg",
+      "ar": 0.7632,
+      "pdf": 21
+    },
+    {
+      "type": "steps",
+      "head": "উদাহরণ — নিজে বানাই",
+      "given": "রিফাত রোজ সন্ধ্যায় ক্রিকেট খেলে। ইংরেজিতে লেখো।",
+      "lines": [
+        {
+          "t": "Rifat = he",
+          "why": "একজন ছেলে → he"
+        },
+        {
+          "t": "রোজের কাজ → Present Simple",
+          "why": "সময়ের সংকেত: রোজ"
+        },
+        {
+          "t": "play + s = [g:plays]",
+          "why": "he-এর সাথে verb-এ s"
+        },
+        {
+          "t": "[g:He plays cricket every evening.]"
+        }
+      ],
+      "vo": "এবার একটা উদাহরণ নিজে বানাই। রিফাত রোজ সন্ধ্যায় ক্রিকেট খেলে। রিফাত একজন ছেলে, তাই he। কাজটা রোজের, তাই Present Simple। he-এর সাথে verb-এর শেষে s বসে, তাই play হলো plays। পুরো বাক্য: He plays cricket every evening।",
+      "frames": 563
+    },
+    {
+      "type": "table",
+      "head": "Regular আর Irregular — অতীতের রূপ",
+      "cols": [
+        "মূল রূপ (Base)",
+        "অতীত রূপ (Past)"
+      ],
+      "rows": [
+        [
+          "walk",
+          "walked"
+        ],
+        [
+          "play",
+          "played"
+        ],
+        [
+          "go",
+          "went"
+        ],
+        [
+          "have",
+          "had"
+        ]
+      ],
+      "hl": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "note": "walk, play: শেষে ed যোগ (regular) · go, have: নিয়ম নেই (irregular)",
+      "vo": "ছকটা দেখো। walk-এর শেষে ed যোগ হলো, তাই walked। play হলো played। এগুলো নিয়মে চলে, একে বলে regular। কিন্তু go হলো went, have হলো had। এগুলো নিয়ম মানে না, তাই মুখস্থ করতে হয়। অনেকে এখানে ভুল করে go-এর শেষে ed দিয়ে goed লিখে ফেলে।",
+      "frames": 609
+    },
+    {
+      "type": "book",
+      "page": 18,
+      "book": "English Grammar — ৭ম শ্রেণি",
+      "title": "Lesson 2: Past Simple",
+      "marks": [
+        {
+          "phrase": "used with reference to past time",
+          "kind": "hl",
+          "note": "অতীত সময়ের কথা — Past Simple",
+          "n": 1,
+          "c": "p",
+          "at": 0.4,
+          "boxes": [
+            [
+              0.4232,
+              0.5756,
+              0.3429,
+              0.0167
+            ]
+          ],
+          "score": 1.0
+        },
+        {
+          "phrase": "Action verbs in the past form",
+          "kind": "underline",
+          "note": "worked, lived — শেষে ed বা d",
+          "n": 2,
+          "c": "o",
+          "at": 0.75,
+          "boxes": [
+            [
+              0.2288,
+              0.7234,
+              0.2966,
+              0.0163
+            ]
+          ],
+          "score": 1.0
+        }
+      ],
+      "vo": "তোমার English Grammar বইটা খোলো, পৃষ্ঠা আঠারো। প্রথম মার্কে দেখো: used with reference to past time। অতীত সময়ের কথা বলতে Past Simple ব্যবহার হয়। দ্বিতীয় মার্কে Action verbs in the past form। worked, lived, moved — এগুলোর শেষে ed বা d যোগ হয়েছে।",
+      "frames": 620,
+      "img": "book/p23.jpg",
+      "ar": 0.7632,
+      "pdf": 23
+    },
+    {
+      "type": "compare",
+      "head": "অনেকে এখানে ভুল করে",
+      "left": {
+        "title": "ভুল",
+        "items": [
+          "Yesterday I did not went.",
+          "Did you went to school?",
+          "She goed home last night."
+        ],
+        "tone": "bad"
+      },
+      "right": {
+        "title": "ঠিক",
+        "items": [
+          "Yesterday I did not go.",
+          "Did you go to school?",
+          "She went home last night."
+        ],
+        "tone": "good"
+      },
+      "vo": "দুটো লাইন দেখো। বাঁ দিকে ভুল, ডান দিকে ঠিক। অনেকে did-এর সাথে went লিখে ফেলে। কিন্তু মনে রেখো, did বা did not-এর পরে verb আবার মূল রূপে ফিরে যায়। তাই Did you go? আর did not go। went নয়।",
+      "frames": 466
+    },
+    {
+      "type": "story",
+      "title": "রাফির ডায়েরি",
+      "kind": "fiction",
+      "panels": [
+        {
+          "text": "রাফি রোজ সকালে পড়তে বসে।",
+          "draw": [
+            "person",
+            "book"
+          ]
+        },
+        {
+          "text": "বোন জিজ্ঞেস করল: What do you do every morning?",
+          "draw": "question"
+        },
+        {
+          "text": "রাফি বলল: I study every morning.",
+          "draw": "pen"
+        },
+        {
+          "text": "গতকাল রাতে সে পড়ল — ডায়েরিতে: I studied last night.",
+          "draw": [
+            "bulb",
+            "pen"
+          ]
+        }
+      ],
+      "lesson": "রোজের অভ্যাসে Present Simple, শেষ হয়ে যাওয়া কাজে Past Simple।",
+      "lessonAt": 0.8,
+      "vo": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। এটা একটা কাল্পনিক গল্প, রাফি নামের একজন ছাত্রের। রাফি রোজ সকালে পড়তে বসে। তার বোন জিজ্ঞেস করল, রোজ সকালে কী করো? রাফি বলল, I study। আর গতকাল রাতে সে কী করেছে জানো? ডায়েরিতে লিখল I studied। গল্পটা বলছে: রোজের কাজে এক রূপ, শেষ হয়ে যাওয়া কাজে অন্য রূপ।",
+      "frames": 752
+    },
+    {
+      "type": "quizQ",
+      "q": "Did you ___ to school yesterday? ফাঁকে কোন শব্দ বসবে?",
+      "o": [
+        "go",
+        "went",
+        "goes",
+        "going"
+      ],
+      "a": 0,
+      "hold": 150,
+      "vo": "এবার তোমার পালা। Did you ___ to school yesterday? ফাঁকে কোন শব্দ বসবে? একটু ভাবো। যা মনে আসে, মনে মনে বলে ফেলো।",
+      "frames": 264
+    },
+    {
+      "type": "quizA",
+      "q": "Did you ___ to school yesterday? ফাঁকে কোন শব্দ বসবে?",
+      "o": [
+        "go",
+        "went",
+        "goes",
+        "going"
+      ],
+      "a": 0,
+      "ex": "Did-এর পরে verb মূল রূপে থাকে — go। went লিখলে অতীত দুবার বসে যায়।",
+      "vo": "সঠিক উত্তর প্রথম অপশন, go। went লিখলে তুমি অতীতটা দুইবার বসিয়ে ফেললে। Did নিজেই অতীত বোঝায়, তাই পরের verb-টা মূল রূপে থাকবে।",
+      "frames": 319
+    },
+    {
+      "type": "recap",
+      "items": [
+        "রোজের অভ্যাস, সাধারণ সত্য → Present Simple",
+        "গতকাল, আগের বছর → Past Simple (ed বা irregular)",
+        "He / She / It + verb + s / es (Present)",
+        "Did / Did not-এর পরে verb মূল রূপে"
+      ],
+      "vo": "আজ শিখলাম: রোজের কাজ Present Simple, শেষ হওয়া কাজ Past Simple। He, she বা it-এর সাথে Present-এ verb-এ s বা es লাগে। আর Did থাকলে verb মূল রূপে।",
+      "frames": 391
+    },
+    {
+      "type": "outro",
+      "head": "পরের পাঠ: Future Simple ও Present Continuous",
+      "vo": "পরের পাঠে দেখব, আগামীর কাজের কথা কীভাবে বলতে হয়, আর এখন চলছে এমন কাজ কীভাবে বোঝাতে হয়। আজকের কথাগুলো মাথায় রেখো।",
+      "frames": 281
+    }
+  ],
+  "page": {
+    "lede": "এই পাঠ শেষে তুমি বুঝবে কখন Present Simple আর কখন Past Simple ব্যবহার হয়, আর verb-এর রূপ কীভাবে বদলায়।",
+    "explain": [
+      "ধরো তুমি বন্ধুকে বললে, 'I play football every day.' এখানে তুমি রোজের অভ্যাসের কথা বলছ। এই ধরনের কাজের জন্য ইংরেজিতে Present Simple ব্যবহার হয়।",
+      "এবার ধরো তুমি বললে, 'I played football yesterday.' গতকালের খেলা শেষ হয়ে গেছে। তাই verb-এর রূপ বদলে হলো played, আর এটা Past Simple।",
+      "মনে রাখো: Present Simple সাধারণত রোজকার কাজ, অভ্যাস আর সাধারণ সত্য বোঝায়। যেমন: The sun rises in the east। Past Simple বোঝায় অতীতে হয়ে শেষ হয়ে যাওয়া কাজ। তখন yesterday, last year, ago-এর মতো শব্দ প্রায়ই আসে।",
+      "অনেকে ভাবে Past Simple মানেই শেষে ed লাগানো। কিন্তু went, had, was-এর মতো শব্দ নিয়মে চলে না। এগুলো মুখস্থ করতে হয়।"
+    ],
+    "terms": [
+      {
+        "t": "Present Simple",
+        "d": "রোজকার অভ্যাস বা সাধারণ সত্য বোঝাতে verb-এর মূল রূপ, অথবা he/she/it-এর ক্ষেত্রে s/es যুক্ত রূপ ব্যবহার হয়। পাঠ্যবইয়ে একে general present বা regular/habitual action বলা হয়েছে।"
+      },
+      {
+        "t": "Past Simple",
+        "d": "অতীতের যে কাজ শেষ হয়ে গেছে, তা বোঝাতে verb-এর অতীত রূপ ব্যবহার হয়। পাঠ্যবইয়ে বলা আছে, এটি অতীত সময়ের সাথে ব্যবহার হয়।"
+      },
+      {
+        "t": "Auxiliary verb (সহায়ক ক্রিয়া)",
+        "d": "do, does আর did — এগুলো প্রশ্ন বা না-বোধক বাক্য বানাতে সাহায্য করে। যেমন: Do you have a nail cutter?"
+      },
+      {
+        "t": "Regular verb",
+        "d": "যে verb-এর অতীত রূপ শেষে ed যোগ করে তৈরি হয়, যেমন walk → walked।"
+      },
+      {
+        "t": "Irregular verb",
+        "d": "যে verb নিয়ম মানে না, তার অতীত রূপ আলাদা হয়, যেমন go → went, have → had।"
+      }
+    ],
+    "formulas": [
+      "Present Simple: I / You / We / They + verb (মূল রূপ)",
+      "Present Simple: He / She / It + verb + s / es",
+      "Past Simple: subject + verb-এর অতীত রূপ (ed বা irregular)",
+      "প্রশ্ন/না-বোধক: Do / Does / Did + subject + verb (মূল রূপ)"
+    ],
+    "examples": [
+      {
+        "q": "'Mina goes to the library every week.' — এই বাক্যের tense কোনটি?",
+        "steps": [
+          "every week — রোজের মতো নিয়মিত অভ্যাসের সময়",
+          "Mina = she, তাই verb-এ s: go + es = goes",
+          "কাজটি নিয়মিত, শেষ হয়ে যাওয়া নয় — তাই Present Simple"
+        ],
+        "ans": "Present Simple"
+      },
+      {
+        "q": "'Karim visited his grandmother last Friday.' — এখানে visited কোন tense-এর রূপ, এবং কেন?",
+        "steps": [
+          "last Friday — শেষ হয়ে যাওয়া সময়",
+          "visit + ed = visited (regular verb)",
+          "তাই এটা Past Simple"
+        ],
+        "ans": "visited — Past Simple, কারণ কাজটি last Friday-তে শেষ হয়েছে।"
+      }
+    ],
+    "tips": [
+      "every day, always, usually-এর মতো শব্দ দেখলে সাধারণত Present Simple ভাবো।",
+      "yesterday, last year, ago-এর মতো শব্দ দেখলে Past Simple ভাবো।",
+      "Did বা did not-এর পরে verb সবসময় মূল রূপে থাকে — went নয়, go।"
+    ],
+    "story": {
+      "title": "রাফির ডায়েরি",
+      "kind": "fiction",
+      "text": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। এটা একটা কাল্পনিক গল্প। রাফি রোজ সকালে পড়তে বসে। তার বোন একদিন জিজ্ঞেস করল, 'Rafi, what do you do every morning?' রাফি হেসে বলল, 'I study every morning.' বোন আবার জিজ্ঞেস করল, 'আর গতকাল রাতে কী করেছ?' রাফি এবার ডায়েরি খুলে দেখাল। সেখানে লেখা: 'I studied last night.' তখন সে বুঝল, রোজের কাজের জন্য এক রূপ, আর শেষ হয়ে যাওয়া কাজের জন্য অন্য রূপ।",
+      "lesson": "রোজের অভ্যাসে Present Simple, শেষ হয়ে যাওয়া কাজে Past Simple।",
+      "source": ""
+    },
+    "mcq": [
+      {
+        "q": "নিচের কোনটি Present Simple-এর বাক্য?",
+        "o": [
+          "I played cricket yesterday.",
+          "They won the match last year.",
+          "We live in Dhaka.",
+          "He walked to school."
+        ],
+        "a": 2,
+        "ex": "live হলো রোজকার বসবাস — verb মূল রূপে আছে, তাই Present Simple।"
+      },
+      {
+        "q": "'He ___ to school yesterday.' — ফাঁকে কোনটি বসবে?",
+        "o": [
+          "go",
+          "goes",
+          "gone",
+          "went"
+        ],
+        "a": 3,
+        "ex": "yesterday আছে, তাই অতীত রূপ went। gone-এর আগে have লাগে, তাই এখানে চলে না।"
+      },
+      {
+        "q": "'Did you ___ your homework?' — ফাঁকে কোনটি বসবে?",
+        "o": [
+          "finished",
+          "finish",
+          "finishes",
+          "finishing"
+        ],
+        "a": 1,
+        "ex": "Did-এর পরে verb মূল রূপে থাকে, তাই finish।"
+      },
+      {
+        "q": "কোন বাক্যে Past Simple-এর সঠিক ব্যবহার আছে?",
+        "o": [
+          "Last Friday we visited our village.",
+          "Every Friday we visits our village.",
+          "Yesterday we visit our village.",
+          "Last Friday we visiting our village."
+        ],
+        "a": 0,
+        "ex": "Last Friday শেষ হয়ে যাওয়া সময়, আর visited অতীত রূপ। বাকি তিনটিতে রূপ ভুল।"
+      }
+    ],
+    "multi": [
+      {
+        "stmts": [
+          "Present Simple-এ রোজের অভ্যাস বোঝায়।",
+          "He / She / It-এর সাথে verb-এ s বা es লাগে।",
+          "Past Simple শুধু বর্তমান সময়ে ব্যবহার হয়।"
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও ii",
+          "i ও iii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "a": 0,
+        "ex": "i ও ii সঠিক। iii ভুল, কারণ Past Simple অতীতের কাজ বোঝায়।"
+      },
+      {
+        "stmts": [
+          "Did-এর পরে verb মূল রূপে থাকে।",
+          "walk-এর অতীত রূপ went।",
+          "have-এর অতীত রূপ had।"
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও ii",
+          "i ও iii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "a": 1,
+        "ex": "i ও iii সঠিক। walk-এর অতীত রূপ walked, went নয়।"
+      }
+    ],
+    "shared": {
+      "stem": "নিচের অনুচ্ছেদটি পড়ো: 'Rima wakes up at six every day. She brushes her teeth and walks to school. Yesterday she woke up late and took a rickshaw.'",
+      "items": [
+        {
+          "q": "অনুচ্ছেদে কয়টি বাক্য Present Simple-এ আছে?",
+          "o": [
+            "একটি",
+            "দুইটি",
+            "তিনটি",
+            "কোনোটি না"
+          ],
+          "a": 1,
+          "ex": "প্রথম ও দ্বিতীয় বাক্য Present Simple; তৃতীয়টি Past Simple।"
+        },
+        {
+          "q": "'woke up' কোন ধরনের রূপ এবং কোন tense?",
+          "o": [
+            "wake-এর মূল রূপ, Present Simple",
+            "wakes, Present Simple",
+            "wake-এর অতীত রূপ, Past Simple",
+            "wake, Past Simple"
+          ],
+          "a": 2,
+          "ex": "woke হলো wake-এর অতীত রূপ, আর yesterday থাকায় এটি Past Simple।"
+        }
+      ]
+    },
+    "cq": {
+      "stem": "রিয়া প্রতিদিন সকালে স্কুলে যায়। সে গ্রামের বাড়িতে থাকে। গতকাল রিয়া তার দাদির বাড়িতে বেড়াতে গিয়েছিল। সেখানে সে অনেক মজার খেলা খেলেছিল।",
+      "parts": [
+        {
+          "k": "ক",
+          "q": "উদ্দীপকের আলোকে Present Simple-এর একটি বাক্য লেখো।",
+          "marks": 1,
+          "ans": "Riya goes to school every morning."
+        },
+        {
+          "k": "খ",
+          "q": "'রিয়া গতকাল দাদির বাড়িতে বেড়াতে গিয়েছিল' বাক্যটি Past Simple কেন? ব্যাখ্যা করো।",
+          "marks": 2,
+          "ans": "গতকাল একটি শেষ হয়ে যাওয়া সময়। তাই কাজটি Past Simple-এ লেখা হয়েছে। go-এর অতীত রূপ went ব্যবহৃত হয়েছে।"
+        },
+        {
+          "k": "গ",
+          "q": "উদ্দীপকের 'রিয়া প্রতিদিন স্কুলে যায়' বাক্যটিকে গতকালের কাজ ধরে Past Simple-এ লেখো এবং verb-এর পরিবর্তন দেখাও।",
+          "marks": 3,
+          "ans": "প্রদত্ত: go (রোজের কাজ), কাজটি গতকালের। আমরা জানি: go-এর অতীত রূপ went। উত্তর: Riya went to school yesterday."
+        },
+        {
+          "k": "ঘ",
+          "q": "'রোজের কাজ' আর 'গতকালের কাজ' — দুটো বাক্য তুলনা করে বলো কোনটি কখন ব্যবহার হবে, এবং কেন।",
+          "marks": 4,
+          "ans": "তুলনা: রোজের কাজে Present Simple (goes), গতকালের শেষ হয়ে যাওয়া কাজে Past Simple (went)। সিদ্ধান্ত: বাক্যের সময়ের সংকেত দেখেই tense ঠিক করব।"
+        }
+      ]
+    },
+    "diag": [
+      {
+        "q": "'She ___ breakfast every morning.' — ফাঁকে কোনটি বসবে?",
+        "o": [
+          "eat",
+          "eats",
+          "ate",
+          "eaten"
+        ],
+        "a": 1,
+        "ex": "she-এর সাথে Present Simple-এ verb-এ s বসে: eats।"
+      },
+      {
+        "q": "'Yesterday I ___ a letter.' — ফাঁকে কোনটি বসবে?",
+        "o": [
+          "write",
+          "writes",
+          "writing",
+          "wrote"
+        ],
+        "a": 3,
+        "ex": "Yesterday থেকে বোঝা যায় কাজটি অতীতে শেষ, তাই অতীত রূপ wrote।"
+      }
+    ]
+  },
+  "review": {
+    "checks_failed": [],
+    "blind": []
+  }
+}

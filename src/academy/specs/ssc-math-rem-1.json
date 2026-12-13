@@ -742,7 +742,13 @@
         "writer": 1,
         "checker": 0
       }
-    ]
+    ],
+    "judged": true,
+    "judge": {
+      "kept": 1,
+      "fixed": [],
+      "open": []
+    }
   },
   "engine": 2,
   "map": [

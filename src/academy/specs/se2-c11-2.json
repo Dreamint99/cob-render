@@ -1,0 +1,635 @@
+{
+  "id": "se2-c11-2",
+  "course": "এসএসসি English 2nd Paper (Grammar)",
+  "chapter": "Conditionals",
+  "lessonNo": "পাঠ ২",
+  "title": "First Conditional — ই-মেইল ও সংলাপে প্রয়োগ",
+  "next": "First Conditional — ভ্রমণ নির্দেশিকা মেলানো",
+  "checks": [
+    [
+      "4",
+      4,
+      "ই-মেইলে ফাঁকা (a) থেকে (d) মোট চারটি"
+    ],
+    [
+      "14",
+      14,
+      "সংলাপে সংকেতভিত্তিক ফাঁকা মোট ১৪টি"
+    ],
+    [
+      "174",
+      174,
+      "ই-মেইলের বইয়ের পৃষ্ঠা নম্বর"
+    ],
+    [
+      "4",
+      4,
+      "প্রতিটা এমসিকিউতে ৪টি অপশন"
+    ],
+    [
+      "1 + 2 + 3 + 4",
+      10,
+      "সৃজনশীলের ক, খ, গ, ঘ মিলিয়ে মোট নম্বর"
+    ]
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "ভাবো তো…",
+      "q": "বৃষ্টি না থামলে সে আসবে না — কোনটা শর্ত, কোনটা ফল?",
+      "vo": "ধরো তোমার বন্ধু মেসেজে লিখল, বৃষ্টি না থামলে সে মাঠে আসবে না। বাক্যটায় দুটো অংশ আছে। একটা এখনকার অবস্থা, আরেকটা ভবিষ্যতের ফল। বলো তো, কোনটা কোনটা? আজ ই-মেইল আর সংলাপ থেকেই এই জিনিসটা খুঁজব।",
+      "frames": 487
+    },
+    {
+      "type": "title",
+      "kicker": "ইংরেজি গ্রামার · অধ্যায় ১১ · Conditionals",
+      "title": "First Conditional: ই-মেইল ও সংলাপ",
+      "formula": "If + present, will + verb",
+      "sub": "শর্ত এখন, ফল ভবিষ্যতে — চিঠি আর কথায় কীভাবে বসে",
+      "vo": "আজকের পাঠ First Conditional-এর ই-মেইল আর সংলাপ। গঠন আগের পাঠে দেখেছ। এখানে দেখব, চিঠিতে আর কথায় কোন ফাঁকায় কী বসে।",
+      "frames": 306
+    },
+    {
+      "type": "grammar",
+      "head": "মনে করো: শর্ত আর ফল",
+      "rows": [
+        [
+          "If|x",
+          "we|s",
+          "don't hurry|v"
+        ],
+        [
+          "we|s",
+          "won't get|v",
+          "to the party|d"
+        ]
+      ],
+      "labels": [
+        "শর্ত — এখন",
+        "ফল — ভবিষ্যতে"
+      ],
+      "notes": [
+        "if-অংশে বর্তমান কাল",
+        "ফলে will / may / might + ক্রিয়ামূল"
+      ],
+      "lang": "en",
+      "vo": "প্রথমে ঝটপট মনে করো। যদি-অংশে বর্তমান কাল বসে। ফলের অংশে will, may বা might, আর তার পরে ক্রিয়ামূল। দেখো, নিচের লাইনে won't মানে will আর not একসাথে। এই ছাঁচটাই আজ চিঠি আর কথায় খুঁজব।",
+      "frames": 516
+    },
+    {
+      "type": "predict",
+      "q": "'I'll see you if I ___' — ফাঁকায় কোন রূপ বসবে?",
+      "o": [
+        "had no exams that time",
+        "will have no exams that time",
+        "have no exams that time"
+      ],
+      "a": 2,
+      "hold": 120,
+      "vo": "আগে নিজে ভাবো। ই-মেইলে লেখা আছে, I'll see you if I... তারপর কী বসবে? তিনটার মধ্যে একটা বেছে নাও। মনে মনে ঠিক করো, এটা কোন কালের রূপ। পরের দৃশ্যে বইয়ের পাতা খুলে মিলিয়ে দেখব।",
+      "frames": 430
+    },
+    {
+      "type": "book",
+      "page": 174,
+      "book": "English Grammar and Composition",
+      "title": "Conditionals",
+      "marks": [
+        {
+          "phrase": "if I can manage my parents",
+          "kind": "hl",
+          "c": "p",
+          "n": 2,
+          "note": "if-অংশে বর্তমান কাল, can দিয়ে",
+          "at": 0.42,
+          "boxes": [
+            [
+              0.4495,
+              0.4153,
+              0.2846,
+              0.0167
+            ]
+          ],
+          "score": 0.976
+        },
+        {
+          "phrase": "Yet, if it happens",
+          "kind": "circle",
+          "c": "r",
+          "n": 3,
+          "note": "ঘটনা এখনো ঘটেনি — এটাই শর্ত",
+          "at": 0.62,
+          "boxes": [
+            [
+              0.5925,
+              0.5823,
+              0.2382,
+              0.0163
+            ]
+          ],
+          "score": 1.0
+        },
+        {
+          "phrase": "Please bring your old album",
+          "kind": "hl",
+          "c": "g",
+          "n": 4,
+          "note": "ফলের জায়গায় অনুরোধ — চলে",
+          "at": 0.85,
+          "boxes": [
+            [
+              0.2715,
+              0.7469,
+              0.1768,
+              0.0144
+            ]
+          ],
+          "score": 0.878
+        }
+      ],
+      "vo": "তোমার English Grammar and Composition বইটা খোলো, পৃষ্ঠা একশো চুয়াত্তর। প্রথমে হলুদ দাগটা দেখো: have no exams that time। if-এর পরে বর্তমান কাল, তাই have। এবার গোলাপি দাগ: if I can manage my parents। এখানেও বর্তমান কাল, can দিয়ে। গোল দাগটা দেখো: Yet, if it happens। ঘটনাটা এখনো ঘটেনি, তাই শর্তটা বর্তমানে। শেষে সবুজ দাগ: Please bring your old album। ফলের জায়গায় অনুরোধ — এটাও চলে।",
+      "frames": 953,
+      "img": "book/p179.jpg",
+      "ar": 0.7632,
+      "pdf": 179
+    },
+    {
+      "type": "cards",
+      "head": "ই-মেইলের চারটি ফাঁকা",
+      "cards": [
+        {
+          "front": "(a)",
+          "sub": "কখন দেখা হবে",
+          "back": "if-এর পরে বর্তমান কাল: have no exams",
+          "c": "y"
+        },
+        {
+          "front": "(b)",
+          "sub": "কী করব",
+          "back": "ফল-অংশে I'll + ক্রিয়ামূল: try to receive you",
+          "c": "b"
+        },
+        {
+          "front": "(c)",
+          "sub": "অনুরোধ",
+          "back": "Please bring… — ফলের জায়গায় আদেশ বা অনুরোধ",
+          "c": "g"
+        },
+        {
+          "front": "(d)",
+          "sub": "প্রশ্ন",
+          "back": "will you mind? — প্রশ্নরূপেও first conditional চলে",
+          "c": "p"
+        }
+      ],
+      "vo": "চারটা ফাঁকা এক এক করে দেখি। (a): পরীক্ষা না থাকলে দেখা হবে। if-এর পরে বর্তমান কাল have। (b): ফলের অংশ, I'll দিয়ে শুরু। (c): Please bring, অনুরোধ। (d): will you mind — প্রশ্ন বানালেও first conditional-এর ছাঁচ একই থাকে।",
+      "frames": 559
+    },
+    {
+      "type": "mistake",
+      "head": "সাবধান!",
+      "wrong": "…if I will have no exams",
+      "right": "…if I have no exams",
+      "why": "if-অংশে বর্তমান কাল বসে, will শুধু ফলের দিকে থাকে",
+      "vo": "সাবধান! অনেকে ভবিষ্যৎ বোঝাতে if-এর ভেতরেও will বসিয়ে দেয়। এটা ভুল। বলো তো, কেন? কারণ যদি-অংশটা এখনকার অবস্থা। ভবিষ্যৎ ফলটা আসে will-এর পরে, যেমন I'll see you।",
+      "frames": 441
+    },
+    {
+      "type": "steps",
+      "head": "সংলাপ: Mrs Bishwash-এর প্রথম লাইন",
+      "given": "If we don't hurry, ___ to the party on time. (সংকেত: we / not get)",
+      "lines": [
+        {
+          "t": "we don't hurry",
+          "why": "if-অংশ: বর্তমান কাল"
+        },
+        {
+          "t": "we won't get to the party",
+          "why": "ফল: will + not = won't"
+        },
+        {
+          "t": "If we don't hurry, we won't get",
+          "why": "if-অংশ আগে — তাই পরে কমা"
+        }
+      ],
+      "vo": "এবার সংলাপ। মিসেস বিশ্বাস বলছেন, যদি আমরা তাড়াতাড়ি না করি। সংকেত দেওয়া আছে, we not get। প্রথমে যদি-অংশ: we don't hurry, বর্তমান কাল। এরপর ফল: we won't get। নেতিবাচক ভবিষ্যৎ, তাই will-এর সাথে not, won't। যদি-অংশ আগে এসেছে, তাই এর পরে কমা বসল।",
+      "frames": 645
+    },
+    {
+      "type": "story",
+      "title": "এক বিকেলের লোডশেডিং",
+      "kind": "fiction",
+      "panels": [
+        {
+          "text": "ফাহিম ঠিক করল: আজ পড়া শেষ হলে কাল খেলতে যাবে।",
+          "draw": [
+            "book"
+          ]
+        },
+        {
+          "text": "বিকেলে লোডশেডিং — পড়াটা আটকে গেল।",
+          "draw": [
+            "bolt"
+          ]
+        },
+        {
+          "text": "সন্ধ্যায় আলো এল, পড়া শেষ, পরদিন মাঠে।",
+          "draw": [
+            "person",
+            "check"
+          ]
+        }
+      ],
+      "lesson": "যদি-অংশে বর্তমান কাল, ফলে ভবিষ্যৎ — ইমেইল আর সংলাপের একই ছাঁচ।",
+      "lessonAt": 0.8,
+      "vo": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। গল্পটা কাল্পনিক। ফাহিম ঠিক করল, আজ পড়া শেষ হলে কাল বন্ধুদের সাথে খেলতে যাবে। বিকেলে লোডশেডিং হয়ে গেল, পড়াটা আটকে গেল। সন্ধ্যায় আলো এল, সে পড়া শেষ করল। শোনো, গল্পের প্রতিটা যদি এখনকার অবস্থা, আর ফল ভবিষ্যতে। ঠিক ই-মেইলের মতো।",
+      "frames": 654
+    },
+    {
+      "type": "quizQ",
+      "q": "'If it ___, we will stay home.' — শূন্যস্থানে কোনটা?",
+      "o": [
+        "will rain",
+        "rains",
+        "rained",
+        "would rain"
+      ],
+      "a": 1,
+      "hold": 150,
+      "vo": "এবার তোমার পালা। বাক্যটা পড়ো: যদি বৃষ্টি হয়, আমরা বাড়িতে থাকব। শূন্যস্থানে কোনটা বসবে? চারটা অপশন আছে। ভাবার জন্য একটু সময় নাও।",
+      "frames": 321
+    },
+    {
+      "type": "quizA",
+      "q": "'If it ___, we will stay home.' — শূন্যস্থানে কোনটা?",
+      "o": [
+        "will rain",
+        "rains",
+        "rained",
+        "would rain"
+      ],
+      "a": 1,
+      "ex": "if-অংশে বর্তমান কাল: rains। will rain ফলের অংশে বসে।",
+      "vo": "সঠিক উত্তর খ, rains। যদি-অংশে বর্তমান কাল বসে। will rain লিখলে if-এর ভেতরে will বসে গেছে — এটাই ভুল।",
+      "frames": 270
+    },
+    {
+      "type": "khata",
+      "stem": "'If you come to Rajshahi, I will show you the Padma riverside. Please bring your camera if you can.'",
+      "parts": [
+        {
+          "k": "ক",
+          "m": 1,
+          "q": "First Conditional-এর if-অংশে কোন কাল বসে?",
+          "lines": [
+            "if-অংশে বর্তমান কাল বসে",
+            {
+              "t": "উত্তর: বর্তমান কাল (Present Simple)",
+              "k": "ans",
+              "tick": 1
+            }
+          ]
+        },
+        {
+          "k": "খ",
+          "m": 2,
+          "q": "উদ্দীপকের 'will show' ফলের অংশ কী বোঝায়?",
+          "lines": [
+            {
+              "t": "will = ভবিষ্যতের ফল",
+              "tick": 1
+            },
+            {
+              "t": "উত্তর: ফলটা নিশ্চিত ভবিষ্যতের ঘটনা",
+              "k": "ans",
+              "tick": 1
+            }
+          ]
+        },
+        {
+          "k": "গ",
+          "m": 3,
+          "q": "উদ্দীপকের প্রথম বাক্যটি নেতিবাচক করে লেখো।",
+          "lines": [
+            {
+              "t": "প্রদত্ত: If you come…, I will show…",
+              "k": "label"
+            },
+            {
+              "t": "শর্ত: come → don't come",
+              "tick": 1
+            },
+            {
+              "t": "ফল: will show → won't show",
+              "tick": 1
+            },
+            {
+              "t": "উত্তর: If you don't come, I won't show you",
+              "k": "ans",
+              "tick": 1
+            }
+          ],
+          "miss": {
+            "line": 1,
+            "t": "শর্ত বা ফল নেতিবাচক না করলে এখানে নম্বর কাটে"
+          }
+        },
+        {
+          "k": "ঘ",
+          "m": 4,
+          "q": "'if you can' শর্তসহ অনুরোধ চিঠিতে কেন উপযোগী? যুক্তি দাও।",
+          "lines": [
+            {
+              "t": "তুলনা: will = নিশ্চিত, if you can = শর্তসাপেক্ষ",
+              "tick": 2
+            },
+            {
+              "t": "উত্তর: নরম অনুরোধ, চিঠিতে মানানসই",
+              "k": "ans",
+              "tick": 2
+            }
+          ]
+        }
+      ],
+      "key": {
+        "title": "যেকোনো প্রশ্নে খাটে",
+        "items": [
+          "if-অংশ = বর্তমান কাল; ফল = will / may / might + V1",
+          "নেতিবাচক: if-এ don't, ফলে won't",
+          "ফলের জায়গায় অনুরোধও চলে — Please… if you can",
+          "will নিশ্চিত, might সম্ভাবনা — এটাই মূল পার্থক্য"
+        ],
+        "at": 0.84
+      },
+      "frames": 615,
+      "vo": "এবার সৃজনশীলের খাতায় লেখাটা দেখি। উদ্দীপকটা পড়ো। ক-তে শুধু এক লাইনের উত্তর, নম্বর এক। খ-তে ফলের অর্থ বোঝাতে হয়, দুই নম্বর। গ-তে ধাপে ধাপে নেতিবাচক বানাও। শর্ত আর ফল দুটোই না বদলালে তিন নম্বর কাটে। ঘ-তে তুলনা করো, তারপর সিদ্ধান্ত দাও।"
+    },
+    {
+      "type": "recap",
+      "items": [
+        "If + বর্তমান কাল, ফলে will / may / might + ক্রিয়ামূল",
+        "if-এর ভেতরে will বসে না",
+        "if-অংশ আগে এলে পরে কমা বসে",
+        "ফলের জায়গায় আদেশ বা অনুরোধও আসতে পারে"
+      ],
+      "vo": "আজ শিখলাম: যদি-অংশে বর্তমান কাল, ফলে will। if-এর ভেতরে will বসে না। যদি-অংশ আগে এলে কমা। আর ফলের জায়গায় অনুরোধও চলে।",
+      "frames": 319
+    },
+    {
+      "type": "outro",
+      "head": "পরের পাঠ: ভ্রমণ নির্দেশিকা মেলানো",
+      "vo": "পরের পাঠে ভ্রমণের নির্দেশিকা মেলাবে। শর্তের অর্ধেক অংশ আর ফলের অর্ধেক অংশ জুড়ে সম্পূর্ণ First Conditional বানাতে হবে। আগে এই ছাঁচটা মাথায় রাখো।",
+      "frames": 333
+    }
+  ],
+  "page": {
+    "lede": "এই পাঠ শেষে তুমি ই-মেইল আর সংলাপের ফাঁকায় First Conditional-এর সঠিক রূপ বসাতে পারবে।",
+    "explain": [
+      "ই-মেইল বা সংলাপে First Conditional বসে ভবিষ্যতের সম্ভাব্য ঘটনা নিয়ে কথা বলার জন্য। শর্ত থাকে এখনকার অবস্থায়, আর ফল আসে ভবিষ্যতে।",
+      "অনেকে চিঠি লিখতে গিয়ে if-এর ভেতরেও will বসিয়ে দেয়। মনে রাখো: if-অংশে বর্তমান কাল বসে, will থাকে ফলের দিকে।",
+      "সংলাপে কখনো ফলের জায়গায় আদেশ বা অনুরোধ আসে, যেমন Please bring your old album, if you can। চিঠিতে এটা খুব স্বাভাবিক।",
+      "ফাঁকা ভরার আগে তিনটা প্রশ্ন করো: শর্তটা কখন ঘটছে? ফল কী? এখানে will দরকার কি না?"
+    ],
+    "terms": [
+      {
+        "t": "Conditional বাক্য",
+        "d": "যে বাক্যে একটা শর্ত আর তার ফল থাকে। শর্ত আগে বা পরে আসতে পারে।"
+      },
+      {
+        "t": "if-অংশ (শর্ত)",
+        "d": "if দিয়ে শুরু হওয়া অংশ। এখানে বর্তমান কাল বসে।"
+      },
+      {
+        "t": "ফলের অংশ (main clause)",
+        "d": "will / may / might + ক্রিয়ামূল দিয়ে ভবিষ্যৎ ফলের কথা বলে।"
+      },
+      {
+        "t": "Imperative (আদেশ বা অনুরোধ)",
+        "d": "ক্রিয়ামূল দিয়ে শুরু হওয়া বাক্য, যা আদেশ, পরামর্শ বা অনুরোধ জানায়।"
+      },
+      {
+        "t": "Possibility (সম্ভাবনা)",
+        "d": "ঘটতে পারে এমন ঘটনার কথা। might দিয়ে সম্ভাবনা নরমভাবে বোঝানো হয়।"
+      }
+    ],
+    "formulas": [
+      "If + বর্তমান কাল (Present), + will / may / might + ক্রিয়ামূল (V1)",
+      "won't = will + not"
+    ],
+    "examples": [
+      {
+        "q": "ফাঁকা ভরো: 'If you study hard, you ___ the exam easily.' (pass)",
+        "steps": [
+          "শর্ত: if you study — বর্তমান কাল",
+          "ফল: you will pass — ভবিষ্যৎ",
+          "will ফলের দিকে থাকে, if-এর ভেতরে নয়"
+        ],
+        "ans": "will pass"
+      },
+      {
+        "q": "ফাঁকা ভরো: 'If you are hungry, ___ some rice.' (take)",
+        "steps": [
+          "শর্ত: if you are hungry — বর্তমান কাল",
+          "ফল: ক্রিয়ামূল দিয়ে শুরু — অনুরোধ বা পরামর্শ",
+          "উত্তর: take some rice"
+        ],
+        "ans": "take"
+      }
+    ],
+    "tips": [
+      "if-অংশে will লিখলে নম্বর কাটে — if-এর ভেতরে বর্তমান কাল লেখো।",
+      "ফলের অংশে may বা might দিলে সম্ভাবনা নরম হয়; will দিলে ফল আরও নিশ্চিত শোনায়।",
+      "কমন ভুল: যদি-অংশ আগে এলে কমা ভুলে যাওয়া। কমা শর্তের শেষে বসে।"
+    ],
+    "story": {
+      "title": "এক বিকেলের লোডশেডিং",
+      "kind": "fiction",
+      "text": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। এটা একটা কাল্পনিক গল্প। ফাহিম ঠিক করল, আজ বিকেলের মধ্যে পড়া শেষ হলে কাল বন্ধুদের সাথে ক্রিকেট খেলতে যাবে। কিন্তু বিকেলে লোডশেডিং হয়ে গেল, পড়াটা আটকে গেল। ফাহিম মাকে বলল, যদি সন্ধ্যার আগে আলো আসে, আমি পড়া শেষ করব। সত্যি সত্যি সন্ধ্যায় আলো এল। ফাহিম পড়া শেষ করল, আর পরদিন ঠিকই মাঠে গেল। গল্পটায় প্রতিটা যদি একটা এখনকার অবস্থা, আর তার ফল ভবিষ্যতে — ঠিক ই-মেইল আর সংলাপের মতো।",
+      "lesson": "যদি-অংশে বর্তমান কাল, ফলে ভবিষ্যৎ — এটাই First Conditional-এর মূল ছাঁচ।",
+      "source": ""
+    },
+    "mcq": [
+      {
+        "q": "ই-মেইলে 'I'll see you if I ___' — কোন রূপ সঠিক?",
+        "o": [
+          "have no exams",
+          "had no exams",
+          "will have no exams",
+          "having no exams"
+        ],
+        "a": 0,
+        "ex": "if-অংশে বর্তমান কাল have বসে; had অতীত, will ভুল জায়গায়।"
+      },
+      {
+        "q": "'If it rains tomorrow, we ___ at home.' — সঠিক রূপ কোনটি?",
+        "o": [
+          "stay",
+          "will stay",
+          "stayed",
+          "would stay"
+        ],
+        "a": 1,
+        "ex": "ফলের অংশে will + ক্রিয়ামূল; would এখানে বসে না।"
+      },
+      {
+        "q": "'If you ___ early, you will get a good seat.' — শূন্যস্থানে কী হবে?",
+        "o": [
+          "came",
+          "will come",
+          "would come",
+          "come"
+        ],
+        "a": 3,
+        "ex": "if-অংশে বর্তমান কাল come বসে।"
+      },
+      {
+        "q": "কোন বাক্যটি সঠিক?",
+        "o": [
+          "If we will hurry, we won't be late.",
+          "If we hurry, we would be late.",
+          "If we hurry, we won't be late.",
+          "If we hurried, we won't be late."
+        ],
+        "a": 2,
+        "ex": "if-এ বর্তমান কাল (hurry), ফলে won't — এটিই সঠিক ছাঁচ।"
+      }
+    ],
+    "multi": [
+      {
+        "stmts": [
+          "if-অংশে বর্তমান কাল বসে।",
+          "if-এর ভেতরে will বসানো যায়।",
+          "ফলের অংশে will / may / might বসে।"
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও ii",
+          "i ও iii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "a": 1,
+        "ex": "ii ভুল, কারণ if-এর ভেতরে will বসে না।"
+      },
+      {
+        "stmts": [
+          "ফলের জায়গায় আদেশ বা অনুরোধ আসতে পারে।",
+          "if-অংশ আগে এলে তার পরে কমা বসে।",
+          "First Conditional-এর ফলের অংশে Past tense বসে।"
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও ii",
+          "i ও iii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "a": 0,
+        "ex": "iii ভুল, ফলের অংশে Past tense বসে না — will বা অনুরোধ আসে।"
+      }
+    ],
+    "shared": {
+      "stem": "রাফা আর মিথিলা দুজনেই চিঠিতে লিখল। রাফা: 'If I have no exams that time, I'll visit you.' মিথিলা: 'If you come on Friday, we will go to the lake.'",
+      "items": [
+        {
+          "q": "রাফার বাক্যে if-অংশে কোন কাল আছে?",
+          "o": [
+            "Present",
+            "Past",
+            "Future",
+            "Past perfect"
+          ],
+          "a": 0,
+          "ex": "have বর্তমান কাল, তাই Present।"
+        },
+        {
+          "q": "মিথিলার বাক্যে ফলের অংশে কোনটি বসেছে?",
+          "o": [
+            "would go",
+            "went",
+            "go",
+            "will go"
+          ],
+          "a": 3,
+          "ex": "ফলের অংশে will + ক্রিয়ামূল: will go।"
+        }
+      ]
+    },
+    "cq": {
+      "stem": "নিচের ই-মেইলটি পড়ো। 'Dear Rafa, If you come to Rajshahi next week, I will show you the Padma riverside. If the weather is good, we might visit the silk village. Please bring your camera if you can.'",
+      "parts": [
+        {
+          "k": "ক",
+          "q": "First Conditional-এর if-অংশে কোন কাল ব্যবহৃত হয়?",
+          "marks": 1,
+          "ans": "বর্তমান কাল (Present Simple) ব্যবহৃত হয়।"
+        },
+        {
+          "k": "খ",
+          "q": "উদ্দীপকের 'we might visit the silk village' — might এখানে কী বোঝায়?",
+          "marks": 2,
+          "ans": "might সম্ভাবনা বোঝায়। আবহাওয়া ভালো হলে সিল্ক গ্রামে যাওয়ার সম্ভাবনা আছে, তবে নিশ্চয়তা নেই।"
+        },
+        {
+          "k": "গ",
+          "q": "উদ্দীপকের 'If you come to Rajshahi next week, I will show you the Padma riverside.' বাক্যটি নেতিবাচক করে লেখো।",
+          "marks": 3,
+          "ans": "প্রদত্ত: If you come…, I will show… | শর্ত নেতিবাচক: don't come | ফল নেতিবাচক: won't show | উত্তর: If you don't come to Rajshahi next week, I won't show you the Padma riverside."
+        },
+        {
+          "k": "ঘ",
+          "q": "উদ্দীপকের ফলের অংশে 'Please bring your camera if you can' কেন চিঠির জন্য উপযোগী? যুক্তিসহ লেখো।",
+          "marks": 4,
+          "ans": "তুলনা: will show ফল নিশ্চিত করে, আর might সম্ভাবনা দেখায়। সিদ্ধান্ত: বন্ধুর কাছে অনুরোধ নরম রাখতে if you can শর্তসহ অনুরোধ ব্যবহার করা হয়েছে, তাই চিঠির জন্য উপযোগী।"
+        }
+      ]
+    },
+    "diag": [
+      {
+        "q": "First Conditional-এর if-অংশে কোন কাল বসে?",
+        "o": [
+          "Future simple",
+          "Present simple",
+          "Past simple",
+          "Present perfect"
+        ],
+        "a": 1,
+        "ex": "if-অংশে বর্তমান কাল বসে, ফলে will।"
+      },
+      {
+        "q": "'If you study, you ___ well.' — ফলের অংশে কোনটি ঠিক?",
+        "o": [
+          "to do",
+          "did",
+          "had done",
+          "will do"
+        ],
+        "a": 3,
+        "ex": "ফলের অংশে will + ক্রিয়ামূল।"
+      }
+    ]
+  },
+  "review": {
+    "checks_failed": [],
+    "blind": [
+      {
+        "where": "mcq:0",
+        "q": "ই-মেইলে 'I'll see you if I ___' — কোন রূপ সঠিক?",
+        "o": [
+          "have no exams",
+          "had no exams",
+          "will have no exams",
+          "having no exams"
+        ],
+        "writer": 0,
+        "checker": 1
+      }
+    ],
+    "judged": true,
+    "judge": {
+      "kept": 1,
+      "fixed": [],
+      "open": []
+    }
+  }
+}

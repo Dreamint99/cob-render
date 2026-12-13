@@ -1,0 +1,645 @@
+{
+  "id": "se2-c2-5",
+  "course": "এসএসসি English 2nd Paper (Grammar)",
+  "chapter": "Pronouns and Possessives",
+  "lessonNo": "পাঠ ৫",
+  "title": "Reflexive Pronoun-এর অনুশীলন — Activity 5 ও 6",
+  "next": "অধ্যায়ের যাচাই ও সৃজনশীল অনুশীলন",
+  "checks": [
+    [
+      "2 + 2",
+      4,
+      "Activity 5-এ ফাঁকা ৪টি (ourselves, herself, yourselves, themselves)"
+    ],
+    [
+      "2 + 3",
+      5,
+      "Activity 6-এ ফাঁকা ৫টি, শব্দবাক্সের ৫টি বাক্যাংশ সবই বসে"
+    ],
+    [
+      "4 + 5",
+      9,
+      "দুই অনুশীলন মিলিয়ে মোট ৯টি ফাঁকা"
+    ],
+    [
+      "3 * 2",
+      6,
+      "Subject pronoun ৬ গ্রুপ (I, you, he/she/it, we, you plural, they); প্রতিটার reflexive ৬টি"
+    ],
+    [
+      "1 + 2 + 3 + 4",
+      10,
+      "খাতার সৃজনশীল অংশের মোট নম্বর ১০ (ক ১, খ ২, গ ৩, ঘ ৪)"
+    ]
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "ভাবো তো…",
+      "q": "কেউ হাত না লাগিয়ে কাজটা একা করলে ইংরেজিতে কী বলবে?",
+      "vo": "ধরো, তুমি একা একটা ছবি এঁকেছ। বন্ধুরা কেউ হাত লাগায়নি। এখন ইংরেজিতে বলতে গেলে কী বলবে? I painted the picture, নাকি I painted the picture myself? শেষের myself শব্দটা কোথা থেকে এলো, আজ সেটাই বুঝব।",
+      "frames": 482
+    },
+    {
+      "type": "title",
+      "kicker": "ইংরেজি · অধ্যায় ২ · পাঠ ৫",
+      "title": "Reflexive Pronoun-এর অনুশীলন",
+      "sub": "Activity 5 আর 6 — নিজে নিজে করা কাজ, বইয়ের ফাঁকা পূরণ",
+      "vo": "আজকের পাঠ Reflexive Pronoun-এর অনুশীলন। আগের পাঠে myself, yourself, ourselves এসব শিখেছ। আজ বইয়ের দুটো অনুশীলন, Activity পাঁচ আর ছয়, একসাথে করব। শুরুর আগে একটা ছোট প্রশ্ন।",
+      "frames": 484
+    },
+    {
+      "type": "predict",
+      "q": "আমি কাজটা একাই করেছি। ইংরেজিতে: I did the work ____.",
+      "o": [
+        "me",
+        "myself",
+        "mine"
+      ],
+      "a": 1,
+      "hold": 120,
+      "vo": "আগে নিজে অনুমান করো। কাজটা আমি কারও সাহায্য ছাড়া একাই করেছি। ফাঁকায় কোনটা বসবে: me, myself, নাকি mine? মনে মনে একটা বেছে নাও। উত্তরটা পরের দৃশ্যে দেখাব।",
+      "frames": 376
+    },
+    {
+      "type": "grammar",
+      "head": "একই বাক্য, শেষে শুধু একটা শব্দ যোগ হয়",
+      "rows": [
+        [
+          "I|s",
+          "did",
+          "the work|o"
+        ],
+        [
+          "I|s",
+          "did",
+          "the work|o",
+          "myself|r"
+        ]
+      ],
+      "labels": [
+        "সাধারণ বাক্য",
+        "নিজে করা বোঝাতে"
+      ],
+      "notes": [
+        "কর্তা I; কাজটা কর্তা করেছে",
+        "কর্তা নিজেই করেছে তাই myself; me বা mine নয়"
+      ],
+      "lang": "en",
+      "vo": "দেখো, প্রথম লাইনে কর্তা I কাজ করেছে। দ্বিতীয় লাইনে শেষে myself যোগ হলো। মানে কাজটা অন্য কেউ করেনি, কর্তা নিজেই করেছে। তাই me বা mine এখানে বসে না, বসে myself।",
+      "frames": 429
+    },
+    {
+      "type": "book",
+      "page": 20,
+      "book": "English Grammar and Composition — ৯ম-১০ম শ্রেণি",
+      "title": "Pronouns and Possessives",
+      "marks": [
+        {
+          "phrase": "She made the ice cream herself",
+          "kind": "hl",
+          "c": "y",
+          "note": "কেউ বানায়নি, শুধু সে-ই",
+          "n": 1,
+          "at": 0.2,
+          "boxes": [
+            [
+              0.1229,
+              0.3856,
+              0.316,
+              0.0167
+            ]
+          ],
+          "score": 1.0
+        },
+        {
+          "phrase": "the same action has been done by both the persons",
+          "kind": "underline",
+          "c": "r",
+          "note": "এটা নিজে নয়, পারস্পরিক: each other",
+          "n": 2,
+          "at": 0.62,
+          "boxes": [
+            [
+              0.479,
+              0.4239,
+              0.4063,
+              0.0163
+            ],
+            [
+              0.1229,
+              0.4474,
+              0.1235,
+              0.0163
+            ]
+          ],
+          "score": 1.0
+        }
+      ],
+      "vo": "তোমার English Grammar and Composition বইটা খোলো, পৃষ্ঠা বিশ। প্রথম হলুদ দাগটা দেখো: She made the ice cream herself। কে বানাল? সে নিজেই। কেউ বাইরে বানায়নি, তাই herself। এবার নিচের দাগ। বইয়ে each other-কেও reflexive-এর পাশে রাখা হয়েছে। কিন্তু এর মানে একে অপরকে, নিজেকে নয়। দুজনের মধ্যে পারস্পরিক কাজ।",
+      "frames": 710,
+      "img": "book/p25.jpg",
+      "ar": 0.7632,
+      "pdf": 25
+    },
+    {
+      "type": "steps",
+      "head": "Activity 5 — দ্বিতীয় ফাঁকা",
+      "given": "Nasreen has innovated ____ how to recycle banana skins.",
+      "lines": [
+        {
+          "t": "Nasreen = she",
+          "why": "আগে কর্তা কে, ধরে নাও"
+        },
+        {
+          "t": "কাজটা নাসরিন নিজেই করেছে",
+          "why": "অন্য কেউ নয়"
+        },
+        {
+          "t": "she → herself",
+          "why": "কর্তার সাথে মিলিয়ে reflexive"
+        },
+        {
+          "t": "উত্তর: herself",
+          "why": "খাতায় এই শব্দটাই লিখবে"
+        }
+      ],
+      "vo": "Activity পাঁচের দ্বিতীয় ফাঁকাটা দেখো। নাসরিন কলার খোসা থেকে নতুন উপায় বের করেছে, কাজটা তারই। প্রথমে কর্তা ধরো: Nasreen মানে she। এরপর she-এর reflexive হলো herself। তাই উত্তর herself। প্রতিটা ধাপ কেন করলাম, সেটাও খেয়াল রাখো।",
+      "frames": 570
+    },
+    {
+      "type": "mistake",
+      "head": "সাবধান!",
+      "wrong": "They enjoyed theirselves.",
+      "right": "They enjoyed themselves.",
+      "why": "they-এর reflexive হলো themselves; theirselves বলে কোনো রূপ নেই",
+      "vo": "সাবধান, এটা খুব চোখে পড়া ভুল। অনেকে they-এর সাথে theirselves লিখে ফেলে। কিন্তু সঠিক রূপ themselves। them আর selves মিলিয়ে একসাথে লেখো। তাই they-এর পরে থাকবে themselves।",
+      "frames": 407
+    },
+    {
+      "type": "book",
+      "page": 21,
+      "book": "English Grammar and Composition — ৯ম-১০ম শ্রেণি",
+      "title": "Pronouns and Possessives",
+      "marks": [
+        {
+          "phrase": "decorate the house yourself",
+          "kind": "hl",
+          "c": "y",
+          "note": "প্রশ্ন: কাজটা তুমি নিজে করেছ?",
+          "n": 1,
+          "at": 0.3,
+          "boxes": [
+            [
+              0.6395,
+              0.3589,
+              0.1937,
+              0.0129
+            ],
+            [
+              0.2489,
+              0.3923,
+              0.0909,
+              0.0163
+            ]
+          ],
+          "score": 1.0
+        },
+        {
+          "phrase": "I really appreciate people who",
+          "kind": "circle",
+          "c": "g",
+          "note": "যারা জিনিস নিজেরা করে",
+          "n": 2,
+          "at": 0.8,
+          "boxes": [
+            [
+              0.4991,
+              0.8368,
+              0.3912,
+              0.0163
+            ]
+          ],
+          "score": 0.981
+        }
+      ],
+      "vo": "তোমার English Grammar and Composition বইটা খোলো, পৃষ্ঠা একুশ। এটা Activity ছয়। প্রথম হলুদ দাগে Rafiq জিজ্ঞেস করছে, তুমি কি ঘরটা নিজে সাজিয়েছ? তাই yourself। মনে রেখো, সব ফাঁকায় reflexive লাগে না। finalise our plan-এর মতো শব্দবাক্যাংশ সরাসরি বসে। শেষের গোল দাগটা দেখো। যারা জিনিস নিজেরা করে, তাদের প্রশংসা। তাই do things themselves।",
+      "frames": 819,
+      "img": "book/p26.jpg",
+      "ar": 0.7632,
+      "pdf": 26
+    },
+    {
+      "type": "khata",
+      "stem": "মুসাব্বির শোকেসটা নিজেই বানিয়েছে। দিলরুবা বলল, 'He did it himself.' রাফিক বলল, 'তোমরা তো সব নিজেরা করেছ!'",
+      "parts": [
+        {
+          "k": "ক",
+          "m": 1,
+          "q": "উদ্দীপক থেকে একটি reflexive pronoun খুঁজে লেখো।",
+          "lines": [
+            {
+              "t": "উত্তর: himself",
+              "k": "ans",
+              "tick": 1
+            }
+          ]
+        },
+        {
+          "k": "খ",
+          "m": 2,
+          "q": "himself কেন ব্যবহার হলো? এক লাইনে ব্যাখ্যা করো।",
+          "lines": [
+            {
+              "t": "কর্তা He নিজেই কাজটি করেছে",
+              "tick": 1
+            },
+            {
+              "t": "উত্তর: কর্তা নিজে করেছে বলে himself",
+              "k": "ans",
+              "tick": 1
+            }
+          ]
+        },
+        {
+          "k": "গ",
+          "m": 3,
+          "q": "'We designed everything ourselves' বাক্যের কর্তা ও reflexive আলাদা করে সমাধান করো।",
+          "lines": [
+            {
+              "t": "প্রদত্ত: we designed everything ourselves",
+              "k": "label"
+            },
+            {
+              "t": "কর্তা = we",
+              "k": "label",
+              "tick": 1
+            },
+            {
+              "t": "reflexive = ourselves",
+              "tick": 1
+            },
+            {
+              "t": "উত্তর: we → ourselves (কর্তার সাথে মিল)",
+              "k": "ans",
+              "tick": 1
+            }
+          ],
+          "miss": {
+            "line": 3,
+            "t": "কর্তার সাথে মিল না দেখালে এখানে নম্বর কাটে"
+          }
+        },
+        {
+          "k": "ঘ",
+          "m": 4,
+          "q": "themselves আর each other তুলনা করে সিদ্ধান্ত দাও।",
+          "lines": [
+            {
+              "t": "themselves → কর্তা নিজেরা, বাইরে কেউ নেই",
+              "tick": 1
+            },
+            {
+              "t": "each other → একে অপরের প্রতি কাজ",
+              "tick": 1
+            },
+            {
+              "t": "মিল: দুটোই সর্বনাম; অমিল: নিজে ও পরস্পর",
+              "tick": 1
+            },
+            {
+              "t": "উত্তর: নিজেরা করলে themselves",
+              "k": "ans",
+              "tick": 1
+            }
+          ]
+        }
+      ],
+      "key": {
+        "title": "যেকোনো প্রশ্নে খাটে",
+        "items": [
+          "কর্তা কে? আগে ধরো, তারপর মেলাও: I→myself, we→ourselves",
+          "কাজটা কর্তা নিজে করলে reflexive, অন্য কেউ করলে নয়",
+          "একে অপরের জন্য হলে each other",
+          "reflexive বসাবে ক্রিয়ার পরে বা কর্মের পরে"
+        ],
+        "at": 0.84
+      },
+      "vo": "এবার খাতায় দেখো, কীভাবে লিখতে হয়। ক-তে একটা শব্দ, himself, এক নম্বর। খ-তে কারণ লিখতে হয়, কর্তা নিজেই কাজটা করেছে, তাই দুই নম্বর। গ-তে ধাপে ধাপে লেখো: প্রদত্ত, কর্তা, reflexive, উত্তর। কর্তার সাথে মিল না দেখালে তিন নম্বর থেকে কাটা যায়। ঘ-তে তুলনা করে সিদ্ধান্ত দিলে চার নম্বর।",
+      "frames": 726
+    },
+    {
+      "type": "story",
+      "title": "রুমানার বইয়ের তাক",
+      "kind": "fiction",
+      "panels": [
+        {
+          "text": "রুমানা ঠিক করল, দাদার ঘরের পুরোনো বইয়ের তাকটা সে নিজেই সারাবে।",
+          "draw": [
+            "person",
+            "book"
+          ]
+        },
+        {
+          "text": "সে হাতুড়ি আর পেরেক নিয়ে কাজে নামল। কেউ হাত লাগায়নি।",
+          "draw": [
+            "person",
+            "gear"
+          ]
+        },
+        {
+          "text": "কাজ শেষে দাদা অবাক হয়ে বললেন, 'তুমি তো দেখছি সব নিজেই করে ফেলেছ!'",
+          "draw": [
+            "person",
+            "check"
+          ]
+        }
+      ],
+      "lesson": "কেউ সাহায্য না করে কর্তা নিজে কাজ করলে myself, yourself, herself বসে",
+      "lessonAt": 0.8,
+      "vo": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। এটা একটা কাল্পনিক গল্প, চরিত্রগুলো বানানো। রুমানা দাদার পুরোনো বইয়ের তাক একাই সারাতে চাইল। হাতুড়ি-পেরেক নিয়ে সে নিজেই কাজ শেষ করল। দাদা বললেন, তুমি তো সব নিজেই করে ফেলেছ। এখানে রুমানা নিজেই কাজটা করেছে, তাই ইংরেজিতে বলা যায়, she did it herself। গল্প থেকে এটাই মিলল।",
+      "frames": 697
+    },
+    {
+      "type": "quizQ",
+      "q": "Rahim cooked the rice ____, without any help.",
+      "o": [
+        "him",
+        "his",
+        "himself",
+        "he"
+      ],
+      "a": 2,
+      "hold": 150,
+      "vo": "এবার তোমার পালা। বাক্যটা পড়ো: রহিম সাহায্য ছাড়া ভাত রেঁধেছে। ফাঁকায় কোনটা বসবে? ভাবার জন্য একটু সময় নাও।",
+      "frames": 259
+    },
+    {
+      "type": "quizA",
+      "q": "Rahim cooked the rice ____, without any help.",
+      "o": [
+        "him",
+        "his",
+        "himself",
+        "he"
+      ],
+      "a": 2,
+      "ex": "কর্তা he → reflexive himself; কেউ সাহায্য করেনি, তাই নিজেই",
+      "vo": "সঠিক উত্তর গ, himself। রহিম নিজেই ভাত রেঁধেছে, কেউ হাত লাগায়নি। him বা his বসালে বাক্য অসম্পূর্ণ থাকে, আর he বসালে কর্তা দুবার হয়ে যায়।",
+      "frames": 344
+    },
+    {
+      "type": "recap",
+      "items": [
+        "কর্তা নিজে কাজ করলে: myself, yourself, himself…",
+        "কর্তার সাথে মেলাও: I→myself, we→ourselves",
+        "একে অপরের জন্য হলে: each other",
+        "they → themselves; theirselves ভুল"
+      ],
+      "vo": "আজ দেখলাম, কর্তা যখন নিজেই কাজটা করে, তখন reflexive বসে। I-এর সাথে myself, we-এর সাথে ourselves। দুজনের পারস্পরিক কাজে each other। আর theirselves নয়, themselves।",
+      "frames": 432
+    },
+    {
+      "type": "outro",
+      "head": "পরের পাঠ: অধ্যায়ের যাচাই ও সৃজনশীল অনুশীলন",
+      "vo": "পরের পাঠে পুরো অধ্যায়টা একসাথে যাচাই করব। Subject, object, possessive আর reflexive, সবটা মিলিয়ে কয়েকটা প্রশ্ন আর একটা সৃজনশীল অনুশীলন। ইচ্ছা হলে আবার এখানে ফিরে এসে অনুশীলন করতে পারো।",
+      "frames": 429
+    }
+  ],
+  "voice": "6fKdJFZHa5oCXNSVGieE",
+  "map": [
+    "Subject ও Object Pronoun",
+    "Possessive Adjective ও Pronoun",
+    "Possessive-এর অনুশীলন",
+    "Reflexive Pronoun",
+    "Reflexive-এর অনুশীলন"
+  ],
+  "no": 5,
+  "page": {
+    "lede": "এই পাঠ শেষে তুমি Activity 5 আর 6-এর ফাঁকায় ঠিক reflexive pronoun বসাতে পারবে এবং বলতে পারবে কর্তা নিজে কাজ করলে কোনটা লাগে।",
+    "explain": [
+      "Reflexive pronoun বোঝায় বাক্যের কর্তা নিজেই কাজটা করেছে, বা নিজেকে নিয়েই কাজ। I-এর সাথে myself, we-এর সাথে ourselves, they-এর সাথে themselves মেলে।",
+      "Activity 5-এ একটা অনুচ্ছেদে ফাঁকা দেওয়া আছে। ফাঁকা পূরণের আগে দেখো কাজটা কে করেছে। কর্তা নিজেই করলে reflexive; অন্য কেউ করলে সাধারণ object বা possessive বসে।",
+      "Activity 6-এর শব্দবাক্সে সব ফাঁকায় reflexive লাগে না। finalise our plan-এর মতো বাক্যাংশ সরাসরি বসে। ফাঁকায় বসানোর পর বাক্যের অর্থ মিলছে কি না, সেটা পড়ে দেখো।",
+      "বইয়ের each other-কে reflexive-এর পাশে রাখা হয়েছে, কিন্তু এর মানে একে অপরকে। দুজনের মধ্যে পারস্পরিক কাজ বোঝায়, নিজেকে নয়।"
+    ],
+    "terms": [
+      {
+        "t": "Reflexive Pronoun",
+        "d": "বাক্যের কর্তা নিজেই কাজটা করলে বা নিজেকে নিয়ে কাজ হলে ব্যবহৃত সর্বনাম, যা কর্তার সাথে মিলিয়ে -self বা -selves যুক্ত হয়।"
+      },
+      {
+        "t": "Each other",
+        "d": "দুই বা তার বেশি মানুষ একে অপরের প্রতি একই কাজ করলে বোঝায়। এটা নিজেকে বোঝায় না।"
+      },
+      {
+        "t": "Subject pronoun (কর্তা)",
+        "d": "বাক্যে কাজ করে এমন সর্বনাম, যেমন I, we, he, they।"
+      },
+      {
+        "t": "Object pronoun (কর্ম)",
+        "d": "কাজটা যার উপর হয়, যেমন me, us, him, them।"
+      }
+    ],
+    "formulas": [
+      "Subject + verb + reflexive pronoun (যেমন: We organized a party ourselves.)",
+      "Subject + verb + object + reflexive pronoun (যেমন: She made the ice cream herself.)"
+    ],
+    "examples": [
+      {
+        "q": "Fill in: Mina and I built the shelf ____.",
+        "steps": [
+          "কর্তা: Mina and I = we",
+          "কাজটা বাইরের কেউ করেনি, তারা দুজনেই",
+          "we → ourselves"
+        ],
+        "ans": "ourselves"
+      },
+      {
+        "q": "Fill in: The children painted the wall ____.",
+        "steps": [
+          "কর্তা: the children = they",
+          "কেউ বাইরে থেকে আঁকেনি",
+          "they → themselves"
+        ],
+        "ans": "themselves"
+      }
+    ],
+    "tips": [
+      "আগে কর্তা কে ধরো, তারপর কর্তার সাথে মিলিয়ে reflexive বসাও।",
+      "theirselves বা hisself লিখবে না; themselves আর himself লেখো।",
+      "each other মানে একে অপর; নিজেকে বোঝাতে চাইলে myself, ourselves ইত্যাদি।"
+    ],
+    "story": {
+      "title": "রুমানার বইয়ের তাক",
+      "kind": "fiction",
+      "text": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। রুমানা একদিন দেখল, দাদার ঘরের পুরোনো বইয়ের তাকটা ঢলে পড়েছে। সে ঠিক করল, এটা সে নিজেই সারাবে। দাদা বললেন সাহায্য লাগবে কি না। রুমানা হেসে বলল, না, আমি নিজেই পারব। সে হাতুড়ি আর পেরেক নিয়ে দুপুর পর্যন্ত কাজ করল। কেউ হাত লাগায়নি। শেষে তাকটা একদম শক্ত হলো। দাদা অবাক হয়ে বললেন, তুমি তো দেখছি সব নিজেই করে ফেলেছ! এটা একটা কাল্পনিক গল্প। এখান থেকে আমরা দেখলাম, কর্তা নিজে কাজ করলে ইংরেজিতে reflexive pronoun বসে।",
+      "lesson": "কেউ সাহায্য না করে কর্তা নিজে কাজ করলে myself, yourself, herself বসে।",
+      "source": ""
+    },
+    "mcq": [
+      {
+        "q": "They painted the wall ____.",
+        "o": [
+          "themselves",
+          "theirselves",
+          "them",
+          "their"
+        ],
+        "a": 0,
+        "ex": "they-এর reflexive themselves; theirselves ভুল রূপ"
+      },
+      {
+        "q": "We organized the programme ____.",
+        "o": [
+          "we",
+          "ours",
+          "us",
+          "ourselves"
+        ],
+        "a": 3,
+        "ex": "কর্তা we নিজেরাই আয়োজন করেছে, তাই ourselves"
+      },
+      {
+        "q": "Please don't hurt ____ while cutting the vegetables.",
+        "o": [
+          "you",
+          "yours",
+          "yourself",
+          "your"
+        ],
+        "a": 2,
+        "ex": "ক্রিয়ার ফল কর্তার উপরই পড়ে, তাই reflexive yourself"
+      },
+      {
+        "q": "Joyita and Jalal love ____.",
+        "o": [
+          "themselves",
+          "each other",
+          "ourselves",
+          "they"
+        ],
+        "a": 1,
+        "ex": "দুজন একে অপরকে ভালোবাসে, পারস্পরিক তাই each other"
+      }
+    ],
+    "multi": [
+      {
+        "stmts": [
+          "কর্তা নিজেই কাজ করলে reflexive pronoun বসে।",
+          "I-এর reflexive হলো myself।",
+          "each other মানে নিজে করা।"
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও ii",
+          "i ও iii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "a": 0,
+        "ex": "iii ভুল, each other পারস্পরিক বোঝায়, নিজের জন্য নয়"
+      },
+      {
+        "stmts": [
+          "they-এর reflexive হলো themselves।",
+          "she-এর reflexive হলো himself।",
+          "we-এর reflexive হলো ourselves।"
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও ii",
+          "i ও iii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "a": 1,
+        "ex": "she-এর reflexive herself, তাই ii ভুল; i ও iii সঠিক"
+      }
+    ],
+    "shared": {
+      "stem": "রিনা ও সুমি স্কুলের বিজ্ঞান মেলার জন্য একটা বাঁশের ঝুড়ি নিজেরাই বানাল। কেউ বাইরে থেকে কাজ করেনি। কাজ শেষে তারা অনেক আনন্দ পেল।",
+      "items": [
+        {
+          "q": "উদ্দীপকের কাজটির জন্য সঠিক reflexive কোনটি?",
+          "o": [
+            "them",
+            "each other",
+            "themselves",
+            "theirs"
+          ],
+          "a": 2,
+          "ex": "তারা (they) নিজেরাই বানিয়েছে, তাই themselves"
+        },
+        {
+          "q": "যদি লেখা হয় 'they enjoyed each other', তবে কী ভুল?",
+          "o": [
+            "কোনো ভুল নেই",
+            "each other নিজে করা বোঝায় না; themselves হবে",
+            "they-এর সাথে them ভুল",
+            "enjoyed শব্দটাই ভুল"
+          ],
+          "a": 1,
+          "ex": "কাজটা তারা নিজেরা করেছে; each other পারস্পরিক অর্থ দেয়"
+        }
+      ]
+    },
+    "cq": {
+      "stem": "সুমি ও রিনা স্কুলের বিজ্ঞান মেলার জন্য একটা মডেল নিজেরা বানাল। সুমি বলল, 'আমরা সব কাজ নিজেরাই করেছি।' রিনা ভাবল, বাইরের লোক আনলে কাজটা দ্রুত হতো, কিন্তু নিজের হাতের কাজের আনন্দই আলাদা।",
+      "parts": [
+        {
+          "k": "ক",
+          "q": "উদ্দীপকের বাক্যে ব্যবহৃত reflexive pronoun-টি লেখো।",
+          "marks": 1,
+          "ans": "ourselves"
+        },
+        {
+          "k": "খ",
+          "q": "উদ্দীপকের reflexive pronoun-টি কেন ব্যবহার হয়েছে, ব্যাখ্যা করো।",
+          "marks": 2,
+          "ans": "কর্তা we নিজেরাই কাজটি করেছে, বাইরের কেউ করেনি, তাই ourselves।"
+        },
+        {
+          "k": "গ",
+          "q": "'রিনা ও সুমি' নিজেরা মডেলটি বানাল — এই বাক্যটি ইংরেজিতে লেখো।",
+          "marks": 3,
+          "ans": "প্রদত্ত: Rina and Sumi made the model; কর্তা = they; reflexive = themselves; উত্তর: They made the model themselves."
+        },
+        {
+          "k": "ঘ",
+          "q": "রিনার মত (বাইরের লোক আনা) ও সুমির মত (নিজেরা করা) তুলনা করে কোনটি ভালো, যুক্তিসহ লেখো।",
+          "marks": 4,
+          "ans": "বাইরের লোক: দ্রুত হয় কিন্তু শেখা কম। নিজেরা করা: সময় বেশি লাগে কিন্তু দক্ষতা ও আত্মবিশ্বাস বাড়ে। সিদ্ধান্ত: ছোট কাজে নিজেরা করা ভালো, কারণ অভিজ্ঞতা আর দক্ষতা দুটোই বাড়ে।"
+        }
+      ]
+    },
+    "diag": [
+      {
+        "q": "কোন বাক্যে reflexive pronoun ঠিকভাবে বসেছে?",
+        "o": [
+          "She cooked the food hers.",
+          "She cooked the food her.",
+          "She cooked the food themselves.",
+          "She cooked the food herself."
+        ],
+        "a": 3,
+        "ex": "she-এর reflexive herself; বাকিগুলো রূপ বা কর্তার সাথে মেলে না"
+      },
+      {
+        "q": "Subject pronoun 'I'-এর reflexive কোনটি?",
+        "o": [
+          "mine",
+          "ourselves",
+          "myself",
+          "me"
+        ],
+        "a": 2,
+        "ex": "I-এর reflexive myself"
+      }
+    ]
+  },
+  "review": {
+    "checks_failed": [],
+    "blind": []
+  }
+}

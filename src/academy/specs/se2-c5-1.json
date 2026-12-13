@@ -1,0 +1,602 @@
+{
+  "id": "se2-c5-1",
+  "course": "এসএসসি English 2nd Paper (Grammar)",
+  "chapter": "Verbs: Modals",
+  "lessonNo": "পাঠ ১",
+  "title": "Modal Auxiliaries — Primary থেকে পার্থক্য",
+  "next": "Can ও Could — ক্ষমতা, অনুমতি ও অনুরোধ",
+  "checks": [
+    [
+      "2+2+2+2+3",
+      11,
+      "মডেল সহায়ক ক্রিয়ার তালিকার শব্দ: can/could, may/might, will/would, shall/should, must/ought to/need"
+    ],
+    [
+      "5+3+3",
+      11,
+      "প্রাইমারি সহায়ক ক্রিয়া: am/is/are/was/were, have/has/had, do/does/did"
+    ],
+    [
+      "1+2",
+      3,
+      "হুকের ধাপে তিনটা বাক্যের সহায়ক ক্রিয়া: has, can, must"
+    ]
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "ভাবো তো…",
+      "q": "বন্ধু লিখেছে ‘She cans swim’। ঠিক, না ভুল?",
+      "vo": "ধরো তোমার বন্ধু খাতায় লিখেছে, She cans swim। ঠিক হয়েছে? বলো তো, can কি is বা has-এর মতো বদলায়? একটু ভাবো। আজ এই প্রশ্নের উত্তরটাই খুঁজে বের করব।",
+      "frames": 375
+    },
+    {
+      "type": "title",
+      "kicker": "ইংরেজি ব্যাকরণ · অধ্যায় ৫ · Verbs: Modals",
+      "title": "Modal Auxiliaries",
+      "formula": "can · may · must · will",
+      "sub": "Primary সহায়ক ক্রিয়ার সাথে কোথায় মেলে, কোথায় আলাদা",
+      "vo": "আজকের পাঠ Modal Auxiliaries। Modal মানে মনোভাব বোঝানো সহায়ক ক্রিয়া, যেমন সক্ষমতা, সম্ভাবনা বা বাধ্যবাধকতা। আগে জানব, Primary সহায়ক ক্রিয়ার থেকে এরা কোথায় আলাদা। can আর could-এর কথা পরের পাঠে।",
+      "frames": 493
+    },
+    {
+      "type": "predict",
+      "q": "‘am/is/are’-এর past আছে। ‘must’-এর কি আছে?",
+      "o": [
+        "হ্যাঁ, was-এর মতো",
+        "না, আলাদা past নেই",
+        "হ্যাঁ, musted"
+      ],
+      "a": 1,
+      "hold": 120,
+      "vo": "আগে নিজে ভাবো। is-এর past হলো was। তাহলে must-এরও কি একটা past আছে? একটা উত্তর বেছে নাও। তারপরের দৃশ্যে মিলিয়ে নেবে।",
+      "frames": 274
+    },
+    {
+      "type": "table",
+      "head": "Primary বনাম Modal — তিনটা তফাত",
+      "cols": [
+        "বৈশিষ্ট্য",
+        "Primary",
+        "Modal"
+      ],
+      "rows": [
+        [
+          "Past form",
+          "is→was, do→did",
+          "নিয়মিত past নেই"
+        ],
+        [
+          "-s (তৃতীয় পুরুষ)",
+          "he is, he has, he does",
+          "he can, he must"
+        ],
+        [
+          "Infinitive (to)",
+          "to be, to have, to do",
+          "to-র রূপ নেই"
+        ]
+      ],
+      "hl": [
+        [
+          0,
+          2
+        ]
+      ],
+      "note": "Need দুই দলেই চলে — বিস্তারিত পরে আসবে",
+      "vo": "দেখো, তিনটা সারি। প্রথম সারির শেষ ঘরটা জ্বলছে: Modal-এর নিয়মিত past form নেই। Primary-তে is হয় was, do হয় did। Modal-এ তৃতীয় পুরুষে কোনো বদল নেই। তাই predict-এর উত্তর ছিল দুই নম্বর।",
+      "frames": 458
+    },
+    {
+      "type": "book",
+      "page": 75,
+      "book": "English Grammar and Composition — ৯ম-১০ম শ্রেণি",
+      "title": "Verbs: Modals",
+      "marks": [
+        {
+          "phrase": "Modal auxiliaries are different from Primary auxiliaries in the following ways",
+          "kind": "hl",
+          "c": "y",
+          "n": 1,
+          "note": "Modal আর Primary-র তফাত এখান থেকে শুরু",
+          "at": 0.1,
+          "boxes": [
+            [
+              0.1041,
+              0.2947,
+              0.7705,
+              0.0167
+            ]
+          ],
+          "score": 1.0
+        },
+        {
+          "phrase": "Modal auxiliaries do not change",
+          "kind": "underline",
+          "c": "r",
+          "n": 2,
+          "note": "তৃতীয় পুরুষে -s লাগে না",
+          "at": 0.45,
+          "boxes": [
+            [
+              0.2476,
+              0.4278,
+              0.3248,
+              0.0163
+            ]
+          ],
+          "score": 1.0
+        },
+        {
+          "phrase": "There is no infinitive form for the modal auxiliaries",
+          "kind": "box",
+          "c": "b",
+          "n": 3,
+          "note": "to can বা to might বলা যায় না",
+          "at": 0.8,
+          "boxes": [
+            [
+              0.2545,
+              0.4828,
+              0.5141,
+              0.0134
+            ]
+          ],
+          "score": 1.0
+        }
+      ],
+      "vo": "তোমার English Grammar and Composition বইটা খোলো, পৃষ্ঠা পঁচাত্তর। এই লাইনটায় হলুদ দাগ দাও: Modal auxiliaries are different from Primary auxiliaries in the following ways। অর্থাৎ তফাত তিনটা। এখানে নিচে দাগ: Modal auxiliaries do not change। তৃতীয় পুরুষে কোনো s নেই। শেষে এই বক্স: There is no infinitive form for the modal auxiliaries। তাই to can বা to might বলবে না।",
+      "frames": 826,
+      "img": "book/p80.jpg",
+      "ar": 0.7632,
+      "pdf": 80
+    },
+    {
+      "type": "steps",
+      "head": "ধাপে ধাপে — কর্তা বদলালে কী বদলায়?",
+      "given": "I have finished. I can swim. I must go. — তিনটা বাক্যের কর্তা ‘she’ করো।",
+      "lines": [
+        {
+          "t": "She has finished.",
+          "why": "have → has (Primary)"
+        },
+        {
+          "t": "She can swim.",
+          "why": "can বদলায় না"
+        },
+        {
+          "t": "She must go.",
+          "why": "must-এর -s নেই"
+        }
+      ],
+      "vo": "প্রথম বাক্য, I have finished। কর্তা she করলে have বদলে হয় has। কারণ have এখানে একটা Primary সহায়ক ক্রিয়া। এবার I can swim। she দিলে can-এ কোনো s বসে না: She can swim। তিন নম্বরে must, সেও একই থাকে। এখানেই আসল তফাত।",
+      "frames": 595
+    },
+    {
+      "type": "mistake",
+      "head": "সাবধান!",
+      "wrong": "She musts go.",
+      "right": "She must go.",
+      "why": "Modal-এ -s লাগে না, আর ‘to’-ও বসে না। তাই ‘to must’ লেখাও ভুল।",
+      "vo": "সাবধান! অনেকে ভাবে, must-এ s লাগিয়ে she-র সাথে মেলাতে হবে। এটা ভুল। Primary হলে has হয়, কিন্তু must-এ কোনো s নেই। আর to-ও বসে না, তাই to must লিখলেও ভুল।",
+      "frames": 405
+    },
+    {
+      "type": "memory",
+      "head": "মনে রাখার চাবি",
+      "big": "Primary বদলায় · Modal স্থির থাকে",
+      "lines": [
+        "Primary: is, was, has, does — কর্তা অনুযায়ী রূপ বদলায়",
+        "Modal: can, may, must, will — কর্তা বদলালেও রূপ স্থির"
+      ],
+      "vo": "একটা চাবি মনে রাখো: Primary বদলায়, Modal স্থির থাকে। Primary-র রূপ কর্তা অনুযায়ী বদলায়, যেমন is, was, has, does। Modal-এর রূপ কর্তা বদলালেও একই থাকে, যেমন can, may, must, will। এই ছাঁচটা মনে থাকলে অচেনা বাক্যেও ভুল ধরতে পারবে।",
+      "frames": 621
+    },
+    {
+      "type": "story",
+      "title": "রাফির ভুল খাতা",
+      "kind": "fiction",
+      "panels": [
+        {
+          "text": "রাফি খাতায় লিখল ‘He musts go to school’। টিচার হেসে বললেন, একটু ভুল আছে।",
+          "draw": [
+            "person",
+            "book"
+          ]
+        },
+        {
+          "text": "রাফির প্রশ্ন: has আর must, দুটোতেই তো he। একটায় s কেন?",
+          "draw": "question"
+        },
+        {
+          "text": "টিচার বললেন, has একটা Primary, তাই বদলায়। Must একটা Modal, তাই একই থাকে।",
+          "draw": "check"
+        }
+      ],
+      "lesson": "Primary-র মতো Modal-এ তৃতীয় পুরুষে -s লাগে না।",
+      "lessonAt": 0.8,
+      "vo": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। এটা একটা কাল্পনিক গল্প, রাফি নামে একটা ছেলের। সে খাতায় লিখল, he musts go। টিচার বললেন, must-এ s লাগে না। রাফি বুঝল, has বদলায়, কিন্তু must বদলায় না। গল্পটা থেকে একটাই কথা: Primary-তে s লাগে, Modal-এ লাগে না।",
+      "frames": 634
+    },
+    {
+      "type": "quizQ",
+      "q": "She ___ finished her homework. শূন্যস্থানে কোনটি?",
+      "o": [
+        "can",
+        "must",
+        "has",
+        "will"
+      ],
+      "a": 2,
+      "hold": 150,
+      "vo": "এবার তোমার পালা। She ___ finished her homework। শূন্যস্থানে can, must, has, না will? একটু ভাবো। মনে মনে উত্তরটা বলে ফেলো।",
+      "frames": 309
+    },
+    {
+      "type": "quizA",
+      "q": "She ___ finished her homework. শূন্যস্থানে কোনটি?",
+      "o": [
+        "can",
+        "must",
+        "has",
+        "will"
+      ],
+      "a": 2,
+      "ex": "has = Primary (she-র সাথে মিলে has); can/must/will-এর পরে মূল ক্রিয়া মূল রূপে থাকে।",
+      "vo": "সঠিক উত্তর তৃতীয়টা, has। She-র সাথে have হয় has, কারণ have এখানে Primary। Can, must বা will-এর পরে finished বসে না, সেখানে মূল ক্রিয়া মূল রূপে আসে।",
+      "frames": 380
+    },
+    {
+      "type": "khata",
+      "stem": "রাফি লিখেছে: ‘I can swimming. She has finished. He musts go.’ এর ভুল ঠিক করতে হবে।",
+      "parts": [
+        {
+          "k": "ক",
+          "m": 1,
+          "q": "Modal auxiliary-র একটি উদাহরণ লেখো।",
+          "lines": [
+            {
+              "t": "উত্তর: must (can, may, will-ও চলে)",
+              "k": "ans",
+              "tick": 1
+            }
+          ]
+        },
+        {
+          "k": "খ",
+          "m": 2,
+          "q": "Primary ও Modal-এর একটি পার্থক্য লেখো।",
+          "lines": [
+            {
+              "t": "Primary-র নিয়মিত past form আছে",
+              "tick": 1
+            },
+            {
+              "t": "Modal-এর নিয়মিত past নেই, তাই বদলায় না",
+              "tick": 1
+            }
+          ]
+        },
+        {
+          "k": "গ",
+          "m": 3,
+          "q": "‘He musts go’ বাক্যটি শুদ্ধ করো।",
+          "lines": [
+            {
+              "t": "প্রদত্ত: He musts go.",
+              "k": "label"
+            },
+            {
+              "t": "আমরা জানি: Modal-এ -s লাগে না",
+              "k": "label"
+            },
+            {
+              "t": "Modal + মূল ক্রিয়া (রূপ স্থির)",
+              "k": "box"
+            },
+            {
+              "t": "সমাধান: must + go",
+              "k": "label",
+              "tick": 2
+            },
+            {
+              "t": "উত্তর: He must go.",
+              "k": "ans",
+              "tick": 1
+            }
+          ],
+          "miss": {
+            "line": 2,
+            "t": "সূত্র (box) না লিখলে এখানে নম্বর কাটে"
+          }
+        },
+        {
+          "k": "ঘ",
+          "m": 4,
+          "q": "‘can’ আর ‘has’-এর তফাত তুলনা করে সিদ্ধান্ত দাও।",
+          "lines": [
+            {
+              "t": "তুলনা: has বদলায়, can বদলায় না",
+              "tick": 1
+            },
+            {
+              "t": "যুক্তি: has Primary, can Modal — তাই তফাত",
+              "tick": 2
+            },
+            {
+              "t": "সিদ্ধান্ত: Primary-তে s, Modal-এ নয়",
+              "k": "ans",
+              "tick": 1
+            }
+          ]
+        }
+      ],
+      "key": {
+        "title": "যেকোনো প্রশ্নে খাটে",
+        "items": [
+          "শব্দটা কোন দলের — Primary না Modal?",
+          "Primary হলে কর্তার সাথে রূপ মেলাও",
+          "Modal হলে রূপ স্থির, পরে মূল রূপ",
+          "অচেনা বাক্যেও এই তিন প্রশ্ন করো"
+        ],
+        "at": 0.84
+      },
+      "vo": "এবার খাতার উত্তরটা দেখো। ক-তে একটা Modal লিখলাম, must। খ-তে দুটো পার্থক্য। গ-তে আগে নিয়মটা লিখি, তারপর ভুল ঠিক করি। নিয়ম না লিখলে এখানে নম্বর কাটে। ঘ-তে তুলনা করে সিদ্ধান্ত দিলাম।",
+      "frames": 457
+    },
+    {
+      "type": "recap",
+      "items": [
+        "Primary: am/is/are, have/has/had, do/does/did — কর্তা অনুযায়ী রূপ বদলায়",
+        "Modal: can, may, will, shall, must, ought to, need — কর্তা বদলালেও রূপ স্থির",
+        "Modal-এ নেই: তৃতীয় পুরুষে -s, নিয়মিত past, to-র রূপ",
+        "Need দুই দলেই চলে — বিস্তারিত পরে আসবে"
+      ],
+      "vo": "আজ তিনটা জিনিস শিখলে। Primary-র রূপ কর্তা অনুযায়ী বদলায়। Modal-এর রূপ কর্তা বদলালেও স্থির থাকে, তার -s নেই, to নেই, নিয়মিত past form-ও নেই। পরের পাঠে can আর could।",
+      "frames": 415
+    }
+  ],
+  "page": {
+    "lede": "এই পাঠ শেষে তুমি বলতে পারবে Modal auxiliary কী, আর Primary থেকে এর তিনটা তফাত কোথায়।",
+    "explain": [
+      "ধরো তোমার বন্ধু লিখল, She cans swim। ঠিক হলো না। কারণ can একটা Modal auxiliary, আর Modal-এর রূপ কর্তা বদলালে বদলায় না।",
+      "ইংরেজিতে দুই ধরনের সহায়ক ক্রিয়া আছে। Primary: am/is/are, have/has/had, do/does/did। Modal: can, may, will, shall, must, ought to, need ইত্যাদি। Modal একটা মনোভাব প্রকাশ করে, যেমন সক্ষমতা, সম্ভাবনা বা বাধ্যবাধকতা।",
+      "তফাত তিনটা। এক, Primary-র নিয়মিত past form আছে (is→was, do→did), Modal-এর এমন নিয়মিত past নেই। দুই, তৃতীয় পুরুষে Primary-তে -s লাগে (he is, she has), Modal-এ লাগে না। তিন, Primary-র infinitive (to be, to have, to do) আছে, Modal-এর নেই।",
+      "তাই ‘to can’ বা ‘musts’ লিখলে ভুল। এই তফাতটা মনে থাকলে বাকি Modal অধ্যায়গুলো অনেক সহজ লাগবে।"
+    ],
+    "terms": [
+      {
+        "t": "Primary auxiliary",
+        "d": "am/is/are/was/were, have/has/had, do/does/did। এরা কর্তার সাথে মিলে রূপ বদলায়।"
+      },
+      {
+        "t": "Modal auxiliary",
+        "d": "can, could, may, might, will, would, shall, should, must, ought to, need। এরা ক্রিয়ার মনোভাব বোঝায় এবং কর্তা বদলালে রূপ বদলায় না।"
+      },
+      {
+        "t": "তৃতীয় পুরুষ (third person)",
+        "d": "he, she, it বা একবচন কর্তা। এদের সাথে Primary-তে is, has, does হয়; Modal-এ শব্দ একই থাকে।"
+      },
+      {
+        "t": "Infinitive (to + ক্রিয়ামূল)",
+        "d": "to be, to have, to do-এর মতো রূপ। Primary-র আছে, Modal-এর নেই।"
+      }
+    ],
+    "formulas": [
+      "Primary + verb: she has finished (has = Primary)",
+      "Modal + মূল ক্রিয়া: she can swim, she must go"
+    ],
+    "examples": [
+      {
+        "q": "‘I have finished.’ — কর্তা she করলে কী হবে?",
+        "steps": [
+          "have → has (Primary, she-র সাথে মেলে)",
+          "She has finished."
+        ],
+        "ans": "She has finished."
+      },
+      {
+        "q": "‘I may go.’ — কর্তা he করলে কী হবে?",
+        "steps": [
+          "may-এর কোনো -s নেই, শব্দ একই থাকে",
+          "He may go."
+        ],
+        "ans": "He may go."
+      }
+    ],
+    "tips": [
+      "তৃতীয় পুরুষে s দিতে গেলে আগে দেখো শব্দটা Primary কি না।",
+      "Modal-এর পরে মূল ক্রিয়া মূল রূপে বসে: can go, must go।",
+      "‘to can’, ‘musts’, ‘canned’ — এগুলো Modal-এর ভুল রূপ। Need দুই দলেই চলে; এর আলাদা নিয়ম পরে আসবে।"
+    ],
+    "story": {
+      "title": "রাফির ভুল খাতা",
+      "kind": "fiction",
+      "text": "আচ্ছা, এবার তোমাকে একটা গল্প শোনাই। রাফি নামে একটা ছেলে ইংরেজির খাতায় লিখল, He musts go to school। টিচার হেসে বললেন, একটু ভুল আছে। রাফি ভাবল, He has আর He must, দুটোতেই তো he আছে। তাহলে একটায় s কেন? টিচার বুঝিয়ে বললেন, has একটা Primary সহায়ক ক্রিয়া, তাই কর্তা অনুযায়ী বদলায়। Must একটা Modal, সে বদলায় না। রাফি সেদিন থেকে মনে রাখল, Primary-তে s লাগে, Modal-এ লাগে না। এটা একটা কাল্পনিক গল্প।",
+      "lesson": "Primary-র মতো Modal-এ তৃতীয় পুরুষে -s লাগে না।",
+      "source": ""
+    },
+    "mcq": [
+      {
+        "q": "কোনটি Modal auxiliary?",
+        "o": [
+          "is",
+          "have",
+          "must",
+          "do"
+        ],
+        "a": 2,
+        "ex": "must একটি Modal; is, have, do Primary।"
+      },
+      {
+        "q": "কোন বাক্যটি শুদ্ধ?",
+        "o": [
+          "She musts go.",
+          "She must go.",
+          "She to must go.",
+          "She mustn go."
+        ],
+        "a": 1,
+        "ex": "Modal-এ তৃতীয় পুরুষে -s বা to বসে না।"
+      },
+      {
+        "q": "Modal auxiliary সম্পর্কে কোনটি সঠিক?",
+        "o": [
+          "নিয়মিত past form musted আছে",
+          "তৃতীয় পুরুষে -s লাগে",
+          "to-র রূপ নেই",
+          "to be ব্যবহার হয়"
+        ],
+        "a": 2,
+        "ex": "Modal-এর infinitive নেই, তাই to can বলা যায় না।"
+      },
+      {
+        "q": "‘He ___ finished the work.’ শূন্যস্থানে কোনটি?",
+        "o": [
+          "has",
+          "can",
+          "must",
+          "will"
+        ],
+        "a": 0,
+        "ex": "has একটা Primary; he-র সাথে have হয় has।"
+      }
+    ],
+    "multi": [
+      {
+        "stmts": [
+          "Primary auxiliary-র নিয়মিত past form আছে",
+          "Modal auxiliary-তে তৃতীয় পুরুষে -s লাগে",
+          "Modal auxiliary-র কোনো infinitive নেই"
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও ii",
+          "i ও iii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "a": 1,
+        "ex": "i সঠিক, ii ভুল (Modal-এ -s নেই), iii সঠিক।"
+      },
+      {
+        "stmts": [
+          "Primary auxiliary-র infinitive নেই",
+          "Modal auxiliary-র রূপ কর্তা বদলালেও একই থাকে",
+          "Primary auxiliary-তে he-র সাথে has হয়"
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও ii",
+          "i ও iii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "a": 2,
+        "ex": "i ভুল (Primary-র infinitive আছে), ii ও iii সঠিক।"
+      }
+    ],
+    "shared": {
+      "stem": "রাফি একটা অনুচ্ছেদ লিখেছে। সেখানে সে বলেছে: ‘She has finished her work. She can swim. She must go early.’ এই অনুচ্ছেদে তিনটা সহায়ক ক্রিয়া আছে।",
+      "items": [
+        {
+          "q": "অনুচ্ছেদে Primary auxiliary কয়টি?",
+          "o": [
+            "একটি",
+            "দুইটি",
+            "তিনটি",
+            "চারটি"
+          ],
+          "a": 0,
+          "ex": "শুধু has; can ও must Modal।"
+        },
+        {
+          "q": "অনুচ্ছেদে Modal auxiliary কয়টি?",
+          "o": [
+            "একটি",
+            "দুইটি",
+            "তিনটি",
+            "চারটি"
+          ],
+          "a": 1,
+          "ex": "can ও must, দুটোই Modal।"
+        }
+      ]
+    },
+    "cq": {
+      "stem": "রাফি একটি খাতায় লিখেছে: ‘He have finished. He can swims. He must goes.’ প্রতিটা বাক্যে একটা করে ভুল আছে। শিক্ষক বললেন, Primary ও Modal-এর নিয়ম মেনে এগুলো শুদ্ধ করতে হবে।",
+      "parts": [
+        {
+          "k": "ক",
+          "q": "Modal auxiliary কী? একটি উদাহরণ লেখো।",
+          "marks": 1,
+          "ans": "Modal auxiliary হলো can, may, will, must ইত্যাদি সহায়ক ক্রিয়া, যা মনোভাব বোঝায় এবং কর্তা বদলালে রূপ বদলায় না। উদাহরণ: He must go."
+        },
+        {
+          "k": "খ",
+          "q": "Primary ও Modal-এর মূল পার্থক্য দুটি লেখো।",
+          "marks": 2,
+          "ans": "১. Primary-র রূপ কর্তা অনুযায়ী বদলায় (has, does); Modal-এর বদলায় না। ২. Primary-র infinitive (to be, to have) আছে; Modal-এর নেই।"
+        },
+        {
+          "k": "গ",
+          "q": "উদ্দীপকের ‘He have finished’ বাক্যটি শুদ্ধ করো।",
+          "marks": 3,
+          "ans": "প্রদত্ত: He have finished। আমরা জানি: he-র সাথে have হয় has (Primary)। সমাধান: He has finished। উত্তর: He has finished."
+        },
+        {
+          "k": "ঘ",
+          "q": "‘He can swims’ ও ‘He must goes’ — দুটোর ভুল তুলনা করে যুক্তিসহ সিদ্ধান্ত দাও।",
+          "marks": 4,
+          "ans": "তুলনা: দুটোতেই তৃতীয় পুরুষের -s ভুল। যুক্তি: can ও must Modal, তাই -s লাগে না। সিদ্ধান্ত: শুদ্ধ রূপ হবে He can swim এবং He must go।"
+        }
+      ]
+    },
+    "diag": [
+      {
+        "q": "‘Must’, ‘can’, ‘may’ — এগুলো কোন দলের?",
+        "o": [
+          "Primary auxiliary",
+          "Modal auxiliary",
+          "মূল ক্রিয়া",
+          "বিশেষ্য"
+        ],
+        "a": 1,
+        "ex": "এগুলো Modal auxiliary।"
+      },
+      {
+        "q": "কোনটি Primary auxiliary?",
+        "o": [
+          "will",
+          "should",
+          "might",
+          "has"
+        ],
+        "a": 3,
+        "ex": "has হলো Primary (have-এর তৃতীয় পুরুষ রূপ)।"
+      }
+    ]
+  },
+  "review": {
+    "checks_failed": [],
+    "blind": [
+      {
+        "where": "multi:0",
+        "q": "i. Primary auxiliary-র নিয়মিত past form আছে\nii. Modal auxiliary-তে তৃতীয় পুরুষে -s লাগে\niii. Modal auxiliary-র কোনো infinitive নেই\nনিচের কোনটি সঠিক?",
+        "unclear": true
+      }
+    ],
+    "judged": true,
+    "judge": {
+      "kept": 0,
+      "fixed": [],
+      "open": [
+        {
+          "where": "multi:0",
+          "q": "নিচের কোনটি সঠিক?",
+          "why": "ii ভুল (modal-এ তৃতীয় পুরুষে -s হয় না, যেমন he can), iii সঠিক, কিন্তু i-এর Primary past form (was/did/had) অনিয়মিত, তাই 'নিয়মিত' বলা ভুল; ফলে কোনো বিকল্প পুরোপুরি সঠিক নয় এবং উত্তর 1 নির্ভরযোগ্য নয়।"
+        }
+      ]
+    }
+  }
+}

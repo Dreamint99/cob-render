@@ -1,0 +1,589 @@
+{
+  "id": "se2-c9-3",
+  "course": "এসএসসি English 2nd Paper (Grammar)",
+  "chapter": "Sentences",
+  "lessonNo": "পাঠ ৩",
+  "title": "Sentence Structure — Simple, Compound ও Complex",
+  "next": "Wh-Questions ও Tag Questions",
+  "checks": [
+    [
+      "1+0",
+      1,
+      "Simple sentence-এ একটাই স্বাধীন clause থাকে"
+    ],
+    [
+      "1+1",
+      2,
+      "Rafi went to school and his sister stayed home — দুটো স্বাধীন clause"
+    ],
+    [
+      "2+0",
+      2,
+      "Compound sentence: দুটো স্বাধীন clause, কোনো অধীন clause নেই"
+    ],
+    [
+      "1+1",
+      2,
+      "Complex sentence: ১ স্বাধীন + ১ অধীন = মোট ২টি clause"
+    ],
+    [
+      "1+1",
+      2,
+      "Although it rained, we went to the market — ১ অধীন + ১ স্বাধীন"
+    ],
+    [
+      "1+1",
+      2,
+      "Because it was late, we took a rickshaw — ১ অধীন + ১ স্বাধীন"
+    ],
+    [
+      "1+1",
+      2,
+      "table: Complex-এ মোট clause সংখ্যা"
+    ],
+    [
+      "1+1",
+      2,
+      "cq গ: বাক্য (গ)-এ ১ স্বাধীন + ১ অধীন = ২টি clause"
+    ],
+    [
+      "2+0",
+      2,
+      "cq খ: বাক্য (খ)-এ দুটো স্বাধীন clause"
+    ]
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "ইংরেজি ২য় পত্র · অধ্যায় ৯ · পাঠ ৩",
+      "q": "'আমি খেলাম আর ঘুমালাম' — এটা কি একটা বাক্য, না দুটো?",
+      "vo": "ধরো, তোমার বন্ধু বলল, আমি খেলাম আর ঘুমালাম। এটা কি একটা বাক্য, নাকি দুটো? বলো তো, এখানে কর্তা কয়জন? উত্তরটা একটু পরে পাবে। আজ শিখব, বাক্যের গঠন দেখে কীভাবে সিম্পল, কমপাউন্ড আর কমপ্লেক্স চেনা যায়।",
+      "frames": 493
+    },
+    {
+      "type": "predict",
+      "q": "এই বাক্যে কয়টা স্বাধীন clause আছে?",
+      "o": [
+        "একটা",
+        "দুটো",
+        "তিনটা"
+      ],
+      "a": 1,
+      "hold": 120,
+      "vo": "আগে নিজে ভাবো। Rafi went to school and his sister stayed home. এই বাক্যে কয়টা স্বাধীন clause আছে? মনে রেখো, স্বাধীন clause মানে যেটা একা পূর্ণ অর্থ দেয়। একটা, দুটো, নাকি তিনটা? মনে মনে একটা বেছে নাও।",
+      "frames": 498
+    },
+    {
+      "type": "flow",
+      "head": "দুটো স্বাধীন অংশ, মাঝে and",
+      "nodes": [
+        {
+          "t": "Clause ১",
+          "d": "Rafi went to school",
+          "icon": "person",
+          "c": "b"
+        },
+        {
+          "t": "যোগ শব্দ",
+          "d": "and",
+          "icon": "pen",
+          "c": "y"
+        },
+        {
+          "t": "Clause ২",
+          "d": "his sister stayed home",
+          "icon": "person",
+          "c": "p"
+        },
+        {
+          "t": "Compound",
+          "d": "দুটোই স্বাধীন অংশ",
+          "icon": "book",
+          "c": "g"
+        }
+      ],
+      "e": [
+        "প্রথম অংশ",
+        "জোড়া লাগে",
+        "ফল"
+      ],
+      "vo": "দেখো, প্রথম অংশ Rafi went to school একা পূর্ণ বাক্য। দ্বিতীয় অংশ his sister stayed home-ও একা পূর্ণ বাক্য। মাঝখানে and বসিয়ে দুটোকে জোড়া লাগালাম। ফল হলো একটা কমপাউন্ড সেন্টেন্স। দুটো স্বাধীন অংশ থাকলে কমপাউন্ড — তোমার অনুমান মিলল কি?",
+      "frames": 578
+    },
+    {
+      "type": "grammar",
+      "head": "কর্তা আর verb গুনে চেনো",
+      "rows": [
+        [
+          "Rahim|s",
+          "ate|v",
+          "rice|o"
+        ],
+        [
+          "Rahim|s",
+          "and|x",
+          "Karim|s",
+          "play|v",
+          "football|o"
+        ],
+        [
+          "Rahim|s",
+          "ate|v",
+          "rice|o",
+          "and|x",
+          "he|s",
+          "slept|v"
+        ]
+      ],
+      "labels": [
+        "সিম্পল",
+        "সিম্পল (যৌগ কর্তা)",
+        "কমপাউন্ড"
+      ],
+      "notes": [
+        "একটা কর্তা, একটা verb → একটাই স্বাধীন clause",
+        "দুই কর্তা, একটা verb → তবু একটাই clause, তাই simple",
+        "দুটো স্বাধীন clause, and দিয়ে জোড়া → compound"
+      ],
+      "lang": "en",
+      "vo": "এখানে তিনটা সারি দেখো। প্রথম সারিতে একজন কর্তা, একটা verb — সিম্পল। দ্বিতীয় সারিতে দুজন কর্তা, কিন্তু verb একটাই। তবু এটাও সিম্পল, কারণ স্বাধীন অংশ একটাই। তৃতীয় সারিতে and-এর পর আবার কর্তা আর verb এলো। এবার দুটো স্বাধীন অংশ, তাই কমপাউন্ড। হুকের প্রশ্নের উত্তরও এখানে: একজন কর্তা, দুটো কাজ — সিম্পল।",
+      "frames": 758
+    },
+    {
+      "type": "steps",
+      "head": "উদাহরণ — বাক্য চেনার তিন প্রশ্ন",
+      "given": "Although it rained, we went to the market.",
+      "lines": [
+        {
+          "t": "কতগুলো subject-predicate জোড়া?",
+          "why": "it rained · we went"
+        },
+        {
+          "t": "'Although' দিয়ে শুরু অংশ",
+          "why": "একা পূর্ণ অর্থ দেয় না → অধীন"
+        },
+        {
+          "t": "'we went to the market'",
+          "why": "একা পূর্ণ অর্থ দেয় → স্বাধীন"
+        },
+        {
+          "t": "= [g:Complex sentence]",
+          "why": "১ স্বাধীন + ১ অধীন"
+        }
+      ],
+      "vo": "প্রথম উদাহরণ। Although it rained, we went to the market. প্রথমে গোনো: কতগুলো subject-predicate জোড়া আছে? দুটো — it rained আর we went। এবার Although দিয়ে শুরু অংশটা দেখো। ওটা একা দাঁড়ায় না, তাই অধীন। বাকিটা স্বাধীন। এক স্বাধীন আর এক অধীন মানে complex sentence।",
+      "frames": 629
+    },
+    {
+      "type": "mistake",
+      "head": "সাবধান!",
+      "wrong": "'and' থাকলেই complex",
+      "right": "[g:and = compound]",
+      "why": "complex-এ অধীন clause থাকে; and দিয়ে জোড়া দুটোই স্বাধীন হলে compound",
+      "vo": "সাবধান! অনেকে ভাবে and থাকলেই বাক্যটা complex। এটা ভুল। and বসলে যদি দুই পাশের দুটোই স্বাধীন হয়, সেটা compound। Complex-এ থাকে অধীন clause, যেটা when, although, because-এর মতো শব্দ দিয়ে শুরু হয়। শব্দ দেখে নয়, দুই পাশের অবস্থা দেখে সিদ্ধান্ত নাও।",
+      "frames": 590
+    },
+    {
+      "type": "table",
+      "head": "তিন ধরন এক নজরে",
+      "cols": [
+        "ধরন",
+        "স্বাধীন",
+        "অধীন",
+        "উদাহরণ"
+      ],
+      "rows": [
+        [
+          "Simple",
+          "১",
+          "০",
+          "We play cricket."
+        ],
+        [
+          "Compound",
+          "২",
+          "০",
+          "I ate, but I slept."
+        ],
+        [
+          "Complex",
+          "১",
+          "১",
+          "We ate when we came."
+        ]
+      ],
+      "hl": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "note": "অধীন শূন্য হলে simple বা compound; অধীন থাকলে complex",
+      "vo": "এক নজরে তিনটা ধরন। Simple-এ একটা স্বাধীন, কোনো অধীন নেই। Compound-এ দুটো স্বাধীন, কোনো অধীন নেই। Complex-এ একটা স্বাধীন আর অন্তত একটা অধীন। প্রতিটা সারির শেষ কলামের উদাহরণ দুটো মিলিয়ে দেখো।",
+      "frames": 459
+    },
+    {
+      "type": "book",
+      "page": 137,
+      "book": "ইংরেজি ব্যাকরণ ও রচনা — ৯ম-১০ম শ্রেণি",
+      "title": "Sentences",
+      "marks": [
+        {
+          "phrase": "two or more independent clauses but no subordinate clauses",
+          "kind": "hl",
+          "note": "কমপাউন্ড = কমপক্ষে দুটো স্বাধীন clause, কোনো অধীন clause নেই",
+          "n": 1,
+          "c": "y",
+          "at": 0.35,
+          "boxes": [
+            [
+              0.4552,
+              0.1464,
+              0.4301,
+              0.0163
+            ],
+            [
+              0.1724,
+              0.1756,
+              0.2088,
+              0.0134
+            ]
+          ],
+          "score": 1.0
+        },
+        {
+          "phrase": "one independent clause and one or more subordinate clauses",
+          "kind": "hl",
+          "note": "কমপ্লেক্স = একটা স্বাধীন + এক বা একাধিক অধীন",
+          "n": 2,
+          "c": "p",
+          "at": 0.7,
+          "boxes": [
+            [
+              0.5097,
+              0.7019,
+              0.3755,
+              0.0163
+            ],
+            [
+              0.173,
+              0.7311,
+              0.2683,
+              0.0134
+            ]
+          ],
+          "score": 1.0
+        }
+      ],
+      "vo": "তোমার ইংরেজি ব্যাকরণ ও রচনা বইটা খোলো, পৃষ্ঠা একশো সাইত্রিশ। এখানে বইয়ের সংজ্ঞাটা দেখো। প্রথমে কমপাউন্ড — দুই বা তার বেশি স্বাধীন clause, কোনো অধীন নেই। তারপর কমপ্লেক্স — একটা স্বাধীন আর এক বা একাধিক অধীন। দুটো লাইন মুখস্থ না করে বুঝে রাখো।",
+      "frames": 568,
+      "img": "book/p142.jpg",
+      "ar": 0.7632,
+      "pdf": 142
+    },
+    {
+      "type": "story",
+      "title": "সুমনের ঝড়ের বিকেল",
+      "kind": "fiction",
+      "panels": [
+        {
+          "text": "সুমন স্কুল থেকে ফিরছিল, আর আকাশ কালো হয়ে এলো।",
+          "draw": [
+            "person",
+            "cloud"
+          ]
+        },
+        {
+          "text": "সে দৌড়ে বাড়ি ফিরল, কারণ বৃষ্টি আসছিল।",
+          "draw": [
+            "person",
+            "home"
+          ]
+        },
+        {
+          "text": "মা দরজা খুলে বললেন, ভিজলি না তো?",
+          "draw": [
+            "person",
+            "rain"
+          ]
+        }
+      ],
+      "lesson": "দুটো সমান ঘটনা = compound; নির্ভরশীল ঘটনা = complex",
+      "lessonAt": 0.8,
+      "vo": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। এটা একটা কাল্পনিক গল্প, চরিত্রগুলোও বানানো। সুমন স্কুল থেকে ফিরছিল, আর আকাশ কালো হয়ে এলো। দুটো ঘটনা পাশাপাশি, সমান গুরুত্বে — এটা কমপাউন্ড। সে দৌড়ে ফিরল, কারণ বৃষ্টি আসছিল। এখানে দ্বিতীয় অংশটা প্রথমটার উপর নির্ভর করছে, তাই এটা কমপ্লেক্স।",
+      "frames": 674
+    },
+    {
+      "type": "quizQ",
+      "q": "গঠন অনুযায়ী এই বাক্যটি কোন ধরনের? 'Because it was late, we took a rickshaw.'",
+      "o": [
+        "Simple",
+        "Compound",
+        "Complex",
+        "Interrogative"
+      ],
+      "a": 2,
+      "hold": 150,
+      "vo": "এবার তোমার পালা। Because it was late, we took a rickshaw. গঠন অনুযায়ী এটা কোন ধরনের? একটু ভাবার সময় নাও। দুটো অংশ আলাদা করে ভাবো — কোনটা একা দাঁড়ায়, কোনটা দাঁড়ায় না।",
+      "frames": 400
+    },
+    {
+      "type": "quizA",
+      "q": "গঠন অনুযায়ী এই বাক্যটি কোন ধরনের? 'Because it was late, we took a rickshaw.'",
+      "o": [
+        "Simple",
+        "Compound",
+        "Complex",
+        "Interrogative"
+      ],
+      "a": 2,
+      "ex": "১ স্বাধীন (we took a rickshaw) + ১ অধীন (Because it was late) = Complex",
+      "vo": "সঠিক উত্তর গ, Complex। Because it was late অংশটা একা পূর্ণ অর্থ দেয় না, তাই অধীন। we took a rickshaw একা পূর্ণ অর্থ দেয়, তাই স্বাধীন। এক স্বাধীন আর এক অধীন মানেই complex। Simple লিখলে তুমি একটা অংশই ধরেছ, আর Compound লিখলে ধরেছ দুটো সমান অংশ।",
+      "frames": 595
+    },
+    {
+      "type": "recap",
+      "items": [
+        "Simple: একটাই স্বাধীন clause, কোনো অধীন নেই",
+        "Compound: দুটো সমান স্বাধীন clause, and / but / or দিয়ে জোড়া",
+        "Complex: একটা স্বাধীন + এক বা একাধিক অধীন clause",
+        "দুই কর্তা বা দুই verb থাকলেও বাক্য simple হতে পারে"
+      ],
+      "vo": "আজ তিনটা ধরন শিখলাম। সিম্পল: একটাই স্বাধীন অংশ। কমপাউন্ড: দুটো সমান স্বাধীন অংশ, and বা but দিয়ে জোড়া। কমপ্লেক্স: একটা স্বাধীন আর অন্তত একটা অধীন। পরের পাঠে শিখব Wh-Questions আর Tag Questions।",
+      "frames": 532
+    }
+  ],
+  "page": {
+    "lede": "এই পাঠ শেষে তুমি একটা বাক্য দেখে বলতে পারবে সেটা simple, compound নাকি complex — এবং কেন।",
+    "explain": [
+      "বাক্যকে গঠন অনুযায়ী তিন ভাগে ভাগ করা হয়: Simple, Compound আর Complex। এটা অর্থ অনুযায়ী (assertive, interrogative ইত্যাদি) ভাগের থেকে আলাদা। একটা বাক্য একই সাথে অর্থে assertive আর গঠনে compound হতে পারে।",
+      "Simple sentence-এ একটাই স্বাধীন clause থাকে, কোনো অধীন clause থাকে না। কর্তা বা verb একাধিক থাকলেও বাক্যটি simple থাকতে পারে, যদি মোট clause একটাই হয়। যেমন Rahim and Karim play football.",
+      "Compound sentence-এ দুই বা তার বেশি স্বাধীন clause থাকে। এগুলো and, but, or, yet, therefore-এর মতো যোগ শব্দ দিয়ে বা semicolon দিয়ে জোড়া হয়। দুটো অংশই সমান গুরুত্বের, কোনোটি অন্যটার উপর নির্ভর করে না।",
+      "Complex sentence-এ একটা স্বাধীন clause আর এক বা একাধিক অধীন clause থাকে। অধীন clause সাধারণত when, although, because, since, if, who, which-এর মতো শব্দ দিয়ে শুরু হয় এবং একা অর্থ দেয় না।",
+      "পদ্ধতি একটাই: আগে স্বাধীন clause গোনো, তারপর অধীন clause খোঁজো। দুটো সমান স্বাধীন হলে compound, একটা স্বাধীন আর অন্যটা অধীন হলে complex।"
+    ],
+    "terms": [
+      {
+        "t": "Simple sentence",
+        "d": "একটাই স্বাধীন clause; কোনো অধীন clause নেই।"
+      },
+      {
+        "t": "Compound sentence",
+        "d": "দুই বা তার বেশি স্বাধীন clause, যোগ শব্দ বা semicolon দিয়ে জোড়া।"
+      },
+      {
+        "t": "Complex sentence",
+        "d": "একটা স্বাধীন clause এবং এক বা একাধিক অধীন clause।"
+      },
+      {
+        "t": "Compound subject / predicate",
+        "d": "একাধিক কর্তা (বা verb) যারা একই verb (বা কর্তা) শেয়ার করে; এতে বাক্য তবু simple থাকে।"
+      }
+    ],
+    "formulas": [
+      "Simple = ১টি স্বাধীন clause",
+      "Compound = স্বাধীন + and/but/or + স্বাধীন",
+      "Complex = স্বাধীন + অধীন (এক বা একাধিক)"
+    ],
+    "examples": [
+      {
+        "q": "এই বাক্যটি কোন ধরনের? 'Rahim and Karim play football.'",
+        "steps": [
+          "কতগুলো subject-predicate জোড়া? একটা — কর্তা দুটো (Rahim, Karim), verb একটা (play)",
+          "কোনো অধীন clause নেই",
+          "তাই simple sentence (compound subject সহ)"
+        ],
+        "ans": "Simple sentence"
+      },
+      {
+        "q": "এই বাক্যটি কোন ধরনের? 'The boy who won the match is my cousin.'",
+        "steps": [
+          "স্বাধীন অংশ: 'The boy is my cousin' — একা পূর্ণ অর্থ দেয়",
+          "'who won the match' — who দিয়ে শুরু, একা দাঁড়ায় না → অধীন",
+          "১ স্বাধীন + ১ অধীন"
+        ],
+        "ans": "Complex sentence"
+      }
+    ],
+    "tips": [
+      "and, but, or, yet, therefore দেখলে আগে ভাবো — দুই পাশের দুটোই স্বাধীন কিনা।",
+      "দুই কর্তা বা দুই verb থাকলেই compound ভেবো না — অনেক সময় বাক্যটা simple।",
+      "when, although, because, since, who, which দিয়ে শুরু অংশ সাধারণত অধীন হয়।"
+    ],
+    "story": {
+      "title": "সুমনের ঝড়ের বিকেল",
+      "kind": "fiction",
+      "text": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। এটা একটা কাল্পনিক গল্প, চরিত্রগুলো বানানো। সুমন স্কুল থেকে ফিরছিল, আর আকাশ কালো হয়ে এলো। দুটো ঘটনা পাশাপাশি, সমান গুরুত্বে — এটা কমপাউন্ড। সে দৌড়ে বাড়ি ফিরল, কারণ বৃষ্টি আসছিল। এখানে 'কারণ বৃষ্টি আসছিল' অংশটা অধীন, তাই পুরো বাক্যটা কমপ্লেক্স। গল্পটা থেকে মিলল: দুটো সমান ঘটনা হলে compound, একটা অন্যটার উপর নির্ভর করলে complex।",
+      "lesson": "দুটো সমান ঘটনা = compound; নির্ভরশীল ঘটনা = complex",
+      "source": ""
+    },
+    "mcq": [
+      {
+        "q": "একটি simple sentence-এ কয়টি স্বাধীন clause থাকে?",
+        "o": [
+          "শূন্য",
+          "একটি",
+          "দুটি",
+          "তিনটি"
+        ],
+        "a": 1,
+        "ex": "Simple sentence-এ শুধু একটা স্বাধীন clause থাকে।"
+      },
+      {
+        "q": "'We went out, but it was raining.' — গঠন অনুযায়ী এটি কোন ধরনের?",
+        "o": [
+          "Simple",
+          "Compound",
+          "Complex",
+          "Optative"
+        ],
+        "a": 1,
+        "ex": "দুটো স্বাধীন অংশ, but দিয়ে জোড়া → compound।"
+      },
+      {
+        "q": "কোন বাক্যে অধীন clause আছে?",
+        "o": [
+          "She sings well.",
+          "Tanvir and Sadia study.",
+          "They waited until the rain stopped.",
+          "I like tea and coffee."
+        ],
+        "a": 2,
+        "ex": "until the rain stopped অংশটি অধীন; বাকি তিনটিতে শুধু স্বাধীন অংশ।"
+      },
+      {
+        "q": "'Although he was tired, he finished his homework.' — বাক্যটি কোন ধরনের?",
+        "o": [
+          "Complex",
+          "Simple",
+          "Compound",
+          "Interrogative"
+        ],
+        "a": 0,
+        "ex": "Although he was tired (অধীন) + he finished his homework (স্বাধীন) = complex।"
+      }
+    ],
+    "multi": [
+      {
+        "stmts": [
+          "'I was tired, but I finished the work.' বাক্যে দুটো স্বাধীন clause আছে।",
+          "'When it rains, we stay home.' বাক্যে একটা স্বাধীন ও একটা অধীন clause আছে।",
+          "'She is clever.' বাক্যটি complex।"
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও ii",
+          "i ও iii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "a": 0,
+        "ex": "i ও ii সঠিক; iii-এ কোনো অধীন clause নেই, তাই বাক্যটি simple।"
+      },
+      {
+        "stmts": [
+          "'Rina and Mina sing songs.' বাক্যে দুটো স্বাধীন clause আছে।",
+          "'Because she is ill, she cannot come.' বাক্যে অধীন clause আছে।",
+          "'We play cricket, and they play football.' বাক্যটি compound।"
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও ii",
+          "i ও iii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "a": 2,
+        "ex": "Rina and Mina sing songs-এ একটাই স্বাধীন clause (যৌগ কর্তা), তাই i ভুল; ii ও iii সঠিক।"
+      }
+    ],
+    "shared": {
+      "stem": "Rafi goes to the market early in the morning and helps his mother. Although he feels tired after returning, he sits down to study.",
+      "items": [
+        {
+          "q": "প্রথম বাক্যটি গঠনে কোন ধরনের?",
+          "o": [
+            "Simple",
+            "Compound",
+            "Complex",
+            "Interrogative"
+          ],
+          "a": 0,
+          "ex": "একই কর্তা (Rafi), দুটো verb — compound predicate, তাই simple।"
+        },
+        {
+          "q": "দ্বিতীয় বাক্যটি গঠনে কোন ধরনের?",
+          "o": [
+            "Simple",
+            "Compound",
+            "Imperative",
+            "Complex"
+          ],
+          "a": 3,
+          "ex": "Although he feels tired (অধীন) + he sits down to study (স্বাধীন) = complex।"
+        }
+      ]
+    },
+    "cq": {
+      "stem": "শিক্ষক ক্লাসে তিনটি বাক্য লিখলেন: (ক) Shuvo likes cricket. (খ) Shuvo likes cricket, and Nila likes football. (গ) Because it rained, the match was cancelled. তিনি বললেন, এই বাক্যগুলোর গঠন অনুযায়ী ভাগ করো।",
+      "parts": [
+        {
+          "k": "ক",
+          "q": "বাক্য (ক) গঠনে কোন ধরনের? কারণ লেখো।",
+          "marks": 1,
+          "ans": "Simple sentence — একটাই স্বাধীন clause (Shuvo likes cricket)।"
+        },
+        {
+          "k": "খ",
+          "q": "বাক্য (খ) কেন compound? ব্যাখ্যা করো।",
+          "marks": 2,
+          "ans": "দুটো স্বাধীন clause আছে: 'Shuvo likes cricket' ও 'Nila likes football'। and দিয়ে জোড়া, কোনো অধীন clause নেই — তাই compound।"
+        },
+        {
+          "k": "গ",
+          "q": "বাক্য (গ)-এ কয়টি clause আছে? কয়টি স্বাধীন ও কয়টি অধীন?",
+          "marks": 3,
+          "ans": "প্রদত্ত: বাক্য (গ)। আমরা জানি: স্বাধীন = একা পূর্ণ অর্থ; অধীন = একা দাঁড়ায় না। সমাধান: 'the match was cancelled' স্বাধীন (১টি); 'Because it rained' অধীন (১টি)। উত্তর: মোট ২টি clause — ১ স্বাধীন, ১ অধীন; তাই complex।"
+        },
+        {
+          "k": "ঘ",
+          "q": "(খ) ও (গ)-এর মধ্যে কোনটি কারণ-ফলের সম্পর্ক স্পষ্ট করে? যুক্তিসহ লেখো।",
+          "marks": 4,
+          "ans": "তুলনা: (খ)-এ দুটো আলাদা ঘটনা সমান গুরুত্বে আছে; (গ)-এ বৃষ্টি (কারণ) অধীন অংশে, ম্যাচ বাতিল (ফল) স্বাধীন অংশে। সিদ্ধান্ত: (গ) কারণ-ফলের সম্পর্ক স্পষ্ট করে, কারণ অধীন clause কারণটা বলে আর স্বাধীন clause ফলটা বলে।"
+        }
+      ]
+    },
+    "diag": [
+      {
+        "q": "স্বাধীন clause-এর বৈশিষ্ট্য কোনটি?",
+        "o": [
+          "একা পূর্ণ অর্থ দেয়",
+          "একা দাঁড়াতে পারে না",
+          "সবসময় প্রশ্ন দিয়ে শুরু হয়",
+          "সবসময় কমা থাকে"
+        ],
+        "a": 0,
+        "ex": "স্বাধীন clause একা পূর্ণ বাক্য হতে পারে।"
+      },
+      {
+        "q": "'Because it is late' অংশটি কী?",
+        "o": [
+          "স্বাধীন clause",
+          "অধীন clause",
+          "কর্ম",
+          "যোজক শব্দ"
+        ],
+        "a": 1,
+        "ex": "Because দিয়ে শুরু অংশ একা পূর্ণ অর্থ দেয় না — অধীন clause।"
+      }
+    ]
+  },
+  "review": {
+    "checks_failed": [],
+    "blind": []
+  }
+}

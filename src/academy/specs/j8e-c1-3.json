@@ -1,0 +1,537 @@
+{
+  "id": "j8e-c1-3",
+  "course": "৮ম শ্রেণির English Grammar",
+  "chapter": "Parts of Speech",
+  "lessonNo": "পাঠ ৩",
+  "title": "Countable and Uncountable Nouns",
+  "next": "Adjectives and Verbs",
+  "checks": [
+    [
+      "2",
+      2,
+      "দুটো pen, দুটো orange"
+    ],
+    [
+      "3",
+      3,
+      "প্রেডিক্ট: তিনটা বাক্য"
+    ],
+    [
+      "5",
+      5,
+      "দোকানের খাতায় পাঁচটা আম"
+    ],
+    [
+      "1000",
+      1000,
+      "১ কেজি = ১০০০ গ্রাম"
+    ],
+    [
+      "16",
+      16,
+      "বইয়ের পৃষ্ঠা 16 (Uncountable Nouns)"
+    ],
+    [
+      "4",
+      4,
+      "কুইজে চারটা বাক্য"
+    ]
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "ভাবো তো…",
+      "q": "দোকানি জিজ্ঞেস করলেন, ‘কতটা লাগবে?’ তুমি কী বলবে?",
+      "stage": {
+        "zoom": 1.35,
+        "lanes": [
+          560
+        ],
+        "ground": "plain",
+        "ents": [
+          {
+            "id": "p1",
+            "kind": "person",
+            "x": 420,
+            "y": 560,
+            "label": "তুমি"
+          },
+          {
+            "id": "s1",
+            "kind": "box",
+            "x": 900,
+            "y": 445,
+            "w": 70,
+            "label": "চাল"
+          }
+        ]
+      },
+      "vo": "ধরো, তুমি বাজারে গেছ। দোকানি জিজ্ঞেস করলেন, কতটা লাগবে? তুমি কি বলবে দুটো চাল, নাকি দুই কেজি চাল? একটু ভাবো। আজকের পাঠে এই প্রশ্নের উত্তরেই লুকিয়ে আছে একটা বড় নিয়ম।",
+      "frames": 407
+    },
+    {
+      "type": "title",
+      "kicker": "ইংরেজি ব্যাকরণ · অধ্যায় ১ · পাঠ ৩",
+      "title": "Countable & Uncountable",
+      "sub": "গোনা যায়, নাকি শুধু মাপা যায়? — এই প্রশ্নটাই আজকের পাঠ",
+      "vo": "আজকের পাঠ Countable and Uncountable Nouns। সহজ বাংলায় বলি, যে বিশেষ্য গোনা যায়, আর যে বিশেষ্য গোনা যায় না। এই একটা প্রশ্ন ঠিক করতে পারলে many, much, a আর an কখন বসবে, সেটাও তুমি নিজেই ধরতে পারবে।",
+      "frames": 504
+    },
+    {
+      "type": "predict",
+      "q": "মুদির দোকানে কোনটা ঠিক?",
+      "o": [
+        "I need two rices.",
+        "I need two kilos of rice.",
+        "I need two rice."
+      ],
+      "a": 1,
+      "hold": 120,
+      "vo": "আগে নিজে বেছে নাও। তিনটা বাক্যের মধ্যে কোনটা ঠিক? মনে মনে একটা উত্তর ঠিক করো। ভাবার জন্য একটু সময় দিলাম।",
+      "frames": 234
+    },
+    {
+      "type": "table",
+      "head": "গোনা যায়? একটা সহজ পরীক্ষা",
+      "cols": [
+        "শব্দ",
+        "দুটো বলা যায়?",
+        "বলার ধরন"
+      ],
+      "rows": [
+        [
+          "pen",
+          "হ্যাঁ",
+          "two pens"
+        ],
+        [
+          "rice",
+          "না",
+          "two kilos of rice"
+        ],
+        [
+          "advice",
+          "না",
+          "some advice"
+        ],
+        [
+          "orange",
+          "হ্যাঁ",
+          "two oranges"
+        ]
+      ],
+      "hl": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "note": "‘দুটো’ বলা যায় কি না — এটাই পরীক্ষা",
+      "vo": "দেখো, টেবিলটা। pen-এর পাশে লেখা হ্যাঁ, দুটো pen বলা যায়। দোকানের খাতায় লেখা হয় পাঁচটা আম। কিন্তু চালের বেলায় লেখা হয় পাঁচ কেজি চাল। rice-এর পাশে দেখো, না। দুটো rice বলা যায় না, তাই বলতে হয় two kilos of rice। যেখানে দুটো বলা যায় না, সেটাই Uncountable।",
+      "frames": 607
+    },
+    {
+      "type": "grammar",
+      "head": "একটা হলে an, দুটো হলে two",
+      "rows": [
+        [
+          "I|s",
+          "want|v",
+          "an|x",
+          "orange|o"
+        ],
+        [
+          "I|s",
+          "want|v",
+          "two|x",
+          "oranges|o"
+        ]
+      ],
+      "labels": [
+        "একবচন",
+        "বহুবচন"
+      ],
+      "notes": [
+        "গোনা যায় এমন বিশেষ্যের আগে একবচনে a বা an লাগে",
+        "দুটো বসলে an সরে যায়, আর orange হয় oranges"
+      ],
+      "lang": "en",
+      "vo": "এবার চিপগুলো দেখো, নিজে নিজে সরছে। প্রথম লাইনে an orange, মানে একটা কমলা। দ্বিতীয় লাইনে an সরে গিয়ে বসল two, আর orange হলো oranges। গোনা যায় বলেই একবচনে an লাগে, বহুবচনে s যোগ হয়।",
+      "frames": 529
+    },
+    {
+      "type": "mistake",
+      "head": "সাবধান!",
+      "wrong": "Give me some advices.",
+      "right": "Give me some advice.",
+      "why": "advice গোনা যায় না, তাই s লাগে না",
+      "vo": "সাবধান! অনেকে ভাবে, advice-এর শেষে s দিলে বহুবচন হয়ে যাবে। এটা ভুল। Advice গোনা যায় না, তাই এর কোনো বহুবচন নেই। তাই বলতে হবে some advice। Information আর furniture-এর বেলাতেও একই নিয়ম।",
+      "frames": 458
+    },
+    {
+      "type": "book",
+      "page": 16,
+      "book": "English Grammar and Composition",
+      "title": "Uncountable Nouns",
+      "marks": [
+        {
+          "phrase": "cannot be counted and have only a singular form",
+          "kind": "hl",
+          "note": "গোনা যায় না, শুধু একবচনে থাকে",
+          "n": 1,
+          "c": "y",
+          "at": 0.35,
+          "boxes": [
+            [
+              0.3931,
+              0.6478,
+              0.4934,
+              0.0163
+            ]
+          ],
+          "score": 1.0
+        },
+        {
+          "phrase": "These nouns use singular verbs in a sentence.",
+          "kind": "underline",
+          "note": "তাই বাক্যে একবচন ক্রিয়া বসে",
+          "n": 2,
+          "c": "b",
+          "at": 0.7,
+          "boxes": [
+            [
+              0.1034,
+              0.6799,
+              0.4577,
+              0.0163
+            ]
+          ],
+          "score": 1.0
+        }
+      ],
+      "vo": "তোমার English Grammar and Composition বইটা খোলো, পৃষ্ঠা ষোল। হলুদ দাগ দেওয়া লাইনটা পড়ো। এখানে বলা আছে, Uncountable noun গোনা যায় না, আর শুধু একবচনে থাকে। নিচের নীল দাগটা দেখো। এই বিশেষ্যের সাথে বাক্যে একবচন ক্রিয়া বসে।",
+      "frames": 498,
+      "img": "book/p21.jpg",
+      "ar": 0.7632,
+      "pdf": 21
+    },
+    {
+      "type": "steps",
+      "head": "উদাহরণ — কোনটা বসবে?",
+      "given": "Rafi has ___ milk. (a few / a little)",
+      "lines": [
+        {
+          "t": "milk — গোনা যায়?",
+          "why": "দুধ গ্লাসে মাপা যায়, গোনা যায় না"
+        },
+        {
+          "t": "তাই a few নয়",
+          "why": "a few শুধু গোনা যায় এমন বিশেষ্যের সাথে"
+        },
+        {
+          "t": "a little = কিছুটা, অর্থাৎ some",
+          "why": "বইয়ে লেখা: a little means some"
+        },
+        {
+          "t": "Rafi has a little milk."
+        }
+      ],
+      "vo": "একটা উদাহরণ। রফি বলতে চায়, তার কাছে কিছু দুধ আছে। ফাঁকায় কী বসবে, a few নাকি a little? প্রথমে দেখো, milk গোনা যায় কি না। গোনা যায় না। তাই a little, আর উত্তর হলো Rafi has a little milk।",
+      "frames": 500
+    },
+    {
+      "type": "story",
+      "title": "বাজারে রফিক",
+      "kind": "fiction",
+      "panels": [
+        {
+          "text": "রফিক মায়ের সাথে বাজারে গেল।",
+          "draw": "cart"
+        },
+        {
+          "text": "মা বললেন, ‘তিনটা আম আর এক কেজি চিনি।’",
+          "draw": "food"
+        },
+        {
+          "text": "দোকানি আম গুনলেন, চিনি মাপলেন।",
+          "draw": "scale"
+        }
+      ],
+      "lesson": "আম গোনা যায় (তিনটা), চিনি মাপা যায় (এক কেজি)।",
+      "lessonAt": 0.8,
+      "vo": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। এটা একটা কাল্পনিক গল্প। রফিক মায়ের সাথে বাজারে গেল। মা বললেন, তিনটা আম আর এক কেজি চিনি। দোকানি আম গুনলেন, চিনি মাপলেন। কেন? কারণ আম গোনা যায়, চিনি মাপতে হয়।",
+      "frames": 500
+    },
+    {
+      "type": "quizQ",
+      "q": "কোন বাক্যটি সঠিক?",
+      "o": [
+        "I have many rices.",
+        "I have much rice.",
+        "I have a rice.",
+        "I have many rice."
+      ],
+      "a": 1,
+      "hold": 150,
+      "vo": "এবার তোমার পালা। চারটা বাক্য আছে। কোনটা সঠিক? আগে ভাবো rice গোনা যায় কি না, তারপর শব্দ বাছো। ভাবার জন্য একটু সময় নাও।",
+      "frames": 298
+    },
+    {
+      "type": "quizA",
+      "q": "কোন বাক্যটি সঠিক?",
+      "o": [
+        "I have many rices.",
+        "I have much rice.",
+        "I have a rice.",
+        "I have many rice."
+      ],
+      "a": 1,
+      "ex": "rice গোনা যায় না, তাই many নয়, much বসে। rices আর a rice দুটোই ভুল।",
+      "vo": "সঠিক উত্তর খ, I have much rice। Rice গোনা যায় না, তাই much। Many বসে গোনা যায় এমন জিনিসের আগে। যদি a rice লিখে থাকো, মনে রাখো a শুধু গোনা যায় এমন একটা জিনিসের আগে বসে।",
+      "frames": 437
+    },
+    {
+      "type": "recap",
+      "items": [
+        "গোনা যায় → many, few · গোনা যায় না → much, little",
+        "গোনা যায়: একবচনে a/an, বহুবচনে s/es",
+        "গোনা যায় না: একবচন ক্রিয়া বসে, s লাগে না",
+        "advice, information, furniture — কখনো s দিও না"
+      ],
+      "vo": "আজ শিখলাম, যা গোনা যায় তার সাথে many আর few। যা গোনা যায় না তার সাথে much আর little। মনে রাখার চাবি: গোনা হলে many, মাপা হলে much। পরের পাঠে আসছে Adjectives and Verbs।",
+      "frames": 473
+    }
+  ],
+  "page": {
+    "lede": "এই পাঠ শেষে তুমি চিনতে পারবে কোন বিশেষ্য গোনা যায় আর কোনটা যায় না, এবং সেই অনুযায়ী ঠিক শব্দ বসাতে পারবে।",
+    "explain": [
+      "ধরো, তুমি বাজারে গেছ। আম কিনলে বলো তিনটা আম, আর চাল কিনলে বলো এক কেজি চাল। দুটো কথাই ঠিক, কারণ আম গোনা যায় আর চাল মাপতে হয়।",
+      "যা গোনা যায়, তাকে বলে Countable noun। যেমন pen, book, orange, song। এদের একবচন আর বহুবচন দুটোই হয়: one pen, two pens।",
+      "যা গোনা যায় না, তাকে বলে Uncountable noun। যেমন water, sugar, music, advice। এদের বহুবচন হয় না, গ্লাসে, কেজিতে বা লিটারে মাপা হয়।",
+      "এদের আগে কোন শব্দ বসবে তাও আলাদা। many আর few শুধু Countable noun-এর সাথে বসে। much আর little বসে Uncountable noun-এর সাথে।",
+      "আরেকটা কথা: Uncountable noun-এর সাথে বাক্যে একবচন ক্রিয়া বসে, যেমন The furniture was new।"
+    ],
+    "terms": [
+      {
+        "t": "Countable noun",
+        "d": "যে বিশেষ্য গোনা যায়; একবচন ও বহুবচন দুটোই হয়।"
+      },
+      {
+        "t": "Uncountable noun",
+        "d": "যে বিশেষ্য গোনা যায় না; সাধারণত শুধু একবচনে থাকে।"
+      },
+      {
+        "t": "Singular (একবচন)",
+        "d": "একটা বা একক সংখ্যা বোঝানোর রূপ।"
+      },
+      {
+        "t": "Plural (বহুবচন)",
+        "d": "একের বেশি বোঝাতে বিশেষ্যের রূপ।"
+      }
+    ],
+    "formulas": [
+      "Countable: pen → pens (সাধারণ নিয়মে s যোগ)",
+      "Uncountable: শুধু একবচন, তাই many নয়, much বসে"
+    ],
+    "examples": [
+      {
+        "q": "She has ___ books. (many / much) — কোনটা বসবে?",
+        "steps": [
+          "book গোনা যায়: book → books",
+          "গোনা যায় এমন বিশেষ্যের সাথে many বসে",
+          "তাই many"
+        ],
+        "ans": "many"
+      },
+      {
+        "q": "I need ___ water. (a few / a little) — কোনটা বসবে?",
+        "steps": [
+          "water গোনা যায় না",
+          "a few শুধু Countable noun-এর সাথে বসে",
+          "a little মানে কিছুটা, Uncountable-এর সাথে বসে"
+        ],
+        "ans": "a little"
+      }
+    ],
+    "tips": [
+      "নিজেকে জিজ্ঞেস করো: একটা হলে ‘একটা’, দুটো হলে ‘দুটো’ বলা যায় কি না? যদি না যায়, সেটা Uncountable।",
+      "Advice, information, furniture, homework — এদের শেষে s দিও না।",
+      "Countable-এর একবচনে a বা an লাগে, Uncountable-এর আগে a বসে না।"
+    ],
+    "story": {
+      "title": "বাজারে রফিক",
+      "kind": "fiction",
+      "text": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। ঢাকার এক সকালে রফিক মায়ের সাথে বাজারে গেল। মা দোকানিকে বললেন, ‘তিনটা আম আর এক কেজি চিনি দিন।’ রফিক দেখল, দোকানি আম গুনে দিলেন, আর চিনি ওজন করে দিলেন। রফিক বুঝল, আম গোনা যায় বলে গোনা হয়; চিনি মাপা যায় বলে ওজন হয়। বাড়ি ফিরে সে খাতায় লিখে ফেলল: countable আর uncountable।",
+      "lesson": "আম গোনা যায়, চিনি গোনা যায় না, এই পার্থক্যটাই আজকের পাঠ।",
+      "source": ""
+    },
+    "mcq": [
+      {
+        "q": "কোনটি Countable noun?",
+        "o": [
+          "water",
+          "advice",
+          "book",
+          "information"
+        ],
+        "a": 2,
+        "ex": "book গোনা যায়: one book, two books।"
+      },
+      {
+        "q": "She has ___ money.",
+        "o": [
+          "much",
+          "many",
+          "a few",
+          "two"
+        ],
+        "a": 0,
+        "ex": "money গোনা যায় না, তাই much বসে।"
+      },
+      {
+        "q": "কোন বাক্যে ক্রিয়াটি ঠিক?",
+        "o": [
+          "The information are useful.",
+          "The information is useful.",
+          "The informations is useful.",
+          "The informations are useful."
+        ],
+        "a": 1,
+        "ex": "information গোনা যায় না, তাই s লাগে না এবং ক্রিয়া একবচনে is হয়।"
+      },
+      {
+        "q": "The boy bought ___ apples.",
+        "o": [
+          "a apple",
+          "some apple",
+          "an apples",
+          "two apples"
+        ],
+        "a": 3,
+        "ex": "apples বহুবচন, তাই two বসে। a apple আর some apple ভুল।"
+      }
+    ],
+    "multi": [
+      {
+        "stmts": [
+          "Furniture গোনা যায় না, তাই এর কোনো বহুবচন হয় না।",
+          "Chair গোনা যায়, তাই one chair, two chairs হয়।",
+          "Rice-এর সাথে many বসে।"
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও ii",
+          "i ও iii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "a": 0,
+        "ex": "i ও ii সঠিক। iii ভুল, কারণ rice-এর সাথে much বসে, many নয়।"
+      },
+      {
+        "stmts": [
+          "Water গোনা যায়, তাই two waters বলা যায়।",
+          "Advice-এর আগে some বসে, a বসে না।",
+          "Pen-এর আগে a বসে, কারণ এটা একবচন।"
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও ii",
+          "i ও iii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "a": 2,
+        "ex": "ii ও iii সঠিক। i ভুল, কারণ water গোনা যায় না।"
+      }
+    ],
+    "shared": {
+      "stem": "Rahela went to the bazar. She bought three eggs, one kilo of sugar and half a litre of milk.",
+      "items": [
+        {
+          "q": "Which of these can be counted?",
+          "o": [
+            "sugar",
+            "milk",
+            "eggs",
+            "water"
+          ],
+          "a": 2,
+          "ex": "egg গোনা যায়, তাই three eggs বলা হয়েছে।"
+        },
+        {
+          "q": "Choose the correct word: Rahela bought ___ sugar.",
+          "o": [
+            "many",
+            "much",
+            "a few",
+            "two"
+          ],
+          "a": 1,
+          "ex": "sugar গোনা যায় না, তাই much বসে। many আর a few শুধু Countable-এর সাথে বসে।"
+        }
+      ]
+    },
+    "cq": {
+      "stem": "রিয়া একটি দোকানে গিয়ে কেনাকাটার তালিকা লিখল: pen, rice, advice। সে জানে, কোন শব্দের আগে কী বসবে, তা নির্ভর করে শব্দটি গোনা যায় কি না তার ওপর।",
+      "parts": [
+        {
+          "k": "ক",
+          "q": "Countable noun-এর একটি উদাহরণ লেখো।",
+          "marks": 1,
+          "ans": "pen (অথবা book, orange)।"
+        },
+        {
+          "k": "খ",
+          "q": "rice কেন Countable noun নয়? ব্যাখ্যা করো।",
+          "marks": 2,
+          "ans": "rice গোনা যায় না, তাই two rices বলা যায় না। এটি কেজি বা কাপে মাপা হয়। তাই এটি Uncountable noun।"
+        },
+        {
+          "k": "গ",
+          "q": "‘I need ___ pen’ ও ‘I need ___ advice’ — ফাঁকা জায়গায় সঠিক শব্দ ও কারণসহ লেখো।",
+          "marks": 3,
+          "ans": "I need a pen। pen গোনা যায়, একবচনে a লাগে (১)। I need some advice। advice গোনা যায় না, তাই some বসে, আর s লাগে না (২)। মোট ৩ নম্বর: বাক্য ঠিক, কারণ ঠিক, শব্দ ঠিক।"
+        },
+        {
+          "k": "ঘ",
+          "q": "‘I have many water’ — কোথায় ভুল এবং কেন? সঠিক বাক্য লিখে যুক্তি দাও।",
+          "marks": 4,
+          "ans": "ভুল: water গোনা যায় না, অথচ many শুধু গোনা যায় এমন বিশেষ্যের সাথে বসে। সঠিক: I have much water বা I have some water। যুক্তি: water গ্লাসে বা লিটারে মাপা যায়। সিদ্ধান্ত: Countable-এর আগে many, Uncountable-এর আগে much।"
+        }
+      ]
+    },
+    "diag": [
+      {
+        "q": "কোনটি Countable noun?",
+        "o": [
+          "sugar",
+          "music",
+          "chair",
+          "advice"
+        ],
+        "a": 2,
+        "ex": "chair গোনা যায়: one chair, two chairs।"
+      },
+      {
+        "q": "কোন বাক্যটি সঠিক?",
+        "o": [
+          "I need informations.",
+          "I need some information.",
+          "I need an information.",
+          "I need many information."
+        ],
+        "a": 1,
+        "ex": "information গোনা যায় না, তাই some information সঠিক।"
+      }
+    ]
+  },
+  "review": {
+    "checks_failed": [],
+    "blind": []
+  }
+}

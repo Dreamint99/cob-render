@@ -1,0 +1,555 @@
+{
+  "id": "j8e-c1-5",
+  "course": "৮ম শ্রেণির English Grammar",
+  "chapter": "Parts of Speech",
+  "lessonNo": "পাঠ ৫",
+  "title": "Adverbs",
+  "next": "অধ্যায়ের যাচাই ও সৃজনশীল অনুশীলন",
+  "checks": [
+    [
+      "9",
+      9,
+      "পৃষ্ঠা ৩১-এর গল্পে italic adverb: completely, usually, always, usually, Unfortunately, quickly, slowly, gradually, finally — মোট ৯টি"
+    ],
+    [
+      "10",
+      10,
+      "পৃষ্ঠা ৩৩-এর Exercise 1-এ মোট ১০টি বাক্য"
+    ],
+    [
+      "8 + 2",
+      10,
+      "পৃষ্ঠা ৩৫-এর Exercise 2-এ মোট ১০টি ফাঁকা (৮টি adverb শব্দ + ২টি ফাঁকা-উত্তর)"
+    ],
+    [
+      "1 + 1",
+      2,
+      "'very quickly'-এ দুটি শব্দ: very ও quickly, দুটোই adverb"
+    ]
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "ভাবো তো…",
+      "q": "'সে খুব জোরে দৌড়ায়' — 'খুব জোরে' কী বলছে?",
+      "vo": "ভাবো তো, দুটো বাক্য। প্রথমটায় লেখা 'সে দৌড়ায়'। দ্বিতীয়টায় লেখা 'সে খুব জোরে দৌড়ায়'। 'খুব জোরে' শব্দ দুটো কী বলছে, খেয়াল করেছ? কাজটা কীভাবে হলো, সেটাই বলছে। আজ এমন শব্দের নাম শিখব।",
+      "frames": 480
+    },
+    {
+      "type": "title",
+      "kicker": "English Grammar · অষ্টম শ্রেণি · অধ্যায় ১ · পাঠ ৫",
+      "title": "Adverbs (ক্রিয়াবিশেষণ)",
+      "sub": "কীভাবে, কখন, কোথায়, কতবার — এই প্রশ্নের উত্তর দেয় যে শব্দ",
+      "vo": "আজকের পাঠ Adverbs, বাংলায় ক্রিয়াবিশেষণ। ভয়ের কিছু নেই, এটা খুব সহজ। একটা প্রশ্ন মনে রাখো: কীভাবে, কখন, কোথায়, কতবার? এই চার প্রশ্নের উত্তর যে শব্দ দেয়, সেটাই adverb।",
+      "frames": 471
+    },
+    {
+      "type": "predict",
+      "q": "'Rabbi speaks loudly' — loudly কোন ধরনের শব্দ?",
+      "o": [
+        "Noun (বিশেষ্য)",
+        "Adverb (ক্রিয়াবিশেষণ)",
+        "Adjective (বিশেষণ)"
+      ],
+      "a": 1,
+      "hold": 120,
+      "vo": "আগে নিজে ভাবো। Rabbi speaks loudly — এখানে loudly কোন ধরনের শব্দ? নাম, কাজ, নাকি বিশেষণ? মনে মনে একটা বেছে নাও। পরের দৃশ্যে উত্তরটা চোখের সামনে দেখাব।",
+      "frames": 379
+    },
+    {
+      "type": "grammar",
+      "head": "কে কাকে বদলায়?",
+      "rows": [
+        [
+          "Rabbi|s",
+          "speaks|v",
+          "loudly|d"
+        ],
+        [
+          "She|s",
+          "drives|v",
+          "incredibly|d",
+          "slowly|d"
+        ]
+      ],
+      "labels": [
+        "ক্রিয়াকে বদলায়",
+        "adverb-কে বদলায়"
+      ],
+      "notes": [
+        "loudly — কীভাবে কথা বলে? জোরে",
+        "incredibly — slowly-কে কতটা বদলায়? অবিশ্বাস্য রকম"
+      ],
+      "lang": "en",
+      "vo": "দেখো, Rabbi speaks loudly। speaks হলো কাজ, অর্থাৎ ক্রিয়া। loudly শব্দটা বলছে কীভাবে কথা বলে, তাই এটা adverb, আর এটা ক্রিয়াকে বদলায়। নিচের বাক্যে incredibly শব্দটা slowly-কে আরও বদলাচ্ছে। একটা adverb অন্য adverb-কেও বদলাতে পারে।",
+      "frames": 584
+    },
+    {
+      "type": "book",
+      "page": 32,
+      "book": "English Grammar and Composition — অষ্টম শ্রেণি",
+      "title": "Adverbs",
+      "marks": [
+        {
+          "phrase": "Rabbi speaks loudly",
+          "kind": "hl",
+          "c": "y",
+          "note": "loudly কীভাবে কথা বলে — তাই adverb",
+          "n": 1,
+          "at": 0.25,
+          "boxes": [
+            [
+              0.2082,
+              0.6167,
+              0.2031,
+              0.0163
+            ]
+          ],
+          "score": 1.0
+        },
+        {
+          "phrase": "Dilruba lives nearby",
+          "kind": "circle",
+          "c": "p",
+          "note": "nearby কোথায় থাকে — স্থান বোঝাচ্ছে",
+          "n": 2,
+          "at": 0.6,
+          "boxes": [
+            [
+              0.2044,
+              0.6751,
+              0.2031,
+              0.0167
+            ]
+          ],
+          "score": 1.0
+        }
+      ],
+      "vo": "তোমার English Grammar and Composition বইটা খোলো, পৃষ্ঠা বত্রিশ। প্রথম দাগানো লাইনটা দেখো: Rabbi speaks loudly। loudly শব্দটা কীভাবে কথা বলে সেটা বলছে, তাই এটা adverb। দ্বিতীয় দাগে Dilruba lives nearby। nearby বলছে কোথায় থাকে, অর্থাৎ স্থান বোঝাচ্ছে।",
+      "frames": 629,
+      "img": "book/p37.jpg",
+      "ar": 0.7632,
+      "pdf": 37
+    },
+    {
+      "type": "steps",
+      "head": "উদাহরণ — ধাপে ধাপে",
+      "given": "She drives incredibly slowly. কোন শব্দ কাকে বদলাচ্ছে?",
+      "lines": [
+        {
+          "t": "drives → ক্রিয়া",
+          "why": "কী কাজ? গাড়ি চালানো"
+        },
+        {
+          "t": "slowly → adverb",
+          "why": "কীভাবে চালায়? ধীরে"
+        },
+        {
+          "t": "incredibly → adverb",
+          "why": "slowly-কে কতটা বদলায়"
+        }
+      ],
+      "vo": "এবার ধাপে ধাপে একটা উদাহরণ। She drives incredibly slowly। প্রথমে ক্রিয়া খোঁজো: drives, মানে গাড়ি চালায়। তারপর জিজ্ঞেস করো, কীভাবে চালায়? উত্তর slowly, তাই এটা adverb। আর slowly-কে কতটা ধীরে বলছে? incredibly, সেটাও adverb।",
+      "frames": 574
+    },
+    {
+      "type": "mistake",
+      "head": "সাবধান!",
+      "wrong": "She sings good",
+      "right": "She sings well",
+      "why": "ক্রিয়াকে বদলাতে adverb লাগে; good একটা adjective, তাই এখানে ভুল।",
+      "vo": "সাবধান! অনেকে লেখে She sings good। এটা ভুল। good হলো adjective, আর sings হলো ক্রিয়া। ক্রিয়াকে বদলাতে লাগে adverb, তাই লিখতে হবে She sings well। well কীভাবে গায় সেটা বলছে।",
+      "frames": 459
+    },
+    {
+      "type": "story",
+      "title": "রাফির দৌড়",
+      "kind": "fiction",
+      "panels": [
+        {
+          "text": "মিরপুরের রাফি বৃষ্টির মধ্যে দৌড়ে ক্লাসে ঢুকল।",
+          "draw": [
+            "person"
+          ]
+        },
+        {
+          "text": "শিক্ষিকা জিজ্ঞেস করলেন: কীভাবে এলে?",
+          "draw": [
+            "person",
+            "book"
+          ]
+        },
+        {
+          "text": "রাফি বলল: I came quickly!",
+          "draw": [
+            "book"
+          ]
+        }
+      ],
+      "lesson": "quickly বলছে কীভাবে এল — তাই এটা adverb।",
+      "lessonAt": 0.8,
+      "vo": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। মিরপুরের রাফি হঠাৎ বৃষ্টির মধ্যে দৌড়ে ক্লাসে ঢুকল। শিক্ষিকা জিজ্ঞেস করলেন, কীভাবে এলে? রাফি বলল, I came quickly! এটা একটা কাল্পনিক গল্প, কিন্তু ব্যাকরণটা একদম সত্যি। quickly বলছে কীভাবে এল, তাই এটা adverb।",
+      "frames": 609
+    },
+    {
+      "type": "quizQ",
+      "q": "'He runs quickly' বাক্যে 'quickly' কী বদলাচ্ছে?",
+      "o": [
+        "'He'-কে",
+        "'runs'-কে (ক্রিয়া)",
+        "কোনো শব্দকে না",
+        "অন্য adverb-কে"
+      ],
+      "a": 1,
+      "hold": 150,
+      "vo": "এবার তোমার পালা। He runs quickly বাক্যে quickly কী বদলাচ্ছে? একটু ভাবো, তারপর উত্তর বেছে নাও।",
+      "frames": 224
+    },
+    {
+      "type": "quizA",
+      "q": "'He runs quickly' বাক্যে 'quickly' কী বদলাচ্ছে?",
+      "o": [
+        "'He'-কে",
+        "'runs'-কে (ক্রিয়া)",
+        "কোনো শব্দকে না",
+        "অন্য adverb-কে"
+      ],
+      "a": 1,
+      "ex": "quickly বলছে কীভাবে দৌড়ায়, তাই ক্রিয়া runs-কে বদলায়।",
+      "vo": "সঠিক উত্তর খ, runs-কে, মানে ক্রিয়াকে। quickly বলছে কীভাবে দৌড়ায়। He তো কর্তা, তাকে বদলায় না। অন্য কিছু লিখে থাকলে আবার দেখো, কোন শব্দ কাজটা কীভাবে করছে।",
+      "frames": 394
+    },
+    {
+      "type": "khata",
+      "stem": "সুমি বলল: 'She sings beautifully.' আর 'She is beautiful.' — দুটো বাক্য খাতায় তুলনা করে দেখাও।",
+      "parts": [
+        {
+          "k": "ক",
+          "m": 1,
+          "q": "Adverb কী? এক লাইনে লেখো।",
+          "lines": [
+            {
+              "t": "Adverb হলো ক্রিয়া/বিশেষণ/adverb-এর খবর।",
+              "tick": 1
+            }
+          ]
+        },
+        {
+          "k": "খ",
+          "m": 2,
+          "q": "Adverb-এর কাজ ও একটা উদাহরণ লেখো।",
+          "lines": [
+            {
+              "t": "কাজ: কীভাবে, কখন, কোথায়, কতবার বলে।",
+              "tick": 1
+            },
+            {
+              "t": "উদাহরণ: She sings beautifully.",
+              "tick": 1
+            }
+          ]
+        },
+        {
+          "k": "গ",
+          "m": 3,
+          "q": "'She sings beautifully' — adverb চিহ্নিত করো।",
+          "lines": [
+            {
+              "t": "প্রদত্ত: She sings beautifully.",
+              "k": "label",
+              "tick": 1
+            },
+            {
+              "t": "আমরা জানি: sings = ক্রিয়া, কীভাবে গায়?",
+              "k": "label",
+              "tick": 1
+            },
+            {
+              "t": "উত্তর: beautifully — adverb (ক্রিয়াকে বদলায়)",
+              "k": "ans",
+              "tick": 1
+            }
+          ],
+          "miss": {
+            "line": 2,
+            "t": "কী বদলাচ্ছে না লিখলে এখানে নম্বর কাটে।"
+          }
+        },
+        {
+          "k": "ঘ",
+          "m": 4,
+          "q": "দুই বাক্যের পার্থক্য যুক্তিসহ তুলনা করে সিদ্ধান্ত দাও।",
+          "lines": [
+            {
+              "t": "যুক্তি: beautifully কীভাবে? সুন্দরভাবে।",
+              "tick": 1
+            },
+            {
+              "t": "তুলনা: sings-কে বদলায় → adverb।",
+              "tick": 1
+            },
+            {
+              "t": "তুলনা: is beautiful → She-কে বর্ণনা (adjective)।",
+              "tick": 1
+            },
+            {
+              "t": "সিদ্ধান্ত: ক্রিয়া বদলালে adverb লাগে।",
+              "k": "ans",
+              "tick": 1
+            }
+          ]
+        }
+      ],
+      "key": {
+        "title": "যেকোনো প্রশ্নে খাটে",
+        "items": [
+          "কী বদলাচ্ছে? verb / adjective / adverb?",
+          "কীভাবে/কখন/কোথায়/কতবার — উত্তর হলে adverb",
+          "adjective বিশেষ্যকে, adverb ক্রিয়াকে বদলায়",
+          "এই কৌশলে অচেনা বাক্যেও adverb ধরা যাবে।"
+        ],
+        "at": 0.84
+      },
+      "vo": "এবার খাতায় লিখে দেখাই। ক-তে এক লাইনে সংজ্ঞা, আর খ-তে কাজ ও একটা উদাহরণ। গ-তে প্রদত্ত আর আমরা জানি লিখে শেষে উত্তরে adverb-এর নাম আর কী বদলায় — দুটোই লেখো। ঘ-তে যুক্তি, তুলনা আর সিদ্ধান্ত। সাবধান, কী বদলায় না লিখলে গ-তে নম্বর কাটে।",
+      "frames": 615
+    },
+    {
+      "type": "recap",
+      "items": [
+        "Adverb ক্রিয়া, বিশেষণ বা অন্য adverb-কে বদলায়",
+        "কীভাবে, কখন, কোথায়, কতবার — এর উত্তর adverb",
+        "Adjective বিশেষ্যকে, adverb ক্রিয়াকে বদলায়",
+        "-ly যোগ করলে অনেক সময় adverb হয়: quick → quickly"
+      ],
+      "vo": "আজ শিখলাম, Adverb ক্রিয়া, বিশেষণ বা অন্য adverb-কে বদলায়। কীভাবে, কখন, কোথায়, কতবার — এই প্রশ্নের উত্তর দেয় adverb। Adjective বদলায় বিশেষ্যকে, আর adverb বদলায় ক্রিয়াকে। অচেনা বাক্যেও এই কৌশলে পারবে।",
+      "frames": 543
+    }
+  ],
+  "page": {
+    "lede": "এই পাঠ শেষে তুমি বলতে পারবে adverb কী, সে কোন শব্দকে বদলায়, আর কোন প্রশ্নের উত্তর দেয়।",
+    "explain": [
+      "Adverb বা ক্রিয়াবিশেষণ এমন একটা শব্দ, যা কাজটা কীভাবে হলো, কখন, কোথায় বা কতবার হলো তা বলে।",
+      "অনেকে ভাবে adverb শুধু ক্রিয়াকে বদলায়। আসলে এটা ক্রিয়া, বিশেষণ আর অন্য adverb — এমনকি পুরো বাক্যকেও বদলাতে পারে।",
+      "বেশিরভাগ adverb -ly দিয়ে শেষ হয়: nice → nicely, quick → quickly। তবে lovely বা friendly-র মতো শব্দ adjective, তাই সব -ly শব্দ adverb নয়।",
+      "একই শব্দ কখনো adjective, কখনো adverb হতে পারে। 'He does not look well' — এখানে well adjective, আর 'The student did well' — এখানে well adverb। বাক্যে শব্দটা কী কাজ করছে, সেটাই দেখো।"
+    ],
+    "terms": [
+      {
+        "t": "Adverb (ক্রিয়াবিশেষণ)",
+        "d": "ক্রিয়া, বিশেষণ বা অন্য adverb-এর বিশেষ খবর দেয় — কীভাবে, কখন, কোথায়, কতবার।"
+      },
+      {
+        "t": "Modify (বদলায়)",
+        "d": "আরেকটা শব্দের অর্থ আরও স্পষ্ট বা নির্দিষ্ট করা।"
+      },
+      {
+        "t": "Adjective (বিশেষণ)",
+        "d": "বিশেষ্য বা সর্বনামের বৈশিষ্ট্য বলে। adverb-এর সাথে গুলিয়ে ফেলো না।"
+      },
+      {
+        "t": "Frequency (কতবার)",
+        "d": "কাজটা কত ঘন ঘন হয় — always, often, rarely-এর মতো adverb এটা বলে।"
+      }
+    ],
+    "formulas": [
+      "Adverb = কীভাবে / কখন / কোথায় / কতবার",
+      "অনেক adverb: adjective + ly → nice → nicely"
+    ],
+    "examples": [
+      {
+        "q": "Maliha ran out of the classroom very quickly. 'very' কোন শব্দকে বদলাচ্ছে?",
+        "steps": [
+          "'very'-এর পরের শব্দটা দেখো — quickly।",
+          "quickly কীভাবে ছুটল, তা বলে, তাই এটা adverb।",
+          "very এখানে সেই adverb-কে আরও জোর দিচ্ছে।"
+        ],
+        "ans": "very → quickly (একটি adverb)-কে বদলায়।"
+      },
+      {
+        "q": "Tomal was extremely enthusiastic about doing his homework. 'extremely' কোন শব্দকে বদলাচ্ছে?",
+        "steps": [
+          "enthusiastic কীরকম? উৎসাহী — তাই এটা adjective।",
+          "extremely কতটা উৎসাহী, তা বলে — তাই adverb।",
+          "adverb এখানে adjective-কে বদলাচ্ছে।"
+        ],
+        "ans": "extremely → enthusiastic (adjective)-কে বদলায়।"
+      }
+    ],
+    "tips": [
+      "আগে জিজ্ঞেস করো: শব্দটা কী বদলাচ্ছে — ক্রিয়া, বিশেষণ, না adverb?",
+      "কমন ভুল: adjective দিয়ে ক্রিয়া বদলানো। 'runs quick' ভুল, 'runs quickly' সঠিক।",
+      "চার প্রশ্ন মনে রাখো: কীভাবে, কখন, কোথায়, কতবার — উত্তর যে শব্দ, সেটা adverb।"
+    ],
+    "story": {
+      "title": "রাফির দৌড়",
+      "kind": "fiction",
+      "text": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। মিরপুরের রাফি স্কুলে যাচ্ছিল, হঠাৎ বৃষ্টি শুরু হলো। সে বৃষ্টির মধ্যে দৌড়ে ক্লাসে ঢুকল। শিক্ষিকা জিজ্ঞেস করলেন, 'রাফি, কীভাবে এলে?' রাফি হাসতে হাসতে বলল, 'I came quickly!' শিক্ষিকা বললেন, 'quickly বলছে কীভাবে এলে — তাই এটা adverb।' এটা একটা কাল্পনিক গল্প, কিন্তু ব্যাকরণটা একদম সত্যি।",
+      "lesson": "quickly বলছে কীভাবে এল — এটাই adverb-এর কাজ।",
+      "source": ""
+    },
+    "mcq": [
+      {
+        "q": "Adverb কোন শব্দকে বদলায়?",
+        "o": [
+          "শুধু বিশেষ্যকে",
+          "ক্রিয়া, বিশেষণ বা অন্য adverb-কে",
+          "শুধু সর্বনামকে",
+          "কেবল ক্রিয়াপদকে"
+        ],
+        "a": 1,
+        "ex": "Adverb ক্রিয়া, বিশেষণ আর অন্য adverb — এই তিনটাকেই বদলায়।"
+      },
+      {
+        "q": "'The teacher carefully checks the homework.' — 'carefully' কোন শব্দকে বদলাচ্ছে?",
+        "o": [
+          "teacher",
+          "homework",
+          "checks (ক্রিয়া)",
+          "the"
+        ],
+        "a": 2,
+        "ex": "carefully বলছে কীভাবে যাচাই করে, তাই ক্রিয়া checks-কে বদলায়।"
+      },
+      {
+        "q": "'Tomal was extremely enthusiastic.' — 'extremely' কোন শব্দকে বদলাচ্ছে?",
+        "o": [
+          "Tomal",
+          "was",
+          "homework",
+          "enthusiastic (বিশেষণ)"
+        ],
+        "a": 3,
+        "ex": "extremely কতটা উৎসাহী বলে, তাই adjective enthusiastic-কে বদলায়।"
+      },
+      {
+        "q": "নিচের কোনটি adverb?",
+        "o": [
+          "happily",
+          "happy",
+          "happiness",
+          "happen"
+        ],
+        "a": 0,
+        "ex": "happily কীভাবে — অর্থাৎ হাসিমুখে; happy adjective, happiness noun, happen verb।"
+      }
+    ],
+    "multi": [
+      {
+        "stmts": [
+          "'quickly' একটি adverb, কারণ এটা 'run' ক্রিয়াকে কীভাবে বলছে।",
+          "'lovely' শব্দটি সবসময় adverb, কারণ এতে -ly আছে।",
+          "'very' শব্দটি 'quickly'-কে বদলাতে পারে।"
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও ii",
+          "i ও iii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "a": 1,
+        "ex": "lovely একটি adjective, তাই ii ভুল; i ও iii সঠিক।"
+      },
+      {
+        "stmts": [
+          "'Tania is really beautiful' — really ক্রিয়াকে বদলায়।",
+          "'really' একটি adverb।",
+          "'Obviously' পুরো বাক্যকে বদলাতে পারে।"
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও ii",
+          "i ও iii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "a": 2,
+        "ex": "really beautiful-এ really adjective-কে বদলায়, ক্রিয়াকে নয়; তাই i ভুল। ii ও iii সঠিক।"
+      }
+    ],
+    "shared": {
+      "stem": "মাহিরা প্রতিদিন সকাল সাড়ে সাতটায় স্কুলে যায়। সে খুব সুন্দরভাবে ছবি আঁকে। আজ সে ছবিটা ইতিমধ্যে শেষ করে ফেলেছে।",
+      "items": [
+        {
+          "q": "উদ্দীপকের 'সুন্দরভাবে' শব্দটি কী?",
+          "o": [
+            "বিশেষ্য",
+            "বিশেষণ",
+            "ক্রিয়াবিশেষণ",
+            "সর্বনাম"
+          ],
+          "a": 2,
+          "ex": "সে কীভাবে ছবি আঁকে বলছে, তাই এটা adverb (ক্রিয়াবিশেষণ)।"
+        },
+        {
+          "q": "উদ্দীপকের 'প্রতিদিন' কীসের উত্তর দেয়?",
+          "o": [
+            "কীভাবে",
+            "কোথায়",
+            "কতবার?",
+            "কার"
+          ],
+          "a": 2,
+          "ex": "প্রতিদিন মানে কাজটা কত ঘন ঘন হয় — এটা frequency।"
+        }
+      ]
+    },
+    "cq": {
+      "stem": "Rahim watched a football match. The striker ran very quickly with the ball. He scored a goal and the crowd cheered loudly. Rahim said, 'Our team played really well!'",
+      "parts": [
+        {
+          "k": "ক",
+          "q": "'quickly' কোন ধরনের শব্দ? এক লাইনে লেখো।",
+          "marks": 1,
+          "ans": "Adverb (ক্রিয়াবিশেষণ) — ran ক্রিয়াকে কীভাবে ছুটল, বলছে।"
+        },
+        {
+          "k": "খ",
+          "q": "'very quickly'-এ very কী বদলায়? কেন বলো।",
+          "marks": 2,
+          "ans": "very বদলায় quickly-কে। quickly একটা adverb, তাই very অন্য adverb-কে আরও স্পষ্ট করছে।"
+        },
+        {
+          "k": "গ",
+          "q": "'He plays good.' ভুল সংশোধন করে adverb লাগিয়ে লেখো এবং কী বদলাচ্ছে বলো।",
+          "marks": 3,
+          "ans": "He plays well. — 'well' ক্রিয়া 'plays'-কে বদলায় (কীভাবে খেলে)।"
+        },
+        {
+          "k": "ঘ",
+          "q": "adjective ও adverb-এর পার্থক্য দেখিয়ে কোন বাক্যটি সঠিক ও কেন, যুক্তি দাও।",
+          "marks": 4,
+          "ans": "যুক্তি: 'played really well' — well ক্রিয়াকে বদলায়, really adverb-কে। তুলনা: adjective 'good' বিশেষ্যকে বদলায়, adverb 'well' ক্রিয়াকে। সিদ্ধান্ত: ক্রিয়াকে বদলাতে adverb লাগে, তাই 'played well' সঠিক।"
+        }
+      ]
+    },
+    "diag": [
+      {
+        "q": "'Maliha ran out of the classroom very quickly.' — 'very' কোন শব্দকে বদলায়?",
+        "o": [
+          "ran",
+          "classroom",
+          "quickly",
+          "Maliha"
+        ],
+        "a": 2,
+        "ex": "very → quickly (adverb)-কে বদলায়।"
+      },
+      {
+        "q": "'Tomal was extremely enthusiastic.' — 'extremely' কোন ধরনের শব্দ?",
+        "o": [
+          "Adverb",
+          "Noun",
+          "Pronoun",
+          "Preposition"
+        ],
+        "a": 0,
+        "ex": "extremely কতটা — এটা adverb।"
+      }
+    ]
+  },
+  "review": {
+    "checks_failed": [],
+    "blind": []
+  }
+}

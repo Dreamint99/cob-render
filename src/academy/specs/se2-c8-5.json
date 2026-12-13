@@ -1,0 +1,588 @@
+{
+  "id": "se2-c8-5",
+  "course": "এসএসসি English 2nd Paper (Grammar)",
+  "chapter": "The Preposition",
+  "lessonNo": "পাঠ ৫",
+  "title": "Appropriate Preposition — Noun, Verb ও Adjective-এর সাথে",
+  "next": "অধ্যায়ের যাচাই ও সৃজনশীল অনুশীলন",
+  "checks": [
+    [
+      "15",
+      15,
+      "পৃষ্ঠা ১২৩: বিশেষ্যের পরের preposition-এর বাক্য সংখ্যা"
+    ],
+    [
+      "9",
+      9,
+      "পৃষ্ঠা ১২৪: ক্রিয়ার পরের preposition-এর উদাহরণ সংখ্যা"
+    ],
+    [
+      "8",
+      8,
+      "পৃষ্ঠা ১২৫: বিশেষণের পরের preposition-এর উদাহরণ সংখ্যা"
+    ],
+    [
+      "11",
+      11,
+      "পৃষ্ঠা ১২৪ Activity 1 (a–k): ফাঁকা স্থানের সংখ্যা"
+    ],
+    [
+      "12",
+      12,
+      "পৃষ্ঠা ১২৫ Activity 2 (a–l): ফাঁকা স্থানের সংখ্যা"
+    ],
+    [
+      "15+9+8",
+      32,
+      "তিন ধরনের মোট উদাহরণ বাক্য (বিশেষ্য + ক্রিয়া + বিশেষণ)"
+    ]
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "ভাবো তো…",
+      "q": "'তোমার প্রতি আমার স্নেহ আছে' — ইংরেজিতে কোন preposition?",
+      "vo": "ধরো, বন্ধুকে ইংরেজিতে বলতে চাও: আমার তোমার প্রতি স্নেহ আছে। বাংলায় 'প্রতি' বলি, তাই অনেকে ভাবে 'to' বসবে। কিন্তু ইংরেজিতে কোনটা বসে? আজ এই ফাঁদটাই ভাঙব।",
+      "frames": 393
+    },
+    {
+      "type": "title",
+      "kicker": "English Grammar · অধ্যায় ৮ · Preposition",
+      "title": "শব্দের সাথে জোড়া preposition",
+      "sub": "বিশেষ্য, ক্রিয়া, বিশেষণ — প্রতিটার সাথে আলাদা জোড়া",
+      "vo": "আজকের বিষয় Appropriate Preposition। কিছু শব্দের পরে একটা নির্দিষ্ট preposition বসে, অন্যটা নয়। এটা জুতোর জোড়ার মতো: বাঁ-পায়ের জুতো ডান-পায়ে মানায় না। তবে উপমাটার একটা সীমা আছে, জুতো আলাদা করা যায়, কিন্তু preposition শব্দের সাথে বাঁধা থাকে।",
+      "frames": 554
+    },
+    {
+      "type": "predict",
+      "q": "I have no affection ___ him. কোন preposition বসবে?",
+      "o": [
+        "to",
+        "for",
+        "with"
+      ],
+      "a": 1,
+      "hold": 120,
+      "vo": "আগে নিজে ভাবো। I have no affection ____ him. এখানে to, for, না with, কোনটা বসবে? মনে মনে একটা বেছে নাও।",
+      "frames": 271
+    },
+    {
+      "type": "grammar",
+      "head": "তিন শব্দ, তিন জোড়া",
+      "rows": [
+        [
+          "affection|x",
+          "for|p",
+          "him|o"
+        ],
+        [
+          "fond|a",
+          "of|p",
+          "milk|o"
+        ],
+        [
+          "succeeded|v",
+          "in|p",
+          "solving|o"
+        ]
+      ],
+      "notes": [
+        "বিশেষ্য affection-এর পরে for",
+        "বিশেষণ fond-এর পরে of",
+        "ক্রিয়া succeed-এর পরে in"
+      ],
+      "labels": [
+        "বিশেষ্য",
+        "বিশেষণ",
+        "ক্রিয়া"
+      ],
+      "lang": "en",
+      "vo": "দেখো, তিনটা বাক্যে তিন রকম শব্দ। affection-এর পরে for। fond-এর পরে of। succeeded-এর পরে in। শব্দ বদলালে preposition-ও বদলে যায়, এটাই মূল কথা।",
+      "frames": 380
+    },
+    {
+      "type": "book",
+      "page": 123,
+      "book": "English Grammar and Composition — ৯ম-১০ম শ্রেণি",
+      "title": "Appropriate Prepositions",
+      "marks": [
+        {
+          "phrase": "I have no affection for him",
+          "kind": "hl",
+          "c": "y",
+          "note": "affection-এর জোড়া: for",
+          "n": 1,
+          "at": 0.3,
+          "boxes": [
+            [
+              0.185,
+              0.4895,
+              0.2558,
+              0.0158
+            ]
+          ],
+          "score": 0.977
+        },
+        {
+          "phrase": "Pay attention to my speech",
+          "kind": "hl",
+          "c": "g",
+          "note": "attention-এর জোড়া: to",
+          "n": 2,
+          "at": 0.7,
+          "boxes": [
+            [
+              0.173,
+              0.5818,
+              0.2759,
+              0.0163
+            ]
+          ],
+          "score": 1.0
+        }
+      ],
+      "vo": "তোমার English Grammar and Composition বইটা খোলো, পৃষ্ঠা একশো তেইশ। Appropriate Prepositions অংশে প্রথম বাক্যে affection-এর পরে for বসেছে। আর attention-এর পরে to। এই জোড়াগুলো বইয়ের তালিকা দেখেই মুখস্থ করতে হয়, বাংলার অনুবাদ দেখে নয়।",
+      "frames": 531,
+      "img": "book/p128.jpg",
+      "ar": 0.7632,
+      "pdf": 128
+    },
+    {
+      "type": "mistake",
+      "head": "সাবধান!",
+      "wrong": "He made a comment for my lecture.",
+      "right": "He made a comment on my lecture.",
+      "why": "comment-এর সাথে on বসে; for নয়। বইয়ের পাঁচ নম্বর বাক্যটা দেখো।",
+      "vo": "সাবধান! অনেকে comment-এর পরে for বসিয়ে দেয়, কারণ বাংলায় 'জন্য' মনে আসে। কিন্তু comment-এর জোড়া on। বইয়ের পাঁচ নম্বর বাক্যটায় এটাই আছে।",
+      "frames": 306
+    },
+    {
+      "type": "book",
+      "page": 124,
+      "book": "English Grammar and Composition — ৯ম-১০ম শ্রেণি",
+      "title": "ক্রিয়ার পরের preposition",
+      "marks": [
+        {
+          "phrase": "I apologize to you for my mistake",
+          "kind": "hl",
+          "c": "p",
+          "note": "কাকে — to; কীসের জন্য — for",
+          "n": 1,
+          "at": 0.35,
+          "boxes": [
+            [
+              0.1856,
+              0.2995,
+              0.3235,
+              0.0163
+            ]
+          ],
+          "score": 0.981
+        },
+        {
+          "phrase": "He adhered to his promise",
+          "kind": "circle",
+          "c": "b",
+          "note": "adhere + to: প্রতিশ্রুতি মেনে চলা",
+          "n": 2,
+          "at": 0.8,
+          "boxes": [
+            [
+              0.1743,
+              0.266,
+              0.2696,
+              0.0163
+            ]
+          ],
+          "score": 1.0
+        }
+      ],
+      "vo": "তোমার English Grammar and Composition বইটা খোলো, পৃষ্ঠা একশো চব্বিশ। এখানে ক্রিয়ার পরের preposition দেখো। apologize-এর পরে দুটো আলাদা শব্দ আসে। প্রথমটা কাকে, তারপর কীসের জন্য। এরপর adhered to, এটা একটা জোড়া।",
+      "frames": 491,
+      "img": "book/p129.jpg",
+      "ar": 0.7632,
+      "pdf": 129
+    },
+    {
+      "type": "compare",
+      "head": "ভুল বনাম সঠিক — apologize",
+      "left": {
+        "title": "ভুল",
+        "items": [
+          "I apologize you for my mistake",
+          "to বাদ পড়েছে, অর্থ আলগা",
+          "মানুষের আগে to লাগে"
+        ],
+        "tone": "bad"
+      },
+      "right": {
+        "title": "সঠিক",
+        "items": [
+          "I apologize to you for my mistake",
+          "to → কাকে (ব্যক্তি)",
+          "for → কীসের জন্য (দোষ)"
+        ],
+        "tone": "good"
+      },
+      "vo": "ভুল আর সঠিক পাশাপাশি দেখো। বাঁ দিকে to বাদ পড়েছে, তাই অর্থ এলোমেলো। ডানে to কাকে, for কীসের জন্য, দুটোর কাজ আলাদা। ক্রিয়ার জোড়া চিনলে তার ভূমিকাও চেনা যায়।",
+      "frames": 393
+    },
+    {
+      "type": "steps",
+      "head": "উদাহরণ — ফাঁকা কোথায় যাবে?",
+      "given": "She is ___ English. (proficient শব্দের পরে কোন preposition?)",
+      "lines": [
+        {
+          "t": "proficient = বিশেষণ",
+          "why": "শব্দের ধরন চেনো"
+        },
+        {
+          "t": "proficient + in",
+          "why": "বইয়ের জোড়া দেখো"
+        },
+        {
+          "t": "She is proficient in English.",
+          "why": "বাক্যে বসাও"
+        },
+        {
+          "t": "উত্তর: [g:in]"
+        }
+      ],
+      "vo": "উদাহরণটা ধাপে ধাপে করি। প্রথমে দেখো proficient শব্দটা বিশেষণ। এরপর বইয়ের জোড়ার তালিকায় খুঁজি, proficient-এর সাথে in বসে। শেষে বাক্যে বসাই: She is proficient in English।",
+      "frames": 421
+    },
+    {
+      "type": "cards",
+      "head": "বিশেষণের জোড়া — ফ্লিপ কার্ড",
+      "cards": [
+        {
+          "front": "accustomed",
+          "sub": "adjective",
+          "back": "to — অভ্যস্ত। He is accustomed to smoking.",
+          "c": "y"
+        },
+        {
+          "front": "ashamed",
+          "sub": "adjective",
+          "back": "of — লজ্জিত। You should be ashamed of your conduct.",
+          "c": "p"
+        },
+        {
+          "front": "interested",
+          "sub": "adjective",
+          "back": "in — আগ্রহী। I am not interested in politics.",
+          "c": "b"
+        },
+        {
+          "front": "sufficient",
+          "sub": "adjective",
+          "back": "for — যথেষ্ট। This food is sufficient for ten people.",
+          "c": "g"
+        }
+      ],
+      "vo": "এবার বিশেষণের চারটা জোড়া ফ্লিপ কার্ডের মতো মুখস্থ করো। সামনে শব্দ, উল্টালে জোড়া। accustomed-এর পরে to, ashamed-এর পরে of। interested-এর পরে in, sufficient-এর পরে for।",
+      "frames": 408
+    },
+    {
+      "type": "story",
+      "title": "রফিকের ইংরেজি খাতা",
+      "kind": "fiction",
+      "panels": [
+        {
+          "text": "রফিক খাতায় লিখেছে: I have no affection ___ you.",
+          "draw": [
+            "person",
+            "book"
+          ]
+        },
+        {
+          "text": "সে বলল 'to', সুমন বলল 'for'।",
+          "draw": [
+            "person",
+            "pen"
+          ]
+        },
+        {
+          "text": "খাতার নোট: affection for, comment on।",
+          "draw": [
+            "check",
+            "book"
+          ]
+        }
+      ],
+      "lesson": "শব্দের সাথে তার জোড়া preposition একসাথে মনে রাখা",
+      "lessonAt": 0.8,
+      "vo": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। এটা একটা কাল্পনিক গল্প, রফিক আর সুমনকে নিয়ে। রফিক 'to' লিখতে চেয়েছিল, কিন্তু সুমন বলল 'for'। গল্পটা থেকে কী মিলল? শব্দের সাথে তার জোড়া একসাথে মনে রাখো।",
+      "frames": 475
+    },
+    {
+      "type": "quizQ",
+      "q": "She is afraid ___ dogs. ফাঁকায় কোন preposition বসবে?",
+      "o": [
+        "of",
+        "for",
+        "to",
+        "with"
+      ],
+      "a": 0,
+      "hold": 150,
+      "vo": "এবার তোমার পালা। She is afraid ____ dogs। ফাঁকায় কোনটা বসবে? উত্তর দেওয়ার আগে একটু ভেবে নাও।",
+      "frames": 226
+    },
+    {
+      "type": "quizA",
+      "q": "She is afraid ___ dogs. ফাঁকায় কোন preposition বসবে?",
+      "o": [
+        "of",
+        "for",
+        "to",
+        "with"
+      ],
+      "a": 0,
+      "ex": "afraid-এর জোড়া of: afraid of dogs",
+      "vo": "সঠিক উত্তর ক, of। afraid-এর সাথে of বসে। for বা to লিখলে বাংলার 'জন্য' বা 'প্রতি' মাথায় রেখে ভুল করেছ।",
+      "frames": 283
+    },
+    {
+      "type": "recap",
+      "items": [
+        "বিশেষ্যের পরে: affection for, attention to, comment on",
+        "ক্রিয়ার পরে: apologize to (ব্যক্তি) / for (দোষ), adhere to, interfere with",
+        "বিশেষণের পরে: accustomed to, interested in, sufficient for",
+        "অচেনা শব্দ? আগে ধরন চেনো, তারপর জোড়া খোঁজো"
+      ],
+      "vo": "আজ শিখলাম: বিশেষ্যের পরে affection for আর comment on। ক্রিয়ার পরে apologize to বা for। বিশেষণের পরে accustomed to আর interested in। অচেনা শব্দ এলে আগে তার ধরন চেনো, তারপর জোড়া খোঁজো।",
+      "frames": 531
+    },
+    {
+      "type": "outro",
+      "head": "পরের পাঠ: অধ্যায়ের যাচাই ও সৃজনশীল অনুশীলন",
+      "vo": "পরের পাঠে এই অধ্যায়ের সব অংশ মিলিয়ে যাচাই করব, তারপর সৃজনশীল প্রশ্নের চর্চা। আজকের জোড়াগুলো একবার মনে করে নিও।",
+      "frames": 252
+    }
+  ],
+  "page": {
+    "lede": "এই পাঠ শেষে তুমি বিশেষ্য, ক্রিয়া ও বিশেষণের পরে সঠিক preposition বেছে নিতে পারবে।",
+    "explain": [
+      "কিছু শব্দের পরে একটা নির্দিষ্ট preposition বসে, অন্যটা বসে না। যেমন affection-এর পরে for, attention-এর পরে to। একে বলে appropriate preposition, অর্থাৎ শব্দের সাথে উপযুক্ত preposition।",
+      "তিন ধরনের শব্দের পরে এই জোড়া দেখা যায়: বিশেষ্য (noun), ক্রিয়া (verb) আর বিশেষণ (adjective)। বইয়ে এগুলো আলাদা আলাদা তালিকায় দেওয়া আছে।",
+      "এখানে বাংলার অনুবাদ কাজে লাগে না। 'প্রতি' শুনে to ধরলে ভুল হয়; ইংরেজিতে affection for বলতে হয়। তাই শব্দ আর তার preposition একসাথে মনে রাখো।",
+      "একই শব্দের পরে একাধিক preposition আসতে পারে, যেমন argue for (পক্ষে) আর argue against (বিপক্ষে)। এখানে অর্থ বদলায়, তাই বাক্যের অর্থ দেখে বেছে নিতে হয়।"
+    ],
+    "terms": [
+      {
+        "t": "Appropriate Preposition",
+        "d": "যে শব্দের পরে যে preposition বসে, সেটাই তার উপযুক্ত preposition। অন্যটা বসালে বাক্য ভুল বা অর্থ এলোমেলো হয়।"
+      },
+      {
+        "t": "Noun (বিশেষ্য)",
+        "d": "মানুষ, জিনিস বা অনুভূতির নাম। যেমন affection, attention, comment।"
+      },
+      {
+        "t": "Verb (ক্রিয়া)",
+        "d": "কাজ বোঝায় এমন শব্দ। যেমন succeed, apologize, adhere।"
+      },
+      {
+        "t": "Adjective (বিশেষণ)",
+        "d": "বিশেষ্যের গুণ বা অবস্থা বোঝায়। যেমন fond, afraid, interested।"
+      }
+    ],
+    "formulas": [],
+    "examples": [
+      {
+        "q": "Fill in: He succeeded ___ solving his problem.",
+        "steps": [
+          "succeed একটা ক্রিয়া, তাই বইয়ের ক্রিয়ার জোড়া দেখি",
+          "succeed-এর পরে in বসে",
+          "বাক্যে বসালে: He succeeded in solving his problem."
+        ],
+        "ans": "in"
+      },
+      {
+        "q": "Fill in: He is charged ___ murder.",
+        "steps": [
+          "charge শব্দটা ক্রিয়া (charged = অভিযুক্ত)",
+          "বইয়ের ক্রিয়ার জোড়ায় charged-এর সাথে with বসে",
+          "বাক্য: He was charged with murder."
+        ],
+        "ans": "with"
+      }
+    ],
+    "tips": [
+      "শব্দ আর তার preposition একসাথে মুখস্থ করো, যেমন 'interested in' — এটা দুই শব্দের একটা দল।",
+      "অচেনা শব্দে অনুমান না করে আগে তার ধরন (noun/verb/adjective) চেনো, তারপর বইয়ের তালিকা দেখো।",
+      "কমন ভুল: বাংলার 'জন্য' বা 'প্রতি' দেখে সব জায়গায় for বা to বসানো। তালিকার জোড়াটা ধরো।"
+    ],
+    "story": {
+      "title": "রফিকের ইংরেজি খাতা",
+      "kind": "fiction",
+      "text": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। এটা একটা কাল্পনিক গল্প। রফিক ক্লাস নাইনে পড়ে, থাকে এক গ্রামে। একদিন সে বন্ধু সুমনকে ইংরেজি খাতা দেখাল: 'I have no affection ___ you.' ফাঁকাটায় কী বসবে? রফিক বলল 'to', কারণ বাংলায় 'প্রতি' বলে। সুমন হেসে বলল, 'affection-এর সাথে for বসে। এটা জোড়া, বাংলার সাথে মেলে না।' রফিক খাতার পাতায় লিখে নিল: affection for, comment on, interested in। তারপর থেকে সে শব্দের সাথে তার জোড়াটা একসাথে মুখস্থ করে।",
+      "lesson": "শব্দের সাথে তার জোড়া preposition একসাথে মনে রাখাই আসল কৌশল।",
+      "source": ""
+    },
+    "mcq": [
+      {
+        "q": "He has no ___ for fame. (ambition)",
+        "o": [
+          "to",
+          "for",
+          "on",
+          "with"
+        ],
+        "a": 1,
+        "ex": "ambition-এর জোড়া for: ambition for fame"
+      },
+      {
+        "q": "He complied ___ my request.",
+        "o": [
+          "with",
+          "to",
+          "on",
+          "for"
+        ],
+        "a": 0,
+        "ex": "comply-এর জোড়া with; বইয়ের Activity 1 (e)"
+      },
+      {
+        "q": "I am sorry ___ my delay.",
+        "o": [
+          "to",
+          "for",
+          "on",
+          "of"
+        ],
+        "a": 1,
+        "ex": "sorry-র সাথে for: sorry for my delay"
+      },
+      {
+        "q": "He expressed his gratitude ___ his boss.",
+        "o": [
+          "with",
+          "on",
+          "from",
+          "to"
+        ],
+        "a": 3,
+        "ex": "gratitude-এর জোড়া to: gratitude to his boss (বইয়ের বাক্য)"
+      }
+    ],
+    "multi": [
+      {
+        "stmts": [
+          "বিশেষ্যের পরের preposition অনেক সময় বইয়ের তালিকা দেখে মুখস্থ করতে হয়",
+          "I apologize to you for my mistake — এখানে to ব্যক্তির আগে এসেছে",
+          "accustomed-এর সাথে for বসে"
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও ii",
+          "i ও iii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "a": 0,
+        "ex": "iii ভুল — accustomed-এর জোড়া to, for নয়"
+      },
+      {
+        "stmts": [
+          "বিশেষণের পরের preposition সবসময় to হয়",
+          "He is jealous of my power — এখানে of বসেছে",
+          "I am not interested in politics — এখানে in বসেছে"
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও ii",
+          "i ও iii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "a": 2,
+        "ex": "i ভুল — বিশেষণের পরে preposition শব্দভেদে আলাদা হয়"
+      }
+    ],
+    "shared": {
+      "stem": "Rahim gave a speech in his class. His teacher made a comment on it. Later, Rahim expressed his gratitude to the teacher for the advice.",
+      "items": [
+        {
+          "q": "'gratitude' শব্দের সাথে কোন preposition বসে?",
+          "o": [
+            "for",
+            "to",
+            "on",
+            "with"
+          ],
+          "a": 1,
+          "ex": "gratitude to his boss — বইয়ের বাক্য"
+        },
+        {
+          "q": "'comment' শব্দের সাথে সঠিক preposition কোনটি?",
+          "o": [
+            "on",
+            "for",
+            "to",
+            "with"
+          ],
+          "a": 0,
+          "ex": "comment on my lecture — বইয়ের বাক্য"
+        }
+      ]
+    },
+    "cq": {
+      "stem": "রহিমের স্কুলে নতুন একটা নিয়ম হয়েছে। শিক্ষক বলেছেন, প্রতিটা শিক্ষার্থী ক্লাসের বক্তৃতার মন্তব্য লিখবে। রহিম তার ইংরেজি খাতায় লিখতে গিয়ে কিছু preposition নিয়ে দ্বিধায় পড়ল। সে শিক্ষকের কাছে গিয়ে সাহায্য চাইল।",
+      "parts": [
+        {
+          "k": "ক",
+          "q": "'attention' শব্দের সাথে কোন preposition বসে?",
+          "marks": 1,
+          "ans": "to — যেমন: Pay attention to my speech।"
+        },
+        {
+          "k": "খ",
+          "q": "'comment' ও 'apologize' শব্দের preposition আলাদা কেন? ব্যাখ্যা করো।",
+          "marks": 2,
+          "ans": "প্রতিটা শব্দ নিজের জোড়া নেয়। comment-এর সাথে on বসে। apologize-এর সাথে ব্যক্তির জন্য to, আর দোষের জন্য for বসে। শব্দ বদলালে জোড়াও বদলায়।"
+        },
+        {
+          "k": "গ",
+          "q": "She is accustomed ___ early rising. ফাঁকা পূরণ করে ধাপে ধাপে লেখো।",
+          "marks": 3,
+          "ans": "শব্দ: accustomed = বিশেষণ; জোড়া: accustomed to; বাক্য: She is accustomed to early rising."
+        },
+        {
+          "k": "ঘ",
+          "q": "রহিম লিখেছে 'He has no desire to fame', বন্ধু বলল 'for'। কোনটা সঠিক এবং কেন? তুলনা করে সিদ্ধান্ত দাও।",
+          "marks": 4,
+          "ans": "তুলনা: desire-এর জোড়া for, to নয়। বইয়ের বাক্য: He has no desire for fame। সিদ্ধান্ত: বন্ধুর উত্তর সঠিক, রহিমের 'to' ভুল, কারণ জোড়াটা desire-এর সাথে বাঁধা।"
+        }
+      ]
+    },
+    "diag": [
+      {
+        "q": "I am sorry ___ my delay.",
+        "o": [
+          "for",
+          "to",
+          "of",
+          "at"
+        ],
+        "a": 0,
+        "ex": "sorry-র সাথে for বসে (বইয়ের বাক্য)"
+      },
+      {
+        "q": "Industry is the ___ to success.",
+        "o": [
+          "on",
+          "to",
+          "for",
+          "with"
+        ],
+        "a": 1,
+        "ex": "key to success — বইয়ের বাক্য (বিশেষ্য key-এর জোড়া to)"
+      }
+    ]
+  },
+  "review": {
+    "checks_failed": [],
+    "blind": []
+  }
+}

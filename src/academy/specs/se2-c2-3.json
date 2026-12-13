@@ -1,0 +1,501 @@
+{
+  "id": "se2-c2-3",
+  "course": "এসএসসি English 2nd Paper (Grammar)",
+  "chapter": "Pronouns and Possessives",
+  "lessonNo": "পাঠ ৩",
+  "title": "Possessive ব্যবহারের অনুশীলন — Activity 1 থেকে 4",
+  "next": "Reflexive Pronoun — নিজে ও পরস্পর",
+  "checks": [
+    [
+      "3",
+      3,
+      "Activity 1: Three other people — তিনজন সহকর্মী"
+    ],
+    [
+      "20",
+      20,
+      "Activity 1: মোট ২০টি ফাঁকা"
+    ],
+    [
+      "13",
+      13,
+      "Activity 2: মোট ১৩টি ফাঁকা"
+    ],
+    [
+      "11",
+      11,
+      "Activity 3: মোট ১১টি বাক্য"
+    ],
+    [
+      "6",
+      6,
+      "Activity 3: যে ৬টি বাক্যে ভুল আছে"
+    ],
+    [
+      "1+2+1+2+1+2",
+      9,
+      "Activity 3: মোট ৯টি ভুল শব্দ"
+    ],
+    [
+      "9",
+      9,
+      "Activity 4: মোট ৯টি ফাঁকা"
+    ]
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "ভাবো তো…",
+      "q": "‘my bag’ আর ‘mine’ — মানে একই, শব্দ আলাদা কেন?",
+      "vo": "ধরো তোমার বন্ধু বলল, ‘This is my bag.’ তুমি বললে, ‘This bag is mine.’ মানে তো একই, তাই না? কিন্তু শব্দ দুটো আলাদা কেন? আজ Activity 1 থেকে 4 করতে গিয়ে এই প্রশ্নের উত্তর তুমি নিজেই বের করবে।",
+      "frames": 461
+    },
+    {
+      "type": "title",
+      "kicker": "ইংরেজি ব্যাকরণ · অধ্যায় ২ · Pronouns and Possessives",
+      "title": "Possessive ব্যবহারের অনুশীলন",
+      "sub": "Activity 1 থেকে 4 — বাক্য মিলিয়ে ঠিক শব্দ বসাও",
+      "vo": "আজকের পাঠ Possessive ব্যবহারের অনুশীলন। আগের পাঠের my, your, his, mine, yours এখন বাক্যে বসিয়ে দেখব। ভুল হলে কেন হলো, সেটাও ধরব। বইটা হাতের কাছে রাখো।",
+      "frames": 405
+    },
+    {
+      "type": "book",
+      "page": 17,
+      "book": "English Grammar & Composition",
+      "title": "Pronouns and Possessives",
+      "marks": [
+        {
+          "phrase": "Put a tick mark if they are correct",
+          "kind": "hl",
+          "c": "y",
+          "note": "ঠিক হলে টিক, ভুল হলে শব্দ বদলাও",
+          "at": 0.3,
+          "boxes": [
+            [
+              0.721,
+              0.8187,
+              0.1705,
+              0.0134
+            ],
+            [
+              0.2408,
+              0.8435,
+              0.1793,
+              0.0163
+            ]
+          ],
+          "score": 1.0
+        },
+        {
+          "phrase": "The first one is done for you",
+          "kind": "circle",
+          "c": "r",
+          "note": "ours কাটা, our লেখা — এই উদাহরণ দেখে নাও",
+          "at": 0.75,
+          "boxes": [
+            [
+              0.3448,
+              0.8684,
+              0.2934,
+              0.0163
+            ]
+          ],
+          "score": 1.0
+        }
+      ],
+      "vo": "তোমার English Grammar and Composition বইটা খোলো, পৃষ্ঠা 17। প্রথম লাইনটা পড়ো: Put a tick mark if they are correct। ঠিক হলে টিক দেবে, ভুল হলে সঠিক শব্দ লিখবে। The first one is done for you — উদাহরণটা দেখো, ours কাটা, our সঠিক।",
+      "frames": 532,
+      "img": "book/p22.jpg",
+      "ar": 0.7632,
+      "pdf": 22
+    },
+    {
+      "type": "predict",
+      "q": "I'm a fan of ___ singing. (Jibon-এর গান)",
+      "o": [
+        "he",
+        "him",
+        "his"
+      ],
+      "a": 2,
+      "hold": 120,
+      "vo": "আগে নিজে ভাবো। I'm a fan of ___ singing — জিবনের গান। ফাঁকায় he বসবে, him বসবে, নাকি his? একটা বেছে নাও।",
+      "frames": 309
+    },
+    {
+      "type": "grammar",
+      "head": "his singing আর me — দুটো আলাদা কাজ",
+      "rows": [
+        [
+          "I'm a fan of|x",
+          "his|a",
+          "singing|o"
+        ],
+        [
+          "Sathi is senior to|x",
+          "me|o"
+        ]
+      ],
+      "labels": [
+        "অধিকার বোঝাতে (his + singing)",
+        "কর্ম হিসেবে (to-এর পরে me)"
+      ],
+      "notes": [
+        "singing-এর আগে বসেছে, তাই possessive adjective",
+        "to-এর পরে বসেছে, তাই object pronoun"
+      ],
+      "lang": "en",
+      "vo": "দেখো, his singing — singing-এর আগে বসেছে, তাই his হলো possessive adjective। আর Sathi is senior to me — to-এর পরে me, কারণ এখানে কর্ম। তাই উত্তর his। him বা he বসালে বাক্য ভেঙে যায়।",
+      "frames": 469
+    },
+    {
+      "type": "mistake",
+      "head": "Activity 3-এর ভুল",
+      "wrong": "Mine friend was Hitesh",
+      "right": "My friend was Hitesh",
+      "why": "mine একা দাঁড়ায়, তার পরে বিশেষ্য বসে না; friend-এর আগে বসবে My",
+      "vo": "সাবধান! অনেকে Mine friend লেখে। কিন্তু mine তো একা দাঁড়ায়, তার পরে বিশেষ্য বসে না। Friend-এর আগে বসবে my। তাই ঠিক হবে My friend।",
+      "frames": 321
+    },
+    {
+      "type": "steps",
+      "head": "উদাহরণ — ধাপে ধাপে",
+      "given": "There was no fan at ours home.",
+      "lines": [
+        {
+          "t": "ours home",
+          "why": "home একটি বিশেষ্য"
+        },
+        {
+          "t": "বিশেষ্যের আগে বসবে adjective",
+          "why": "ours একা দাঁড়ায়, এখানে বসবে না"
+        },
+        {
+          "t": "ours → our",
+          "why": "আমাদের বাড়ি: our home"
+        },
+        {
+          "t": "There was no fan at our home."
+        }
+      ],
+      "vo": "এবার একটা উদাহরণ, ধাপে ধাপে। There was no fan at ours home। Home-এর আগে বসবে শব্দ, তাই adjective দরকার। Ours নয়, our। আমাদের বাড়ি: our home।",
+      "frames": 389
+    },
+    {
+      "type": "memory",
+      "head": "মনে রাখার চাবি",
+      "big": "আগে বিশেষ্য → my · একা → mine",
+      "lines": [
+        "my → mine · our → ours · their → theirs · your → yours",
+        "its-এর কোনো pronoun রূপ নেই — its সবসময় বিশেষ্যের আগে"
+      ],
+      "vo": "মনে রাখো: বিশেষ্য থাকলে my, একা থাকলে mine। আরেকটা কথা, its-এর কোনো pronoun রূপ নেই। Activity 3-এ It colour লেখা ভুল, হবে Its colour।",
+      "frames": 366
+    },
+    {
+      "type": "story",
+      "title": "কলম আর ‘আমারটা’",
+      "kind": "fiction",
+      "panels": [
+        {
+          "text": "রাফির কলমটা আজ ক্লাসে হারিয়ে গেল।",
+          "draw": [
+            "person"
+          ]
+        },
+        {
+          "text": "বেঞ্চের বন্ধু তানভীর নিজের কলমটা এগিয়ে দিল।",
+          "draw": [
+            "pen"
+          ]
+        },
+        {
+          "text": "রাফি বলল, ‘ধন্যবাদ, তোমারটা দাও।’",
+          "draw": [
+            "person",
+            "book"
+          ]
+        },
+        {
+          "text": "পরে কলমটা ফেরত দিয়ে বলল, ‘এটা তোমারই।’",
+          "draw": [
+            "pen",
+            "check"
+          ]
+        }
+      ],
+      "lesson": "‘তোমার কলম’ আর ‘তোমারটা’ — এখানেই adjective আর pronoun-এর পার্থক্য।",
+      "lessonAt": 0.8,
+      "vo": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। গল্পটা কাল্পনিক, কিন্তু শব্দগুলো তোমার পাঠের সঙ্গে মেলে। রাফির কলম হারিয়েছে, তানভীর নিজের কলম দিল। ‘তোমারটা’ শুনে বোঝো, pronoun একা দাঁড়ায়। এই গল্প থেকে পাঠের কথাটা হলো: বিশেষ্যের আগে এক রূপ, একা দাঁড়ালে আরেক রূপ।",
+      "frames": 617
+    },
+    {
+      "type": "quizQ",
+      "q": "Kamal bought a new pen. ___ pen writes very well.",
+      "o": [
+        "Him",
+        "His",
+        "He",
+        "Hers"
+      ],
+      "a": 1,
+      "hold": 150,
+      "vo": "এবার তোমার পালা। Kamal bought a new pen। ___ pen writes very well। খালি জায়গায় কোন শব্দ বসবে? ভাবার জন্য একটু সময় নাও।",
+      "frames": 280
+    },
+    {
+      "type": "quizA",
+      "q": "Kamal bought a new pen. ___ pen writes very well.",
+      "o": [
+        "Him",
+        "His",
+        "He",
+        "Hers"
+      ],
+      "a": 1,
+      "ex": "pen একটি বিশেষ্য, তার আগে বসে possessive adjective: His pen",
+      "vo": "সঠিক উত্তর খ, His। Pen একটি বিশেষ্য, তার আগে বসবে possessive adjective। Him বা He বসালে বাক্য ভুল। Hers একা দাঁড়ায়, তাই এখানে চলে না।",
+      "frames": 369
+    },
+    {
+      "type": "recap",
+      "items": [
+        "বিশেষ্যের আগে: my, your, his, her, its, our, their",
+        "একা দাঁড়ালে: mine, yours, hers, ours, theirs (his একই রূপ)",
+        "its-এর pronoun রূপ নেই",
+        "to, with, of-এর পরে বসে: me, him, her, us, them"
+      ],
+      "vo": "আজ শিখলাম: বিশেষ্যের আগে my, our, his, its, their, your। একা দাঁড়ালে mine, ours, hers, theirs। Its-এর pronoun রূপ নেই। পরের পাঠে Reflexive Pronoun — নিজে ও পরস্পর।",
+      "frames": 516
+    }
+  ],
+  "page": {
+    "lede": "এই পাঠ শেষে তুমি Activity 1 থেকে 4 বাক্য পড়ে ঠিক possessive adjective বা possessive pronoun বসাতে পারবে।",
+    "explain": [
+      "Possessive adjective সবসময় একটি বিশেষ্যের আগে বসে এবং বলে জিনিসটি কার। যেমন: my bag, our school।",
+      "Possessive pronoun বিশেষ্যের জায়গায় একা দাঁড়ায়, কারণ বিশেষ্যটি আগেই বলা হয়েছে বা বোঝা যাচ্ছে। যেমন: This bag is mine।",
+      "Activity 2 ও 4-এ সংলাপ পড়ার সময় আগে দেখো ফাঁকার পরে কোনো বিশেষ্য আছে কিনা। থাকলে adjective, না থাকলে pronoun।",
+      "Activity 1-এ কিছু ফাঁকায় object pronoun লাগে (to, with-এর পরে), আর কিছুতে subject pronoun (ক্রিয়ার আগে)। ভুল ধরতে বাক্যের কাঠামো দেখো।"
+    ],
+    "terms": [
+      {
+        "t": "Possessive adjective",
+        "d": "বিশেষ্যের আগে বসে কার জিনিস বোঝায়, যেমন my bag।"
+      },
+      {
+        "t": "Possessive pronoun",
+        "d": "বিশেষ্যের জায়গায় একা দাঁড়িয়ে অধিকার বোঝায়, যেমন mine, yours।"
+      },
+      {
+        "t": "Object pronoun",
+        "d": "ক্রিয়া বা to, with-এর মতো শব্দের পরে বসে, যেমন me, him, us।"
+      }
+    ],
+    "formulas": [
+      "Possessive adjective + বিশেষ্য: my bag, our school",
+      "Possessive pronoun (বিশেষ্য ছাড়া): mine, yours, ours, theirs"
+    ],
+    "examples": [
+      {
+        "q": "Gitanjali-র অবস্থাও Kalyani-র মতো। 'My situation is also like ___.' ফাঁকায় কী বসবে?",
+        "steps": [
+          "ফাঁকার পরে কোনো বিশেষ্য নেই",
+          "Kalyani-র situation বোঝাতে অধিকার দরকার",
+          "তাই possessive pronoun বসবে: yours"
+        ],
+        "ans": "yours (like yours = like your situation)"
+      },
+      {
+        "q": "Mahfuj বলছে, 'Look at ___ ticket.' — Rahim-এর টিকিট।",
+        "steps": [
+          "ticket একটি বিশেষ্য",
+          "তার আগে বসবে possessive adjective",
+          "Rahim-এর জন্য you-এর adjective: your"
+        ],
+        "ans": "your ticket"
+      }
+    ],
+    "tips": [
+      "ফাঁকার পরে বিশেষ্য থাকলে adjective (my, your, our), না থাকলে pronoun (mine, yours, ours)।",
+      "its-এর কোনো pronoun রূপ নেই। It colour নয়, Its colour লিখবে।",
+      "his বাদে সব possessive pronoun-এর রূপ আলাদা: mine, yours, hers, ours, theirs।"
+    ],
+    "story": {
+      "title": "কলম আর ‘তোমারটা’",
+      "kind": "fiction",
+      "text": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। রাফির কলমটা আজ ক্লাসে হারিয়ে গেল। বেঞ্চের বন্ধু তানভীর নিজের কলমটা এগিয়ে দিল। রাফি বলল, ‘ধন্যবাদ, তোমারটা দাও।’ পরে কলম ফেরত দিয়ে রাফি বলল, ‘এটা তোমারই।’ গল্পটা কাল্পনিক। কিন্তু এখানে তোমারটা শব্দটা pronoun, কারণ এর পরে কোনো বিশেষ্য নেই। আর তোমার কলম বললে বিশেষ্য কলম থাকে, তাই এটা adjective। এই গল্প থেকে আমরা শিখলাম, একই অধিকার দুভাবে বলা যায়: বিশেষ্যের আগে এক রূপ, একা দাঁড়ালে আরেক রূপ।",
+      "lesson": "‘তোমার কলম’ (adjective) আর ‘তোমারটা’ (pronoun) — বিশেষ্যের উপস্থিতিই পার্থক্য।",
+      "source": ""
+    },
+    "mcq": [
+      {
+        "q": "Sathi is a little senior to ___ । ফাঁকায় কোনটি বসবে?",
+        "o": [
+          "I",
+          "my",
+          "me",
+          "mine"
+        ],
+        "a": 2,
+        "ex": "to-এর পরে কর্ম বসে, তাই object pronoun me।"
+      },
+      {
+        "q": "Rahim-এর কলম সম্পর্কে বলো: 'This pen is ___.'",
+        "o": [
+          "his",
+          "he",
+          "him",
+          "hers"
+        ],
+        "a": 0,
+        "ex": "বিশেষ্য নেই, তাই pronoun; his হলো Rahim-এর অধিকার।"
+      },
+      {
+        "q": "Mahfuj তার বন্ধুকে বলছে: 'Look at ___ ticket.'",
+        "o": [
+          "yours",
+          "your",
+          "you",
+          "you're"
+        ],
+        "a": 1,
+        "ex": "ticket বিশেষ্য, তার আগে possessive adjective your।"
+      },
+      {
+        "q": "'There was no fan at ___ home.' (আমাদের বাড়ি)",
+        "o": [
+          "ours",
+          "we",
+          "us",
+          "our"
+        ],
+        "a": 3,
+        "ex": "home বিশেষ্য, তাই adjective our; ours একা দাঁড়ায়।"
+      }
+    ],
+    "multi": [
+      {
+        "stmts": [
+          "my, your, his, her, its, our, their — এগুলো বিশেষ্যের আগে বসে",
+          "mine, yours, ours, theirs বিশেষ্য ছাড়া একা দাঁড়াতে পারে",
+          "its একটি possessive pronoun"
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও ii",
+          "i ও iii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "a": 0,
+        "ex": "iii ভুল, কারণ its-এর pronoun রূপ নেই।"
+      },
+      {
+        "stmts": [
+          "his শব্দটি possessive adjective ও possessive pronoun দুই জায়গায় একই রূপে ব্যবহার হয়",
+          "hers শব্দটি বিশেষ্যের আগে বসে possessive adjective হিসেবে ব্যবহার হয়",
+          "its শব্দটি possessive adjective, pronoun নয়"
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও ii",
+          "i ও iii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "a": 1,
+        "ex": "hers শুধু pronoun, adjective নয়; বাকি দুটো সঠিক।"
+      }
+    ],
+    "shared": {
+      "stem": "Mahfuj ও Rahim বাসে যাচ্ছে। Rahim বলল, 'This is my seat – B3।' Mahfuj বলল, 'Look at your ticket।' তারপর Mahfuj নিজের টিকিট দেখে বলল, 'Can I see ___ ticket?' আর তার আসন D3।",
+      "items": [
+        {
+          "q": "উপরের 'Can I see ___ ticket?' ফাঁকায় কোনটি বসবে?",
+          "o": [
+            "your",
+            "yours",
+            "my",
+            "mine"
+          ],
+          "a": 2,
+          "ex": "ticket বিশেষ্য, তাই possessive adjective my।"
+        },
+        {
+          "q": "'I'll put ___ under my seat.' — ব্যাগ বোঝাতে কোনটি বসবে?",
+          "o": [
+            "mine",
+            "my",
+            "me",
+            "I"
+          ],
+          "a": 0,
+          "ex": "ফাঁকার পরে বিশেষ্য নেই, তাই possessive pronoun mine।"
+        }
+      ]
+    },
+    "cq": {
+      "stem": "সুমি ও রিয়া স্কুল মেলায় ঘুরছে। রিয়া বলল, 'This is my stall. Where is yours?' সুমি বলল, 'Mine is near the gate. Our teacher said the gate stall is better.' পাশের স্টলের ছেলেটি বলল, 'Their decorations are very nice, but ours are simpler.'",
+      "parts": [
+        {
+          "k": "ক",
+          "q": "Possessive adjective কী? একটি উদাহরণ দাও।",
+          "marks": 1,
+          "ans": "যে possessive শব্দ বিশেষ্যের আগে বসে কার জিনিস তা বোঝায়। যেমন: my stall, our teacher।"
+        },
+        {
+          "k": "খ",
+          "q": "'Mine is near the gate' বাক্যে mine কেন possessive pronoun? ব্যাখ্যা করো।",
+          "marks": 2,
+          "ans": "mine-এর পরে কোনো বিশেষ্য নেই; বিশেষ্য (stall) আগেই উল্লেখ আছে বা বোঝা যাচ্ছে, তাই এটি pronoun। mine = my stall, অর্থাৎ অধিকার বোঝায়।"
+        },
+        {
+          "k": "গ",
+          "q": "ফাঁকা পূরণ করো: (১) 'This is ___ stall.' (we) (২) 'The gate stall is ___.' (we)",
+          "marks": 3,
+          "ans": "(১) our stall — stall বিশেষ্য আছে, তাই possessive adjective our (১ নম্বর)। (২) ours — এর পরে বিশেষ্য নেই, তাই possessive pronoun ours (১ নম্বর)। প্রতিটির সঙ্গে এক লাইনে কারণ লিখলে পূর্ণ নম্বর।"
+        },
+        {
+          "k": "ঘ",
+          "q": "'Their decorations are very nice, but ours are simpler' বাক্যের their ও ours-এর ব্যবহার বিশ্লেষণ করো। ours-এর জায়গায় our লিখলে কী ভুল হতো?",
+          "marks": 4,
+          "ans": "their decorations-এ decorations বিশেষ্য আছে, তাই their possessive adjective। ours-এর পরে কোনো বিশেষ্য নেই, তাই pronoun। ours-এর জায়গায় our লিখলে 'our are simpler' হতো, যেখানে our-এর পরে বিশেষ্য ছাড়া বাক্য ভেঙে যায়। সিদ্ধান্ত: বিশেষ্যের উপস্থিতিই ঠিক করে কোন রূপ বসবে — বিশেষ্য থাকলে adjective, না থাকলে pronoun।"
+        }
+      ]
+    },
+    "diag": [
+      {
+        "q": "'The book is ___ (Sumi-র বই)।' সঠিক শব্দ কোনটি?",
+        "o": [
+          "her",
+          "hers",
+          "she",
+          "sumi"
+        ],
+        "a": 1,
+        "ex": "ফাঁকার পরে বিশেষ্য নেই, তাই possessive pronoun hers।"
+      },
+      {
+        "q": "সঠিক বাক্যটি কোনটি?",
+        "o": [
+          "They love their parents.",
+          "They love theirs parents.",
+          "They love them parents.",
+          "They love they parents."
+        ],
+        "a": 0,
+        "ex": "parents বিশেষ্য, তার আগে possessive adjective their।"
+      }
+    ]
+  },
+  "review": {
+    "checks_failed": [],
+    "blind": [
+      {
+        "where": "shared:0",
+        "q": "Mahfuj ও Rahim বাসে যাচ্ছে। Rahim বলল, 'This is my seat – B3।' Mahfuj বলল, 'Look at your ticket।' তারপর Mahfuj নিজের টিকিট দেখে বলল, 'Can I see ___ ticket?' আর তার আসন D3।\nউপরের 'Can I see ___ ticket?' ফাঁকায় কোনটি বসবে?",
+        "unclear": true
+      }
+    ]
+  }
+}

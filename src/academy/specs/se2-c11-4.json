@@ -1,0 +1,592 @@
+{
+  "id": "se2-c11-4",
+  "course": "এসএসসি English 2nd Paper (Grammar)",
+  "chapter": "Conditionals",
+  "lessonNo": "পাঠ ৪",
+  "title": "Second Conditional — গঠন ও ব্যবহার",
+  "next": "Second Conditional — সাক্ষাৎকারে প্রয়োগ",
+  "checks": [
+    [
+      "10000000",
+      10000000,
+      "হুক: এক কোটি টাকা = ১০০০০০০০"
+    ],
+    [
+      "10*1000000",
+      10000000,
+      "ten million dollars = এক কোটি"
+    ],
+    [
+      "177",
+      177,
+      "পাঠ্যবইয়ের পৃষ্ঠা নম্বর"
+    ],
+    [
+      "2",
+      2,
+      "Second Conditional-এ দুটো অংশ: if-অংশ ও ফলের অংশ"
+    ],
+    [
+      "3",
+      3,
+      "গ্রামারের ছকে তিনটি সারি: হ্যাঁ-বাক্য, প্রশ্ন, না-বাক্য"
+    ],
+    [
+      "3",
+      3,
+      "shared stem: তিন ঘণ্টা বই পড়া"
+    ],
+    [
+      "1",
+      1,
+      "would-এর পরে একটাই ক্রিয়া বসে, মূল রূপে"
+    ]
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "ভাবো তো…",
+      "q": "হাতে এক কোটি টাকা এলে তুমি প্রথমে কী করতে?",
+      "vo": "ভাবো তো, হঠাৎ তোমার হাতে এক কোটি টাকা এসে গেল। প্রথমে কী করতে? ঘুরতে যেতে, নাকি বাড়ি কিনতে? এই কল্পনার 'যদি-তবে' কথাটা ইংরেজিতে বলতে একটা আলাদা গঠন লাগে। আজ সেটাই শিখব।",
+      "frames": 416
+    },
+    {
+      "type": "title",
+      "kicker": "ইংরেজি ব্যাকরণ · অধ্যায় এগারো · Conditionals",
+      "title": "Second Conditional",
+      "formula": "If + past, would + verb",
+      "sub": "কল্পনার 'যদি-তবে' — বাস্তব নয়, ভাবনার ঘটনা",
+      "vo": "আজকের পাঠ Second Conditional। আগের পাঠে First Conditional শিখেছ, মনে আছে তো? সেখানে If দিয়ে present, তারপর will। ঘটনাটা ছিল সম্ভাব্য আর বাস্তব। আজ আমরা কল্পনার জগতে যাব।",
+      "frames": 437
+    },
+    {
+      "type": "predict",
+      "q": "If I had a bike, I ___ to school faster. কোন শব্দ বসবে?",
+      "o": [
+        "will go",
+        "would go",
+        "went"
+      ],
+      "a": 1,
+      "hold": 120,
+      "vo": "আগে নিজে ভাবো। তোমার কাছে সাইকেল নেই, শুধু কল্পনা করছ — যদি সাইকেল থাকত। তখন ফাঁকা জায়গায় কোনটা বসবে: will go, would go, নাকি went? একটা বেছে নাও।",
+      "frames": 373
+    },
+    {
+      "type": "grammar",
+      "head": "বাক্যটা চোখের সামনে বদলায়",
+      "rows": [
+        [
+          "If|x",
+          "I|s",
+          "had|v",
+          "money|o",
+          "I|s",
+          "would|x",
+          "buy|v",
+          "a car|o"
+        ],
+        [
+          "What|o",
+          "would|x",
+          "you|s",
+          "buy|v",
+          "if|x",
+          "you|s",
+          "had|v",
+          "money|o"
+        ],
+        [
+          "If|x",
+          "I|s",
+          "had|v",
+          "money|o",
+          "I|s",
+          "wouldn't|x",
+          "buy|v",
+          "a car|o"
+        ]
+      ],
+      "notes": [
+        "হ্যাঁ-বাক্য: If + past, would + verb",
+        "প্রশ্ন: would কর্তার আগে বসে",
+        "না-বাক্য: would + not = wouldn't"
+      ],
+      "labels": [
+        "হ্যাঁ",
+        "প্রশ্ন",
+        "না"
+      ],
+      "lang": "en",
+      "vo": "দেখো, উত্তরটা এসে গেছে, would। প্রথম সারিতে if-এর পরে had, এটা অতীতের রূপ। তারপর would আর ক্রিয়ার মূল রূপ, buy। দ্বিতীয় সারিতে প্রশ্নে would কর্তার আগে চলে এসেছে। তৃতীয় সারিতে would-এর সাথে not মিশে wouldn't হয়েছে।",
+      "frames": 523
+    },
+    {
+      "type": "morph",
+      "head": "সূত্র নিজে সাজে",
+      "size": 104,
+      "rows": [
+        [
+          "If",
+          "+",
+          "past"
+        ],
+        [
+          "If",
+          "+",
+          "past",
+          ",",
+          "would",
+          "+",
+          "verb"
+        ],
+        [
+          "[y:If]",
+          "+",
+          "[b:past]",
+          ",",
+          "[g:would]",
+          "+",
+          "[p:verb]"
+        ]
+      ],
+      "notes": [
+        "if-এর পরে অতীতের রূপ (had, came)",
+        "ফলে would + ক্রিয়ার মূল রূপ",
+        "এই তিনটা ঠিক থাকলেই বাক্য ঠিক"
+      ],
+      "box": "If + past, would/could/might + verb (মূল রূপ)",
+      "vo": "সূত্রটা নিজেরাই সাজাই। প্রথমে if-এর পরে অতীতের রূপ বসাও, যেমন had বা came। তারপর কমা, তারপর would। would-এর পরে ক্রিয়ার মূল রূপ, যেমন go, buy, be। would-এর জায়গায় could বা might-ও বসে।",
+      "frames": 486
+    },
+    {
+      "type": "steps",
+      "head": "উদাহরণ — ধাপে ধাপে",
+      "given": "তোমার কাছে গাড়ি নেই। কল্পনা করো, গাড়ি থাকলে তুমি কক্সবাজার যেতে।",
+      "lines": [
+        {
+          "t": "If I had a car,",
+          "why": "কল্পনার শর্ত — if + past"
+        },
+        {
+          "t": "I would go to Cox's Bazar.",
+          "why": "ফল — would + ক্রিয়ার মূল রূপ"
+        },
+        {
+          "t": "কমা বসালাম",
+          "why": "if-অংশ আগে এলে কমা লাগে"
+        },
+        {
+          "t": "[g:দুই অংশ জোড়া = পূর্ণ বাক্য]",
+          "why": "শর্ত আর ফল মিলে একটা বাক্য"
+        }
+      ],
+      "vo": "এবার একটা উদাহরণ। তোমার কাছে গাড়ি নেই, তুমি শুধু কল্পনা করছ। শর্তটা হলো if I had a car। এখানে had, অতীতের রূপ। ফলটা হলো I would go to Cox's Bazar। would-এর পরে go, ক্রিয়ার মূল রূপ। if আগে এসেছে, তাই মাঝে কমা বসাও।",
+      "frames": 565
+    },
+    {
+      "type": "compare",
+      "head": "First বনাম Second",
+      "left": {
+        "title": "First Conditional",
+        "items": [
+          "If + present, will + verb",
+          "বাস্তব, সম্ভাব্য ভবিষ্যৎ",
+          "If it rains, I will stay home."
+        ],
+        "tone": "plain"
+      },
+      "right": {
+        "title": "Second Conditional",
+        "items": [
+          "If + past, would + verb",
+          "কল্পনা — বাস্তবে ঘটছে না",
+          "If it rained, I would stay home."
+        ],
+        "tone": "plain"
+      },
+      "vo": "দুটোর মিল আর অমিল দেখো। দুটোতেই দুটো অংশ থাকে। আসল পার্থক্য হলো বাস্তব আর কল্পনা। First-এ present আর will, সেটা সম্ভাব্য ঘটনা। Second-এ past আর would, সেটা শুধু ভাবনা।",
+      "frames": 437
+    },
+    {
+      "type": "mistake",
+      "head": "সাবধান!",
+      "wrong": "If I had money, I will buy a car.",
+      "right": "If I had money, I would buy a car.",
+      "why": "if-এ had থাকলে ফলে would; will নয়",
+      "vo": "সাবধান! অনেকে ফলের অংশে will বসিয়ে দেয়। কিন্তু if-এর পরে had আছে, তাই ফলে would। আরেকটা ভুল হয়, had দেখে ভাবে এটা অতীতের ঘটনা। না, এখানে কল্পনার বর্তমান বা ভবিষ্যতের কথা। রূপটা অতীতের, সময়টা নয়।",
+      "frames": 514
+    },
+    {
+      "type": "book",
+      "page": 177,
+      "book": "English Grammar & Composition",
+      "title": "Conditionals",
+      "marks": [
+        {
+          "phrase": "If I had ten million dollars",
+          "kind": "hl",
+          "c": "y",
+          "n": 1,
+          "note": "if-অংশ: কল্পনার শর্ত, রূপ had",
+          "at": 0.3,
+          "boxes": [
+            [
+              0.3348,
+              0.6153,
+              0.2589,
+              0.0158
+            ]
+          ],
+          "score": 0.978
+        },
+        {
+          "phrase": "I would go for a world tour",
+          "kind": "underline",
+          "n": 2,
+          "note": "ফল: would + ক্রিয়ার মূল রূপ (go)",
+          "at": 0.55,
+          "boxes": [
+            [
+              0.6138,
+              0.6153,
+              0.2583,
+              0.0167
+            ]
+          ],
+          "score": 0.976
+        },
+        {
+          "phrase": "second conditional",
+          "kind": "circle",
+          "c": "b",
+          "n": 3,
+          "note": "ব্যবহার: কল্পনা। রূপ অতীত, সময় নয়।",
+          "at": 0.8,
+          "boxes": [
+            [
+              0.7342,
+              0.1163,
+              0.1517,
+              0.0225
+            ],
+            [
+              0.6332,
+              0.1545,
+              0.2527,
+              0.0225
+            ]
+          ],
+          "score": 1.0
+        }
+      ],
+      "vo": "তোমার English Grammar and Composition বইটা খোলো, পৃষ্ঠা একশো সাতাত্তর। এই বাক্যটা দেখো: If I had ten million dollars, I would go for a world tour। হলুদ অংশে if-এর পরে had, অতীতের রূপ কিন্তু কল্পনার শর্ত। নিচে লাল দাগের ফলের অংশে would আর ক্রিয়ার মূল রূপ। বইয়ে past situation লেখা আছে, মনে রেখো, এখানে রূপটা অতীতের, সময়টা নয়।",
+      "frames": 805,
+      "img": "book/p182.jpg",
+      "ar": 0.7632,
+      "pdf": 182
+    },
+    {
+      "type": "story",
+      "title": "রফিকের নৌকা",
+      "kind": "fiction",
+      "panels": [
+        {
+          "text": "রফিক গ্রামের ছেলে। রোজ নদীর ধারে বসে থাকে।",
+          "draw": [
+            "person",
+            "river"
+          ]
+        },
+        {
+          "text": "সে ভাবে, যদি তার একটা নৌকা থাকত, বাবাকে হাটে নিয়ে যেত।",
+          "draw": "boat"
+        },
+        {
+          "text": "আসলে নৌকা নেই। শুধু কল্পনা।",
+          "draw": "question"
+        },
+        {
+          "text": "কল্পনার 'যদি' বলতে: If + past, would + verb।",
+          "draw": "bulb"
+        }
+      ],
+      "lesson": "কল্পনার শর্ত if + past, ফল would + verb, রফিকের নৌকার স্বপ্নের মতো",
+      "lessonAt": 0.8,
+      "vo": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। এটা একটা কাল্পনিক গল্প। গ্রামের ছেলে রফিক নদীর ধারে বসে ভাবে, যদি তার একটা নৌকা থাকত, বাবাকে হাটে নিয়ে যেত। নৌকা নেই, শুধু কল্পনা। ঠিক এই কল্পনাটাই Second Conditional।",
+      "frames": 525
+    },
+    {
+      "type": "quizQ",
+      "q": "If I ___ time, I would help you. ফাঁকা জায়গায় কী বসবে?",
+      "o": [
+        "have",
+        "had",
+        "will have",
+        "having"
+      ],
+      "a": 1,
+      "hold": 150,
+      "vo": "এবার তোমার পালা। If I ___ time, I would help you। ফাঁকা জায়গায় কোনটা বসবে? ভাবার জন্য একটু সময় নাও।",
+      "frames": 234
+    },
+    {
+      "type": "quizA",
+      "q": "If I ___ time, I would help you. ফাঁকা জায়গায় কী বসবে?",
+      "o": [
+        "have",
+        "had",
+        "will have",
+        "having"
+      ],
+      "a": 1,
+      "ex": "if-এর পরে অতীতের রূপ had; ফলে would। will have ভুল।",
+      "vo": "সঠিক উত্তর খ, had। if-এর পরে অতীতের রূপ এসেছে, আর ফলে would। will have লিখলে First Conditional-এর নিয়ম মিশে যায়, সেটা ভুল।",
+      "frames": 316
+    },
+    {
+      "type": "recap",
+      "items": [
+        "If + past (had), would/could/might + verb (মূল রূপ)",
+        "অতীতের রূপ, কিন্তু অর্থ কল্পনা — বর্তমান বা ভবিষ্যৎ",
+        "if আগে এলে কমা বসে; পরে এলে কমা লাগে না",
+        "First = বাস্তব সম্ভাবনা; Second = কল্পনা"
+      ],
+      "vo": "আজ শিখলাম: If + past, would + verb। অতীতের রূপ এলেও অর্থটা কল্পনার। if আগে এলে কমা বসে। First হলো বাস্তব সম্ভাবনা, Second হলো কল্পনা।",
+      "frames": 414
+    },
+    {
+      "type": "outro",
+      "head": "পরের পাঠ: সাক্ষাৎকারে প্রয়োগ",
+      "vo": "পরের পাঠে দেখব, Second Conditional একটা সাক্ষাৎকারে কীভাবে ব্যবহার হয়। আরও অনুশীলনের জন্য এআই ইউনিভার্সিটি একাডেমিতে কাজ করবে।",
+      "frames": 283
+    }
+  ],
+  "page": {
+    "lede": "এই পাঠ শেষে তুমি কল্পনার বাক্য If + past, would + verb দিয়ে লিখতে ও চিনতে পারবে।",
+    "explain": [
+      "আগের পাঠে First Conditional শিখেছ, যেখানে ঘটনা বাস্তব আর সম্ভব। যেমন: If it rains, I will stay home. বৃষ্টি হওয়া সম্ভব, তাই will।",
+      "Second Conditional বলে কল্পনার কথা। বাস্তবে এখন ঘটছে না, বা ঘটার সম্ভাবনা খুব কম, এমন পরিস্থিতি নিয়ে ভাবা হয়। যেমন: If I had a car, I would go to Cox's Bazar। গাড়ি নেই, তাই এটা কল্পনা।",
+      "উপমা: বন্ধুকে বলা 'যদি লটারি পেতাম, বাড়ি কিনতাম'। এটা কল্পনার খেলা। তবে এই উপমা সব জায়গায় খাটে না। লটারি জেতা অসম্ভব নয়, তাই 'খুব কম সম্ভব' ভাবাই ঠিক।",
+      "গঠন: if-এর পরে অতীতের রূপ (had, came, were), আর ফলের অংশে would, could বা might + ক্রিয়ার মূল রূপ। প্রশ্নে would কর্তার আগে বসে: What would you do, if you came here a month ago? — এই ধরনের বাক্য বইয়ের পৃষ্ঠা একশো সাতাত্তরেও আছে।"
+    ],
+    "terms": [
+      {
+        "t": "Second Conditional",
+        "d": "বাস্তবে ঘটছে না বা ঘটার সম্ভাবনা কম এমন বর্তমান বা ভবিষ্যৎ পরিস্থিতি, আর তার সম্ভাব্য ফল বোঝাতে ব্যবহৃত বাক্য।"
+      },
+      {
+        "t": "কাল্পনিক (hypothetical)",
+        "d": "যা বাস্তবে ঘটেনি বা ঘটার সম্ভাবনা কম, শুধু ভাবা হচ্ছে।"
+      },
+      {
+        "t": "would / could / might",
+        "d": "ফলের অংশের সহায়ক ক্রিয়া। would = স্বাভাবিক ফল, could = সম্ভাবনা বা সামর্থ্য, might = কম সম্ভাবনা।"
+      },
+      {
+        "t": "মূল রূপ (base form)",
+        "d": "ক্রিয়ার সাধারণ রূপ, যেমন go, buy, be। would-এর পরে এই রূপই বসে।"
+      }
+    ],
+    "formulas": [
+      "If + subject + past simple, subject + would/could/might + verb (base form)",
+      "would + not = wouldn't"
+    ],
+    "examples": [
+      {
+        "q": "ফাঁকা জায়গা ভরো: If we ___ (have) a big house, we ___ (invite) everyone.",
+        "steps": [
+          "শর্ত কল্পনা করা হয়েছে — if-অংশে have-এর অতীতের রূপ had বসে",
+          "ফলের অংশে would + ক্রিয়ার মূল রূপ invite",
+          "দুই অংশ মিলিয়ে বাক্য সম্পূর্ণ"
+        ],
+        "ans": "If we had a big house, we would invite everyone."
+      },
+      {
+        "q": "বাংলা থেকে ইংরেজি: 'যদি আমার বেশি সময় থাকত, আমি বই পড়তাম।'",
+        "steps": [
+          "শর্ত: থাকত → had (অতীতের রূপ, কল্পনার শর্ত)",
+          "ফল: পড়তাম → would read (would + মূল রূপ)",
+          "if আগে এসেছে, তাই কমা বসাও"
+        ],
+        "ans": "If I had more time, I would read books."
+      }
+    ],
+    "tips": [
+      "অনেকে ভাবে had দেখলে অতীতের ঘটনা। না, এখানে অর্থ কল্পনার বর্তমান বা ভবিষ্যৎ। রূপটা অতীতের, সময়টা নয়।",
+      "ফলের অংশে will লিখলে ভুল। Second Conditional-এ would। First Conditional-এর will এখানে ঢোকে না।",
+      "if আগে এলে মাঝখানে কমা লাগে; if পরে এলে কমা লাগে না।"
+    ],
+    "story": {
+      "title": "রফিকের নৌকা",
+      "kind": "fiction",
+      "text": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। এটা একটা কাল্পনিক গল্প। গ্রামের ছেলে রফিক রোজ নদীর ধারে বসে থাকে। সে ভাবে, যদি তার একটা নৌকা থাকত, সে বাবাকে নদীর ওপারের হাটে নিয়ে যেত। আসলে নৌকা নেই, শুধু কল্পনা। ঠিক এই কল্পনার বাক্যটাই Second Conditional: If I had a boat, I would take my father to the market।",
+      "lesson": "কল্পনার শর্ত if + past, ফল would + verb, রফিকের নৌকার স্বপ্নের মতো",
+      "source": ""
+    },
+    "mcq": [
+      {
+        "q": "If I had wings, I ___ to Dhaka in one minute.",
+        "o": [
+          "fly",
+          "will fly",
+          "would fly",
+          "flew"
+        ],
+        "a": 2,
+        "ex": "if-এ had থাকায় ফলে would + মূল রূপ fly।"
+      },
+      {
+        "q": "If she ___ early, she would catch the bus.",
+        "o": [
+          "comes",
+          "came",
+          "will come",
+          "come"
+        ],
+        "a": 1,
+        "ex": "if-অংশে অতীতের রূপ came; would-এর সাথে comes বা will come ভুল।"
+      },
+      {
+        "q": "কোনটি সঠিক প্রশ্ন?",
+        "o": [
+          "What would you do, if you had money?",
+          "What you would do, if you had money?",
+          "What would you did, if you had money?",
+          "What you do would, if you had money?"
+        ],
+        "a": 0,
+        "ex": "প্রশ্নে would কর্তার (you) আগে বসে; ক্রিয়া মূল রূপে থাকে।"
+      },
+      {
+        "q": "'যদি সে আজ আসত, আমরা খেলতাম।' — সঠিক ইংরেজি কোনটি?",
+        "o": [
+          "If she comes today, we would play.",
+          "If she came today, we will play.",
+          "If she had come today, we play.",
+          "If she came today, we would play."
+        ],
+        "a": 3,
+        "ex": "শর্তে came (অতীতের রূপ), ফলে would + play। বাকি তিনটিতে গঠন মিশে গেছে।"
+      }
+    ],
+    "multi": [
+      {
+        "stmts": [
+          "Second Conditional-এর if-অংশে অতীতের রূপ ব্যবহার হয়।",
+          "ফলের অংশে would, could বা might বসতে পারে।",
+          "Second Conditional সবসময় অতীতের ঘটনা বোঝায়।"
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও ii",
+          "i ও iii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "a": 0,
+        "ex": "iii ভুল — এটা বর্তমান বা ভবিষ্যতের কল্পনা বোঝায়, অতীতের ঘটনা নয়।"
+      },
+      {
+        "stmts": [
+          "If it rains, I will stay home — এটা Second Conditional।",
+          "If I had a car, I would go — এটা Second Conditional।",
+          "Second Conditional-এ would-এর পরে ক্রিয়ার মূল রূপ বসে।"
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও ii",
+          "i ও iii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "a": 2,
+        "ex": "i ভুল — will থাকলে এটা First Conditional।"
+      }
+    ],
+    "shared": {
+      "stem": "রিনা ডায়েরিতে লিখেছে: 'যদি আমার বাড়িতে একটা লাইব্রেরি থাকত, আমি প্রতিদিন তিন ঘণ্টা বই পড়তাম।' লাইব্রেরি নেই, শুধু স্বপ্ন।",
+      "items": [
+        {
+          "q": "এই বাক্যে কল্পনার শর্ত কোনটি?",
+          "o": [
+            "আমি প্রতিদিন বই পড়তাম",
+            "বাড়িতে একটা লাইব্রেরি থাকত",
+            "রিনা ডায়েরিতে লিখেছে",
+            "লাইব্রেরি আছে"
+          ],
+          "a": 1,
+          "ex": "'থাকত' অতীতের রূপ — if-অংশ, অর্থ কল্পনা।"
+        },
+        {
+          "q": "ইংরেজিতে বাক্যটি সঠিক কোনটি?",
+          "o": [
+            "If I have a library at home, I would read books for three hours every day.",
+            "If I had a library at home, I will read books for three hours every day.",
+            "If I had a library at home, I read books for three hours every day.",
+            "If I had a library at home, I would read books for three hours every day."
+          ],
+          "a": 3,
+          "ex": "if-এ had, ফলে would + read। বাকি তিনটিতে গঠন ভুল।"
+        }
+      ]
+    },
+    "cq": {
+      "stem": "রাহাত একটা অনলাইন ক্লাসের পরিকল্পনা করছে। তার ল্যাপটপ নেই, সে মোবাইলে কাজ চালায়। সে ভাবে, যদি সে একটা ল্যাপটপ পেত, প্রতিদিন ভালোভাবে ক্লাস নিতে পারত। তার বন্ধু বলল, 'যদি তোমার ভালো ইন্টারনেট থাকত, তুমি আরও সুন্দর কাজ করতে।'",
+      "parts": [
+        {
+          "k": "ক",
+          "q": "Second Conditional-এর গঠন কী?",
+          "marks": 1,
+          "ans": "If + past simple, subject + would/could/might + verb (base form)।"
+        },
+        {
+          "k": "খ",
+          "q": "রাহাতের ভাবনাটি কেন Second Conditional? ব্যাখ্যা করো।",
+          "marks": 2,
+          "ans": "ল্যাপটপ এখন নেই, তাই এটা কল্পনার শর্ত। if-অংশে 'পেত' (অতীতের রূপ) আর ফলে 'পারত' (could)। বাস্তবে ঘটছে না, তাই Second Conditional।"
+        },
+        {
+          "k": "গ",
+          "q": "বন্ধুর কথাটি ইংরেজিতে লেখো।",
+          "marks": 3,
+          "ans": "প্রদত্ত: যদি তোমার ভালো ইন্টারনেট থাকত, তুমি আরও সুন্দর কাজ করতে। সূত্র: If + past, would + verb। সমাধান: If you had good internet, you would do better work।"
+        },
+        {
+          "k": "ঘ",
+          "q": "রাহাতের বর্তমান অবস্থা ও কল্পনার তুলনা করে সিদ্ধান্ত দাও।",
+          "marks": 4,
+          "ans": "বর্তমান: ল্যাপটপ নেই, মোবাইলে কাজ — বাস্তব অবস্থা। কল্পনা: ল্যাপটপ থাকলে ক্লাসের মান বাড়ত। তুলনা: কল্পনায় কাজের সুবিধা বেশি, কিন্তু বাস্তবে সীমিত। সিদ্ধান্ত: রাহাত যদি সঞ্চয় করে ল্যাপটপ কেনে, তাহলে কল্পনা বাস্তব হতে পারে। তখন বলবে: If I save money, I will buy a laptop (First Conditional)।"
+        }
+      ]
+    },
+    "diag": [
+      {
+        "q": "'যদি আমার পাখা থাকত, আমি আকাশে উড়তাম' — ইংরেজিতে ফলের অংশে কী বসবে?",
+        "o": [
+          "would fly",
+          "will fly",
+          "flew",
+          "fly"
+        ],
+        "a": 0,
+        "ex": "কল্পনার ফল would + মূল রূপ।"
+      },
+      {
+        "q": "কোনটি Second Conditional-এর if-অংশ?",
+        "o": [
+          "If it rains",
+          "If I had",
+          "If I will go",
+          "If she comes"
+        ],
+        "a": 1,
+        "ex": "had অতীতের রূপ, তাই কল্পনার শর্ত। বাকিগুলো First Conditional বা ভুল গঠন।"
+      }
+    ]
+  },
+  "review": {
+    "checks_failed": [],
+    "blind": []
+  }
+}

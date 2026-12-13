@@ -1,0 +1,212 @@
+{
+ "id": "adm-varsity-hum-main",
+ "brand": {
+  "dir": "coursepromo/admission",
+  "lang": "ভর্তি",
+  "word": "DU",
+  "wordEn": true,
+  "accent": "#FFB020",
+  "cover": "coursepromo/admission/img/varsity-hum.jpg",
+  "guru": "coursepromo/admission/img/varsity-hum.jpg",
+  "guruName": "ভর্তি প্রস্তুতি",
+  "courseD": "coursepromo/admission/shots/course-varsity-hum-d.jpg",
+  "courseM": "coursepromo/admission/shots/course-varsity-hum-m.jpg",
+  "url": "aiuniversitybd.com/academy?s=adm-varsity-hum",
+  "cta": "ঢাবি · রাবি · জাবি · চবি — মানবিক ইউনিট",
+  "badge": "প্রথম পাঠগুলো ফ্রি",
+  "honest": "এআই কণ্ঠে ভিডিও · নতুন পাঠ নিয়মিত যোগ হচ্ছে · চান্সের নিশ্চয়তা নয়"
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "nocap": true,
+   "heads": [
+    "ঢাবি কলায়<br>*চান্স চাও?*",
+    "বাংলা-সাধারণ জ্ঞান<br>*মনে থাকে না?*",
+    "ভুল দাগিয়ে<br>*নম্বর কাটা যায়?*"
+   ],
+   "clips": [
+    "coursepromo/admission/clips/ban-hook.mp4",
+    "coursepromo/admission/clips/gk-memory.mp4",
+    "coursepromo/admission/clips/trap.mp4"
+   ],
+   "beats": [
+    {
+     "t": "ঢাকা বিশ্ববিদ্যালয়ের কলা, আইন বা সামাজিক বিজ্ঞানে পড়তে চাও?"
+    },
+    {
+     "t": "বাংলা আর সাধারণ জ্ঞান পড়েও মনে থাকে না?"
+    },
+    {
+     "t": "আর ভুল দাগিয়ে নম্বর কাটা যায়?"
+    }
+   ]
+  },
+  {
+   "type": "why",
+   "cards": [
+    {
+     "big": "৬০",
+     "label": "MCQ, সময় মাত্র *৪৫ মিনিট*",
+     "src": "সূত্র: ঢাবি ভর্তি বিজ্ঞপ্তি ২০২৬-২৭"
+    },
+    {
+     "big": "−০.২৫",
+     "label": "প্রতিটা *ভুলে নম্বর কাটে*",
+     "src": "সূত্র: ঢাবি ভর্তি বিজ্ঞপ্তি ২০২৬-২৭"
+    },
+    {
+     "big": "২,৯৩৪",
+     "label": "কলা-আইন-সামাজিক বিজ্ঞানে *আসন*",
+     "src": "সূত্র: ঢাবি ভর্তি বিজ্ঞপ্তি ২০২৬-২৭"
+    }
+   ],
+   "beats": [
+    {
+     "t": "মানবিকের ভর্তি পরীক্ষা মানে অল্প সময়ে অনেক প্রশ্ন। তিনটা তথ্য।"
+    },
+    {
+     "t": "এক — ঢাবিতে ষাটটা এমসিকিউ, সময় মাত্র পঁয়তাল্লিশ মিনিট।",
+     "cap": "এক — *৬০ MCQ*, মাত্র *৪৫ মিনিট।*"
+    },
+    {
+     "hold": 10
+    },
+    {
+     "t": "দুই — প্রতিটা ভুলে শূন্য দশমিক দুই পাঁচ নম্বর কাটে।",
+     "cap": "দুই — প্রতিটা ভুলে *০.২৫ নম্বর কাটে।*"
+    },
+    {
+     "hold": 10
+    },
+    {
+     "t": "তিন — আসন দুই হাজার নয়শো চৌত্রিশটা।",
+     "cap": "তিন — আসন *২,৯৩৪টা।*"
+    },
+    {
+     "hold": 10
+    }
+   ]
+  },
+  {
+   "type": "reveal",
+   "beats": [
+    {
+     "t": "তাহলে এই কোর্সটি তোমার জন্য! এআই ইউনিভার্সিটি একাডেমির বিশ্ববিদ্যালয় ভর্তি — মানবিক।",
+     "cap": "তাহলে এই কোর্সটি *তোমার জন্য!* AI University একাডেমির *বিশ্ববিদ্যালয় ভর্তি — মানবিক।*"
+    },
+    {
+     "hold": 10
+    }
+   ]
+  },
+  {
+   "type": "montage",
+   "head": "প্রতিটা পাঠে",
+   "items": [
+    [
+     "coursepromo/admission/clips/ban-hook.mp4",
+     "ভাবো তো"
+    ],
+    [
+     "coursepromo/admission/clips/ban-pyq.mp4",
+     "আগের বছরের প্রশ্ন"
+    ],
+    [
+     "coursepromo/admission/clips/ban-trap.mp4",
+     "বানানের ফাঁদ"
+    ],
+    [
+     "coursepromo/admission/clips/lit.mp4",
+     "সাহিত্য — বইয়ের পাতা"
+    ],
+    [
+     "coursepromo/admission/clips/gk-memory.mp4",
+     "মনে রাখার চাবি"
+    ],
+    [
+     "coursepromo/admission/clips/eng-trap.mp4",
+     "ইংরেজির ফাঁদ"
+    ]
+   ],
+   "beats": [
+    {
+     "t": "বাংলা ব্যাকরণ, সাহিত্য, সাধারণ জ্ঞান আর ইংরেজি — প্রতিটা পাঠে আগের বছরের প্রশ্ন, বানানের ফাঁদ, আর মনে রাখার সহজ চাবি।",
+     "cap": "*বাংলা, সাহিত্য, সাধারণ জ্ঞান, ইংরেজি* — আগের প্রশ্ন, *বানানের ফাঁদ*, আর *মনে রাখার চাবি।*"
+    },
+    {
+     "hold": 10
+    }
+   ]
+  },
+  {
+   "type": "montage",
+   "head": "পরীক্ষার হলের কৌশল",
+   "items": [
+    [
+     "coursepromo/admission/clips/pyq.mp4",
+     "নেগেটিভ মার্কিংয়ের অঙ্ক"
+    ],
+    [
+     "coursepromo/admission/clips/trap.mp4",
+     "কখন দাগাবে, কখন ছাড়বে"
+    ],
+    [
+     "coursepromo/admission/clips/speed.mp4",
+     "প্রশ্নপ্রতি সময়"
+    ],
+    [
+     "coursepromo/admission/clips/compare.mp4",
+     "একই স্কোর, ভিন্ন ফল"
+    ]
+   ],
+   "beats": [
+    {
+     "t": "আর পরীক্ষার হলের কৌশল — নেগেটিভ মার্কিংয়ে কখন উত্তর দাগাবে, কখন ছেড়ে দেবে, আর প্রতিটা প্রশ্নে কত সেকেন্ড।",
+     "cap": "পরীক্ষার হলের কৌশল — *কখন দাগাবে, কখন ছাড়বে*, আর প্রশ্নপ্রতি *কত সেকেন্ড।*"
+    },
+    {
+     "hold": 10
+    }
+   ]
+  },
+  {
+   "type": "montage",
+   "head": "অনুশীলন ও গাইড",
+   "items": [
+    [
+     "coursepromo/admission/shots/exam-d.jpg",
+     "মক টেস্ট"
+    ],
+    [
+     "coursepromo/admission/shots/guide-d.jpg",
+     "ভর্তি গাইড"
+    ]
+   ],
+   "beats": [
+    {
+     "t": "পড়া শেষে আসল পরীক্ষার মতো মক টেস্ট, আর কোন বিশ্ববিদ্যালয়ে কবে কী পরীক্ষা — সব এক জায়গায়, ভর্তি গাইডে।",
+     "cap": "আসল পরীক্ষার মতো *মক টেস্ট*, আর কবে কোথায় কী পরীক্ষা — *ভর্তি গাইডে।*"
+    },
+    {
+     "hold": 10
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "beats": [
+    {
+     "t": "দেরি না করে আজই শুরু করো।"
+    },
+    {
+     "t": "প্রথম পাঠগুলো একদম ফ্রি — এআই ইউনিভার্সিটি বিডি ডট কম, একাডেমি।",
+     "cap": "প্রথম পাঠগুলো *একদম ফ্রি!* aiuniversitybd.com/academy"
+    },
+    {
+     "hold": 45
+    }
+   ]
+  }
+ ]
+}

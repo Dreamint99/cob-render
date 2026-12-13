@@ -1,0 +1,484 @@
+{
+  "id": "se2-c8-2",
+  "course": "এসএসসি English 2nd Paper (Grammar)",
+  "chapter": "The Preposition",
+  "lessonNo": "পাঠ ২",
+  "title": "Preposition বাক্য-অনুশীলন ও বাক্যের শেষে Preposition",
+  "next": "Preposition-এর আগে Noun, Adjective ও Verb — বহুমুখী ব্যবহার",
+  "checks": [
+    [
+      "16",
+      16,
+      "পৃষ্ঠা ১১৯: শূন্যস্থান a থেকে p পর্যন্ত মোট ১৬টা বাক্য"
+    ],
+    [
+      "5",
+      5,
+      "পৃষ্ঠা ১২০: Activity 1-এ মোট ৫টা বাক্য"
+    ],
+    [
+      "10",
+      10,
+      "পৃষ্ঠা ১১৯: নির্দেশ অনুযায়ী দশটা preposition বেছে বাক্য বানানো"
+    ],
+    [
+      "60-15",
+      45,
+      "quarter to five = চারটা ৪৫ মিনিট; ৬০ মিনিট − ১৫ মিনিট"
+    ]
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "q": "'তুমি কার সাথে গিয়েছিলে?' ইংরেজিতে 'with' কোথায় বসবে?",
+      "vo": "ধরো, বন্ধু জিজ্ঞেস করল, তুমি কার সাথে বাজারে গিয়েছিলে? ইংরেজিতে বলতে গেলে with শব্দটা কোথায় বসাবে? বাক্যের মাঝখানে, নাকি একদম শেষে? আজ এই প্রশ্নের উত্তরটাই খুঁজব।",
+      "frames": 405
+    },
+    {
+      "type": "title",
+      "kicker": "ইংরেজি ব্যাকরণ · অধ্যায় ৮ · The Preposition",
+      "title": "Preposition বাক্যে বসানো",
+      "sub": "শূন্যস্থান ভরা আর বাক্যের শেষে preposition",
+      "vo": "আজকের পাঠ, Preposition বাক্যে বসানো। আগে দেখব শূন্যস্থান কীভাবে ভরতে হয়। তারপর শিখব, কথ্য ইংরেজিতে preposition বাক্যের শেষে কেন চলে যায়। দুটোই চেনা নিয়ম দিয়ে বোঝা যাবে।",
+      "frames": 401
+    },
+    {
+      "type": "predict",
+      "q": "He called me ___ 9 o'clock. ফাঁকায় কোন preposition?",
+      "o": [
+        "on",
+        "at",
+        "in"
+      ],
+      "a": 1,
+      "hold": 120,
+      "vo": "আগে নিজে অনুমান করো। বাক্যটা হলো, He called me, তারপর একটা ফাঁকা, তারপর নয়টা o'clock। ফাঁকায় on, at, না in বসবে? মনে মনে একটা বেছে নাও। পরের দৃশ্যে উত্তর দেখাচ্ছি।",
+      "frames": 436
+    },
+    {
+      "type": "steps",
+      "head": "উদাহরণ — ঘড়ির সময়ে কোন preposition?",
+      "given": "He called me ___ 9 o'clock.",
+      "lines": [
+        {
+          "t": "9 o'clock = ঘড়ির নির্দিষ্ট সময়",
+          "why": "কোন মুহূর্তে"
+        },
+        {
+          "t": "ঘড়ির নির্দিষ্ট বিন্দু → at",
+          "why": "at 9 o'clock"
+        },
+        {
+          "t": "at sunrise, at night",
+          "why": "একই নিয়ম"
+        },
+        {
+          "t": "He called me [g:at] 9 o'clock.",
+          "why": "উত্তর"
+        }
+      ],
+      "vo": "দেখো, উত্তর at। কারণ নয়টা একটা নির্দিষ্ট ঘড়ির সময়, কোনো রাস্তা বা জায়গা নয়। ঘড়ির নির্দিষ্ট মুহূর্তের আগে বসে at। যেমন at sunrise, at night। তাই সঠিক বাক্যটা হলো, He called me at nine o'clock।",
+      "frames": 514
+    },
+    {
+      "type": "book",
+      "page": 119,
+      "book": "English Grammar and Composition",
+      "title": "The Preposition",
+      "marks": [
+        {
+          "phrase": "Complete the following sentences with prepositions",
+          "kind": "hl",
+          "note": "ফাঁকে সঠিক preposition বসাও",
+          "n": 1,
+          "c": "y",
+          "at": 0.08,
+          "boxes": [
+            [
+              0.1053,
+              0.2746,
+              0.5285,
+              0.0163
+            ]
+          ],
+          "score": 1.0
+        },
+        {
+          "phrase": "Remember that a preposition is usually followed by a noun or pronoun",
+          "kind": "underline",
+          "note": "preposition-এর পরে সাধারণত noun বা pronoun",
+          "n": 2,
+          "c": "b",
+          "at": 0.5,
+          "boxes": [
+            [
+              0.173,
+              0.7804,
+              0.6345,
+              0.0167
+            ],
+            [
+              0.173,
+              0.8077,
+              0.0853,
+              0.0129
+            ]
+          ],
+          "score": 1.0
+        }
+      ],
+      "vo": "তোমার English Grammar and Composition বইটা খোলো, পৃষ্ঠা একশো উনিশ। এখানে লেখা আছে, Complete the following sentences with prepositions। অর্থাৎ ষোলোটা ফাঁকায় সঠিক preposition বসাও। আর খেয়াল করো, preposition-এর পরে সাধারণত একটা noun বা pronoun বসে। যেমন, I know nothing about the matter।",
+      "frames": 640,
+      "img": "book/p124.jpg",
+      "ar": 0.7632,
+      "pdf": 124
+    },
+    {
+      "type": "grammar",
+      "head": "একই বাক্য, দুই ঢঙ",
+      "rows": [
+        [
+          "With|p",
+          "whom|o",
+          "did|v",
+          "you|s",
+          "go|v",
+          "there|d"
+        ],
+        [
+          "Who|o",
+          "did|v",
+          "you|s",
+          "go|v",
+          "there|d",
+          "with|p"
+        ]
+      ],
+      "labels": [
+        "লিখিত ইংরেজি",
+        "কথ্য ইংরেজি"
+      ],
+      "notes": [
+        "preposition আগে, whom তার পরে",
+        "কথ্য ইংরেজিতে preposition বাক্যের শেষে"
+      ],
+      "lang": "en",
+      "vo": "প্রথম লাইনটা দেখো। With whom, preposition with আগে, তারপর whom। এবার নিচের লাইনে with সরে গিয়ে একদম শেষে বসেছে। কথ্য ইংরেজিতে আমরা এভাবেই বলি, Who did you go there with? অর্থ একটুও বদলায়নি, শুধু জায়গা বদলেছে।",
+      "frames": 513
+    },
+    {
+      "type": "mistake",
+      "head": "সাবধান!",
+      "wrong": "We cannot live with water.",
+      "right": "We cannot live without water.",
+      "why": "with মানে সাথে; পানি ছাড়া বাঁচা বোঝাতে without",
+      "vo": "সাবধান! অনেকে ভাবে with দিলেই বাক্য ঠিক হয়ে যায়। কিন্তু লাল লাইনের অর্থ হলো, পানির সাথে বাঁচা। আমরা বলতে চাই পানি ছাড়া বাঁচা যায় না। তাই বসবে without। শুধু মুখস্থ নয়, অর্থ বুঝে preposition বাছো।",
+      "frames": 487
+    },
+    {
+      "type": "memory",
+      "head": "মনে রাখার চাবি",
+      "big": "ঘড়ি → at · দিন → on · মাস/বছর → in",
+      "lines": [
+        "at 9 o'clock, at sunrise, at night",
+        "on Friday · in April · in 2027"
+      ],
+      "vo": "মনে রাখার একটা চাবি। ঘড়ির নির্দিষ্ট সময় হলে at। বারের নাম হলে on, যেমন on Friday। মাস বা বছর হলে in। অচেনা বাক্যে আগে জিজ্ঞেস করো, এটা কি ঘড়ি, দিন, নাকি মাস?",
+      "frames": 452
+    },
+    {
+      "type": "story",
+      "title": "কুমিল্লার বাসস্ট্যান্ডে",
+      "kind": "fiction",
+      "panels": [
+        {
+          "text": "ইমন ইংরেজিতে জিজ্ঞেস করল: Where did you come from?",
+          "draw": "person"
+        },
+        {
+          "text": "রাফি বলল: I came from Comilla। কুমিল্লা থেকে।",
+          "draw": "home"
+        },
+        {
+          "text": "ইমন আবার জিজ্ঞেস করল: Who did you come with?",
+          "draw": "question"
+        },
+        {
+          "text": "রাফি হেসে বলল: I came with my cousin।",
+          "draw": "check"
+        }
+      ],
+      "lesson": "প্রশ্নে preposition শেষে গেলেও অর্থ ঠিক থাকে",
+      "lessonAt": 0.8,
+      "vo": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। এটা একটা কাল্পনিক গল্প। কুমিল্লার বাসস্ট্যান্ডে ইমন জিজ্ঞেস করল, তুমি কোথা থেকে এসেছ, আর কার সাথে এসেছ? দেখো, দুটো প্রশ্নেই from আর with বাক্যের শেষে গেছে, কিন্তু অর্থ একই আছে। এই গল্প থেকে বুঝলাম, preposition-এর জায়গা বদলালেও তার কাজ বদলায় না।",
+      "frames": 688
+    },
+    {
+      "type": "quizQ",
+      "q": "বাংলা: তুমি কার সাথে বাজারে গিয়েছিলে? ইংরেজি: Who did you go to the market ___?",
+      "o": [
+        "about",
+        "from",
+        "with",
+        "under"
+      ],
+      "a": 2,
+      "hold": 150,
+      "vo": "এবার তোমার পালা। বাংলায় প্রশ্নটা হলো, তুমি কার সাথে বাজারে গিয়েছিলে? ইংরেজিতে লেখো, Who did you go to the market, তারপর একটা ফাঁকা। ফাঁকায় কোনটা বসবে? একটু ভাবার সময় নাও।",
+      "frames": 386
+    },
+    {
+      "type": "quizA",
+      "q": "বাংলা: তুমি কার সাথে বাজারে গিয়েছিলে? ইংরেজি: Who did you go to the market ___?",
+      "o": [
+        "about",
+        "from",
+        "with",
+        "under"
+      ],
+      "a": 2,
+      "ex": "go with somebody = কারও সাথে যাওয়া; about, from, under এখানে অর্থ দেয় না",
+      "vo": "সঠিক উত্তর গ, with। কারও সাথে যাওয়া বোঝাতে go with লেখা হয়, আর কথ্য ইংরেজিতে preposition শেষে যায়। about বা from বসালে বাক্যের অর্থই দাঁড়ায় না। তাই with।",
+      "frames": 400
+    },
+    {
+      "type": "recap",
+      "items": [
+        "সময়: ঘড়িতে at · বারে on · মাস/বছরে in",
+        "preposition-এর পরে সাধারণত noun বা pronoun আসে",
+        "কথ্য প্রশ্নে preposition শেষে: Who did you go with?",
+        "সরল preposition (at, in, on, to) চিনে নাও"
+      ],
+      "vo": "আজ শিখলাম, ঘড়ির সময়ে at, বারে on, মাস বা বছরে in। preposition-এর পরে সাধারণত একটা noun বা pronoun আসে। কথ্য ইংরেজিতে প্রশ্নে preposition শেষে গেলেও অর্থ একই থাকে। ভুল preposition বসালে অর্থ পালটে যায়, তাই without আর with আলাদা করে চেনো।",
+      "frames": 604
+    }
+  ],
+  "page": {
+    "lede": "এই পাঠ শেষে তুমি শূন্যস্থানে সঠিক preposition বসাতে পারবে, আর বুঝবে কথ্য ইংরেজিতে বাক্যের শেষে preposition কেন যায়।",
+    "explain": [
+      "Preposition সাধারণত একটা noun বা pronoun-এর আগে বসে এবং বাক্যের অন্য শব্দের সাথে তার সম্পর্ক দেখায়। শূন্যস্থান ভরার সময় প্রথমে দেখো ফাঁকের আগে আর পরে কী আছে। সম্পর্কটা জায়গা, সময়, সাথে নাকি উদ্দেশ্যের, সেটা বুঝে নাও।",
+      "সময় বোঝাতে ঘড়ির নির্দিষ্ট মুহূর্তে at (at 9 o'clock), দিনের নামে on (on Friday), আর মাস বা বছরে in (in April)। এগুলো শুরুর চাবি। অচেনা বাক্যেও একই প্রশ্ন করো।",
+      "অনেকে ভাবে preposition সবসময় noun-এর আগেই বসবে। লিখিত ইংরেজিতে সাধারণত তাই হয়। কিন্তু কথ্য ইংরেজিতে প্রশ্নে preposition অনেক সময় বাক্যের শেষে যায়: With whom did you go there? থেকে হয় Who did you go there with? অর্থ একই থাকে।",
+      "পাঠ্যবইয়ের বাক্যগুলোতে প্রতিটা ফাঁকে একটা নির্দিষ্ট preposition দরকার। যেমন I know nothing about the matter, আর It is a quarter to five। ভুল preposition বসালে অর্থ পালটে যায়; পানি ছাড়া বাঁচা বোঝাতে with নয়, without।"
+    ],
+    "terms": [
+      {
+        "t": "Preposition",
+        "d": "যে শব্দ বা শব্দগুচ্ছ সাধারণত noun বা pronoun-এর আগে বসে এবং বাক্যের অন্য শব্দের সাথে তার সম্পর্ক দেখায়।"
+      },
+      {
+        "t": "শূন্যস্থান পূরণ (Fill in the blanks)",
+        "d": "বাক্যের ফাঁকে অর্থ অনুযায়ী ঠিক শব্দ বসানো। এখানে ফাঁকটা সাধারণত preposition-এর জায়গা।"
+      },
+      {
+        "t": "কথ্য ইংরেজি (Conversational English)",
+        "d": "দৈনন্দিন কথাবার্তার ইংরেজি, যেখানে প্রশ্নে preposition অনেক সময় বাক্যের শেষে বসে।"
+      },
+      {
+        "t": "সময়ের preposition",
+        "d": "ঘড়ির সময়ে at, বারের নামে on, মাস বা বছরে in বসে।"
+      }
+    ],
+    "formulas": [
+      "Preposition + Noun / Pronoun",
+      "at + ঘড়ির নির্দিষ্ট সময় · on + বারের নাম · in + মাস/বছর",
+      "With whom did you go there? → Who did you go there with?"
+    ],
+    "examples": [
+      {
+        "q": "শূন্যস্থান ভরো: They came ___ Sylhet ___ bus.",
+        "steps": [
+          "Sylhet থেকে আসা বোঝাতে → from",
+          "bus দিয়ে যাওয়া (উপায়) বোঝাতে → by",
+          "তাই বাক্যটা হবে: They came from Sylhet by bus."
+        ],
+        "ans": "from, by"
+      },
+      {
+        "q": "কথ্য ঢঙে লেখো: About whom are you talking?",
+        "steps": [
+          "প্রশ্নে preposition about, whom-এর আগে আছে",
+          "কথ্য ঢঙে preposition বাক্যের শেষে নাও",
+          "whom-এর জায়গায় কথ্যে who বসে"
+        ],
+        "ans": "Who are you talking about?"
+      }
+    ],
+    "tips": [
+      "ফাঁকের আগে-পরে দেখে সম্পর্কের ধরন বুঝে নাও: জায়গা, সময়, সাথে, নাকি উপায়।",
+      "কথ্য প্রশ্নে preposition শেষে গেলে নতুন কিছু ভাবার দরকার নেই, শুধু জায়গা বদলেছে।",
+      "অর্থ না বুঝে শুধু মুখস্থ preposition বসালে ভুল হয়। with আর without-এর অর্থ আলাদা।"
+    ],
+    "story": {
+      "title": "কুমিল্লার বাসস্ট্যান্ডে",
+      "kind": "fiction",
+      "text": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। এটা একটা কাল্পনিক গল্প। কুমিল্লার বাসস্ট্যান্ডে রাফির সাথে দেখা হলো তার বন্ধু ইমনের। ইমন ইংরেজিতে জিজ্ঞেস করল, Where did you come from? রাফি বলল, I came from Comilla। তারপর ইমন আবার প্রশ্ন করল, Who did you come with? রাফি হেসে জবাব দিল, I came with my cousin। দেখো, দুটো প্রশ্নেই preposition বাক্যের শেষে গেছে, কিন্তু কথাটার অর্থ একটুও বদলায়নি। এই গল্প থেকে বুঝলাম, preposition-এর জায়গা বদলালেও তার কাজ একই থাকে।",
+      "lesson": "প্রশ্নে preposition শেষে গেলেও সম্পর্ক ঠিক থাকে, তাই সঠিক preposition বাছাই জরুরি।",
+      "source": ""
+    },
+    "mcq": [
+      {
+        "q": "'We will meet ___ Friday.' ফাঁকায় কোন preposition বসবে?",
+        "o": [
+          "at",
+          "on",
+          "in",
+          "to"
+        ],
+        "a": 1,
+        "ex": "বারের নাম বোঝাতে on (on Friday)।"
+      },
+      {
+        "q": "'The cat is ___ the table.' — টেবিলের উপরে আছে, এমন অর্থে কোনটি?",
+        "o": [
+          "on",
+          "of",
+          "by",
+          "from"
+        ],
+        "a": 0,
+        "ex": "উপরে থাকা বোঝাতে on (on the table)।"
+      },
+      {
+        "q": "কথ্য ঢঙে 'তুমি কাকে এই চিঠি লিখছ?' — শুদ্ধ বাক্য কোনটি?",
+        "o": [
+          "Who are you to writing this letter?",
+          "Who to are you writing this letter?",
+          "Who are you writing this letter to?",
+          "Who writing are you this letter to?"
+        ],
+        "a": 2,
+        "ex": "কথ্য ইংরেজিতে to বাক্যের শেষে যায়; বাকি তিনটি ব্যাকরণ-ভুল।"
+      },
+      {
+        "q": "'It is a quarter ___ five.' ফাঁকায় কোনটি বসবে?",
+        "o": [
+          "of",
+          "to",
+          "at",
+          "in"
+        ],
+        "a": 1,
+        "ex": "quarter to five = চারটা ৪৫; ৬০ − ১৫ = ৪৫ মিনিট।"
+      }
+    ],
+    "multi": [
+      {
+        "stmts": [
+          "Preposition সাধারণত noun বা pronoun-এর আগে বসে।",
+          "কথ্য ইংরেজিতে preposition বাক্যের শেষে যেতে পারে।",
+          "'Who did you go with?' আর 'With whom did you go?' — দুটোর অর্থ আলাদা।"
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও ii",
+          "i ও iii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "a": 0,
+        "ex": "iii ভুল: দুটো বাক্যের অর্থ একই, শুধু বলার ঢঙ আলাদা।"
+      },
+      {
+        "stmts": [
+          "মাস বা বছরের আগে on বসে।",
+          "ঘড়ির নির্দিষ্ট সময়ের আগে at বসে।",
+          "কথ্য ইংরেজিতে preposition বাক্যের শেষে যেতে পারে।"
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও ii",
+          "i ও iii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "a": 2,
+        "ex": "মাস বা বছরে in বসে, on নয়; বাকি দুটো সঠিক।"
+      }
+    ],
+    "shared": {
+      "stem": "রিয়া সকাল সাতটায় বাড়ি থেকে বের হয়। সে বাসে করে স্কুলে যায়। স্কুল শুরু হয় আটটায়।",
+      "items": [
+        {
+          "q": "She left home ___ seven o'clock. ফাঁকায় কোন preposition?",
+          "o": [
+            "in",
+            "on",
+            "at",
+            "of"
+          ],
+          "a": 2,
+          "ex": "ঘড়ির নির্দিষ্ট সময় বোঝাতে at।"
+        },
+        {
+          "q": "She goes to school ___ bus. ফাঁকায় কোন preposition?",
+          "o": [
+            "with",
+            "by",
+            "from",
+            "of"
+          ],
+          "a": 1,
+          "ex": "যাতায়াতের উপায় বোঝাতে by (by bus)।"
+        }
+      ]
+    },
+    "cq": {
+      "stem": "রহিম ও করিম একই স্কুলে পড়ে। রহিম জানতে চাইল, করিম গতকাল কার সাথে মেলায় গিয়েছিল। করিম বলল, আমার বড় ভাইয়ের সাথে। শিক্ষক বললেন, প্রশ্ন ও উত্তর দুটোতেই preposition-এর জায়গা খেয়াল রাখতে হবে।",
+      "parts": [
+        {
+          "k": "ক",
+          "q": "Preposition কাকে বলে?",
+          "marks": 1,
+          "ans": "যে শব্দ সাধারণত noun বা pronoun-এর আগে বসে এবং বাক্যের অন্য শব্দের সাথে সম্পর্ক দেখায়।"
+        },
+        {
+          "k": "খ",
+          "q": "'Who did you go with?' বাক্যে preposition কোথায় বসেছে এবং কেন?",
+          "marks": 2,
+          "ans": "with বাক্যের শেষে বসেছে, কারণ কথ্য ইংরেজিতে প্রশ্নে preposition শেষে যায়। অর্থ আগের মতোই থাকে।"
+        },
+        {
+          "k": "গ",
+          "q": "'It is a quarter to five' — ঘড়িতে কয়টা বাজে, এবং কত মিনিট?",
+          "marks": 3,
+          "ans": "প্রদত্ত: quarter to five। আমরা জানি: এক ঘণ্টা = ৬০ মিনিট, quarter = ১৫ মিনিট। সমাধান: ৬০ − ১৫ = ৪৫ মিনিট। উত্তর: চারটা ৪৫ মিনিট।"
+        },
+        {
+          "k": "ঘ",
+          "q": "'Where did you come from?' ও 'From where did you come?' — কোনটি কথ্য ইংরেজিতে সহজ? যুক্তিসহ লেখো।",
+          "marks": 4,
+          "ans": "হিসাব/যুক্তি: প্রথমটিতে from বাক্যের শেষে, দ্বিতীয়টিতে from প্রশ্নের শুরুতে। তুলনা: প্রথমটি কথোপকথনে স্বাভাবিক, দ্বিতীয়টি কিছুটা আনুষ্ঠানিক। সিদ্ধান্ত: কথ্য ইংরেজিতে 'Where did you come from?' সহজ ও স্বাভাবিক।"
+        }
+      ]
+    },
+    "diag": [
+      {
+        "q": "'I know nothing ___ the matter.' ফাঁকায় কোনটি?",
+        "o": [
+          "about",
+          "of",
+          "with",
+          "to"
+        ],
+        "a": 0,
+        "ex": "বিষয়টি নিয়ে কিছু না জানা বোঝাতে about।"
+      },
+      {
+        "q": "'I am waiting ___ the bus.' ফাঁকায় কোনটি?",
+        "o": [
+          "in",
+          "of",
+          "by",
+          "for"
+        ],
+        "a": 3,
+        "ex": "কিছুর জন্য অপেক্ষা বোঝাতে for (waiting for)।"
+      }
+    ]
+  },
+  "review": {
+    "checks_failed": [],
+    "blind": []
+  }
+}

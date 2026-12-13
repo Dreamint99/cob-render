@@ -1,0 +1,502 @@
+{
+  "id": "se2-c13-6",
+  "course": "এসএসসি English 2nd Paper (Grammar)",
+  "chapter": "Speech",
+  "lessonNo": "পাঠ ৬",
+  "title": "Fine Tuning ও Story Rewriting — Indirect Speech এর স্বাভাবিক প্রয়োগ",
+  "next": "অধ্যায়ের যাচাই ও সৃজনশীল অনুশীলন",
+  "checks": [
+    [
+      "1+2+3+4",
+      10,
+      "সৃজনশীল প্রশ্নের মোট নম্বর: ক ১ + খ ২ + গ ৩ + ঘ ৪"
+    ],
+    [
+      "12",
+      12,
+      "বইয়ের বাক্য 'She confirmed that she would go as was free in the evening' — মোট ১২টি শব্দ"
+    ]
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "ভাবো তো…",
+      "q": "বন্ধু যা বলল, বাবাকে গিয়ে সেটা কীভাবে বলবে?",
+      "stage": {
+        "zoom": 1.35,
+        "lanes": [
+          560
+        ],
+        "ground": "plain",
+        "ents": [
+          {
+            "id": "p1",
+            "kind": "person",
+            "x": 520,
+            "y": 560,
+            "label": "রফিক"
+          },
+          {
+            "id": "p2",
+            "kind": "person",
+            "x": 1000,
+            "y": 560,
+            "label": "বাবা"
+          }
+        ]
+      },
+      "vo": "ধরো, তোমার বন্ধু রফিক বলল, 'আমি কাল আসব।' এখন এই কথাটা বাবাকে গিয়ে বলতে হবে। হুবহু 'সে বলল, আমি কাল আসব' বললে বাবা হয়তো একটু অবাক হবেন। কথাটা ঠিক রেখে একটু গুছিয়ে বললে কানে ভালো শোনায়। আজ সেটাই শিখব।",
+      "frames": 532
+    },
+    {
+      "type": "title",
+      "kicker": "এসএসসি English 2nd Paper · Grammar · অধ্যায় ১৩",
+      "title": "Fine Tuning: স্বাভাবিক Speech",
+      "sub": "শব্দ নয়, ভাব ধরে কথা বদলানো",
+      "vo": "আজ Indirect Speech-এর শেষ পাঠ। এখানে আমরা শুধু শব্দ বদলাব না। কথার ভাব ধরে স্বাভাবিক ইংরেজি লিখব। মায়ের কাছে বন্ধুর কথা গুছিয়ে বলার মতো করেই এটা করব, টেপ রেকর্ডারের মতো হুবহু বলব না।",
+      "frames": 421
+    },
+    {
+      "type": "predict",
+      "q": "কোনটা সবচেয়ে স্বাভাবিক শোনায়?",
+      "o": [
+        "She said that she will come, and she is free.",
+        "She confirmed that she would go, as she was free.",
+        "She said come, free she."
+      ],
+      "a": 1,
+      "hold": 120,
+      "vo": "আগে নিজে ঠিক করো। তিনটার মধ্যে কোনটা তোমার কানে সবচেয়ে স্বাভাবিক লাগে? মনে মনে একটা বেছে নাও। পরের দৃশ্যে দেখে নিও তোমার পছন্দ মিলল কিনা।",
+      "frames": 292
+    },
+    {
+      "type": "compare",
+      "head": "যান্ত্রিক বনাম স্বাভাবিক",
+      "left": {
+        "title": "যান্ত্রিক (word-by-word)",
+        "items": [
+          "She said that she would come.",
+          "She also said that she was free.",
+          "একই কথা দুবার, একঘেয়ে"
+        ],
+        "tone": "bad"
+      },
+      "right": {
+        "title": "স্বাভাবিক (fine tuning)",
+        "items": [
+          "She confirmed that she would go",
+          "as she was free in the evening.",
+          "এক বাক্যে জোড়া, কানে ভালো"
+        ],
+        "tone": "good"
+      },
+      "vo": "বাঁদিকে দেখো। প্রতিটা শব্দ ধরে ধরে বদলালে দুবার said এসে যায়, কথাও আলাদা হয়ে পড়ে। ডানদিকে দেখো, একটা confirmed দিয়ে বাক্যটা জোড়া লাগল, কথাটাও ঠিক রইল। তোমার আগের পছন্দ মিলল? সঠিক উত্তর খ। বন্ধুর কথা মাকে বলার উপমাটা এখানে খাটে। তবে এটা ভেবো না যে শব্দ যা খুশি বদলানো যায়। Tense আর pronoun-এর নিয়ম ঠিক রাখতে হবে।",
+      "frames": 769
+    },
+    {
+      "type": "book",
+      "page": 203,
+      "book": "English Grammar and Composition",
+      "title": "Speech",
+      "marks": [
+        {
+          "phrase": "we do not change word by word",
+          "kind": "hl",
+          "c": "y",
+          "note": "শব্দ ধরে ধরে বদলানো হয় না",
+          "n": 1,
+          "at": 0.15,
+          "boxes": [
+            [
+              0.7862,
+              0.6182,
+              0.1085,
+              0.0129
+            ],
+            [
+              0.1379,
+              0.6445,
+              0.2213,
+              0.0163
+            ]
+          ],
+          "score": 1.0
+        },
+        {
+          "phrase": "She confirmed that she would go as was free in the evening",
+          "kind": "underline",
+          "c": "b",
+          "note": "বইয়ে 'she' বাদ পড়েছে, তুমি লিখবে",
+          "n": 2,
+          "at": 0.55,
+          "boxes": [
+            [
+              0.1367,
+              0.7321,
+              0.5956,
+              0.0163
+            ]
+          ],
+          "score": 1.0
+        }
+      ],
+      "vo": "তোমার English Grammar and Composition বইটা খোলো, পৃষ্ঠা দুইশো তিন। এখানে লেখা আছে, Direct থেকে Indirect করার সময় শব্দ ধরে ধরে বদলানো হয় না। হলুদ লাইনটা পড়ো। নিচের দাগ দেওয়া বাক্যটা দেখো, confirmed দিয়ে কথাটা কেমন গুছিয়ে আছে। বইয়ের বাক্যে she শব্দটা বাদ পড়েছে। তুমি লেখার সময় she বসাবে।",
+      "frames": 679,
+      "img": "book/p208.jpg",
+      "ar": 0.7632,
+      "pdf": 208
+    },
+    {
+      "type": "points",
+      "head": "ঝালাইয়ের পাঁচটা চাবি",
+      "items": [
+        "একই বক্তা কথা যোগ করলে: added, also said",
+        "ইচ্ছা বা আশা থাকলে: desired, hoped",
+        "Let দিয়ে শুরু হলে সাধারণত: proposed",
+        "আনন্দ বা দুঃখের বিস্ময়ে: exclaimed in joy/sorrow",
+        "সাধারণ সত্যে verb সবসময় বদলায় না"
+      ],
+      "vo": "বইয়ের বাইরে কিছু চাবি দিই। একই বক্তা কথা যোগ করলে added লেখো, মানে সে আরও বলল। কারও ইচ্ছা বা আশা থাকলে desired বা hoped। Let দিয়ে শুরু হলে proposed, মানে প্রস্তাব। আনন্দ বা দুঃখে হঠাৎ বিস্ময় হলে exclaimed। আর মনে রেখো, সাধারণ সত্য হলে verb সবসময় পাল্টায় না। যেমন Mongolia doesn't have monsoon rain, এটা ঠিক এভাবেই থাকে।",
+      "frames": 815
+    },
+    {
+      "type": "memory",
+      "head": "মনে রাখার চাবি",
+      "big": "Tell = কাকে বলা · Said = কী বলা",
+      "lines": [
+        "told Rafi to come — tell-এর পরে শ্রোতা বসে",
+        "said that… — said দিয়ে শুধু কথাটা ধরো"
+      ],
+      "vo": "একটা চাবি দিই। Tell মানে কাকে বলা, তাই tell-এর পরে শ্রোতার নাম বসে। Said মানে শুধু কী বলা, তাই said দিয়ে কথাটা ধরো। এই দুটো মনে রাখলে অনেক ভুল এড়িয়ে যাবে।",
+      "frames": 357
+    },
+    {
+      "type": "steps",
+      "head": "উদাহরণ — গল্প নতুন করে লেখা",
+      "given": "মা: 'Come home before dark. Don't play in the field.' রফি: 'I'm coming soon.'",
+      "lines": [
+        {
+          "t": "দুটো উক্তি আলাদা — আদেশ আর উত্তর",
+          "why": "আগে ভাগ করো"
+        },
+        {
+          "t": "Come → told Rafi to come",
+          "why": "আদেশে tell + object + to"
+        },
+        {
+          "t": "Don't play → not to play",
+          "why": "নেতিবাচক আদেশে not to"
+        },
+        {
+          "t": "Rafi promised that he was coming soon.",
+          "why": "উত্তরের ভাব promised; I'm → was"
+        }
+      ],
+      "vo": "উদাহরণটা দেখো। মা দুটো কথা বললেন: তাড়াতাড়ি ফেরা, আর মাঠে না খেলা। প্রথমটা আদেশ, তাই tell দিয়ে লিখি, told Rafi to come home। দ্বিতীয়টা নেতিবাচক, তাই not to play। রফি উত্তরে একটা কথা দিল, তাই promised বসালাম। শুধু said লিখলে ভাবটা হারিয়ে যেত।",
+      "frames": 622
+    },
+    {
+      "type": "mistake",
+      "head": "সাবধান!",
+      "wrong": "Mother said Rafi come home.",
+      "right": "Mother told Rafi to come home.",
+      "why": "আদেশে said নয়; tell + কাকে + to + মূল ধাতু",
+      "vo": "সাবধান! অনেকে আদেশ শুনলেই said লিখে বসে। Mother said Rafi come home, এটা ভুল। কাকে বলা হলো, সেটা tell দিয়ে ধরো। আর come-এর আগে to বসাও, তারপর মূল ধাতু।",
+      "frames": 379
+    },
+    {
+      "type": "story",
+      "title": "মুন্নি আর ভাইয়ার কথা",
+      "kind": "fiction",
+      "panels": [
+        {
+          "text": "সকালে মুন্নি চা খাচ্ছিল। ভাইয়া ফোনে বলল, 'আমি আজ লাইব্রেরিতে যাব।'",
+          "draw": [
+            "phone"
+          ]
+        },
+        {
+          "text": "মুন্নি মাকে গিয়ে বলল, ভাইয়া আজ যাবে, আর আমাকেও যেতে বলেছে।",
+          "draw": "person"
+        },
+        {
+          "text": "মা বললেন, 'আগে বাড়ির কাজ শেষ করো।'",
+          "draw": [
+            "book",
+            "home"
+          ]
+        }
+      ],
+      "lesson": "ভাব ধরে কথা বলা আর আদেশে tell + object + to — স্বাভাবিক রূপান্তরের দুই চাবি",
+      "lessonAt": 0.8,
+      "vo": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। এটা একটা কাল্পনিক গল্প, কিন্তু এমন ঘটনা তোমার আশেপাশেই ঘটতে পারে। মুন্নি ভাইয়ার কথা মাকে হুবহু বলেনি, ভাবটা গুছিয়ে বলেছে। গল্পটা থেকে কী পেলাম? ভাব ধরে কথা বলা, আর আদেশে tell দিয়ে to বসানো।",
+      "frames": 552
+    },
+    {
+      "type": "quizQ",
+      "q": "Mother ___ home early. ('Come home early' — আদেশ)",
+      "o": [
+        "said Rafi come",
+        "told that come",
+        "told Rafi to come",
+        "told Rafi to came"
+      ],
+      "a": 2,
+      "hold": 150,
+      "vo": "এবার তোমার পালা। মা রফিকে বললেন, 'তাড়াতাড়ি বাড়ি ফিরো।' এটা আদেশ। চারটা অপশনের মধ্যে সঠিকটা খোঁজো। ভাবার জন্য একটু সময় নাও।",
+      "frames": 295
+    },
+    {
+      "type": "quizA",
+      "q": "Mother ___ home early. ('Come home early' — আদেশ)",
+      "o": [
+        "said Rafi come",
+        "told that come",
+        "told Rafi to come",
+        "told Rafi to came"
+      ],
+      "a": 2,
+      "ex": "আদেশ → tell + object + to + মূল ধাতু (come)",
+      "vo": "সঠিক উত্তর তৃতীয়, told Rafi to come। Said দিয়ে আদেশ লিখলে ভুল। to-র পরে came নয়, মূল ধাতু come বসে।",
+      "frames": 270
+    },
+    {
+      "type": "recap",
+      "items": [
+        "আদেশে: tell + object + to + মূল ধাতু",
+        "প্রস্তাবে: proposed · ইচ্ছায়: desired, hoped",
+        "কথা যোগ করলে: added · আনন্দে বিস্ময়: exclaimed",
+        "শব্দ নয়, ভাব ধরে লেখো — যান্ত্রিক নয়"
+      ],
+      "vo": "আজ শিখলাম: আদেশে tell, প্রস্তাবে proposed, কথা যোগ করতে added। সবচেয়ে বড় কথা, শব্দ ধরে ধরে নয়, ভাব ধরে লেখা। পরের পাঠে অধ্যায়ের যাচাই আর সৃজনশীল অনুশীলন।",
+      "frames": 422
+    }
+  ],
+  "page": {
+    "lede": "এই পাঠ শেষে তুমি Direct speech-কে শব্দ ধরে না বদলে, ভাব ঠিক রেখে স্বাভাবিক Indirect speech লিখতে পারবে।",
+    "explain": [
+      "Direct থেকে Indirect করার মূল ফারাক তোমরা আগেই জানো: উদ্ধৃতি চিহ্ন সরে যায়, reporting verb বসে, tense আর pronoun বদলায়। কিন্তু প্রতিটা শব্দ ধরে ধরে বদলালে কথাটা শুনতে যন্ত্রের মতো লাগে।",
+      "এই 'জোড়া লাগানোর' কাজটাকে বলে fine tuning। একই বক্তা যখন একের পর এক কথা বলে, তখন সব আলাদা বাক্য না লিখে একটা verb দিয়ে কথাগুলো গুছিয়ে নাও। যেমন 'She confirmed that she would go as she was free in the evening.'",
+      "ইচ্ছা বোঝাতে desired বা hoped, প্রস্তাব হলে proposed, আর আনন্দ বা দুঃখের বিস্ময়ে exclaimed ব্যবহার করা যায়। নতুন শব্দ বসানো মানে শুধু মজা নয়, অর্থ আরও স্পষ্ট করা।",
+      "সাবধান, ফাইন টিউনিং মানে নিয়ম ভাঙা নয়। সাধারণ সত্য হলে verb বদলায় না। Pronoun ও tense-এর মূল নিয়ম ঠিক রাখতে হবে।",
+      "গল্প লেখার সময় (story rewriting) এই কৌশল সবচেয়ে কাজে লাগে। একটা অনুচ্ছেদে অনেক উক্তি থাকলে সবকিছু একবারে না বলে ভাব ধরে গুছিয়ে লেখো।"
+    ],
+    "terms": [
+      {
+        "t": "Fine tuning",
+        "d": "Direct থেকে Indirect করার সময় শুধু নিয়মমাফিক বদল নয়, ভাষাকে স্বাভাবিক ও সাবলীল করার কাজ।"
+      },
+      {
+        "t": "Reporting verb",
+        "d": "কারও কথা জানানোর জন্য ব্যবহৃত ক্রিয়া, যেমন said, told, added, proposed।"
+      },
+      {
+        "t": "Story rewriting",
+        "d": "সরাসরি কথোপকথনকে পরোক্ষ উক্তির মাধ্যমে একটা ধারাবাহিক অনুচ্ছেদে লেখা।"
+      },
+      {
+        "t": "Continuation word",
+        "d": "একই বক্তার কথা ধারাবাহিক হলে ব্যবহৃত শব্দ, যেমন also, added।"
+      }
+    ],
+    "formulas": [
+      "আদেশ: S + told + object + to + মূল ধাতু",
+      "প্রস্তাব (Let us…): S + proposed + that + S + should + মূল ধাতু"
+    ],
+    "examples": [
+      {
+        "q": "Direct: 'Let's study together tonight,' Sumi said. — পরোক্ষ উক্তি লেখো।",
+        "steps": [
+          "Let's = Let us, এটা প্রস্তাব, তাই proposed",
+          "tonight → that night (সময়ের শব্দ বদলায়)",
+          "প্রস্তাবের পরে should + মূল ধাতু study"
+        ],
+        "ans": "Sumi proposed that they should study together that night."
+      },
+      {
+        "q": "Direct: 'Oh, I have won the prize!' she said with joy.",
+        "steps": [
+          "আনন্দের বিস্ময় → exclaimed",
+          "have won → had won (present perfect → past perfect)"
+        ],
+        "ans": "She exclaimed in joy that she had won the prize."
+      }
+    ],
+    "tips": [
+      "said-এর পরে আদেশ বসালে ভুল হয়। আদেশে tell + object + to ব্যবহার করো।",
+      "একই বক্তা আরও বললে added বা also said লেখো, শুধু said বারবার নয়।",
+      "শব্দ ধরে ধরে নয়, ভাব ধরে লেখো। তবে tense আর pronoun-এর নিয়ম ঠিক রাখো।"
+    ],
+    "story": {
+      "title": "রিকশার বৃষ্টি",
+      "kind": "fiction",
+      "text": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। এটা একটা কাল্পনিক গল্প। চট্টগ্রামে ক্লাস শেষে নাদিয়া একটা রিকশায় উঠল। রিকশাচালক চাচা বললেন, 'বোন, তাড়াতাড়ি উঠে পড়ো, বৃষ্টি আসছে।' বাসায় ফিরে নাদিয়া বাবাকে বলল, চাচা বলেছেন বৃষ্টি আসছে, তাই তাড়াতাড়ি উঠতে বলেছেন। বাবা হেসে বললেন, 'ঠিক আছে, ভিজো না যেন।' গল্পটা থেকে পেলাম: আদেশ আর ভাব, দুটোই ঠিক রেখে কথা বলা যায়।",
+      "lesson": "কাউকে আদেশ শুনিয়ে বলতে হলে tell + object + to ব্যবহার হয়, আর কথার ভাব ধরে বললে কথা স্বাভাবিক শোনায়।",
+      "source": ""
+    },
+    "mcq": [
+      {
+        "q": "'I am hungry,' Rafi said. — পরোক্ষ উক্তি কোনটি?",
+        "o": [
+          "Rafi said that he is hungry.",
+          "Rafi said he hungry.",
+          "Rafi said that he was hungry.",
+          "Rafi said that I was hungry."
+        ],
+        "a": 2,
+        "ex": "present simple am → past simple was; pronoun I → he"
+      },
+      {
+        "q": "Mother said to Rafi, 'Close the door.' — পরোক্ষ উক্তি কোনটি?",
+        "o": [
+          "Mother said close the door.",
+          "Mother told to close the door.",
+          "Mother said that to close the door.",
+          "Mother told Rafi to close the door."
+        ],
+        "a": 3,
+        "ex": "আদেশ → tell + object + to + মূল ধাতু"
+      },
+      {
+        "q": "Rafi বলল, 'I'll come early.' আবার যোগ করে বলল, 'I'm also free.' — একই বক্তার দুটো কথা সবচেয়ে স্বাভাবিকভাবে কোনটিতে আছে?",
+        "o": [
+          "Rafi said that he would come early, and added that he was free.",
+          "Rafi said that he will come early and he is free.",
+          "Rafi said he come early and free.",
+          "Rafi told that he would come early."
+        ],
+        "a": 0,
+        "ex": "added দিয়ে কথা যোগ; will → would, is → was"
+      },
+      {
+        "q": "'Let us go to the river!' Rafi ___ . (প্রস্তাব বোঝাতে)",
+        "o": [
+          "exclaimed",
+          "proposed",
+          "hoped",
+          "wept"
+        ],
+        "a": 1,
+        "ex": "Let us দিয়ে শুরু হলে প্রস্তাব বোঝায় — proposed"
+      }
+    ],
+    "multi": [
+      {
+        "stmts": [
+          "said-এর পরে শ্রোতার নাম বাধ্যতামূলক",
+          "tell-এর সাথে সাধারণত শ্রোতার নাম বসে (told Rafi)",
+          "একই বক্তার কথা যোগ করলে added ব্যবহার করা যায়"
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও ii",
+          "i ও iii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "a": 2,
+        "ex": "said-এর পরে শ্রোতা বাধ্যতামূলক নয়, তাই i ভুল; ii ও iii সঠিক"
+      },
+      {
+        "stmts": [
+          "'We are hungry,' said Farhana — পরোক্ষ উক্তিতে 'we were hungry' হবে",
+          "'Mongolia has winter' — সাধারণ সত্য হলে verb অবশ্যই past-এ যাবে",
+          "'Let us run' বাক্যের পরোক্ষ উক্তিতে proposed ব্যবহার করা যায়"
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও ii",
+          "i ও iii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "a": 1,
+        "ex": "সাধারণ সত্যে verb বদলায় না, তাই ii ভুল; i ও iii সঠিক"
+      }
+    ],
+    "shared": {
+      "stem": "রিয়া তার মাকে বলল, 'আমি কাল তিনটায় বইমেলায় যাব।' মা বললেন, 'ফেরার সময় বাবার ওষুধ নিয়ে এসো।' রিয়া আরও যোগ করল, 'আমি সাতটার আগে ফিরব।'",
+      "items": [
+        {
+          "q": "মা রিয়াকে কী বললেন? (পরোক্ষ উক্তি)",
+          "o": [
+            "Mother said that Riya bring medicine.",
+            "Mother told Riya to bring medicine.",
+            "Mother asked Riya that she brings medicine.",
+            "Mother told that Riya to bring medicine."
+          ],
+          "a": 1,
+          "ex": "আদেশে tell + object + to + মূল ধাতু"
+        },
+        {
+          "q": "'সাতটার আগে ফিরব' কথাটা যোগ করে বলতে কোন verb সবচেয়ে ঠিক?",
+          "o": [
+            "added",
+            "proposed",
+            "exclaimed",
+            "desired"
+          ],
+          "a": 0,
+          "ex": "একই বক্তা আরও বললে added — She added that she would return before seven."
+        }
+      ]
+    },
+    "cq": {
+      "stem": "করিম ফোনে সাগরকে বলল, 'আমি আজ বিকেলে তোমাদের বাসায় যাব। তোমরা আমার জন্য অপেক্ষা কোরো।' সাগর বলল, 'ঠিক আছে, এসো। আমরা চা বানিয়ে রাখব।'",
+      "parts": [
+        {
+          "k": "ক",
+          "q": "Direct speech কী?",
+          "marks": 1,
+          "ans": "বক্তার হুবহু কথা উদ্ধৃতি চিহ্নের ভেতরে রাখা হয়, সেটাই Direct speech।"
+        },
+        {
+          "k": "খ",
+          "q": "said ও added-এর পার্থক্য ব্যাখ্যা করো।",
+          "marks": 2,
+          "ans": "said সাধারণ বলার শব্দ। একই বক্তা আগের কথার সাথে নতুন কথা যোগ করলে added ব্যবহার হয়, তাই কথাটা ধারাবাহিক ও স্বাভাবিক শোনায়।"
+        },
+        {
+          "k": "গ",
+          "q": "করিম সাগরকে বলল, 'Come to my house at five.' — পরোক্ষ উক্তি লেখো।",
+          "marks": 3,
+          "ans": "Karim told Sagar to come to his house at five. (আদেশ: tell + object + to + মূল ধাতু; my → his)"
+        },
+        {
+          "k": "ঘ",
+          "q": "'Sagar said that he would come.' ও 'Sagar confirmed that he would come.' — কোনটি বেশি স্বাভাবিক? তুলনা ও যুক্তিসহ লেখো।",
+          "marks": 4,
+          "ans": "তুলনা: said শুধু খবর জানায়, আর confirmed বোঝায় সাগর আগের কথা পাকা করল। সিদ্ধান্ত: করিম যখন সাগরের নিশ্চয়তা জানাচ্ছে, তখন confirmed বেশি স্বাভাবিক ও তথ্যও স্পষ্ট।"
+        }
+      ]
+    },
+    "diag": [
+      {
+        "q": "'I am tired,' she said. — পরোক্ষ উক্তি কোনটি?",
+        "o": [
+          "She said that she is tired.",
+          "She said that she was tired.",
+          "She said she tired.",
+          "She said that I was tired."
+        ],
+        "a": 1,
+        "ex": "am → was; she বদলায় না, তাই I ভুল"
+      },
+      {
+        "q": "'Where do you live?' he asked me. — He asked me ___.",
+        "o": [
+          "where did I live",
+          "that where I live",
+          "where I lived",
+          "I live where"
+        ],
+        "a": 2,
+        "ex": "প্রশ্নবোধক শব্দ থাকলে ask + object + question word + subject + verb (tense বদলায়)"
+      }
+    ]
+  },
+  "review": {
+    "checks_failed": [],
+    "blind": []
+  }
+}

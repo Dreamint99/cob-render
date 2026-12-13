@@ -1,0 +1,828 @@
+{
+  "id": "se2-c8-3",
+  "course": "এসএসসি English 2nd Paper (Grammar)",
+  "chapter": "The Preposition",
+  "lessonNo": "পাঠ ৩",
+  "title": "Preposition-এর আগে Noun, Adjective ও Verb — বহুমুখী ব্যবহার",
+  "next": "জটিল Preposition (Complex/Phrasal Preposition)",
+  "checks": [
+    [
+      "4",
+      4,
+      "পৃষ্ঠা ১২০: Above-এর উদাহরণ ৪টা"
+    ],
+    [
+      "2+2",
+      4,
+      "After: পৃষ্ঠা ১২০-এ ২টা, পৃষ্ঠা ১২১-এ ২টা"
+    ],
+    [
+      "4",
+      4,
+      "পৃষ্ঠা ১২১: Before-এর উদাহরণ ৪টা"
+    ],
+    [
+      "5",
+      5,
+      "পৃষ্ঠা ১২১: For-এর উদাহরণ ৫টা"
+    ],
+    [
+      "5",
+      5,
+      "পৃষ্ঠা ১২১: From-এর উদাহরণ ৫টা"
+    ],
+    [
+      "5",
+      5,
+      "পৃষ্ঠা ১২১: With-এর উদাহরণ ৫টা"
+    ],
+    [
+      "1+1+1",
+      3,
+      "পাঠের তিন ধরনের পূর্ববর্তী শব্দ: noun, adjective, verb"
+    ],
+    [
+      "6",
+      6,
+      "টেবিলে মোট ছয়টা preposition (above, after, before, for, from, with)"
+    ],
+    [
+      "2",
+      2,
+      "'for two hours' — সময়ের পরিমাণ দুই ঘণ্টা"
+    ],
+    [
+      "1+2+3+4",
+      10,
+      "সৃজনশীলের চার অংশের মোট নম্বর (ক ১ + খ ২ + গ ৩ + ঘ ৪)"
+    ]
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "ভাবো তো…",
+      "q": "fond-এর পরে of, না in? কে ঠিক করে?",
+      "vo": "ধরো তুমি ইংরেজি লিখছ — বিড়াল দুধ পছন্দ করে। দি ক্যাট ইজ ফন্ড, তারপর একটা ফাঁকা, তারপর মিল্ক। ফাঁকায় কোন preposition বসবে? অনেকে in লিখে ফেলে, কেউ on। একটু ভাবো, উত্তরের চাবি এই পাঠেই আছে।",
+      "frames": 504
+    },
+    {
+      "type": "title",
+      "kicker": "ইংরেজি ব্যাকরণ · অধ্যায় ৮ · The Preposition",
+      "title": "Preposition-এর আগে কে?",
+      "formula": "Noun / Adjective / Verb + Preposition",
+      "sub": "বিশেষ্য, বিশেষণ বা ক্রিয়া — কোনটার পরে কী আসে, দেখব",
+      "vo": "আজকের বিষয়: Preposition-এর আগে কোন শব্দ বসে। তিন ধরনের শব্দ — noun, adjective আর verb। আর দেখব, একই preposition কীভাবে নানা অর্থ দেয়।",
+      "frames": 359
+    },
+    {
+      "type": "predict",
+      "q": "The cat is fond ___ milk. কোন preposition?",
+      "o": [
+        "of",
+        "in",
+        "on"
+      ],
+      "a": 0,
+      "hold": 120,
+      "vo": "আগে নিজে অনুমান করো। দি ক্যাট ইজ ফন্ড আর মিল্কের মাঝখানে ফাঁকা। of, in, না on? মনে মনে একটা বেছে নাও।",
+      "frames": 267
+    },
+    {
+      "type": "grammar",
+      "head": "তিন জায়গায় একই চেহারা",
+      "rows": [
+        [
+          "The cat|s",
+          "is|v",
+          "fond|a",
+          "of|p",
+          "milk|o"
+        ],
+        [
+          "I|s",
+          "have|v",
+          "no|x",
+          "sympathy|o",
+          "for|p",
+          "her|o"
+        ],
+        [
+          "He|s",
+          "succeeded|v",
+          "in|p",
+          "solving|x",
+          "his problem|o"
+        ]
+      ],
+      "labels": [
+        "বিশেষণ + preposition",
+        "বিশেষ্য + preposition",
+        "ক্রিয়া + preposition"
+      ],
+      "notes": [
+        "fond-এর পরে of; of-এর পরে এল noun 'milk'",
+        "sympathy-এর পরে for; for-এর পরে এল pronoun 'her'",
+        "succeeded-এর পরে in; in-এর পরে এল ing-রূপ 'solving'"
+      ],
+      "lang": "en",
+      "vo": "দেখো, প্রথম লাইনে ফন্ড হলো বিশেষণ, তারপর of, আর of-এর পরে মিল্ক। তাই উত্তর of। দ্বিতীয় লাইনে সিম্প্যাথি একটা noun, তার পরে for, আর for-এর পরে her। তৃতীয় লাইনে সাকসিডেড হলো verb, তার পরে in, আর in-এর পরে সলভিং — ক্রিয়ার ing-রূপ।",
+      "frames": 632
+    },
+    {
+      "type": "points",
+      "head": "Preposition — জোড়ার রশি",
+      "items": [
+        "একটা preposition দুটো শব্দের সম্পর্ক বোঝায়",
+        "তার আগে বসে noun, adjective বা verb",
+        "তার পরে বসে noun, pronoun বা verb-ing",
+        "একই preposition নানা বাক্যে নানা অর্থ দেয়"
+      ],
+      "vo": "একটা preposition-কে ভাবো জোড়ার রশির মতো। রশি দুটো জিনিসকে বাঁধে, preposition-ও দুটো শব্দকে বাঁধে। কিন্তু উপমাটা এখানে থামে। রশি নিজে কোনো অর্থ দেয় না, preposition দেয়। তাই above, after, for — প্রতিটার নিজের মানে আছে।",
+      "frames": 534
+    },
+    {
+      "type": "table",
+      "head": "একই Preposition, ভিন্ন সম্পর্ক",
+      "cols": [
+        "Preposition",
+        "সম্পর্ক",
+        "বাক্যাংশ"
+      ],
+      "rows": [
+        [
+          "above",
+          "স্থান / মান: উপরে, বেশি",
+          "stars above the world"
+        ],
+        [
+          "after",
+          "সময়: পরে",
+          "after breakfast"
+        ],
+        [
+          "before",
+          "সময়: আগে",
+          "before lunch"
+        ],
+        [
+          "for",
+          "উদ্দেশ্য / সময়কাল",
+          "for two hours"
+        ],
+        [
+          "from",
+          "উৎস",
+          "made from coconut oil"
+        ],
+        [
+          "with",
+          "উপায় / সঙ্গী",
+          "cut with a knife"
+        ]
+      ],
+      "hlCol": 1,
+      "note": "প্রতি সারিতে একটা করে উদাহরণ; বইয়ে প্রতিটার আরও উদাহরণ আছে",
+      "vo": "খেয়াল করো, ছয়টা preposition, প্রতিটার পাশে একটা সম্পর্ক। above দিয়ে স্থান বা মান, after আর before দিয়ে সময়। for মানে জন্য, অথবা কতক্ষণ ধরে। from দেখায় উৎস, আর with দেখায় উপায়।",
+      "frames": 480
+    },
+    {
+      "type": "book",
+      "page": 120,
+      "book": "English Grammar and Composition — ৯ম-১০ম শ্রেণি",
+      "title": "The Preposition",
+      "marks": [
+        {
+          "phrase": "A preposition may be preceded by a noun, adjective or verb",
+          "kind": "hl",
+          "c": "y",
+          "note": "Preposition-এর আগে তিন শব্দের যেকোনোটা বসতে পারে",
+          "n": 1,
+          "at": 0.3,
+          "boxes": [
+            [
+              0.173,
+              0.4421,
+              0.6207,
+              0.0163
+            ]
+          ],
+          "score": 1.0
+        },
+        {
+          "phrase": "I have no sympathy for her.",
+          "kind": "underline",
+          "c": "b",
+          "note": "বিশেষ্য sympathy-এর পরে for বসেছে",
+          "n": 2,
+          "at": 0.75,
+          "boxes": [
+            [
+              0.1862,
+              0.499,
+              0.2571,
+              0.0167
+            ]
+          ],
+          "score": 0.976
+        }
+      ],
+      "vo": "তোমার English Grammar and Composition বইটা খোলো, পৃষ্ঠা একশো বিশ। দেখো, হলুদ দাগ টানা লাইনটা। এ প্রিপোজিশন মে বি প্রিসিডেড বাই আ নাউন, অ্যাডজেক্টিভ অর ভার্ব। অর্থাৎ preposition-এর আগে বিশেষ্য, বিশেষণ বা ক্রিয়া বসতে পারে। এবার নিচের লাইন — আই হ্যাভ নো সিম্প্যাথি ফর হার। সিম্প্যাথি একটা noun, তার পরে for।",
+      "frames": 741,
+      "img": "book/p125.jpg",
+      "ar": 0.7632,
+      "pdf": 125
+    },
+    {
+      "type": "steps",
+      "head": "ফাঁকা পূরণ — ধাপে ধাপে",
+      "given": "He succeeded ___ solving his problem. ফাঁকায় preposition বসাও।",
+      "lines": [
+        {
+          "t": "succeeded = ক্রিয়া (verb)",
+          "why": "আগের শব্দ কোন ধরনের?"
+        },
+        {
+          "t": "succeed → in",
+          "why": "জোড়াটা চেনা থাকলে সোজা"
+        },
+        {
+          "t": "He succeeded in solving his problem",
+          "why": "বাক্যে বসিয়ে দেখো"
+        },
+        {
+          "t": "উত্তর: in",
+          "why": "অর্থ মেলে — সমস্যার সমাধান"
+        }
+      ],
+      "vo": "দ্বিতীয় উদাহরণ, ফাঁকা পূরণ। প্রথমে দেখো succeeded একটা ক্রিয়া। তারপর মনে করো, succeed-এর সাথে কোন preposition যায়? in। শেষে বাক্যে বসাও। in-এর পরে solving, সেটা ক্রিয়ার ing-রূপ — preposition-এর পরে সাধারণত verb-ing আসে।",
+      "frames": 540
+    },
+    {
+      "type": "mistake",
+      "head": "সাবধান!",
+      "wrong": "I am fond on music.",
+      "right": "I am fond [g:of] music.",
+      "why": "fond-এর সাথে of-ই যায়; on বা in নয়। শব্দ-জোড়া ভাঙলে বাক্য ভুল।",
+      "vo": "সাবধান! অনেকে ভাবে on-ও তো preposition, তাই চললে চলুক। না। fond-এর সাথে of-ই যায়। I am fond on music লিখলে শব্দ-জোড়া ভেঙে যায়। সঠিক হবে: I am fond of music।",
+      "frames": 414
+    },
+    {
+      "type": "memory",
+      "head": "মনে রাখার চাবি",
+      "big": "বিড়াল দুধের দিকে ঝুঁকে — fond of milk",
+      "lines": [
+        "ছবি বানাও: বিড়াল, বাটি, দুধ",
+        "শব্দ আর preposition একসাথে এক জোড়া"
+      ],
+      "vo": "একটা ছবি মনে আনো: একটা বিড়াল দুধের বাটির দিকে ঝুঁকে আছে। ঝোঁকটাই fond, আর তার সাথে of, তারপর দুধ। শব্দ আর preposition একসাথে একটা জোড়া। জোড়াগুলো আলাদা করে না মুখস্থ করে ছবি বানালে মনে থাকে।",
+      "frames": 502
+    },
+    {
+      "type": "story",
+      "title": "রহিমের ইংরেজি খাতা",
+      "kind": "fiction",
+      "panels": [
+        {
+          "text": "রহিম খাতায় লিখল: I am fond on football.",
+          "draw": [
+            "person",
+            "book"
+          ]
+        },
+        {
+          "text": "স্যার বললেন, fond-এর সাথে of যায়।",
+          "draw": [
+            "check"
+          ]
+        },
+        {
+          "text": "বাসস্টপে বলল: I have been waiting for two hours.",
+          "draw": [
+            "clock",
+            "person"
+          ]
+        },
+        {
+          "text": "একই for, অথচ অর্থ আলাদা। চাবি: আগের শব্দ আর অর্থ।",
+          "draw": [
+            "question",
+            "bulb"
+          ]
+        }
+      ],
+      "lesson": "একই for কখনো জন্য, কখনো সময়কাল — অর্থ দেখে বাছো",
+      "lessonAt": 0.8,
+      "vo": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। এটা একটা কাল্পনিক গল্প, চরিত্রগুলোও বানানো। রহিম খাতায় লিখেছিল fond on football, স্যার শুধরে দিলেন fond of। পরদিন বাসস্টপে সে বলল, I have been waiting for two hours — এখানে for মানে কতক্ষণ। গল্পটা বলছে, একই for কখনো জন্য, কখনো সময়কাল; বাছার চাবি আগের শব্দ আর বাক্যের অর্থ।",
+      "frames": 798
+    },
+    {
+      "type": "khata",
+      "stem": "সুমনের খাতা: 'He is fond to football.' 'My brother depends to me.' 'My mother is angry on me.' — এখানে কোথায় ভুল?",
+      "parts": [
+        {
+          "k": "ক",
+          "m": 1,
+          "q": "fond-এর পরে সঠিক preposition কোনটি?",
+          "lines": [
+            {
+              "t": "উত্তর: of (fond of football)",
+              "k": "ans",
+              "tick": 1
+            }
+          ]
+        },
+        {
+          "k": "খ",
+          "m": 2,
+          "q": "'angry on me' কেন ভুল? সঠিক শব্দ কী?",
+          "lines": [
+            {
+              "t": "on ভুল, angry-এর সাথে with যায়",
+              "tick": 1
+            },
+            {
+              "t": "উত্তর: angry with me",
+              "k": "ans",
+              "tick": 1
+            }
+          ]
+        },
+        {
+          "k": "গ",
+          "m": 3,
+          "q": "'He succeeded ___ passing the test' — ফাঁকা পূরণ করো ও ধাপে দেখাও।",
+          "lines": [
+            {
+              "t": "প্রদত্ত,",
+              "k": "label"
+            },
+            {
+              "t": "He succeeded ___ passing the test"
+            },
+            {
+              "t": "আমরা জানি,",
+              "k": "label"
+            },
+            {
+              "t": "verb + preposition + verb-ing",
+              "k": "box",
+              "tick": 1
+            },
+            {
+              "t": "succeed + in + passing",
+              "tick": 1
+            },
+            {
+              "t": "উত্তর: in",
+              "k": "ans",
+              "tick": 1
+            }
+          ],
+          "miss": {
+            "line": 3,
+            "t": "সূত্র (box) না লিখলে এখানে নম্বর কাটে"
+          }
+        },
+        {
+          "k": "ঘ",
+          "m": 4,
+          "q": "'My brother depends ___ me' — on না to? যুক্তি ও তুলনা দাও।",
+          "lines": [
+            {
+              "t": "যুক্তি: depend-এর সাথে on যায়",
+              "tick": 1
+            },
+            {
+              "t": "তুলনা: to দিক বোঝায়, on নির্ভরতা",
+              "tick": 1
+            },
+            {
+              "t": "সিদ্ধান্ত: on ঠিক, to ভুল",
+              "k": "ans",
+              "tick": 2
+            }
+          ],
+          "miss": {
+            "line": 1,
+            "t": "তুলনা না লিখলে এখানে নম্বর কাটে"
+          }
+        }
+      ],
+      "key": {
+        "title": "যেকোনো প্রশ্নে খাটে",
+        "items": [
+          "আগের শব্দ কোন ধরনের? noun, adj না verb?",
+          "জোড়াটা মেলাও: fond of, succeed in, angry with",
+          "preposition-এর পরে noun, pronoun বা verb-ing",
+          "বাক্যের অর্থ মেলে কিনা দেখো, তারপর বসাও"
+        ],
+        "at": 0.84
+      },
+      "vo": "এবার খাতায় লেখার ধাপ দেখো। ক-তে এক নম্বর, সোজা উত্তর। খ-তে দুই নম্বর, ভুল ধরে শুধরাতে হবে। গ-তে প্রদত্ত লিখে, সূত্র দেখিয়ে, তারপর উত্তর। ঘ-তে যুক্তি, তুলনা, সবশেষে সিদ্ধান্ত।",
+      "frames": 522
+    },
+    {
+      "type": "quizQ",
+      "q": "She cut the bread ___ a knife.",
+      "o": [
+        "after",
+        "above",
+        "before",
+        "with"
+      ],
+      "a": 3,
+      "hold": 150,
+      "vo": "এবার তোমার পালা। শি কাট দি ব্রেড — ফাঁকায় কোন preposition? আফটার, অ্যাবাভ, বিফোর, না উইথ? উত্তরের আগে একটু ভাবো। ছুরি দিয়ে কাটা মানে কী বোঝায়, সেটা মনে করো।",
+      "frames": 387
+    },
+    {
+      "type": "quizA",
+      "q": "She cut the bread ___ a knife.",
+      "o": [
+        "after",
+        "above",
+        "before",
+        "with"
+      ],
+      "a": 3,
+      "ex": "cut ... with a knife — 'with' উপায় বোঝায়",
+      "vo": "সঠিক উত্তর ঘ, with। with a knife মানে ছুরি দিয়ে — উপায় বোঝায়। after সময়ের পরে, above উপরে, before আগে। এখানে তিনটার কোনোটাই মেলে না।",
+      "frames": 394
+    },
+    {
+      "type": "recap",
+      "items": [
+        "Noun, adjective বা verb-এর পরে preposition আসে",
+        "জোড়া করে মুখস্থ: fond of, succeed in, angry with",
+        "একই for কখনো জন্য, কখনো সময়কাল",
+        "preposition-এর পরে বসে noun, pronoun বা verb-ing"
+      ],
+      "vo": "আজ চারটা কথা মনে রাখো। আগে noun, adjective বা verb, তারপর preposition। জোড়া করে মুখস্থ করো: fond of, succeed in, angry with। একই for কখনো জন্য, কখনো সময়কাল। আর preposition-এর পরে বসে noun, pronoun বা verb-ing।",
+      "frames": 568
+    }
+  ],
+  "page": {
+    "lede": "এই পাঠ শেষে তুমি noun, adjective আর verb-এর পরে কোন preposition বসে তা চিনবে, আর একই preposition-এর নানা অর্থ বাক্য দেখে বুঝবে।",
+    "explain": [
+      "ধরো তুমি লিখছ — 'আমি তোমার জন্য অপেক্ষা করছি।' বা 'সে ফুটবল পছন্দ করে।' ইংরেজিতে এই অর্থগুলো বোঝাতে যে preposition বসে, তার আগের শব্দটাই অনেকাংশে ঠিক করে দেয় কোনটা বসবে।",
+      "পাঠ্যবইয়ের নিয়ম সোজা: preposition-এর আগে একটা noun, adjective বা verb থাকতে পারে। যেমন sympathy (noun) — for; fond (adjective) — of; succeeded (verb) — in।",
+      "এই জোড়াগুলো সাধারণত নির্দিষ্ট। 'fond on' বললে মানে কিছুটা বোঝা গেলেও ইংরেজির নিয়মে সেটা ভুল। তাই শব্দের সাথে preposition একসাথে মনে রাখো।",
+      "আরেকটা বড় কথা: একই preposition ভিন্ন বাক্যে ভিন্ন সম্পর্ক বোঝায়। above কখনো উপরে, কখনো বেশি, আবার 'his honesty is above suspicion'-এ মানে সন্দেহের ঊর্ধ্বে। বইয়ে প্রতিটা শব্দের কয়েকটা অর্থ দেওয়া আছে।"
+    ],
+    "terms": [
+      {
+        "t": "Preposition",
+        "d": "একটা শব্দ বা শব্দগুচ্ছ, যা সাধারণত একটা noun বা noun-এর মতো কিছুর আগে বসে এবং বাক্যের অন্য শব্দের সাথে তার সম্পর্ক দেখায়।"
+      },
+      {
+        "t": "Noun + Preposition",
+        "d": "বিশেষ্যের পরে কোন preposition আসবে, তা ওই শব্দ দেখে ঠিক হয়; যেমন sympathy for।"
+      },
+      {
+        "t": "Adjective + Preposition",
+        "d": "বিশেষণের পরে বসা preposition; যেমন fond of, angry with।"
+      },
+      {
+        "t": "Verb + Preposition",
+        "d": "ক্রিয়ার পরে বসা preposition, যা ক্রিয়াটাকে বাক্যের অন্য অংশের সাথে জোড়ে; যেমন succeed in, depend on।"
+      },
+      {
+        "t": "একাধিক অর্থ",
+        "d": "একই preposition বাক্যের প্রসঙ্গ বদলালে ভিন্ন সম্পর্ক বোঝায়; যেমন for-এর জন্য ও for-এর সময়কাল।"
+      }
+    ],
+    "formulas": [
+      "Noun / Adjective / Verb + Preposition + Noun / Pronoun / verb-ing",
+      "for + সময়ের দৈর্ঘ্য = for two hours"
+    ],
+    "examples": [
+      {
+        "q": "ফাঁকা পূরণ করো: I am angry ___ my brother.",
+        "steps": [
+          "angry একটা বিশেষণ",
+          "বিশেষণের সাথে with যায়, তাই with বসাই",
+          "বাক্য: I am angry with my brother.",
+          "with my brother — preposition + pronoun/noun"
+        ],
+        "ans": "with"
+      },
+      {
+        "q": "দুটো বাক্যে for-এর সম্পর্ক কী? (ক) We waited for two hours. (খ) We bought a gift for you.",
+        "steps": [
+          "(ক) 'for two hours' — কতক্ষণ, তাই সময়কাল",
+          "(খ) 'a gift for you' — কার জন্য, তাই উদ্দেশ্য বা প্রাপক",
+          "একই শব্দ, দুই সম্পর্ক — বাক্যের অর্থ দেখে ঠিক করি"
+        ],
+        "ans": "(ক) সময়কাল, (খ) উদ্দেশ্য বা প্রাপক"
+      }
+    ],
+    "tips": [
+      "'fond on' বা 'depend to' দেখলে ভুলটা ধরো — মনে রাখো fond of, depend on।",
+      "Preposition-এর পরে verb এলে ing-রূপ নাও: succeed in solving, 'succeed in solve' ভুল।",
+      "একই preposition কোন অর্থে, তা আগের শব্দ আর বাক্যের অর্থ মিলিয়ে ঠিক করো।"
+    ],
+    "story": {
+      "title": "রহিমের ইংরেজি খাতা",
+      "kind": "fiction",
+      "text": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। এটা একটা কাল্পনিক গল্প, চরিত্রগুলোও বানানো। ক্লাস নাইনের রহিম খাতায় লিখেছিল fond on football। স্যার শুধরে দিলেন, fond-এর সাথে of যায়। পরদিন বাসস্টপে সে বন্ধু করিমকে বলল, I have been waiting for two hours। এখানে for মানে কতক্ষণ ধরে। গল্প থেকে বোঝা গেল, একই for কখনো জন্য, কখনো সময়কাল। preposition বাছার চাবি হলো আগের শব্দ আর বাক্যের অর্থ।",
+      "lesson": "একই for কখনো জন্য, কখনো সময়কাল — তাই আগের শব্দ আর অর্থ দেখে বাছতে হয়।",
+      "source": ""
+    },
+    "mcq": [
+      {
+        "q": "I depend ___ my father.",
+        "o": [
+          "in",
+          "on",
+          "of",
+          "to"
+        ],
+        "a": 1,
+        "ex": "depend-এর সাথে on যায়; depend in, depend of, depend to ভুল।"
+      },
+      {
+        "q": "He ___ in passing the exam.",
+        "o": [
+          "depended",
+          "apologized",
+          "succeeded",
+          "borrowed"
+        ],
+        "a": 2,
+        "ex": "succeed in + verb-ing; depend-এর সাথে on, apologize-এর সাথে to/for, borrow-এর সাথে from যায়।"
+      },
+      {
+        "q": "'I bought this bag for two hundred taka.' — এখানে for মানে কী?",
+        "o": [
+          "দাম বা বিনিময়",
+          "সময়ের দৈর্ঘ্য",
+          "উৎস",
+          "উপায়"
+        ],
+        "a": 0,
+        "ex": "দুইশো টাকা দিয়ে কিনেছি — for এখানে মূল্য বা বিনিময় বোঝায়।"
+      },
+      {
+        "q": "কোন বাক্যে before সময় বোঝায়?",
+        "o": [
+          "They stood before the headmaster.",
+          "The drama was staged before a large audience.",
+          "He saw me before lunch.",
+          "Here is a gift for you."
+        ],
+        "a": 2,
+        "ex": "lunch একটা সময়; তাই before এখানে সময়ের আগে বোঝায়।"
+      }
+    ],
+    "multi": [
+      {
+        "stmts": [
+          "বিশেষণের পরে of, with ইত্যাদি preposition বসতে পারে",
+          "Preposition-এর পরে সবসময় verb-এর মূল রূপ (go, solve) বসে",
+          "একই preposition ভিন্ন বাক্যে ভিন্ন অর্থ দিতে পারে"
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও ii",
+          "i ও iii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "a": 1,
+        "ex": "ii ভুল: preposition-এর পরে noun, pronoun বা verb-ing বসে, মূল রূপ নয়।"
+      },
+      {
+        "stmts": [
+          "Verb-এর পরে কখনো preposition বসে না",
+          "'Angry' একটা বিশেষণ, এর সাথে with বসতে পারে",
+          "'For two hours'-এ for সময়কাল বোঝায়"
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও ii",
+          "i ও iii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "a": 2,
+        "ex": "i ভুল: succeed in, depend on — verb-এর পরেও preposition নিয়মিত বসে।"
+      }
+    ],
+    "shared": {
+      "stem": "রাফি একটা বাক্য লিখেছে: 'I have been waiting for two hours.' 'I am fond of cricket.' 'He succeeded in the test.' তিনটা বাক্যই ইংরেজি নিয়ম মেনে লেখা।",
+      "items": [
+        {
+          "q": "বাক্যগুলোতে for কোন সম্পর্ক বোঝায়?",
+          "o": [
+            "সময়কাল (কতক্ষণ)",
+            "উৎস",
+            "উপায়",
+            "স্থান"
+          ],
+          "a": 0,
+          "ex": "for two hours — কতক্ষণ ধরে অপেক্ষা, তাই সময়কাল।"
+        },
+        {
+          "q": "বাক্যগুলোর কোন শব্দটি বিশেষণ?",
+          "o": [
+            "waiting",
+            "fond",
+            "succeeded",
+            "cricket"
+          ],
+          "a": 1,
+          "ex": "fond একটা বিশেষণ; waiting ও succeeded ক্রিয়া, cricket বিশেষ্য।"
+        }
+      ]
+    },
+    "cq": {
+      "stem": "রাফি ও করিম একটা ইংরেজি বিতর্কের প্রস্তুতি নিচ্ছে। রাফি লিখেছে: 'He is fond to debate.' করিম লিখেছে: 'He succeeded on the round.' শিক্ষক বললেন, দুটো বাক্যেই preposition ভুল।",
+      "parts": [
+        {
+          "k": "ক",
+          "q": "'fond'-এর পরে সঠিক preposition কোনটি?",
+          "marks": 1,
+          "ans": "of (fond of)।"
+        },
+        {
+          "k": "খ",
+          "q": "করিমের বাক্যের ভুল কী? সঠিক রূপ লেখো।",
+          "marks": 2,
+          "ans": "succeeded on ভুল, কারণ succeed-এর সাথে in যায়। সঠিক বাক্য: He succeeded in the round। এখানে ক্রিয়ার সাথে preposition-এর জোড়া ভাঙায় ভুল হয়েছে।"
+        },
+        {
+          "k": "গ",
+          "q": "'He succeeded ___ passing the test' — ফাঁকা পূরণ করো ও কারণ দেখাও।",
+          "marks": 3,
+          "ans": "প্রদত্ত: He succeeded ___ passing the test। আমরা জানি: succeed + in + verb-ing। সমাধান: succeed-এর সাথে in যায়, তারপর passing (ing-রূপ)। উত্তর: in।"
+        },
+        {
+          "k": "ঘ",
+          "q": "'We bought this bag for two hundred taka' এবং 'We have waited for two hours' — দুই for-এর সম্পর্ক তুলনা করে যুক্তিসহ লেখো।",
+          "marks": 4,
+          "ans": "তুলনা: প্রথম বাক্যে for মূল্য বা বিনিময় বোঝায়, দ্বিতীয়টিতে কতক্ষণ। যুক্তি: 'two hundred taka' দাম, 'two hours' সময়ের দৈর্ঘ্য। সিদ্ধান্ত: একই for, কিন্তু সম্পর্ক আলাদা — বাক্যের অর্থ দেখে বাছতে হয়।"
+        }
+      ]
+    },
+    "diag": [
+      {
+        "q": "'Preposition' সাধারণত কোন শব্দের আগে বসে?",
+        "o": [
+          "noun বা noun-এর মতো শব্দ",
+          "verb-এর মূল রূপ",
+          "adjective-এর পরে কখনো না",
+          "সবসময় বাক্যের শেষে"
+        ],
+        "a": 0,
+        "ex": "Preposition একটা noun বা noun-এর কাজ করা কিছুর আগে বসে।"
+      },
+      {
+        "q": "'Succeed' শব্দটা কোন ধরনের?",
+        "o": [
+          "বিশেষ্য",
+          "preposition",
+          "বিশেষণ",
+          "ক্রিয়া"
+        ],
+        "a": 3,
+        "ex": "Succeed একটা ক্রিয়া (verb); এর পরে in বসে।"
+      }
+    ]
+  },
+  "review": {
+    "checks_failed": [
+      "page.mcq must be 4 valid MCQs",
+      "page.multi must be 2 valid i/ii/iii MCQs",
+      "page.shared must have 2 valid items",
+      "page.diag must be 2 valid MCQs"
+    ],
+    "blind": [
+      {
+        "where": "mcq:0",
+        "q": "I depend ___ my father.",
+        "o": [
+          "in",
+          "on",
+          "of",
+          "to"
+        ],
+        "writer": "on",
+        "checker": 1
+      },
+      {
+        "where": "mcq:1",
+        "q": "He ___ in passing the exam.",
+        "o": [
+          "depended",
+          "apologized",
+          "succeeded",
+          "borrowed"
+        ],
+        "writer": "succeeded",
+        "checker": 2
+      },
+      {
+        "where": "mcq:2",
+        "q": "'I bought this bag for two hundred taka.' — এখানে for মানে কী?",
+        "o": [
+          "দাম বা বিনিময়",
+          "সময়ের দৈর্ঘ্য",
+          "উৎস",
+          "উপায়"
+        ],
+        "writer": "দাম বা বিনিময়",
+        "checker": 0
+      },
+      {
+        "where": "mcq:3",
+        "q": "কোন বাক্যে before সময় বোঝায়?",
+        "o": [
+          "They stood before the headmaster.",
+          "The drama was staged before a large audience.",
+          "He saw me before lunch.",
+          "Here is a gift for you."
+        ],
+        "writer": "He saw me before lunch.",
+        "checker": 2
+      },
+      {
+        "where": "multi:0",
+        "q": "i. বিশেষণের পরে of, with ইত্যাদি preposition বসতে পারে\nii. Preposition-এর পরে সবসময় verb-এর মূল রূপ (go, solve) বসে\niii. একই preposition ভিন্ন বাক্যে ভিন্ন অর্থ দিতে পারে\nনিচের কোনটি সঠিক?",
+        "o": [
+          "i ও ii",
+          "i ও iii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "writer": "i ও iii",
+        "checker": 1
+      },
+      {
+        "where": "multi:1",
+        "q": "i. Verb-এর পরে কখনো preposition বসে না\nii. 'Angry' একটা বিশেষণ, এর সাথে with বসতে পারে\niii. 'For two hours'-এ for সময়কাল বোঝায়\nনিচের কোনটি সঠিক?",
+        "o": [
+          "i ও ii",
+          "i ও iii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "writer": "ii ও iii",
+        "checker": 2
+      },
+      {
+        "where": "shared:0",
+        "q": "রাফি একটা বাক্য লিখেছে: 'I have been waiting for two hours.' 'I am fond of cricket.' 'He succeeded in the test.' তিনটা বাক্যই ইংরেজি নিয়ম মেনে লেখা।\nবাক্যগুলোতে for কোন সম্পর্ক বোঝায়?",
+        "o": [
+          "সময়কাল (কতক্ষণ)",
+          "উৎস",
+          "উপায়",
+          "স্থান"
+        ],
+        "writer": "সময়কাল (কতক্ষণ)",
+        "checker": 0
+      },
+      {
+        "where": "shared:1",
+        "q": "রাফি একটা বাক্য লিখেছে: 'I have been waiting for two hours.' 'I am fond of cricket.' 'He succeeded in the test.' তিনটা বাক্যই ইংরেজি নিয়ম মেনে লেখা।\nবাক্যগুলোর কোন শব্দটি বিশেষণ?",
+        "o": [
+          "waiting",
+          "fond",
+          "succeeded",
+          "cricket"
+        ],
+        "writer": "fond",
+        "checker": 1
+      },
+      {
+        "where": "diag:0",
+        "q": "'Preposition' সাধারণত কোন শব্দের আগে বসে?",
+        "o": [
+          "noun বা noun-এর মতো শব্দ",
+          "verb-এর মূল রূপ",
+          "adjective-এর পরে কখনো না",
+          "সবসময় বাক্যের শেষে"
+        ],
+        "writer": "noun বা noun-এর মতো শব্দ",
+        "checker": 0
+      },
+      {
+        "where": "diag:1",
+        "q": "'Succeed' শব্দটা কোন ধরনের?",
+        "o": [
+          "বিশেষ্য",
+          "preposition",
+          "বিশেষণ",
+          "ক্রিয়া"
+        ],
+        "writer": "ক্রিয়া",
+        "checker": 3
+      }
+    ],
+    "judged": true,
+    "judge": {
+      "kept": 10,
+      "fixed": [],
+      "open": []
+    }
+  }
+}

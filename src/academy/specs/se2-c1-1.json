@@ -1,0 +1,624 @@
+{
+  "id": "se2-c1-1",
+  "course": "এসএসসি English 2nd Paper (Grammar)",
+  "chapter": "The Noun",
+  "lessonNo": "পাঠ ১",
+  "title": "পাঠ ১: বিশেষ্যের পরিচয় ও প্রকারভেদ — Proper, Common, Collective, Material, Abstract",
+  "next": "পাঠ ২: Number — Singular ও Plural গঠন",
+  "checks": [
+    [
+      "5",
+      5,
+      "পাঠ্যবইয়ে noun-এর প্রকার পাঁচটি: Proper, Common, Collective, Material, Abstract"
+    ],
+    [
+      "5",
+      5,
+      "Activity 1 অনুচ্ছেদের proper noun: Rajshahi, Bangladesh, Padma, Alamgir, English"
+    ],
+    [
+      "4",
+      4,
+      "প্রতিটি বহুনির্বাচনি প্রশ্নে ঠিক ৪টি অপশন"
+    ],
+    [
+      "2",
+      2,
+      "shared অনুচ্ছেদে proper noun: Rahim, Dhaka"
+    ],
+    [
+      "3",
+      3,
+      "cq (গ): material noun — rice, oil, salt"
+    ],
+    [
+      "3",
+      3,
+      "cq (ক): proper noun — Nasima, Sohel, Sirajganj"
+    ],
+    [
+      "1+2+3+4",
+      10,
+      "সৃজনশীল প্রশ্নের মোট নম্বর: ক(১) + খ(২) + গ(৩) + ঘ(৪)"
+    ]
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "ভাবো তো…",
+      "q": "'ঢাকা', 'বই', 'সাহস' — তিনটাই noun, কিন্তু একই রকম কি?",
+      "vo": "ভাবো তো, ঢাকা, বই আর সাহস। তিনটাই তো নাম। তবু কি এগুলো একই রকম? ঢাকা একটা নির্দিষ্ট শহর। বই যেকোনো বইয়ের নাম। আর সাহস তো হাতে ধরা যায় না। ইংরেজির এই ভাগগুলোই আজ শিখব।",
+      "frames": 465
+    },
+    {
+      "type": "title",
+      "kicker": "English Grammar · The Noun",
+      "title": "বিশেষ্যের পরিচয় ও প্রকারভেদ",
+      "sub": "নাম দেয় যে শব্দ — তার পাঁচ রকম চেহারা",
+      "vo": "আজকের পাঠ বিশেষ্য, ইংরেজিতে noun। Noun মানে নাম বোঝায় এমন শব্দ। নাম কখনো একজন মানুষের, কখনো একটা জায়গার, কখনো একটা গুণের। আজ দেখব সেই নামগুলো পাঁচ ভাগে কীভাবে ভাগ হয়।",
+      "frames": 454
+    },
+    {
+      "type": "predict",
+      "q": "নিচের কোনটি noun?",
+      "o": [
+        "quickly",
+        "beautifully",
+        "Rajshahi"
+      ],
+      "a": 2,
+      "hold": 120,
+      "vo": "আগে নিজে অনুমান করো। তিনটা শব্দের মধ্যে কোনটা noun? মনে মনে একটা বেছে নাও, তারপর পরের দৃশ্যে মিলিয়ে দেখো।",
+      "frames": 235
+    },
+    {
+      "type": "table",
+      "head": "শব্দ দেখে ধরন চেনো",
+      "cols": [
+        "শব্দ",
+        "ধরন"
+      ],
+      "rows": [
+        [
+          "quickly",
+          "ক্রিয়াবিশেষণ"
+        ],
+        [
+          "beautifully",
+          "ক্রিয়াবিশেষণ"
+        ],
+        [
+          "Rajshahi",
+          "Proper noun"
+        ]
+      ],
+      "hlRow": 2,
+      "note": "নাম বোঝালে তবেই noun",
+      "vo": "দেখো, quickly আর beautifully দুটোই কাজ কেমন হয় তা বোঝায়, তাই এরা ক্রিয়াবিশেষণ। আর Rajshahi হলো একটা জায়গার নির্দিষ্ট নাম। হলুদ দাগটা মিলে গেল। উত্তর তিন নম্বর। নাম বোঝায় বলেই এটা noun।",
+      "frames": 466
+    },
+    {
+      "type": "book",
+      "page": 1,
+      "book": "English Grammar & Composition",
+      "title": "The Noun",
+      "marks": [
+        {
+          "phrase": "Noun is a naming word. It may name a person, place or thing.",
+          "kind": "hl",
+          "note": "মানুষ, জায়গা বা জিনিসের নাম বোঝায় যে শব্দ",
+          "n": 1,
+          "c": "y",
+          "at": 0.35,
+          "boxes": [
+            [
+              0.3342,
+              0.633,
+              0.5574,
+              0.0201
+            ],
+            [
+              0.1041,
+              0.6584,
+              0.0859,
+              0.0163
+            ]
+          ],
+          "score": 1.0
+        },
+        {
+          "phrase": "There are five kinds of nouns in English. They are:",
+          "kind": "circle",
+          "note": "পাঁচ ধরন — আজকের পাঠ এগুলোই",
+          "n": 2,
+          "c": "r",
+          "at": 0.8,
+          "boxes": [
+            [
+              0.1034,
+              0.7694,
+              0.4966,
+              0.0163
+            ]
+          ],
+          "score": 1.0
+        }
+      ],
+      "vo": "তোমার English Grammar and Composition বইটা খোলো, পৃষ্ঠা এক। প্রথমেই সংজ্ঞা। Noun হলো naming word, অর্থাৎ মানুষ, জায়গা বা জিনিসের নাম। এর নিচে দেখো, ইংরেজিতে noun পাঁচ ধরনের। এই পাঁচটাই আজকের পাঠ।",
+      "frames": 480,
+      "img": "book/p6.jpg",
+      "ar": 0.7632,
+      "pdf": 6
+    },
+    {
+      "type": "mindmap",
+      "head": "বিশেষ্যের পাঁচ ডাল",
+      "center": "Noun (বিশেষ্য)",
+      "branches": [
+        {
+          "t": "Proper",
+          "c": "y",
+          "icon": "pin",
+          "items": [
+            "নির্দিষ্ট নাম",
+            "Rajshahi, Padma"
+          ]
+        },
+        {
+          "t": "Common",
+          "c": "b",
+          "icon": "book",
+          "items": [
+            "একই শ্রেণির সবাই",
+            "city, river"
+          ]
+        },
+        {
+          "t": "Collective",
+          "c": "g",
+          "icon": "people",
+          "items": [
+            "দল বা গোষ্ঠী",
+            "team, army"
+          ]
+        },
+        {
+          "t": "Material",
+          "c": "o",
+          "icon": "flask",
+          "items": [
+            "ওজন আছে",
+            "গোনা যায় না",
+            "gold, milk"
+          ]
+        },
+        {
+          "t": "Abstract",
+          "c": "p",
+          "icon": "bulb",
+          "items": [
+            "গুণ, অবস্থা, ধারণা",
+            "honesty, freedom"
+          ]
+        }
+      ],
+      "vo": "মনে রাখার সহজ উপায়: মাঝখানে noun, আর তার পাঁচটা ডাল। Proper হলো নির্দিষ্ট নাম। Common হলো একই শ্রেণির সবার নাম। বাকি তিনটা নিয়ে এরপর কথা বলব।",
+      "frames": 368
+    },
+    {
+      "type": "book",
+      "page": 2,
+      "book": "English Grammar & Composition",
+      "title": "The Noun",
+      "marks": [
+        {
+          "phrase": "Proper noun is the name of a particular person, place or thing.",
+          "kind": "hl",
+          "note": "নির্দিষ্ট একজন, একটা জায়গা বা জিনিসের নাম",
+          "n": 1,
+          "c": "p",
+          "at": 0.3,
+          "boxes": [
+            [
+              0.3944,
+              0.277,
+              0.4972,
+              0.0163
+            ],
+            [
+              0.1053,
+              0.3005,
+              0.148,
+              0.0163
+            ]
+          ],
+          "score": 1.0
+        },
+        {
+          "phrase": "A proper noun usually begins with a capital letter.",
+          "kind": "underline",
+          "note": "সাধারণত বড় হাতের অক্ষরে শুরু হয়",
+          "n": 2,
+          "c": "b",
+          "at": 0.8,
+          "boxes": [
+            [
+              0.2696,
+              0.3474,
+              0.521,
+              0.0163
+            ]
+          ],
+          "score": 1.0
+        }
+      ],
+      "vo": "এবার পৃষ্ঠা দুই। Activity এক-এর ব্যাখ্যায় বলা আছে, proper noun হলো নির্দিষ্ট একজন ব্যক্তি, জায়গা বা জিনিসের নাম। বইয়ের উদাহরণে Rajshahi একটা নির্দিষ্ট শহরের নাম। আর খেয়াল করো, proper noun সাধারণত বড় হাতের অক্ষরে শুরু হয়।",
+      "frames": 567,
+      "img": "book/p7.jpg",
+      "ar": 0.7632,
+      "pdf": 7
+    },
+    {
+      "type": "compare",
+      "head": "Proper বনাম Common",
+      "left": {
+        "title": "Proper noun",
+        "items": [
+          "নির্দিষ্ট একটা নাম",
+          "সাধারণত বড় হাতের অক্ষরে",
+          "Rajshahi, Padma, Alamgir"
+        ],
+        "tone": "good"
+      },
+      "right": {
+        "title": "Common noun",
+        "items": [
+          "একই শ্রেণির যেকোনো একটা",
+          "বাক্যের শুরুতে না থাকলে ছোট হাতে",
+          "city, river, man"
+        ],
+        "tone": "plain"
+      },
+      "vo": "এখন দুটো পাশাপাশি রাখো। বাঁদিকে proper noun: Rajshahi, Padma, Alamgir। এগুলো নির্দিষ্ট একটা নাম। ডানদিকে common noun: city, river, man। এগুলো একই শ্রেণির যেকোনো একটা মানুষ বা জিনিসকে বোঝায়। ডানের শব্দ বাক্যের শুরুতে না থাকলে সাধারণত ছোট হাতের অক্ষরে লেখা হয়।",
+      "frames": 638
+    },
+    {
+      "type": "cards",
+      "head": "তিনটা নতুন ধরন",
+      "cards": [
+        {
+          "front": "Collective",
+          "sub": "দল বা গোষ্ঠী",
+          "icon": "people",
+          "back": "একাধিক মানুষ বা জিনিসের দলকে এক নামে ডাকে: team, army, government",
+          "c": "g"
+        },
+        {
+          "front": "Material",
+          "sub": "ওজন আছে, গোনা যায় না",
+          "icon": "flask",
+          "back": "gold, sugar, milk, oxygen — কঠিন, তরল বা গ্যাস যেকোনো রূপে থাকতে পারে",
+          "c": "o"
+        },
+        {
+          "front": "Abstract",
+          "sub": "গুণ, অবস্থা বা ধারণা",
+          "icon": "bulb",
+          "back": "honesty, freedom, justice — এগুলো হাতে ধরা যায় না, কেবল বোঝা যায়",
+          "c": "b"
+        }
+      ],
+      "vo": "এবার তিন নতুন ধরন। Collective মানে দল বা গোষ্ঠীর নাম, যেমন team, army, government। Material মানে যার ওজন আছে কিন্তু গোনা যায় না, যেমন gold, sugar, milk। আর Abstract মানে গুণ, অবস্থা বা ধারণা, যেমন honesty আর freedom। কার্ড উল্টে দেখো।",
+      "frames": 635
+    },
+    {
+      "type": "mistake",
+      "head": "সাবধান!",
+      "wrong": "Shakespeare সবসময় proper noun",
+      "right": "[g:proper noun-ও common হতে পারে]",
+      "why": "'the Shakespeare of Bangladesh' মানে 'মহান নাট্যকার' — তখন শব্দটা common-এর মতো কাজ করে।",
+      "vo": "সাবধান! অনেকে ভাবে, Shakespeare নাম মানেই সবসময় proper noun। এটা অর্ধেক ঠিক। বইয়ের উদাহরণে আছে, He is called the Shakespeare of Bangladesh। এখানে Shakespeare মানে মহান নাট্যকার, তাই শব্দটা common-এর মতো কাজ করছে। ব্যবহার দেখেই বুঝতে হয়।",
+      "frames": 559
+    },
+    {
+      "type": "story",
+      "title": "রিমনের খাতা আর শেক্সপিয়র",
+      "kind": "fiction",
+      "panels": [
+        {
+          "text": "রিমন ইংরেজি খাতায় লিখল: 'Our teacher is a Shakespeare.'",
+          "draw": [
+            "person",
+            "book"
+          ]
+        },
+        {
+          "text": "বন্ধু সাবরিনা জিজ্ঞেস করল, 'তুমি কি সত্যিকারের উইলিয়াম শেক্সপিয়রের কথা বলছ?'",
+          "draw": "person"
+        },
+        {
+          "text": "শিক্ষিকা হেসে বললেন, ভালো লেখককে আমরা আমাদের শেক্সপিয়র বলি। তখন রিমন বুঝল।",
+          "draw": "star"
+        }
+      ],
+      "lesson": "একই শব্দ ব্যবহার দেখে proper বা common হয়।",
+      "lessonAt": 0.8,
+      "vo": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। এটা একটা কাল্পনিক গল্প। রিমন খাতায় লিখল, Our teacher is a Shakespeare। বন্ধু সাবরিনা জিজ্ঞেস করল, তুমি কি সত্যিকারের শেক্সপিয়রের কথা বলছ? শিক্ষিকা হেসে বললেন, ভালো লেখককে আমরা এভাবেও বলি। গল্প থেকে মিলল: একই শব্দ কখনো নাম, কখনো শ্রেণি।",
+      "frames": 679
+    },
+    {
+      "type": "quizQ",
+      "q": "নিচের কোনটি Collective noun?",
+      "o": [
+        "Dhaka",
+        "team",
+        "happiness",
+        "water"
+      ],
+      "a": 1,
+      "hold": 150,
+      "vo": "এবার তোমার পালা। চারটা শব্দের মধ্যে কোনটা দলের নাম? নিজে বলার চেষ্টা করো, তারপর পরের দৃশ্যে মিলিয়ে নাও।",
+      "frames": 224
+    },
+    {
+      "type": "quizA",
+      "q": "নিচের কোনটি Collective noun?",
+      "o": [
+        "Dhaka",
+        "team",
+        "happiness",
+        "water"
+      ],
+      "a": 1,
+      "ex": "team — খেলোয়াড়দের একটা দল। Dhaka proper, happiness abstract, water material।",
+      "vo": "সঠিক উত্তর খ, team। Team হলো খেলোয়াড়দের একটা দল, তাই এটা Collective noun। Dhaka একটা নির্দিষ্ট শহর, happiness একটা অনুভূতি, water ওজন আছে এমন পদার্থ। তিনটাই আলাদা ধরন।",
+      "frames": 430
+    },
+    {
+      "type": "recap",
+      "items": [
+        "Noun মানে নাম বোঝায় এমন শব্দ — মানুষ, জায়গা বা জিনিসের",
+        "Proper: নির্দিষ্ট নাম · Common: একই শ্রেণির সবার নাম",
+        "Collective: দল · Material: ওজন আছে, গোনা যায় না",
+        "Abstract: গুণ, অবস্থা, ধারণা — হাতে ধরা যায় না"
+      ],
+      "vo": "আজ শিখলাম: noun মানে নামের শব্দ। পাঁচ ধরন — Proper, Common, Collective, Material আর Abstract। নির্দিষ্ট নাম হলে proper, দলের নাম হলে collective, আর গুণের নাম হলে abstract।",
+      "frames": 448
+    },
+    {
+      "type": "outro",
+      "head": "পরের পাঠ: Number — Singular ও Plural গঠন",
+      "vo": "পরের পাঠে দেখব, একটা noun একের বেশি হলে তার রূপ কীভাবে বদলায়। যেমন boy থেকে boys, আর bus থেকে buses। নাম কোনটা আর কোনটা শ্রেণি, এই ভাগটা মাথায় রেখো।",
+      "frames": 393
+    }
+  ],
+  "page": {
+    "lede": "এই পাঠ শেষে তুমি noun চিনে Proper, Common, Collective, Material ও Abstract — এই পাঁচ ধরনের আলাদা করতে পারবে।",
+    "explain": [
+      "Noun হলো naming word। এটি কোনো মানুষ, জায়গা বা জিনিসের নাম বোঝায়। পৃথিবীতে এত রকম জিনিস আছে, তাই ভাষায় noun-এর সংখ্যাও অনেক।",
+      "প্রথমে দেখো, নাম নির্দিষ্ট কি না। Rajshahi বা Padma একটা নির্দিষ্ট শহর বা নদীর নাম, এগুলো proper noun। আর city বা river যেকোনো শহর বা নদীকে বোঝায়, এগুলো common noun।",
+      "যখন একদল মানুষ বা জিনিসকে এক নামে ডাকা হয়, সেটা collective noun, যেমন team, army, government। যেমন একটা দলের সদস্যরা মিলে একটা team।",
+      "যে শব্দের ওজন আছে কিন্তু গোনা যায় না, সেটা material noun, যেমন gold, sugar, milk। আর গুণ, অবস্থা বা ধারণার নাম হলো abstract noun, যেমন honesty, freedom। এগুলো হাতে ধরা যায় না।"
+    ],
+    "terms": [
+      {
+        "t": "Proper noun",
+        "d": "কোনো নির্দিষ্ট ব্যক্তি, স্থান বা জিনিসের নাম; সাধারণত বড় হাতের অক্ষরে শুরু হয়।"
+      },
+      {
+        "t": "Common noun",
+        "d": "একই শ্রেণির প্রতিটি মানুষ, স্থান বা জিনিসকে বোঝায়; কোনো একটি নির্দিষ্টকে নয়।"
+      },
+      {
+        "t": "Collective noun",
+        "d": "কয়েকজন মানুষ বা জিনিসের একত্রিত দল বা গোষ্ঠীর নাম।"
+      },
+      {
+        "t": "Material noun",
+        "d": "যে পদার্থের ওজন আছে কিন্তু গোনা যায় না; কঠিন, তরল বা গ্যাস যেকোনো রূপে থাকতে পারে।"
+      },
+      {
+        "t": "Abstract noun",
+        "d": "গুণ, অবস্থা বা ধারণার নাম; এর কোনো বস্তুগত আকার নেই।"
+      }
+    ],
+    "formulas": [],
+    "examples": [
+      {
+        "q": "নিচের শব্দগুলো থেকে Proper noun বাছো: Padma, river, Nasima, city",
+        "steps": [
+          "Padma — একটা নির্দিষ্ট নদীর নাম → proper",
+          "river — যেকোনো নদী → common",
+          "Nasima — একজন নির্দিষ্ট মেয়ের নাম → proper",
+          "city — যেকোনো শহর → common"
+        ],
+        "ans": "Padma ও Nasima।"
+      },
+      {
+        "q": "army, honesty, gold — এদের ধরন কী?",
+        "steps": [
+          "army — একটা দল → collective",
+          "honesty — গুণের নাম → abstract",
+          "gold — ওজন আছে, গোনা যায় না → material"
+        ],
+        "ans": "Collective, Abstract, Material।"
+      }
+    ],
+    "tips": [
+      "শব্দের ধরন চিনতে আগে প্রশ্ন করো: এটা কি নির্দিষ্ট একটার নাম, নাকি একই শ্রেণির সবার?",
+      "Material noun-কে 'গোনা যায় না' দিয়ে চেনো, আর Abstract noun-কে 'হাতে ধরা যায় না' দিয়ে।",
+      "Proper noun কখনো common-এর মতো ব্যবহার হতে পারে (the Shakespeare of Bangladesh)। তাই বাক্য দেখে সিদ্ধান্ত নাও।"
+    ],
+    "story": {
+      "title": "রিমনের খাতা আর শেক্সপিয়র",
+      "kind": "fiction",
+      "text": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। এটা একটা কাল্পনিক গল্প। রাজশাহীর একটা স্কুলে রিমন ইংরেজি রচনায় লিখল, 'Our teacher is a Shakespeare.' বন্ধু সাবরিনা জিজ্ঞেস করল, 'তুমি কি সত্যিকারের উইলিয়াম শেক্সপিয়রের কথা বলছ?' রিমন থেমে গেল। শিক্ষিকা মিসেস রহমান হেসে বললেন, ভালো লেখককে আমরা আমাদের শেক্সপিয়র বলি। তখন রিমন বুঝল, একই শব্দ কখনো নির্দিষ্ট নাম, কখনো শ্রেণির নাম।",
+      "lesson": "একই শব্দ ব্যবহার দেখে proper বা common হয়।",
+      "source": ""
+    },
+    "mcq": [
+      {
+        "q": "নিচের কোনটি proper noun?",
+        "o": [
+          "river",
+          "Padma",
+          "courage",
+          "team"
+        ],
+        "a": 1,
+        "ex": "Padma একটা নির্দিষ্ট নদীর নাম।"
+      },
+      {
+        "q": "Collective noun-এর উদাহরণ কোনটি?",
+        "o": [
+          "sugar",
+          "happiness",
+          "committee",
+          "Dhaka"
+        ],
+        "a": 2,
+        "ex": "Committee একটা দলের নাম, বইয়েও এই উদাহরণ আছে।"
+      },
+      {
+        "q": "কোনটি material noun?",
+        "o": [
+          "gold",
+          "freedom",
+          "teacher",
+          "Rahim"
+        ],
+        "a": 0,
+        "ex": "Gold-এর ওজন আছে, কিন্তু গোনা যায় না।"
+      },
+      {
+        "q": "'honesty' কোন ধরনের noun?",
+        "o": [
+          "Proper",
+          "Common",
+          "Collective",
+          "Abstract"
+        ],
+        "a": 3,
+        "ex": "Honesty একটা গুণের নাম, হাতে ধরা যায় না।"
+      }
+    ],
+    "multi": [
+      {
+        "stmts": [
+          "'Dhaka' একটি Proper noun",
+          "'happiness' একটি Material noun",
+          "'army' একটি Collective noun"
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও ii",
+          "i ও iii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "a": 1,
+        "ex": "i ও iii সঠিক; happiness হলো Abstract noun।"
+      },
+      {
+        "stmts": [
+          "Proper noun সাধারণত বড় হাতের অক্ষরে শুরু হয়",
+          "Common noun একই শ্রেণির সবাইকে বোঝায়",
+          "Material noun গোনা যায়"
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও ii",
+          "i ও iii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "a": 0,
+        "ex": "i ও ii সঠিক; Material noun গোনা যায় না।"
+      }
+    ],
+    "shared": {
+      "stem": "Rahim goes to a small shop in Dhaka. He buys some sugar, tea and milk. His father tells him that honesty is the greatest wealth.",
+      "items": [
+        {
+          "q": "অনুচ্ছেদে proper noun কয়টি?",
+          "o": [
+            "১টি",
+            "২টি",
+            "৩টি",
+            "৪টি"
+          ],
+          "a": 1,
+          "ex": "Rahim ও Dhaka — দুটি proper noun।"
+        },
+        {
+          "q": "অনুচ্ছেদের material noun কোনগুলো?",
+          "o": [
+            "friends ও friendship",
+            "Rahim ও Dhaka",
+            "sugar, tea ও milk",
+            "honesty ও wealth"
+          ],
+          "a": 2,
+          "ex": "Sugar, tea ও milk — ওজন আছে, গোনা যায় না।"
+        }
+      ]
+    },
+    "cq": {
+      "stem": "Nasima and her brother Sohel visit Sirajganj. They buy some rice, oil and salt. Their teacher says that courage and kindness make a good person.",
+      "parts": [
+        {
+          "k": "ক",
+          "q": "উদ্দীপকের proper noun গুলো কী কী?",
+          "marks": 1,
+          "ans": "Nasima, Sohel, Sirajganj — তিনটিই নির্দিষ্ট ব্যক্তি বা স্থানের নাম।"
+        },
+        {
+          "k": "খ",
+          "q": "rice ও courage কোন ধরনের noun? কারণসহ বলো।",
+          "marks": 2,
+          "ans": "rice = material noun, কারণ এর ওজন আছে কিন্তু গোনা যায় না। courage = abstract noun, কারণ এটা একটা গুণের নাম, হাতে ধরা যায় না।"
+        },
+        {
+          "k": "গ",
+          "q": "উদ্দীপকে material noun কয়টি? হিসাব দেখাও।",
+          "marks": 3,
+          "ans": "প্রদত্ত: rice, oil, salt। Material noun-এর শর্ত: ওজন আছে, গোনা যায় না। এগুলো তিনটিই এই শর্ত মেনে চলে। উত্তর: মোট ৩টি।"
+        },
+        {
+          "k": "ঘ",
+          "q": "উদ্দীপকের কোন noun-টি মূল্যবোধের সাথে বেশি যুক্ত? তুলনা ও সিদ্ধান্ত দাও।",
+          "marks": 4,
+          "ans": "তুলনা: rice, oil, salt material noun — এগুলো কেনা যায় আর ব্যবহার করে শেষ হয়। courage ও kindness abstract noun — হাতে ধরা যায় না, কিন্তু মানুষের চরিত্র গড়ে। সিদ্ধান্ত: মূল্যবোধের সঙ্গে সবচেয়ে বেশি যুক্ত abstract noun, তাই courage ও kindness-এর মতো শব্দগুলো গুরুত্বপূর্ণ।"
+        }
+      ]
+    },
+    "diag": [
+      {
+        "q": "'Padma' কোন ধরনের noun?",
+        "o": [
+          "Common",
+          "Proper",
+          "Material",
+          "Abstract"
+        ],
+        "a": 1,
+        "ex": "Padma একটা নির্দিষ্ট নদীর নাম, তাই proper noun।"
+      },
+      {
+        "q": "'team' কোন ধরনের noun?",
+        "o": [
+          "Abstract",
+          "Material",
+          "Collective",
+          "Proper"
+        ],
+        "a": 2,
+        "ex": "Team হলো একদল খেলোয়াড়ের নাম, তাই collective noun।"
+      }
+    ]
+  },
+  "review": {
+    "checks_failed": [],
+    "blind": []
+  }
+}

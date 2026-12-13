@@ -1,0 +1,569 @@
+{
+  "id": "se2-c6-1",
+  "course": "এসএসসি English 2nd Paper (Grammar)",
+  "chapter": "Kinds of Verbs",
+  "lessonNo": "পাঠ ১",
+  "title": "Linking, Transitive ও Intransitive ক্রিয়া — ক্রিয়ার প্রকারভেদ",
+  "next": "To-Infinitive — verb + to + ক্রিয়ামূল",
+  "checks": [
+    [
+      "1 + 2 + 3 + 4",
+      10,
+      "ক, খ, গ, ঘ অংশের মোট নম্বর ১০"
+    ],
+    [
+      "1 + 1 + 1",
+      3,
+      "তিন ধরনের ক্রিয়া: linking, transitive, intransitive"
+    ],
+    [
+      "1 + 1",
+      2,
+      "খ-অংশে দুটো ক্রিয়ার পার্থক্যের জন্য ২ নম্বর"
+    ],
+    [
+      "4 * 1",
+      4,
+      "ঘ-অংশে চারটি লাইন, প্রতিটায় ১ নম্বর"
+    ]
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "একটা শব্দ, দুই অর্থ",
+      "q": "একই 'ran', তবু কাজ আলাদা — কেন?",
+      "vo": "একটা প্রশ্ন দিয়ে শুরু করি। 'I ran a race' আর 'He ran home' — দুটো বাক্যেই ran আছে। একটায় দৌড় প্রতিযোগিতা, আরেকটায় বাড়ি ফেরা। তাহলে ক্রিয়াটা কি দুই রকম? আজ এই প্রশ্নের উত্তর খুঁজব।",
+      "frames": 464
+    },
+    {
+      "type": "title",
+      "kicker": "English Grammar · অধ্যায় ৬ · Kinds of Verbs",
+      "title": "ক্রিয়ার তিন চেহারা",
+      "formula": "Linking · Transitive · Intransitive",
+      "sub": "বাক্যে ক্রিয়ার পরে কী বসে — তা দেখেই চিনব",
+      "vo": "আজকের পাঠ, Kinds of Verbs — ক্রিয়ার প্রকারভেদ। তিনটা নাম মনে রাখো: linking, transitive, intransitive। নাম শুনে ভয় পেয়ো না। কাজটা সহজ: ক্রিয়ার পরে বাক্যে কী আসে, সেটা দেখো।",
+      "frames": 447
+    },
+    {
+      "type": "predict",
+      "q": "'ran' কোন বাক্যে কর্ম নেয়?",
+      "o": [
+        "শুধু 'He ran home'",
+        "শুধু 'I ran a race'",
+        "দুটোতেই"
+      ],
+      "a": 1,
+      "hold": 120,
+      "vo": "আগে নিজে ভাবো। 'He ran home' — ran-এর পরে home। 'I ran a race' — ran-এর পরে a race। কোন বাক্যে ran-এর পরে এমন কিছু আছে, যাকে কী বা কাকে প্রশ্ন করা যায়? মনে মনে একটা উত্তর বেছে নাও।",
+      "frames": 466
+    },
+    {
+      "type": "grammar",
+      "head": "কর্ম আছে, না নেই? দেখো",
+      "rows": [
+        [
+          "I|s",
+          "ran|v",
+          "a race|o"
+        ],
+        [
+          "He|s",
+          "ran|v",
+          "home|d"
+        ]
+      ],
+      "labels": [
+        "Transitive — কর্ম আছে",
+        "Intransitive — কর্ম নেই"
+      ],
+      "notes": [
+        "'কী দৌড়াল?' — উত্তর a race। এটাই কর্ম (object)।",
+        "'home' বলে কোথায় গেল। কী দৌড়াল, তার উত্তর নেই।"
+      ],
+      "lang": "en",
+      "vo": "দেখো, পর্দায় দুটো বাক্য। প্রথমটায় ran-এর পরে a race। কী দৌড়াল? উত্তর a race। এই শব্দটাকে বলে object বা কর্ম, আর এমন ক্রিয়াকে বলে transitive verb। নিচের বাক্যে ran-এর পরে home। কী দৌড়াল? উত্তর নেই। home শুধু বলে কোথায় গেল। এমন ক্রিয়া intransitive, এর পরে কর্ম বসে না।",
+      "frames": 720
+    },
+    {
+      "type": "grammar",
+      "head": "linking — দুই দিক মেলায়",
+      "rows": [
+        [
+          "Kamal|s",
+          "is|v",
+          "a scholar|x"
+        ],
+        [
+          "The river|s",
+          "runs|v",
+          "dry|a"
+        ],
+        [
+          "The food|s",
+          "tastes|v",
+          "delicious|a"
+        ]
+      ],
+      "labels": [
+        "বিশেষ্য: Kamal = scholar",
+        "বিশেষণ: river-এর অবস্থা",
+        "বিশেষণ: food-এর স্বাদ"
+      ],
+      "notes": [
+        "'is' এখানে Kamal আর scholar-কে মেলায়।",
+        "'dry' নদীর অবস্থা বলে, কর্ম নয়।",
+        "'delicious' খাবারের বর্ণনা দেয়, কোনো কর্ম নয়।"
+      ],
+      "lang": "en",
+      "vo": "এবার তৃতীয় ধরন: linking verb। Kamal is a scholar — এখানে is কোনো কর্ম খোঁজে না। বরং Kamal আর scholar-কে মেলায়, যেন সমান চিহ্ন। The food tastes delicious — tastes-এর পরে delicious, যেটা খাবারের স্বাদ বলে। একটা দেশি উপমা: linking verb যেন সেতু, এ পাড়ের কথা আর ও পাড়ের কথা মেলায়। তবে উপমাটা শুধু মেলানো পর্যন্ত খাটে; এই বাক্যে tastes-এর পরে কোনো কর্ম নেই।",
+      "frames": 869
+    },
+    {
+      "type": "mistake",
+      "head": "সাবধান — ভুল ধারণা",
+      "wrong": "'run' সবসময় intransitive",
+      "right": "ধরন ঠিক হয় বাক্য দেখে",
+      "why": "'I ran a race'-এ run transitive; তাই একই শব্দ বাক্যভেদে বদলাতে পারে।",
+      "vo": "অনেকে ভাবে, একটা ক্রিয়া একবার চিনে নিলে চিরদিন একই ধরন। এটা ভুল। run কখনো intransitive — He ran home। আবার কখনো transitive — I ran a race। ধরনটা ঠিক হয় বাক্যে ক্রিয়ার পরে কী বসে, তা দেখে। তাই শব্দ নয়, পুরো বাক্যটা পড়ো।",
+      "frames": 578
+    },
+    {
+      "type": "steps",
+      "head": "ধাপে ধাপে — একটা বাক্য চিনি",
+      "given": "Nasima attends classes regularly.",
+      "lines": [
+        {
+          "t": "Subject কে? → Nasima",
+          "why": "কাজটা কে করছে"
+        },
+        {
+          "t": "ক্রিয়া কী? → attends",
+          "why": "কাজের শব্দটা খোঁজো"
+        },
+        {
+          "t": "attends কী? → classes",
+          "why": "উত্তর পেলাম, তাই কর্ম আছে"
+        },
+        {
+          "t": "regularly → adverb",
+          "why": "কীভাবে — কর্ম নয়"
+        },
+        {
+          "t": "উত্তর: transitive verb",
+          "why": "object: classes"
+        }
+      ],
+      "vo": "একটা উদাহরণ ধাপে ধাপে করি। Nasima attends classes regularly। প্রথমে কর্তা খোঁজো — Nasima। তারপর ক্রিয়া — attends। এরপর প্রশ্ন করো: কী attends করে? উত্তর classes। কর্ম পাওয়া গেল, তাই transitive। শেষের regularly শব্দটা শুধু কীভাবে বোঝায়, এটা কর্ম নয়।",
+      "frames": 613
+    },
+    {
+      "type": "story",
+      "title": "করিম চাচা আর রাফির দৌড়",
+      "kind": "fiction",
+      "panels": [
+        {
+          "text": "শহরের মোড়ে করিম চাচার ছোট্ট চায়ের দোকান। তিনি রোজ ভোরে এক কেটলি চা বানান।",
+          "draw": [
+            "food"
+          ]
+        },
+        {
+          "text": "একদিন নাতি রাফি বলল, দাদু, আমি স্কুলের মাঠ পর্যন্ত দৌড়াই। দাদু শুধু হাসলেন।",
+          "draw": [
+            "person"
+          ]
+        },
+        {
+          "text": "রাফি দৌড়ে মাঠে গেল। কী দৌড়াল? কোনো কর্ম নেই, শুধু কোথায় গেল বলা আছে।",
+          "draw": [
+            "person",
+            "tree"
+          ]
+        }
+      ],
+      "lesson": "একই ক্রিয়া বাক্যভেদে কর্ম নিতে পারে বা না-ও পারে — বাক্য দেখে ধরন ঠিক করো।",
+      "lessonAt": 0.8,
+      "vo": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। এটা একটা কাল্পনিক গল্প। করিম চাচা চা বানান — বানানোর একটা কর্ম আছে। রাফি মাঠ পর্যন্ত দৌড়ায় — কোথায় পর্যন্ত বলে, কিন্তু কী দৌড়ায় না। গল্প থেকে মিলল: বাক্য দেখে ধরন ঠিক করো।",
+      "frames": 529
+    },
+    {
+      "type": "khata",
+      "stem": "Riya runs in the field every morning. She has broken a cup. The sky looks dark today.",
+      "parts": [
+        {
+          "k": "ক",
+          "m": 1,
+          "q": "Linking verb কী? একটি উদাহরণ লেখো।",
+          "lines": [
+            {
+              "t": "Linking verb: subject-এর অবস্থা বোঝায়",
+              "tick": 1
+            },
+            {
+              "t": "উদাহরণ: The sky looks dark."
+            }
+          ]
+        },
+        {
+          "k": "খ",
+          "m": 2,
+          "q": "runs ও has broken-এর পার্থক্য লেখো।",
+          "lines": [
+            {
+              "t": "runs: কর্ম নেই → intransitive",
+              "tick": 1
+            },
+            {
+              "t": "has broken: a cup কর্ম → transitive",
+              "tick": 1
+            }
+          ]
+        },
+        {
+          "k": "গ",
+          "m": 3,
+          "q": "has broken কোন ধরনের? প্রয়োগ করে দেখাও।",
+          "lines": [
+            {
+              "t": "প্রদত্ত: She has broken a cup.",
+              "k": "label",
+              "tick": 1
+            },
+            {
+              "t": "সমাধান: কী ভাঙল? → a cup = কর্ম",
+              "k": "label",
+              "tick": 1
+            },
+            {
+              "t": "উত্তর: transitive verb",
+              "k": "ans",
+              "tick": 1
+            }
+          ],
+          "miss": {
+            "line": 1,
+            "t": "কর্ম (a cup) না দেখালে এখানে নম্বর কাটে"
+          }
+        },
+        {
+          "k": "ঘ",
+          "m": 4,
+          "q": "তিনটি ক্রিয়ার ধরন তুলনা করে সিদ্ধান্ত দাও।",
+          "lines": [
+            {
+              "t": "runs → কর্ম নেই → intransitive",
+              "tick": 1
+            },
+            {
+              "t": "has broken → a cup কর্ম → transitive",
+              "tick": 1
+            },
+            {
+              "t": "looks dark → dark বিশেষণ → linking",
+              "tick": 1
+            },
+            {
+              "t": "উত্তর: বাক্য দেখে ধরন ঠিক হয়",
+              "k": "ans",
+              "tick": 1
+            }
+          ]
+        }
+      ],
+      "key": {
+        "title": "যেকোনো প্রশ্নে খাটে",
+        "items": [
+          "ক্রিয়া চেনো, তারপর 'কী/কাকে?' প্রশ্ন করো",
+          "উত্তর থাকলে transitive; না থাকলে intransitive বা linking",
+          "is, looks, tastes-এর পরে বিশেষ্য/বিশেষণ থাকলে linking",
+          "শব্দ নয়, পুরো বাক্য দেখে সিদ্ধান্ত নাও"
+        ],
+        "at": 0.84
+      },
+      "vo": "খাতায় কীভাবে লিখবে, দেখাই। ক-তে আগে সংজ্ঞাটা এক লাইনে লেখো। খ-তে দুটো ক্রিয়ার তুলনা করো: একটার কর্ম আছে, অন্যটার নেই। গ-তে প্রদত্ত, সমাধান, তারপর উত্তর। ঘ-তে প্রতিটা বাক্য আলাদা করে দেখে সিদ্ধান্ত দাও। কর্ম না দেখালে গ-তে নম্বর কাটে।",
+      "frames": 631
+    },
+    {
+      "type": "quizQ",
+      "q": "She looks happy. এখানে 'looks' কোন ধরনের ক্রিয়া?",
+      "o": [
+        "Transitive",
+        "Intransitive",
+        "Linking",
+        "Modal"
+      ],
+      "a": 2,
+      "hold": 150,
+      "vo": "এবার তোমার পালা। She looks happy — looks-এর পরে happy। এটা কি কর্ম, নাকি she-এর অবস্থা? ভেবে নাও, তারপর উত্তর বেছে নাও।",
+      "frames": 287
+    },
+    {
+      "type": "quizA",
+      "q": "She looks happy. এখানে 'looks' কোন ধরনের ক্রিয়া?",
+      "o": [
+        "Transitive",
+        "Intransitive",
+        "Linking",
+        "Modal"
+      ],
+      "a": 2,
+      "ex": "happy she-এর অবস্থা বলে, কোনো কর্ম নয়; তাই linking verb।",
+      "vo": "সঠিক উত্তর গ, linking verb। happy কোনো কিছু গ্রহণ করে না, she-এর অবস্থা বলে। Transitive বেছে থাকলে ভেবেছ happy একটা কর্ম, কিন্তু কর্ম হয় কাজের বস্তু। এখানে কাজ নেই, আছে অবস্থা।",
+      "frames": 455
+    },
+    {
+      "type": "recap",
+      "items": [
+        "Linking: is, looks, tastes — পরে বিশেষ্য/বিশেষণ থাকে",
+        "Transitive: 'কী/কাকে?' উত্তর আছে → কর্ম থাকে",
+        "Intransitive: কর্ম নেই, adverbial থাকতে পারে",
+        "একই ক্রিয়া বাক্যভেদে তিন রকম হতে পারে"
+      ],
+      "vo": "আজ শিখলাম তিন ধরন। linking-এর পরে বিশেষণ বা বিশেষ্য থাকে, যা subject-কে বোঝায়। transitive-এর পরে কর্ম থাকে, intransitive-এর পরে কর্ম থাকে না। মনে রাখার চাবি: কী বা কাকে প্রশ্ন করো, উত্তর থাকলে transitive। অচেনা বাক্যেও এই প্রশ্ন করে পারবে।",
+      "frames": 560
+    }
+  ],
+  "voice": "6fKdJFZHa5oCXNSVGieE",
+  "map": [
+    "Linking, Transitive ও Intransitive ক্রিয়া",
+    "To-Infinitive",
+    "Infinitive without to",
+    "Gerund",
+    "Participle"
+  ],
+  "no": 1,
+  "page": {
+    "lede": "এই পাঠ শেষে তুমি বাক্য দেখে linking, transitive আর intransitive ক্রিয়া আলাদা করে চিনতে পারবে।",
+    "explain": [
+      "ক্রিয়া শুধু কাজ বোঝায় না। বাক্যে তার পরে কী বসে, তার ওপর ক্রিয়ার ধরন ঠিক হয়। এই অধ্যায়ে তিন ধরনের ক্রিয়া আমরা দেখব।",
+      "Linking verb (is, looks, tastes, become) subject-এর সাথে বিশেষ্য বা বিশেষণ জুড়ে দেয়, যা subject-এরই পরিচয় বা অবস্থা বোঝায়। যেমন 'The food tastes delicious' — delicious খাবারেরই বিশেষণ, কর্ম নয়।",
+      "Transitive verb-এর পরে কর্ম (object) বসে। 'কী' বা 'কাকে' প্রশ্ন করলে যে উত্তর পাওয়া যায়, সেটাই কর্ম। 'I ran a race' — কী দৌড়ালাম? a race।",
+      "Intransitive verb-এর পরে কর্ম বসে না, তবে adverbial থাকতে পারে। যেমন 'He ran home'। একই শব্দ run বাক্যভেদে তিনটির যেকোনো একটি হতে পারে।"
+    ],
+    "terms": [
+      {
+        "t": "Linking verb",
+        "d": "যে ক্রিয়া subject-এর সাথে বিশেষ্য বা বিশেষণ জুড়ে তার পরিচয় বা অবস্থা বোঝায়; যেমন is, looks, tastes।"
+      },
+      {
+        "t": "Transitive verb",
+        "d": "যে ক্রিয়ার পরে object বা কর্ম থাকে; 'কী/কাকে?' প্রশ্নের উত্তর দেয়।"
+      },
+      {
+        "t": "Intransitive verb",
+        "d": "যে ক্রিয়ার পরে কর্ম থাকে না; পরে adverbial (স্থান, কাল, কীভাবে) থাকতে পারে।"
+      },
+      {
+        "t": "Object (কর্ম)",
+        "d": "ক্রিয়ার কাজের বস্তু বা ব্যক্তি, যা 'কী' বা 'কাকে' প্রশ্নের উত্তর।"
+      },
+      {
+        "t": "Adverbial",
+        "d": "ক্রিয়ার সাথে থেকে কোথায়, কখন, কীভাবে — এই তথ্য দেয়; যেমন home, every morning।"
+      }
+    ],
+    "formulas": [
+      "Subject + linking verb + complement (বিশেষ্য/বিশেষণ)",
+      "Subject + transitive verb + object (কর্ম)",
+      "Subject + intransitive verb (+ adverbial)"
+    ],
+    "examples": [
+      {
+        "q": "নিচের বাক্যের ক্রিয়াটি কী ধরনের? 'The milk tastes sour.'",
+        "steps": [
+          "ক্রিয়া: tastes",
+          "tastes-এর পরে 'sour' — বিশেষণ, যা milk-এর স্বাদ বলে",
+          "'কী/কাকে?' প্রশ্নের উত্তর নেই, তাই কর্ম নেই",
+          "অতএব এটি linking verb"
+        ],
+        "ans": "Linking verb"
+      },
+      {
+        "q": "'Rahim reads a letter every morning.' — reads কী ধরনের?",
+        "steps": [
+          "ক্রিয়া: reads",
+          "'কী পড়ে?' → a letter",
+          "a letter কর্ম (object)",
+          "every morning adverbial, কর্ম নয়"
+        ],
+        "ans": "Transitive verb (object: a letter)"
+      }
+    ],
+    "tips": [
+      "'কী/কাকে?' প্রশ্ন করো — উত্তর থাকলে transitive; না থাকলে intransitive বা linking।",
+      "অনেকে ভাবে intransitive মানে পরে কোনো শব্দই থাকে না — এটা ভুল। adverb (home, every morning) থাকতে পারে, শুধু কর্ম থাকে না।",
+      "linking verb-এর পরে যা আসে তা subject-কেই বোঝায়; এটিকে কর্ম বলা যায় না।"
+    ],
+    "story": {
+      "title": "করিম চাচার চায়ের দোকান",
+      "kind": "fiction",
+      "text": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। এটা একটা কাল্পনিক গল্প। শহরের এক মোড়ে করিম চাচার ছোট্ট চায়ের দোকান। তিনি প্রতিদিন ভোরে এক কেটলি চা বানান, তাই চা বানানোর একটা কর্ম আছে। একদিন তাঁর নাতি রাফি এসে বলল, দাদু, আমি স্কুলের মাঠ পর্যন্ত দৌড়াই। দাদু শুধু হাসলেন। রাফি সত্যিই দৌড়ে মাঠে গেল। কিন্তু সে কী দৌড়াল, এর কোনো উত্তর নেই। শুধু বলা আছে কোথায় গেল। গল্প থেকে আমাদের পাঠ: একই ক্রিয়া বাক্যভেদে কর্ম নিতে পারে, আবার নাও পারে।",
+      "lesson": "একই ক্রিয়া কর্ম নিতে পারে বা না-ও পারে; বাক্য দেখে ধরন ঠিক করতে হয়।",
+      "source": ""
+    },
+    "mcq": [
+      {
+        "q": "কোন বাক্যে ক্রিয়াটি linking verb?",
+        "o": [
+          "She reads a book.",
+          "The boys play football.",
+          "The milk tastes sour.",
+          "He runs fast."
+        ],
+        "a": 2,
+        "ex": "tastes-এর পরে sour বিশেষণ, যা milk-এর স্বাদ বোঝায়; কর্ম নয়।"
+      },
+      {
+        "q": "'The door opened slowly.' — opened কোন ধরনের ক্রিয়া?",
+        "o": [
+          "Intransitive",
+          "Linking",
+          "Transitive",
+          "Modal"
+        ],
+        "a": 0,
+        "ex": "দরজার পরে কোনো কর্ম নেই; slowly কীভাবে খুলল তা বলে।"
+      },
+      {
+        "q": "'Who has broken the cup?' — 'the cup' কী?",
+        "o": [
+          "Subject",
+          "Object",
+          "Adverbial",
+          "Linking verb"
+        ],
+        "a": 1,
+        "ex": "'কী ভাঙল?' প্রশ্নের উত্তর the cup, তাই এটি object (কর্ম)।"
+      },
+      {
+        "q": "যে ক্রিয়ার পরে কর্ম বসে না, সেটি কী ধরনের?",
+        "o": [
+          "Transitive",
+          "Linking",
+          "Intransitive",
+          "Modal"
+        ],
+        "a": 2,
+        "ex": "Intransitive verb-এর পরে কর্ম থাকে না; adverbial থাকতে পারে।"
+      }
+    ],
+    "multi": [
+      {
+        "stmts": [
+          "Linking verb-এর পরে সাধারণত বিশেষ্য বা বিশেষণ থাকে, যা subject-কে বোঝায়।",
+          "Transitive verb-এর পরে object থাকে।",
+          "Intransitive verb-এর পরে কখনো adverbial থাকতে পারে না।"
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও ii",
+          "i ও iii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "a": 0,
+        "ex": "iii ভুল, কারণ intransitive verb-এর পরে adverbial থাকতে পারে (He ran home)।"
+      },
+      {
+        "stmts": [
+          "'taste' ক্রিয়াটি সবসময় transitive।",
+          "'look' linking verb হতে পারে (She looks happy)।",
+          "একই ক্রিয়া বাক্যভেদে তিন ধরনের হতে পারে।"
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও ii",
+          "i ও iii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "a": 2,
+        "ex": "i ভুল, কারণ 'The food tastes delicious'-এ taste linking; ii ও iii সঠিক।"
+      }
+    ],
+    "shared": {
+      "stem": "Shima bought a new bag. The bag looks very nice. She walked to school with it.",
+      "items": [
+        {
+          "q": "'looks' কোন ধরনের ক্রিয়া?",
+          "o": [
+            "Transitive",
+            "Intransitive",
+            "Linking",
+            "Modal"
+          ],
+          "a": 2,
+          "ex": "nice বিশেষণ, যা bag-এর অবস্থা বলে; কর্ম নয়।"
+        },
+        {
+          "q": "'walked' কোন ধরনের ক্রিয়া?",
+          "o": [
+            "Intransitive",
+            "Linking",
+            "Transitive",
+            "Auxiliary"
+          ],
+          "a": 0,
+          "ex": "walked-এর পরে কোনো কর্ম নেই; to school ও with it adverbial।"
+        }
+      ]
+    },
+    "cq": {
+      "stem": "Rafi reads a book every morning. The shop looks quiet today. He walks home after the shop closes.",
+      "parts": [
+        {
+          "k": "ক",
+          "q": "Transitive verb কী?",
+          "marks": 1,
+          "ans": "যে ক্রিয়ার পরে object বা কর্ম থাকে, তাকে transitive verb বলে।"
+        },
+        {
+          "k": "খ",
+          "q": "'reads' ও 'walks'-এর ধরন ব্যাখ্যা করো।",
+          "marks": 2,
+          "ans": "reads-এর কর্ম 'a book' আছে, তাই transitive। walks-এর পরে কর্ম নেই; 'home' adverbial, তাই intransitive।"
+        },
+        {
+          "k": "গ",
+          "q": "'looks' linking verb কিনা প্রমাণ করো।",
+          "marks": 3,
+          "ans": "প্রদত্ত: The shop looks quiet। আমরা জানি: linking verb-এর পরে subject-কে বোঝায় এমন বিশেষণ বসে। সমাধান: 'quiet' বিশেষণ, shop-এর অবস্থা বোঝায়। উত্তর: 'looks' linking verb।"
+        },
+        {
+          "k": "ঘ",
+          "q": "উদ্দীপকের তিনটি ক্রিয়ার ধরন তুলনা করে সিদ্ধান্ত দাও।",
+          "marks": 4,
+          "ans": "reads — transitive (কর্ম: a book); looks — linking (quiet বিশেষণ); walks — intransitive (কর্ম নেই)। তিনটি আলাদা, কারণ প্রতিটির পরে যা বসেছে তা ভিন্ন। সিদ্ধান্ত: বাক্য দেখেই ক্রিয়ার ধরন ঠিক করতে হয়।"
+        }
+      ]
+    },
+    "diag": [
+      {
+        "q": "কোন বাক্যে ক্রিয়ার পরে কর্ম আছে?",
+        "o": [
+          "She sleeps early.",
+          "She reads a book.",
+          "She looks tired.",
+          "She goes to school."
+        ],
+        "a": 1,
+        "ex": "'কী পড়ে?' — a book, তাই transitive।"
+      },
+      {
+        "q": "কোনটি linking verb?",
+        "o": [
+          "Break",
+          "Walk",
+          "Become",
+          "Carry"
+        ],
+        "a": 2,
+        "ex": "become-এর পরে বিশেষণ বা বিশেষ্য থাকে, যা subject-এর অবস্থা বলে।"
+      }
+    ]
+  },
+  "review": {
+    "checks_failed": [],
+    "blind": []
+  }
+}

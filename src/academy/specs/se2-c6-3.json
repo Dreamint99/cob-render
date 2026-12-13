@@ -1,0 +1,528 @@
+{
+  "id": "se2-c6-3",
+  "course": "এসএসসি English 2nd Paper (Grammar)",
+  "chapter": "Kinds of Verbs",
+  "lessonNo": "পাঠ ৩",
+  "title": "Infinitive without to — modal, make ও let-এর পরে",
+  "next": "-ing form: Gerund — ক্রিয়ার সঙ্গে v+ing ও অর্থের পরিবর্তন",
+  "checks": [
+    [
+      "7",
+      7,
+      "modal তালিকা: will, can, could, may, might, must, should"
+    ],
+    [
+      "2",
+      2,
+      "to বাদ যাওয়ার দুটি মূল জায়গা: modal-এর পরে ও make/let-এর পরে"
+    ],
+    [
+      "1+2+3+4",
+      10,
+      "সৃজনশীল প্রশ্নের মোট নম্বর: ক(১) + খ(২) + গ(৩) + ঘ(৪)"
+    ]
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "ভাবো তো…",
+      "q": "I can ___ English — 'to' লাগবে, না লাগবে না?",
+      "stage": {
+        "zoom": 1.35,
+        "lanes": [
+          560
+        ],
+        "ground": "plain",
+        "ents": [
+          {
+            "id": "p1",
+            "kind": "person",
+            "x": 600,
+            "y": 560,
+            "label": "তুমি"
+          }
+        ]
+      },
+      "vo": "ধরো, তুমি একজন বিদেশি বন্ধুকে বলতে চাও, আমি ইংরেজি বলতে পারি। লিখতে গেলে প্রশ্ন আসে, can-এর পরে কি to লাগবে? নাকি শুধু speak? আজকের পাঠ এই একটা প্রশ্নের উত্তর খোঁজা।",
+      "frames": 398
+    },
+    {
+      "type": "title",
+      "kicker": "ইংরেজি ব্যাকরণ · অধ্যায় ৬ · Kinds of Verbs",
+      "title": "Infinitive without to",
+      "formula": "modal + ক্রিয়ামূল",
+      "sub": "modal, make আর let-এর পরে 'to' বাদ যায়",
+      "vo": "আজকের পাঠ Infinitive without to, মানে to ছাড়া ক্রিয়ামূল। আগের পাঠে তুমি verb + to-র নিয়ম দেখেছ। এবার দেখব কোথায় to একদম লাগে না।",
+      "frames": 357
+    },
+    {
+      "type": "predict",
+      "q": "I can ___ English. কোনটা ঠিক?",
+      "o": [
+        "to speak",
+        "speaks",
+        "speak"
+      ],
+      "a": 2,
+      "hold": 120,
+      "vo": "থামো, আগে নিজে বেছে নাও। I can ___ English। তিনটা অপশন: to speak, speaks, আর speak। কোনটা ঠিক? মনে মনে একটা বেছে নাও।",
+      "frames": 309
+    },
+    {
+      "type": "grammar",
+      "head": "modal-এর পরে কী বসে?",
+      "rows": [
+        [
+          "I|s",
+          "can|x",
+          "speak|v",
+          "English|o"
+        ],
+        [
+          "I|s",
+          "can|x",
+          "to|x",
+          "speak|v",
+          "English|o"
+        ]
+      ],
+      "notes": [
+        "can-এর পরে সোজা ক্রিয়ামূল — ঠিক",
+        "can + to + speak — ভুল"
+      ],
+      "labels": [
+        "ঠিক",
+        "ভুল"
+      ],
+      "lang": "en",
+      "vo": "দেখো, উপরের লাইনে can-এর পরে সোজা speak। নিচের লাইনে to বসেছে, আর সেটাই ভুল। I can speak English। এখানে to একেবারেই নেই।",
+      "frames": 319
+    },
+    {
+      "type": "steps",
+      "head": "উদাহরণ — make-এর সাথে",
+      "given": "মা আমাকে এখন পড়তে বসালেন। ইংরেজি করো (study)।",
+      "lines": [
+        {
+          "t": "made = make (অতীত)",
+          "why": "বসালেন মানে make"
+        },
+        {
+          "t": "make + me (object)",
+          "why": "make-এর পরে object আসে"
+        },
+        {
+          "t": "+ study (to ছাড়া)",
+          "why": "make-এর পরে ক্রিয়ামূল"
+        },
+        {
+          "t": "Mother made me study now."
+        }
+      ],
+      "vo": "প্রথম উদাহরণ। মা আমাকে পড়তে বসালেন। বসালেন মানে make, আর তার অতীত রূপ made। make-এর পরে আসে object, এখানে me। তারপর to ছাড়া ক্রিয়া, study। উত্তর: Mother made me study now।",
+      "frames": 477
+    },
+    {
+      "type": "mistake",
+      "head": "সাবধান!",
+      "wrong": "I can to swim.",
+      "right": "[g:I can swim.]",
+      "why": "modal-এর পরে to বসালে ব্যাকরণ ভুল হয়; ক্রিয়ামূল সোজা বসবে।",
+      "vo": "সাবধান! অনেকে ভাবে can-এর পরে to দিলে বাক্যটা ইংরেজির মতো শোনায়। কিন্তু এটা ভুল। Can-এর পরে সোজা ক্রিয়ামূল: I can swim। সাঁতার কাটতে পারি, এখানে to নেই।",
+      "frames": 371
+    },
+    {
+      "type": "compare",
+      "head": "ভুল বনাম সঠিক",
+      "left": {
+        "title": "ভুল",
+        "items": [
+          "I can to swim.",
+          "Let him to go.",
+          "She made us to leave."
+        ],
+        "tone": "bad"
+      },
+      "right": {
+        "title": "সঠিক",
+        "items": [
+          "I can swim.",
+          "Let him go.",
+          "She made us leave."
+        ],
+        "tone": "good"
+      },
+      "vo": "এবার পাশাপাশি দেখো। বাঁ দিকে ভুল, ডানে ঠিক। Can-এর পরে to নেই। Let-এর পরে to নেই। Made us-এর পরেও to নেই। তিন জায়গায় একই নিয়ম।",
+      "frames": 321
+    },
+    {
+      "type": "book",
+      "page": 101,
+      "book": "English Grammar and Composition",
+      "title": "Kinds of Verbs",
+      "marks": [
+        {
+          "phrase": "after modal verbs (will, can, could, may, might, must, should, etc.)",
+          "kind": "hl",
+          "note": "modal-এর পরে ক্রিয়ামূল, to নেই",
+          "n": 1,
+          "c": "y",
+          "at": 0.3,
+          "boxes": [
+            [
+              0.4627,
+              0.4789,
+              0.4232,
+              0.0167
+            ],
+            [
+              0.1053,
+              0.5053,
+              0.2539,
+              0.0167
+            ]
+          ],
+          "score": 1.0
+        },
+        {
+          "phrase": "make/let + object + infinitive without to",
+          "kind": "box",
+          "note": "make/let-এর পরে object, তারপর to ছাড়া ক্রিয়া",
+          "n": 2,
+          "c": "r",
+          "at": 0.7,
+          "boxes": [
+            [
+              0.2414,
+              0.6072,
+              0.4107,
+              0.0172
+            ]
+          ],
+          "score": 1.0
+        }
+      ],
+      "vo": "তোমার English Grammar and Composition বইটা খোলো, পৃষ্ঠা একশো এক। এখানে বই কী বলছে, শোনো। প্রথম দাগ দেওয়া জায়গায় লেখা, modal verb-এর পরে ক্রিয়ার মূল রূপ বসে। নিচের বাক্সটা make আর let-এর জন্য। Object-এর পরে to ছাড়া ক্রিয়া বসবে।",
+      "frames": 543,
+      "img": "book/p106.jpg",
+      "ar": 0.7632,
+      "pdf": 106
+    },
+    {
+      "type": "memory",
+      "head": "মনে রাখার চাবি",
+      "big": "M-M-L → Modal, Make, Let → to বাদ",
+      "lines": [
+        "Modal এলে to পালায়, তারপর ক্রিয়ামূল",
+        "Make আর let-এর মাঝে object থাকে, তারপর ক্রিয়ামূল"
+      ],
+      "vo": "একটা সহজ চাবি। এম, এম, এল। মানে modal, make, let। এই তিনের পরে to বসে না। লাইনগুলো পড়ো, আর মনে মনে একবার বলো।",
+      "frames": 342
+    },
+    {
+      "type": "story",
+      "title": "রাফির হোমওয়ার্ক",
+      "kind": "fiction",
+      "panels": [
+        {
+          "text": "রাফি ছুটির দিনে বন্ধুদের সাথে খেলতে যেতে চায়।",
+          "draw": [
+            "person",
+            "ball"
+          ]
+        },
+        {
+          "text": "মা বললেন, 'আগে হোমওয়ার্ক শেষ করো, তারপর যেতে পারবে।'",
+          "draw": [
+            "book",
+            "home"
+          ]
+        },
+        {
+          "text": "রাফি দ্রুত লিখল। শেষে হেসে বলল, 'এখন যাই?'",
+          "draw": [
+            "clock",
+            "person"
+          ]
+        }
+      ],
+      "lesson": "can-এর পরে ক্রিয়ামূল — 'যেতে পারবে' মানে can go, to ছাড়া।",
+      "lessonAt": 0.8,
+      "vo": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। এটা একটা কাল্পনিক গল্প। রাফির মা বললেন, তুমি যেতে পারবে। ইংরেজিতে এটা হবে can go। Can-এর পরে ক্রিয়া সোজা go, to ছাড়া। এই গল্প থেকে এটাই মিলল।",
+      "frames": 454
+    },
+    {
+      "type": "quizQ",
+      "q": "Mother made me ___ my room. (ঘর পরিষ্কার করা)",
+      "o": [
+        "to clean",
+        "clean",
+        "cleans",
+        "cleaned"
+      ],
+      "a": 1,
+      "hold": 150,
+      "vo": "এবার তোমার পালা। Mother made me ___ my room। ফাঁকে কোনটা বসবে? চারটা অপশন: to clean, clean, cleans, cleaned। ভাবার জন্য একটু সময় নাও।",
+      "frames": 368
+    },
+    {
+      "type": "quizA",
+      "q": "Mother made me ___ my room. (ঘর পরিষ্কার করা)",
+      "o": [
+        "to clean",
+        "clean",
+        "cleans",
+        "cleaned"
+      ],
+      "a": 1,
+      "ex": "make + me (object) + clean — to বসবে না, ক্রিয়ামূল clean।",
+      "vo": "সঠিক উত্তর খ, clean। Make-এর পরে object me, তারপর to ছাড়া ক্রিয়া। To clean লিখলে তুমি to-infinitive-এর নিয়মে চলে গেছ। Cleans আর cleaned-ও ভুল।",
+      "frames": 364
+    },
+    {
+      "type": "recap",
+      "items": [
+        "modal (can, may, must …) + ক্রিয়ামূল — to নেই",
+        "make / let + object + ক্রিয়ামূল — to নেই",
+        "I can speak, Let him go, made us leave",
+        "want to go-র মতো to-infinitive আলাদা, সেখানে to লাগে"
+      ],
+      "vo": "আজ শিখলাম। Modal-এর পরে to বসে না। Make আর let-এর পরে object আসে, তারপর ক্রিয়ামূল। যেমন I can speak, Let him go। Want to go-র নিয়ম আলাদা, সেখানে to লাগে।",
+      "frames": 389
+    },
+    {
+      "type": "outro",
+      "head": "পরের পাঠ: Gerund — v+ing",
+      "vo": "পরের পাঠে দেখব ক্রিয়ার সঙ্গে v+ing কীভাবে বসে, মানে Gerund, আর অর্থ কীভাবে বদলায়। অনুশীলন আর এআই শিক্ষক পাবে এআই ইউনিভার্সিটি একাডেমিতে।",
+      "frames": 364
+    }
+  ],
+  "page": {
+    "lede": "এই পাঠ শেষে তুমি বুঝবে modal, make আর let-এর পরে কেন to বসে না, আর কখন শুধু ক্রিয়ামূল লাগে।",
+    "explain": [
+      "অনেকে মনে করে ক্রিয়ার আগে সবসময় to লাগে। এটা ঠিক নয়। Want to go-র মতো to-infinitive একটা নিয়ম, কিন্তু কিছু জায়গায় to বাদ যায়। একে বলে infinitive without to, অর্থাৎ to ছাড়া ক্রিয়ামূল।",
+      "প্রথম জায়গা হলো modal verb-এর পরে। will, can, could, may, might, must, should-এর পরে ক্রিয়ার মূল রূপ আসে, যেমন I can speak English। Can নিজেই সামর্থ্য বা অনুমতি বুঝিয়ে দেয়, তাই আলাদা to লাগে না।",
+      "দ্বিতীয় জায়গা হলো make আর let। এদের পরে সাধারণত একটা object থাকে, তারপর ক্রিয়ামূল। যেমন Mother made me study, Dad let me go out।",
+      "বইয়ের সূত্র এখানে সরাসরি: make/let + object + infinitive without to। অর্থাৎ object-এর পরে সোজা ক্রিয়া, মাঝখানে to নয়।",
+      "এটা to-infinitive থেকে আলাদা। Want, decide, plan-এর পরে to লাগে। তাই দুটো নিয়ম যেন গুলিয়ে না যায়।"
+    ],
+    "terms": [
+      {
+        "t": "Infinitive without to",
+        "d": "to ছাড়া ক্রিয়ামূল, যেমন go, speak, see। ক্রিয়ার আসল রূপ।"
+      },
+      {
+        "t": "Modal verb",
+        "d": "can, may, must, should-এর মতো সহায়ক ক্রিয়া, যা সামর্থ্য, অনুমতি, সম্ভাবনা বা বাধ্যতা বোঝায়।"
+      },
+      {
+        "t": "Object",
+        "d": "যাকে বা যা নিয়ে কাজটা হয়, যেমন me, us, him। এটি who/what প্রশ্নের উত্তর দেয়।"
+      },
+      {
+        "t": "ক্রিয়ামূল",
+        "d": "ক্রিয়ার মূল রূপ, যার আগে to, অতীতের চিহ্ন বা s/es থাকে না।"
+      }
+    ],
+    "formulas": [
+      "modal + ক্রিয়ামূল → can speak, will go, must finish",
+      "make / let + object + ক্রিয়ামূল → made me study, let him go"
+    ],
+    "examples": [
+      {
+        "q": "Rahim can ___ (swim) well. ক্রিয়াটি সঠিক রূপে বসাও।",
+        "steps": [
+          "can একটা modal verb",
+          "modal-এর পরে to নয়, ক্রিয়ামূল বসে",
+          "swim-এর মূল রূপ swim"
+        ],
+        "ans": "Rahim can swim well."
+      },
+      {
+        "q": "Dad let me ___ (go) to the fair. (মেলায় যাওয়া)",
+        "steps": [
+          "let-এর পরে object me আছে",
+          "object-এর পরে সোজা ক্রিয়ামূল, to নয়",
+          "go = যাওয়া, মূল রূপ"
+        ],
+        "ans": "Dad let me go to the fair."
+      }
+    ],
+    "tips": [
+      "অনেকে ভুল করে I must to go লেখে। সঠিক হলো I must go, কারণ must-এর পরে ক্রিয়ামূল বসে।",
+      "Can, may, must, should-এর রূপ বদলায় না। যেমন He can swim, কখনো He cans swim লেখা যাবে না।",
+      "মনে রাখার চাবি: M-M-L, মানে Modal, Make, Let। এই তিনের পরে to বসে না।"
+    ],
+    "story": {
+      "title": "রাফির হোমওয়ার্ক",
+      "kind": "fiction",
+      "text": "আচ্ছা, এবার তোমাকে একটা গল্প শোনাই। এটা একটা কাল্পনিক গল্প। রাফি ঢাকার এক গলির ছেলে। ছুটির দিনে তার বন্ধুরা মাঠে ক্রিকেট খেলতে যাচ্ছিল। রাফিও যেতে চাইল। কিন্তু টেবিলে তখনো হোমওয়ার্ক পড়ে আছে। মা বললেন, 'আগে হোমওয়ার্ক শেষ করো। তারপর তুমি যেতে পারবে।' রাফি ঘড়ির দিকে তাকাল। সে দ্রুত লিখতে শুরু করল। কিছুক্ষণের মধ্যে কাজ শেষ। রাফি মাকে দেখিয়ে বলল, 'মা, এবার আমি যেতে পারি?' মা হাসলেন। রাফি দৌড়ে মাঠে চলে গেল। গল্পটা থেকে আমরা কী পেলাম? 'যেতে পারবে' ইংরেজিতে can go। Can-এর পরে ক্রিয়া go, to ছাড়া।",
+      "lesson": "modal-এর পরে ক্রিয়ামূল: can go, may go, to ছাড়া।",
+      "source": ""
+    },
+    "mcq": [
+      {
+        "q": "সঠিক বাক্য কোনটি?",
+        "o": [
+          "She can to swim.",
+          "She can swim.",
+          "She can swims.",
+          "She can swimming."
+        ],
+        "a": 1,
+        "ex": "can-এর পরে ক্রিয়ামূল swim বসে; to, -s বা -ing বসে না।"
+      },
+      {
+        "q": "The teacher made us ___ the poem again.",
+        "o": [
+          "to read",
+          "reading",
+          "read",
+          "reads"
+        ],
+        "a": 2,
+        "ex": "made + us (object) + read; make-এর পরে to ছাড়া ক্রিয়া।"
+      },
+      {
+        "q": "Yesterday Dad ___ me ___ the bicycle.",
+        "o": [
+          "let / ride",
+          "lets / ride",
+          "let / to ride",
+          "let / riding"
+        ],
+        "a": 0,
+        "ex": "গত দিনের ঘটনা, তাই let; let + object (me) + ride, to ছাড়া।"
+      },
+      {
+        "q": "Which sentence is correct?",
+        "o": [
+          "They might to come.",
+          "They might came.",
+          "They might come.",
+          "They might coming."
+        ],
+        "a": 2,
+        "ex": "might একটা modal, তাই পরে ক্রিয়ামূল come বসে।"
+      }
+    ],
+    "multi": [
+      {
+        "stmts": [
+          "modal (can, may, must …)-এর পরে ক্রিয়ামূল বসে",
+          "make বা let-এর পরে object থাকলে to ছাড়া ক্রিয়া বসে",
+          "want-এর পরে to বাদ দিলেই বাক্য ঠিক হয়"
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও ii",
+          "i ও iii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "a": 0,
+        "ex": "iii ভুল, কারণ want to go-তে to লাগে।"
+      },
+      {
+        "stmts": [
+          "You must finish your food.",
+          "Let him to sleep early.",
+          "They made me laugh."
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও ii",
+          "i ও iii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "a": 1,
+        "ex": "ii ভুল, কারণ let-এর পরে to নেই: Let him sleep early."
+      }
+    ],
+    "shared": {
+      "stem": "Last Friday, our teacher let us visit the science lab. He made us write a short report after the visit. We must submit it on Monday.",
+      "items": [
+        {
+          "q": "'let us visit'-এ visit কোন রূপে আছে?",
+          "o": [
+            "to visit",
+            "visit",
+            "visited",
+            "visiting"
+          ],
+          "a": 1,
+          "ex": "let + object (us) + ক্রিয়ামূল visit।"
+        },
+        {
+          "q": "'We must submit' বাক্যে submit কোন রূপে আছে?",
+          "o": [
+            "to submit",
+            "submits",
+            "submitted",
+            "submit"
+          ],
+          "a": 3,
+          "ex": "must একটা modal, তাই পরে ক্রিয়ামূল submit।"
+        }
+      ]
+    },
+    "cq": {
+      "stem": "রিয়ার স্কুলে বিজ্ঞান মেলা হচ্ছে। প্রধান শিক্ষক বললেন, 'তোমরা নিজেরা প্রদর্শনী সাজাতে পারবে।' এরপর তিনি রিয়ার দলকে পোস্টারটা নতুন করে লিখতে বললেন। প্রদর্শনীর সময়সূচি বোর্ডে লেখা আছে।",
+      "parts": [
+        {
+          "k": "ক",
+          "q": "'তোমরা নিজেরা প্রদর্শনী সাজাতে পারবে' বাক্যে modal verb কোনটি?",
+          "marks": 1,
+          "ans": "modal verb হলো can (পারবে)। Can-এর পরে ক্রিয়ামূল আসে: You can arrange the exhibition yourselves."
+        },
+        {
+          "k": "খ",
+          "q": "make বা let-এর পরে ক্রিয়া কেন to ছাড়া বসে? ব্যাখ্যা করো।",
+          "marks": 2,
+          "ans": "make বা let-এর পরে সাধারণত একটি object থাকে। Object-এর পরে ক্রিয়ার মূল রূপ বসে, তাই to বাদ যায়। যেমন: The teacher made us write a report."
+        },
+        {
+          "k": "গ",
+          "q": "সংশোধন করো: 'The teacher made us to write a report.'",
+          "marks": 3,
+          "ans": "প্রদত্ত বাক্য: The teacher made us to write a report. ভুল: make-এর পরে to বসেছে। সংশোধন: The teacher made us write a report. কারণ make + object (us) + ক্রিয়ামূল write।"
+        },
+        {
+          "k": "ঘ",
+          "q": "can আর must দুটোর পরেই ক্রিয়ামূল আসে। কিন্তু অর্থে পার্থক্য কী? যুক্তিসহ তুলনা করে লেখো।",
+          "marks": 4,
+          "ans": "Can সামর্থ্য বা অনুমতি বোঝায়, যেমন You can arrange the exhibition। Must বাধ্যতা বোঝায়, যেমন We must submit it on Monday। তুলনা: দুটোর পরেই to ছাড়া ক্রিয়ামূল বসে, কিন্তু can-এ সুযোগ, must-এ কর্তব্য। সিদ্ধান্ত: অর্থ আলাদা হলেও ক্রিয়ার রূপে কোনো পার্থক্য নেই।"
+        }
+      ]
+    },
+    "diag": [
+      {
+        "q": "modal-এর পরে কোন ক্রিয়া রূপ সঠিক? (She will ___ tomorrow.) — go",
+        "o": [
+          "to go",
+          "goes",
+          "go",
+          "going"
+        ],
+        "a": 2,
+        "ex": "will একটা modal, তাই পরে ক্রিয়ামূল go বসে।"
+      },
+      {
+        "q": "Teacher made us ___ up.",
+        "o": [
+          "stand",
+          "to stand",
+          "stands",
+          "stood"
+        ],
+        "a": 0,
+        "ex": "make + object (us) + ক্রিয়ামূল stand; to বসবে না।"
+      }
+    ]
+  },
+  "review": {
+    "checks_failed": [],
+    "blind": []
+  }
+}

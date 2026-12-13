@@ -1,0 +1,538 @@
+{
+  "id": "adm-eng-c8-3",
+  "course": "English (ভর্তি)",
+  "chapter": "Idioms & Phrases",
+  "lessonNo": "পাঠ ৩",
+  "title": "Idiom ও Phrase-এর সঠিক প্রয়োগ",
+  "next": "অধ্যায়ের ভর্তি-ধাঁচ এমসিকিউ টেস্ট",
+  "checks": [
+    [
+      "16",
+      16,
+      "মোট দৃশ্য সংখ্যা ১৬ (১৩–১৬ সীমার মধ্যে)"
+    ],
+    [
+      "4",
+      4,
+      "প্রতিটা MCQ ও কুইজে অপশন ৪টা"
+    ],
+    [
+      "10",
+      10,
+      "page.mcq সংখ্যা ১০"
+    ],
+    [
+      "2",
+      2,
+      "page.diag সংখ্যা ২"
+    ]
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "ভাবো তো…",
+      "q": "বন্ধু বলল 'It was a piece of cake!' — কেক খেয়েছে?",
+      "stage": {
+        "zoom": 1.35,
+        "lanes": [
+          560
+        ],
+        "ground": "plain",
+        "ents": [
+          {
+            "id": "p1",
+            "kind": "person",
+            "x": 520,
+            "y": 560,
+            "label": "তুমি"
+          },
+          {
+            "id": "p2",
+            "kind": "person",
+            "x": 1040,
+            "y": 560,
+            "label": "বন্ধু"
+          }
+        ]
+      },
+      "vo": "ধরো পরীক্ষা শেষে তোমার বন্ধু বলল, It was a piece of cake। তুমি কি ভাববে সে কেক খেয়ে এসেছে? একটু ভাবো। এখানে কেক নেই, অথচ বাক্যটা বেশ পরিষ্কার। ইংরেজির এমন বাঁকা বাক্যাংশ নিয়েই আজকের পাঠ।",
+      "frames": 451
+    },
+    {
+      "type": "title",
+      "kicker": "ইংরেজি (ভর্তি) · অধ্যায়: Idioms & Phrases · পাঠ ৩",
+      "title": "Idiom ও Phrase-এর সঠিক প্রয়োগ",
+      "sub": "শব্দ ধরে নয়, বাক্যাংশ ধরে অর্থ বোঝার কৌশল",
+      "vo": "আজকের বিষয় Idiom আর Phrase-এর সঠিক প্রয়োগ। আগের কিছু পাঠে তুমি idiom-এর অর্থ শিখেছ। আজ দেখব সেগুলো বাক্যে ঠিক জায়গায় কীভাবে বসে, আর কোথায় ভুল হয়।",
+      "frames": 366
+    },
+    {
+      "type": "predict",
+      "q": "'Break the ice' মানে কী?",
+      "o": [
+        "বরফ ভেঙে ফেলা (আক্ষরিক)",
+        "কথা শুরু করে আড়ষ্টতা কাটানো",
+        "ঝগড়া বাধানো"
+      ],
+      "a": 1,
+      "hold": 120,
+      "vo": "আগে নিজে অনুমান করো। break the ice — শব্দগুলো শুনে মনে হয় বরফ ভাঙা। কিন্তু বাক্যে এসে এটা আসলে কী বোঝায়? তিনটার মধ্যে একটা মনে মনে বেছে নাও। একটু ভাবার সময় নাও।",
+      "frames": 382
+    },
+    {
+      "type": "compare",
+      "head": "শব্দ ধরে পড়লে ভুল, বাক্যাংশ ধরলে ঠিক",
+      "left": {
+        "title": "আক্ষরিক পাঠ (ভুল)",
+        "items": [
+          "break = ভাঙা",
+          "the ice = বরফ",
+          "ফল: বরফ ভাঙা"
+        ],
+        "tone": "bad"
+      },
+      "right": {
+        "title": "idiom-এর অর্থ (ঠিক)",
+        "items": [
+          "break the ice একসাথে একটা একক",
+          "মানে: কথা শুরু করা",
+          "আড়ষ্টতা কাটানো"
+        ],
+        "tone": "good"
+      },
+      "vo": "দেখো, বাম দিকে শব্দ ধরে ধরে পড়লাম: break মানে ভাঙা, the ice মানে বরফ। ফল দাঁড়ায় বরফ ভাঙা। ভুল। ডান দিকে পুরো বাক্যাংশটা একসাথে ধরলাম: কথা শুরু করা, আড়ষ্টতা কাটানো। এমন নির্দিষ্ট বাক্যাংশকে idiom বলে। তাই predict-এর উত্তর মাঝের অপশন।",
+      "frames": 652
+    },
+    {
+      "type": "grammar",
+      "head": "বাক্যাংশ স্থির থাকে, শুধু ক্রিয়া বদলায়",
+      "rows": [
+        [
+          "She|s",
+          "breaks|v",
+          "the ice|o"
+        ],
+        [
+          "She|s",
+          "broke|v",
+          "the ice|o"
+        ],
+        [
+          "She|s",
+          "has broken|v",
+          "the ice|o"
+        ]
+      ],
+      "labels": [
+        "বর্তমান",
+        "অতীত",
+        "পূর্ণ"
+      ],
+      "notes": [
+        "বর্তমানে breaks, the ice অপরিবর্তিত",
+        "অতীতে broke, কিন্তু the ice একই",
+        "পূর্ণ কালে has broken, the ice একই"
+      ],
+      "lang": "en",
+      "vo": "এবার দেখো বাক্যাংশটা কীভাবে চলে। প্রথম লাইনে বর্তমান কাল: breaks। দ্বিতীয়টায় অতীত: broke। তৃতীয়টায় has broken। ক্রিয়া বদলাচ্ছে, কিন্তু the ice একটুও বদলাচ্ছে না। idiom-এর শব্দ বদলালে সেটা আর idiom থাকে না।",
+      "frames": 546
+    },
+    {
+      "type": "steps",
+      "head": "বাক্যে বসানোর চারটা ধাপ",
+      "given": "সে গোপন কথাটা সবাইকে বলে দিল। ফাঁকা জায়গায় ঠিক idiom বসাও: She ___ the secret to everyone.",
+      "lines": [
+        {
+          "t": "অর্থ: গোপন কথা ফাঁস করা",
+          "why": "বাক্যের মানে আগে ধরো"
+        },
+        {
+          "t": "idiom: spill the beans",
+          "why": "অর্থ মিলিয়ে idiom খোঁজো"
+        },
+        {
+          "t": "ক্রিয়া: spilled (অতীত)",
+          "why": "ঘটনাটা অতীতে ঘটেছে"
+        },
+        {
+          "t": "[g:She spilled the beans to everyone.]",
+          "why": "বাক্যাংশ অক্ষত রাখো"
+        }
+      ],
+      "vo": "এখন বাক্যে বসানোর চারটা ধাপ। প্রথমে বাক্যের মানে ধরো: সবাইকে বলে দেওয়া মানে গোপন কথা ফাঁস। এরপর ওই অর্থের idiom খোঁজো: spill the beans। বাক্যটা অতীতে, তাই spilled। শেষে দেখো the beans ঠিক আছে কি না। শব্দ ঠিক রাখলেই idiom ঠিক থাকে।",
+      "frames": 610
+    },
+    {
+      "type": "mistake",
+      "head": "সাবধান!",
+      "wrong": "Despite of the rain, we went out.",
+      "right": "[g:Despite the rain, we went out.]",
+      "why": "Despite-এর পরে of বসে না; in spite of-তে of থাকে",
+      "vo": "সাবধান! এখানে অনেকেই ভুল করে। despite আর in spite of একই অর্থ দেয়, কিন্তু গঠন আলাদা। despite-এর পরে of বসে না। in spite of-এর পরে of লাগে। তাই লিখবে Despite the rain, অথবা In spite of the rain।",
+      "frames": 513
+    },
+    {
+      "type": "story",
+      "title": "নতুন কলেজের প্রথম দিন",
+      "kind": "fiction",
+      "panels": [
+        {
+          "text": "নতুন কলেজের প্রথম দিন। ক্লাসে সবাই চুপচাপ, কেউ কারো সাথে কথা বলছে না।",
+          "draw": "people"
+        },
+        {
+          "text": "রিয়া পাশের বেঞ্চের ছেলেটাকে বলল, 'Are you new here too?' ছেলেটা হাসল।",
+          "draw": [
+            "person",
+            "book"
+          ]
+        },
+        {
+          "text": "কিছুক্ষণের মধ্যেই তারা ক্যান্টিনে একসাথে চা খাচ্ছে। আড়ষ্টতা কেটে গেছে।",
+          "draw": "food"
+        }
+      ],
+      "lesson": "প্রথম কথা বলে আড়ষ্টতা কাটানো — break the ice-এর মানে এটাই",
+      "lessonAt": 0.8,
+      "vo": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই… এটা একটা কাল্পনিক গল্প। নতুন কলেজে প্রথম দিন, ক্লাসে সবাই চুপচাপ। রিয়া সাহস করে একটা প্রশ্ন করল, আর কিছুক্ষণের মধ্যেই সবাই হালকা হয়ে গেল। গল্পটা আসলে break the ice-এর সাথে মেলে। বরফ ভাঙা কোনো কাজ নয়, প্রথম কথাটাই আসল।",
+      "frames": 600
+    },
+    {
+      "type": "trap",
+      "head": "দুটো উত্তরই চেনা লাগবে — কোনটা ফাঁদ?",
+      "q": "Who will ___ the baby while mother is away?",
+      "bait": "look for",
+      "right": "look after",
+      "diff": "after = যত্ন নেওয়া · for = খোঁজা",
+      "why": "look for মানে খোঁজা। শিশুর দেখাশোনার অর্থে look after। প্রশ্নে যত্নের কথা আছে, তাই after।",
+      "vo": "এবার একটা ফাঁদ। দুটো phrasal verb দেখতে প্রায় এক। প্রশ্ন: মা বাইরে থাকলে শিশুটির দেখাশোনা কে করবে? অনেকে চটপট look for বেছে নেয়, কারণ for শব্দটা চোখে পড়ে। কিন্তু look for মানে খোঁজা। দেখাশোনা মানে look after। ছোট একটা শব্দ, কিন্তু অর্থ পুরো বদলে যায়।",
+      "frames": 606
+    },
+    {
+      "type": "pyq",
+      "tag": "ভর্তি-ধাঁচ",
+      "q": "The doctor said I am ___ today, so I should rest at home.",
+      "o": [
+        "over the moon",
+        "on the ball",
+        "in the bag",
+        "under the weather"
+      ],
+      "a": 3,
+      "elim": [
+        "over the moon",
+        "in the bag",
+        "on the ball"
+      ],
+      "chapter": "Idioms & Phrases",
+      "trick": "অসুস্থতা → under the weather; বাকিগুলো অন্য অর্থ",
+      "vo": "ভর্তি পরীক্ষায় এমন প্রশ্ন আসে। প্রথমে বাক্যটা দেখো। ডাক্তার বলেছেন বিশ্রাম নিতে হবে, মানে শরীর ভালো নেই। প্রথমেই over the moon বাদ, কারণ ওটা খুশি বোঝায়। তারপর in the bag বাদ, কারণ ওটা নিশ্চিত হওয়া। on the ball-ও বাদ, কারণ ওটা সজাগ বোঝায়। বাকি রইল under the weather।",
+      "frames": 636
+    },
+    {
+      "type": "speed",
+      "head": "চোখ বোলানোর কৌশল",
+      "q": "বাক্যে 'hit the nail on the head' দেখলে অর্থ কী?",
+      "secs": 36,
+      "lines": [
+        "nail, head — হাতুড়ি ভেবো না",
+        "পুরো বাক্যাংশ ধরো",
+        "আক্ষরিক অর্থ বাদ দাও",
+        "উত্তর: ঠিক কথাটা ধরা"
+      ],
+      "ans": "ঠিক কথাটা ধরা",
+      "vo": "ঘড়ি চলছে, ছত্রিশ সেকেন্ড। কী দেখে কী চিনবে? hit the nail on the head। আক্ষরিক মানে পেরেকের মাথায় হাতুড়ি মারা। কিন্তু ওটা ভুলে যাও। পুরো বাক্যাংশ ধরো: ঠিক কথাটা ধরে ফেলা। এই চোখ বোলানো অভ্যাসই হলের সময় বাঁচায়।",
+      "frames": 532
+    },
+    {
+      "type": "memory",
+      "head": "মনে রাখার চাবি",
+      "big": "ফর্ম স্থির, ক্রিয়া সচল",
+      "lines": [
+        "break the ice — শব্দ বদলাবে না",
+        "শুধু কাল বদলাবে: breaks / broke / has broken"
+      ],
+      "vo": "মনে রাখার চাবি একটাই: ফর্ম স্থির, ক্রিয়া সচল। বাক্যাংশের শব্দগুলো যেমন আছে তেমনই থাকবে। শুধু কালের সাথে ক্রিয়ার রূপ বদলাবে। break the ice-এর পরে কোনো শব্দ যোগ বা বদল করো না। অচেনা idiom এলেও এই নিয়মে চলবে।",
+      "frames": 504
+    },
+    {
+      "type": "quizQ",
+      "q": "The teacher's funny joke helped everyone to ____ in the first class. কোন idiom বসবে?",
+      "o": [
+        "break the bank",
+        "break the ice",
+        "break even",
+        "break down"
+      ],
+      "a": 1,
+      "hold": 150,
+      "vo": "এবার তোমার পালা। শিক্ষকের মজার কথায় প্রথম ক্লাসেই সবাই হালকা হলো। ফাঁকা জায়গায় কোন idiom বসবে? মনে মনে উত্তর ঠিক করো। অর্থটা মাথায় রাখো, আক্ষরিক নয়।",
+      "frames": 350
+    },
+    {
+      "type": "quizA",
+      "q": "The teacher's funny joke helped everyone to ____ in the first class. কোন idiom বসবে?",
+      "o": [
+        "break the bank",
+        "break the ice",
+        "break even",
+        "break down"
+      ],
+      "a": 1,
+      "ex": "break the ice = আড়ষ্টতা কাটানো; bank = অনেক খরচ; even = লাভ-ক্ষতি সমান",
+      "vo": "সঠিক উত্তর খ, break the ice। আড়ষ্টতা কাটানোর অর্থে এটাই বসে। break the bank মানে অনেক খরচ করে ফেলা, break even মানে লাভ-ক্ষতি সমান, আর break down মানে ভেঙে পড়া বা বিকল হওয়া। অর্থ না বুঝে শব্দ ধরে বাছলে এখানে ঠকবে।",
+      "frames": 532
+    },
+    {
+      "type": "recap",
+      "items": [
+        "Idiom-এর অর্থ পুরো বাক্যাংশে, শব্দে নয়",
+        "বাক্যাংশের শব্দ বদলাবে না — শুধু ক্রিয়ার কাল",
+        "despite-এর পরে of নয়; in spite of-এর পরে of",
+        "look after ≠ look for ≠ look into"
+      ],
+      "vo": "আজ শিখলাম: idiom-এর অর্থ পুরো বাক্যাংশ ধরে। শব্দ বদলানো যাবে না, শুধু কালের সাথে ক্রিয়া বদলায়। despite-এর পরে of বসে না। আর look after, look for, look into, তিনটাকে আলাদা করে রাখো।",
+      "frames": 454
+    },
+    {
+      "type": "outro",
+      "head": "পরের পাঠ: অধ্যায়ের এমসিকিউ টেস্ট",
+      "vo": "পরের পাঠে এই অধ্যায়ের ভর্তি-ধাঁচ এমসিকিউ টেস্ট। সময় ধরে প্রশ্ন সমাধান করবে, আর ভুল হলে কারণটাও দেখবে। অনুশীলন আর এআই শিক্ষক পাবে এআই ইউনিভার্সিটি একাডেমিতে।",
+      "frames": 368
+    }
+  ],
+  "page": {
+    "lede": "এই পাঠ শেষে তুমি idiom ও phrase-এর শুদ্ধ রূপ ঠিক রেখে সঠিক অর্থে বাক্যে বসাতে পারবে।",
+    "explain": [
+      "Idiom হলো শব্দের এমন একটা দল, যার মানে শব্দগুলো আলাদা করে পড়লে বের হয় না। যেমন break the ice। শব্দ ধরে পড়লে দাঁড়ায় বরফ ভাঙা, কিন্তু আসল অর্থ কথা শুরু করে আড়ষ্টতা কাটানো।",
+      "অনেক idiom দীর্ঘ ব্যবহারে জনপ্রিয় হয়ে ভাষায় স্থির হয়ে গেছে। তাই অর্থটা মুখস্থ করে বা অভ্যাস থেকে ধরতে হয়। বাক্যের প্রসঙ্গ দেখলে অর্থ বোঝা অনেক সহজ হয়।",
+      "সঠিক প্রয়োগের তিনটা নিয়ম: এক, বাক্যাংশের শব্দ অক্ষত রাখো। দুই, কাল বা পুরুষ বদলালে শুধু ক্রিয়ার রূপ বদলাও। তিন, বাক্যের প্রসঙ্গের সাথে অর্থ মেলাও।",
+      "phrasal verb হলো ক্রিয়ার সাথে preposition বা adverb যুক্ত একটা জোড়া, যেমন look after। শব্দটা একই look থাকলেও সাথের after বা for বদলালে অর্থ বদলায়। after মানে যত্ন নেওয়া, for মানে খোঁজা।",
+      "in spite of আর despite একই অর্থ দেয়, কিন্তু গঠন আলাদা। in spite of-এর পরে of থাকে, despite-এর পরে of বসে না। অর্থ নিশ্চিত না হলে অনুমান না করে ছেড়ে দাও, কারণ ভুল উত্তরে নম্বর কাটে।"
+    ],
+    "terms": [
+      {
+        "t": "Idiom (ইডিয়াম)",
+        "d": "এমন নির্দিষ্ট বাক্যাংশ, যার অর্থ শব্দগুলোর আক্ষরিক অর্থের যোগফল নয়।"
+      },
+      {
+        "t": "Literal meaning (আক্ষরিক অর্থ)",
+        "d": "শব্দের মূল, সরাসরি অর্থ। idiom-এ এটা প্রায়ই ভুল পথে নিয়ে যায়।"
+      },
+      {
+        "t": "Phrase (ফ্রেজ, বাক্যাংশ)",
+        "d": "দুই বা তার বেশি শব্দের একটা দল, যা বাক্যে একটা একক হিসেবে কাজ করে।"
+      },
+      {
+        "t": "Phrasal verb (ফ্রেজাল ভার্ব)",
+        "d": "ক্রিয়া + preposition বা adverb-এর জোড়া, যেমন look after, give up।"
+      },
+      {
+        "t": "Fixed expression (স্থির প্রকাশ)",
+        "d": "যে বাক্যাংশের শব্দ বদলালে অর্থ বা শুদ্ধতা দুটোই নষ্ট হয়।"
+      }
+    ],
+    "formulas": [],
+    "examples": [
+      {
+        "q": "'She broke the ice with a funny question.' — idiom-এর অর্থ কী?",
+        "steps": [
+          "break the ice আলাদা না ভেবে পুরোটা ধরো",
+          "বাক্যের প্রসঙ্গ: একটা মজার প্রশ্ন",
+          "প্রশ্নটা কী করল? আড়ষ্টতা কমাল",
+          "অর্থ: কথা শুরু করে স্বস্তি আনা"
+        ],
+        "ans": "মজার প্রশ্নে আড়ষ্টতা কাটানো, অর্থাৎ কথা শুরু করা।"
+      },
+      {
+        "q": "ফাঁকা জায়গায় সঠিক রূপ বসাও: 'Yesterday he ___ the beans to his cousin.' (idiom: spill the beans)",
+        "steps": [
+          "idiom: spill the beans — গোপন কথা ফাঁস করা",
+          "সময়: Yesterday, তাই অতীত কাল",
+          "ক্রিয়া: spill → spilled",
+          "the beans অক্ষত থাকবে"
+        ],
+        "ans": "He spilled the beans to his cousin."
+      }
+    ],
+    "tips": [
+      "পুরো বাক্যাংশ একসাথে ধরো; প্রতিটা শব্দের আলাদা অর্থ মনে আনবে না।",
+      "idiom-এর শব্দ বদলাবে না — শুধু ক্রিয়ার কাল বদলাবে।",
+      "yesterday, last year-এর মতো সময়-চিহ্ন দেখলে অতীত কাল ধরো।",
+      "অচেনা idiom এলে বাক্যের প্রসঙ্গ থেকে অর্থ আন্দাজ করো; নিশ্চিত না হলে বাদ দাও (নেগেটিভ মার্কিং)।"
+    ],
+    "traps": [
+      {
+        "trap": "despite-এর পরে of লিখে ফেলা (Despite of the rain)",
+        "fix": "despite-এর পরে of বসে না; in spite of-এর পরে of থাকে।"
+      },
+      {
+        "trap": "look after, look for, look into-কে এক মনে করা",
+        "fix": "after = যত্ন, for = খোঁজা, into = তদন্ত। সাথের শব্দ দেখে অর্থ ঠিক করো।"
+      },
+      {
+        "trap": "idiom-এর আক্ষরিক অর্থ দিয়ে উত্তর বাছাই (blue moon = নীল চাঁদ)",
+        "fix": "পুরো বাক্যাংশের অর্থ আর বাক্যের প্রসঙ্গ মেলাও।"
+      },
+      {
+        "trap": "ক্রিয়ার রূপ বদলাতে গিয়ে idiom-এর শব্দ বদলে ফেলা (has broke)",
+        "fix": "break-এর পূর্ণ কালের রূপ broken; idiom-এর অন্য শব্দ অক্ষত রাখো।"
+      }
+    ],
+    "story": {
+      "title": "প্রথম ক্লাসের প্রথম কথা",
+      "kind": "fiction",
+      "text": "রাফি ঢাকার একটা কলেজে প্রথম ক্লাসে ঢুকল। সবাই চুপচাপ, কেউ কারো সাথে কথা বলছে না। পাশের বেঞ্চে বসা শাওন হঠাৎ জিজ্ঞেস করল, 'Is this seat free?' রাফি হেসে বলল, 'Yes, sit down!' একটা ছোট্ট কথায় দুজনের মধ্যের আড়ষ্টতা কেটে গেল। পরে ক্যান্টিনে দুজনে একসাথে চা খেতে খেতে গল্প করল। রাফি বুঝল, প্রথম কথাটা বলতে সাহস লাগে, আর সেটাই বরফ ভাঙে।",
+      "lesson": "প্রথম কথা বলে আড়ষ্টতা কাটানো — break the ice-এর আসল অর্থ, বরফ ভাঙা নয়।"
+    },
+    "mcq": [
+      {
+        "q": "She ___ the secret before the party.",
+        "o": [
+          "spilled the beans",
+          "broke the ice",
+          "hit the nail",
+          "under the weather"
+        ],
+        "a": 0,
+        "ex": "spill the beans = গোপন কথা ফাঁস করা।"
+      },
+      {
+        "q": "What does 'a piece of cake' mean?",
+        "o": [
+          "a dessert",
+          "something very easy",
+          "something very expensive",
+          "something very late"
+        ],
+        "a": 1,
+        "ex": "খুব সহজ কাজ বোঝায়, কেকের কথা নয়।"
+      },
+      {
+        "q": "I am ___ the moon with my result.",
+        "o": [
+          "on the moon",
+          "over the moon",
+          "under the moon",
+          "in the moon"
+        ],
+        "a": 1,
+        "ex": "over the moon = খুব খুশি।"
+      },
+      {
+        "q": "Choose the correct sentence.",
+        "o": [
+          "In spite rain, we went out.",
+          "Despite of rain, we went out.",
+          "In spite the rain, we went out.",
+          "In spite of rain, we went out."
+        ],
+        "a": 3,
+        "ex": "in spite of-এর পরে of লাগে; despite-এর পরে of বসে না।"
+      },
+      {
+        "q": "Which idiom means 'to accept a painful situation bravely'?",
+        "o": [
+          "bite the bullet",
+          "beat around the bush",
+          "hit the road",
+          "cut corners"
+        ],
+        "a": 0,
+        "ex": "bite the bullet = কষ্টকর অবস্থা সাহসের সাথে মেনে নেওয়া।"
+      },
+      {
+        "q": "The police will ___ the robbery case next week.",
+        "o": [
+          "look after",
+          "look into",
+          "look for",
+          "look down on"
+        ],
+        "a": 1,
+        "ex": "look into = তদন্ত করা।"
+      },
+      {
+        "q": "'The job is in the bag' means the job is—",
+        "o": [
+          "lost",
+          "almost certain",
+          "in a bag",
+          "delayed"
+        ],
+        "a": 1,
+        "ex": "in the bag = প্রায় নিশ্চিত।"
+      },
+      {
+        "q": "Yesterday, she ___ the ice with a funny joke.",
+        "o": [
+          "break the ice",
+          "breaks the ice",
+          "broke the ice",
+          "has broke the ice"
+        ],
+        "a": 2,
+        "ex": "অতীত কাল broke; has broke ভুল, has broken হবে।"
+      },
+      {
+        "q": "Which phrase means 'to stop working for the day'?",
+        "o": [
+          "call it off",
+          "call the shots",
+          "call it a day",
+          "call for help"
+        ],
+        "a": 2,
+        "ex": "call it a day = আজকের মতো কাজ শেষ করা।"
+      },
+      {
+        "q": "The phrase 'once in a blue moon' most nearly means:",
+        "o": [
+          "very rarely",
+          "every month",
+          "at midnight",
+          "very sadly"
+        ],
+        "a": 0,
+        "ex": "once in a blue moon = কালেভদ্রে, খুব কম।"
+      }
+    ],
+    "diag": [
+      {
+        "q": "Idiom বলতে কী বোঝায়?",
+        "o": [
+          "a word with a spelling mistake",
+          "a fixed expression whose meaning is not just its words added together",
+          "a tense of the verb",
+          "a single word that replaces a phrase"
+        ],
+        "a": 1,
+        "ex": "idiom-এর অর্থ শব্দগুলোর যোগফলে নয়।"
+      },
+      {
+        "q": "Which one is a phrasal verb?",
+        "o": [
+          "good morning",
+          "in spite of",
+          "look after",
+          "very quickly"
+        ],
+        "a": 2,
+        "ex": "look after = ক্রিয়া + after, মানে যত্ন নেওয়া।"
+      }
+    ]
+  },
+  "review": {
+    "checks_failed": [],
+    "blind": []
+  },
+  "engine": 2,
+  "track": "adm-eng",
+  "map": [
+    "সাধারণ Idioms ও তাদের অর্থ",
+    "One Word Substitution: এক শব্দে প্রকাশ",
+    "Idiom ও Phrase-এর সঠিক প্রয়োগ"
+  ],
+  "no": 2,
+  "voice": "VixjjTLMa0rgjbAS8LTX"
+}

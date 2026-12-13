@@ -1,0 +1,664 @@
+{
+  "id": "se2-c6-5",
+  "course": "এসএসসি English 2nd Paper (Grammar)",
+  "chapter": "Kinds of Verbs",
+  "lessonNo": "পাঠ ৫",
+  "title": "-ing form: Participle — বিশেষণ হিসেবে -ing ও Gerund বনাম Participle",
+  "next": "অধ্যায়ের যাচাই ও সৃজনশীল অনুশীলন",
+  "checks": [
+    [
+      "1+2+3+4",
+      10,
+      "ক+খ+গ+ঘ = মোট ১০ নম্বর"
+    ],
+    [
+      "1",
+      1,
+      "ক অংশের নম্বর"
+    ],
+    [
+      "1+1",
+      2,
+      "খ অংশের নম্বর (দুটো লাইন, প্রতিটি ১)"
+    ],
+    [
+      "1+1+1",
+      3,
+      "গ অংশের নম্বর (তিনটি লাইন, প্রতিটি ১)"
+    ],
+    [
+      "1+1+2",
+      4,
+      "ঘ অংশের নম্বর (যুক্তি ১, তুলনা ১, সিদ্ধান্ত ২)"
+    ]
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "ভাবো তো…",
+      "q": "একই sleeping, তবু একটা বিশেষণ, একটা বিশেষ্য কেন?",
+      "vo": "ভাবো তো, দুটো বাক্য। একটা: a sleeping dog। আরেকটা: Sleeping is good for health। দুটোতেই sleeping আছে, তবু একটা আরেকটা জিনিসের গুণ বলছে, আরেকটা কাজের নাম বলছে। আজ এই পার্থক্যটা ধরব।",
+      "frames": 490
+    },
+    {
+      "type": "title",
+      "kicker": "ইংরেজি গ্রামার · অধ্যায় ৬ · Kinds of Verbs",
+      "title": "-ing form: Participle",
+      "formula": "verb + ing → বিশেষণ",
+      "sub": "বিশেষণ হিসেবে -ing, আর Gerund বনাম Participle",
+      "vo": "আজকের পাঠ -ing ফর্মের আরেকটা রূপ: Participle। আগের পাঠে -ing দিয়ে কাজের নাম বানানো দেখেছ, সেটা Gerund। আজ দেখব, -ing শব্দটা যখন কোনো বিশেষ্যের গুণ বলে, তখন সেটা Participle। দুটোর তফাত ধরার একটা সহজ চাবিও আছে।",
+      "frames": 556
+    },
+    {
+      "type": "predict",
+      "q": "কোন বাক্যে -ing শব্দটি বিশেষণ?",
+      "o": [
+        "Swimming is fun.",
+        "A swimming boy is here.",
+        "I like swimming."
+      ],
+      "a": 1,
+      "hold": 120,
+      "vo": "আগে নিজে ভাবো। তিনটে বাক্যের কোনটায় swimming কোনো বিশেষ্যকে কী ধরনের বলছে? মনে মনে একটা বেছে নাও। উত্তর না শোনা পর্যন্ত থামো।",
+      "frames": 303
+    },
+    {
+      "type": "grammar",
+      "head": "একই ing, দুই ভূমিকা",
+      "rows": [
+        [
+          "a|x",
+          "fighting|a",
+          "batsman|s"
+        ],
+        [
+          "fighting|s",
+          "is|v",
+          "bad|a"
+        ]
+      ],
+      "labels": [
+        "Participle — বিশেষণ",
+        "Gerund — কর্তা"
+      ],
+      "notes": [
+        "fighting batsman: batsman-কে কী ধরনের বলছে",
+        "Fighting বাক্যের কর্তা, কাজের নাম"
+      ],
+      "lang": "en",
+      "vo": "পর্দায় দেখো, ওপরে fighting batsman। fighting শব্দটা batsman-কে কী ধরনের বলছে? লড়াকু। তাই এটা বিশেষণ, Participle। এবার চিপটা নিচে সরে গেল। Fighting এখন বাক্যের শুরুতে, is-এর আগে, কর্তা। কাজের নাম হয়ে কর্তা হলে Gerund। একই লেখা, ভূমিকা বদলালে নামও বদলায়।",
+      "frames": 660
+    },
+    {
+      "type": "book",
+      "page": 108,
+      "book": "English Grammar and Composition — ৯ম-১০ম শ্রেণি",
+      "title": "Kinds of Verbs",
+      "marks": [
+        {
+          "phrase": "function as an adjective",
+          "kind": "hl",
+          "c": "y",
+          "note": "বিশেষণের কাজ করলেই Participle",
+          "n": 1,
+          "at": 0.3,
+          "boxes": [
+            [
+              0.7762,
+              0.5172,
+              0.111,
+              0.0134
+            ],
+            [
+              0.106,
+              0.544,
+              0.1254,
+              0.0163
+            ]
+          ],
+          "score": 1.0
+        },
+        {
+          "phrase": "school going boys and girls",
+          "kind": "underline",
+          "note": "going এখানে boys আর girls-কে বর্ণনা করছে",
+          "n": 2,
+          "at": 0.7,
+          "boxes": [
+            [
+              0.3279,
+              0.3244,
+              0.2947,
+              0.0163
+            ]
+          ],
+          "score": 1.0
+        }
+      ],
+      "vo": "তোমার ইংরেজি গ্রামার অ্যান্ড কম্পোজিশন বইটা খোলো, পৃষ্ঠা ১০৮। বইয়ে লেখা আছে, ing শব্দ যখন function as an adjective, অর্থাৎ বিশেষণের কাজ করে, তখনই সেটা Participle। নিচের লাইনে দেখো, school going boys and girls। going কী ধরনের boys আর girls? স্কুলে যায় এমন। তাই Participle।",
+      "frames": 676,
+      "img": "book/p113.jpg",
+      "ar": 0.7632,
+      "pdf": 113
+    },
+    {
+      "type": "steps",
+      "head": "উদাহরণ: বিশেষণ না বিশেষ্য?",
+      "given": "The crying child needs help. — crying কী?",
+      "lines": [
+        {
+          "t": "The crying child",
+          "why": "crying-এর পরে child, একটা বিশেষ্য"
+        },
+        {
+          "t": "crying কী ধরনের child?",
+          "why": "প্রশ্ন করো: কী ধরনের?"
+        },
+        {
+          "t": "কাঁদছে এমন → গুণ বলছে",
+          "why": "বিশেষণের কাজ"
+        },
+        {
+          "t": "= [g:Participle]"
+        }
+      ],
+      "vo": "এবার একটা উদাহরণ ধাপে ধাপে। বাক্যটা: The crying child needs help। প্রথমে দেখো, crying-এর পরে কী আছে? Child, একটা বিশেষ্য। এবার প্রশ্ন করো: কী ধরনের child? যে কাঁদছে। তাই crying বিশেষ্যের গুণ বলছে। উত্তর: Participle।",
+      "frames": 568
+    },
+    {
+      "type": "compare",
+      "head": "Participle বনাম Gerund",
+      "left": {
+        "title": "Participle (বিশেষণ)",
+        "items": [
+          "বিশেষ্যের আগে বা পরে বসে",
+          "কী ধরনের? — এর উত্তর দেয়",
+          "a smiling girl",
+          "বিশেষ্যের গুণ বলে"
+        ],
+        "tone": "good"
+      },
+      "right": {
+        "title": "Gerund (বিশেষ্য)",
+        "items": [
+          "বাক্যের কর্তা বা কর্ম হয়",
+          "কাজের নাম বোঝায়",
+          "Swimming is fun.",
+          "I enjoy swimming."
+        ],
+        "tone": "plain"
+      },
+      "vo": "দুই পাশ মিলিয়ে দেখো। বাঁ দিকে Participle: বিশেষ্যের গুণ বলে, কী ধরনের প্রশ্নের উত্তর দেয়। ডান দিকে Gerund: বাক্যে কর্তা বা কর্ম হয়ে কাজের নাম বোঝায়। অনেকে ভাবে ing দেখলেই Gerund। এটা ভুল। ing দেখে নয়, বাক্যে শব্দটার কাজ দেখে ঠিক করো।",
+      "frames": 602
+    },
+    {
+      "type": "book",
+      "page": 110,
+      "book": "English Grammar and Composition — ৯ম-১০ম শ্রেণি",
+      "title": "Gerund vs Participle",
+      "marks": [
+        {
+          "phrase": "Verb and noun combined is a gerund",
+          "kind": "hl",
+          "c": "g",
+          "note": "ing বিশেষ্যের কাজ করলে Gerund",
+          "n": 1,
+          "at": 0.4,
+          "boxes": [
+            [
+              0.1674,
+              0.6957,
+              0.4094,
+              0.0167
+            ]
+          ],
+          "score": 1.0
+        },
+        {
+          "phrase": "verb and adjective combined is a participle",
+          "kind": "hl",
+          "c": "p",
+          "note": "ing বিশেষণের কাজ করলে Participle",
+          "n": 2,
+          "at": 0.75,
+          "boxes": [
+            [
+              0.689,
+              0.6957,
+              0.1975,
+              0.0167
+            ],
+            [
+              0.1624,
+              0.722,
+              0.2439,
+              0.0167
+            ]
+          ],
+          "score": 1.0
+        }
+      ],
+      "vo": "তোমার ইংরেজি গ্রামার অ্যান্ড কম্পোজিশন বইটা খোলো, পৃষ্ঠা ১১০। বইয়ে লেখা: Verb and noun combined is a gerund। অর্থাৎ ing যখন বিশেষ্যের কাজ করে, সেটা Gerund। আর পরের অংশে: verb and adjective combined is a participle। ing যখন বিশেষণ, তখন Participle।",
+      "frames": 620,
+      "img": "book/p115.jpg",
+      "ar": 0.7632,
+      "pdf": 115
+    },
+    {
+      "type": "story",
+      "title": "রফিকের হাসিখুশি বন্ধু",
+      "kind": "fiction",
+      "panels": [
+        {
+          "text": "রফিক দেখল, মিনা সবসময় হাসিখুশি। সে লিখল: She is a smiling girl।",
+          "draw": [
+            "person"
+          ]
+        },
+        {
+          "text": "শিক্ষক বললেন, 'smiling কী ধরনের মেয়ে?' — গুণ বলছে, তাই বিশেষণ।",
+          "draw": [
+            "book"
+          ]
+        },
+        {
+          "text": "পরে লিখল: Smiling is good for health। এখানে কাজের নাম, তাই Gerund।",
+          "draw": [
+            "pen"
+          ]
+        }
+      ],
+      "lesson": "ing বিশেষ্যের গুণ বললে Participle; কাজের নাম হলে Gerund।",
+      "lessonAt": 0.8,
+      "vo": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। এটা একটা কাল্পনিক গল্প। রফিক তার বন্ধু মিনাকে নিয়ে একটা বাক্য লিখল, আর শিক্ষক জিজ্ঞেস করলেন smiling কী ধরনের শব্দ। গল্পটা থেকে আমাদের পাঠের কথা মিলল: ing বিশেষ্যের গুণ বললে Participle, কাজের নাম হলে Gerund।",
+      "frames": 595
+    },
+    {
+      "type": "memory",
+      "head": "মনে রাখার চাবি",
+      "big": "কী ধরনের? → Participle · কাজের নাম? → Gerund",
+      "lines": [
+        "ing শব্দ পাশের noun-কে বর্ণনা করে? → Participle",
+        "বাক্যে কর্তা বা কর্ম হয়ে কাজের নাম? → Gerund"
+      ],
+      "vo": "মনে রাখার চাবি একটাই: কী ধরনের? প্রশ্ন করো। ing শব্দটা যদি পাশের বিশেষ্যের গুণ বলে, সেটা Participle। আর যদি বাক্যে কর্তা বা কর্ম হয়ে কাজের নাম বোঝায়, সেটা Gerund। বলো তো, running boy-তে running কী ধরনের boy? দৌড়ানো। তাই Participle।",
+      "frames": 572
+    },
+    {
+      "type": "khata",
+      "stem": "রাকিব দেখল: 'Attending classes is important.' আর 'Regularly attending students' — attending দুই জায়গায়।",
+      "parts": [
+        {
+          "k": "ক",
+          "m": 1,
+          "q": "Participle কী? (জ্ঞানমূলক)",
+          "lines": [
+            {
+              "t": "ing-যুক্ত verb, বিশেষণের কাজ করে",
+              "tick": 1
+            }
+          ]
+        },
+        {
+          "k": "খ",
+          "m": 2,
+          "q": "'Attending classes is important' — attending কী? কারণসহ লেখো",
+          "lines": [
+            {
+              "t": "attending কাজের নাম, বাক্যের কর্তা",
+              "tick": 1
+            },
+            {
+              "t": "তাই Gerund (বিশেষ্য)",
+              "tick": 1
+            }
+          ]
+        },
+        {
+          "k": "গ",
+          "m": 3,
+          "q": "'Regularly attending students' — attending চিহ্নিত করো",
+          "lines": [
+            {
+              "t": "প্রদত্ত: attending students",
+              "k": "label"
+            },
+            {
+              "t": "attending কী ধরনের students?",
+              "tick": 1
+            },
+            {
+              "t": "বিশেষ্যের গুণ → বিশেষণ",
+              "tick": 1
+            },
+            {
+              "t": "উত্তর: Participle (বিশেষণ)",
+              "k": "ans",
+              "tick": 1
+            }
+          ],
+          "miss": {
+            "line": 1,
+            "t": "'কী ধরনের?' যুক্তি না লিখলে এখানে নম্বর কাটে"
+          }
+        },
+        {
+          "k": "ঘ",
+          "m": 4,
+          "q": "attending ভুলে Gerund ভাবলে অর্থ বদলাবে কি? তুলনা করে সিদ্ধান্ত দাও",
+          "lines": [
+            {
+              "t": "যুক্তি: students-কে বর্ণনা → Participle",
+              "tick": 1
+            },
+            {
+              "t": "তুলনা: attending classes → Gerund",
+              "tick": 1
+            },
+            {
+              "t": "সিদ্ধান্ত: বাক্যের কাজ দেখে ঠিক করো",
+              "k": "ans",
+              "tick": 2
+            }
+          ]
+        }
+      ],
+      "key": {
+        "title": "যেকোনো প্রশ্নে খাটে",
+        "items": [
+          "ing শব্দের পাশের noun-কে কী ধরনের বলে? → Participle",
+          "বাক্যে কর্তা বা কর্ম হয়ে কাজের নাম? → Gerund",
+          "আগে বাক্যে শব্দটার ভূমিকা দেখো, তারপর নাম দাও",
+          "ing-এর চেহারা দেখে নয়, কাজ দেখে সিদ্ধান্ত নাও"
+        ]
+      },
+      "vo": "এবার খাতায় উত্তর লিখে দেখাই। ক-তে এক লাইনে সংজ্ঞা, এক নম্বর। খ-তে কারণসহ ব্যাখ্যা, দুই নম্বর। গ-তে ধাপে ধাপে, তিন নম্বর। ঘ-তে যুক্তি, তুলনা, তারপর সিদ্ধান্ত, চার নম্বর। গ-তে 'কী ধরনের' যুক্তি না লিখলে এখানে নম্বর কাটে।",
+      "frames": 575
+    },
+    {
+      "type": "quizQ",
+      "q": "কোন বাক্যে crying বিশেষণ (Participle)?",
+      "o": [
+        "Crying is not good.",
+        "I hate crying.",
+        "The crying baby is hungry.",
+        "Crying helps people."
+      ],
+      "a": 2,
+      "hold": 150,
+      "vo": "এবার তোমার পালা। চারটা বাক্যের কোনটায় crying কোনো বিশেষ্যের গুণ বলছে? ভেবে দেখো, crying কোন শব্দকে কী ধরনের বলছে। উত্তর মনে মনে ঠিক করে নাও।",
+      "frames": 337
+    },
+    {
+      "type": "quizA",
+      "q": "কোন বাক্যে crying বিশেষণ (Participle)?",
+      "o": [
+        "Crying is not good.",
+        "I hate crying.",
+        "The crying baby is hungry.",
+        "Crying helps people."
+      ],
+      "a": 2,
+      "ex": "crying baby → baby কী ধরনের? কাঁদছে → Participle; বাকি তিনটেতে Gerund",
+      "vo": "সঠিক উত্তর গ, The crying baby is hungry। এখানে crying, baby-কে কী ধরনের বলছে? কাঁদছে এমন। তাই বিশেষণ, Participle। বাকি তিনটেতে crying কাজের নাম, তাই Gerund। বাক্যের ভূমিকা দেখলেই ধরা পড়ে।",
+      "frames": 479
+    },
+    {
+      "type": "recap",
+      "items": [
+        "-ing বিশেষণ হলে Participle — বিশেষ্যের গুণ বলে",
+        "-ing কাজের নাম হয়ে কর্তা বা কর্ম হলে Gerund",
+        "একই ing শব্দ দুটোই হতে পারে — বাক্য দেখে ঠিক করো",
+        "'কী ধরনের?' প্রশ্নের উত্তর এলে Participle"
+      ],
+      "vo": "আজ শিখলাম: -ing শব্দ যদি পাশের বিশেষ্যের গুণ বলে, সেটা Participle। যদি বাক্যে কর্তা বা কর্ম হয়ে কাজের নাম বোঝায়, সেটা Gerund। ing দেখে নাম দেবে না, বাক্যের কাজ দেখে দেবে।",
+      "frames": 423
+    },
+    {
+      "type": "outro",
+      "head": "পরের পাঠ: অধ্যায়ের যাচাই ও সৃজনশীল অনুশীলন",
+      "vo": "পরের পাঠে এই অধ্যায়টা যাচাই করব, তারপর সৃজনশীল অনুশীলন। Kinds of Verbs-এর সব পাঠ একসাথে ঝালিয়ে নেব।",
+      "frames": 241
+    }
+  ],
+  "page": {
+    "lede": "এই পাঠ শেষে তুমি বাক্যে -ing শব্দটা বিশেষণ (Participle) না বিশেষ্য (Gerund), তা চিনে বলতে পারবে।",
+    "explain": [
+      "-ing শব্দ মানেই ক্রিয়ার একটা রূপ। কিন্তু বাক্যে শব্দটা কী কাজ করছে, তার ওপর নাম নির্ভর করে।",
+      "যখন -ing শব্দটা কোনো বিশেষ্যের আগে বা পরে বসে তার গুণ বা ধরন বলে, তখন সেটা বিশেষণ, অর্থাৎ Participle। যেমন a smiling girl: smiling বলছে মেয়েটি কী ধরনের।",
+      "যখন -ing শব্দটা বাক্যের কর্তা বা কর্ম হয়ে কাজের নাম বোঝায়, তখন সেটা Gerund। যেমন Swimming is fun: এখানে সাঁতার কাটা কাজটাই বিষয়।",
+      "অনেকে ভাবে যেখানে ing আছে সেটাই Gerund। এটা ভুল। একই ing শব্দ কখনো বিশেষণ, কখনো বিশেষ্য হতে পারে। বাক্যে ওর কাজ দেখে ঠিক করতে হয়।"
+    ],
+    "terms": [
+      {
+        "t": "Participle",
+        "d": "ক্রিয়া থেকে তৈরি -ing রূপ, যা বিশেষণের কাজ করে এবং বিশেষ্যের গুণ বা ধরন বোঝায়।"
+      },
+      {
+        "t": "Gerund",
+        "d": "ক্রিয়ার সাথে -ing যোগ করে তৈরি বিশেষ্য (verbal noun), যা বাক্যে কর্তা বা কর্ম হিসেবে কাজ করে।"
+      },
+      {
+        "t": "বিশেষণ",
+        "d": "বিশেষ্য বা সর্বনামের গুণ, অবস্থা বা ধরন বোঝায় এমন শব্দ।"
+      },
+      {
+        "t": "বিশেষ্য",
+        "d": "ব্যক্তি, বস্তু, স্থান বা কাজের নাম বোঝায় এমন শব্দ।"
+      }
+    ],
+    "formulas": [
+      "Participle = verb + ing (বিশেষণ হিসেবে)",
+      "Gerund = verb + ing (বিশেষ্য হিসেবে)",
+      "প্রশ্ন: কী ধরনের? → Participle; কাজের নাম? → Gerund"
+    ],
+    "examples": [
+      {
+        "q": "'The smiling girl is my cousin.' — smiling কী?",
+        "steps": [
+          "girl-কে কী ধরনের বলছে? → হাসিখুশি",
+          "বিশেষ্যের গুণ বলছে → বিশেষণ",
+          "তাই Participle"
+        ],
+        "ans": "Participle (বিশেষণ)"
+      },
+      {
+        "q": "'Swimming is good for health.' — Swimming কী?",
+        "steps": [
+          "বাক্যের শুরুতে, is-এর আগে → কর্তা",
+          "কাজের নাম বোঝাচ্ছে → বিশেষ্য",
+          "তাই Gerund"
+        ],
+        "ans": "Gerund (বিশেষ্য)"
+      }
+    ],
+    "tips": [
+      "কমন ভুল: ing দেখলেই Gerund ভাবা। বাক্যের কাজ না দেখে নাম দিলে ভুল হয়।",
+      "উত্তর লেখার আগে প্রশ্ন করো: কী ধরনের? নাকি কী কাজ? এই প্রশ্নটাই চাবি।",
+      "enjoy-এর পরে -ing থাকলে সেটা সাধারণত Gerund (কর্ম), বিশেষণ নয়।"
+    ],
+    "story": {
+      "title": "রফিকের হাসিখুশি বন্ধু",
+      "kind": "fiction",
+      "text": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। রফিক ঢাকার একটা স্কুলে পড়ত। তার বন্ধু মিনা সবসময় হাসিখুশি থাকত। একদিন রফিক ইংরেজি খাতায় লিখল: She is a smiling girl। শিক্ষক জিজ্ঞেস করলেন, 'smiling কী ধরনের শব্দ? মেয়েটিকে কী ধরনের বলছে?' রফিক বুঝল, smiling এখানে মেয়েটির গুণ বলছে, তাই এটা বিশেষণ। পরে সে আরেকটা বাক্য লিখল: Smiling is good for health। এবার smiling বাক্যের কর্তা, কাজের নাম, তাই Gerund। একই ing শব্দ, কিন্তু কাজ আলাদা। এটাই সে শিখল।",
+      "lesson": "ing শব্দ বিশেষ্যের গুণ বললে Participle; বাক্যে কর্তা হয়ে কাজের নাম হলে Gerund।",
+      "source": ""
+    },
+    "mcq": [
+      {
+        "q": "'The smiling girl is my cousin.' — smiling কী?",
+        "o": [
+          "Gerund (কাজের নাম)",
+          "Participle (বিশেষণ)",
+          "Noun (ব্যক্তির নাম)",
+          "Verb (বর্তমান কাল)"
+        ],
+        "a": 1,
+        "ex": "girl-এর গুণ বলছে, তাই বিশেষণ।"
+      },
+      {
+        "q": "কোন বাক্যে -ing শব্দটি Gerund?",
+        "o": [
+          "Reading is a good habit.",
+          "The laughing boy is my friend.",
+          "A sleeping dog barked.",
+          "The falling leaves are yellow."
+        ],
+        "a": 0,
+        "ex": "Reading বাক্যের কর্তা, কাজের নাম, তাই Gerund।"
+      },
+      {
+        "q": "'school going boys' — going কী?",
+        "o": [
+          "Gerund (কাজের নাম)",
+          "Adverb (ক্রিয়াবিশেষণ)",
+          "Participle (বিশেষণ)",
+          "Preposition (পদান্বয়ী)"
+        ],
+        "a": 2,
+        "ex": "going boys-কে কী ধরনের বলছে? স্কুলে যায় এমন, তাই বিশেষণ।"
+      },
+      {
+        "q": "Participle-এর মূল কাজ কী?",
+        "o": [
+          "বাক্যের কর্তা হওয়া",
+          "সর্বদা কর্ম হওয়া",
+          "কোনো কাজের সময় বোঝানো",
+          "বিশেষ্যের বর্ণনা করা — বিশেষণের কাজ"
+        ],
+        "a": 3,
+        "ex": "বিশেষণ হিসেবে কাজ করাই Participle-এর পরিচয়।"
+      }
+    ],
+    "multi": [
+      {
+        "stmts": [
+          "'a running boy' — running বিশেষণ",
+          "'Running is good exercise' — Running বিশেষ্য",
+          "'I enjoy singing' — singing বিশেষণ"
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও ii",
+          "i ও iii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "a": 0,
+        "ex": "iii ভুল: singing enjoy-এর কর্ম, তাই Gerund।"
+      },
+      {
+        "stmts": [
+          "'The crying child' — crying বিশেষণ",
+          "'Crying helps people' — Crying বিশেষণ",
+          "'He stopped laughing' — laughing বিশেষ্য"
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও ii",
+          "i ও iii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "a": 1,
+        "ex": "ii ভুল: Crying বাক্যের কর্তা, কাজের নাম, তাই Gerund।"
+      }
+    ],
+    "shared": {
+      "stem": "Ahmed is a fighting player. He enjoys playing cricket. Playing cricket keeps him fit.",
+      "items": [
+        {
+          "q": "'fighting player'-এ fighting কী?",
+          "o": [
+            "Participle — player-এর গুণ বলে",
+            "Gerund — বাক্যের কর্তা",
+            "Noun — ব্যক্তির নাম",
+            "Verb — অতীত কাল"
+          ],
+          "a": 0,
+          "ex": "player কী ধরনের? লড়াকু → বিশেষণ।"
+        },
+        {
+          "q": "'Playing cricket keeps him fit.' — Playing কী?",
+          "o": [
+            "Participle — বিশেষণ",
+            "Gerund — বাক্যের কর্তা",
+            "Adverb — ক্রিয়ার ধরন",
+            "Preposition — স্থান"
+          ],
+          "a": 1,
+          "ex": "Playing বাক্যের শুরুতে কর্তা, কাজের নাম, তাই Gerund।"
+        }
+      ]
+    },
+    "cq": {
+      "stem": "মিনা লিখল: 'Dancing is my hobby.' পরের লাইনে লিখল: 'The dancing girl won the prize.' বান্ধবী জিজ্ঞেস করল, দুটো dancing কি একই?",
+      "parts": [
+        {
+          "k": "ক",
+          "q": "Participle কাকে বলে?",
+          "marks": 1,
+          "ans": "-ing যুক্ত verb, যা বিশেষণের মতো বিশেষ্যের গুণ বা ধরন বোঝায়।"
+        },
+        {
+          "k": "খ",
+          "q": "উদ্দীপকের 'Dancing is my hobby' বাক্যে Dancing কী? ব্যাখ্যা করো।",
+          "marks": 2,
+          "ans": "Dancing বাক্যের কর্তা হয়ে কাজের নাম বোঝায়, তাই Gerund। অর্থ: নাচ।"
+        },
+        {
+          "k": "গ",
+          "q": "'The dancing girl' বাক্যাংশে dancing চিহ্নিত করো এবং ধাপে ধাপে কারণ লেখো।",
+          "marks": 3,
+          "ans": "প্রদত্ত: The dancing girl। dancing কী ধরনের girl? নাচছে এমন। বিশেষ্যের গুণ বলছে → বিশেষণ। উত্তর: Participle।"
+        },
+        {
+          "k": "ঘ",
+          "q": "দুটো dancing-এর ভূমিকা তুলনা করে সিদ্ধান্ত দাও।",
+          "marks": 4,
+          "ans": "তুলনা: প্রথমটা কাজের নাম (Gerund), দ্বিতীয়টা গুণ বলে (Participle)। যুক্তি: একই লেখা, কিন্তু বাক্যে কাজ আলাদা। সিদ্ধান্ত: নাম নির্ভর করে বাক্যে শব্দটার ভূমিকার ওপর।"
+        }
+      ]
+    },
+    "diag": [
+      {
+        "q": "'A running horse' — running কী?",
+        "o": [
+          "Gerund",
+          "Participle",
+          "Adverb",
+          "Pronoun"
+        ],
+        "a": 1,
+        "ex": "horse-এর গুণ বলছে (কী ধরনের horse), তাই বিশেষণ, Participle।"
+      },
+      {
+        "q": "'Dancing is fun.' — Dancing কী?",
+        "o": [
+          "Participle",
+          "Adverb",
+          "Gerund",
+          "Adjective"
+        ],
+        "a": 2,
+        "ex": "বাক্যের কর্তা হয়ে কাজের নাম বোঝায়, তাই Gerund।"
+      }
+    ]
+  },
+  "review": {
+    "checks_failed": [],
+    "blind": [
+      {
+        "where": "mcq:3",
+        "q": "Participle-এর মূল কাজ কী?",
+        "unclear": true
+      }
+    ],
+    "judged": true,
+    "judge": {
+      "kept": 1,
+      "fixed": [],
+      "open": []
+    }
+  }
+}

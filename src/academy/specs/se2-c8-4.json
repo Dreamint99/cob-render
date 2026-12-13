@@ -1,0 +1,549 @@
+{
+  "id": "se2-c8-4",
+  "course": "এসএসসি English 2nd Paper (Grammar)",
+  "chapter": "The Preposition",
+  "lessonNo": "পাঠ ৪",
+  "title": "জটিল Preposition (Complex/Phrasal Preposition)",
+  "next": "Appropriate Preposition — Noun, Verb ও Adjective-এর সাথে",
+  "checks": [
+    [
+      "8",
+      8,
+      "অধ্যায় ৮"
+    ],
+    [
+      "4",
+      4,
+      "পাঠ ৪"
+    ],
+    [
+      "10+10",
+      20,
+      "তালিকায় জটিল Preposition দুই কলামে মোট ২০টি"
+    ],
+    [
+      "12+6",
+      18,
+      "২০টার মধ্যে ১৮টি of বা to দিয়ে শেষ"
+    ],
+    [
+      "20-18",
+      2,
+      "বাকি ২টি with দিয়ে শেষ: along with, together with"
+    ],
+    [
+      "5",
+      5,
+      "বইয়ের অনুচ্ছেদে জটিল Preposition ৫টি"
+    ],
+    [
+      "3",
+      3,
+      "in spite of-এ তিনটি শব্দ"
+    ],
+    [
+      "3",
+      3,
+      "in favour of-এ তিনটি শব্দ"
+    ],
+    [
+      "2",
+      2,
+      "owing to-তে দুটি শব্দ"
+    ],
+    [
+      "122",
+      122,
+      "বইয়ের পৃষ্ঠা নম্বর"
+    ],
+    [
+      "1+2+3+4",
+      10,
+      "সৃজনশীলের মোট নম্বর ১০"
+    ],
+    [
+      "5",
+      5,
+      "অনুশীলন ১-এ বাক্য ৫টি"
+    ],
+    [
+      "10",
+      10,
+      "দশম শ্রেণি"
+    ]
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "ভাবো তো…",
+      "q": "'বৃষ্টির কারণে' ইংরেজিতে কয়টা শব্দে বলবে?",
+      "vo": "বাংলায় বলি, বৃষ্টির কারণে ম্যাচ বাতিল হলো। ইংরেজিতে 'কারণে' বোঝাতে কয়টা শব্দ লাগে? একটা, নাকি একসাথে কয়েকটা? আজকের পাঠ এই প্রশ্নের উত্তর নিয়েই।",
+      "frames": 373
+    },
+    {
+      "type": "title",
+      "kicker": "English Grammar · অধ্যায় ৮ · The Preposition",
+      "title": "জটিল Preposition",
+      "sub": "দুই-তিন শব্দ মিলে একটা preposition",
+      "vo": "আজকের পাঠ জটিল Preposition। ইংরেজির এমন কিছু preposition, যেগুলো একটা নয়, দুই-তিনটা শব্দ মিলে গড়া। মুখস্থ করার আগে দেখো, ওরা কীভাবে কাজ করে।",
+      "frames": 342
+    },
+    {
+      "type": "predict",
+      "q": "She came to school ___ her illness. (অসুখ থাকা সত্ত্বেও)",
+      "o": [
+        "owing to",
+        "in spite of",
+        "instead of"
+      ],
+      "a": 1,
+      "hold": 120,
+      "vo": "আগে নিজে ভাবো। অসুখ ছিল, তবু সে স্কুলে এল। তিনটার মধ্যে কোনটা বসবে? owing to, in spite of, নাকি instead of? মনে মনে একটা বেছে নাও।",
+      "frames": 334
+    },
+    {
+      "type": "grammar",
+      "head": "দেখো — দল একসাথে চলে",
+      "rows": [
+        [
+          "She|s",
+          "came to school|v",
+          "in spite of|p",
+          "her illness|o"
+        ],
+        [
+          "In spite of|p",
+          "her illness|o",
+          "she|s",
+          "came to school|v"
+        ]
+      ],
+      "labels": [
+        "বাক্যের মাঝে",
+        "সামনে এলেও দল ভাঙে না"
+      ],
+      "notes": [
+        "তিনটে শব্দ — কিন্তু একটাই preposition",
+        "পুরো দলটা একসাথে সরে গেল, জোড়া ভাঙল না"
+      ],
+      "lang": "en",
+      "vo": "দেখো, সঠিক উত্তর in spite of। তিনটা শব্দ, কিন্তু কাজ একটাই — সত্ত্বেও বোঝানো। দ্বিতীয় লাইনে দেখো, পুরো দলটা একসাথে সামনে সরে গেল, জোড়া ভাঙল না। এই শব্দের দলকে বলে জটিল Preposition, বইয়ের ভাষায় Phrasal Preposition। Phrase মানে শব্দের দল, এটুকু মনে রাখলেই হলো।",
+      "frames": 640
+    },
+    {
+      "type": "book",
+      "page": 122,
+      "book": "English Grammar and Composition — ৯ম-১০ম শ্রেণি",
+      "title": "8/2: Complex Prepositions",
+      "marks": [
+        {
+          "phrase": "with a view to",
+          "kind": "hl",
+          "note": "উদ্দেশ্যে — তিন শব্দ, একটাই preposition",
+          "n": 1,
+          "c": "y",
+          "at": 0.35,
+          "boxes": [
+            [
+              0.3856,
+              0.2478,
+              0.1486,
+              0.0134
+            ]
+          ],
+          "score": 1.0
+        },
+        {
+          "phrase": "because of",
+          "kind": "circle",
+          "note": "কারণে — 'because' একা নয়, 'of' সহ",
+          "n": 2,
+          "c": "r",
+          "at": 0.6,
+          "boxes": [
+            [
+              0.6734,
+              0.2713,
+              0.1072,
+              0.0134
+            ]
+          ],
+          "score": 1.0
+        },
+        {
+          "phrase": "in accordance with",
+          "kind": "underline",
+          "note": "অনুযায়ী — পরে আসে his suggestion",
+          "n": 3,
+          "c": "b",
+          "at": 0.85,
+          "boxes": [
+            [
+              0.8683,
+              0.2952,
+              0.0188,
+              0.0153
+            ],
+            [
+              0.1047,
+              0.3182,
+              0.1674,
+              0.0134
+            ]
+          ],
+          "score": 1.0
+        }
+      ],
+      "vo": "তোমার English Grammar and Composition বইটা খোলো, পৃষ্ঠা একশো বাইশ। প্রথম দাগটা with a view to — উদ্দেশ্যে। তিনটা শব্দ মিলে একটা preposition। এবার because of-এর দিকে তাকাও। শুধু because নয়, of-টাও সাথে থাকে। তৃতীয়টা in accordance with — অনুযায়ী, পরে এসেছে his suggestion।",
+      "frames": 642,
+      "img": "book/p127.jpg",
+      "ar": 0.7632,
+      "pdf": 127
+    },
+    {
+      "type": "memory",
+      "head": "শেষ শব্দের চাবি",
+      "big": "শেষে of বা to — প্রায়ই!",
+      "lines": [
+        "কুড়িটার মধ্যে আঠারোটা of বা to-তে শেষ",
+        "বাকি দুটো with: along with, together with"
+      ],
+      "vo": "একটা সহজ চাবি। জটিল Preposition-এর শেষ শব্দ প্রায়ই of বা to। তালিকার কুড়িটার মধ্যে আঠারোটাই এভাবে শেষ হয়। বাকি দুটো শেষ হয় with দিয়ে, along with আর together with। তবে শুধু শেষ দেখে ঠিক কোরো না, পুরো দলটা ধরো।",
+      "frames": 531
+    },
+    {
+      "type": "steps",
+      "head": "উদাহরণ — বোর্ডের ধাঁচে",
+      "given": "Please cast your vote ___ our candidate. (অর্থ: পক্ষে)",
+      "lines": [
+        {
+          "t": "অর্থ: আমাদের প্রার্থীর পক্ষে",
+          "why": "আগে অর্থ ধরো"
+        },
+        {
+          "t": "[y:in favour of] = পক্ষে",
+          "why": "জটিল, তিন শব্দ"
+        },
+        {
+          "t": "in favour of + our candidate",
+          "why": "পরে noun-ঘেঁষা শব্দ"
+        },
+        {
+          "t": "= [g:in favour of]",
+          "why": "উত্তর"
+        }
+      ],
+      "vo": "উদাহরণ, বোর্ডের ধাঁচে। ইংরেজি বাক্যটা: Please cast your vote ___ our candidate। প্রথমে অর্থ দেখো, পক্ষে। কার পক্ষে? আমাদের প্রার্থীর পক্ষে। পক্ষে মানে in favour of, তিনটা শব্দের দল। এর পরে এসেছে our candidate, তাই উত্তর in favour of।",
+      "frames": 617
+    },
+    {
+      "type": "mistake",
+      "head": "সাবধান!",
+      "wrong": "In spite of he was ill",
+      "right": "[g:In spite of his illness]",
+      "why": "পরে শব্দ বসে, পুরো বাক্য বসে না। বাক্য চাইলে although",
+      "vo": "সাবধান! অনেকে লেখে in spite of he was ill, এটা ভুল। in spite of-এর পরে শব্দ বসে, পুরো বাক্য বসে না। লিখবে in spite of his illness। পুরো বাক্য চাইলে although ব্যবহার করো।",
+      "frames": 446
+    },
+    {
+      "type": "story",
+      "title": "রিফাতের ভোট",
+      "kind": "fiction",
+      "panels": [
+        {
+          "text": "রিফাত নবম শ্রেণিতে পড়ে। প্রতিনিধি নির্বাচনের আগের দিন তার জ্বর এল।",
+          "draw": [
+            "person"
+          ]
+        },
+        {
+          "text": "বন্ধুরা বলল, বিশ্রাম নাও। রিফাত বলল, 'জ্বর সত্ত্বেও আমি যাব।'",
+          "draw": [
+            "person"
+          ]
+        },
+        {
+          "text": "ভোটের পর দেখা গেল, বেশিরভাগ ভোট তার পক্ষে।",
+          "draw": [
+            "vote"
+          ]
+        }
+      ],
+      "lesson": "দুই-তিন শব্দ মিলে একটাই preposition: in spite of",
+      "lessonAt": 0.8,
+      "vo": "আচ্ছা, এবার তোমাকে একটা গল্প শোনাই। এটা একটা কাল্পনিক গল্প, চরিত্রগুলো বানানো। রিফাত ক্লাস নাইনে পড়ে। নির্বাচনের আগের দিন জ্বরে পড়ল, তবু সে গেল। এই গল্প থেকে মিলল: দুই-তিন শব্দ মিলে একটা preposition, যেমন in spite of।",
+      "frames": 521
+    },
+    {
+      "type": "quizQ",
+      "q": "The match was cancelled ___ heavy rain. (বৃষ্টির কারণে)",
+      "o": [
+        "in favour of",
+        "instead of",
+        "owing to",
+        "in search of"
+      ],
+      "a": 2,
+      "hold": 150,
+      "vo": "এবার তোমার পালা। বৃষ্টির কারণে ম্যাচ বাতিল হলো। কোন preposition বসবে? চারটার মধ্যে একটা বেছে নাও। একটু ভাবার সময় নাও।",
+      "frames": 274
+    },
+    {
+      "type": "quizA",
+      "q": "The match was cancelled ___ heavy rain. (বৃষ্টির কারণে)",
+      "o": [
+        "in favour of",
+        "instead of",
+        "owing to",
+        "in search of"
+      ],
+      "a": 2,
+      "ex": "owing to = কারণে; বৃষ্টি হলো কারণ। বাকিগুলো: পক্ষে, বদলে, খোঁজে।",
+      "vo": "সঠিক উত্তর তিন নম্বরটা, owing to। এর মানে কারণে, আর এখানে কারণ ছিল বৃষ্টি। in favour of মানে পক্ষে, instead of মানে বদলে, তাই এ দুটো বাদ।",
+      "frames": 362
+    },
+    {
+      "type": "recap",
+      "items": [
+        "জটিল Preposition = দুই-তিন শব্দের দল, একটাই preposition-এর কাজ",
+        "পরে noun, pronoun বা -ing বসে; পুরো clause নয়",
+        "in spite of = সত্ত্বেও; owing to = কারণে; for the sake of = খাতিরে",
+        "শেষে of বা to থাকলে পুরো দলটা ধরে চেনো"
+      ],
+      "vo": "আজ শিখলাম: দুই-তিন শব্দ মিলে এক preposition, এটাই জটিল Preposition। এর পরে noun, pronoun বা -ing বসে, clause নয়। in spite of মানে সত্ত্বেও, owing to মানে কারণে। শেষে of বা to থাকলে পুরো দলটা একসাথে ধরো।",
+      "frames": 539
+    },
+    {
+      "type": "outro",
+      "head": "পরের পাঠ: Appropriate Preposition",
+      "vo": "পরের পাঠে দেখব, কোন noun-এর সাথে কোন preposition যায়, আর কোন verb বা adjective কোন preposition চায়। আজকের দলগুলো মনে রাখলে ওখানেও সুবিধা হবে।",
+      "frames": 323
+    }
+  ],
+  "page": {
+    "lede": "এই পাঠ শেষে তুমি দুই-তিন শব্দের জটিল Preposition চিনবে এবং বাক্যে সঠিক জায়গায় বসাতে পারবে।",
+    "explain": [
+      "একটা preposition সাধারণত এক শব্দের হয়, যেমন in, on, for। কিন্তু অনেক সময় দুই-তিন শব্দ মিলে একটা preposition-এর কাজ করে। একে বলে জটিল বা Complex Preposition, বইয়ের ভাষায় Phrasal Preposition।",
+      "কেন একে 'জটিল' বলা হয়? নামটা ভয় দেওয়ার জন্য নয়। এখানে শব্দগুলো একসাথে একটা দল হয়ে একটাই সম্পর্ক বোঝায়। in spite of তিনটা শব্দ, কিন্তু কাজ একটা: সত্ত্বেও বোঝানো।",
+      "এদের পরে সাধারণত noun, pronoun বা -ing (gerund) বসে। যেমন owing to his illness, in spite of the rain। পুরো বাক্য বা clause সাধারণত বসে না।",
+      "কোথায় দেখা যায়? খবরের কাগজ, নোটিশ, ম্যাচের রিপোর্ট, সবখানে। যেমন in favour of (পক্ষে), in addition to (ছাড়াও), for the sake of (খাতিরে)।"
+    ],
+    "terms": [
+      {
+        "t": "জটিল Preposition (Complex/Phrasal Preposition)",
+        "d": "দুই বা তার বেশি শব্দ মিলে একটা preposition-এর কাজ করে, এবং পরে noun বা সমতুল্য শব্দ বসে।"
+      },
+      {
+        "t": "Phrasal Preposition",
+        "d": "জটিল preposition-এর আরেক নাম। বইয়ে এই দুটো নাম একই অর্থে এসেছে।"
+      },
+      {
+        "t": "in spite of",
+        "d": "সত্ত্বেও বা বাধা থাকা সত্ত্বেও কিছু ঘটা বোঝায়।"
+      },
+      {
+        "t": "owing to",
+        "d": "কারণে বোঝায়; কোনো ঘটনার কারণ কী, তা দেখায়।"
+      }
+    ],
+    "formulas": [
+      "জটিল Preposition + Noun / Pronoun / Gerund (-ing)"
+    ],
+    "examples": [
+      {
+        "q": "খালি জায়গা পূরণ করো: He saved money ___ the future of his children. (অর্থ: সন্তানদের ভবিষ্যতের খাতিরে)",
+        "steps": [
+          "অর্থ: সন্তানদের ভবিষ্যতের খাতিরে",
+          "জটিল Preposition: for the sake of",
+          "এর পরে এসেছে noun: the future of his children"
+        ],
+        "ans": "for the sake of"
+      },
+      {
+        "q": "খালি জায়গা পূরণ করো: ___ the new rule, students must wear uniform. (অর্থ: নিয়ম অনুযায়ী)",
+        "steps": [
+          "অর্থ: নিয়ম অনুযায়ী",
+          "জটিল Preposition: according to",
+          "এর পরে noun: the new rule"
+        ],
+        "ans": "according to"
+      }
+    ],
+    "tips": [
+      "in spite of-এর পরে his illness লেখো, he was ill নয়। পুরো বাক্য চাইলে although ব্যবহার করো।",
+      "তালিকার কুড়িটার মধ্যে আঠারোটা of বা to দিয়ে শেষ। তবু শুধু শেষ দেখে নয়, পুরো দল দেখে ঠিক করো।",
+      "in the light of-তে 'the' আছে, in view of-তে নেই। এই ছোট্ট ফাঁক পরীক্ষায় ধরা পড়ে।"
+    ],
+    "story": {
+      "title": "রিফাতের ভোট",
+      "kind": "fiction",
+      "text": "আচ্ছা, এবার তোমাকে একটা গল্প শোনাই। এটা একটা কাল্পনিক গল্প, চরিত্রগুলো বানানো। রিফাত নবম শ্রেণিতে পড়ে। শ্রেণি-প্রতিনিধি নির্বাচনের আগের দিন তার জ্বর এল। বন্ধুরা বলল, বিশ্রাম নাও। রিফাত বলল, জ্বর সত্ত্বেও আমি যাব, সবার ভালোর খাতিরে। ভোটের পর শিক্ষক জানালেন, বেশিরভাগ ভোট পড়েছে রিফাতের পক্ষে। গল্পটা বলে দেয়, দুই-তিন শব্দ মিলে একটাই preposition হয়, যেমন in spite of আর for the sake of।",
+      "lesson": "'জ্বর সত্ত্বেও' = in spite of, 'ভালোর খাতিরে' = for the sake of: দুই-তিন শব্দ মিলে একটা preposition।",
+      "source": ""
+    },
+    "mcq": [
+      {
+        "q": "কোনটি জটিল Preposition?",
+        "o": [
+          "in",
+          "under",
+          "in spite of",
+          "since"
+        ],
+        "a": 2,
+        "ex": "in spite of তিনটি শব্দ মিলে একটা preposition; বাকিগুলো এক শব্দের সরল preposition।"
+      },
+      {
+        "q": "instead of-এর বাংলা অর্থ কোনটি?",
+        "o": [
+          "সম্পর্কে",
+          "বদলে",
+          "পক্ষে",
+          "কারণে"
+        ],
+        "a": 1,
+        "ex": "instead of = এর বদলে; যেমন tea instead of coffee।"
+      },
+      {
+        "q": "The team played well ___ the new coach's plan. (অর্থ: অনুযায়ী)",
+        "o": [
+          "according to",
+          "along with",
+          "in search of",
+          "instead of"
+        ],
+        "a": 0,
+        "ex": "according to = অনুযায়ী; বাকিগুলোর অর্থ যথাক্রমে সাথে, খোঁজে, বদলে।"
+      },
+      {
+        "q": "কোন বাক্যটি সঠিক?",
+        "o": [
+          "in spite of he was tired",
+          "in spite of tired he",
+          "in spite of was tired",
+          "in spite of his tiredness"
+        ],
+        "a": 3,
+        "ex": "জটিল Preposition-এর পরে noun বসে, clause বা verb নয়; his tiredness একটা noun।"
+      }
+    ],
+    "multi": [
+      {
+        "stmts": [
+          "'in spite of' তিনটি শব্দ মিলে একটা preposition",
+          "'owing to' একটি শব্দ, তাই এটি সরল preposition",
+          "'in favour of' সমর্থন বা পক্ষে বোঝায়"
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও ii",
+          "i ও iii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "a": 1,
+        "ex": "owing to দুটি শব্দ (owing, to), তাই ii ভুল; i ও iii সঠিক।"
+      },
+      {
+        "stmts": [
+          "'because of' ও 'owing to' দুটোই কারণ বোঝায়",
+          "জটিল Preposition-এর পরে noun বা pronoun আসে",
+          "'instead of' মানে সঙ্গে"
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও ii",
+          "i ও iii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "a": 0,
+        "ex": "instead of মানে বদলে, সঙ্গে নয়; তাই iii ভুল। i ও ii সঠিক।"
+      }
+    ],
+    "shared": {
+      "stem": "নবম শ্রেণির রিয়া তার দলের জন্য একটা প্রস্তাব দিল। সে বলল, 'We will work for the sake of our school, along with all of you.' তারপর সে সবার মতামত চাইল।",
+      "items": [
+        {
+          "q": "উদ্দীপকে 'school-এর ভালোর খাতিরে' বোঝাতে কোন জটিল Preposition ব্যবহার হয়েছে?",
+          "o": [
+            "for the sake of",
+            "in favour of",
+            "owing to",
+            "instead of"
+          ],
+          "a": 0,
+          "ex": "for the sake of = খাতিরে; এটি জটিল Preposition।"
+        },
+        {
+          "q": "উদ্দীপকে 'সবার সাথে' বোঝাতে কোনটি ব্যবহার হয়েছে?",
+          "o": [
+            "in search of",
+            "along with",
+            "in spite of",
+            "according to"
+          ],
+          "a": 1,
+          "ex": "along with = সাথে; উদ্দীপকে all of you-র সাথে এটি বসেছে।"
+        }
+      ]
+    },
+    "cq": {
+      "stem": "রাফি একটা ইংরেজি বাক্য লিখল: 'We played the match in spite of the rain, for the sake of our school.' শিক্ষক বাক্যটি পড়ে বললেন, ভালো হয়েছে, তবে বাক্যের গঠনে আরেকটু মন দাও।",
+      "parts": [
+        {
+          "k": "ক",
+          "q": "বাক্যটিতে ব্যবহৃত দুটি জটিল Preposition লেখো।",
+          "marks": 1,
+          "ans": "in spite of; for the sake of"
+        },
+        {
+          "k": "খ",
+          "q": "'in spite of' ও 'because of'-এর অর্থের পার্থক্য লেখো।",
+          "marks": 2,
+          "ans": "in spite of = সত্ত্বেও (বাধা থাকলেও কাজ হয়); because of = কারণে (কারণ থেকে ফল আসে)।"
+        },
+        {
+          "k": "গ",
+          "q": "'The meeting was postponed ___ the chairman's illness.' — সঠিক Preposition বসিয়ে বাক্যটি পূর্ণ করো।",
+          "marks": 3,
+          "ans": "প্রদত্ত: কারণ = চেয়ারম্যানের অসুস্থতা; আমরা জানি: কারণে = owing to; সমাধান: The meeting was postponed owing to the chairman's illness. উত্তর: owing to"
+        },
+        {
+          "k": "ঘ",
+          "q": "উদ্দীপকের বাক্যে 'in spite of' কেন সঠিক? আর 'because of' কোন পরিস্থিতিতে বসে? যুক্তিসহ লেখো।",
+          "marks": 4,
+          "ans": "যুক্তি: বৃষ্টির বাধা ছিল, তবু খেলা হলো; তাই in spite of যথাযথ। তুলনা: because of বসে যখন কোনো ঘটনা কারণে ঘটে, যেমন বৃষ্টির কারণে বাতিল। সিদ্ধান্ত: বাধা থাকলে in spite of, কারণ থাকলে because of বা owing to।"
+        }
+      ]
+    },
+    "diag": [
+      {
+        "q": "'in spite of' কোন অর্থে ব্যবহার হয়?",
+        "o": [
+          "কারণে",
+          "সত্ত্বেও",
+          "বদলে",
+          "খোঁজে"
+        ],
+        "a": 1,
+        "ex": "in spite of = বাধা থাকা সত্ত্বেও।"
+      },
+      {
+        "q": "কোনটি জটিল Preposition নয়?",
+        "o": [
+          "owing to",
+          "in addition to",
+          "in lieu of",
+          "across"
+        ],
+        "a": 3,
+        "ex": "across একটি শব্দের সরল preposition; বাকি তিনটি জটিল।"
+      }
+    ]
+  },
+  "review": {
+    "checks_failed": [],
+    "blind": []
+  }
+}

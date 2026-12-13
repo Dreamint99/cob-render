@@ -1,3 +1,4 @@
+import { AustriaSalt, AUSTRIA_TOTAL, AustriaGfxTest, AUSTRIA_GFX_TOTAL } from "./austria/Austria";
 import { HeadsVideo, headsLen } from "./heads/HeadsEngine";
 import { DreamBosnia, DB_TOTAL } from "./dbos/DreamBosnia";
 import { Bizpilot, BP_TOTAL } from "./bizpilot/Bizpilot";
@@ -198,6 +199,8 @@ export const Root = () => (
     <Composition id="SoulmateReel" component={SoulmateReel} durationInFrames={SM_TOTAL} fps={30} width={1080} height={1920} />
     <Composition id="FifaMatch" component={FifaMatch} durationInFrames={FIFA_LEN} fps={30} width={1920} height={1080} />
     <Composition id="NmPromo" component={NmPromo} durationInFrames={NM_TOTAL} fps={30} width={1920} height={1080} />
+    <Composition id="AustriaSalt" component={AustriaSalt} durationInFrames={AUSTRIA_TOTAL} fps={30} width={1920} height={1080} />
+    <Composition id="AustriaGfxTest" component={AustriaGfxTest} durationInFrames={AUSTRIA_GFX_TOTAL} fps={30} width={1920} height={1080} />
     <Composition id="AvatarTech" component={AvatarTech} durationInFrames={avTotal} fps={30} width={1920} height={1080} />
   </>
 );

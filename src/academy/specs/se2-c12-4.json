@@ -1,0 +1,522 @@
+{
+  "id": "se2-c12-4",
+  "course": "এসএসসি English 2nd Paper (Grammar)",
+  "chapter": "The Passive",
+  "lessonNo": "পাঠ ৪",
+  "title": "Passive চর্চা — গল্প, খবর ও সংলাপ",
+  "next": "Passive প্রয়োগ — নির্দেশনা, ব্রোশিউর ও প্রশ্নোত্তর",
+  "no": 4,
+  "map": [
+    "The Passive — ধারণা ও কারণ",
+    "কাল ও কাঠামো (was/is/has been + V3)",
+    "by + agent-এর ব্যবহার",
+    "চর্চা — গল্প, খবর ও সংলাপ",
+    "প্রয়োগ — নির্দেশনা, ব্রোশিউর ও প্রশ্নোত্তর"
+  ],
+  "checks": [
+    [
+      "182",
+      182,
+      "বইয়ের পৃষ্ঠা নম্বর — Activity 1 ও 2 এই পৃষ্ঠায়"
+    ],
+    [
+      "4",
+      4,
+      "এই পাঠ — পাঠ ৪ (গল্প, খবর ও সংলাপ)"
+    ]
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "ভাবো তো…",
+      "q": "খবরে লেখা 'সেতু উদ্বোধন হয়েছে' — কে করল, জানো?",
+      "stage": {
+        "zoom": 1.35,
+        "lanes": [
+          560
+        ],
+        "ground": "road",
+        "ents": [
+          {
+            "id": "b1",
+            "kind": "bus",
+            "x": 400,
+            "y": 560
+          },
+          {
+            "id": "p1",
+            "kind": "person",
+            "x": 1050,
+            "y": 560
+          }
+        ]
+      },
+      "vo": "একটা খবর পড়েছ? সেতুটি উদ্বোধন করা হয়েছে। কে উদ্বোধন করল, সেটা খবরে জরুরি না, সেতুটাই আসল কথা। ইংরেজিতে কর্মকে সামনে এনে এভাবে লেখাকে বলে passive। আজ এটা নিয়েই বসছি।",
+      "frames": 416
+    },
+    {
+      "type": "title",
+      "kicker": "এসএসসি ইংরেজি ২য় পত্র · অধ্যায় ১২ · পাঠ ৪",
+      "title": "Passive চর্চা — গল্প, খবর ও সংলাপ",
+      "formula": "was/were + V3",
+      "sub": "গল্প, খবর আর সংলাপে passive ধরার কৌশল",
+      "vo": "আজকের পাঠ passive-এর চর্চা। গল্প, খবর আর কথোপকথনে passive কীভাবে ধরতে হয়, সেটাই শিখব। ধরতে পারলে বাক্য বদলানো আর কঠিন লাগবে না।",
+      "frames": 346
+    },
+    {
+      "type": "predict",
+      "q": "'The bridge was built.' — বাক্যে কে বানাল, লেখা আছে?",
+      "o": [
+        "হ্যাঁ — by-র পরে কর্তা আছে",
+        "না — বাক্যে কর্তা লেখা নেই",
+        "হ্যাঁ — বাক্যের শেষে কর্তা আছে"
+      ],
+      "a": 1,
+      "hold": 120,
+      "vo": "আগে নিজে ভাবো। The bridge was built. সেতুটা বানানো হয়েছে, কিন্তু কে বানাল? একটু থামো, ভাবো। তারপর পরের দৃশ্যে উত্তরটা দেখো।",
+      "frames": 313
+    },
+    {
+      "type": "grammar",
+      "head": "কর্তা সরে যায়, কর্ম সামনে আসে",
+      "rows": [
+        [
+          "Someone|s",
+          "built|v",
+          "the bridge|o"
+        ],
+        [
+          "The bridge|s",
+          "was built|v"
+        ]
+      ],
+      "labels": [
+        "Active: কে করে",
+        "Passive: কী হলো"
+      ],
+      "notes": [
+        "কে বানাল তা জরুরি না, তাই কর্তা বাদ",
+        "সেতুটাই খবর, তাই সেটা শুরুতে"
+      ],
+      "lang": "en",
+      "vo": "দেখো, ওপরের লাইনে Someone কর্তা, the bridge কর্ম। নিচে কর্মটা শুরুতে চলে এসেছে। কর্তা সরে গেল, কর্ম জায়গা নিল। আর was built মানে অতীতে বানানো হয়েছে, তাই ওয়াজ। বলো তো, কেন এমন করা হলো? কারণ খবরে সেতুটাই বড় কথা।",
+      "frames": 581
+    },
+    {
+      "type": "steps",
+      "head": "উদাহরণ — ধাপে ধাপে",
+      "given": "Rahim painted the wall yesterday.",
+      "lines": [
+        {
+          "t": "Rahim painted the wall yesterday.",
+          "why": "মূল বাক্য (Active)"
+        },
+        {
+          "t": "[y:The wall] ← কর্ম এখন শুরুতে",
+          "why": "কর্তা এখন পেছনে"
+        },
+        {
+          "t": "The wall was painted yesterday.",
+          "why": "অতীত → was + ভি থ্রি"
+        },
+        {
+          "t": "The wall was painted by Rahim.",
+          "why": "কর্তা জরুরি হলেই by"
+        }
+      ],
+      "vo": "ধাপে ধাপে দেখি। প্রথমে মূল বাক্য: Rahim painted the wall yesterday। কর্তা রহিম, কর্ম দেয়াল। এবার দেয়ালকে শুরুতে আনো। কাজটা অতীতের, তাই ওয়াজ বসে, আর painted হলো তৃতীয় রূপ। রহিমের নাম দরকার হলে শেষে by Rahim।",
+      "frames": 527
+    },
+    {
+      "type": "mistake",
+      "head": "সাবধান!",
+      "wrong": "The wall was paint.",
+      "right": "[g:The wall was painted.]",
+      "why": "was-এর পরে ভি থ্রি লাগে; paint-এর ভি থ্রি হলো painted",
+      "vo": "সাবধান! অনেকে লেখে The wall was paint। এটা ভুল। ওয়াজ-এর পরে সবসময় তৃতীয় রূপ লাগে, আর paint-এর তৃতীয় রূপ painted। কাজটা শেষ হয়েছে বলেই painted।",
+      "frames": 375
+    },
+    {
+      "type": "book",
+      "page": 182,
+      "book": "English Grammar and Composition",
+      "title": "The Passive",
+      "marks": [
+        {
+          "phrase": "past simple passive or past continuous passive",
+          "kind": "box",
+          "note": "was/were + V3 আর was/were being + V3",
+          "n": 1,
+          "c": "b",
+          "at": 0.2,
+          "boxes": [
+            [
+              0.7661,
+              0.1072,
+              0.1197,
+              0.0163
+            ],
+            [
+              0.2426,
+              0.1325,
+              0.3693,
+              0.0139
+            ]
+          ],
+          "score": 1.0
+        },
+        {
+          "phrase": "the verbs in the brackets",
+          "kind": "underline",
+          "note": "বন্ধনীর ক্রিয়াকে V3 করে বসাও",
+          "n": 2,
+          "c": "r",
+          "at": 0.45,
+          "boxes": [
+            [
+              0.7135,
+              0.1321,
+              0.1724,
+              0.0134
+            ],
+            [
+              0.2426,
+              0.1641,
+              0.0903,
+              0.0134
+            ]
+          ],
+          "score": 1.0
+        },
+        {
+          "phrase": "A new bridge is going to be built over the river Padma.",
+          "kind": "hl",
+          "note": "খবরের কর্মটাই আসল, তাই passive",
+          "n": 3,
+          "c": "g",
+          "at": 0.7,
+          "boxes": [
+            [
+              0.1041,
+              0.8603,
+              0.6671,
+              0.0163
+            ]
+          ],
+          "score": 1.0
+        }
+      ],
+      "vo": "তোমার English Grammar and Composition বইটা খোলো, পৃষ্ঠা একশো বিরাশি। নির্দেশনায় লেখা আছে past simple passive আর past continuous passive। এগুলো হলো ওয়াজ বা ওয়ার আর ভি থ্রি, আর ওয়াজ বা ওয়ার বিইং আর ভি থ্রি। বন্ধনীর ক্রিয়াগুলোকে তৃতীয় রূপে বসাতে হবে। আর নিচের খবরের বাক্যে সেতুটাই আসল কথা, তাই passive।",
+      "frames": 728,
+      "img": "book/p187.jpg",
+      "ar": 0.7632,
+      "pdf": 187
+    },
+    {
+      "type": "story",
+      "title": "লাইব্রেরির নতুন সাজ",
+      "kind": "fiction",
+      "panels": [
+        {
+          "text": "বছরের শুরুতে লাইব্রেরির দেয়াল ভাঙা, বইগুলো এলোমেলো।",
+          "draw": "book"
+        },
+        {
+          "text": "নোটিশ বোর্ডে লেখা: লাইব্রেরি নতুন করে সাজানো হবে।",
+          "draw": "pin"
+        },
+        {
+          "text": "কয়েক সপ্তাহ পরে দেয়ালে নতুন রং, তাক মেরামত করা।",
+          "draw": "building"
+        },
+        {
+          "text": "শাহানা ভাবল: কে করল? কিন্তু কাজটাই আসল কথা।",
+          "draw": "person"
+        }
+      ],
+      "lesson": "কাজের ফলই বড় — কর্তা না বললেও চলে, তাই passive",
+      "lessonAt": 0.8,
+      "vo": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। এটা একটা কাল্পনিক গল্প। শাহানাদের স্কুলের লাইব্রেরি এলোমেলো ছিল, তারপর নোটিশে লেখা হলো নতুন করে সাজানো হবে। কয়েক সপ্তাহ পরে দেখা গেল রং হয়েছে, তাক মেরামত হয়েছে। শাহানার কাছেও আসল কথা ছিল কাজটা, কে করল সেটা নয়। ঠিক এখানেই passive কাজে লাগে।",
+      "frames": 690
+    },
+    {
+      "type": "quizQ",
+      "q": "The letter ___ by Rahim yesterday. — ফাঁকে কোনটি বসবে?",
+      "o": [
+        "is written",
+        "wrote",
+        "was written",
+        "has written"
+      ],
+      "a": 2,
+      "hold": 150,
+      "vo": "এবার তোমার পালা। The letter ফাঁকা, কী বসবে? বাক্যে গতকাল আছে, তাই অতীত। চারটা অপশন দেখো, ভাবার জন্য একটু সময় নাও।",
+      "frames": 292
+    },
+    {
+      "type": "quizA",
+      "q": "The letter ___ by Rahim yesterday. — ফাঁকে কোনটি বসবে?",
+      "o": [
+        "is written",
+        "wrote",
+        "was written",
+        "has written"
+      ],
+      "a": 2,
+      "ex": "yesterday → অতীত; was + written (V3) = was written",
+      "vo": "সঠিক উত্তর গ, was written। গতকাল মানে অতীত, তাই ওয়াজ। লেখার কাজ শেষ, তাই তৃতীয় রূপ written। is written লিখলে বর্তমান হয়ে যায়, has written লিখলে বাক্যটা আর passive থাকে না।",
+      "frames": 430
+    },
+    {
+      "type": "recap",
+      "items": [
+        "কর্তা সরলে কর্ম সামনে আসে — passive-এর মূল কথা",
+        "অতীতে was/were + V3; চলমান অতীতে was/were being + V3",
+        "সম্প্রতি ঘটা কাজে has/have been + V3",
+        "by + কর্তা তখনই, যখন কর্তাটাও জরুরি"
+      ],
+      "vo": "আজ শিখলাম। কর্তা সরলে কর্ম সামনে আসে। অতীতে ওয়াজ বা ওয়ার আর তৃতীয় রূপ, চলমান অতীতে ওয়াজ বা ওয়ার বিইং, আর সম্প্রতি ঘটলে হ্যাজ বা হ্যাভ বিন। by শুধু তখন, যখন কর্তাটাও জরুরি।",
+      "frames": 496
+    },
+    {
+      "type": "outro",
+      "head": "পরের পাঠ: Passive প্রয়োগ — নির্দেশনা, ব্রোশিউর ও প্রশ্নোত্তর",
+      "vo": "পরের পাঠে নির্দেশনা, ব্রোশিউর আর প্রশ্নোত্তর নিয়ে কাজ করব। তার আগে নিজে একটা খবরের বাক্য passive-এ লিখে দেখো।",
+      "frames": 239
+    }
+  ],
+  "page": {
+    "lede": "এই পাঠ শেষে তুমি গল্প, খবর আর সংলাপের বাক্যে passive চিনে সঠিক কাঠামোয় লিখতে পারবে।",
+    "explain": [
+      "এই পাঠে passive নতুন করে শেখানো হচ্ছে না, বরং গল্প, খবর আর কথোপকথনে passive কোথায় লুকিয়ে আছে সেটা খুঁজে বের করা হচ্ছে।",
+      "মনে রাখো, passive-এর মূল কথা হলো কর্তা সরে কর্ম সামনে আসে। যেমন 'Someone built the bridge' থেকে 'The bridge was built' — কে বানাল তা জরুরি না হলে কর্তা বাদ যায়।",
+      "খবরে passive খুব বেশি দেখা যায়, কারণ খবরে ঘটনা আর তার ফলই মূল কথা; কে করল সেটা প্রায়ই গুরুত্বহীন। গল্পেও একই ব্যাপার — কাজ কী হলো, সেটা বলা হয়।",
+      "সংলাপে passive আসে যখন কেউ জিজ্ঞেস করে কে ঠিক করেছে, আর উত্তর আসে 'এটা ঠিক করা হয়েছে'। বইয়ের Pantha ও Aditya-র কথোপকথনে 'English is used by almost all countries' — এখানেও কর্মটাই আসল।"
+    ],
+    "terms": [
+      {
+        "t": "Passive voice",
+        "d": "যে গঠনে কর্মটি বাক্যের কর্তার জায়গায় বসে এবং be-ক্রিয়া + তৃতীয় রূপ (V3) ব্যবহার হয়।"
+      },
+      {
+        "t": "কর্তা (Subject)",
+        "d": "যে কাজটি করে। Passive-এ কর্তা অনেক সময় বাদ যায়।"
+      },
+      {
+        "t": "কর্ম (Object)",
+        "d": "যার উপর কাজটি হয়। Passive-এ কর্ম বাক্যের শুরুতে আসে।"
+      },
+      {
+        "t": "by + agent",
+        "d": "কর্তা (কাজটি করেছে যে) জানানোর জন্য by দিয়ে যোগ করা অংশ। শুধু কর্তা জরুরি হলে লাগে।"
+      },
+      {
+        "t": "V3 (তৃতীয় রূপ)",
+        "d": "ক্রিয়ার তৃতীয় রূপ, যেমন built, written, painted। Passive-এ সবসময় এটা বসে।"
+      }
+    ],
+    "formulas": [
+      "Simple past passive: was/were + V3",
+      "Past continuous passive: was/were being + V3",
+      "Present perfect passive: has/have been + V3",
+      "Modal passive: can/will/may + be + V3"
+    ],
+    "examples": [
+      {
+        "q": "Active: 'Ahmed wrote the letter yesterday.' — Passive লেখো।",
+        "steps": [
+          "কর্তা: Ahmed, কর্ম: the letter — কর্মটা শুরুতে আনো",
+          "অতীতের কাজ, তাই was + V3 (written)",
+          "সময় yesterday শেষে থাকে",
+          "Ahmed জরুরি না হলে by Ahmed বাদ দাও"
+        ],
+        "ans": "The letter was written yesterday."
+      },
+      {
+        "q": "Active: 'They are building a new school.' — চলমান Passive লেখো।",
+        "steps": [
+          "কর্তা: they, কর্ম: a new school",
+          "চলমান বর্তমান, তাই is/are being + V3",
+          "কর্ম শুরুতে, be-ক্রিয়ার সাথে being"
+        ],
+        "ans": "A new school is being built."
+      }
+    ],
+    "tips": [
+      "Passive চেনার চাবি: be-ক্রিয়া (was/were/is/are/has been) + তৃতীয় রূপ (V3)।",
+      "অনেকে was/were-এর পরে V1 লেখে — ভুল; সবসময় V3 বসাও।",
+      "কর্তা জানা না থাকলে বা জরুরি না হলে by লাগানোর দরকার নেই।"
+    ],
+    "story": {
+      "title": "লাইব্রেরির নতুন সাজ",
+      "kind": "fiction",
+      "text": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। এটা একটা কাল্পনিক গল্প। শাহানাদের স্কুলের লাইব্রেরি বছরের শুরুতে ছিল এলোমেলো। দেয়ালে রং ছিল না, বইগুলো পড়ে ছিল তাকের বাইরে। একদিন নোটিশ বোর্ডে লেখা হলো, লাইব্রেরি নতুন করে সাজানো হবে। কয়েক সপ্তাহ পরে দেখা গেল, দেয়ালে নতুন রং হয়েছে, তাক মেরামত হয়েছে, আর বইগুলো গুছিয়ে রাখা হয়েছে। শাহানা জানতে চাইল না কে এত কাজ করল। তার কাছে আসল কথা ছিল কাজটাই। এই গল্পে passive ঠিক এই কাজটাই করে।",
+      "lesson": "কাজের ফলই বড় — কর্তা না বললেও চলে, তাই passive",
+      "source": ""
+    },
+    "mcq": [
+      {
+        "q": "The window ___ by the carpenter last week.",
+        "o": [
+          "repaired",
+          "was repaired",
+          "is repaired",
+          "has repaired"
+        ],
+        "a": 1,
+        "ex": "last week → অতীত; তাই was + repaired (V3)। শুধু repaired লিখলে be-ক্রিয়া থাকে না।"
+      },
+      {
+        "q": "Milk ___ every morning in our village.",
+        "o": [
+          "sells",
+          "sold",
+          "was sold",
+          "is sold"
+        ],
+        "a": 3,
+        "ex": "every morning → সাধারণ বর্তমান; passive = is/are + V3, তাই is sold"
+      },
+      {
+        "q": "The bridge ___ by workers at the moment.",
+        "o": [
+          "builds",
+          "was built",
+          "is being built",
+          "has built"
+        ],
+        "a": 2,
+        "ex": "at the moment → চলমান; তাই is being + V3। was built অতীত, builds ও has built active।"
+      },
+      {
+        "q": "by + agent কখন ব্যবহার করা হয়?",
+        "o": [
+          "সবসময়",
+          "যখন কর্তাটাও গুরুত্বপূর্ণ",
+          "কখনো না",
+          "শুধু প্রশ্নে"
+        ],
+        "a": 1,
+        "ex": "কাজ আর কর্তা দুটোই জরুরি হলে by লাগে; নইলে বাদ দেওয়া যায়।"
+      }
+    ],
+    "multi": [
+      {
+        "stmts": [
+          "Passive-এ কর্তা বাদ দিলে কর্মটি বাক্যের শুরুতে আসতে পারে",
+          "অতীত সাধারণে was/were + V3 বসে",
+          "Passive খবরে কম ব্যবহার হয়"
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও ii",
+          "i ও iii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "a": 0,
+        "ex": "iii ভুল — খবর ও formal লেখায় passive বেশি ব্যবহার হয়"
+      },
+      {
+        "stmts": [
+          "Present perfect passive-এ has/have been + V3 লাগে",
+          "Past simple passive-এ did + V3 লাগে",
+          "Modal passive-এ can/will + be + V3 লাগে"
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও ii",
+          "i ও iii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "a": 1,
+        "ex": "ii ভুল — past simple passive-এ did লাগে না, was/were + V3 লাগে"
+      }
+    ],
+    "shared": {
+      "stem": "স্কুলের মাঠে ৩০ জন শিক্ষার্থী মিলে কাজ করল। প্রথমে তারা মাঠ পরিষ্কার করল, তারপর নতুন ঘাস লাগাল। কাজটা বিকেল চারটায় শুরু হয়েছিল।",
+      "items": [
+        {
+          "q": "'The students cleaned the field.' — passive কোনটি?",
+          "o": [
+            "The field cleaned by the students.",
+            "The students were cleaned the field.",
+            "The field was cleaned by the students.",
+            "The field is clean by the students."
+          ],
+          "a": 2,
+          "ex": "কর্ম শুরুতে; অতীত তাই was + cleaned (V3)"
+        },
+        {
+          "q": "Active: 'They planted new grass.' — passive কোনটি?",
+          "o": [
+            "New grass was planted.",
+            "They were planted new grass.",
+            "New grass planted by them.",
+            "New grass was plant."
+          ],
+          "a": 0,
+          "ex": "was + planted (V3); plant-এর V3 planted, was ছাড়া বাক্যটি passive হয় না"
+        }
+      ]
+    },
+    "cq": {
+      "stem": "স্কুলের বার্ষিক ক্রীড়া প্রতিযোগিতা হবে। প্রধান শিক্ষক সভায় বললেন, মাঠ সাজানোর কাজ শুরু হয়েছে। সবাই মিলে নতুন রং আর পতাকা লাগানো হলো। বিকেলে পুরস্কার বিতরণ করা হবে।",
+      "parts": [
+        {
+          "k": "ক",
+          "q": "Passive voice কাকে বলে?",
+          "marks": 1,
+          "ans": "যে বাক্যে কর্মটি কর্তার জায়গায় বসে এবং be-ক্রিয়া + V3 ব্যবহার হয়, তাকে passive voice বলে।"
+        },
+        {
+          "k": "খ",
+          "q": "উদ্দীপকের 'সবাই মিলে নতুন রং লাগালো' বাক্যটি passive-এ লেখা ভালো কেন?",
+          "marks": 2,
+          "ans": "রং লাগানোর ফলটাই মূল কথা, কর্তা (সবাই) জরুরি নয়। তাই The new paint was applied লিখলে কর্মকে সামনে আনা হয়।"
+        },
+        {
+          "k": "গ",
+          "q": "'We will distribute the prizes in the afternoon.' — passive লেখো।",
+          "marks": 3,
+          "ans": "কর্ম: the prizes → শুরুতে; ভবিষ্যৎ, তাই will be + V3 (distributed)। উত্তর: The prizes will be distributed in the afternoon."
+        },
+        {
+          "k": "ঘ",
+          "q": "উদ্দীপকের খবরের জন্য active না passive ভালো? যুক্তি দাও।",
+          "marks": 4,
+          "ans": "Passive ভালো। প্রতিযোগিতা আর তার প্রস্তুতিই আসল খবর, কে কাজ করল তা তুলনামূলকভাবে কম জরুরি। Active লিখলে 'প্রধান শিক্ষক' বা 'সবাই' শুরুতে আসত, ফলে খবরের ফোকাস বদলে যেত। তাই passive বেছে নেওয়া যুক্তিসংগত।"
+        }
+      ]
+    },
+    "diag": [
+      {
+        "q": "Passive গঠনে সবচেয়ে জরুরি কোনটি?",
+        "o": [
+          "V1 + s",
+          "V2 only",
+          "be + V3",
+          "V1 + ing"
+        ],
+        "a": 2,
+        "ex": "Passive-এর মূল গঠন be-ক্রিয়া + তৃতীয় রূপ"
+      },
+      {
+        "q": "'The room was cleaned.' — এখানে 'The room' কী?",
+        "o": [
+          "কর্তা",
+          "কর্ম (বাক্যের শুরুতে আসা)",
+          "ক্রিয়া",
+          "অব্যয়"
+        ],
+        "a": 1,
+        "ex": "কাজটি যার উপর হয়েছে, সেটাই কর্ম; passive-এ সে শুরুতে আসে"
+      }
+    ]
+  },
+  "review": {
+    "checks_failed": [],
+    "blind": []
+  }
+}

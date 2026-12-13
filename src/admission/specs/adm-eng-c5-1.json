@@ -1,0 +1,563 @@
+{
+  "id": "adm-eng-c5-1",
+  "course": "English (ভর্তি)",
+  "chapter": "Sentence Correction",
+  "lessonNo": "পাঠ ১",
+  "title": "Error detection: পাঁচটা ধাপ",
+  "next": "Parallelism ও Comparison",
+  "checks": [
+    [
+      "5",
+      5,
+      "Error detection-এর পাঁচটা ধাপ: কর্তা-ক্রিয়া, কাল, সর্বনাম, পদ, অনুসর্গ"
+    ],
+    [
+      "1 + 4",
+      5,
+      "একটা কর্তা-ক্রিয়ার ধাপ আর বাকি চারটা ধাপ মিলিয়ে মোট পাঁচ"
+    ],
+    [
+      "4",
+      4,
+      "flow দৃশ্যের তীরের সংখ্যা (পাঁচটা ধাপ = চারটা তীর)"
+    ],
+    [
+      "36",
+      36,
+      "speed দৃশ্যের সেকেন্ড সীমা"
+    ],
+    [
+      "4",
+      4,
+      "প্রতিটা MCQ-তে অপশন সংখ্যা"
+    ],
+    [
+      "10",
+      10,
+      "page.mcq-এর প্রশ্ন সংখ্যা"
+    ],
+    [
+      "2",
+      2,
+      "page.diag-এর প্রশ্ন সংখ্যা"
+    ]
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "ভাবো তো…",
+      "q": "বাক্যটা ঠিক লাগছে, তবু কোথাও ভুল — কীভাবে ধরবে?",
+      "stage": {
+        "zoom": 1.35,
+        "lanes": [
+          560
+        ],
+        "ground": "none",
+        "ents": [
+          {
+            "id": "p1",
+            "kind": "person",
+            "x": 600,
+            "y": 560,
+            "label": "তুমি"
+          }
+        ]
+      },
+      "vo": "ভাবো তো, তোমার সামনে একটা ইংরেজি বাক্য। পড়লে মনে হচ্ছে ঠিকই আছে। অথচ পরীক্ষায় এখানেই ভুল লুকিয়ে থাকে। ভুল ধরার জন্য আন্দাজ নয়, একটা নির্দিষ্ট পথ লাগে। আজ সেই পথটাই শিখব।",
+      "frames": 423
+    },
+    {
+      "type": "title",
+      "kicker": "English (ভর্তি) · Sentence Correction · পাঠ ১",
+      "title": "Error detection: পাঁচটা ধাপ",
+      "sub": "বাক্যের ভুল ধরার একটা নির্দিষ্ট পথ",
+      "vo": "আজকের বিষয় Error detection, অর্থাৎ বাক্যের ভুল খুঁজে বের করা। এর জন্য পাঁচটা ধাপ আছে। প্রথমে একটা বাক্য দিয়ে দেখি, তারপর ধাপগুলোর নাম দেব।",
+      "frames": 330
+    },
+    {
+      "type": "predict",
+      "q": "The list of books ___ on the table — কোন শব্দটা ভুল?",
+      "o": [
+        "are (ক্রিয়া)",
+        "books (বহুবচন)",
+        "কোনোটাই না"
+      ],
+      "a": 0,
+      "hold": 120,
+      "vo": "আগে নিজে ভাবো। দ্য লিস্ট অভ বুকস অ্যার অন দ্য টেবিল। এখানে কোন শব্দটা ভুল? অ্যার? বুকস? নাকি কোনোটাই না? মনে মনে একটা বেছে নাও।",
+      "frames": 313
+    },
+    {
+      "type": "grammar",
+      "head": "কর্তা কে — list, না books?",
+      "rows": [
+        [
+          "The list|s",
+          "of books|x",
+          "are|v",
+          "on the table|p"
+        ],
+        [
+          "The list|s",
+          "of books|x",
+          "is|v",
+          "on the table|p"
+        ]
+      ],
+      "labels": [
+        "ভুল",
+        "সঠিক"
+      ],
+      "notes": [
+        "'are' ভুল — কর্তা 'list' একবচন",
+        "'is' সঠিক — 'of books' কর্তা নয়, শুধু অংশ"
+      ],
+      "lang": "en",
+      "vo": "দেখো, কর্তা কে? লিস্ট। অভ বুকস পুরো অংশটা লিস্টের পেছনে বসেছে, কিন্তু কর্তা নয়। লিস্ট তো একটাই, একবচন। তাই ক্রিয়া হবে ইজ, অ্যার নয়। নিচের লাইনে সঠিকটা দেখো।",
+      "frames": 429
+    },
+    {
+      "type": "flow",
+      "head": "পাঁচটা ধাপ — প্রতিটায় একটা প্রশ্ন",
+      "nodes": [
+        {
+          "t": "কে?",
+          "d": "কর্তা-ক্রিয়ার মিল",
+          "icon": "person"
+        },
+        {
+          "t": "কখন?",
+          "d": "কাল / Tense",
+          "icon": "clock"
+        },
+        {
+          "t": "কার?",
+          "d": "সর্বনাম / Pronoun",
+          "icon": "pen"
+        },
+        {
+          "t": "কেমন?",
+          "d": "পদ / শব্দরূপ",
+          "icon": "star"
+        },
+        {
+          "t": "কোথায়?",
+          "d": "অনুসর্গ / Preposition",
+          "icon": "globe"
+        }
+      ],
+      "e": [
+        "ধাপ ১",
+        "ধাপ ২",
+        "ধাপ ৩",
+        "ধাপ ৪"
+      ],
+      "vo": "পাঁচটা ধাপ, পাঁচটা প্রশ্ন। প্রথমে দেখো কে করছে, অর্থাৎ কর্তা আর ক্রিয়ার মিল। তারপর কখন হচ্ছে, মানে কাল। এরপর কার বদলে বসেছে, কেমন পদ, আর কোথায় অনুসর্গ। প্রতিটা ধাপে আটকালেই ভুল ধরা পড়ে যায়।",
+      "frames": 520
+    },
+    {
+      "type": "steps",
+      "head": "একটা উদাহরণ — ধাপে ধাপে",
+      "given": "The boys is playing football in the field.",
+      "lines": [
+        {
+          "t": "কর্তা = The boys",
+          "why": "কে করছে? বহুবচন"
+        },
+        {
+          "t": "ক্রিয়া = [y:is]",
+          "why": "একবচন ক্রিয়া"
+        },
+        {
+          "t": "[p:boys] + [p:is] — মিল নেই",
+          "why": "বহুবচনের সাথে একবচন নয়"
+        },
+        {
+          "t": "[g:The boys are playing football.]",
+          "why": "is বদলে are"
+        }
+      ],
+      "vo": "একটা উদাহরণ নিই। দ্য বয়েজ ইজ প্লেইং ফুটবল। প্রথমে প্রশ্ন করো, কে করছে? দ্য বয়েজ, বহুবচন। ক্রিয়া ইজ, একবচন। মিল নেই। তাই ইজ বদলে অ্যার। ব্যাস, বাক্য ঠিক।",
+      "frames": 459
+    },
+    {
+      "type": "trap",
+      "head": "দুটো উত্তর প্রায় এক রকম",
+      "q": "The list of books ___ on the table.",
+      "bait": "are — books বহুবচন দেখে",
+      "right": "is — কর্তা list, একবচন",
+      "diff": "list বনাম books",
+      "why": "'of books' কর্তা নয়, শুধু অংশ। কর্তা list — একবচন, তাই is।",
+      "vo": "এবার একটা ফাঁদ। দুটো উত্তরই চোখে এক রকম লাগে। অ্যার বলতে ইচ্ছে করে, কারণ বুকস বহুবচন। কিন্তু সাবধান, বুকস কর্তা নয়। কর্তা হলো লিস্ট, তাই ইজ। ফাঁদটা চিনে রাখো।",
+      "frames": 423
+    },
+    {
+      "type": "mistake",
+      "head": "কমন ভুল",
+      "wrong": "arrived to Dhaka",
+      "right": "arrived in Dhaka",
+      "why": "go to-এর অভ্যাসে 'to' বসায়; arrive-এর পরে শহরের আগে in বা at লাগে।",
+      "vo": "অনেকে ভাবে, go-এর পর to বসে, তাই arrive-এর পরেও to বসিয়ে দেয়। এটা ভুল। অ্যারাইভ-এর পরে শহরের আগে বসে ইন বা অ্যাট। তাই বলব অ্যারাইভড ইন ঢাকা। to-টা ভুল।",
+      "frames": 415
+    },
+    {
+      "type": "pyq",
+      "tag": "ভর্তি-ধাঁচ",
+      "q": "Choose the correct sentence.",
+      "o": [
+        "Boys lost its way.",
+        "Boys lost their way.",
+        "Boys loses their way.",
+        "Boy lost their way."
+      ],
+      "a": 1,
+      "elim": [
+        0,
+        2,
+        3
+      ],
+      "chapter": "Sentence Correction · Error detection",
+      "trick": "সর্বনাম দেখে কর্তার বচন মেলাও, তারপর ক্রিয়া।",
+      "vo": "ভর্তি-ধাঁচের প্রশ্ন। প্রথমেই এ বাদ, কারণ its দিয়েছে অথচ boys বহুবচন। সি-ও না, loses একবচন হয়ে গেছে। ডি-ও না, Boy একবচন, তাই their বসে না। বাকি বি-ই সঠিক।",
+      "frames": 440
+    },
+    {
+      "type": "speed",
+      "head": "ছত্রিশ সেকেন্ডের চোখ বোলানো",
+      "q": "বাক্যে yesterday, ago বা last year দেখলে কী করবে?",
+      "secs": 36,
+      "lines": [
+        "yesterday, ago, last = অতীত",
+        "have / has থাকলে এখানে ভুল",
+        "অতীতে ক্রিয়ার রূপ: V2 (saw, went)",
+        "ইঙ্গিত না থাকলে অর্থ দেখো"
+      ],
+      "ans": "Past Simple (V2)",
+      "vo": "ছত্রিশ সেকেন্ডের চোখ বোলানো। বাক্যে ইয়েস্টারডে, এগো, বা লাস্ট ইয়ার দেখলে থামো। ওটাই অতীতের ইঙ্গিত। সাথে হ্যাভ বা হ্যাজ থাকলে সেটা ভুল ধরো।",
+      "frames": 341
+    },
+    {
+      "type": "memory",
+      "head": "মনে রাখার চাবি",
+      "big": "কে · কখন · কার · কেমন · কোথায়",
+      "lines": [
+        "পাঁচটা প্রশ্ন, পাঁচটা ধাপ — একই ক্রমে",
+        "যেখানে উত্তর মেলে না, সেখানেই ভুল"
+      ],
+      "vo": "মনে রাখার চাবি: কে, কখন, কার, কেমন, কোথায়। পাঁচটা প্রশ্ন, পাঁচটা ধাপ, একই ক্রমে। যেখানে উত্তর মেলে না, সেখানেই ভুল। প্রতিটা বাক্যে নিজেকে এই প্রশ্নগুলো করো।",
+      "frames": 415
+    },
+    {
+      "type": "story",
+      "title": "রাশেদের ভুল-ধরা প্রশ্ন",
+      "kind": "fiction",
+      "panels": [
+        {
+          "text": "ক্লাসে রাশেদ লিখল: 'Everyone have tickets.'",
+          "draw": [
+            "person",
+            "pen"
+          ]
+        },
+        {
+          "text": "শিক্ষক বললেন, 'থামো — কে করছে?'",
+          "draw": [
+            "question"
+          ]
+        },
+        {
+          "text": "Everyone একবচন, তাই has। কর্তা ধরে এগোলে ভুল ধরা পড়ে।",
+          "draw": [
+            "check",
+            "bulb"
+          ]
+        }
+      ],
+      "lesson": "কর্তা ধরে এগোলে ক্রিয়ার ভুল সহজে ধরা যায় — ধাপ ১।",
+      "lessonAt": 0.8,
+      "vo": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। এটা একটা কাল্পনিক গল্প, রাশেদ নামে এক ছাত্রের। সে লিখল, এভরিওয়ান হ্যাভ টিকেটস। শিক্ষক বললেন, থামো, কে করছে? রাশেদ ভাবল, এভরিওয়ান একবচন, তাই হ্যাজ হবে। এখান থেকে শিখলাম, কর্তা ধরে এগোলে ভুল ধরা সহজ।",
+      "frames": 609
+    },
+    {
+      "type": "quizQ",
+      "q": "কোন বাক্যটি সঠিক?",
+      "o": [
+        "She don't like rice.",
+        "She no like rice.",
+        "She doesn't like rice.",
+        "She not likes rice."
+      ],
+      "a": 2,
+      "hold": 150,
+      "vo": "এবার তোমার পালা। চারটা বাক্যের মধ্যে কোনটা ঠিক? প্রথমে কর্তা ধরো, তারপর ক্রিয়া মেলাও। উত্তর ভাবার জন্য একটু থামো।",
+      "frames": 258
+    },
+    {
+      "type": "quizA",
+      "q": "কোন বাক্যটি সঠিক?",
+      "o": [
+        "She don't like rice.",
+        "She no like rice.",
+        "She doesn't like rice.",
+        "She not likes rice."
+      ],
+      "a": 2,
+      "ex": "She-এর সাথে doesn't, তারপর ক্রিয়ার মূল রূপ like। বাকি তিনটাই কাঠামো ভুল।",
+      "vo": "সঠিক উত্তর গ, She doesn't like rice। She-এর সঙ্গে doesn't, তারপর ক্রিয়ার মূল রূপ like। don't ভুল, কারণ She বহুবচন নয়। no আর not likes-ও ভুল, কারণ কাঠামো ঠিক নেই।",
+      "frames": 423
+    },
+    {
+      "type": "recap",
+      "items": [
+        "পাঁচ ধাপ: কর্তা-ক্রিয়া, কাল, সর্বনাম, পদ, অনুসর্গ",
+        "প্রতিটায় একটা প্রশ্ন — কে, কখন, কার, কেমন, কোথায়",
+        "of, with, along with-এর ভেতরের শব্দ সাধারণত কর্তা নয়",
+        "নিশ্চিত না হলে ধাপ আবার চালাও — অন্ধ আন্দাজ নয়"
+      ],
+      "vo": "আজ শিখলাম পাঁচটা ধাপ। কে, কখন, কার, কেমন, কোথায়। প্রতিটা বাক্যে এই প্রশ্নগুলো করো। অন্ধ আন্দাজে উত্তর দিও না।",
+      "frames": 310
+    },
+    {
+      "type": "outro",
+      "head": "পরের পাঠ: Parallelism ও Comparison",
+      "vo": "পরের পাঠে দেখব, একই গঠনের শব্দ কেন একসাথে বসে, আর তুলনা করার সময় কোথায় ভুল হয়। আগে এই পাঁচটা ধাপ ঝালিয়ে নাও।",
+      "frames": 280
+    }
+  ],
+  "page": {
+    "lede": "এই পাঠ শেষে তুমি একটা বাক্য দেখে পাঁচটা ধাপে ভুল খুঁজে বের করতে পারবে।",
+    "explain": [
+      "Sentence Correction-এ একটা বাক্যের কোনো অংশে ভুল থাকে। Error detection মানে সেই ভুলটা খুঁজে বের করা। অনেক বাক্য পড়লে ঠিকই লাগে, তাই আন্দাজ না করে নির্দিষ্ট ধাপে এগোতে হয়।",
+      "পাঁচটা ধাপ হলো: কর্তা-ক্রিয়ার মিল, কাল (Tense), সর্বনাম (Pronoun), পদ বা শব্দরূপ, আর অনুসর্গ (Preposition)। প্রতিটা বাক্যে একই ক্রমে প্রশ্ন করো।",
+      "প্রথম ধাপ সবচেয়ে গুরুত্বপূর্ণ। কর্তা খুঁজতে of, with, along with-এর ভেতরের শব্দ বাদ দাও। কর্তা ও ক্রিয়ার বচন মিলতে হবে।",
+      "দ্বিতীয় ধাপে কাল দেখো। yesterday, ago, last year-এর মতো সময়ের শব্দ থাকলে ক্রিয়াটা অতীতের রূপে হবে কি না, সেটা যাচাই করো।",
+      "তৃতীয় থেকে পঞ্চম ধাপে সর্বনাম, পদ আর অনুসর্গ মেলাও। কোনো ধাপে আটকালে সেখানেই ভুল। নিশ্চিত না হলে অন্য ধাপে আবার যাচাই করো।"
+    ],
+    "terms": [
+      {
+        "t": "Subject (সাবজেক্ট) — কর্তা",
+        "d": "যে কাজ করে, অথবা যার সম্পর্কে বলা হয়।"
+      },
+      {
+        "t": "Verb (ভার্ব) — ক্রিয়া",
+        "d": "কাজ বা অবস্থা বোঝায়। কর্তার সাথে বচন মেলে।"
+      },
+      {
+        "t": "Tense (টেন্স) — কাল",
+        "d": "কাজটা অতীত, বর্তমান না ভবিষ্যতে হচ্ছে, তা বোঝায়।"
+      },
+      {
+        "t": "Pronoun (প্রোনাউন) — সর্বনাম",
+        "d": "বিশেষ্যের বদলে বসে, যেমন he, she, their।"
+      },
+      {
+        "t": "Preposition (প্রেপোজিশন) — অনুসর্গ",
+        "d": "in, at, on — শব্দের সাথে শব্দের সম্পর্ক বোঝায়।"
+      }
+    ],
+    "formulas": [
+      "কর্তা একবচন → Present Simple-এ ক্রিয়ায় সাধারণত s/es: She goes",
+      "কর্তা বহুবচন → ক্রিয়ার মূল রূপ: They go"
+    ],
+    "examples": [
+      {
+        "q": "খুঁজে বের করো: The boy and his sister is coming.",
+        "steps": [
+          "কর্তা: The boy and his sister — দুজন, বহুবচন",
+          "ক্রিয়া: is — একবচন",
+          "মিল নেই, তাই is বদলে are"
+        ],
+        "ans": "The boy and his sister are coming."
+      },
+      {
+        "q": "খুঁজে বের করো: She has went to Sylhet last week.",
+        "steps": [
+          "কাল: last week — অতীত সময়",
+          "has went — বর্তমান পূর্ণ কাল, অতীত সময়ের সাথে যায় না",
+          "অতীতের সরল রূপ: went (V2)"
+        ],
+        "ans": "She went to Sylhet last week."
+      }
+    ],
+    "tips": [
+      "প্রতিটা বাক্যে একই ক্রমে পাঁচ প্রশ্ন করো: কে, কখন, কার, কেমন, কোথায়",
+      "কর্তা খুঁজতে of, with, along with-এর ভেতরের শব্দ বাদ দাও",
+      "yesterday, ago, last year দেখলে অতীত সরল কাল ধরো",
+      "নিশ্চিত না হলে ছেড়ে দাও — ভুল উত্তরে নম্বর কাটে"
+    ],
+    "traps": [
+      {
+        "trap": "The list of books are on the table — books বহুবচন দেখে are বসানো",
+        "fix": "কর্তা খোঁজো; of-এর পরের শব্দ কর্তা নয়। list একবচন, তাই is।"
+      },
+      {
+        "trap": "arrived to Dhaka — go to-এর অভ্যাসে to বসানো",
+        "fix": "arrive-এর পরে শহরের আগে in বা at বসে।"
+      },
+      {
+        "trap": "Everyone/Each-কে বহুবচন ভাবা",
+        "fix": "এগুলো দিয়ে শুরু হলে কর্তা একবচন ধরো — has/is।"
+      },
+      {
+        "trap": "She sings beautiful — ক্রিয়ার বর্ণনায় বিশেষণ বসানো",
+        "fix": "ক্রিয়াকে বর্ণনা করলে adverb (beautifully) লাগে।"
+      }
+    ],
+    "story": {
+      "title": "রাশেদের ভুল-ধরা প্রশ্ন",
+      "kind": "fiction",
+      "text": "রাশেদ ক্লাসে একটা বাক্য লিখল: Everyone have tickets. শিক্ষক বললেন, থামো, কে করছে? রাশেদ একটু ভাবল। Everyone একবচন, তাই ক্রিয়া হবে has। সে নিজের প্রশ্ন করতে শিখল: কর্তা কে, ক্রিয়া কী, বচন মিলছে কি না। পরের দিন অন্য বাক্যেও সে একই পথে এগোল। আগে কর্তা ধরে, তারপর ক্রিয়া মেলায়। এই অভ্যাসেই তার ভুল ধরার হাত পাকল। ভর্তি পরীক্ষাতেও একই পথ কাজে লাগে।",
+      "lesson": "কর্তা ধরে এগোলে ক্রিয়ার ভুল সহজে ধরা যায় — ধাপ ১।"
+    },
+    "mcq": [
+      {
+        "q": "Each of the students ___ a pen.",
+        "o": [
+          "have",
+          "has",
+          "are",
+          "were"
+        ],
+        "a": 1,
+        "ex": "Each একবচন, তাই ক্রিয়া has।"
+      },
+      {
+        "q": "I ___ here since last year.",
+        "o": [
+          "have been living",
+          "am living",
+          "lived",
+          "live"
+        ],
+        "a": 0,
+        "ex": "since-এর সাথে পূর্ণ কাল (have been living) লাগে।"
+      },
+      {
+        "q": "Choose the incorrect sentence.",
+        "o": [
+          "Ahmed forgot his bag.",
+          "The children ate their lunch.",
+          "The bird built its nest.",
+          "The children ate its lunch."
+        ],
+        "a": 3,
+        "ex": "children বহুবচন, তাই its নয়, their লাগবে।"
+      },
+      {
+        "q": "Choose the correct sentence.",
+        "o": [
+          "She sing beautifully.",
+          "She sings beautifull.",
+          "She sings beautiful.",
+          "She sings beautifully."
+        ],
+        "a": 3,
+        "ex": "ক্রিয়াকে বর্ণনা করতে adverb beautifully।"
+      },
+      {
+        "q": "We ___ the problem yesterday.",
+        "o": [
+          "discussed about",
+          "discussed",
+          "discussed on",
+          "have discussed"
+        ],
+        "a": 1,
+        "ex": "discuss-এর পরে সরাসরি কর্ম বসে, about লাগে না; yesterday-র সাথে অতীত সরল।"
+      },
+      {
+        "q": "There ___ many books on the table.",
+        "o": [
+          "is",
+          "was",
+          "has",
+          "are"
+        ],
+        "a": 3,
+        "ex": "many books বহুবচন, তাই are।"
+      },
+      {
+        "q": "Yesterday I ___ him at the market.",
+        "o": [
+          "meet",
+          "have met",
+          "met",
+          "am meeting"
+        ],
+        "a": 2,
+        "ex": "yesterday অতীত সময় বোঝায়, তাই অতীত সরল met।"
+      },
+      {
+        "q": "Rahim, along with his friends, ___ going to school.",
+        "o": [
+          "is",
+          "are",
+          "were",
+          "have"
+        ],
+        "a": 0,
+        "ex": "মূল কর্তা Rahim একবচন; along with-এর ভেতরের শব্দ কর্তা নয়।"
+      },
+      {
+        "q": "Choose the incorrect sentence.",
+        "o": [
+          "The news is good.",
+          "Mathematics is difficult.",
+          "The informations are useful.",
+          "Physics is interesting."
+        ],
+        "a": 2,
+        "ex": "information অগণনীয় বিশেষ্য; তাই 'informations' ভুল।"
+      },
+      {
+        "q": "The students ___ answered the questions.",
+        "o": [
+          "correction",
+          "correct",
+          "correctly",
+          "correctness"
+        ],
+        "a": 2,
+        "ex": "ক্রিয়া answered-কে বর্ণনা করতে adverb correctly।"
+      }
+    ],
+    "diag": [
+      {
+        "q": "The boy ___ football every evening.",
+        "o": [
+          "play",
+          "playing",
+          "plays",
+          "played"
+        ],
+        "a": 2,
+        "ex": "every evening-এ অভ্যাস, একবচন কর্তা; তাই plays।"
+      },
+      {
+        "q": "Yesterday we ___ to the bazar.",
+        "o": [
+          "go",
+          "went",
+          "gone",
+          "going"
+        ],
+        "a": 1,
+        "ex": "Yesterday অতীত সময়; তাই অতীত সরল went।"
+      }
+    ]
+  },
+  "review": {
+    "checks_failed": [],
+    "blind": []
+  },
+  "engine": 2,
+  "track": "adm-eng",
+  "map": [
+    "Error detection: পাঁচটা ধাপ",
+    "Parallelism ও Comparison"
+  ],
+  "no": 0,
+  "voice": "VixjjTLMa0rgjbAS8LTX",
+  "bookins": "none",
+  "reviewed": true
+}

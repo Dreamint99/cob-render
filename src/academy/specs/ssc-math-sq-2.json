@@ -652,7 +652,18 @@
         "writer": 2,
         "checker": 0
       }
-    ]
+    ],
+    "judged": true,
+    "judge": {
+      "kept": 0,
+      "fixed": [],
+      "open": [
+        {
+          "where": "scene:quizQ",
+          "why": "scene or missing"
+        }
+      ]
+    }
   },
   "engine": 2,
   "map": [

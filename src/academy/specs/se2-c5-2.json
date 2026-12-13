@@ -1,0 +1,708 @@
+{
+  "id": "se2-c5-2",
+  "course": "এসএসসি English 2nd Paper (Grammar)",
+  "chapter": "Verbs: Modals",
+  "lessonNo": "পাঠ ২",
+  "title": "Can ও Could — ক্ষমতা, অনুমতি ও অনুরোধ",
+  "next": "May ও Might — সম্ভাবনা ও অনুমতি",
+  "checks": [
+    [
+      "2+2",
+      4,
+      "MCQ ও quizQ-এর অপশন সংখ্যা (ঠিক ৪টা)"
+    ],
+    [
+      "3",
+      3,
+      "predict-এর অপশন সংখ্যা"
+    ],
+    [
+      "2",
+      2,
+      "multi ও diag-এর প্রশ্ন সংখ্যা (ঠিক ২টা)"
+    ],
+    [
+      "1",
+      1,
+      "ক অংশের নম্বর"
+    ],
+    [
+      "1+1",
+      2,
+      "খ অংশের নম্বর (tick যোগফল)"
+    ],
+    [
+      "1+1+1",
+      3,
+      "গ অংশের নম্বর (tick যোগফল)"
+    ],
+    [
+      "1+1+1+1",
+      4,
+      "ঘ অংশের নম্বর (tick যোগফল)"
+    ],
+    [
+      "1+2+3+4",
+      10,
+      "সৃজনশীল প্রশ্নের মোট নম্বর"
+    ]
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "ভাবো তো…",
+      "q": "বন্ধু বলল, 'Can I borrow your pen?' — এখানে can কী চাইছে?",
+      "vo": "ধরো, বন্ধু তোমাকে বলল, Can I borrow your pen? সে কি কলমটা ধার নেওয়ার অনুমতি চাইছে, নাকি জানতে চাইছে তোমার কাছে কলম আছে কিনা? একই শব্দ, অথচ কাজ আলাদা। আজ এই ছোট্ট শব্দ দুটো নিয়েই কথা বলব।",
+      "frames": 461
+    },
+    {
+      "type": "title",
+      "kicker": "ইংরেজি ব্যাকরণ · অধ্যায় ৫ · Verbs: Modals",
+      "title": "Can ও Could",
+      "formula": "can / could + verb",
+      "sub": "ক্ষমতা, অনুমতি ও অনুরোধ — তিনটা কাজ, দুটো শব্দ",
+      "vo": "আজকের পাঠ Can আর Could। এ দুটো modal auxiliary, অর্থাৎ মূল ক্রিয়ার আগে বসা সহায়ক শব্দ। ক্ষমতা, অনুমতি আর অনুরোধ, এই তিন কাজে আমরা রোজ এদের ব্যবহার করি।",
+      "frames": 404
+    },
+    {
+      "type": "predict",
+      "q": "'Can you pass me the salt?' — এখানে can কী বোঝাচ্ছে?",
+      "o": [
+        "ক্ষমতা",
+        "অনুরোধ",
+        "নিষেধ"
+      ],
+      "a": 1,
+      "hold": 120,
+      "vo": "আগে নিজে ভাবো। খাবার টেবিলে কেউ বলল, Can you pass me the salt? এখানে can কী বোঝাল? ক্ষমতা, অনুরোধ, নাকি নিষেধ? মনে মনে একটা বেছে নাও, তারপর দেখো।",
+      "frames": 368
+    },
+    {
+      "type": "grammar",
+      "head": "Can — বাক্যের গঠন বদলায়, শব্দ বদলায় না",
+      "rows": [
+        [
+          "She|s",
+          "can|v",
+          "sing|v"
+        ],
+        [
+          "She|s",
+          "cannot|v",
+          "sing|v"
+        ],
+        [
+          "Can|v",
+          "she|s",
+          "sing|v"
+        ]
+      ],
+      "labels": [
+        "সাধারণ",
+        "নেতিবাচক",
+        "প্রশ্ন"
+      ],
+      "notes": [
+        "can-এর পরে ক্রিয়ার মূলরূপ — সে গান গাইতে পারে",
+        "cannot এক শব্দ, মাঝে ফাঁক নেই",
+        "প্রশ্নে can আগে, কর্তা পরে"
+      ],
+      "lang": "en",
+      "vo": "দেখো, প্রথম লাইনে She can sing। can-এর পরে সোজা ক্রিয়ার মূলরূপ, sing। sings নয়, to sing-ও নয়। এবার নেতিবাচক, cannot। লক্ষ করো, এক শব্দে, মাঝে ফাঁক নেই। তৃতীয় লাইনে প্রশ্নের জন্য can সামনে চলে এল।",
+      "frames": 542
+    },
+    {
+      "type": "book",
+      "page": 78,
+      "book": "English Grammar and Composition — ৯ম-১০ম শ্রেণি",
+      "title": "Verbs : Modals",
+      "marks": [
+        {
+          "phrase": "We use can to express ability",
+          "kind": "hl",
+          "c": "y",
+          "note": "ক্ষমতা বোঝায় can",
+          "n": 1,
+          "at": 0.2,
+          "boxes": [
+            [
+              0.1041,
+              0.5057,
+              0.2966,
+              0.0163
+            ]
+          ],
+          "score": 1.0
+        },
+        {
+          "phrase": "Can is less formal than could",
+          "kind": "hl",
+          "c": "p",
+          "note": "could একটু বেশি ভদ্র",
+          "n": 2,
+          "at": 0.55,
+          "boxes": [
+            [
+              0.59,
+              0.8177,
+              0.2928,
+              0.0134
+            ]
+          ],
+          "score": 1.0
+        },
+        {
+          "phrase": "We use cannot/can't to express prohibition",
+          "kind": "box",
+          "c": "r",
+          "note": "নিষেধ বোঝাতে cannot / can't",
+          "n": 3,
+          "at": 0.85,
+          "boxes": [
+            [
+              0.1041,
+              0.6608,
+              0.4439,
+              0.0172
+            ]
+          ],
+          "score": 1.0
+        }
+      ],
+      "vo": "তোমার English Grammar and Composition বইটা খোলো, পৃষ্ঠা 78। হাইলাইট করা লাইনটা পড়ো: We use can to express ability। মানে ক্ষমতা বোঝাতে can। এর নিচে দেখো, Can is less formal than could। could একটু বেশি ভদ্র। আর শেষের বাক্সে নিষেধ, cannot বা can't।",
+      "frames": 620,
+      "img": "book/p83.jpg",
+      "ar": 0.7632,
+      "pdf": 83
+    },
+    {
+      "type": "mindmap",
+      "head": "Can ও Could কোন কাজে?",
+      "center": "Can / Could",
+      "branches": [
+        {
+          "t": "ক্ষমতা",
+          "items": [
+            "can = এখন পারি",
+            "could = আগে পারতাম"
+          ]
+        },
+        {
+          "t": "অনুমতি",
+          "items": [
+            "Can I…? সহজ",
+            "Could I…? বেশি ভদ্র"
+          ]
+        },
+        {
+          "t": "অনুরোধ",
+          "items": [
+            "Can you…?",
+            "Could you please…?"
+          ]
+        },
+        {
+          "t": "নিষেধ/অক্ষমতা",
+          "items": [
+            "cannot / can't"
+          ]
+        },
+        {
+          "t": "সম্ভাবনা",
+          "items": [
+            "could = হতে পারে"
+          ]
+        }
+      ],
+      "vo": "মাঝখানে can আর could। এখান থেকে পাঁচটা শাখা বেরিয়েছে। ক্ষমতায় can এখনকার, could আগের। অনুমতিতে can সহজ, could বেশি ভদ্র। অনুরোধে Could you please। নিষেধে cannot। আর could কখনো সম্ভাবনা বোঝায়, যেমন You could read books।",
+      "frames": 624
+    },
+    {
+      "type": "table",
+      "head": "কোনটা কখন?",
+      "cols": [
+        "কাজ",
+        "Can",
+        "Could"
+      ],
+      "rows": [
+        [
+          "এখনকার ক্ষমতা",
+          "I can swim.",
+          "বর্তমানে নয়"
+        ],
+        [
+          "আগের ক্ষমতা",
+          "অতীতে could",
+          "I could swim before."
+        ],
+        [
+          "অনুমতি চাওয়া",
+          "Can I come in?",
+          "Could I come in?"
+        ],
+        [
+          "ভদ্র অনুরোধ",
+          "Can you help me?",
+          "Could you help me?"
+        ]
+      ],
+      "hl": [
+        [
+          0,
+          1
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "note": "could বেশি ভদ্র — অনুমতি ও অনুরোধে",
+      "vo": "এবার পার্থক্যটা টেবিলে দেখো। এখনকার ক্ষমতায় I can swim। আগের ক্ষমতায় could, যেমন I could swim before। অনুমতি চাইতে দুটোই চলে। কিন্তু সবচেয়ে ভদ্র অনুরোধ, Could you help me? হলুদ ঘর দুটো মিলে গেল।",
+      "frames": 502
+    },
+    {
+      "type": "mistake",
+      "head": "সাধারণ ভুল",
+      "wrong": "Can I to use your pen?",
+      "right": "Can I use your pen?",
+      "why": "can / could-এর পরে to বসে না; মূলরূপ সরাসরি বসে",
+      "vo": "অনেকে ভাবে could মানে সবসময় অতীত। এটা ভুল। আরেকটা ভুল, can-এর পরে to বসানো। ভুল বাক্যটা দেখো, Can I to use your pen? সঠিকটা Can I use your pen? মডালের পরে ক্রিয়ার মূলরূপ, to বসে না।",
+      "frames": 491
+    },
+    {
+      "type": "steps",
+      "head": "উদাহরণ — আগে না এখন?",
+      "given": "Two years ago I could walk for miles, but now I cannot.",
+      "lines": [
+        {
+          "t": "Two years ago → অতীত",
+          "why": "সময়ের চিহ্ন দেখো"
+        },
+        {
+          "t": "অতীতের ক্ষমতা = could",
+          "why": "can-এর অতীত রূপ"
+        },
+        {
+          "t": "now → এখন → cannot",
+          "why": "এখনকার অক্ষমতা"
+        },
+        {
+          "t": "আগে পারতাম, এখন পারি না",
+          "why": "দুই সময় একই বাক্যে"
+        }
+      ],
+      "vo": "উদাহরণ। বইয়ের বাক্যটা: Two years ago I could walk for miles, but now I cannot। প্রথমে সময় দেখো। Two years ago মানে অতীত, তাই could। এরপর now, এখন। এখন পারি না, তাই cannot। একই বাক্যে দুই সময় ধরা পড়ল।",
+      "frames": 574
+    },
+    {
+      "type": "story",
+      "title": "রাফি আর অভিধান",
+      "kind": "fiction",
+      "panels": [
+        {
+          "text": "রাফি বন্ধুকে বলল, Can I borrow your dictionary?",
+          "draw": [
+            "person",
+            "book"
+          ]
+        },
+        {
+          "text": "শাকিল বলল, Yes, you can. পরদিন রাফি নরম গলায়: Could I borrow it, please?",
+          "draw": [
+            "person",
+            "question"
+          ]
+        },
+        {
+          "text": "শাকিল খুশি: Sure! রাফি শিখল, could ভদ্র শোনায়।",
+          "draw": [
+            "check"
+          ]
+        }
+      ],
+      "lesson": "অনুমতি চাইতে can চলে, কিন্তু ভদ্রতায় could বেশি মানানসই।",
+      "lessonAt": 0.8,
+      "vo": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। এটা একটা কাল্পনিক গল্প, কিন্তু ঘটনাগুলো আমাদের চেনা। ময়মনসিংহের এক স্কুলে রাফি বন্ধুর অভিধান চাইল। প্রথমে বলল Can I borrow your dictionary? পরদিন নরম গলায় বলল Could I borrow it, please? বন্ধু খুশি হলো। গল্প থেকে কী মিলল? অনুমতিতে can চলে, কিন্তু ভদ্রতায় could বেশি মানানসই।",
+      "frames": 766
+    },
+    {
+      "type": "khata",
+      "stem": "রিনা বলল, 'Could I borrow your book?' বন্ধু বলল, 'Yes, you can.' তবে বন্ধু আরেকবার বলল, 'I can't help you now.'",
+      "parts": [
+        {
+          "k": "ক",
+          "m": 1,
+          "q": "উদ্দীপকে ব্যবহৃত দুটি modal-এর নাম লেখো।",
+          "lines": [
+            {
+              "t": "উত্তর: could ও can",
+              "k": "ans",
+              "tick": 1
+            }
+          ]
+        },
+        {
+          "k": "খ",
+          "m": 2,
+          "q": "'Could I borrow your book?' কেন could ব্যবহার করা হলো? ব্যাখ্যা করো।",
+          "lines": [
+            {
+              "t": "অনুমতি চাওয়া হয়েছে",
+              "tick": 1
+            },
+            {
+              "t": "could ভদ্রতার সুরে বলা — তাই বেছেছে",
+              "tick": 1
+            }
+          ]
+        },
+        {
+          "k": "গ",
+          "m": 3,
+          "q": "'I can't help you now' বাক্যটি অতীতে রূপান্তর করো।",
+          "lines": [
+            {
+              "t": "প্রদত্ত: I can't help you now.",
+              "k": "label",
+              "tick": 1
+            },
+            {
+              "t": "আমরা জানি: can't = cannot → could not",
+              "k": "label",
+              "tick": 1
+            },
+            {
+              "t": "উত্তর: I couldn't help you then.",
+              "k": "ans",
+              "tick": 1
+            }
+          ],
+          "miss": {
+            "line": 2,
+            "t": "অতীতে could/couldn't না লিখলে এখানে নম্বর কাটে"
+          }
+        },
+        {
+          "k": "ঘ",
+          "m": 4,
+          "q": "'Can I' ও 'Could I' তুলনা করে সিদ্ধান্ত দাও।",
+          "lines": [
+            {
+              "t": "তুলনা: Can — সরাসরি অনুমতি",
+              "tick": 1
+            },
+            {
+              "t": "তুলনা: Could — তুলনামূলক ভদ্র",
+              "tick": 1
+            },
+            {
+              "t": "যুক্তি: বড়দের সাথে কথায় সম্মান দরকার",
+              "tick": 1
+            },
+            {
+              "t": "উত্তর: বড়দের কাছে could-ই ভালো",
+              "k": "ans",
+              "tick": 1
+            }
+          ],
+          "miss": {
+            "line": 2,
+            "t": "শুধু 'ভালো' লিখলে যুক্তি নেই — নম্বর কাটে"
+          }
+        }
+      ],
+      "key": {
+        "title": "যেকোনো প্রশ্নে খাটে",
+        "items": [
+          "কোন সময়? — আগে বাক্যের সময় চিনি",
+          "ভদ্রতা দরকার হলে could, সহজে can",
+          "নিষেধ বা অক্ষমতা? — cannot / can't",
+          "মডালের পরে সবসময় ক্রিয়ার মূলরূপ"
+        ],
+        "at": 0.84
+      },
+      "vo": "এবার খাতায় লিখে দেখাই। ক-তে এক লাইনে উত্তর। খ-তে অর্থ আর কারণ। গ-তে প্রদত্ত, আমরা জানি, তারপর উত্তর। রূপান্তরের ধাপ না লিখলে এখানে নম্বর কাটে। ঘ-তে তুলনা করে সিদ্ধান্ত দিতে হয়। লাইনগুলো একে একে লেখা হচ্ছে।",
+      "frames": 536
+    },
+    {
+      "type": "quizQ",
+      "q": "শিক্ষককে ভদ্রভাবে বই ধার চাইতে সবচেয়ে উপযুক্ত বাক্য কোনটি?",
+      "o": [
+        "Give me your book.",
+        "Can I take your book?",
+        "Could I take it, sir?",
+        "I cannot to borrow it."
+      ],
+      "a": 2,
+      "hold": 150,
+      "vo": "এবার তোমার পালা। শিক্ষককে ভদ্রভাবে বই ধার চাইতে সবচেয়ে উপযুক্ত বাক্য কোনটি? চারটার একটা বেছে নাও। একটু ভেবে নাও।",
+      "frames": 270
+    },
+    {
+      "type": "quizA",
+      "q": "শিক্ষককে ভদ্রভাবে বই ধার চাইতে সবচেয়ে উপযুক্ত বাক্য কোনটি?",
+      "o": [
+        "Give me your book.",
+        "Can I take your book?",
+        "Could I take it, sir?",
+        "I cannot to borrow it."
+      ],
+      "a": 2,
+      "ex": "could ভদ্র অনুরোধ; Give me রুঢ়; cannot-এর পরে to বসে না",
+      "vo": "সঠিক উত্তর গ, Could I take it, sir? could ভদ্র অনুরোধ, আর sir বললে সম্মান দেখানো হয়। Give me রূঢ় শোনায়। আর I cannot to borrow it ভুল গঠন, কারণ cannot-এর পরে to বসে না।",
+      "frames": 426
+    },
+    {
+      "type": "recap",
+      "items": [
+        "Can = এখনকার ক্ষমতা; could = আগের ক্ষমতা",
+        "অনুমতি ও অনুরোধে could বেশি ভদ্র",
+        "নিষেধ বা অক্ষমতায় cannot বা can't",
+        "মডালের পরে ক্রিয়ার মূলরূপ, to নয়"
+      ],
+      "vo": "মনে রাখো, can এখনকার ক্ষমতা, আর could আগের ক্ষমতা। অনুমতি বা অনুরোধে could বেশি ভদ্র। নিষেধে cannot। আর মডালের পরে to বসে না।",
+      "frames": 360
+    },
+    {
+      "type": "outro",
+      "head": "পরের পাঠ: May ও Might",
+      "vo": "পরের পাঠে দেখব, May আর Might কখন সম্ভাবনা বোঝায়। আজকের জিনিসগুলো একবার ঝালিয়ে নাও।",
+      "frames": 197
+    }
+  ],
+  "page": {
+    "lede": "এই পাঠ শেষে তুমি can আর could-এর তিন কাজ — ক্ষমতা, অনুমতি ও অনুরোধ — ঠিক জায়গায় বসাতে পারবে।",
+    "explain": [
+      "Can ও could দুটোই modal auxiliary। এরা মূল ক্রিয়ার আগে বসে এবং নিজে বদলায় না। I can, she can, they can — কোথাও s লাগে না।",
+      "Can মানে এখন পারা, যেমন I can sing and I can dance। আর could মানে আগে পারতাম, যেমন Two years ago I could walk for miles।",
+      "অনুমতি ও অনুরোধে can সহজ, could বেশি ভদ্র। বড়দের কাছে, অফিসে বা অপরিচিত কারও কাছে could ব্যবহার করলে ভদ্রতা প্রকাশ পায়।",
+      "নিষেধ আর অক্ষমতা বোঝাতে cannot বা can't। cannot এক শব্দে লেখো। could কখনো সম্ভাবনা বা পরামর্শ বোঝায়, যেমন You could read books।"
+    ],
+    "terms": [
+      {
+        "t": "Modal auxiliary",
+        "d": "মূল ক্রিয়ার আগে বসে ক্ষমতা, অনুমতি, সম্ভাবনা ইত্যাদি প্রকাশ করে এমন সহায়ক ক্রিয়া।"
+      },
+      {
+        "t": "Ability",
+        "d": "কোনো কাজ করার সামর্থ্য বা ক্ষমতা।"
+      },
+      {
+        "t": "Permission",
+        "d": "কাউকে কাজ করতে দেওয়া, বা কারও কাছে অনুমতি চাওয়া।"
+      },
+      {
+        "t": "Request",
+        "d": "ভদ্রভাবে কাউকে কিছু করতে বলা বা কিছু চাওয়া।"
+      },
+      {
+        "t": "Prohibition",
+        "d": "নিষেধ। cannot / can't দিয়ে বোঝানো হয়।"
+      }
+    ],
+    "formulas": [
+      "Can / Could + subject + verb (মূলরূপ)",
+      "Negative: cannot / can't / could not + verb",
+      "Question: Can / Could + subject + verb?"
+    ],
+    "examples": [
+      {
+        "q": "'Could you please lend me your notebook?' — এখানে could কী বোঝাচ্ছে এবং কেন?",
+        "steps": [
+          "বন্ধুর কাছে কিছু চাওয়া হয়েছে",
+          "can/could = ক্ষমতা নাকি অনুরোধ?",
+          "please আছে, তাই এটা অনুরোধ",
+          "could ভদ্র বলে বেছেছে"
+        ],
+        "ans": "ভদ্রভাবে অনুরোধ"
+      },
+      {
+        "q": "'I could swim when I was small, but now I can't.' — কোন could/can কোন সময় বোঝায়?",
+        "steps": [
+          "when I was small — অতীত",
+          "সেখানে could = অতীত ক্ষমতা",
+          "now — বর্তমান",
+          "সেখানে can't = বর্তমানে অক্ষমতা"
+        ],
+        "ans": "could = অতীত ক্ষমতা; can't = বর্তমানে অক্ষমতা"
+      }
+    ],
+    "tips": [
+      "could মানে সবসময় অতীত নয় — Could you…? বর্তমানে ভদ্র অনুরোধ।",
+      "Can বা could-এর পরে to, -s বা -ing বসে না।",
+      "cannot এক শব্দে লেখো; can't সংক্ষিপ্ত রূপ, কথ্য ও লেখায় চলে।"
+    ],
+    "story": {
+      "title": "রাফি আর অভিধান",
+      "kind": "fiction",
+      "text": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। এটা একটা কাল্পনিক গল্প। ময়মনসিংহের এক স্কুলে রাফি বন্ধু শাকিলের কাছে অভিধান চাইল। প্রথমে সে বলল, 'Can I borrow your dictionary?' শাকিল বলল, 'Yes, you can.' পরদিন রাফি আরও নরম গলায় বলল, 'Could I borrow it, please?' শাকিল খুশি হয়ে অভিধানটা দিল। রাফি শিখল, অনুমতি চাইতে can চলে, কিন্তু ভদ্রতায় could বেশি মানানসই।",
+      "lesson": "অনুমতি চাইতে can চলে, কিন্তু ভদ্রতায় could বেশি মানানসই।",
+      "source": ""
+    },
+    "mcq": [
+      {
+        "q": "Ability বোঝাতে কোনটি সঠিক?",
+        "o": [
+          "I can to swim.",
+          "I cans swim.",
+          "I can swim.",
+          "I can swimming."
+        ],
+        "a": 2,
+        "ex": "can-এর পরে ক্রিয়ার মূলরূপ বসে; to, -s বা -ing বসে না।"
+      },
+      {
+        "q": "'Could you help me?' — বাক্যটি কী প্রকাশ করছে?",
+        "o": [
+          "নিষেধ",
+          "অতীত ক্ষমতা",
+          "ভবিষ্যৎ ঘটনা",
+          "ভদ্র অনুরোধ"
+        ],
+        "a": 3,
+        "ex": "Could you… দিয়ে ভদ্রভাবে সাহায্য চাওয়া হয়েছে।"
+      },
+      {
+        "q": "'When I was young, I could climb that tree.' — could কী বোঝায়?",
+        "o": [
+          "অতীত ক্ষমতা",
+          "বর্তমান অনুমতি",
+          "ভবিষ্যৎ ইচ্ছা",
+          "নিষেধ"
+        ],
+        "a": 0,
+        "ex": "could হলো can-এর অতীত রূপ; তখন গাছে উঠতে পারতাম।"
+      },
+      {
+        "q": "নিষেধ বোঝাতে কোনটি সঠিক?",
+        "o": [
+          "Students can bring phones.",
+          "Students can't bring phones into class.",
+          "Students could to bring phones.",
+          "Students can bringing phones."
+        ],
+        "a": 1,
+        "ex": "can't দিয়ে নিষেধ বোঝানো হয়; অন্য তিনটি ভুল গঠন বা ভিন্ন অর্থ।"
+      }
+    ],
+    "multi": [
+      {
+        "stmts": [
+          "Can বর্তমান ক্ষমতা বোঝায়।",
+          "Could শুধু প্রশ্নে ব্যবহার হয়, অতীত ক্ষমতায় নয়।",
+          "can't দিয়ে বর্তমান অক্ষমতা বোঝানো যায়।"
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও ii",
+          "i ও iii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "a": 1,
+        "ex": "i ও iii সঠিক; could অতীত ক্ষমতা বোঝায়, তাই ii ভুল।"
+      },
+      {
+        "stmts": [
+          "Can অনুমতি চাইতে ব্যবহার হয়।",
+          "Could অনুমতি চাওয়ায় can-এর চেয়ে বেশি ভদ্র।",
+          "Could-এর পরে to বসে।"
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও ii",
+          "i ও iii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "a": 0,
+        "ex": "i ও ii সঠিক; could-এর পরে to বসে না, তাই iii ভুল।"
+      }
+    ],
+    "shared": {
+      "stem": "সাদিয়া নতুন বাড়িতে এসেছে। তার বাবা বললেন, 'Can you help me with the table?' সাদিয়া বলল, 'Sure, I can. But I couldn't lift it last year.'",
+      "items": [
+        {
+          "q": "সাদিয়া এখন কী পারে?",
+          "o": [
+            "কিছুই পারে না",
+            "টেবিল তুলতে পারে",
+            "গত বছর পারত",
+            "মানা করেছে"
+          ],
+          "a": 1,
+          "ex": "Sure, I can — এখন সাহায্য করতে পারে।"
+        },
+        {
+          "q": "'I couldn't lift it last year' — কোন কাল ও অর্থ?",
+          "o": [
+            "বর্তমানে অনুমতি",
+            "বর্তমানে অক্ষমতা",
+            "অতীতে অক্ষমতা",
+            "ভবিষ্যতে ইচ্ছা"
+          ],
+          "a": 2,
+          "ex": "last year — অতীত; couldn't = আগে পারত না।"
+        }
+      ]
+    },
+    "cq": {
+      "stem": "রিফাত ও তার মা ঘরে কাজ করছেন। মা বললেন, 'Could you please help me in the kitchen?' রিফাত বলল, 'Sure, I can. Last year I couldn't cook at all.' আজ সে ছোট রান্না করতে পারে।",
+      "parts": [
+        {
+          "k": "ক",
+          "q": "উদ্দীপকে 'could' কোন অর্থে এসেছে?",
+          "marks": 1,
+          "ans": "অনুরোধ (ভদ্রভাবে কাজ চাওয়া)।"
+        },
+        {
+          "k": "খ",
+          "q": "রিফাতের 'I couldn't cook' বাক্যটি কী প্রকাশ করছে? ব্যাখ্যা করো।",
+          "marks": 2,
+          "ans": "অতীতে রান্নার ক্ষমতা ছিল না। could + not = couldn't; অতীত অক্ষমতা বোঝায়।"
+        },
+        {
+          "k": "গ",
+          "q": "উদ্দীপকের 'I can cook now' বাক্যটি অতীতে লিখে দেখাও।",
+          "marks": 3,
+          "ans": "প্রদত্ত: I can cook now. → can → could; now → last year। উত্তর: I could cook last year. (আসলে রান্না না পারার বাক্য হলে: I couldn't cook last year।)"
+        },
+        {
+          "k": "ঘ",
+          "q": "মা 'Could you…' বলে কাজ চাইলেন। 'Can you…' না বলে 'Could you…' বলার যুক্তি ও সিদ্ধান্ত দাও।",
+          "marks": 4,
+          "ans": "তুলনা: can — সরাসরি; could — ভদ্র। মা সম্মানজনকভাবে অনুরোধ করেছেন। যুক্তি: বড়দের সাথে ভদ্রতা দরকার। সিদ্ধান্ত: could বেশি উপযুক্ত।"
+        }
+      ]
+    },
+    "diag": [
+      {
+        "q": "'Can' কোন ধরনের verb?",
+        "o": [
+          "Primary auxiliary",
+          "Modal auxiliary",
+          "Full verb",
+          "Noun"
+        ],
+        "a": 1,
+        "ex": "Can একটি modal auxiliary; এর পরে to বসে না।"
+      },
+      {
+        "q": "'Cannot' লেখার সঠিক রূপ কোনটি?",
+        "o": [
+          "can not — দুই শব্দ, ফাঁক দিয়ে",
+          "cannot — এক শব্দ, ফাঁক নেই",
+          "can-not — হাইফেন দিয়ে",
+          "canot — একটা n বাদ"
+        ],
+        "a": 1,
+        "ex": "cannot এক শব্দে লেখা হয়; can ও not-এর মাঝে ফাঁক থাকে না।"
+      }
+    ]
+  },
+  "review": {
+    "checks_failed": [],
+    "blind": []
+  }
+}

@@ -1,0 +1,634 @@
+{
+  "id": "se1-c3-2",
+  "course": "এসএসসি English 1st Paper (English for Today)",
+  "chapter": "Pastimes",
+  "lessonNo": "পাঠ ২",
+  "title": "Siyam-এর শখ — পাঠ, মেলানো ও প্রশ্ন গঠন",
+  "next": "Reading Really Helps! — Phelps বনাম Bolt",
+  "checks": [
+    [
+      "27",
+      27,
+      "Siyam-এর লেখা (Hi, I'm Siyam) পাঠ্যবইয়ের পৃষ্ঠা ২৭-এ আছে"
+    ],
+    [
+      "28",
+      28,
+      "মেলানোর গ্রিড (Column A, B, C) পৃষ্ঠা ২৮-এ আছে"
+    ],
+    [
+      "8",
+      8,
+      "মেলানোর গ্রিডে ৮টি বিবৃতি (Column B) ও ৮টি প্রশ্ন (Column A)"
+    ],
+    [
+      "60",
+      60,
+      "about an hour = ৬০ মিনিট"
+    ],
+    [
+      "6*1",
+      6,
+      "গ-প্রশ্ন: ৬ দিন × ১ ঘণ্টা = ৬ ঘণ্টা"
+    ]
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "ভাবো তো…",
+      "q": "'He walks' — এটাকে প্রশ্ন বানাতে কী করতে হয়?",
+      "vo": "ধরো একটা বাক্য দিলাম: He walks. মানে, সে হাঁটে। এখন এটাকে প্রশ্ন বানাতে হবে। তুমি কী করবে? শব্দ বদলাবে, নাকি শুধু শেষে একটা চিহ্ন বসাবে? বলো তো। এই ছোট্ট প্রশ্নের উত্তরেই আজকের পাঠ লুকিয়ে আছে।",
+      "frames": 493
+    },
+    {
+      "type": "title",
+      "kicker": "এসএসসি ইংরেজি ১ম পত্র · অধ্যায় ৩ · Pastimes",
+      "title": "Siyam-এর শখ",
+      "sub": "পড়ো, মেলাও, তারপর নিজে প্রশ্ন বানাও",
+      "vo": "আজকের পাঠ Siyam-এর শখ নিয়ে। সে কোথায় থাকে, কোন খেলা খেলে, কখন হাঁটে — এসব আমরা পড়ে জানব। তারপর লাইনগুলো মিলিয়ে দেখব। শেষে নিজের হাতে প্রশ্ন বানাব। ভয় পেয়ো না, ধাপে ধাপে যাব।",
+      "frames": 439
+    },
+    {
+      "type": "book",
+      "page": 27,
+      "book": "English For Today (৯ম-১০ম)",
+      "title": "Pastimes",
+      "marks": [
+        {
+          "phrase": "I'm sure that soon photography will be my most favourite pastime.",
+          "kind": "hl",
+          "c": "y",
+          "note": "pastime = শখ, অবসরের ভালোলাগার কাজ",
+          "n": 1,
+          "at": 0.35,
+          "boxes": [
+            [
+              0.8132,
+              0.8234,
+              0.079,
+              0.0134
+            ],
+            [
+              0.1016,
+              0.8459,
+              0.5737,
+              0.0172
+            ]
+          ],
+          "score": 1.0
+        },
+        {
+          "phrase": "an athlete",
+          "kind": "circle",
+          "c": "b",
+          "note": "athlete = খেলোয়াড়, অ্যাথলিট",
+          "n": 2,
+          "at": 0.6,
+          "boxes": [
+            [
+              0.4357,
+              0.5077,
+              0.0947,
+              0.0134
+            ]
+          ],
+          "score": 1.0
+        },
+        {
+          "phrase": "Playing football is a passion for me.",
+          "kind": "underline",
+          "c": "r",
+          "note": "passion = প্রবল ভালোলাগা",
+          "n": 3,
+          "at": 0.8,
+          "boxes": [
+            [
+              0.7386,
+              0.6215,
+              0.158,
+              0.0177
+            ],
+            [
+              0.1016,
+              0.6445,
+              0.19,
+              0.0172
+            ]
+          ],
+          "score": 1.0
+        }
+      ],
+      "vo": "তোমার English For Today বইটা খোলো, পৃষ্ঠা সাতাশ। এখানে Siyam নিজের কথা বলছে। প্রথমে এই লাইনটা দেখো: I'm sure that soon photography will be my most favourite pastime. এখানে pastime মানে শখ। সে নিশ্চিত, ভবিষ্যতে ফটোগ্রাফিই তার প্রিয় শখ হবে। এবার দেখো, an athlete। তার বাবা ছাত্রজীবনে কী ছিলেন? অ্যাথলিট, মানে খেলোয়াড়। আর শেষের লাইনে passion মানে প্রবল ভালোলাগা। ফুটবল তার সেই জিনিস।",
+      "frames": 951,
+      "img": "book/p32.jpg",
+      "ar": 0.7632,
+      "pdf": 32
+    },
+    {
+      "type": "predict",
+      "q": "'He walks' বাক্যটা প্রশ্ন বানালে কোনটা ঠিক?",
+      "o": [
+        "Does he walks?",
+        "Does he walk?",
+        "Is he walks?"
+      ],
+      "a": 1,
+      "hold": 120,
+      "vo": "আগে নিজে বেছে নাও। তিনটা অপশনের মধ্যে কোনটা ঠিক প্রশ্ন? Does he walks, নাকি Does he walk, নাকি Is he walks? মনে মনে একটা বেছে নাও। পরের পর্দায় পুরো রূপান্তরটা নিজের চোখে দেখবে।",
+      "frames": 426
+    },
+    {
+      "type": "grammar",
+      "head": "বাক্য থেকে প্রশ্ন — কী বদলায়?",
+      "lang": "en",
+      "rows": [
+        [
+          "He|s",
+          "walks|v"
+        ],
+        [
+          "Does|x",
+          "he|s",
+          "walk|v",
+          "?|x"
+        ]
+      ],
+      "labels": [
+        "বাক্য",
+        "প্রশ্ন"
+      ],
+      "notes": [
+        "সাধারণ বর্তমান: walks-এর s কর্তার সঙ্গে যায়",
+        "Does এলে s সরে যায়, ক্রিয়া হয় walk"
+      ],
+      "vo": "দেখো, উপরে বাক্য: He walks। নিচে প্রশ্ন: Does he walk? প্রথমে Does এসে বসল সামনে। তারপর walks থেকে s সরে গেল, তখন ক্রিয়া হলো walk। অনেকে ভুল করে লেখে Does he walks। এটা ভুল। মনে রাখো, Does-এর পরে ক্রিয়া সবসময় মূল রূপে থাকে।",
+      "frames": 627
+    },
+    {
+      "type": "steps",
+      "head": "ধাপে ধাপে: কোন অংশ নিয়ে প্রশ্ন?",
+      "given": "He watches sports programmes on different TV channels.",
+      "lines": [
+        {
+          "t": "Subject: he",
+          "why": "কে কাজ করছে?"
+        },
+        {
+          "t": "Verb: watches",
+          "why": "কী করছে?"
+        },
+        {
+          "t": "Object: sports programmes",
+          "why": "কী দেখছে — এই অংশের প্রশ্নশব্দ What"
+        },
+        {
+          "t": "What does he watch…?",
+          "why": "What + does + he + watch?"
+        }
+      ],
+      "vo": "দ্বিতীয় বাক্য: He watches sports programmes on different TV channels। ধাপে ধাপে ভাঙি। কর্তা হলো he। ক্রিয়া watches। কর্ম হলো sports programmes, মানে কী দেখছে। যে অংশের উত্তর জানতে চাই, সেখানে প্রশ্নশব্দ বসে। এখানে বসবে What। এবার সাজাও: What does he watch? চারটা টুকরো, একটাই ছাঁচ।",
+      "frames": 708
+    },
+    {
+      "type": "cards",
+      "head": "মেলাও: শুরুর অংশের সাথে শেষের অংশ",
+      "cards": [
+        {
+          "front": "Magura",
+          "sub": "জেলা সদর হলেও",
+          "icon": "building",
+          "back": "→ b. it is a small town.",
+          "c": "y"
+        },
+        {
+          "front": "His father",
+          "sub": "ছাত্রজীবনে",
+          "icon": "person",
+          "back": "→ c. in his student life.",
+          "c": "b"
+        },
+        {
+          "front": "Shyam walks",
+          "sub": "কার সাথে?",
+          "icon": "person",
+          "back": "→ f. with his father.",
+          "c": "g"
+        },
+        {
+          "front": "Shyam watches",
+          "sub": "কোথায়?",
+          "icon": "computer",
+          "back": "→ e. on different TV channels.",
+          "c": "p"
+        }
+      ],
+      "vo": "এখন মেলাও। প্রথম কার্ড: Magura জেলা সদর, তবু ছোট শহর। দ্বিতীয়: বাবা ছাত্রজীবনে অ্যাথলিট ছিলেন। তৃতীয়: সে বাবার সাথে হাঁটে। চতুর্থ: সে বিভিন্ন টিভি চ্যানেলে খেলার প্রোগ্রাম দেখে। প্রতিটা কার্ড উল্টালে তুমি মিল খুঁজে পাবে। এই মিলগুলোই আসলে প্রশ্নের উত্তর।",
+      "frames": 609
+    },
+    {
+      "type": "story",
+      "title": "রফিকের ডায়েরি",
+      "kind": "fiction",
+      "panels": [
+        {
+          "text": "কাল্পনিক গল্প: রফিক রোজ ভোরে বাবার সাথে হাঁটে।",
+          "draw": [
+            "home",
+            "person"
+          ]
+        },
+        {
+          "text": "রফিক ডায়েরিতে লিখল: He plays football. প্রশ্ন বানাতে আটকাল।",
+          "draw": [
+            "question"
+          ]
+        },
+        {
+          "text": "সে ভাবল, Does এলে play-এর s সরে যায়। লিখল: What does he play?",
+          "draw": [
+            "book"
+          ]
+        }
+      ],
+      "lesson": "প্রশ্ন বানাতে উত্তরের অংশে What বসে, আর Does এলে ক্রিয়ার s সরে",
+      "lessonAt": 0.8,
+      "vo": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। এটা একটা কাল্পনিক গল্প, তবে চরিত্রগুলো আমাদের চেনা। রফিক ডায়েরিতে ভুল করে বসল, তারপর ভুলটা ধরে ফেলল। ওর ভুল আর ঠিক করা দেখলেই বুঝবে, Does এলে s কোথায় যায়। গল্পটা মনে রাখো, পাঠের মূল কথাটাও এটাই।",
+      "frames": 586
+    },
+    {
+      "type": "quizQ",
+      "q": "'Siyam walks for about an hour.' — 'for about an hour' অংশের প্রশ্নশব্দ কী?",
+      "o": [
+        "What",
+        "How long",
+        "When",
+        "Who"
+      ],
+      "a": 1,
+      "hold": 150,
+      "vo": "এবার তোমার পালা। বাক্যটা: Siyam walks for about an hour। 'for about an hour' অংশটা কতক্ষণের কথা বলছে। এর জন্য কোন প্রশ্নশব্দ বসবে? What, How long, When, নাকি Who? এক সেকেন্ড ভাবো।",
+      "frames": 484
+    },
+    {
+      "type": "quizA",
+      "q": "'Siyam walks for about an hour.' — 'for about an hour' অংশের প্রশ্নশব্দ কী?",
+      "o": [
+        "What",
+        "How long",
+        "When",
+        "Who"
+      ],
+      "a": 1,
+      "ex": "সময়ের দৈর্ঘ্য জানতে চাইলে How long; প্রশ্ন: How long does Siyam walk?",
+      "vo": "সঠিক উত্তর হলো How long। যে অংশ কতক্ষণ বলছে, সেখানে How long বসে। Who বসালে তুমি কর্তা খুঁজছ, যা এখানে ভুল। পুরো প্রশ্নটা হবে: How long does Siyam walk?",
+      "frames": 391
+    },
+    {
+      "type": "khata",
+      "stem": "Tanvir walks with his father one hour daily, six days a week. He plays kabadi at break and reads books too.",
+      "parts": [
+        {
+          "k": "ক",
+          "m": 1,
+          "q": "What does Tanvir do with his father?",
+          "lines": [
+            {
+              "t": "Ans: He walks for one hour daily.",
+              "k": "ans",
+              "tick": 1
+            }
+          ]
+        },
+        {
+          "k": "খ",
+          "m": 2,
+          "q": "Why does Tanvir play kabadi at break?",
+          "lines": [
+            {
+              "t": "He plays to keep himself fit.",
+              "tick": 1
+            },
+            {
+              "t": "Games also keep the mind active.",
+              "tick": 1
+            }
+          ]
+        },
+        {
+          "k": "গ",
+          "m": 3,
+          "q": "How many hours does Tanvir walk in a week?",
+          "lines": [
+            {
+              "t": "Given: 1 hour/day, 6 days/week",
+              "k": "label"
+            },
+            {
+              "t": "Total = days × hours",
+              "k": "box",
+              "tick": 1
+            },
+            {
+              "t": "Solution: 6 × 1 = 6 hours",
+              "tick": 1
+            },
+            {
+              "t": "Ans: 6 hours in a week",
+              "k": "ans",
+              "tick": 1
+            }
+          ],
+          "miss": {
+            "line": 1,
+            "t": "সূত্র না লিখলে এখানে নম্বর কাটে"
+          }
+        },
+        {
+          "k": "ঘ",
+          "m": 4,
+          "q": "Which is more useful for a student: walking or reading? Give reasons.",
+          "lines": [
+            {
+              "t": "Walking keeps the body fit daily.",
+              "tick": 1
+            },
+            {
+              "t": "Reading builds knowledge and patience.",
+              "tick": 1
+            },
+            {
+              "t": "Compare: walking gives daily energy",
+              "tick": 1
+            },
+            {
+              "t": "Ans: Walking is more useful for health.",
+              "k": "ans",
+              "tick": 1
+            }
+          ],
+          "miss": {
+            "line": 2,
+            "t": "শুধু একপাশের যুক্তি লিখলে ঘ-তে নম্বর কাটে"
+          }
+        }
+      ],
+      "key": {
+        "title": "যেকোনো প্রশ্নে খাটে",
+        "items": [
+          "কী দেওয়া, কী চাই, কোন সূত্র জোড়ে — তিন প্রশ্ন",
+          "গ-তে: প্রদত্ত → মান (একক) → সূত্র → উত্তর",
+          "ঘ-তে: যুক্তি → তুলনা → সিদ্ধান্ত",
+          "উদ্দীপক থেকে তথ্য টুকে, নিজের কথায় লেখো"
+        ],
+        "at": 0.84
+      },
+      "vo": "এবার খাতায় লেখাটা দেখো। ক-তে এক লাইনে উত্তর, এক নম্বর। খ-তে দুই নম্বর, তাই দুটো যুক্তি লিখলাম। গ-তে তিন নম্বর। আগে প্রদত্ত লিখি, তারপর সূত্র বক্সে লিখি: মোট সমান দিন গুণ ঘণ্টা। এরপর সমাধান আর উত্তর, এককসহ। সূত্র না লিখলে এখানে নম্বর কাটে। ঘ-তে চার নম্বর: যুক্তি, তুলনা, তারপর সিদ্ধান্ত।",
+      "frames": 745
+    },
+    {
+      "type": "recap",
+      "items": [
+        "প্রশ্নশব্দ + Do/Does/Did + কর্তা + মূল ক্রিয়া ?",
+        "Who কর্তা খোঁজে — তাই Does লাগে না: Who walks?",
+        "Does/Did-এর পরে ক্রিয়া মূল রূপে: walk, walks নয়",
+        "উত্তরের অংশ দেখে প্রশ্নশব্দ: সময় → When, কতক্ষণ → How long"
+      ],
+      "vo": "আজকের চারটা মূল কথা মনে রাখো। প্রশ্নশব্দ বসে যে অংশের উত্তর তার জায়গায়। Does বা Did এলে ক্রিয়া মূল রূপে। মনে রাখার চাবি: Who সোজা চলে, বাকিরা Do-র সাথে চলে। পরের পাঠে Phelps আর Bolt-এর বিতর্ক। তার আগে নিজে একটা বাক্য বেছে প্রশ্ন বানিয়ে দেখো।",
+      "frames": 611
+    }
+  ],
+  "page": {
+    "lede": "এই পাঠ শেষে তুমি একটা সাধারণ বাক্য থেকে Wh-প্রশ্ন বানাতে পারবে, আর উত্তরের অংশ দেখে ঠিক প্রশ্নশব্দ বসাতে পারবে।",
+    "explain": [
+      "Siyam নবম শ্রেণির ছাত্র। সে মাগুরার বাসিন্দা, আর পড়ে চাঁদের হাট বিদ্যালয়ে। তার লেখায় আছে ফুটবল, কাবাডি, ফটোগ্রাফি আর বাবার সাথে সকালের হাঁটার কথা। আগে তার শখগুলো পড়ো, তারপর প্রশ্ন বানাবে।",
+      "অনেকে ভাবে, জেলা সদর মানেই বড় শহর। কিন্তু পাঠে লেখা আছে, Magura জেলা সদর হলেও এটি ছোট শহর। জেলা সদর হওয়া আর শহর বড় হওয়া এক জিনিস নয়। এটাই একটা সাধারণ ভুল ধারণা।",
+      "প্রশ্ন বানানোর সহজ উপায়: উত্তর যে অংশের, সেই অংশের জায়গায় প্রশ্নশব্দ বসাও। Who কর্তা জানতে চায়, What কর্ম বা বস্তু জানতে চায়, When সময় জানতে চায়, How long সময়ের দৈর্ঘ্য জানতে চায়, Why কারণ জানতে চায়।",
+      "বর্তমানে প্রশ্ন বানাতে সাধারণত Do বা Does বসে, অতীতে Did বা was/were। যেমন: He walks → Does he walk? His father was an athlete → Was his father an athlete?"
+    ],
+    "terms": [
+      {
+        "t": "Pastime (শখ)",
+        "d": "কাজের বাইরে অবসরে মন দিয়ে যে কাজ করা হয়, যেমন খেলা, ছবি তোলা বা বই পড়া।"
+      },
+      {
+        "t": "Athlete (অ্যাথলিট)",
+        "d": "যে ব্যক্তি দৌড়, লাফ বা অন্য খেলায় নিয়মিত অনুশীলন করে ও প্রতিযোগিতায় অংশ নেয়।"
+      },
+      {
+        "t": "District headquarters (জেলা সদর)",
+        "d": "যে শহরে জেলার প্রশাসনিক অফিস থাকে। জেলা সদর হলেই শহর বড় হয়, এমন নয়।"
+      },
+      {
+        "t": "Passion (প্রবল টান)",
+        "d": "খুব ভালোলাগা, যার জন্য মানুষ বেশি সময় দিতে চায়।"
+      },
+      {
+        "t": "Educative (শিক্ষামূলক)",
+        "d": "যা মানুষের জ্ঞান বাড়ায়।"
+      }
+    ],
+    "formulas": [
+      "Wh-word + Do/Does/Did + subject + base verb ?",
+      "Does/Do + he/she/it (কর্তা) + base verb (walk) ?",
+      "Who + verb ? (কর্তা নিয়ে প্রশ্নে Do/Does লাগে না)"
+    ],
+    "examples": [
+      {
+        "q": "He walks for about an hour. 'for about an hour' অংশের জন্য প্রশ্ন কী হবে?",
+        "steps": [
+          "উত্তর হলো সময়ের দৈর্ঘ্য — তাই How long",
+          "বাক্য: He walks (present), কর্তা he",
+          "Does বসাও, walks → walk",
+          "সাজালে: How long does he walk?"
+        ],
+        "ans": "How long does he walk?"
+      },
+      {
+        "q": "His father was an athlete in his student life. 'in his student life' অংশের প্রশ্ন কী?",
+        "steps": [
+          "উত্তরটি সময়ের অংশ — তাই When",
+          "বাক্যে was আছে, তাই Was দিয়ে প্রশ্ন",
+          "কর্তা his father এরপর বসবে",
+          "সাজালে: When was his father an athlete?"
+        ],
+        "ans": "When was his father an athlete?"
+      }
+    ],
+    "tips": [
+      "Who-প্রশ্নে কর্তা খুঁজতে থাকো — তখন Does লাগে না। যেমন: Who walks with his father?",
+      "Does বা Did-এর পরে ক্রিয়া মূল রূপে থাকে: walks নয়, walk।",
+      "পরীক্ষায় উত্তরের অংশ দেখে প্রশ্নশব্দ বসাও: for about an hour → How long; on different TV channels → Where ও What-এর ভুল বেছো না।"
+    ],
+    "story": {
+      "title": "রফিকের ডায়েরি",
+      "kind": "fiction",
+      "text": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। এটা একটা কাল্পনিক গল্প। রফিক ঢাকার এক স্কুলে নবম শ্রেণিতে পড়ে। সে রোজ ভোরে বাবার সাথে পার্কে হাঁটে, আর বিকেলে বন্ধুদের সাথে ফুটবল খেলে। একদিন ডায়েরিতে সে লিখল: He plays football। তার বন্ধু জিজ্ঞেস করল, সে কী খেলে? রফিক আটকে গেল। তারপর বুঝল, প্রশ্ন বানাতে উত্তরের অংশ football-এর জায়গায় What বসবে, আর Does এলে play-এর s সরে যাবে। সে লিখল: What does he play? গল্পটা এখানেই শেষ।",
+      "lesson": "উত্তরের অংশের জায়গায় প্রশ্নশব্দ বসে, আর Does এলে ক্রিয়ার s সরে যায়।",
+      "source": ""
+    },
+    "mcq": [
+      {
+        "q": "Siyam কোন শ্রেণিতে পড়ে?",
+        "o": [
+          "অষ্টম",
+          "সপ্তম",
+          "নবম",
+          "দশম"
+        ],
+        "a": 2,
+        "ex": "পাঠে আছে: 'I'm in grade 9 now'।"
+      },
+      {
+        "q": "সিয়ামের বাবা ছাত্রজীবনে কী ছিলেন?",
+        "o": [
+          "শিক্ষক",
+          "অ্যাথলিট",
+          "সাংবাদিক",
+          "চিত্রশিল্পী"
+        ],
+        "a": 1,
+        "ex": "'My father was an athlete in his student life.'"
+      },
+      {
+        "q": "'Shyam walks with his father.' — কর্তা নিয়ে সঠিক প্রশ্ন কোনটি?",
+        "o": [
+          "Who does walk with his father?",
+          "Whom walks with his father?",
+          "Who walk with his father?",
+          "Who walks with his father?"
+        ],
+        "a": 3,
+        "ex": "Who কর্তার জায়গায় বসে, তাই Do/Does লাগে না এবং ক্রিয়া walks থাকে।"
+      },
+      {
+        "q": "সিয়াম প্রায় প্রতিদিন কতক্ষণ হাঁটে?",
+        "o": [
+          "দশ মিনিট",
+          "এক ঘণ্টা",
+          "দুই ঘণ্টা",
+          "আধা দিন"
+        ],
+        "a": 1,
+        "ex": "'We walk for about an hour.' — প্রায় এক ঘণ্টা।"
+      }
+    ],
+    "multi": [
+      {
+        "stmts": [
+          "Siyam স্কুলের বিরতিতে কাবাডি ও গোল্লাছুট খেলে।",
+          "তার বাবা ছাত্রজীবনে একজন অ্যাথলিট ছিলেন।",
+          "সে প্রতিদিন দুই ঘণ্টা হাঁটে।"
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও ii",
+          "i ও iii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "a": 0,
+        "ex": "i ও ii সত্য। iii ভুল, কারণ পাঠে লেখা আছে about an hour, দুই ঘণ্টা নয়।"
+      },
+      {
+        "stmts": [
+          "সিয়াম এখনই একজন পেশাদার ফটোগ্রাফার।",
+          "সে National Geographic-এর ডকুমেন্টারি পছন্দ করে।",
+          "জুনিয়র স্কুল সার্টিফিকেট পরীক্ষার ফলে খুশি হয়ে বাবা তাকে ক্যামেরা উপহার দেন।"
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও ii",
+          "i ও iii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "a": 2,
+        "ex": "i ভুল — সে ভবিষ্যতে অপেশাদার (amateur) ফটোগ্রাফার হতে চায়। ii ও iii সত্য।"
+      }
+    ],
+    "shared": {
+      "stem": "সিয়াম মাগুরায় থাকে। মাগুরা জেলা সদর হলেও এটি ছোট শহর। সে নবম শ্রেণিতে পড়ে এবং বিরতিতে কাবাডি, গোল্লাছুট, ব্যাডমিন্টন খেলে।",
+      "items": [
+        {
+          "q": "সিয়ামের শহর সম্পর্কে কোনটি সঠিক?",
+          "o": [
+            "এটি একটি মহানগর",
+            "এটি জেলা সদর হলেও ছোট শহর",
+            "এটি একটি গ্রাম",
+            "এটি রাজধানী"
+          ],
+          "a": 1,
+          "ex": "পাঠে বলা আছে: জেলা সদর হলেও এটি ছোট শহর।"
+        },
+        {
+          "q": "বিরতিতে সিয়াম কোন খেলাটি খেলে না?",
+          "o": [
+            "কাবাডি",
+            "গোল্লাছুট",
+            "ব্যাডমিন্টন",
+            "ক্রিকেট"
+          ],
+          "a": 3,
+          "ex": "পাঠে কাবাডি, গোল্লাছুট, ব্যাডমিন্টনের কথা আছে; ক্রিকেটের কথা নেই।"
+        }
+      ]
+    },
+    "cq": {
+      "stem": "Tanvir is a student of class nine. Tanvir walks with his father one hour daily, six days a week. He plays kabadi at break and reads books too.",
+      "parts": [
+        {
+          "k": "ক",
+          "q": "What does Tanvir do with his father?",
+          "marks": 1,
+          "ans": "He walks for one hour daily."
+        },
+        {
+          "k": "খ",
+          "q": "Why does Tanvir play kabadi at break?",
+          "marks": 2,
+          "ans": "He plays kabadi to keep himself fit and active. Games also keep the mind alert."
+        },
+        {
+          "k": "গ",
+          "q": "How many hours does Tanvir walk in a week?",
+          "marks": 3,
+          "ans": "Given: 1 hour per day, 6 days per week. We know: Total = days × hours. Solution: 6 × 1 = 6. Answer: 6 hours in a week."
+        },
+        {
+          "k": "ঘ",
+          "q": "Which is more useful for a student—walking or reading books? Give reasons.",
+          "marks": 4,
+          "ans": "Walking keeps the body fit daily. Reading builds knowledge and patience. Compare: both help, but walking gives daily energy and fitness. Decision: walking is more useful for health, while reading helps the mind; a student needs both."
+        }
+      ]
+    },
+    "diag": [
+      {
+        "q": "একটি বাক্যকে প্রশ্নে বদলাতে প্রথমে কোন কাজটি সবচেয়ে জরুরি?",
+        "o": [
+          "শুধু বাক্যের শেষে ? বসানো",
+          "উত্তরের অংশের জায়গায় প্রশ্নশব্দ বসানো",
+          "সব শব্দ উল্টো করে লেখা",
+          "বাক্যের কর্তা মুছে ফেলা"
+        ],
+        "a": 1,
+        "ex": "যে অংশের উত্তর চাই, সেটা প্রশ্নশব্দ দিয়ে বদলাতে হয়।"
+      },
+      {
+        "q": "'Siyam walks.' — প্রশ্ন বানাতে সহায়ক শব্দ কোনটি?",
+        "o": [
+          "Is",
+          "Does",
+          "Are",
+          "Am"
+        ],
+        "a": 1,
+        "ex": "Siyam একবচন কর্তা, তাই Does; তারপর walks হবে walk।"
+      }
+    ]
+  },
+  "review": {
+    "checks_failed": [],
+    "blind": []
+  }
+}

@@ -1,0 +1,504 @@
+{
+  "id": "se2-c12-2",
+  "course": "এসএসসি English 2nd Paper (Grammar)",
+  "chapter": "The Passive",
+  "lessonNo": "পাঠ ২",
+  "title": "Passive-এর কাল ও কাঠামো — was/is/has been + V3",
+  "next": "Active বনাম Passive — by + agent-এর ব্যবহার",
+  "checks": [
+    [
+      "7 - 6",
+      1,
+      "'They built this road in 1990' (৬ শব্দ) → 'This road was built in 1990' (৭ শব্দ): was যোগ হওয়ায় এক শব্দ বাড়ল"
+    ]
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "ভাবো তো…",
+      "q": "বল পড়ে আছে, কে মেরেছে জানো না — কী বলবে?",
+      "stage": {
+        "zoom": 1.35,
+        "lanes": [
+          560
+        ],
+        "ground": "plain",
+        "ents": [
+          {
+            "id": "p",
+            "kind": "person",
+            "x": 420,
+            "y": 560,
+            "label": "?"
+          },
+          {
+            "id": "bl",
+            "kind": "ball",
+            "x": 760,
+            "y": 560
+          }
+        ]
+      },
+      "vo": "ধরো, মাঠে একটা ফুটবল পড়ে আছে। কে লাথি মেরেছে, তুমি জানো না। তখন কী বলবে? বলো তো, কেউ একজন বলটা মেরেছে, নাকি বলটা মারা হয়েছে? আজকের পাঠে দেখব, দ্বিতীয় বাক্যের গড়নটা কীভাবে তৈরি হয়।",
+      "frames": 459
+    },
+    {
+      "type": "title",
+      "kicker": "এসএসসি English 2nd Paper · অধ্যায় ১২ · The Passive",
+      "title": "Passive-এর কাল ও কাঠামো",
+      "formula": "is / was / has been + V3",
+      "sub": "কর্তা নয়, কাজ আগে — কাল বুঝে be-ক্রিয়া বসাও",
+      "vo": "আজকের পাঠ Passive-এর কাল আর কাঠামো। আগের পাঠে দেখেছ, কাজটা যখন গুরুত্বপূর্ণ, তখন Passive বসে। আজ দেখব, কালের সাথে কোন be-ক্রিয়া বসে, আর V3 মানে কী।",
+      "frames": 389
+    },
+    {
+      "type": "grammar",
+      "head": "সক্রিয় থেকে নিষ্ক্রিয়: কর্ম সামনে আসে",
+      "lang": "en",
+      "labels": [
+        "সক্রিয় (Active)",
+        "নিষ্ক্রিয় (Passive)"
+      ],
+      "rows": [
+        [
+          "Some people|s",
+          "established|v",
+          "the school|o",
+          "in 1856|d"
+        ],
+        [
+          "The school|s",
+          "was established|v",
+          "in 1856|d"
+        ]
+      ],
+      "notes": [
+        "কর্তা 'Some people' পেছনে চলে গেল, বাদ দিলেও চলে",
+        "কর্ম 'the school' সামনে এসে বাক্যের কর্তা হলো"
+      ],
+      "vo": "দেখো, চিপগুলো সরছে! প্রথম লাইনে কর্তা ছিল কিছু মানুষ, কর্ম ছিল স্কুলটা। দ্বিতীয় লাইনে স্কুলটা এগিয়ে এসে কর্তা হয়ে গেল। তাহলে কর্তা গেল কোথায়, বলো তো? উত্তর: সে আর বাক্যে থাকল না, কারণ জরুরি নয়। ঘটনাটা অতীতে, তাই was। আর established হলো V3, মানে তৃতীয় ক্রিয়ারূপ।",
+      "frames": 677
+    },
+    {
+      "type": "table",
+      "head": "কাল অনুযায়ী Passive কেমন দেখায়",
+      "cols": [
+        "কাল",
+        "Active",
+        "Passive"
+      ],
+      "rows": [
+        [
+          "Present simple",
+          "They grow rice.",
+          "Rice is grown."
+        ],
+        [
+          "Past simple",
+          "They wrote it.",
+          "It was written."
+        ],
+        [
+          "Present perfect",
+          "They have done it.",
+          "It has been done."
+        ]
+      ],
+      "hlCol": 2,
+      "note": "V3 = past participle: grown, written, done",
+      "vo": "এই টেবিলে Passive কলামটা দেখো। প্রথম সারিতে সাধারণ বর্তমান, তাই is grown। দ্বিতীয় সারিতে অতীত, তাই was written। তৃতীয় সারিতে পূর্ণ বর্তমান, তাই has been done। শুধু কালটা ঠিক করে be-ক্রিয়া বসাও, তারপর V3 আসবে।",
+      "frames": 521
+    },
+    {
+      "type": "steps",
+      "head": "উদাহরণ — ধাপে ধাপে",
+      "given": "They built this road in nineteen ninety.",
+      "lines": [
+        {
+          "t": "কর্ম: this road",
+          "why": "কাজটা এই রাস্তার ওপর হয়েছে"
+        },
+        {
+          "t": "কর্ম → কর্তা: This road",
+          "why": "কর্মকে সামনে আনলাম"
+        },
+        {
+          "t": "কাল: অতীত → was",
+          "why": "road একবচন, তাই was"
+        },
+        {
+          "t": "= This road was built in 1990.",
+          "why": "built হলো V3 (build-built-built)"
+        }
+      ],
+      "vo": "এবার ধাপে ধাপে করি। বাক্যটা ছিল, তারা এই রাস্তাটা নাইনটিন নাইন্টিতে বানিয়েছে। প্রথমে কর্ম খুঁজি: this road। সেটাকে সামনে এনে কর্তা বানাই। কাল অতীত, তাই be-ক্রিয়া was, কারণ road একবচন। শেষে V3, built। এভাবে বাক্য দাঁড়াল: This road was built in nineteen ninety.",
+      "frames": 670
+    },
+    {
+      "type": "mistake",
+      "head": "সাবধান!",
+      "wrong": "The window has broken.",
+      "right": "[g:The window has been broken.]",
+      "why": "has-এর পরে been + V3 লাগে; শুধু V3 বসালে বাক্য ভুল হয়",
+      "vo": "সাবধান! অনেকে Passive লিখতে গিয়ে শুধু V3 বসিয়ে দেয়, যেমন has broken। এটা ভুল। has-এর পরে been লাগবেই, তারপর V3। ঠিক গড়ন: has been broken। অতীতে is বসালেও ভুল হয়, তাই আগে কালটা চেনো।",
+      "frames": 491
+    },
+    {
+      "type": "book",
+      "page": 185,
+      "book": "English Grammar — ৯ম-১০ম",
+      "title": "The Passive",
+      "marks": [
+        {
+          "phrase": "The invitation cards have already been sent.",
+          "kind": "hl",
+          "c": "y",
+          "note": "have/has been + V3 — পূর্ণ বর্তমানের কাঠামো",
+          "n": 1,
+          "at": 0.2,
+          "boxes": [
+            [
+              0.2069,
+              0.31,
+              0.447,
+              0.0163
+            ]
+          ],
+          "score": 1.0
+        },
+        {
+          "phrase": "Present perfect",
+          "kind": "circle",
+          "c": "b",
+          "note": "এই কালের নাম মনে রেখো",
+          "n": 2,
+          "at": 0.55,
+          "boxes": [
+            [
+              0.1028,
+              0.2278,
+              0.1561,
+              0.0167
+            ]
+          ],
+          "score": 1.0
+        }
+      ],
+      "vo": "তোমার English Grammar বইটা খোলো, পৃষ্ঠা একশো পঁচাশি। এখানে Present perfect লেখা, মানে পূর্ণ বর্তমান কাল। নিচের উদাহরণটা দেখো: The invitation cards have already been sent। have বা has, তারপর been, তারপর V3, মানে sent। এই তিনটে একসাথে বসে।",
+      "frames": 593,
+      "img": "book/p190.jpg",
+      "ar": 0.7632,
+      "pdf": 190
+    },
+    {
+      "type": "story",
+      "title": "ঘণ্টা কে বাজাল?",
+      "kind": "fiction",
+      "panels": [
+        {
+          "text": "রিয়াদদের স্কুলের ঘণ্টাটা রোজ সকালে বাজে।",
+          "draw": [
+            "building",
+            "clock"
+          ]
+        },
+        {
+          "text": "একদিন ঘণ্টা বাজল, কিন্তু কেউ দেখেনি কে বাজাল।",
+          "draw": [
+            "question"
+          ]
+        },
+        {
+          "text": "প্রধান শিক্ষক বললেন: 'The bell was rung this morning.' কে বাজাল, বললেন না।",
+          "draw": [
+            "person"
+          ]
+        },
+        {
+          "text": "রিয়াদ বুঝল, কাজটাই আসল কথা। ক্লাসও ঠিক সময়ে শুরু হলো।",
+          "draw": [
+            "check"
+          ]
+        }
+      ],
+      "lesson": "কর্তা জরুরি না হলে বা জানা না থাকলে Passive বসে।",
+      "lessonAt": 0.8,
+      "vo": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। এটা একটা কাল্পনিক গল্প। রিয়াদদের স্কুলের ঘণ্টাটা রোজ সকালে বাজে। একদিন ঘণ্টা বাজল, কিন্তু কেউ দেখেনি কে বাজাল। প্রধান শিক্ষক বললেন, The bell was rung this morning। কর্তা জরুরি না হলে বাক্যটা Passive-এ বলাই স্বাভাবিক।",
+      "frames": 588
+    },
+    {
+      "type": "quizQ",
+      "q": "The letter ____ yesterday.",
+      "o": [
+        "is written",
+        "has been written",
+        "were written",
+        "was written"
+      ],
+      "a": 3,
+      "hold": 150,
+      "vo": "এবার তোমার পালা। বাক্যটা ফাঁকা: The letter ____ yesterday। কালটা দেখো: yesterday, অর্থাৎ অতীত। সঠিক be-ক্রিয়া আর V3 বেছে নাও। ভাবার জন্য একটু সময় নাও।",
+      "frames": 384
+    },
+    {
+      "type": "quizA",
+      "q": "The letter ____ yesterday.",
+      "o": [
+        "is written",
+        "has been written",
+        "were written",
+        "was written"
+      ],
+      "a": 3,
+      "ex": "yesterday = অতীত → was + written। is ও has been বর্তমান কালের; letter একবচন, তাই were নয়।",
+      "vo": "সঠিক উত্তর ঘ, was written। yesterday বলে কাজটা অতীতে, তাই was। letter একবচন, তাই were নয়। is বা has been বর্তমান কালের, তাই এখানে ভুল।",
+      "frames": 371
+    },
+    {
+      "type": "recap",
+      "items": [
+        "Present simple: is/am/are + V3",
+        "Past simple: was/were + V3",
+        "Present perfect: has/have been + V3",
+        "V3 = তৃতীয় ক্রিয়ারূপ (built, written, done)"
+      ],
+      "vo": "আজ শিখলাম: কালের সাথে be-ক্রিয়া বদলায়। সাধারণ বর্তমানে is, অতীতে was, পূর্ণ বর্তমানে has been। সবশেষে V3 বসে। মনে রেখো, এখানে কাজটাই সামনে থাকে।",
+      "frames": 418
+    },
+    {
+      "type": "outro",
+      "head": "পরের পাঠ: Active বনাম Passive — by + agent",
+      "vo": "পরের পাঠে দেখব, Passive বাক্যে কর্তাকে by দিয়ে কখন ফিরিয়ে আনা হয়, আর কখন সেটা দরকার নেই। অনুশীলনও করব।",
+      "frames": 246
+    }
+  ],
+  "page": {
+    "lede": "এই পাঠ শেষে তুমি কালের সাথে মিলিয়ে is, was বা has been আর V3 বসিয়ে Passive বাক্য লিখতে পারবে।",
+    "explain": [
+      "Passive বাক্যে যে কাজ করে সে পেছনে পড়ে, আর যার ওপর কাজ হয় (কর্ম) সে বাক্যের শুরুতে আসে। কাজটাই যখন আসল, তখন এমন গড়ন ব্যবহার করি।",
+      "Passive-এর মূল কাঠামো: be-ক্রিয়া + V3। V3 মানে তৃতীয় ক্রিয়ারূপ বা past participle, যেমন build-built-built, write-wrote-written, do-did-done।",
+      "কোন কাল, তা বোঝা যায় be-ক্রিয়া দেখে। সাধারণ বর্তমানে is/am/are, অতীতে was/were, আর পূর্ণ বর্তমানে has been/have been।",
+      "কর্তা না জানা থাকলে বা জরুরি না হলে বাক্যে কর্তা নাও থাকতে পারে। যেমন 'The bridge was built' বললে কে বানাল, তা বলা হয় না।",
+      "Passive বেশি দেখা যায় খবর, ঘোষণা আর নির্দেশনায়, যেখানে কাজটা বা ফলটাই মুখ্য।"
+    ],
+    "terms": [
+      {
+        "t": "Passive voice",
+        "d": "বাক্যের এমন গড়ন, যেখানে কর্মকে শুরুতে বসিয়ে কাজটির ওপর জোর দেওয়া হয়।"
+      },
+      {
+        "t": "V3 (past participle)",
+        "d": "ক্রিয়ার তৃতীয় রূপ। Passive-এ be-ক্রিয়ার সাথে বসে, যেমন built, written, done।"
+      },
+      {
+        "t": "Present perfect",
+        "d": "যে কাল বোঝায় কাজটি এইমাত্র বা এখন পর্যন্ত শেষ হয়েছে। Passive-এ has/have been + V3।"
+      },
+      {
+        "t": "কর্ম (Object)",
+        "d": "ক্রিয়ার কাজ যার ওপর হয়। Passive-এ এটি বাক্যের শুরুতে আসে।"
+      }
+    ],
+    "formulas": [
+      "Present simple Passive: am/is/are + V3",
+      "Past simple Passive: was/were + V3",
+      "Present perfect Passive: has/have been + V3"
+    ],
+    "examples": [
+      {
+        "q": "Someone has painted the wall. — এর Passive লেখো।",
+        "steps": [
+          "কর্ম: the wall → বাক্যের শুরুতে এল",
+          "কাল: has painted → has been + V3",
+          "V3: painted"
+        ],
+        "ans": "The wall has been painted."
+      },
+      {
+        "q": "Students clean the classroom every day. — এর Passive লেখো।",
+        "steps": [
+          "কর্ম: the classroom → কর্তা হলো",
+          "কাল: সাধারণ বর্তমান → is + V3",
+          "V3: cleaned (clean-cleaned-cleaned)"
+        ],
+        "ans": "The classroom is cleaned every day."
+      }
+    ],
+    "tips": [
+      "আগে কাল চেনো: yesterday বা last month থাকলে was/were; already বা recently থাকলে সাধারণত has/have been।",
+      "শুধু V3 বসিয়ো না: has broken নয়, has been broken। আর subject অনুযায়ী be-ক্রিয়া: The boys were, The lab was।",
+      "বইয়ের 'is going to be taken place' উদাহরণে সাবধান: take place-এর কোনো Passive রূপ হয় না। লেখো 'is going to take place'।"
+    ],
+    "story": {
+      "title": "ঘণ্টা কে বাজাল?",
+      "kind": "fiction",
+      "text": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। এটা একটা কাল্পনিক গল্প। রিয়াদদের স্কুলের ঘণ্টাটা রোজ সকালে বাজে। একদিন ঘণ্টা বাজল, কিন্তু কেউ দেখেনি কে বাজাল। প্রধান শিক্ষক এসে বললেন, 'The bell was rung this morning.' রিয়াদ জানতে চাইল, কে বাজাল? তিনি বললেন, কাজটা ঠিক সময়ে হয়েছে, সেটাই আসল কথা। তখন রিয়াদ বুঝল, কর্তা জরুরি না হলে বাক্যটা Passive-এ বলাই স্বাভাবিক। ক্লাসও ঠিক সময়ে শুরু হলো।",
+      "lesson": "কর্তা জরুরি না হলে বা জানা না থাকলে Passive বসে।",
+      "source": ""
+    },
+    "mcq": [
+      {
+        "q": "Our school ____ in 1856. — সঠিক রূপ কোনটি?",
+        "o": [
+          "was establish",
+          "was established",
+          "has established",
+          "is establishing"
+        ],
+        "a": 1,
+        "ex": "অতীত সময় 1856 → was + V3 (established)।"
+      },
+      {
+        "q": "The work ____ already ____. (complete)",
+        "o": [
+          "has been completed",
+          "have completed",
+          "was completed",
+          "is completed"
+        ],
+        "a": 0,
+        "ex": "already থাকায় পূর্ণ বর্তমান; work একবচন, তাই has been + completed।"
+      },
+      {
+        "q": "Rice ____ in Bangladesh every year. — সাধারণ বর্তমানে Passive:",
+        "o": [
+          "was grown",
+          "has been grown",
+          "is grown",
+          "grew"
+        ],
+        "a": 2,
+        "ex": "every year → সাধারণ বর্তমান → is + V3 (grown)।"
+      },
+      {
+        "q": "The road ____ last month.",
+        "o": [
+          "is repaired",
+          "has repaired",
+          "repairs",
+          "was repaired"
+        ],
+        "a": 3,
+        "ex": "last month → অতীত; was + V3 (repaired)।"
+      }
+    ],
+    "multi": [
+      {
+        "stmts": [
+          "Past simple Passive-এ be-ক্রিয়া হয় was বা were।",
+          "Present perfect Passive-এ has been বা have been বসে।",
+          "Present simple Passive-এ was বসে।"
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও ii",
+          "i ও iii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "a": 0,
+        "ex": "iii ভুল, সাধারণ বর্তমানে is/am/are বসে।"
+      },
+      {
+        "stmts": [
+          "Present simple Passive-এ is/am/are + V3 হয়।",
+          "Present perfect Passive-এ শুধু V3 বসে, be-ক্রিয়া লাগে না।",
+          "Past simple Passive-এ was/were + V3 হয়।"
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও ii",
+          "i ও iii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "a": 1,
+        "ex": "ii ভুল, has/have been লাগবেই।"
+      }
+    ],
+    "shared": {
+      "stem": "Our village road was repaired last month. Now the road has been widened. Local people are very happy with the new work.",
+      "items": [
+        {
+          "q": "'was repaired' কোন কালের Passive?",
+          "o": [
+            "Present simple",
+            "Past simple",
+            "Present perfect",
+            "Future"
+          ],
+          "a": 1,
+          "ex": "last month → অতীত কাল, was + V3।"
+        },
+        {
+          "q": "'has been widened' কোন কালের Passive?",
+          "o": [
+            "Present simple",
+            "Past simple",
+            "Present perfect",
+            "Present continuous"
+          ],
+          "a": 2,
+          "ex": "has been + V3 হলো পূর্ণ বর্তমানের Passive।"
+        }
+      ]
+    },
+    "cq": {
+      "stem": "Rahim's school opened a new computer lab last week. The lab was opened on Sunday by the headmaster's team. Now classes are taken in it every day. Students are very excited about it.",
+      "parts": [
+        {
+          "k": "ক",
+          "q": "'The lab was opened on Sunday.' বাক্যের কাল কী?",
+          "marks": 1,
+          "ans": "Past simple Passive; গঠন was + V3 (opened)।"
+        },
+        {
+          "k": "খ",
+          "q": "'Classes are taken in it every day.' — Passive কেন ব্যবহার হলো? ব্যাখ্যা করো।",
+          "marks": 2,
+          "ans": "এখানে কে ক্লাস নেয় তা জরুরি নয়, ক্লাসটাই মুখ্য; তাই Passive। গঠন are + V3।"
+        },
+        {
+          "k": "গ",
+          "q": "Change into passive: 'The teacher takes classes in the lab every day.'",
+          "marks": 3,
+          "ans": "কাল: সাধারণ বর্তমান → are/is + V3। কর্তা 'the teacher' বাদ দেওয়া হলো। Ans: Classes are taken in the lab every day."
+        },
+        {
+          "k": "ঘ",
+          "q": "একটি নোটিশ বোর্ডে 'The lab has been opened' ও 'The teacher opened the lab' — কোনটি উপযোগী? যুক্তিসহ লেখো।",
+          "marks": 4,
+          "ans": "The lab has been opened উপযোগী, কারণ নোটিশে ল্যাব খোলার ফলটাই মূল বার্তা। The teacher opened the lab বললে কর্তার ওপর জোর পড়ে, যা নোটিশের জন্য জরুরি নয়। সিদ্ধান্ত: Passive বেছে নেওয়া উচিত।"
+        }
+      ]
+    },
+    "diag": [
+      {
+        "q": "The passive form of 'They built the road.' is:",
+        "o": [
+          "The road was built.",
+          "The road built.",
+          "The road is build.",
+          "The road has built."
+        ],
+        "a": 0,
+        "ex": "অতীত কাল → was + V3 (built)।"
+      },
+      {
+        "q": "The passive form of 'Someone wrote the letter.' is:",
+        "o": [
+          "The letter wrote.",
+          "The letter was writing.",
+          "The letter was written.",
+          "The letter is written."
+        ],
+        "a": 2,
+        "ex": "অতীত কাল → was + V3 (written)। 'is written' বর্তমান কালের।"
+      }
+    ]
+  },
+  "review": {
+    "checks_failed": [],
+    "blind": []
+  }
+}

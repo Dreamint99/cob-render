@@ -1,0 +1,595 @@
+{
+  "id": "j6e-c1-5",
+  "course": "৬ষ্ঠ শ্রেণির English Grammar",
+  "chapter": "Parts of Speech",
+  "lessonNo": "পাঠ ৫",
+  "title": "Conjunctions ও Interjections",
+  "next": "অধ্যায়ের যাচাই ও সৃজনশীল অনুশীলন",
+  "checks": [
+    [
+      "1 + 1 + 1 + 1 + 1 + 1",
+      6,
+      "অনুচ্ছেদের জোড়ক শব্দ: and, but, yet, so, and, because — মোট ৬টি"
+    ],
+    [
+      "1 + 1 + 1 + 1 + 1 + 1 + 1",
+      7,
+      "অনুচ্ছেদে মোট ৭টি বাক্য"
+    ],
+    [
+      "1 + 1 + 1 + 1",
+      4,
+      "Lesson 9 — C অংশে ৪টি interjection বাক্য (Alas, Wow, Ugh, Hurrah)"
+    ],
+    [
+      "1 + 1 + 1 + 1",
+      4,
+      "Lesson 9 — D অনুশীলনে ৪টি বাক্য"
+    ],
+    [
+      "2 + 2",
+      4,
+      "প্রতিটি বহুনির্বাচনি প্রশ্নে ৪টি অপশন"
+    ]
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "ভাবো তো…",
+      "q": "দুটো ছোট বাক্যকে কে একসাথে জুড়ে দেয়?",
+      "vo": "ভাবো তো, তোমার মুখে দুটো কথা। প্রথমে বললে, আমি ক্লান্ত ছিলাম। তারপর বললে, আমি তাড়াতাড়ি ঘুমিয়ে পড়লাম। দুটো বাক্য আলাদা হয়ে পড়ে থাকলে কথাটা কেমন ভাঙা ভাঙা শোনায়? একটা ছোট শব্দ এসে দুটোকে জুড়ে দিলেই সব ঠিক হয়ে যায়। সেই জোড়ক শব্দ নিয়েই আজকের পাঠ।",
+      "frames": 589
+    },
+    {
+      "type": "title",
+      "kicker": "English Grammar · অধ্যায় ১ · পাঠ ৫",
+      "title": "Conjunctions ও Interjections",
+      "sub": "জোড়ক শব্দ আর আবেগের শব্দ — দুটো আলাদা কাজ",
+      "vo": "আজকের পাঠ দুটো অংশ নিয়ে। প্রথমটা Conjunctions, যা কথাকে জোড়ে। দ্বিতীয়টা Interjections, যা মনের আবেগ প্রকাশ করে। দুটোই ছোট শব্দ, কিন্তু কাজ একদম আলাদা। প্রতিটা শব্দ নিজের চোখে দেখে নেব।",
+      "frames": 486
+    },
+    {
+      "type": "predict",
+      "q": "I was tired, ___ I went to bed early. ফাঁকায় কোন শব্দ?",
+      "o": [
+        "so",
+        "Wow!",
+        "near"
+      ],
+      "a": 0,
+      "hold": 120,
+      "vo": "একটু থামো, নিজে ভাবো। I was tired, ফাঁকা, I went to bed early। ফাঁকায় কোন শব্দ বসবে: so, Wow, নাকি near? মনে মনে একটা বেছে নাও। ভাবা হয়ে গেলে পরের দৃশ্যে উত্তর দেখব।",
+      "frames": 446
+    },
+    {
+      "type": "flow",
+      "head": "দুটো বাক্য → একটা বাক্য",
+      "nodes": [
+        {
+          "t": "I was tired.",
+          "d": "বাক্য এক",
+          "c": "b"
+        },
+        {
+          "t": "so",
+          "d": "জোড়ক শব্দ",
+          "icon": "bolt",
+          "c": "y"
+        },
+        {
+          "t": "I went to bed early.",
+          "d": "বাক্য দুই",
+          "c": "b"
+        },
+        {
+          "t": "একটা বাক্য",
+          "d": "অর্থ ঠিক থাকে",
+          "icon": "check",
+          "c": "g"
+        }
+      ],
+      "e": [
+        "জোড়ে",
+        "তাই",
+        "মিলল"
+      ],
+      "vo": "দেখো তীরের পথ। প্রথমে একটা বাক্য, I was tired। মাঝখানে বসল so। তারপর আরেকটা বাক্য। শেষে একটাই লম্বা বাক্য, আর অর্থও ঠিক থাকল। so না থাকলে দুটো বাক্য শুধু পাশাপাশি পড়ে থাকে। so এসে মাঝখানে বাঁধন দেয়।",
+      "frames": 532
+    },
+    {
+      "type": "mindmap",
+      "head": "Conjunction — কাজ অনুযায়ী",
+      "center": "Conjunction",
+      "branches": [
+        {
+          "t": "জোড়ে",
+          "c": "b",
+          "items": [
+            "and — এবং",
+            "Nazma and Diba"
+          ]
+        },
+        {
+          "t": "উল্টো ভাব",
+          "c": "p",
+          "items": [
+            "but — কিন্তু",
+            "yet — তবু"
+          ]
+        },
+        {
+          "t": "ফল",
+          "c": "g",
+          "items": [
+            "so — তাই"
+          ]
+        },
+        {
+          "t": "কারণ",
+          "c": "o",
+          "items": [
+            "because — কারণ"
+          ]
+        }
+      ],
+      "vo": "এবার শব্দগুলোকে কাজ অনুযায়ী সাজাই। কিছু শব্দ শুধু জোড়ে, যেমন and। কিছু শব্দ উল্টো কথা আনে, যেমন but আর yet। so বলে ফল, আর because বলে কারণ। অনেকে ভাবে Conjunction মানেই and। এটা ঠিক নয়, and শুধু একটা ধরন।",
+      "frames": 557
+    },
+    {
+      "type": "book",
+      "page": 24,
+      "book": "English Grammar and Composition — ষষ্ঠ শ্রেণি",
+      "title": "Conjunctions",
+      "marks": [
+        {
+          "phrase": "Nazma and Diba",
+          "kind": "hl",
+          "c": "y",
+          "note": "দুজনকে and দিয়ে জোড়া হলো",
+          "n": 1,
+          "at": 0.15,
+          "boxes": [
+            [
+              0.106,
+              0.7124,
+              0.1618,
+              0.0134
+            ]
+          ],
+          "score": 1.0
+        },
+        {
+          "phrase": "is tall but the latter is short",
+          "kind": "circle",
+          "c": "r",
+          "note": "but উল্টো ভাব আনছে",
+          "n": 2,
+          "at": 0.4,
+          "boxes": [
+            [
+              0.5724,
+              0.7124,
+              0.2752,
+              0.0134
+            ]
+          ],
+          "score": 1.0
+        },
+        {
+          "phrase": "so she stopped walking",
+          "kind": "underline",
+          "c": "g",
+          "note": "ফল দেখাচ্ছে",
+          "n": 3,
+          "at": 0.65,
+          "boxes": [
+            [
+              0.7455,
+              0.7622,
+              0.1498,
+              0.0163
+            ],
+            [
+              0.1041,
+              0.7871,
+              0.0809,
+              0.0163
+            ]
+          ],
+          "score": 1.0
+        },
+        {
+          "phrase": "because her left knee was hurting",
+          "kind": "box",
+          "c": "b",
+          "note": "কারণ দেখাচ্ছে",
+          "n": 4,
+          "at": 0.85,
+          "boxes": [
+            [
+              0.2991,
+              0.812,
+              0.3448,
+              0.0163
+            ]
+          ],
+          "score": 1.0
+        }
+      ],
+      "vo": "তোমার English Grammar and Composition বইটা খোলো, পৃষ্ঠা চব্বিশ। প্রথমে হলুদ দাগটা দেখো। Nazma আর Diba-কে and জুড়েছে, দুটো নাম একসাথে। এবার লাল গোল দাগ। is tall but the latter is short। এখানে but উল্টো ভাব আনছে, লম্বা আর খাটো। সবুজ দাগে দেখো, so she stopped walking। এটা ফল। শেষে নীল বাক্স, because her left knee was hurting। এটা কারণ। কারণ আর ফল দুটোই জোড়ক দিয়ে বাঁধা।",
+      "frames": 918,
+      "img": "book/p29.jpg",
+      "ar": 0.7632,
+      "pdf": 29
+    },
+    {
+      "type": "mistake",
+      "head": "সাবধান!",
+      "wrong": "I was tired because I slept.",
+      "right": "I slept because I was tired.",
+      "why": "কারণ আগে আসে, ফল পরে; ক্রম উল্টালে অর্থ উল্টে যায়",
+      "vo": "সাবধান! অনেকে ভাবে because বা so বসালেই হলো। কিন্তু ক্রম উল্টে গেলে অর্থও উল্টে যায়। আমি ক্লান্ত ছিলাম কারণ আমি ঘুমালাম, এটা উল্টো কথা। ঠিক হবে: আমি ঘুমালাম কারণ আমি ক্লান্ত ছিলাম। মনে রাখো, because-এর পরে থাকে কারণ।",
+      "frames": 556
+    },
+    {
+      "type": "steps",
+      "head": "উদাহরণ — দুটো বাক্য জোড়ো",
+      "given": "She is hungry. She eats rice.",
+      "lines": [
+        {
+          "t": "She is hungry.",
+          "why": "প্রথম বাক্য"
+        },
+        {
+          "t": "She eats rice.",
+          "why": "দ্বিতীয় বাক্য"
+        },
+        {
+          "t": "[y:ক্ষুধা] → [y:খাওয়া]",
+          "why": "ক্ষুধা কারণ, খাওয়া ফল"
+        },
+        {
+          "t": "She is hungry, [g:so] she eats rice.",
+          "why": "so বসালাম, অর্থ ঠিক"
+        }
+      ],
+      "vo": "প্রথম উদাহরণ। দুটো বাক্য: She is hungry, আর She eats rice। ক্ষুধা আগে, খাওয়া পরে। তাই মাঝখানে so বসালাম। এবার জোড়া বাক্যটা পড়ো: She is hungry, so she eats rice। so-র আগে কমা বসল, আর অর্থ ঠিক রইল।",
+      "frames": 542
+    },
+    {
+      "type": "cards",
+      "head": "Interjection — আবেগের শব্দ",
+      "cards": [
+        {
+          "front": "Wow!",
+          "sub": "অবাক / প্রশংসা",
+          "icon": "star",
+          "back": "Wow! What a nice gift! — কী সুন্দর উপহার!",
+          "c": "y"
+        },
+        {
+          "front": "Alas!",
+          "sub": "দুঃখ",
+          "icon": "cloud",
+          "back": "Alas! He died at an early age. — হায়!",
+          "c": "b"
+        },
+        {
+          "front": "Ugh!",
+          "sub": "বিরক্তি / কষ্ট",
+          "icon": "bolt",
+          "back": "Ugh! My teeth are aching. — উফ্, দাঁতে ব্যথা!",
+          "c": "p"
+        },
+        {
+          "front": "Hurrah!",
+          "sub": "আনন্দ / জয়",
+          "icon": "crown",
+          "back": "Hurrah! We have won the match.",
+          "c": "g"
+        }
+      ],
+      "vo": "আবেগের শব্দ চারটে এখানে। Wow বলি অবাক হলে। Alas বলি দুঃখে। Ugh বলি বিরক্তি বা কষ্টে। আর Hurrah বলি জয়ের আনন্দে। এগুলো বাক্যের বাকি শব্দের সাথে ব্যাকরণে জোড়া নয়, তাই পরে সাধারণত বিস্ময়চিহ্ন বসে।",
+      "frames": 511
+    },
+    {
+      "type": "story",
+      "title": "তানভীরের ইংরেজি খাতা",
+      "kind": "fiction",
+      "panels": [
+        {
+          "text": "তানভীর ফুটবল খুব ভালোবাসে, কিন্তু বই খুলতে চায় না।",
+          "draw": "person"
+        },
+        {
+          "text": "ইংরেজি ম্যাডাম বললেন, খেলো, তবে পড়াও।",
+          "draw": "book"
+        },
+        {
+          "text": "সে খাতায় লিখল: I played football, but I also studied.",
+          "draw": "check"
+        },
+        {
+          "text": "বন্ধু মিতু বলল, Hurrah! তোমার খাতা সুন্দর হয়েছে।",
+          "draw": [
+            "people",
+            "star"
+          ]
+        }
+      ],
+      "lesson": "but দুটো ভাবকে এক বাক্যে জোড়ে, আর Hurrah আনন্দের আবেগ প্রকাশ করে।",
+      "lessonAt": 0.8,
+      "vo": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। এটা একটা কাল্পনিক গল্প। তানভীর খেলতে ভালোবাসে, কিন্তু বই খুলতে চায় না। ইংরেজি ম্যাডাম বললেন, খেলো, তবে পড়াও। তানভীর লিখল, I played football, but I also studied। এই but-ই দুটো ভাবকে এক বাক্যে জুড়ল। গল্প থেকে বুঝলে, but উল্টো ভাব বা অন্য ভাব জোড়ে।",
+      "frames": 712
+    },
+    {
+      "type": "quizQ",
+      "q": "I missed the bus, ___ I was late for school. ফাঁকায় কোন শব্দ?",
+      "o": [
+        "Alas!",
+        "under",
+        "so",
+        "Wow!"
+      ],
+      "a": 2,
+      "hold": 150,
+      "vo": "এবার তোমার পালা। I missed the bus, ফাঁকা, I was late for school। ফাঁকায় কোন শব্দ বসবে: Alas, under, so, নাকি Wow? সঠিক শব্দটা মনে করে বের করো। ভাবার জন্য একটু সময় নাও।",
+      "frames": 457
+    },
+    {
+      "type": "quizA",
+      "q": "I missed the bus, ___ I was late for school. ফাঁকায় কোন শব্দ?",
+      "o": [
+        "Alas!",
+        "under",
+        "so",
+        "Wow!"
+      ],
+      "a": 2,
+      "ex": "বাস ফসকানো ঘটনা, দেরি তার ফল। ফল দেখাতে so বসে।",
+      "vo": "সঠিক উত্তর গ, so। বাস ফসকানো হলো ঘটনা, আর দেরি হলো তার ফল। ফল দেখাতে so বসে। under একটা preposition, আর Alas বা Wow হলো আবেগের শব্দ, তাই ওরা এখানে ঠিক নয়।",
+      "frames": 427
+    },
+    {
+      "type": "recap",
+      "items": [
+        "Conjunction: কথা জোড়ে — and, but, yet, so, because",
+        "Interjection: আবেগ — Wow, Alas, Ugh, Hurrah",
+        "so = ফল, because = কারণ — ক্রম উল্টালে মানে উল্টে যায়",
+        "Interjection-এর পরে সাধারণত বিস্ময়চিহ্ন (!)"
+      ],
+      "vo": "আজ শিখলাম। Conjunction কথাকে জোড়ে, যেমন and, but, so, because। Interjection আবেগ প্রকাশ করে, যেমন Wow, Alas, Ugh, Hurrah। এবার একটা কৌশল মনে রাখো। অচেনা জোড়ক শব্দ এলে নিজেকে তিনটে প্রশ্ন করো: এটা জোড়ে, উল্টো বলে, নাকি ফল বা কারণ বলে? পরীক্ষায় অন্য কোনো শব্দ এলেও এই প্রশ্নেই পারবে।",
+      "frames": 780
+    }
+  ],
+  "page": {
+    "lede": "এই পাঠ শেষে তুমি বাক্যকে জোড়ার জন্য Conjunction আর আবেগ প্রকাশের জন্য Interjection চিনে ব্যবহার করতে পারবে।",
+    "explain": [
+      "দুটো বাক্যকে একসাথে বাঁধার জন্য ছোট শব্দ লাগে। যেমন: I was tired, so I went to bed early. এখানে so দুটো বাক্যকে জুড়েছে। এই শব্দগুলোকে বলে Conjunction বা জোড়ক শব্দ।",
+      "বইয়ের বাক্যে Nazma and Diba — and দুজনকে জোড়ে। আর but ও yet একটু উল্টো কথা আনে: লম্বা, কিন্তু খাটো। so ফল দেখায়, আর because কারণ দেখায়।",
+      "Interjection হলো এমন শব্দ, যা মনের হঠাৎ অনুভূতিতে মুখ থেকে বেরিয়ে আসে। Wow অবাক হলে, Alas দুঃখে, Ugh বিরক্তি বা কষ্টে, আর Hurrah আনন্দে বলা হয়।",
+      "অনেকে ভাবে Interjection-এর সাথে বাক্যের বাকি শব্দের ব্যাকরণগত সম্পর্ক থাকে। আসলে থাকে না। ওরা আলাদা করে দাঁড়ায়, আর সাধারণত পরে বিস্ময়চিহ্ন (!) বসে।"
+    ],
+    "terms": [
+      {
+        "t": "Conjunction (জোড়ক শব্দ)",
+        "d": "যে শব্দ দুটো শব্দ, বাক্যাংশ বা বাক্যকে জোড়া দেয়। যেমন: and, but, so, because।"
+      },
+      {
+        "t": "Linking word",
+        "d": "জোড়ক শব্দের আরেক নাম; কথার মধ্যে যোগসূত্র ধরে রাখে।"
+      },
+      {
+        "t": "Interjection (আবেগের শব্দ)",
+        "d": "আনন্দ, দুঃখ, বিস্ময় বা বিরক্তির মতো মনের অনুভূতি প্রকাশের ছোট শব্দ।"
+      },
+      {
+        "t": "Reason (কারণ)",
+        "d": "কেন কিছু হলো, তার উত্তর। because এই কারণ দেখায়।"
+      },
+      {
+        "t": "Result (ফল)",
+        "d": "কী হলো, তার উত্তর। so এই ফল দেখায়।"
+      }
+    ],
+    "formulas": [],
+    "examples": [
+      {
+        "q": "দুটো বাক্য জোড়ো: Rafi likes football. He likes cricket.",
+        "steps": [
+          "বাক্য এক: Rafi likes football.",
+          "বাক্য দুই: He likes cricket.",
+          "একটা কারণ বা ফল নয়, শুধু যোগ — তাই and বসাই",
+          "Rafi likes football and cricket."
+        ],
+        "ans": "Rafi likes football and cricket."
+      },
+      {
+        "q": "The road was wet, ___ he fell down. ফাঁকায় কোন শব্দ?",
+        "steps": [
+          "আগে কারণ: রাস্তা ভেজা ছিল",
+          "পরে ফল: সে পড়ে গেল",
+          "ফল দেখাতে so বসে",
+          "The road was wet, so he fell down."
+        ],
+        "ans": "so"
+      }
+    ],
+    "tips": [
+      "so-র আগে কারণ, পরে ফল; because-এর পরে কারণ আসে। ক্রম উল্টালে বাক্যের অর্থ ভুল হয়।",
+      "অনেকে ভাবে Conjunction মানেই and। না — but, so, because সবই Conjunction।",
+      "Interjection-এর পরে সাধারণত বিস্ময়চিহ্ন (!) দেওয়ার অভ্যাস করো।"
+    ],
+    "story": {
+      "title": "তানভীরের ইংরেজি খাতা",
+      "kind": "fiction",
+      "text": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। এটা একটা কাল্পনিক গল্প। রাজশাহীর একটা স্কুলে তানভীর ক্লাস সিক্সে পড়ে। সে ফুটবল খুব ভালোবাসে, কিন্তু ইংরেজি বই খুললেই তার মন যেন কোথায় উড়ে যায়। একদিন ইংরেজি ম্যাডাম বললেন, খেলো, তবে পড়াও। তানভীর খাতায় লিখল: I played football, but I also studied। কিছুক্ষণ পর বন্ধু মিতু হেসে বলল, Hurrah! তোমার ইংরেজি খাতাটা তো সুন্দর হয়েছে। তানভীর বুঝল, দুটো কাজ একসাথে করাও যায়।",
+      "lesson": "but দুটো ভাবকে এক বাক্যে জোড়ে, আর Hurrah আনন্দের আবেগ প্রকাশ করে।",
+      "source": ""
+    },
+    "mcq": [
+      {
+        "q": "Conjunction-এর প্রধান কাজ কী?",
+        "o": [
+          "জিনিসের নাম বলা",
+          "কথাকে জোড়া দেওয়া",
+          "মনের আবেগ প্রকাশ",
+          "কাজ বোঝানো"
+        ],
+        "a": 1,
+        "ex": "Conjunction দুটো শব্দ, বাক্যাংশ বা বাক্যকে জোড়ে; নাম বলা Noun-এর কাজ।"
+      },
+      {
+        "q": "'Alas! He died at an early age.' — Alas কোন ধরনের শব্দ?",
+        "o": [
+          "Conjunction",
+          "Interjection",
+          "Noun",
+          "Adverb"
+        ],
+        "a": 1,
+        "ex": "Alas দুঃখের আবেগ প্রকাশ করে, তাই এটি Interjection।"
+      },
+      {
+        "q": "He is poor, ___ he works hard. ফাঁকায় সঠিক শব্দ কোনটি?",
+        "o": [
+          "because",
+          "Wow!",
+          "in",
+          "but"
+        ],
+        "a": 3,
+        "ex": "দরিদ্রতা আর পরিশ্রমের মধ্যে উল্টো ভাব আছে, তাই but।"
+      },
+      {
+        "q": "She was hungry, ___ she ate rice.",
+        "o": [
+          "Ugh!",
+          "under",
+          "so",
+          "Hurrah!"
+        ],
+        "a": 2,
+        "ex": "ক্ষুধা কারণ, খাওয়া তার ফল; তাই so।"
+      }
+    ],
+    "multi": [
+      {
+        "stmts": [
+          "Wow আর Alas — এগুলো Conjunction।",
+          "and, but, yet, so, because — এগুলো Conjunction।",
+          "Hurrah! বাক্যে আনন্দের আবেগ প্রকাশ করে।"
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও ii",
+          "i ও iii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "a": 2,
+        "ex": "Wow ও Alas Interjection; তাই i ভুল। ii ও iii সঠিক।"
+      },
+      {
+        "stmts": [
+          "Interjection-এর পরে সাধারণত বিস্ময়চিহ্ন (!) বসে।",
+          "so দিয়ে কারণ বোঝানো হয়।",
+          "but দিয়ে উল্টো ভাব বোঝানো হয়।"
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও ii",
+          "i ও iii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "a": 1,
+        "ex": "so দিয়ে ফল বোঝানো হয়, কারণ নয়; তাই ii ভুল।"
+      }
+    ],
+    "shared": {
+      "stem": "Rahul is a student of class six. He played football in the morning, but it started raining. So he came to school late.",
+      "items": [
+        {
+          "q": "'but' এখানে কোন কাজ করেছে?",
+          "o": [
+            "নাম বলেছে",
+            "উল্টো ভাব জুড়েছে",
+            "আবেগ প্রকাশ করেছে",
+            "স্থান বুঝিয়েছে"
+          ],
+          "a": 1,
+          "ex": "খেলা আর বৃষ্টি দুটো ভিন্ন ঘটনা; but এদের জোড়ে।"
+        },
+        {
+          "q": "'So' শব্দটি কী দেখাচ্ছে?",
+          "o": [
+            "বিস্ময়",
+            "কারণ",
+            "ফল",
+            "স্থান"
+          ],
+          "a": 2,
+          "ex": "বৃষ্টি হলো, তাই দেরি হলো — দেরি হলো বৃষ্টির ফল।"
+        }
+      ]
+    },
+    "cq": {
+      "stem": "Rina and her friend Shimu were travelling to their village by bus. Rina looked out and said, \"Wow! What a beautiful paddy field!\" But Shimu felt very hot and said, \"Ugh! It is so hot here.\" They were tired, so they took a seat near the window.",
+      "parts": [
+        {
+          "k": "ক",
+          "q": "উদ্দীপকে একটি Interjection-এর উদাহরণ দাও।",
+          "marks": 1,
+          "ans": "Wow! (অথবা Ugh!)"
+        },
+        {
+          "k": "খ",
+          "q": "উদ্দীপকের 'But' কোন দুটো ভাবকে জোড়ে? বুঝিয়ে লেখো।",
+          "marks": 2,
+          "ans": "রিনা সুন্দর দৃশ্য দেখে খুশি, আর শিমু গরমে বিরক্ত। But দুটো উল্টো অনুভূতিকে জোড়ে।"
+        },
+        {
+          "k": "গ",
+          "q": "'They were tired, so they took a seat' বাক্যে so কী দেখাচ্ছে? নিজের একটি বাক্য লিখে দেখাও।",
+          "marks": 3,
+          "ans": "so ফল দেখায়: ক্লান্তি কারণ, সিটে বসা ফল। নিজের বাক্য: I was hungry, so I ate rice."
+        },
+        {
+          "k": "ঘ",
+          "q": "Wow ও Ugh-এর তুলনা করে কোনটি কোন আবেগ বোঝায় লেখো এবং সিদ্ধান্ত দাও।",
+          "marks": 4,
+          "ans": "Wow বিস্ময় বা আনন্দ, Ugh বিরক্তি বা কষ্ট। দুটোই Interjection। সিদ্ধান্ত: বাক্যের আবেগ বুঝে শব্দ বাছতে হয়।"
+        }
+      ]
+    },
+    "diag": [
+      {
+        "q": "কোন শব্দটি Conjunction?",
+        "o": [
+          "because",
+          "Alas!",
+          "under",
+          "Ugh!"
+        ],
+        "a": 0,
+        "ex": "because দুটো বাক্যকে জোড়ে; বাকি তিনটির মধ্যে under preposition, আর Alas ও Ugh আবেগের শব্দ।"
+      },
+      {
+        "q": "কোন শব্দটি কারণ বোঝায়?",
+        "o": [
+          "but",
+          "because",
+          "yet",
+          "so"
+        ],
+        "a": 1,
+        "ex": "because কারণ দেখায়; so ফল দেখায়, but ও yet উল্টো ভাব আনে।"
+      }
+    ]
+  },
+  "review": {
+    "checks_failed": [],
+    "blind": []
+  }
+}

@@ -1,0 +1,472 @@
+{
+  "id": "j6e-c2-2",
+  "course": "৬ষ্ঠ শ্রেণির English Grammar",
+  "chapter": "The Tenses",
+  "lessonNo": "পাঠ ২",
+  "title": "Present Simple Tense",
+  "next": "Present Continuous and Present Perfect Tense",
+  "checks": [
+    [
+      "13*300",
+      3900,
+      "মোট ফ্রেম: ১৩টি দৃশ্য × ৩০০"
+    ],
+    [
+      "4",
+      4,
+      "প্রতিটি MCQ ও বহুনির্বাচনে ৪টি অপশন"
+    ]
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "q": "রোজ সকালে তুমি স্কুলে যাও — এই কাজটা কখন হয়?",
+      "vo": "ভাবো তো, রোজ সকালে তুমি স্কুলে যাও। কাজটা কি এখন হচ্ছে? না, এটা তোমার প্রতিদিনের অভ্যাস। ইংরেজিতে এ ধরনের কথা বলার জন্য একটা নির্দিষ্ট ছক আছে। আজ সেটাই শিখব।",
+      "frames": 384
+    },
+    {
+      "type": "title",
+      "kicker": "English Grammar · অধ্যায় ২ · The Tenses",
+      "title": "Present Simple Tense",
+      "formula": "Subject + base verb",
+      "sub": "রোজকার অভ্যাস, সত্যি কথা, স্থায়ী অবস্থা",
+      "vo": "আজকের পাঠ, প্রেজেন্ট সিম্পল টেন্স। বাংলায় এর মানে সাধারণ বর্তমান কাল। রোজকার কাজ আর সব সময়ের সত্যি কথা বলতে এই কাল লাগে।",
+      "frames": 295
+    },
+    {
+      "type": "predict",
+      "q": "I ___ to school every day. কোন শব্দটা বসবে?",
+      "o": [
+        "go",
+        "went",
+        "will go"
+      ],
+      "a": 0,
+      "hold": 120,
+      "vo": "আগে নিজে ভাবো। আমি রোজ স্কুলে যাই, ইংরেজিতে কোনটা বসবে? go, went, না will go? মনে মনে একটা বেছে নাও।",
+      "frames": 260
+    },
+    {
+      "type": "grammar",
+      "head": "একই ক্রিয়া, কর্তা বদলালে কী হয়",
+      "rows": [
+        [
+          "I|s",
+          "go|v",
+          "to school|o"
+        ],
+        [
+          "He|s",
+          "goes|v",
+          "to school|o"
+        ]
+      ],
+      "labels": [
+        "আমি",
+        "সে (একবচন)"
+      ],
+      "notes": [
+        "I-এর সাথে go — কিছু যোগ হয় না",
+        "He, She, It-এর সাথে শেষে es বা s লাগে"
+      ],
+      "lang": "en",
+      "vo": "দেখো, আমি যাই — go। কিন্তু সে যায় — goes, শেষে এস-ইএস এসেছে। কর্তা যদি সে, সে বা এটা হয়, মানে একজন, তবে ক্রিয়ার শেষে এস বা ইএস লাগে।",
+      "frames": 396
+    },
+    {
+      "type": "mistake",
+      "head": "সাবধান!",
+      "wrong": "He go to school.",
+      "right": "He goes to school.",
+      "why": "He, She, It-এর সাথে ক্রিয়ায় es বা s লাগে",
+      "vo": "সাবধান! অনেকে লেখে, হি গো টু স্কুল। এটা ভুল। হি-এর সাথে ক্রিয়ার শেষে ইএস যোগ হয়। তাই ঠিক হবে, হি গোজ টু স্কুল।",
+      "frames": 313
+    },
+    {
+      "type": "book",
+      "page": 27,
+      "book": "ইংরেজি ব্যাকরণ ও রচনা — ষষ্ঠ শ্রেণি",
+      "title": "Present Simple Tense",
+      "marks": [
+        {
+          "phrase": "The sentences are all in the present simple tense",
+          "kind": "hl",
+          "note": "এই বাক্যগুলো সবই Present Simple-এ",
+          "c": "y",
+          "at": 0.3,
+          "boxes": [
+            [
+              0.6113,
+              0.5938,
+              0.2765,
+              0.0134
+            ],
+            [
+              0.1034,
+              0.6167,
+              0.2132,
+              0.0163
+            ]
+          ],
+          "score": 1.0
+        }
+      ],
+      "vo": "তোমার ইংরেজি ব্যাকরণ বইটা খোলো, পৃষ্ঠা সাতাশ। এখানে লেখা আছে, এই বাক্যগুলো সবই প্রেজেন্ট সিম্পলে। আর ঐ শেষের বাক্যটা সত্যি কথা বলে। পৃথিবী সূর্যকে ঘিরে ঘোরে, এটা সবসময়ের সত্যি।",
+      "frames": 408,
+      "img": "book/p32.jpg",
+      "ar": 0.7632,
+      "pdf": 32
+    },
+    {
+      "type": "table",
+      "head": "প্রশ্ন ও না-বাচক বানাই কীভাবে?",
+      "cols": [
+        "কর্তা",
+        "প্রশ্ন (হ্যাঁ/না)",
+        "না-বাচক"
+      ],
+      "rows": [
+        [
+          "I, We, You, They",
+          "Do ... ?",
+          "do not (don't)"
+        ],
+        [
+          "He, She, It",
+          "Does ... ?",
+          "does not (doesn't)"
+        ]
+      ],
+      "hl": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "note": "Does-এর পর ক্রিয়ার s বা es সরে যায়",
+      "vo": "এবার প্রশ্ন আর না-বাচক। আমি, আমরা, তুমি, তারা, এদের সাথে ডু। সে, এটা, এদের সাথে ডাজ। দেখো, ডাজ এলে ক্রিয়ার এস বা ইএস সরে যায়। তাই বলি, ডাজ হি গো? ডাজন্ট হি গো।",
+      "frames": 505
+    },
+    {
+      "type": "steps",
+      "head": "উদাহরণ — ধাপে ধাপে",
+      "given": "She ___ books every night. (read) — ব্রাকেটের শব্দটা বসাও",
+      "lines": [
+        {
+          "t": "কর্তা: She (একবচন)",
+          "why": "তৃতীয় পুরুষ একবচন"
+        },
+        {
+          "t": "তাই read-এর সাথে s বা es",
+          "why": "ক্রিয়ায় পরিবর্তন"
+        },
+        {
+          "t": "She reads books every night.",
+          "why": "উত্তর"
+        }
+      ],
+      "vo": "এবার একটা উদাহরণ। সে রোজ রাতে বই পড়ে। ব্রাকেটে আছে রীড। প্রথমে দেখো, কর্তা কে? সে, একবচন। তাই রীডের সাথে এস লাগবে। উত্তর, শি রীডস বুকস এভরি নাইট।",
+      "frames": 423
+    },
+    {
+      "type": "story",
+      "title": "রিনার রোজের রুটিন",
+      "kind": "fiction",
+      "panels": [
+        {
+          "text": "রিনা রোজ ভোরে ওঠে।",
+          "draw": "person"
+        },
+        {
+          "text": "সে মায়ের সাথে নাস্তা খায়।",
+          "draw": "food"
+        },
+        {
+          "text": "তারপর স্কুলে যায়।",
+          "draw": "book"
+        }
+      ],
+      "lesson": "রোজকার অভ্যাস বোঝাতে Present Simple ব্যবহার হয়",
+      "lessonAt": 0.8,
+      "vo": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। এটা একটা কাল্পনিক গল্প। রিনা নামে একটা মেয়ে রোজ ভোরে ওঠে, তারপর মায়ের সাথে নাস্তা করে। গল্পটা থেকে কী পেলাম? রোজকার কাজের কথা বলতে আমরা Present Simple ব্যবহার করি।",
+      "frames": 476
+    },
+    {
+      "type": "quizQ",
+      "q": "She ___ to school by bus every day. (go) — সঠিক রূপ কোনটি?",
+      "o": [
+        "go",
+        "goes",
+        "gone",
+        "going"
+      ],
+      "a": 1,
+      "hold": 150,
+      "vo": "এবার তোমার পালা। শি ___ টু স্কুল বাই বাস এভরি ডে। গো-এর কোন রূপ বসবে? একটু ভাবার সময় নাও।",
+      "frames": 221
+    },
+    {
+      "type": "quizA",
+      "q": "She ___ to school by bus every day. (go) — সঠিক রূপ কোনটি?",
+      "o": [
+        "go",
+        "goes",
+        "gone",
+        "going"
+      ],
+      "a": 1,
+      "ex": "She একবচন, তাই go + es = goes",
+      "vo": "সঠিক উত্তর খ, goes। সে একবচন, তাই go-এর সাথে ইএস লাগে। go বললে তুমি I বা We-এর নিয়ম ভুলে গেছ।",
+      "frames": 273
+    },
+    {
+      "type": "recap",
+      "items": [
+        "Affirmative: কর্তা + base verb (he/she/it-এ s বা es)",
+        "Negative: do not / does not + base verb",
+        "Question: Do / Does + কর্তা + base verb?",
+        "Does-এর পরে ক্রিয়া সবসময় base form-এ থাকে"
+      ],
+      "vo": "আজ শিখলাম, রোজকার কাজ আর সত্যি কথা বলতে Present Simple। সে-র সাথে ক্রিয়ায় এস বা ইএস লাগে। প্রশ্ন আর না-বাচকে Do বা Does বসে, তখন ক্রিয়া থাকে base form-এ।",
+      "frames": 391
+    },
+    {
+      "type": "outro",
+      "head": "পরের পাঠ: Present Continuous ও Present Perfect",
+      "vo": "পরের পাঠে দেখব, এখন চলছে এমন কাজ কীভাবে বলতে হয়। খাতায় আজকের পাঁচটা বাক্য লিখে ফেলো, রোজকার কাজ নিয়ে।",
+      "frames": 252
+    }
+  ],
+  "page": {
+    "lede": "এই পাঠ শেষে তুমি রোজকার কাজ ও সত্যি কথা Present Simple-এ লিখতে পারবে, আর প্রশ্ন ও না-বাচক বাক্য বানাতে পারবে।",
+    "explain": [
+      "Present Simple হলো বর্তমান কালের একটা রূপ। এটা বলে কোনো কাজ বা অবস্থা সাধারণভাবে ঘটে, বিশেষ করে রোজ বা মাঝে মাঝে।",
+      "যেমন, আমি রোজ স্কুলে যাই। বা পৃথিবী সূর্যকে ঘিরে ঘোরে। দ্বিতীয় বাক্যটা সব সময়ের সত্যি, তাই এখানেও Present Simple।",
+      "কর্তা I, We, You, They হলে ক্রিয়া base form-এ থাকে। কিন্তু কর্তা He, She, It বা একজন মানুষের নাম হলে ক্রিয়ার শেষে s বা es লাগে।",
+      "প্রশ্ন আর না-বাচকে ক্রিয়া বদলায় না, বদলায় সহায়ক ক্রিয়া। প্রশ্নে Do বা Does কর্তার আগে বসে, না-বাচকে do not বা does not বসে।"
+    ],
+    "terms": [
+      {
+        "t": "Present Simple",
+        "d": "বর্তমান কালের সাধারণ রূপ, যা রোজকার অভ্যাস বা সত্যি কথা বোঝায়।"
+      },
+      {
+        "t": "Base form",
+        "d": "ক্রিয়ার মূল রূপ, যেমন go, read, play।"
+      },
+      {
+        "t": "সহায়ক ক্রিয়া (Auxiliary verb)",
+        "d": "মূল ক্রিয়াকে সাহায্য করে, যেমন do, does।"
+      },
+      {
+        "t": "তৃতীয় পুরুষ একবচন",
+        "d": "He, She, It বা একজন মানুষ/একটা জিনিসের নাম।"
+      }
+    ],
+    "formulas": [
+      "Affirmative: Subject + base verb (he/she/it-এ + s/es)",
+      "Negative: Subject + do not / does not + base verb",
+      "Question: Do / Does + Subject + base verb?"
+    ],
+    "examples": [
+      {
+        "q": "Rahim ___ (play) cricket on Friday. ব্রাকেটের শব্দটি বসাও।",
+        "steps": [
+          "কর্তা Rahim, একজন মানুষ, তাই তৃতীয় পুরুষ একবচন",
+          "play-এর সাথে s যোগ করি",
+          "play + s = plays"
+        ],
+        "ans": "Rahim plays cricket on Friday."
+      },
+      {
+        "q": "They watch TV in the morning. বাক্যটিকে প্রশ্নে বদলাও।",
+        "steps": [
+          "কর্তা They, তাই সহায়ক ক্রিয়া Do",
+          "Do কর্তার আগে বসে",
+          "ক্রিয়া watch base form-এই থাকে"
+        ],
+        "ans": "Do they watch TV in the morning?"
+      }
+    ],
+    "tips": [
+      "He, She, It-এর পর ক্রিয়ায় s বা es ভুলে যেও না।",
+      "Does বা Doesn't ব্যবহার করলে ক্রিয়া আর s নেয় না — তাই Does she goes? ভুল, Does she go? ঠিক।",
+      "every day, always, usually, on Friday — এই শব্দগুলো দেখলে Present Simple ভাবো।"
+    ],
+    "story": {
+      "title": "রিনার রোজের রুটিন",
+      "kind": "fiction",
+      "text": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। এটা একটা কাল্পনিক গল্প। রিনা নামে একটা মেয়ে থাকে ছোট একটা শহরে। সে রোজ ভোরে ওঠে, দাঁত মাজে, তারপর মায়ের সাথে নাস্তা করে। রিনা স্কুলে যায় সাইকেলে। বিকেলে সে বান্ধবীদের সাথে খেলে। গল্পটা বলে, রিনা রোজ কী করে। আর রোজকার কাজ বলতে আমরা Present Simple ব্যবহার করি।",
+      "lesson": "রোজকার অভ্যাস বলতে Present Simple ব্যবহার হয়",
+      "source": ""
+    },
+    "mcq": [
+      {
+        "q": "কোনটি Present Simple-এর সঠিক বাক্য?",
+        "o": [
+          "I am go to school.",
+          "I go to school every day.",
+          "I going to school every day.",
+          "I went to school every day."
+        ],
+        "a": 1,
+        "ex": "every day বোঝায় রোজকার অভ্যাস, তাই সাধারণ বর্তমান কাল ঠিক।"
+      },
+      {
+        "q": "He ___ football on Sunday.",
+        "o": [
+          "playing",
+          "played",
+          "plays",
+          "play"
+        ],
+        "a": 2,
+        "ex": "He একবচন, তাই play-এর সাথে s, অর্থাৎ plays।"
+      },
+      {
+        "q": "Does she ___ milk?",
+        "o": [
+          "likes",
+          "like",
+          "liking",
+          "liked"
+        ],
+        "a": 1,
+        "ex": "Does-এর পরে ক্রিয়া base form-এ থাকে, তাই like।"
+      },
+      {
+        "q": "We ___ students.",
+        "o": [
+          "are",
+          "is",
+          "am",
+          "be"
+        ],
+        "a": 0,
+        "ex": "We-এর সাথে be-ক্রিয়ার রূপ are।"
+      }
+    ],
+    "multi": [
+      {
+        "stmts": [
+          "I play cricket every evening.",
+          "She play the piano every day.",
+          "They do not live here."
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও ii",
+          "i ও iii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "a": 1,
+        "ex": "প্রথম ও তৃতীয় বাক্য সঠিক; She-এর সাথে play ভুল, হবে plays।"
+      },
+      {
+        "stmts": [
+          "He, She, It-এর সাথে ক্রিয়ায় সাধারণত s বা es লাগে",
+          "Does-এর পরের ক্রিয়া base form-এ থাকে",
+          "Do/Does সবসময় কর্তার পরে বসে"
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও ii",
+          "i ও iii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "a": 0,
+        "ex": "i ও ii সঠিক। Do/Does প্রশ্নে কর্তার আগে বসে, পরে নয়।"
+      }
+    ],
+    "shared": {
+      "stem": "রাহেলা প্রতিদিন সকাল ৬টায় ওঠে। সে দাঁত মাজে, তারপর পড়তে বসে। তার ছোট ভাই রোজ স্কুলে যায়।",
+      "items": [
+        {
+          "q": "রাহেলা সম্পর্কে কোন বাক্যটি Present Simple-এ লেখা?",
+          "o": [
+            "Rahela woke up yesterday.",
+            "Rahela wakes up at six every morning.",
+            "Rahela is waking up now.",
+            "Rahela will wake up tomorrow."
+          ],
+          "a": 1,
+          "ex": "every morning বলে রোজকার অভ্যাস, তাই Present Simple।"
+        },
+        {
+          "q": "Her brother ___ to school every day. (go) — সঠিক রূপ কোনটি?",
+          "o": [
+            "goes",
+            "go",
+            "going",
+            "went"
+          ],
+          "a": 0,
+          "ex": "ভাই একজন, একবচন। তাই goes।"
+        }
+      ]
+    },
+    "cq": {
+      "stem": "রিয়াদ প্রতিদিন সকালে পড়তে বসে। সে বিকেলে বন্ধুদের সাথে ফুটবল খেলে। তার বোন রিয়া গান শেখে। রিয়াদের বাবা সপ্তাহে তিন দিন সকালে হাঁটেন।",
+      "parts": [
+        {
+          "k": "ক",
+          "q": "Present Simple-এর একটি ব্যবহার লেখো।",
+          "marks": 1,
+          "ans": "রোজকার অভ্যাস বোঝাতে, যেমন Riad studies every day।"
+        },
+        {
+          "k": "খ",
+          "q": "'রিয়া গান শেখে' বাক্যটি ইংরেজিতে লেখো এবং ক্রিয়ার পরিবর্তন ব্যাখ্যা করো।",
+          "marks": 2,
+          "ans": "Ria learns to sing। কর্তা Ria একবচন, তাই learn-এর সাথে s।"
+        },
+        {
+          "k": "গ",
+          "q": "Rahim plays football. বাক্যটির প্রশ্ন ও না-বাচক রূপ লেখো।",
+          "marks": 3,
+          "ans": "প্রশ্ন: Does Rahim play football? না-বাচক: Rahim does not play football."
+        },
+        {
+          "k": "ঘ",
+          "q": "তোমার একটি রোজকার কাজ নিয়ে তিনটি বাক্য লেখো এবং যুক্তি দাও কেন Present Simple লাগে।",
+          "marks": 4,
+          "ans": "যেমন: I go to school every day। কাজটি রোজ হয়, তাই অভ্যাস বোঝাতে Present Simple লাগে।"
+        }
+      ]
+    },
+    "diag": [
+      {
+        "q": "I ___ a book every night. কোনটি সঠিক?",
+        "o": [
+          "read",
+          "reads",
+          "reading",
+          "readed"
+        ],
+        "a": 0,
+        "ex": "I-এর সাথে ক্রিয়া base form-এ থাকে।"
+      },
+      {
+        "q": "He-এর প্রশ্নে কোন সহায়ক ক্রিয়া বসে?",
+        "o": [
+          "Do",
+          "Does",
+          "Did",
+          "Is"
+        ],
+        "a": 1,
+        "ex": "He একবচন, তাই Does বসে।"
+      }
+    ]
+  },
+  "review": {
+    "checks_failed": [],
+    "blind": []
+  }
+}

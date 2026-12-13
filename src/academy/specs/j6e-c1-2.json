@@ -1,0 +1,737 @@
+{
+  "id": "j6e-c1-2",
+  "course": "৬ষ্ঠ শ্রেণির English Grammar",
+  "chapter": "Parts of Speech",
+  "lessonNo": "পাঠ ২",
+  "title": "Pronouns ও Adjectives",
+  "next": "Verbs ও Auxiliary Verbs",
+  "checks": [
+    [
+      "420+400+360+470+480+500+380+470+480+520+1200+700+340+420+360",
+      7500,
+      "ভিডিওর মোট ফ্রেম (৩০ fps ধরে)"
+    ],
+    [
+      "round(7500/30/60,1)",
+      4.2,
+      "ভিডিওর মিনিট (৪–৬ মিনিটের মধ্যে)"
+    ],
+    [
+      "15",
+      15,
+      "দৃশ্য সংখ্যা (১২–১৫ এর মধ্যে)"
+    ],
+    [
+      "6*3",
+      18,
+      "Pronoun সারণির ঘর (৬ সারি × ৩ কলাম)"
+    ],
+    [
+      "3",
+      3,
+      "Adjective-এর ডিগ্রি: positive, comparative, superlative"
+    ],
+    [
+      "round(1200/30,0)",
+      40,
+      "গল্পের বিরতি ৪০ সেকেন্ড (৪০–৭০ এর মধ্যে)"
+    ],
+    [
+      "1+2+3+4",
+      10,
+      "সৃজনশীলের মোট নম্বর (ক+খ+গ+ঘ)"
+    ],
+    [
+      "4",
+      4,
+      "প্রতিটি MCQ-তে অপশন সংখ্যা"
+    ],
+    [
+      "2",
+      2,
+      "উদাহরণে Adjective: red ও kind"
+    ]
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "ভাবো তো…",
+      "q": "তোমার বন্ধুর নাম বারবার না বলে তুমি কী বলো?",
+      "stage": {
+        "zoom": 1.35,
+        "lanes": [
+          560
+        ],
+        "ground": "plain",
+        "ents": [
+          {
+            "id": "p1",
+            "kind": "person",
+            "x": 520,
+            "y": 560,
+            "label": "রহিম"
+          },
+          {
+            "id": "p2",
+            "kind": "person",
+            "x": 980,
+            "y": 560,
+            "label": "তামান্না"
+          }
+        ]
+      },
+      "vo": "ধরো, রহিম আর তামান্না একসাথে স্কুলে যায়। তুমি যদি প্রতি বাক্যে শুধু রহিম, রহিম, রহিম বলো, কথাটা কেমন শোনাবে? বলো তো, এই একঘেয়েমি কাটানোর উপায় কী হতে পারে?",
+      "frames": 373
+    },
+    {
+      "type": "title",
+      "kicker": "ইংরেজি ব্যাকরণ · ষষ্ঠ শ্রেণি · পাঠ ২",
+      "title": "Pronouns ও Adjectives",
+      "sub": "নাম বদলাও, আর কাউকে বা কিছুকে বর্ণনা করো",
+      "vo": "আজকের পাঠ Pronouns আর Adjectives। সহজ কথায়: Pronoun নামের বদলে বসে, আর Adjective কাউকে বা কিছুকে বর্ণনা করে। আগে ছবি দেখো, তারপর নাম দাও।",
+      "frames": 364
+    },
+    {
+      "type": "predict",
+      "q": "Rahim is tall. এখানে Rahim-এর জায়গায় কোনটা বসবে?",
+      "o": [
+        "He",
+        "Him",
+        "His"
+      ],
+      "a": 0,
+      "hold": 120,
+      "vo": "আগে নিজে ভাবো। Rahim is tall, এখানে Rahim-এর জায়গায় কোনটা বসবে: He, Him, না His? একটা মনে মনে বেছে নাও। তারপর পরের দৃশ্যে মিলিয়ে দেখো।",
+      "frames": 344
+    },
+    {
+      "type": "grammar",
+      "head": "নামের জায়গায় সর্বনাম",
+      "rows": [
+        [
+          "Rahim|s",
+          "is",
+          "tall|a"
+        ],
+        [
+          "He|s",
+          "is",
+          "tall|a"
+        ]
+      ],
+      "labels": [
+        "বিশেষ্য (নাম)",
+        "সর্বনাম (Pronoun)"
+      ],
+      "notes": [
+        "Rahim বাক্যের কর্তা",
+        "He বসল, অর্থ একই রইল"
+      ],
+      "lang": "en",
+      "vo": "দেখো, Rahim এই বাক্যের কর্তা। নিচের সারিতে তার জায়গায় He বসল, আর অর্থ একই রইল: He is tall। নাম বদলালাম, কিন্তু অর্থ বদলাল না। এই শব্দটাই সর্বনাম, অর্থাৎ Pronoun। তোমার অনুমান মিলল কি না, দেখে নাও।",
+      "frames": 525
+    },
+    {
+      "type": "book",
+      "page": 8,
+      "book": "English Grammar and Composition — ষষ্ঠ শ্রেণি",
+      "title": "Pronoun-এর সংজ্ঞা",
+      "marks": [
+        {
+          "phrase": "pronouns are words that we use in place of a noun",
+          "kind": "hl",
+          "note": "সর্বনাম = বিশেষ্যের বদলে বসা শব্দ",
+          "c": "y",
+          "at": 0.2,
+          "boxes": [
+            [
+              0.1392,
+              0.1067,
+              0.5135,
+              0.0163
+            ]
+          ],
+          "score": 1.0
+        },
+        {
+          "phrase": "Look at the list of pronouns in different forms below.",
+          "kind": "arrow",
+          "note": "তিন রূপ: কর্তা, কর্ম, অধিকার",
+          "n": 1,
+          "at": 0.7,
+          "boxes": [
+            [
+              0.1053,
+              0.1311,
+              0.521,
+              0.0167
+            ]
+          ],
+          "score": 1.0
+        }
+      ],
+      "vo": "তোমার English Grammar and Composition বইটা খোলো, পৃষ্ঠা 8। এখানে লেখা আছে, pronouns are words that we use in place of a noun। মানে সর্বনাম বিশেষ্যের বদলে বসে, এই লাইনে দাগ দাও। নিচে সর্বনামের তিন রূপের তালিকা আছে, পরের দৃশ্যে সেটা সারণিতে দেখব।",
+      "frames": 568,
+      "img": "book/p13.jpg",
+      "ar": 0.7632,
+      "pdf": 13
+    },
+    {
+      "type": "table",
+      "head": "Pronoun-এর তিন রূপ",
+      "cols": [
+        "কর্তা (Subject)",
+        "কর্ম (Object)",
+        "অধিকার (Possessive)"
+      ],
+      "rows": [
+        [
+          "I",
+          "me",
+          "my, mine"
+        ],
+        [
+          "we",
+          "us",
+          "our, ours"
+        ],
+        [
+          "you",
+          "you",
+          "your, yours"
+        ],
+        [
+          "he",
+          "him",
+          "his"
+        ],
+        [
+          "she",
+          "her",
+          "her, hers"
+        ],
+        [
+          "they",
+          "them",
+          "their, theirs"
+        ]
+      ],
+      "hlRow": 3,
+      "note": "my বিশেষ্যের আগে বসে, mine একা বসে",
+      "vo": "দেখো, সারণিতে তিনটা কলাম। প্রথম কলাম কর্তা: I, we, you, he, she, they। এরা কাজ করে। দ্বিতীয় কলাম কর্ম: me, us, him, her, them। এরা কাজ পায়। তৃতীয় কলাম অধিকার, নিজের কিছু বোঝায়। এই সারিটা জ্বলছে, he, him, his, একই সর্বনামের তিন রূপ। আর my বিশেষ্যের আগে বসে, mine একা বসে।",
+      "frames": 839
+    },
+    {
+      "type": "mistake",
+      "head": "সাধারণ ভুল",
+      "wrong": "Rahim and me went to school.",
+      "right": "Rahim and I went to school.",
+      "why": "বাক্যের শুরুতে কর্তা হলে I বসে, me নয়",
+      "vo": "সাবধান! অনেকে লেখে, Rahim and me went to school। এটা ভুল। বাক্যের শুরুতে যে কাজ করে, সে কর্তা, তাই I বসবে, me নয়। টিপ: Rahim and I বলে নিজের কানে শোনো, ঠিক লাগে কি না।",
+      "frames": 455
+    },
+    {
+      "type": "book",
+      "page": 9,
+      "book": "English Grammar and Composition — ষষ্ঠ শ্রেণি",
+      "title": "Adjective-এর কাজ",
+      "marks": [
+        {
+          "phrase": "describe, qualify or modify a noun or pronoun",
+          "kind": "hl",
+          "note": "বিশেষণ = বিশেষ্য বা সর্বনামের বর্ণনা",
+          "c": "g",
+          "at": 0.2,
+          "boxes": [
+            [
+              0.2621,
+              0.5636,
+              0.5473,
+              0.0163
+            ]
+          ],
+          "score": 1.0
+        },
+        {
+          "phrase": "examples of adjectives",
+          "kind": "circle",
+          "note": "এগুলো Adjective-এর উদাহরণ",
+          "at": 0.7,
+          "boxes": [
+            [
+              0.1041,
+              0.634,
+              0.2313,
+              0.0163
+            ]
+          ],
+          "score": 1.0
+        }
+      ],
+      "vo": "তোমার English Grammar and Composition বইটা খোলো, পৃষ্ঠা 9। লেখা আছে, describe, qualify or modify a noun or pronoun। অর্থাৎ বিশেষণ বিশেষ্য বা সর্বনামকে বর্ণনা করে। Mr. Haque is a happy man, এখানে happy শব্দটা মিস্টার হককে বর্ণনা করছে। নিচের লাইনে examples of adjectives কথাটা গোল করে ঘিরে রাখো।",
+      "frames": 733,
+      "img": "book/p14.jpg",
+      "ar": 0.7632,
+      "pdf": 14
+    },
+    {
+      "type": "grammar",
+      "head": "Adjective কোথায় বসে",
+      "rows": [
+        [
+          "a|x",
+          "dead|a",
+          "cat|o"
+        ],
+        [
+          "The cat|s",
+          "was",
+          "dead|a"
+        ],
+        [
+          "I|s",
+          "found",
+          "the cat|o",
+          "dead|a"
+        ]
+      ],
+      "labels": [
+        "বিশেষ্যের আগে",
+        "হওয়া-শব্দের পরে",
+        "কর্মের পরে"
+      ],
+      "notes": [
+        "dead বসেছে cat-এর আগে",
+        "was-এর পরে, cat-কে বর্ণনা করছে",
+        "the cat-এর পরে, তার বর্ণনা দিচ্ছে"
+      ],
+      "lang": "en",
+      "vo": "এবার dead শব্দটা খেয়াল করো। প্রথম লাইনে cat-এর আগে বসেছে, a dead cat। দ্বিতীয় লাইনে was-এর পরে এসে cat-কে বর্ণনা করছে। তৃতীয় লাইনে the cat-এর পরে বসেছে, I found the cat dead। জায়গা বদলাল, কিন্তু বর্ণনা একই: বিড়ালটা মৃত।",
+      "frames": 586
+    },
+    {
+      "type": "table",
+      "head": "Adjective-এর তিন ডিগ্রি",
+      "cols": [
+        "Positive",
+        "Comparative",
+        "Superlative"
+      ],
+      "rows": [
+        [
+          "rich",
+          "richer",
+          "the richest"
+        ],
+        [
+          "beautiful",
+          "more beautiful",
+          "the most beautiful"
+        ]
+      ],
+      "hlCol": 1,
+      "note": "একজন · দুজনের তুলনা · অনেকের মধ্যে একজন",
+      "vo": "এবার তিন ধাপ। একজন মানুষ বা জিনিসের কথা বললে positive, যেমন rich। দুজনের তুলনা হলে comparative, richer। অনেকের মধ্যে একজন হলে superlative, the richest। beautiful-এর মতো লম্বা শব্দে more আর the most বসে। তাই more richer লিখলে ভুল, কারণ -er আর more একসাথে বসে না।",
+      "frames": 663
+    },
+    {
+      "type": "story",
+      "title": "রহিমের নতুন ব্যাট",
+      "kind": "fiction",
+      "panels": [
+        {
+          "text": "রহিম নতুন একটা ব্যাট পেয়ে খুব খুশি।",
+          "draw": [
+            "person",
+            "star"
+          ]
+        },
+        {
+          "text": "তামান্না জিজ্ঞেস করল, ‘ব্যাটটা কার?’",
+          "draw": [
+            "person"
+          ]
+        },
+        {
+          "text": "রহিম বলল, ‘The bat is mine.’ নাম না বলেই!",
+          "draw": [
+            "person",
+            "book"
+          ]
+        }
+      ],
+      "lesson": "গল্পে রহিম নিজের কথা my ও me দিয়ে বলল, নাম বলেনি।",
+      "lessonAt": 0.8,
+      "vo": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। এটা একটা কাল্পনিক গল্প। রহিম নতুন ব্যাট পেয়ে খুব খুশি। তামান্না জিজ্ঞেস করল, ব্যাটটা কার? রহিম বলল, The bat is mine. My father gives me this bat। খেয়াল করো, রহিম নিজের কথা বলতে my আর me বসাল। নাম বারবার বলেনি। গল্প থেকে শিখলাম, নামের বদলে সর্বনাম বসালে কথা ছোট আর সহজ হয়।",
+      "frames": 776
+    },
+    {
+      "type": "khata",
+      "stem": "Rina has a new bicycle. It is very fast. She said to her friend, ‘Let me ride it.’",
+      "parts": [
+        {
+          "k": "ক",
+          "m": 1,
+          "q": "উদ্দীপক থেকে একটি Pronoun ও একটি Adjective লেখো।",
+          "lines": [
+            {
+              "t": "উত্তর: Pronoun = She · Adjective = new",
+              "k": "ans",
+              "tick": 1
+            }
+          ]
+        },
+        {
+          "k": "খ",
+          "m": 2,
+          "q": "Subject form ও Object form-এর পার্থক্য কী?",
+          "lines": [
+            "কর্তা (Subject): কাজ করে — I, he, she",
+            {
+              "t": "কর্ম (Object): কাজ পায় — me, him, her",
+              "tick": 1
+            },
+            {
+              "t": "উত্তর: কর্তা কাজ করে, কর্ম কাজ পায়",
+              "k": "ans",
+              "tick": 1
+            }
+          ]
+        },
+        {
+          "k": "গ",
+          "m": 3,
+          "q": "‘Rina’ নামের জায়গায় উপযুক্ত Pronoun বসাও ও কারণ লেখো।",
+          "lines": [
+            {
+              "t": "প্রদত্ত: Rina — বাক্যের কর্তা",
+              "k": "label"
+            },
+            {
+              "t": "আমরা জানি: কর্তার Pronoun = she",
+              "k": "label",
+              "tick": 1
+            },
+            {
+              "t": "সমাধান: Rina → She",
+              "tick": 1
+            },
+            {
+              "t": "উত্তর: She has a new bicycle.",
+              "k": "ans",
+              "tick": 1
+            }
+          ],
+          "miss": {
+            "line": 2,
+            "t": "সর্বনাম না বসালে এখানে নম্বর কাটে"
+          }
+        },
+        {
+          "k": "ঘ",
+          "m": 4,
+          "q": "my ও mine-এর পার্থক্য উদাহরণসহ লেখো।",
+          "lines": [
+            {
+              "t": "my → বিশেষ্যের আগে: my bicycle",
+              "tick": 1
+            },
+            {
+              "t": "mine → একা বসে: The bicycle is mine",
+              "tick": 1
+            },
+            {
+              "t": "যুক্তি: দুটোই মালিকানা বোঝায়",
+              "tick": 1
+            },
+            {
+              "t": "উত্তর: বিশেষ্য থাকলে my, না থাকলে mine",
+              "k": "ans",
+              "tick": 1
+            }
+          ]
+        }
+      ],
+      "key": {
+        "title": "যেকোনো প্রশ্নে খাটে",
+        "items": [
+          "কর্তা কাজ করে → Subject: I, he, she, we, they, you",
+          "কাজ পায় → Object: me, him, her, us, them, you",
+          "মালিকানা বোঝায় → Possessive: my/mine, his, her/hers",
+          "Adjective বিশেষ্য বা সর্বনামের গুণ বলে, আগে বা পরে বসে"
+        ],
+        "at": 0.84
+      },
+      "vo": "এবার খাতায় সৃজনশীল উত্তরের ধাপ দেখো। ক-তে এক লাইনে উত্তর। খ-তে সংজ্ঞা আর পার্থক্য। গ-তে প্রদত্ত থেকে শুরু করে সমাধান আর উত্তর, সমাধানের লাইন না লিখলে এখানে নম্বর কাটে। ঘ-তে তুলনা, যুক্তি, তারপর সিদ্ধান্ত। প্রতিটা tick মিলিয়ে দেখো, এক, দুই, তিন, চার মিলে দশ নম্বর।",
+      "frames": 684
+    },
+    {
+      "type": "quizQ",
+      "q": "Rahim is my friend. ___ plays cricket very well. ফাঁকায় কী বসবে?",
+      "o": [
+        "Him",
+        "His",
+        "He",
+        "Mine"
+      ],
+      "a": 2,
+      "hold": 150,
+      "vo": "এবার তোমার পালা। Rahim is my friend, এরপর ফাঁকা। ___ plays cricket very well। ফাঁকায় Him, His, He, না Mine, কোনটা বসবে? একটু ভাবার সময় নাও। মনে রাখো, এখানে কে খেলছে?",
+      "frames": 487
+    },
+    {
+      "type": "quizA",
+      "q": "Rahim is my friend. ___ plays cricket very well. ফাঁকায় কী বসবে?",
+      "o": [
+        "Him",
+        "His",
+        "He",
+        "Mine"
+      ],
+      "a": 2,
+      "ex": "Rahim খেলছে, অর্থাৎ কর্তা। কর্তার রূপ: He।",
+      "vo": "সঠিক উত্তর গ, He। Rahim খেলছে, তাই সে কর্তা, আর কর্তার রূপ He। Him বসালে কাজ পাওয়ার রূপ হয়। His মানে তার নিজের, আর Mine মানে আমারটা, এখানে মিলবে না।",
+      "frames": 411
+    },
+    {
+      "type": "recap",
+      "items": [
+        "Pronoun = বিশেষ্যের বদলে বসা শব্দ",
+        "কর্তা: I, he, she · কর্ম: me, him, her",
+        "অধিকার: my/mine, his, her/hers, our, their",
+        "Adjective: rich → richer → the richest"
+      ],
+      "vo": "আজ শিখলাম: Pronoun নামের বদলে বসে। কর্তা, কর্ম আর অধিকার, তিন রূপ। Adjective বিশেষ্য বা সর্বনামকে বর্ণনা করে, আর তিন ডিগ্রিতে বদলায়: rich, richer, the richest। নিজে একটা বাক্য লিখে মিলিয়ে নিয়ো।",
+      "frames": 489
+    }
+  ],
+  "page": {
+    "lede": "এই পাঠ শেষে তুমি নামের বদলে বসা Pronoun আর বিশেষ্যকে বর্ণনা করা Adjective চিনবে, আর তাদের ঠিক জায়গা বলতে পারবে।",
+    "explain": [
+      "ধরো, তুমি লিখছ: Rahim is my friend. Rahim is good at cricket। বারবার Rahim লিখতে বিরক্ত লাগে। তখন লেখো: He is good at cricket। এই He-ই Pronoun, অর্থাৎ সর্বনাম। এর কাজ বিশেষ্যের বদলে বসা।",
+      "Pronoun-এর তিনটা রূপ আছে। কর্তা (Subject form) কাজ করে: I, we, you, he, she, they। কর্ম (Object form) কাজ পায়: me, us, you, him, her, them। অধিকার (Possessive form) মালিকানা বোঝায়: my/mine, our/ours, your/yours, his, her/hers, their/theirs।",
+      "Adjective বিশেষ্য বা সর্বনামের গুণ, অবস্থা বা বিশেষত্ব বলে: a happy man, a bright student। এর জায়গা তিন রকম: বিশেষ্যের আগে (a dead cat), হওয়া-শব্দের পরে (the cat was dead), কর্মের পরে (I found the cat dead)।",
+      "তুলনা করলে Adjective তিন ডিগ্রিতে বদলায়। একজনের কথা হলে positive (rich)। দুজনের তুলনায় comparative (richer)। অনেকের মধ্যে একজন হলে superlative (the richest)। ছোট শব্দে সাধারণত -er ও -est, লম্বা শব্দে more ও the most।"
+    ],
+    "terms": [
+      {
+        "t": "Pronoun (সর্বনাম)",
+        "d": "বিশেষ্য বা বিশেষ্যের দলের বদলে ব্যবহৃত শব্দ।"
+      },
+      {
+        "t": "Subject form (কর্তা)",
+        "d": "বাক্যে যে কাজ করে, তার রূপ: I, he, she, we, they, you।"
+      },
+      {
+        "t": "Object form (কর্ম)",
+        "d": "যাকে কাজ বা প্রভাব দেওয়া হয়, তার রূপ: me, him, her, us, them।"
+      },
+      {
+        "t": "Possessive form (অধিকার)",
+        "d": "কার কিছু, মালিকানা বোঝায়: my, his, her, our, their।"
+      },
+      {
+        "t": "Adjective (বিশেষণ)",
+        "d": "বিশেষ্য বা সর্বনামের বর্ণনা দেয়, যেমন তার গুণ, অবস্থা বা বিশেষত্ব।"
+      }
+    ],
+    "formulas": [],
+    "examples": [
+      {
+        "q": "Tamanna is clever. Tamanna sings well. দ্বিতীয় বাক্যে নাম বদলাও।",
+        "steps": [
+          "প্রথম বাক্যে Tamanna কর্তা",
+          "দ্বিতীয় বাক্যেও Tamanna কাজ করছে, তাই কর্তা",
+          "কর্তার রূপ: she",
+          "নতুন বাক্য: She sings well।"
+        ],
+        "ans": "She sings well."
+      },
+      {
+        "q": "Rina has a red bag. She is a kind girl. এখানে Adjective কয়টা?",
+        "steps": [
+          "red — bag-কে বর্ণনা করছে",
+          "kind — girl-কে বর্ণনা করছে",
+          "মোট Adjective: দুটো"
+        ],
+        "ans": "red ও kind, মোট ২টি।"
+      }
+    ],
+    "tips": [
+      "I বসে বাক্যের শুরুতে কর্তা হিসেবে, me বসে কর্ম হিসেবে। Rahim and I ঠিক, Rahim and me কর্তা হলে ভুল।",
+      "my বসে বিশেষ্যের আগে (my bag), mine একা বসে (The bag is mine)।",
+      "more বা most-এর সাথে -er বা -est যোগ করো না। more richer বা most beautiful, এভাবে দুটো একসাথে ভুল।"
+    ],
+    "story": {
+      "title": "রহিমের নতুন ব্যাট",
+      "kind": "fiction",
+      "text": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। এটা একটা কাল্পনিক গল্প। রহিম নতুন একটা ব্যাট পেয়ে খুব খুশি। তামান্না জিজ্ঞেস করল, “ব্যাটটা কার?” রহিম হেসে বলল, “The bat is mine. My father gives me this bat.” তামান্না বলল, “Good! Let me play.” রহিম বলল, “Sure, take a turn after the game.” খেয়াল করো, রহিম নিজের কথা বলতে my আর me ব্যবহার করেছে। নাম বারবার বলেনি। গল্প থেকে আমাদের পাঠ: নামের বদলে সর্বনাম বসালে কথা ছোট আর সহজ হয়।",
+      "lesson": "গল্পে রহিম নিজের কথা my ও me দিয়ে বলল, নাম বারবার বলেনি।",
+      "source": ""
+    },
+    "mcq": [
+      {
+        "q": "‘Tamanna is my sister. ___ is very kind.’ ফাঁকায় কোনটি বসবে?",
+        "o": [
+          "Her",
+          "Me",
+          "She",
+          "Hers"
+        ],
+        "a": 2,
+        "ex": "বাক্যের শুরুতে কর্তা হিসেবে Subject form she বসে।"
+      },
+      {
+        "q": "‘Please call ___ after school.’ ফাঁকায় কোনটি বসবে?",
+        "o": [
+          "I",
+          "Me",
+          "My",
+          "Mine"
+        ],
+        "a": 1,
+        "ex": "যাকে ডাকা হচ্ছে, সে কর্ম, তাই Object form me।"
+      },
+      {
+        "q": "‘Rahim is ___ than Karim.’ ফাঁকায় কোনটি বসবে?",
+        "o": [
+          "tall",
+          "the tallest",
+          "more tall",
+          "taller"
+        ],
+        "a": 3,
+        "ex": "দুজনের তুলনায় comparative: taller। more tall ভুল, কারণ tall-এর comparative হয় -er যোগ করে।"
+      },
+      {
+        "q": "‘Sumi is ___ student in our class.’ ফাঁকায় কোনটি বসবে?",
+        "o": [
+          "the tallest",
+          "taller",
+          "tallest",
+          "the tall"
+        ],
+        "a": 0,
+        "ex": "অনেকের মধ্যে একজন বোঝাতে superlative, the + -est।"
+      }
+    ],
+    "multi": [
+      {
+        "stmts": [
+          "Pronoun বিশেষ্যের বদলে বসে",
+          "Object form বাক্যের কর্তা হিসেবে বসে",
+          "Possessive form মালিকানা বোঝায়"
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও ii",
+          "i ও iii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "a": 1,
+        "ex": "i ও iii সঠিক। ii ভুল, কারণ কর্তা হয় Subject form।"
+      },
+      {
+        "stmts": [
+          "Adjective বিশেষ্যের আগে বসতে পারে (a dead cat)",
+          "Adjective কর্মের পরেও বসতে পারে (I found the cat dead)",
+          "Superlative দুজনের মধ্যে তুলনা বোঝায়"
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও ii",
+          "i ও iii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "a": 0,
+        "ex": "iii ভুল। দুজনের তুলনা comparative; superlative অনেকের মধ্যে একজন।"
+      }
+    ],
+    "shared": {
+      "stem": "রাহেলা একটা স্কুলে পড়ে। সে খুব ভালো ছাত্রী। ঘরে সে তার নিজের বইগুলো গুছিয়ে রাখে।",
+      "items": [
+        {
+          "q": "‘সে খুব ভালো ছাত্রী’, ইংরেজিতে She is a good student। এখানে She কোন রূপ?",
+          "o": [
+            "Subject form",
+            "Object form",
+            "Possessive form",
+            "Adjective"
+          ],
+          "a": 0,
+          "ex": "বাক্যের শুরুতে কাজের কর্তা, তাই Subject form।"
+        },
+        {
+          "q": "‘তার নিজের বইগুলো’, ইংরেজিতে her books। এখানে her কোন রূপ?",
+          "o": [
+            "Subject form",
+            "Object form",
+            "Possessive form",
+            "Adjective"
+          ],
+          "a": 2,
+          "ex": "her বসেছে books-এর আগে এবং মালিকানা বোঝাচ্ছে, তাই Possessive form।"
+        }
+      ]
+    },
+    "cq": {
+      "stem": "Rian has a new football. It is red and very light. He said to his friend Tanvir, ‘The football is mine. Do you want to play?’ Tanvir said, ‘Thanks! Let me play too.’",
+      "parts": [
+        {
+          "k": "ক",
+          "q": "উদ্দীপক থেকে একটি Pronoun ও একটি Adjective বের করো।",
+          "marks": 1,
+          "ans": "Pronoun: He (বা It); Adjective: new (বা red, light)।"
+        },
+        {
+          "k": "খ",
+          "q": "Subject form ও Possessive form-এর একটি করে উদাহরণ দাও।",
+          "marks": 2,
+          "ans": "Subject form: he, কর্তা হিসেবে কাজ করে। Possessive form: his, মালিকানা বোঝায় (his friend)।"
+        },
+        {
+          "k": "গ",
+          "q": "‘Rian is my friend. ___ plays football well.’ ফাঁকায় কী বসবে, কেন?",
+          "marks": 3,
+          "ans": "প্রদত্ত: Rian কর্তা। আমরা জানি: কর্তার রূপ he। সমাধান: Rian → He। উত্তর: He plays football well. (কারণ Rian কাজ করছে)।"
+        },
+        {
+          "k": "ঘ",
+          "q": "my ও mine-এর ব্যবহারের পার্থক্য উদাহরণসহ তুলনা করে লেখো।",
+          "marks": 4,
+          "ans": "my বসে বিশেষ্যের আগে (my football)। mine একা বসে (The football is mine)। দুটোই মালিকানা বোঝায়, তাই অর্থ এক, কিন্তু জায়গা আলাদা। সিদ্ধান্ত: বিশেষ্য থাকলে my, না থাকলে mine।"
+        }
+      ]
+    },
+    "diag": [
+      {
+        "q": "Pronoun কী?",
+        "o": [
+          "কাজ বোঝানো শব্দ",
+          "বিশেষ্যের বদলে বসা শব্দ",
+          "জায়গা বোঝানো শব্দ",
+          "বিশেষ্যের গুণ বোঝানো শব্দ"
+        ],
+        "a": 1,
+        "ex": "Pronoun নামের বদলে বসে, যেমন Rahim → he।"
+      },
+      {
+        "q": "Adjective-এর কাজ কী?",
+        "o": [
+          "সময় জানানো",
+          "বিশেষ্য বা সর্বনামকে বর্ণনা করা",
+          "দুটো বাক্য যোগ করা",
+          "আবেগ প্রকাশ করা"
+        ],
+        "a": 1,
+        "ex": "a happy man-এ happy বিশেষ্য man-কে বর্ণনা করছে।"
+      }
+    ]
+  },
+  "review": {
+    "checks_failed": [],
+    "blind": []
+  }
+}
