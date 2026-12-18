@@ -1,0 +1,197 @@
+{
+  "id": "clinic-save-s3",
+  "kind": "short",
+  "format": "short",
+  "theme": "amadeus",
+  "date": "2026-11-05",
+  "hook": [
+    "টিকেটিং এলিমেন্ট নেই — ",
+    "ঠিক করার উপায়"
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "sub": "",
+      "vo": "টিকেটিং এলিমেন্ট নেই   ঠিক করার উপায়। চলুন দেখি কীভাবে ঠিক করবেন।",
+      "frames": 136
+    },
+    {
+      "type": "fix",
+      "fresh": true,
+      "head": "টিকেটিং এলিমেন্ট নেই",
+      "task": "টিকেটিং এলিমেন্ট নেই",
+      "setup": [
+        "AN20DECDACDXB",
+        "SS1Y1",
+        "NM1RAHMAN/KARIM MR",
+        "AP DAC 01711000000",
+        "RF KARIM"
+      ],
+      "wrong": {
+        "cmd": "ER",
+        "rows": [
+          {
+            "k": "err",
+            "t": "NEED TICKETING ELEMENT"
+          },
+          {
+            "k": "tip",
+            "t": "টিকিটিং এলিমেন্ট ছাড়া PNR সেভ হয় না। Amadeus: TKTL20NOV বা TKOK · Galileo: T.TAU/20NOV · Sabre: 7TAW20NOV/ বা 7TAW/।"
+          }
+        ],
+        "err": true
+      },
+      "right": {
+        "cmd": "TKTL20NOV",
+        "rows": [
+          {
+            "t": "RP/DACAUBLAB/                (নতুন PNR - এখনো সেভ হয়নি)",
+            "k": "warn"
+          },
+          {
+            "t": "  1.RAHMAN/KARIM MR",
+            "sp": [
+              [
+                2,
+                3,
+                "num"
+              ]
+            ]
+          },
+          {
+            "t": "  2 FZ 6408  Y 20DEC S DACDXB HK1  0130 0505   E0 7M8",
+            "sp": [
+              [
+                4,
+                11,
+                "fl"
+              ],
+              [
+                15,
+                20,
+                "date"
+              ],
+              [
+                23,
+                29,
+                "city"
+              ],
+              [
+                30,
+                33,
+                "ok"
+              ]
+            ]
+          },
+          {
+            "t": "  3 AP DAC 01711000000",
+            "sp": [
+              [
+                7,
+                10,
+                "city"
+              ]
+            ]
+          },
+          {
+            "t": "  4 TK TL20NOV/DACAUBLAB"
+          }
+        ]
+      },
+      "why": "TKTL বা TKOK লাগবেই",
+      "vo": "ER লিখলে সিস্টেম বলছে টিকেটিং এলিমেন্ট নেই, তাই PNR সেভ হচ্ছে না। আসুন দেখি কীভাবে ঠিক করব।",
+      "after": {
+        "cmd": "ER",
+        "rows": [
+          {
+            "t": "RP/DACAUBLAB/DACAUBLAB            AA/SU  05NOV26/0900Z   7ZZBAA",
+            "sp": [
+              [
+                41,
+                48,
+                "date"
+              ],
+              [
+                57,
+                63,
+                "loc"
+              ]
+            ]
+          },
+          {
+            "t": "  1.RAHMAN/KARIM MR",
+            "sp": [
+              [
+                2,
+                3,
+                "num"
+              ]
+            ]
+          },
+          {
+            "t": "  2 FZ 6408  Y 20DEC S DACDXB HK1  0130 0505   E0 7M8",
+            "sp": [
+              [
+                4,
+                11,
+                "fl"
+              ],
+              [
+                15,
+                20,
+                "date"
+              ],
+              [
+                23,
+                29,
+                "city"
+              ],
+              [
+                30,
+                33,
+                "ok"
+              ]
+            ]
+          },
+          {
+            "t": "  3 AP DAC 01711000000",
+            "sp": [
+              [
+                7,
+                10,
+                "city"
+              ]
+            ]
+          },
+          {
+            "t": "  4 TK TL20NOV/DACAUBLAB"
+          },
+          {
+            "t": "  5 SSR ADTK 1A TO FZ BY 08NOV 2359 DAC OTHERWISE WILL BE XLD",
+            "sp": [
+              [
+                25,
+                30,
+                "date"
+              ],
+              [
+                36,
+                39,
+                "city"
+              ]
+            ]
+          }
+        ]
+      },
+      "frames": 208
+    },
+    {
+      "type": "cta",
+      "head": "নিজে হাতে চালিয়ে শিখুন",
+      "sub": "টিকেটিং ল্যাবে আজই অনুশীলন করুন",
+      "url": "aiuniversitybd.com/gds-lab",
+      "vo": "নিজে হাতে চালিয়ে দেখতে চাইলে AI University-র টিকেটিং ল্যাবে আজই অনুশীলন করুন।",
+      "frames": 153
+    }
+  ]
+}

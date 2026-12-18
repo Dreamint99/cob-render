@@ -1,0 +1,197 @@
+{
+  "id": "clinic-save-s2",
+  "kind": "short",
+  "format": "short",
+  "theme": "amadeus",
+  "date": "2026-11-05",
+  "hook": [
+    "ফোন নম্বর নেই — ",
+    "ঠিক করার উপায়"
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "sub": "",
+      "vo": "ফোন নম্বর ছাড়া PNR কেন সেভ হয় না, চলুন দেখি।",
+      "frames": 106
+    },
+    {
+      "type": "fix",
+      "fresh": true,
+      "head": "ফোন নম্বর নেই",
+      "task": "ফোন নম্বর নেই",
+      "setup": [
+        "AN20DECDACDXB",
+        "SS1Y1",
+        "NM1RAHMAN/KARIM MR",
+        "TKOK",
+        "RF KARIM"
+      ],
+      "wrong": {
+        "cmd": "ER",
+        "rows": [
+          {
+            "k": "err",
+            "t": "NEED CONTACT ELEMENT"
+          },
+          {
+            "k": "tip",
+            "t": "যোগাযোগের নম্বর (AP) ছাড়া PNR সেভ হয় না। যেমন AP DAC 01711000000।"
+          }
+        ],
+        "err": true
+      },
+      "right": {
+        "cmd": "AP DAC 01711000000",
+        "rows": [
+          {
+            "t": "RP/DACAUBLAB/                (নতুন PNR - এখনো সেভ হয়নি)",
+            "k": "warn"
+          },
+          {
+            "t": "  1.RAHMAN/KARIM MR",
+            "sp": [
+              [
+                2,
+                3,
+                "num"
+              ]
+            ]
+          },
+          {
+            "t": "  2 FZ 6408  Y 20DEC S DACDXB HK1  0130 0505   E0 7M8",
+            "sp": [
+              [
+                4,
+                11,
+                "fl"
+              ],
+              [
+                15,
+                20,
+                "date"
+              ],
+              [
+                23,
+                29,
+                "city"
+              ],
+              [
+                30,
+                33,
+                "ok"
+              ]
+            ]
+          },
+          {
+            "t": "  3 AP DAC 01711000000",
+            "sp": [
+              [
+                7,
+                10,
+                "city"
+              ]
+            ]
+          },
+          {
+            "t": "  4 TK OK05NOV/DACAUBLAB"
+          }
+        ]
+      },
+      "why": "যোগাযোগের নম্বর (AP) বাধ্যতামূলক",
+      "vo": "আজকের ভুল: যাত্রীর ফোন নম্বর না দিয়ে PNR সেভ করতে চাওয়া। ল্যাব ER লিখতেই বলল, NEED CONTACT ELEMENT, মানে যোগাযোগের নম্বর ছাড়া সেভ হবে না। ঠিক উপায় হলো AP লাইনে নম্বরটা আগে যোগ করা, তারপর ER দিলে PNR তৈরি হয়ে যায়।",
+      "after": {
+        "cmd": "ER",
+        "rows": [
+          {
+            "t": "RP/DACAUBLAB/DACAUBLAB            AA/SU  05NOV26/0900Z   7JE7ZU",
+            "sp": [
+              [
+                41,
+                48,
+                "date"
+              ],
+              [
+                57,
+                63,
+                "loc"
+              ]
+            ]
+          },
+          {
+            "t": "  1.RAHMAN/KARIM MR",
+            "sp": [
+              [
+                2,
+                3,
+                "num"
+              ]
+            ]
+          },
+          {
+            "t": "  2 FZ 6408  Y 20DEC S DACDXB HK1  0130 0505   E0 7M8",
+            "sp": [
+              [
+                4,
+                11,
+                "fl"
+              ],
+              [
+                15,
+                20,
+                "date"
+              ],
+              [
+                23,
+                29,
+                "city"
+              ],
+              [
+                30,
+                33,
+                "ok"
+              ]
+            ]
+          },
+          {
+            "t": "  3 AP DAC 01711000000",
+            "sp": [
+              [
+                7,
+                10,
+                "city"
+              ]
+            ]
+          },
+          {
+            "t": "  4 TK OK05NOV/DACAUBLAB"
+          },
+          {
+            "t": "  5 SSR ADTK 1A TO FZ BY 08NOV 2359 DAC OTHERWISE WILL BE XLD",
+            "sp": [
+              [
+                25,
+                30,
+                "date"
+              ],
+              [
+                36,
+                39,
+                "city"
+              ]
+            ]
+          }
+        ]
+      },
+      "frames": 502
+    },
+    {
+      "type": "cta",
+      "head": "নিজে হাতে চালিয়ে শিখুন",
+      "sub": "টিকেটিং ল্যাবে আজই অনুশীলন করুন",
+      "url": "aiuniversitybd.com/gds-lab",
+      "vo": "এই ভুলগুলো নিজে হাতে ঠিক করতে আজই ফ্রি টিকেটিং ল্যাবে চেষ্টা করুন।",
+      "frames": 136
+    }
+  ]
+}

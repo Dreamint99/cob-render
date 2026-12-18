@@ -1,0 +1,197 @@
+{
+  "id": "clinic-save-s5",
+  "kind": "short",
+  "format": "short",
+  "theme": "amadeus",
+  "date": "2026-11-05",
+  "hook": [
+    "ফ্লাইটই নেওয়া হয়নি — ",
+    "ঠিক করার উপায়"
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "sub": "",
+      "vo": "ফ্লাইটই নেওয়া হয়নি   ঠিক করার উপায়। চলুন দেখি কীভাবে ঠিক করবেন।",
+      "frames": 136
+    },
+    {
+      "type": "fix",
+      "fresh": true,
+      "head": "ফ্লাইটই নেওয়া হয়নি",
+      "task": "ফ্লাইটই নেওয়া হয়নি",
+      "setup": [
+        "NM1RAHMAN/KARIM MR",
+        "AP DAC 01711000000",
+        "TKOK",
+        "RF KARIM",
+        "AN20DECDACDXB"
+      ],
+      "wrong": {
+        "cmd": "ER",
+        "rows": [
+          {
+            "k": "err",
+            "t": "NEED ITINERARY"
+          },
+          {
+            "k": "tip",
+            "t": "PNR সেভ করতে অন্তত একটা ফ্লাইট সেগমেন্ট লাগে। আগে AN আর SS করুন।"
+          }
+        ],
+        "err": true
+      },
+      "right": {
+        "cmd": "SS1Y1",
+        "rows": [
+          {
+            "t": "RP/DACAUBLAB/                (নতুন PNR - এখনো সেভ হয়নি)",
+            "k": "warn"
+          },
+          {
+            "t": "  1.RAHMAN/KARIM MR",
+            "sp": [
+              [
+                2,
+                3,
+                "num"
+              ]
+            ]
+          },
+          {
+            "t": "  2 FZ 6408  Y 20DEC S DACDXB HK1  0130 0505   E0 7M8",
+            "sp": [
+              [
+                4,
+                11,
+                "fl"
+              ],
+              [
+                15,
+                20,
+                "date"
+              ],
+              [
+                23,
+                29,
+                "city"
+              ],
+              [
+                30,
+                33,
+                "ok"
+              ]
+            ]
+          },
+          {
+            "t": "  3 AP DAC 01711000000",
+            "sp": [
+              [
+                7,
+                10,
+                "city"
+              ]
+            ]
+          },
+          {
+            "t": "  4 TK OK05NOV/DACAUBLAB"
+          }
+        ]
+      },
+      "why": "সেগমেন্ট ছাড়া PNR সেভ হয় না",
+      "vo": "অনেকেই সরাসরি ER লেখেন, কিন্তু এখানে ফ্লাইট সেগমেন্ট ছাড়া PNR সেভ হয় না। ল্যাব তাই ER-এর জায়গায় NEED ITINERARY দেখিয়েছে। সঠিক নিয়ম হলো আগে ফ্লাইট যোগ করা, তারপর ER।",
+      "after": {
+        "cmd": "ER",
+        "rows": [
+          {
+            "t": "RP/DACAUBLAB/DACAUBLAB            AA/SU  05NOV26/0900Z   LD9YT2",
+            "sp": [
+              [
+                41,
+                48,
+                "date"
+              ],
+              [
+                57,
+                63,
+                "loc"
+              ]
+            ]
+          },
+          {
+            "t": "  1.RAHMAN/KARIM MR",
+            "sp": [
+              [
+                2,
+                3,
+                "num"
+              ]
+            ]
+          },
+          {
+            "t": "  2 FZ 6408  Y 20DEC S DACDXB HK1  0130 0505   E0 7M8",
+            "sp": [
+              [
+                4,
+                11,
+                "fl"
+              ],
+              [
+                15,
+                20,
+                "date"
+              ],
+              [
+                23,
+                29,
+                "city"
+              ],
+              [
+                30,
+                33,
+                "ok"
+              ]
+            ]
+          },
+          {
+            "t": "  3 AP DAC 01711000000",
+            "sp": [
+              [
+                7,
+                10,
+                "city"
+              ]
+            ]
+          },
+          {
+            "t": "  4 TK OK05NOV/DACAUBLAB"
+          },
+          {
+            "t": "  5 SSR ADTK 1A TO FZ BY 08NOV 2359 DAC OTHERWISE WILL BE XLD",
+            "sp": [
+              [
+                25,
+                30,
+                "date"
+              ],
+              [
+                36,
+                39,
+                "city"
+              ]
+            ]
+          }
+        ]
+      },
+      "frames": 389
+    },
+    {
+      "type": "cta",
+      "head": "নিজে হাতে চালিয়ে শিখুন",
+      "sub": "টিকেটিং ল্যাবে আজই অনুশীলন করুন",
+      "url": "aiuniversitybd.com/gds-lab",
+      "vo": "নিজে হাতে চালিয়ে দেখতে চাইলে AI University-র টিকেটিং ল্যাবে আজই অনুশীলন করুন।",
+      "frames": 156
+    }
+  ]
+}

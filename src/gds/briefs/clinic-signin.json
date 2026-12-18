@@ -1,0 +1,52 @@
+{
+  "id": "clinic-signin",
+  "kind": "clinic",
+  "theme": "amadeus",
+  "signin": true,
+  "title": "সাইন-ইনের ভুল: তিন সিস্টেমে",
+  "goal": "সাইন-ইন না করে কাজ শুরু, ভুল ফরম্যাট — তিন সিস্টেমের সাইন-ইন এন্ট্রি",
+  "mistakes": [
+    {
+      "head": "সাইন-ইন না করেই কমান্ড",
+      "fresh": true,
+      "wrong": "AN20DECDACDXB",
+      "right": "JI0001AA/SU",
+      "after": "AUBLAB",
+      "why": "আগে সাইন-ইন, তারপর কাজ"
+    },
+    {
+      "head": "Amadeus: ডিউটি কোড নেই",
+      "fresh": true,
+      "wrong": "JI0001AA",
+      "right": "JI0001AA/SU",
+      "why": "সাইন + / + ডিউটি কোড",
+      "setup": [
+        "JO"
+      ]
+    },
+    {
+      "head": "Sabre: এজেন্ট নম্বর অসম্পূর্ণ",
+      "fresh": true,
+      "theme": "sabre",
+      "setup": [
+        "AUBLAB",
+        "JO"
+      ],
+      "wrong": "SI*12",
+      "right": "SI*1234",
+      "why": "SI * পুরো এজেন্ট নম্বর"
+    },
+    {
+      "head": "Galileo: স্ল্যাশ বাদ",
+      "fresh": true,
+      "theme": "galileo",
+      "setup": [
+        "AUBLAB",
+        "JO"
+      ],
+      "wrong": "SONZAB",
+      "right": "SON/ZAB",
+      "why": "SON / এজেন্ট সাইন"
+    }
+  ]
+}

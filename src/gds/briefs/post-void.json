@@ -1,0 +1,39 @@
+{
+  "id": "post-void",
+  "kind": "walkthrough",
+  "theme": "amadeus",
+  "title": "টিকিট ভয়েড: একই দিনে ভুল টিকিট বাতিল",
+  "goal": "ইস্যু করা টিকিট একই দিনে ভয়েড করা: FA লাইন চেনা, TRDC, তারপর PNR-এ কী বদলায়",
+  "parts": [
+    {
+      "task": "সদ্য ইস্যু করা টিকিট ভয়েড",
+      "setup": [
+        "AN20DECDACDXB",
+        "SS1Y1",
+        "NM1RAHMAN/KARIM MR",
+        "AP DAC 01711000000",
+        "TKOK",
+        "RF KARIM",
+        "ER",
+        "FXP",
+        "FPCASH",
+        "ER",
+        "TTP"
+      ],
+      "steps": [
+        {
+          "cmd": "RT",
+          "note": "PNR খুলি — FA লাইন কোনটা?"
+        },
+        {
+          "cmd": "TRDC/L5",
+          "note": "FA লাইন ধরে ভয়েড"
+        },
+        {
+          "cmd": "RT",
+          "note": "ভয়েডের পর PNR"
+        }
+      ]
+    }
+  ]
+}

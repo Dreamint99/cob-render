@@ -1,0 +1,506 @@
+{
+  "id": "se2-c7-5",
+  "course": "এসএসসি English 2nd Paper (Grammar)",
+  "chapter": "The Adverb",
+  "lessonNo": "পাঠ ৫",
+  "title": "Adverbial — সব ধরনের ক্রিয়াবিশেষণ (Purpose ও Clause সহ)",
+  "next": "অধ্যায়ের যাচাই ও সৃজনশীল অনুশীলন",
+  "checks": [
+    [
+      "4 + 1",
+      5,
+      "বাক্যাংশ/শব্দের গণনা নয়; পরিবর্তে নিচে গণনা-যোগ্য উদাহরণ"
+    ],
+    [
+      "2 * 2",
+      4,
+      "নমুনা হিসাব"
+    ]
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "ভাবো তো…",
+      "q": "\"I went home\" — কেন গেলাম? কখন? কীভাবে?",
+      "stage": {
+        "zoom": 1.35,
+        "lanes": [
+          560
+        ],
+        "ground": "road",
+        "ents": [
+          {
+            "id": "p1",
+            "kind": "person",
+            "x": 520,
+            "y": 560,
+            "label": "আমি"
+          },
+          {
+            "id": "h1",
+            "kind": "home",
+            "x": 1080,
+            "y": 540,
+            "label": "বাড়ি"
+          }
+        ]
+      },
+      "vo": "ধরো, তুমি বললে, আমি বাড়ি গেলাম। কেন গেলে? কখন? কীভাবে? এই প্রশ্নগুলোর উত্তর যে শব্দ বা শব্দগুচ্ছ দেয়, সেটাই আজকের বিষয় — ক্রিয়াবিশেষণ, বা ইংরেজিতে Adverbial।",
+      "frames": 412
+    },
+    {
+      "type": "title",
+      "kicker": "Grammar · অধ্যায় ৭ · The Adverb",
+      "title": "Adverbial",
+      "formula": "Adverb + Adverbial phrase + Adverbial clause",
+      "sub": "সব ধরনের ক্রিয়া-সংশোধক এক ছাতার নিচে",
+      "vo": "আজকের পাঠ Adverbial। এক শব্দের adverb, কয়েক শব্দের phrase, আর পূর্ণ clause — সবই যখন ক্রিয়াকে সংশোধন করে, তখন সবাই Adverbial।",
+      "frames": 344
+    },
+    {
+      "type": "predict",
+      "q": "\"She studies hard to pass the exam.\" — \"to pass the exam\" কী?",
+      "o": [
+        "Adverb of manner",
+        "Adverbial of purpose",
+        "Adjective phrase"
+      ],
+      "a": 1,
+      "hold": 120,
+      "vo": "আগে নিজে ভাবো। \"to pass the exam\" কেন পড়ে? উদ্দেশ্য বলছে, না কীভাবে বলছে? একটা বেছে নাও।",
+      "frames": 230
+    },
+    {
+      "type": "table",
+      "head": "তিন রূপ, একই কাজ",
+      "cols": [
+        "রূপ",
+        "উদাহরণ",
+        "কাজ"
+      ],
+      "rows": [
+        [
+          "Adverb (শব্দ)",
+          "He runs fast.",
+          "ক্রিয়া সংশোধন"
+        ],
+        [
+          "Adverbial phrase",
+          "He runs with great speed.",
+          "ক্রিয়া সংশোধন"
+        ],
+        [
+          "Adverbial clause",
+          "He runs when the bell rings.",
+          "ক্রিয়া সংশোধন"
+        ]
+      ],
+      "hlCol": 2,
+      "note": "সব adverb হলো adverbial, কিন্তু সব adverbial adverb নয়।",
+      "vo": "দেখো, তিনটা বাক্যেই একই কাজ হচ্ছে — runs কে সংশোধন। প্রথমটা এক শব্দ, দ্বিতীয়টা কয়েক শব্দের phrase, তৃতীয়টা একটা পূর্ণ clause। তিনটাই Adverbial।",
+      "frames": 384
+    },
+    {
+      "type": "table",
+      "head": "Adverbial of Purpose — কেন?",
+      "cols": [
+        "বাক্য",
+        "উদ্দেশ্য-বাচক অংশ"
+      ],
+      "rows": [
+        [
+          "I went home to take rest.",
+          "to take rest"
+        ],
+        [
+          "He is going abroad for higher studies.",
+          "for higher studies"
+        ],
+        [
+          "They jumped into the pond to save the child.",
+          "to save the child"
+        ]
+      ],
+      "hlCol": 1,
+      "vo": "কেন গেলাম? বিশ্রাম নিতে। এই \"কেন\" উত্তরের অংশটাই Adverbial of Purpose। to বা for দিয়ে শুরু হয়। মনে রেখো, to save the child বলে উদ্দেশ্য, তাই এটা ক্রিয়াকে সংশোধন করছে।",
+      "frames": 418
+    },
+    {
+      "type": "steps",
+      "head": "Adverbial Clause — একটা পূর্ণ বাক্যের ভূমিকা",
+      "given": "I shall go home after he comes.",
+      "lines": [
+        {
+          "t": "মূল বাক্য: I shall go home.",
+          "why": "প্রধান খণ্ডবাক্য"
+        },
+        {
+          "t": "after he comes",
+          "why": "কখন? — সময়-বাচক খণ্ডবাক্য"
+        },
+        {
+          "t": "তাই: [g:Adverbial clause of time]",
+          "why": "একটা পূর্ণ বাক্য, তবু ক্রিয়াকে সংশোধন করছে"
+        }
+      ],
+      "vo": "এখানে after he comes-এর নিজের কর্তা আর ক্রিয়া আছে — তাই এটা clause। কিন্তু সে go-কে সংশোধন করছে, কখন যাব বলছে। তাই এটাও Adverbial।",
+      "frames": 326
+    },
+    {
+      "type": "compare",
+      "head": "Adverbial clause-এর কয়েকটা ধরন",
+      "left": {
+        "title": "অধীনস্থ খণ্ডবাক্য",
+        "items": [
+          "after / before — সময়",
+          "because — কারণ",
+          "wherever — স্থান"
+        ],
+        "tone": "plain"
+      },
+      "right": {
+        "title": "উদাহরণ",
+        "items": [
+          "before she was 18",
+          "because the weather was foggy",
+          "wherever you like"
+        ],
+        "tone": "good"
+      },
+      "vo": "বাঁদিকে সংযোজক শব্দ, ডানদিকে উদাহরণ। before সময়, because কারণ, wherever স্থান বোঝায়। এরা সবাই মূল ক্রিয়াকে ব্যাখ্যা করে।",
+      "frames": 346
+    },
+    {
+      "type": "mistake",
+      "head": "সাবধান!",
+      "wrong": "Adverbial মানেই এক শব্দের adverb",
+      "right": "[g:Adverbial = শব্দ, phrase বা clause]",
+      "why": "ক্রিয়াকে সংশোধন করাই আসল পরিচয়, রূপ নয়",
+      "vo": "অনেকে ভাবে Adverbial মানে শুধু একটা শব্দ। ভুল। শব্দ, শব্দগুচ্ছ, এমনকি পূর্ণ খণ্ডবাক্যও যদি ক্রিয়াকে সংশোধন করে, তাহলে সেটা Adverbial।",
+      "frames": 360
+    },
+    {
+      "type": "cards",
+      "head": "মনে রাখার চাবি",
+      "cards": [
+        {
+          "front": "কখন?",
+          "sub": "When",
+          "icon": "clock",
+          "back": "time — yesterday, after he comes",
+          "c": "b"
+        },
+        {
+          "front": "কোথায়?",
+          "sub": "Where",
+          "icon": "pin",
+          "back": "place — here, in an apartment",
+          "c": "g"
+        },
+        {
+          "front": "কেন?",
+          "sub": "Why",
+          "icon": "question",
+          "back": "purpose — to save, for studies",
+          "c": "p"
+        },
+        {
+          "front": "কীভাবে?",
+          "sub": "How",
+          "icon": "gear",
+          "back": "manner — loudly, in an amicable way",
+          "c": "o"
+        }
+      ],
+      "vo": "একটা সহজ চাবি: প্রশ্ন করো। কখন, কোথায়, কেন, কীভাবে। যে অংশ এই প্রশ্নের উত্তর দেয়, সেটাই Adverbial।",
+      "frames": 284
+    },
+    {
+      "type": "steps",
+      "head": "অনুশীলন — বিশ্লেষণ",
+      "given": "The girl had been married off before she was 18.",
+      "lines": [
+        {
+          "t": "ক্রিয়া: had been married off",
+          "why": "কী হলো?"
+        },
+        {
+          "t": "before she was 18",
+          "why": "কখন? → সময়-বাচক clause"
+        },
+        {
+          "t": "উত্তর: [g:Adverbial of time (clause)]"
+        }
+      ],
+      "vo": "এবার নিজে চেনো। কী হলো? বিয়ে হয়ে গেল। কখন? আঠারো বছরের আগে। আঠারো বছরের আগে কথাটা একটা clause, তাই সময়-বাচক Adverbial clause।",
+      "frames": 333
+    },
+    {
+      "type": "quizQ",
+      "q": "\"He speaks loudly.\" — loudly কী ধরনের Adverbial?",
+      "o": [
+        "Adverbial of time",
+        "Adverbial of manner",
+        "Adverbial of place",
+        "Adverbial of purpose"
+      ],
+      "a": 1,
+      "hold": 150,
+      "vo": "এবার তোমার পালা। loudly কীভাবে বলছে? ভাবো, তারপর উত্তর বেছে নাও।",
+      "frames": 158
+    },
+    {
+      "type": "quizA",
+      "q": "\"He speaks loudly.\" — loudly কী ধরনের Adverbial?",
+      "o": [
+        "Adverbial of time",
+        "Adverbial of manner",
+        "Adverbial of place",
+        "Adverbial of purpose"
+      ],
+      "a": 1,
+      "ex": "loudly = কীভাবে কথা বলে → manner",
+      "vo": "সঠিক উত্তর খ, Adverbial of manner। loudly কীভাবে বলা হচ্ছে তা বোঝায়। কখন বা কোথায় বোঝালে অন্য ধরন হতো।",
+      "frames": 285
+    },
+    {
+      "type": "recap",
+      "items": [
+        "Adverbial = ক্রিয়াকে সংশোধনকারী যেকোনো অংশ",
+        "রূপ তিনটা: শব্দ, phrase, clause",
+        "ধরন: time, place, manner, frequency, purpose",
+        "প্রশ্ন করো: কখন, কোথায়, কেন, কীভাবে?"
+      ],
+      "vo": "মনে রাখো: Adverbial হলো ক্রিয়ার সংশোধক। শব্দ, phrase বা clause যা-ই হোক। প্রশ্ন করো, উত্তর যে অংশ দেয়, সেটাই Adverbial।",
+      "frames": 317
+    },
+    {
+      "type": "outro",
+      "head": "পরের পাঠ: অধ্যায়ের যাচাই ও সৃজনশীল অনুশীলন",
+      "vo": "পরের পাঠে পুরো অধ্যায় যাচাই করব, আর সৃজনশীল প্রশ্নের অনুশীলন। প্রস্তুত থাকো।",
+      "frames": 171
+    }
+  ],
+  "page": {
+    "lede": "এই পাঠ শেষে তুমি শব্দ, phrase ও clause — সবই Adverbial হিসেবে চিনতে ও ব্যবহার করতে পারবে।",
+    "explain": [
+      "Adverbial হলো এমন একটি শব্দ, শব্দগুচ্ছ বা খণ্ডবাক্য যা বাক্যের ক্রিয়াকে সংশোধন করে। ক্রিয়া কখন, কোথায়, কীভাবে, কেন ঘটছে — তা বোঝায়।",
+      "সব adverb হলো adverbial, কিন্তু সব adverbial শুধু adverb নয়। Adverbial phrase ও adverbial clause-ও এর অন্তর্ভুক্ত।",
+      "Adverbial of purpose সাধারণত to বা for দিয়ে শুরু হয় এবং 'কেন' প্রশ্নের উত্তর দেয়।",
+      "Adverbial clause একটি অধীনস্থ খণ্ডবাক্য; এর নিজের কর্তা ও ক্রিয়া থাকে, কিন্তু মূল বাক্যের ক্রিয়াকে সংশোধন করে।"
+    ],
+    "terms": [
+      {
+        "t": "Adverbial",
+        "d": "ক্রিয়াকে সংশোধন করে এমন শব্দ, শব্দগুচ্ছ বা খণ্ডবাক্য।"
+      },
+      {
+        "t": "Adverbial phrase",
+        "d": "একাধিক শব্দের গুচ্ছ যা একসাথে ক্রিয়ার সংশোধক হিসেবে কাজ করে।"
+      },
+      {
+        "t": "Adverbial clause",
+        "d": "নিজস্ব কর্তা-ক্রিয়াযুক্ত অধীনস্থ খণ্ডবাক্য, যা ক্রিয়াকে সংশোধন করে।"
+      },
+      {
+        "t": "Adverbial of purpose",
+        "d": "কোন উদ্দেশ্যে কাজটি করা হচ্ছে, তা বোঝায়।"
+      }
+    ],
+    "formulas": [],
+    "examples": [
+      {
+        "q": "Identify: \"You can sit wherever you like.\"",
+        "steps": [
+          "কী? sit",
+          "কোথায়? wherever you like → স্থান-বাচক clause"
+        ],
+        "ans": "Adverbial clause of place"
+      },
+      {
+        "q": "Identify: \"The flight was delayed because the weather was foggy.\"",
+        "steps": [
+          "কেন delayed? → because the weather was foggy",
+          "কারণ বোঝাচ্ছে → clause"
+        ],
+        "ans": "Adverbial clause of cause"
+      }
+    ],
+    "tips": [
+      "প্রশ্ন করো: কখন, কোথায়, কেন, কীভাবে? উত্তর যে অংশ দেয়, সেটাই Adverbial।",
+      "to বা for দিয়ে শুরু হলে প্রায়ই purpose-এর Adverbial।",
+      "কমন ভুল: Adverbial মানেই এক শব্দ — এটা ভুল; phrase ও clause-ও Adverbial।"
+    ],
+    "story": {
+      "title": "একটা ছোট্ট গল্প",
+      "kind": "fiction",
+      "text": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। রহিম ভোরে উঠে দ্রুত স্কুলে গেল, কারণ আজ পরীক্ষা ছিল। সে ক্লাসরুমে বসে পড়া মনে করল, যাতে ভালো ফল হয়। গল্পটা শুনে বোঝা যায়, কখন, কেন, কীভাবে — প্রতিটা প্রশ্নের উত্তরই আলাদা অংশ হয়ে এসেছে। এই অংশগুলোই Adverbial।",
+      "lesson": "গল্পের 'কারণ', 'কীভাবে', 'কখন' — এই প্রশ্নের উত্তরগুলো যেমন ক্রিয়াকে ব্যাখ্যা করে, তেমনি Adverbial-ও ক্রিয়াকে সংশোধন করে।",
+      "source": "কাল্পনিক গল্প"
+    },
+    "mcq": [
+      {
+        "q": "\"I shall go home after he comes.\" — after he comes কী?",
+        "o": [
+          "Adverbial of time",
+          "Adverbial of place",
+          "Adverbial of manner",
+          "Adjective clause"
+        ],
+        "a": 0,
+        "ex": "কখন যাব? → সময়-বাচক clause"
+      },
+      {
+        "q": "\"They jumped into the pond to save the child.\" — to save the child কী?",
+        "o": [
+          "Adverbial of manner",
+          "Adverbial of purpose",
+          "Adverbial of place",
+          "Noun phrase"
+        ],
+        "a": 1,
+        "ex": "কেন ঝাঁপ দিল? → উদ্দেশ্য"
+      },
+      {
+        "q": "\"He speaks loudly.\" — loudly কী?",
+        "o": [
+          "Adverb of time",
+          "Adverb of manner",
+          "Adverb of frequency",
+          "Adjective"
+        ],
+        "a": 1,
+        "ex": "কীভাবে কথা বলে → manner"
+      },
+      {
+        "q": "Which is an Adverbial clause of reason?",
+        "o": [
+          "He came early.",
+          "He came because it was raining.",
+          "He is tall.",
+          "The boy who came."
+        ],
+        "a": 1,
+        "ex": "because দিয়ে কারণ বোঝানো clause"
+      }
+    ],
+    "multi": [
+      {
+        "stmts": [
+          "Adverbial শুধু এক শব্দের হয়।",
+          "Adverbial phrase ক্রিয়াকে সংশোধন করে।",
+          "Adverbial clause-এর নিজস্ব কর্তা-ক্রিয়া থাকে।"
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও ii",
+          "i ও iii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "a": 2,
+        "ex": "i ভুল, ii ও iii সঠিক"
+      },
+      {
+        "stmts": [
+          "to save the child — purpose-এর Adverbial।",
+          "wherever you like — manner-এর Adverbial।",
+          "before she was 18 — time-এর Adverbial clause।"
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও ii",
+          "i ও iii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "a": 1,
+        "ex": "ii ভুল — wherever স্থান বোঝায়"
+      }
+    ],
+    "shared": {
+      "stem": "Rahim went to school early to take the exam. He studied hard because he wanted good marks. He reached the classroom before the bell rang.",
+      "items": [
+        {
+          "q": "\"to take the exam\" কী?",
+          "o": [
+            "Adverbial of purpose",
+            "Adverbial of manner",
+            "Adverbial of time",
+            "Adverbial of frequency"
+          ],
+          "a": 0,
+          "ex": "কেন আগে গেল? পরীক্ষা দিতে → উদ্দেশ্য"
+        },
+        {
+          "q": "\"before the bell rang\" কী?",
+          "o": [
+            "Adverbial of place",
+            "Adverbial of purpose",
+            "Adverbial clause of time",
+            "Adverb of degree"
+          ],
+          "a": 2,
+          "ex": "কখন পৌঁছাল? ঘণ্টা বাজার আগে → সময়-বাচক clause"
+        }
+      ]
+    },
+    "cq": {
+      "stem": "রিনা প্রতিদিন সকালে পড়তে বসে, কারণ তার পরীক্ষা সামনে। সে বাড়ির ছাদে বসে মন দিয়ে পড়ে, যাতে মনোযোগ নষ্ট না হয়।",
+      "parts": [
+        {
+          "k": "ক",
+          "q": "Adverbial কী?",
+          "marks": 1,
+          "ans": "ক্রিয়াকে সংশোধনকারী শব্দ, শব্দগুচ্ছ বা খণ্ডবাক্য।"
+        },
+        {
+          "k": "খ",
+          "q": "'because her exam is near' কোন ধরনের Adverbial? ব্যাখ্যা করো।",
+          "marks": 2,
+          "ans": "Adverbial clause of reason — কেন পড়ে তা বোঝায়।"
+        },
+        {
+          "k": "গ",
+          "q": "'to keep her concentration' কোন ধরনের Adverbial? উদাহরণসহ দেখাও।",
+          "marks": 3,
+          "ans": "Adverbial of purpose। উদাহরণ: 'to keep her concentration' — উদ্দেশ্য বোঝায়।"
+        },
+        {
+          "k": "ঘ",
+          "q": "উদ্দীপকের তিনটি Adverbial চিহ্নিত করে তাদের ধরন বিশ্লেষণ করো।",
+          "marks": 4,
+          "ans": "কখন (সকালে) — time; কেন (because…) — reason; কেন (to…) — purpose। তিনটিই ক্রিয়াকে সংশোধন করে।"
+        }
+      ]
+    },
+    "diag": [
+      {
+        "q": "Adverbial কোন অংশকে সংশোধন করে?",
+        "o": [
+          "বিশেষ্য",
+          "ক্রিয়া",
+          "সর্বনাম",
+          "অব্যয়"
+        ],
+        "a": 1,
+        "ex": "Adverbial মূলত ক্রিয়াকে সংশোধন করে"
+      },
+      {
+        "q": "\"He came because it was raining.\" — because it was raining কী?",
+        "o": [
+          "Adverbial clause of reason",
+          "Adjective clause",
+          "Noun clause",
+          "Adverb of time"
+        ],
+        "a": 0,
+        "ex": "কারণ বোঝানো clause"
+      }
+    ]
+  },
+  "review": {
+    "checks_failed": [],
+    "blind": []
+  }
+}

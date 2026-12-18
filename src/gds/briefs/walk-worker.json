@@ -1,0 +1,80 @@
+{
+  "id": "walk-worker",
+  "kind": "walkthrough",
+  "theme": "amadeus",
+  "title": "প্রবাসী কর্মীর ওয়ান-ওয়ে টিকিট: DOCS, খাবার আর ব্যাগেজ নোট",
+  "goal": "গালফগামী কর্মীর ওয়ান-ওয়ে বুকিং: পাসপোর্টের তথ্য (DOCS), মোবাইল (CTCM), খাবার, ব্যাগেজ নিয়ে নোট, তারপর টিকিট",
+  "receipt": true,
+  "parts": [
+    {
+      "task": "ঢাকা → রিয়াদ · ওয়ান-ওয়ে · একজন কর্মী",
+      "steps": [
+        {
+          "cmd": "AN20DECDACRUH",
+          "note": "ফ্লাইট খুঁজি"
+        },
+        {
+          "cmd": "SS1Y1",
+          "note": "সিট নিই"
+        },
+        {
+          "cmd": "NM1HOSSAIN/JAMAL MR",
+          "note": "পাসপোর্টের বানানে নাম"
+        },
+        {
+          "cmd": "AP DAC 01711000000",
+          "note": "ফোন"
+        },
+        {
+          "cmd": "SR DOCS SV HK1-P-BGD-A01234567-BGD-15MAR90-M-20JAN30-HOSSAIN-JAMAL/P1",
+          "note": "পাসপোর্টের তথ্য (DOCS)"
+        },
+        {
+          "cmd": "SR CTCM SV HK1-8801711000000/P1",
+          "note": "যাত্রীর মোবাইল এয়ারলাইনকে"
+        },
+        {
+          "cmd": "SR MOML/P1",
+          "note": "মুসলিম মিল"
+        },
+        {
+          "cmd": "RM BAGGAGE AS PER TICKET - PAX INFORMED",
+          "note": "ব্যাগেজ নিয়ে নিজেদের নোট"
+        },
+        {
+          "cmd": "TKOK",
+          "note": "টিকেটিং"
+        },
+        {
+          "cmd": "RF JAMAL",
+          "note": "রিসিভড ফ্রম"
+        },
+        {
+          "cmd": "ER",
+          "note": "PNR সেভ"
+        }
+      ]
+    },
+    {
+      "task": "ভাড়া, পেমেন্ট ও টিকিট",
+      "steps": [
+        {
+          "cmd": "FXP",
+          "note": "ভাড়া"
+        },
+        {
+          "cmd": "FPCASH",
+          "note": "পেমেন্ট"
+        },
+        {
+          "cmd": "ER",
+          "note": "সেভ"
+        },
+        {
+          "cmd": "TTP",
+          "note": "টিকিট ইস্যু"
+        }
+      ]
+    }
+  ]
+}

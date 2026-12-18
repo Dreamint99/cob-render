@@ -1,0 +1,43 @@
+{
+  "id": "seat-map",
+  "kind": "walkthrough",
+  "theme": "amadeus",
+  "title": "সিট ম্যাপ দেখা ও সিট বরাদ্দ",
+  "goal": "সিট ম্যাপ পড়া, যাত্রীর পছন্দের সিট দেওয়া, PNR-এ সিট দেখা",
+  "parts": [
+    {
+      "task": "সিট ম্যাপ → সিট বরাদ্দ",
+      "setup": [
+        "AN20DECDACDXB",
+        "SS1Y1",
+        "NM1RAHMAN/KARIM MR",
+        "AP DAC 01711000000",
+        "TKOK",
+        "RF KARIM",
+        "ER"
+      ],
+      "steps": [
+        {
+          "cmd": "SM1",
+          "note": "সেগমেন্ট ১-এর সিট ম্যাপ"
+        },
+        {
+          "cmd": "ST/17C/P1/S1",
+          "note": "১৭সি সিট যাত্রী ১-কে"
+        },
+        {
+          "cmd": "RF KARIM",
+          "note": "রিসিভড ফ্রম"
+        },
+        {
+          "cmd": "ER",
+          "note": "সেভ"
+        },
+        {
+          "cmd": "SM1",
+          "note": "ম্যাপে এখন নিজের সিট"
+        }
+      ]
+    }
+  ]
+}

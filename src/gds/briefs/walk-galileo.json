@@ -1,0 +1,72 @@
+{
+  "id": "walk-galileo",
+  "kind": "walkthrough",
+  "theme": "galileo",
+  "signin": true,
+  "title": "Galileo: সাইন-ইন থেকে ই-টিকিট — এক টানে",
+  "goal": "একই বুকিং Galileo-র নিজস্ব এন্ট্রি দিয়ে",
+  "receipt": true,
+  "parts": [
+    {
+      "task": "Galileo · ঢাকা → দুবাই · ২০ ডিসেম্বর",
+      "steps": [
+        {
+          "cmd": "SON/ZAB",
+          "note": "সাইন-ইন"
+        },
+        {
+          "cmd": "AUBLAB",
+          "note": "পাসওয়ার্ড"
+        },
+        {
+          "cmd": "A20DECDACDXB",
+          "note": "অ্যাভেইলেবিলিটি"
+        },
+        {
+          "cmd": "N1Y1",
+          "note": "সিট নিই"
+        },
+        {
+          "cmd": "N.RAHMAN/KARIM MR",
+          "note": "নাম"
+        },
+        {
+          "cmd": "P.DACT*01711000000",
+          "note": "ফোন"
+        },
+        {
+          "cmd": "T.TAU/20NOV",
+          "note": "টিকেটিং টাইম লিমিট"
+        },
+        {
+          "cmd": "R.KARIM",
+          "note": "রিসিভড ফ্রম"
+        },
+        {
+          "cmd": "ER",
+          "note": "PNR সেভ"
+        },
+        {
+          "cmd": "FQ",
+          "note": "ভাড়া"
+        },
+        {
+          "cmd": "F-CASH",
+          "note": "পেমেন্ট"
+        },
+        {
+          "cmd": "ER",
+          "note": "আবার সেভ"
+        },
+        {
+          "cmd": "TKP",
+          "note": "টিকিট ইস্যু"
+        },
+        {
+          "cmd": "ITR",
+          "note": "ই-টিকিট রসিদ"
+        }
+      ]
+    }
+  ]
+}

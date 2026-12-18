@@ -1,0 +1,56 @@
+{
+  "id": "post-reissue",
+  "kind": "walkthrough",
+  "theme": "amadeus",
+  "title": "তারিখ বদল: টিকিট রিইস্যু",
+  "goal": "যাত্রী তারিখ বদলাতে চান: সেগমেন্ট রিবুক, নতুন ভাড়া, রিইস্যু",
+  "receipt": true,
+  "parts": [
+    {
+      "task": "২০ ডিসেম্বর → ২৫ ডিসেম্বর",
+      "setup": [
+        "AN20DECDACDXB",
+        "SS1Y1",
+        "NM1RAHMAN/KARIM MR",
+        "AP DAC 01711000000",
+        "TKOK",
+        "RF KARIM",
+        "ER",
+        "FXP",
+        "FPCASH",
+        "ER",
+        "TTP"
+      ],
+      "steps": [
+        {
+          "cmd": "RT",
+          "note": "পুরোনো টিকিটসহ PNR"
+        },
+        {
+          "cmd": "SB25DEC1",
+          "note": "সেগমেন্ট ১ নতুন তারিখে"
+        },
+        {
+          "cmd": "FXQ",
+          "note": "রিইস্যুর ভাড়া হিসাব"
+        },
+        {
+          "cmd": "RF KARIM",
+          "note": "রিসিভড ফ্রম"
+        },
+        {
+          "cmd": "ER",
+          "note": "সেভ"
+        },
+        {
+          "cmd": "TTP",
+          "note": "নতুন টিকিট"
+        },
+        {
+          "cmd": "RT",
+          "note": "নতুন টিকিট নম্বর"
+        }
+      ]
+    }
+  ]
+}

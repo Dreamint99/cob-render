@@ -1,0 +1,1701 @@
+{
+ "id": "baric",
+ "title": "THE FIRST SPARK",
+ "voice": {
+  "ref": "fd176117735446968cca7911ee4da42b",
+  "speed": 1.0,
+  "name": "DEEP STORY (fish.audio library voice)"
+ },
+ "seq": [
+  {
+   "t": "hold",
+   "dur": 4.0,
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "DECEMBER 12, 2026 · 3:14 AM",
+      "BARIČ, SERBIA"
+     ],
+     "w": 1,
+     "sfx": [
+      {
+       "src": "subhum",
+       "vol": 0.35
+      }
+     ]
+    }
+   ],
+   "id": "open",
+   "chapter": "Cold open"
+  },
+  {
+   "t": "vo",
+   "id": "o01",
+   "text": "At fourteen minutes past three on a Saturday morning, the fire brigade in Belgrade got a call. Something was wrong in Block A of a factory in Barič, a small town on the city's edge. Block A was where explosives were dried.",
+   "shots": [
+    {
+     "k": "clip",
+     "v": "ai_01pp",
+     "ss": 0.0,
+     "w": 1.2,
+     "rate": 0.7,
+     "kb": [
+      [
+       1.18,
+       0.6,
+       0.45
+      ],
+      [
+       1.05,
+       0.4,
+       0.52
+      ]
+     ],
+     "grade": "none",
+     "steady": true,
+     "label": "AI RECONSTRUCTION",
+     "credit": "AI reconstruction · not real footage"
+    },
+    {
+     "k": "clip",
+     "v": "ai_03pp",
+     "ss": 0.0,
+     "w": 1,
+     "rate": 0.7,
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.6
+      ],
+      [
+       1.17,
+       0.5,
+       0.42
+      ]
+     ],
+     "grade": "none",
+     "steady": true,
+     "label": "AI RECONSTRUCTION",
+     "credit": "AI reconstruction · not real footage"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o02",
+   "text": "Firefighters were on their way within minutes. Twenty four minutes after that first call, seismographs across Serbia picked up a shock. Then another. And another.",
+   "shots": [
+    {
+     "k": "clip",
+     "v": "ai_01pp",
+     "ss": 3.5,
+     "w": 1,
+     "rate": 0.7,
+     "kb": [
+      [
+       1.16,
+       0.4,
+       0.45
+      ],
+      [
+       1.05,
+       0.6,
+       0.55
+      ]
+     ],
+     "grade": "none",
+     "steady": true,
+     "label": "AI RECONSTRUCTION",
+     "credit": "AI reconstruction · not real footage"
+    },
+    {
+     "k": "clip",
+     "v": "ai_08pp",
+     "ss": 0.0,
+     "w": 1,
+     "rate": 0.7,
+     "kb": [
+      [
+       1.04,
+       0.42,
+       0.52
+      ],
+      [
+       1.18,
+       0.58,
+       0.46
+      ]
+     ],
+     "grade": "none",
+     "steady": true,
+     "label": "AI RECONSTRUCTION",
+     "credit": "AI reconstruction · not real footage",
+     "sfx": [
+      {
+       "src": "boom1_far",
+       "vol": 0.5,
+       "at": 2.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "hold",
+   "dur": 3.0,
+   "shots": [
+    {
+     "k": "clip",
+     "v": "ai_02pp",
+     "ss": 1.0,
+     "w": 1,
+     "rate": 0.6,
+     "kb": [
+      [
+       1.18,
+       0.6,
+       0.45
+      ],
+      [
+       1.05,
+       0.4,
+       0.52
+      ]
+     ],
+     "grade": "none",
+     "steady": true,
+     "label": "AI RECONSTRUCTION",
+     "credit": "AI reconstruction · not real footage",
+     "sfx": [
+      {
+       "src": "boom_hit",
+       "vol": 0.7,
+       "at": 0.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o03",
+   "text": "In fifteen minutes, more than ten detonations. The strongest registered as a magnitude two point eight earthquake. The fireball was seen, and heard, across the border in Romania.",
+   "shots": [
+    {
+     "k": "stat",
+     "sub": "detonations in fifteen minutes · Seismological Survey of Serbia",
+     "w": 1,
+     "n": 10,
+     "pre": ">"
+    },
+    {
+     "k": "map",
+     "cam": [
+      [
+       20.6,
+       44.9,
+       160
+      ],
+      [
+       20.8,
+       45.2,
+       110
+      ]
+     ],
+     "w": 1,
+     "geo": "world",
+     "relief": false,
+     "kx": 0.71,
+     "pins": [
+      {
+       "ll": [
+        20.262,
+        44.657
+       ],
+       "name": "Barič",
+       "sub": "3:38 AM",
+       "at": 0.05,
+       "red": true
+      },
+      {
+       "ll": [
+        20.46,
+        44.81
+       ],
+       "name": "Belgrade",
+       "at": 0.2
+      },
+      {
+       "ll": [
+        21.23,
+        45.75
+       ],
+       "name": "Timișoara, Romania",
+       "at": 0.45
+      }
+     ],
+     "routes": [
+      {
+       "pts": [
+        [
+         20.262,
+         44.657
+        ],
+        [
+         21.23,
+         45.75
+        ]
+       ],
+       "at": 0.4,
+       "d": 0.4
+      }
+     ],
+     "sfx": "whoosh"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o04",
+   "text": "By sunrise, fourteen people were dead. More than seventeen hundred had been hurt. And the question every Serbian was asking had no answer. Was this an accident? Or was it something else?",
+   "shots": [
+    {
+     "k": "stat",
+     "sub": "people killed",
+     "w": 1,
+     "n": 14,
+     "red": true
+    },
+    {
+     "k": "stat",
+     "sub": "treated for injuries",
+     "w": 1,
+     "n": 1700,
+     "pre": ">"
+    },
+    {
+     "k": "clip",
+     "v": "ai_06pp",
+     "ss": 0.0,
+     "w": 1.2,
+     "rate": 0.7,
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.6
+      ],
+      [
+       1.17,
+       0.5,
+       0.42
+      ]
+     ],
+     "grade": "none",
+     "steady": true,
+     "label": "AI RECONSTRUCTION",
+     "credit": "AI reconstruction · not real footage"
+    }
+   ]
+  },
+  {
+   "t": "hold",
+   "dur": 7.0,
+   "shots": [
+    {
+     "k": "title",
+     "title": "THE FIRST SPARK",
+     "sub": "The night a Serbian explosives factory exploded",
+     "sfx": [
+      {
+       "src": "boom_hit",
+       "vol": 0.6,
+       "at": 0.3
+      },
+      {
+       "src": "riser",
+       "vol": 0.25,
+       "at": 0
+      }
+     ]
+    }
+   ],
+   "id": "title"
+  },
+  {
+   "t": "hold",
+   "id": "ch1",
+   "dur": 5.0,
+   "chapter": "The Factory",
+   "shots": [
+    {
+     "k": "card",
+     "kicker": "Chapter One",
+     "title": "The Factory",
+     "sfx": [
+      {
+       "src": "boom_hit",
+       "vol": 0.5,
+       "at": 0.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o05",
+   "text": "The factory is called Prva Iskra. In Serbian, it means The First Spark. It sits in Barič, a town of around six thousand people, roughly twenty to thirty kilometres southwest of central Belgrade.",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       20.6,
+       44.6,
+       260
+      ],
+      [
+       20.36,
+       44.73,
+       1500
+      ]
+     ],
+     "w": 1.4,
+     "geo": "world",
+     "relief": false,
+     "kx": 0.71,
+     "pins": [
+      {
+       "ll": [
+        20.46,
+        44.81
+       ],
+       "name": "Belgrade",
+       "at": 0.1
+      },
+      {
+       "ll": [
+        20.262,
+        44.657
+       ],
+       "name": "Barič",
+       "sub": "Prva Iskra",
+       "at": 0.35,
+       "red": true
+      },
+      {
+       "ll": [
+        20.2,
+        44.655
+       ],
+       "name": "Obrenovac",
+       "at": 0.55,
+       "side": "l"
+      }
+     ],
+     "routes": [
+      {
+       "pts": [
+        [
+         20.46,
+         44.81
+        ],
+        [
+         20.262,
+         44.657
+        ]
+       ],
+       "at": 0.3,
+       "d": 0.4
+      }
+     ],
+     "sfx": "whoosh"
+    },
+    {
+     "k": "clip",
+     "v": "ai_01pp",
+     "ss": 1.0,
+     "w": 1,
+     "rate": 0.7,
+     "kb": [
+      [
+       1.16,
+       0.4,
+       0.45
+      ],
+      [
+       1.05,
+       0.6,
+       0.55
+      ]
+     ],
+     "grade": "none",
+     "steady": true,
+     "label": "AI RECONSTRUCTION",
+     "credit": "AI reconstruction · not real footage"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o06",
+   "text": "It was founded in the late nineteen thirties, and began making explosives in 1946. It is state owned, part of Serbia's defence industry. It makes explosives for the army, for mining, and for road building. It also recycles high explosives taken out of old munitions.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "PRVA ISKRA · NAMENSKA",
+      "FOUNDED 1938–39 · EXPLOSIVES SINCE 1946"
+     ],
+     "w": 1,
+     "sfx": "tick"
+    },
+    {
+     "k": "clip",
+     "v": "ai_03pp",
+     "ss": 2.0,
+     "w": 1,
+     "rate": 0.7,
+     "kb": [
+      [
+       1.04,
+       0.42,
+       0.52
+      ],
+      [
+       1.18,
+       0.58,
+       0.46
+      ]
+     ],
+     "grade": "none",
+     "steady": true,
+     "label": "AI RECONSTRUCTION",
+     "credit": "AI reconstruction · not real footage"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o07",
+   "text": "According to analysts quoted by Reuters, it was one of the few factories left in Europe that produce T.N.T. And some of what it made, through middlemen in other countries, has ended up in Ukraine. Serbia denies sending weapons to Ukraine directly.",
+   "shots": [
+    {
+     "k": "quote",
+     "text": "One of Europe's few remaining facilities that produce TNT.",
+     "who": "Analysts, via Reuters · December 13, 2026",
+     "w": 1,
+     "size": 60
+    },
+    {
+     "k": "map",
+     "cam": [
+      [
+       20.6,
+       44.6,
+       260
+      ],
+      [
+       24.0,
+       48.0,
+       55
+      ]
+     ],
+     "w": 1,
+     "geo": "world",
+     "relief": false,
+     "kx": 0.71,
+     "pins": [
+      {
+       "ll": [
+        20.262,
+        44.657
+       ],
+       "name": "Barič",
+       "at": 0.05,
+       "red": true
+      },
+      {
+       "ll": [
+        30.5,
+        50.45
+       ],
+       "name": "Ukraine",
+       "at": 0.5
+      }
+     ],
+     "sfx": "whoosh"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o08",
+   "text": "And this was not the factory's first disaster. In 1996, an explosion killed two workers. In 1999, NATO bombs hit it during the war over Kosovo. In 2006, another blast killed three workers and destroyed a production building.",
+   "shots": [
+    {
+     "k": "timeline",
+     "items": [
+      [
+       "1939",
+       "Founded"
+      ],
+      [
+       "1946",
+       "Explosives"
+      ],
+      [
+       "1996",
+       "2 killed"
+      ],
+      [
+       "1999",
+       "NATO strikes"
+      ],
+      [
+       "2006",
+       "3 killed"
+      ],
+      [
+       "2016",
+       "Plant reopened"
+      ],
+      [
+       "2026",
+       "?"
+      ]
+     ],
+     "focus": 6,
+     "w": 1.5,
+     "sfx": "tick"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o09",
+   "text": "Years ago, the factory's director told a Serbian broadcaster there had never been an accident directly in production, because production was a highly secured process.",
+   "shots": [
+    {
+     "k": "quote",
+     "text": "There has never been an accident directly in production, because production is a highly secured process.",
+     "who": "Stanoje Biočanin, director of Prva Iskra · to N1, as reported by Vreme",
+     "w": 1,
+     "size": 56
+    }
+   ],
+   "tail": 1.0
+  },
+  {
+   "t": "hold",
+   "id": "ch2",
+   "dur": 5.0,
+   "chapter": "Twenty-Four Minutes",
+   "shots": [
+    {
+     "k": "card",
+     "kicker": "Chapter Two",
+     "title": "Twenty-Four Minutes",
+     "sfx": [
+      {
+       "src": "boom_hit",
+       "vol": 0.5,
+       "at": 0.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o10",
+   "text": "Here is what we know about the night, from official statements. At three fourteen, the alarm. An emergency text message sent to phones across Belgrade later said an explosion had happened at three fourteen.",
+   "shots": [
+    {
+     "k": "timeline",
+     "items": [
+      [
+       "03:14",
+       "Call · Block A"
+      ],
+      [
+       "~03:25",
+       "Crews arrive"
+      ],
+      [
+       "03:38",
+       "1st detonation"
+      ],
+      [
+       "03:40",
+       "Strongest · M2.8"
+      ],
+      [
+       "~03:53",
+       ">10 blasts"
+      ]
+     ],
+     "focus": 0,
+     "w": 1.4
+    },
+    {
+     "k": "clip",
+     "v": "ai_01pp",
+     "ss": 5.0,
+     "w": 1,
+     "rate": 0.7,
+     "kb": [
+      [
+       1.18,
+       0.6,
+       0.45
+      ],
+      [
+       1.05,
+       0.4,
+       0.52
+      ]
+     ],
+     "grade": "none",
+     "steady": true,
+     "label": "AI RECONSTRUCTION",
+     "credit": "AI reconstruction · not real footage"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o11",
+   "text": "The first fire crews from nearby Obrenovac arrived ten to twelve minutes later. According to reports, they were told there was no risk of an explosion in the drying section, and that the fire could be put out.",
+   "shots": [
+    {
+     "k": "clip",
+     "v": "ai_02pp",
+     "ss": 0.0,
+     "w": 1,
+     "rate": 0.5,
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.6
+      ],
+      [
+       1.17,
+       0.5,
+       0.42
+      ]
+     ],
+     "grade": "none",
+     "steady": true,
+     "label": "AI RECONSTRUCTION",
+     "credit": "AI reconstruction · not real footage"
+    },
+    {
+     "k": "type",
+     "lines": [
+      "“NO RISK OF EXPLOSION”",
+      "WHAT CREWS WERE REPORTEDLY TOLD · UNCONFIRMED"
+     ],
+     "w": 1
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o12",
+   "text": "At three thirty eight, the first detonation. Two minutes later, the strongest. The blast wave flattened workshops, tore the roofs off houses and blew out windows for miles.",
+   "shots": [
+    {
+     "k": "timeline",
+     "items": [
+      [
+       "03:14",
+       "Call · Block A"
+      ],
+      [
+       "~03:25",
+       "Crews arrive"
+      ],
+      [
+       "03:38",
+       "1st detonation"
+      ],
+      [
+       "03:40",
+       "Strongest · M2.8"
+      ],
+      [
+       "~03:53",
+       ">10 blasts"
+      ]
+     ],
+     "focus": 3,
+     "w": 1
+    },
+    {
+     "k": "clip",
+     "v": "ai_02pp",
+     "ss": 4.0,
+     "w": 1,
+     "rate": 0.6,
+     "kb": [
+      [
+       1.16,
+       0.4,
+       0.45
+      ],
+      [
+       1.05,
+       0.6,
+       0.55
+      ]
+     ],
+     "grade": "none",
+     "steady": true,
+     "label": "AI RECONSTRUCTION",
+     "credit": "AI reconstruction · not real footage",
+     "sfx": [
+      {
+       "src": "boom_hit",
+       "vol": 0.6,
+       "at": 0.4
+      }
+     ]
+    },
+    {
+     "k": "clip",
+     "v": "ai_06pp",
+     "ss": 3.0,
+     "w": 1,
+     "rate": 0.7,
+     "kb": [
+      [
+       1.04,
+       0.42,
+       0.52
+      ],
+      [
+       1.18,
+       0.58,
+       0.46
+      ]
+     ],
+     "grade": "none",
+     "steady": true,
+     "label": "AI RECONSTRUCTION",
+     "credit": "AI reconstruction · not real footage"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o13",
+   "text": "One of the firefighters, Vladimir Garić, forty one, was among the first on the scene. He did not come home. A police major, Milica Tešić, died at her family house in Barič. Officials say she lay over her two young sons to shield them.",
+   "shots": [
+    {
+     "k": "clip",
+     "v": "ai_07pp",
+     "ss": 0.0,
+     "w": 1.3,
+     "rate": 0.6,
+     "kb": [
+      [
+       1.18,
+       0.6,
+       0.45
+      ],
+      [
+       1.05,
+       0.4,
+       0.52
+      ]
+     ],
+     "grade": "none",
+     "steady": true,
+     "label": "AI RECONSTRUCTION",
+     "credit": "AI reconstruction · not real footage"
+    },
+    {
+     "k": "type",
+     "lines": [
+      "VLADIMIR GARIĆ · 41 · FIREFIGHTER",
+      "MILICA TEŠIĆ · 39 · POLICE MAJOR"
+     ],
+     "w": 1
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o14",
+   "text": "Among the dead were neighbours whose houses stood against the factory fence, and a foreign worker, believed to be from Indonesia. Hospitals in Belgrade took in a new patient, the health minister said, every twenty six seconds.",
+   "shots": [
+    {
+     "k": "clip",
+     "v": "ai_06pp",
+     "ss": 5.0,
+     "w": 1,
+     "rate": 0.5,
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.6
+      ],
+      [
+       1.17,
+       0.5,
+       0.42
+      ]
+     ],
+     "grade": "none",
+     "steady": true,
+     "label": "AI RECONSTRUCTION",
+     "credit": "AI reconstruction · not real footage"
+    },
+    {
+     "k": "quote",
+     "text": "A new patient every 26 seconds.",
+     "who": "Zlatibor Lončar, Serbia's outgoing health minister",
+     "w": 1,
+     "size": 64
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o15",
+   "text": "The whole town was evacuated. Power and gas were cut. Tap water was declared unsafe to drink. And the fire was still burning a day later, with smaller explosions going off inside the ruins.",
+   "shots": [
+    {
+     "k": "stat",
+     "sub": "residents of Barič evacuated",
+     "w": 1,
+     "n": 6000,
+     "pre": "~"
+    },
+    {
+     "k": "clip",
+     "v": "ai_01pp",
+     "ss": 6.0,
+     "w": 1,
+     "rate": 0.5,
+     "kb": [
+      [
+       1.16,
+       0.4,
+       0.45
+      ],
+      [
+       1.05,
+       0.6,
+       0.55
+      ]
+     ],
+     "grade": "none",
+     "steady": true,
+     "label": "AI RECONSTRUCTION",
+     "credit": "AI reconstruction · not real footage"
+    }
+   ],
+   "tail": 1.0
+  },
+  {
+   "t": "hold",
+   "id": "ch3",
+   "dur": 5.0,
+   "chapter": "How It Happened",
+   "shots": [
+    {
+     "k": "card",
+     "kicker": "Chapter Three",
+     "title": "How It Happened",
+     "sfx": [
+      {
+       "src": "boom_hit",
+       "vol": 0.5,
+       "at": 0.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o16",
+   "text": "The factory's director, Stanoje Biočanin, says the first explosion happened in the building where explosives are dried. An automatic process, he said, which should have been absolutely safe. Then, a chain reaction.",
+   "shots": [
+    {
+     "k": "clip",
+     "v": "ai_03pp",
+     "ss": 0.0,
+     "w": 1,
+     "rate": 0.6,
+     "kb": [
+      [
+       1.04,
+       0.42,
+       0.52
+      ],
+      [
+       1.18,
+       0.58,
+       0.46
+      ]
+     ],
+     "grade": "none",
+     "steady": true,
+     "label": "AI RECONSTRUCTION",
+     "credit": "AI reconstruction · not real footage"
+    },
+    {
+     "k": "quote",
+     "text": "An automatic process that should have been absolutely safe.",
+     "who": "Stanoje Biočanin, factory director · December 12, 2026",
+     "w": 1,
+     "size": 58
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o17",
+   "text": "The explosive being dried is reported to be hexogen, also called R.D.X. It is sensitive to impact, to friction, and to static electricity. That is why drying is one of the most delicate stages of production.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "RDX · HEXOGEN",
+      "SENSITIVE TO IMPACT · FRICTION · STATIC ELECTRICITY"
+     ],
+     "w": 1,
+     "sfx": "tick"
+    },
+    {
+     "k": "clip",
+     "v": "ai_03pp",
+     "ss": 4.0,
+     "w": 1,
+     "rate": 0.6,
+     "kb": [
+      [
+       1.18,
+       0.6,
+       0.45
+      ],
+      [
+       1.05,
+       0.4,
+       0.52
+      ]
+     ],
+     "grade": "none",
+     "steady": true,
+     "label": "AI RECONSTRUCTION",
+     "credit": "AI reconstruction · not real footage"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o18",
+   "text": "A Serbian forensic engineer, Dragan Radmilac, gave three possible triggers. A faulty thermostat. A part falling onto the explosive. Or static electricity. But he said the real cause may never be known, because the building no longer exists.",
+   "shots": [
+    {
+     "k": "doc",
+     "head": [
+      "POSSIBLE TRIGGERS · EXPERT VIEW",
+      "Dragan Radmilac, forensic engineer · to Insajder"
+     ],
+     "lines": [
+      "1. THERMOSTAT FAILURE IN THE DRYER",
+      "2. A FALLING PART STRIKING THE EXPLOSIVE",
+      "3. STATIC ELECTRICITY",
+      "",
+      "“THE BUILDING NO LONGER EXISTS.”"
+     ],
+     "w": 1,
+     "hl": [
+      {
+       "line": 0,
+       "at": 0.15,
+       "d": 0.1
+      },
+      {
+       "line": 1,
+       "at": 0.35,
+       "d": 0.1
+      },
+      {
+       "line": 2,
+       "at": 0.55,
+       "d": 0.1
+      },
+      {
+       "line": 4,
+       "at": 0.8,
+       "d": 0.1
+      }
+     ],
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.4
+      ],
+      [
+       1.2,
+       0.5,
+       0.45
+      ]
+     ],
+     "sfx": "page"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o19",
+   "text": "His bigger question is why it spread. Under Serbian rules, he says, each building is licensed for a set amount of explosive, at a set distance from the next. One blast should never jump to the others. Either there was more explosive than allowed, or the safety distances were wrong.",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       20.36,
+       44.73,
+       1500
+      ],
+      [
+       20.262,
+       44.657,
+       4000
+      ]
+     ],
+     "w": 1,
+     "geo": "world",
+     "relief": false,
+     "kx": 0.71,
+     "pins": [
+      {
+       "ll": [
+        20.262,
+        44.657
+       ],
+       "name": "Block A",
+       "sub": "drying",
+       "at": 0.2,
+       "red": true
+      }
+     ]
+    },
+    {
+     "k": "quote",
+     "text": "The explosion was not supposed to spread to other buildings.",
+     "who": "Dragan Radmilac, forensic engineer · to Insajder",
+     "w": 1,
+     "size": 58
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o20",
+   "text": "The head of Serbia's military security agency said there were estimates that too much explosive may have been stored at the plant. How much, he said, is not yet known.",
+   "shots": [
+    {
+     "k": "quote",
+     "text": "Excessive amounts of explosives may have been stored.",
+     "who": "Nenad Nešović, director, Military Security Agency (VBA) · paraphrased by BBC Serbian",
+     "w": 1,
+     "size": 56
+    }
+   ],
+   "tail": 0.8
+  },
+  {
+   "t": "hold",
+   "id": "ch4",
+   "dur": 5.0,
+   "chapter": "Accident or Sabotage",
+   "shots": [
+    {
+     "k": "card",
+     "kicker": "Chapter Four",
+     "title": "Accident or Sabotage",
+     "sfx": [
+      {
+       "src": "boom_hit",
+       "vol": 0.5,
+       "at": 0.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o21",
+   "text": "But that same morning, the caretaker defence minister, Bratislav Gašić, said something that changed the story. For now, he said, the possibility of sabotage is not ruled out.",
+   "shots": [
+    {
+     "k": "quote",
+     "text": "For now, the possibility of sabotage is not ruled out.",
+     "who": "Bratislav Gašić, caretaker Defence Minister · December 12, 2026",
+     "w": 1,
+     "size": 62
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o22",
+   "text": "Six hours later, a fire broke out at another state defence plant. Zastava TERVO, in Kragujevac, which builds armoured vehicles. The defence ministry said the fire was in an old paint shop that was being dismantled, and that no one was hurt. Serbian state television asked: two defence factories in a single day. A major coincidence?",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       20.6,
+       44.6,
+       260
+      ],
+      [
+       20.6,
+       44.4,
+       230
+      ]
+     ],
+     "w": 1.2,
+     "geo": "world",
+     "relief": false,
+     "kx": 0.71,
+     "pins": [
+      {
+       "ll": [
+        20.262,
+        44.657
+       ],
+       "name": "Barič",
+       "sub": "03:38",
+       "at": 0.05,
+       "red": true
+      },
+      {
+       "ll": [
+        20.91,
+        44.01
+       ],
+       "name": "Kragujevac",
+       "sub": "Zastava TERVO · ~09:45",
+       "at": 0.35,
+       "red": true
+      }
+     ],
+     "routes": [
+      {
+       "pts": [
+        [
+         20.262,
+         44.657
+        ],
+        [
+         20.91,
+         44.01
+        ]
+       ],
+       "at": 0.3,
+       "d": 0.4
+      }
+     ],
+     "sfx": "whoosh"
+    },
+    {
+     "k": "type",
+     "lines": [
+      "“TWO DEFENCE-INDUSTRY FACTORIES IN A SINGLE DAY —",
+      "A MAJOR COINCIDENCE?”  · SERBIAN STATE BROADCASTER RTS"
+     ],
+     "w": 1
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o23",
+   "text": "Across Europe, there is a pattern. Fires and blasts at sites linked to arming Ukraine. In Romania, Bulgaria, Estonia. Some have been blamed on Russia. Others have not. And in September, Moscow said weapons factories in Europe that supply Ukraine were potential targets.",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       14.0,
+       47.0,
+       40
+      ],
+      [
+       15.0,
+       47.5,
+       35
+      ]
+     ],
+     "w": 1.3,
+     "geo": "world",
+     "relief": false,
+     "kx": 0.71,
+     "pins": [
+      {
+       "ll": [
+        25.6,
+        45.65
+       ],
+       "name": "Brașov, Romania",
+       "sub": "Sep · arson",
+       "at": 0.1
+      },
+      {
+       "ll": [
+        25.5,
+        42.7
+       ],
+       "name": "Bulgaria",
+       "sub": "Sep · depot fire",
+       "at": 0.2
+      },
+      {
+       "ll": [
+        24.75,
+        59.4
+       ],
+       "name": "Estonia",
+       "sub": "Nov · arson attempt",
+       "at": 0.3
+      },
+      {
+       "ll": [
+        -3.6,
+        37.18
+       ],
+       "name": "Granada, Spain",
+       "sub": "Oct · blast",
+       "at": 0.4
+      },
+      {
+       "ll": [
+        20.262,
+        44.657
+       ],
+       "name": "Barič",
+       "sub": "Dec 12",
+       "at": 0.55,
+       "red": true
+      }
+     ],
+     "sfx": "whoosh"
+    },
+    {
+     "k": "quote",
+     "text": "Weapons factories in European countries that produce arms for Ukraine are potential military targets for Russia.",
+     "who": "Maria Zakharova, Russian Foreign Ministry · September 2026",
+     "w": 1,
+     "size": 52
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o24",
+   "text": "But Serbia's military security agency said it had no information pointing to sabotage, or to anyone from outside the factory. It also said it saw no link between Barič and Kragujevac. The investigation was handed to the prosecutors for organised crime.",
+   "shots": [
+    {
+     "k": "quote",
+     "text": "No information indicating sabotage or actions of actors outside the factory.",
+     "who": "Nenad Nešović, Military Security Agency (VBA), as reported by Vreme",
+     "w": 1,
+     "size": 56
+    },
+    {
+     "k": "type",
+     "lines": [
+      "INVESTIGATION",
+      "PUBLIC PROSECUTOR'S OFFICE FOR ORGANISED CRIME"
+     ],
+     "w": 1
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o25",
+   "text": "On social media, the gap has been filled with theories. We looked through posts on X. None of what follows is confirmed.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "WHAT PEOPLE ARE SAYING ON X",
+      "CLAIMS · NOT VERIFIED"
+     ],
+     "w": 1,
+     "sfx": "tick"
+    }
+   ],
+   "tail": 0.6
+  },
+  {
+   "t": "vo",
+   "id": "o26",
+   "text": "One of the most shared Serbian posts claims, with ninety nine percent certainty, that only a detonator could have set off the explosive, and that the blast wiped out the factory's records. It offers no evidence.",
+   "shots": [
+    {
+     "k": "post",
+     "name": "@BezStraha26279",
+     "meta": "X · December 13, 2026 · unverified claim",
+     "text": "PRVA ISKRA — SABOTAGE. It is 99% certain that only a detonator could have set off the explosive… the explosion destroyed all documentation… (translated, shortened)",
+     "w": 1,
+     "label": "CLAIM ON X · UNVERIFIED"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o27",
+   "text": "Neighbours have posted that they heard a smaller blast around three eleven, before the official timeline. Others shared the emergency text that said three fourteen. A satellite analyst posted Sentinel imagery showing much of the plant gone.",
+   "shots": [
+    {
+     "k": "post",
+     "name": "@SasaSim52282348",
+     "meta": "X · December 14, 2026 · unverified claim",
+     "text": "According to neighbours, the first smaller explosion at Prva Iskra happened at 3:11… (translated)",
+     "w": 1,
+     "label": "CLAIM ON X · UNVERIFIED"
+    },
+    {
+     "k": "post",
+     "name": "@InsiderGeo",
+     "meta": "X · December 14, 2026",
+     "text": "Sentinel-2 imagery from 13 December shows how much of Serbia's Prva Iskra explosives plant in Barič was destroyed.",
+     "w": 1,
+     "label": "CLAIM ON X · UNVERIFIED"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o28",
+   "text": "Some commentators point at Russia. Others point at the West, and at NATO, which bombed this same factory in 1999. One Belgrade professor asked whether a drone could have hit it. Officials have reported no evidence for any of it. The acting president, Aleksandar Čupić, asked people not to speculate.",
+   "shots": [
+    {
+     "k": "clip",
+     "v": "ai_01pp",
+     "ss": 2.0,
+     "w": 1,
+     "rate": 0.5,
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.6
+      ],
+      [
+       1.17,
+       0.5,
+       0.42
+      ]
+     ],
+     "grade": "none",
+     "steady": true,
+     "label": "AI RECONSTRUCTION",
+     "credit": "AI reconstruction · not real footage"
+    },
+    {
+     "k": "quote",
+     "text": "Serbians deserve the truth and timely information.",
+     "who": "Aleksandar Čupić, acting President of Serbia · December 13, 2026",
+     "w": 1,
+     "size": 60
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o29",
+   "text": "And one detail raised questions. A retired Serbian general, Zdravko Ponoš, wrote that a Czech transport company was due to collect sixteen tonnes of high explosives from the plant that Monday. That, he wrote, won't be happening.",
+   "shots": [
+    {
+     "k": "quote",
+     "text": "That won't be happening.",
+     "who": "Zdravko Ponoš, retired general · on social media, via The New York Times",
+     "w": 1,
+     "size": 70
+    }
+   ],
+   "tail": 0.8
+  },
+  {
+   "t": "hold",
+   "id": "ch5",
+   "dur": 5.0,
+   "chapter": "What Remains",
+   "shots": [
+    {
+     "k": "card",
+     "kicker": "Chapter Five",
+     "title": "What Remains",
+     "sfx": [
+      {
+       "src": "boom_hit",
+       "vol": 0.5,
+       "at": 0.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o30",
+   "text": "On Sunday, Serbia began three days of national mourning. People queued to give blood. The halls of Belgrade's fairground were turned into shelters for the families of Barič. One man, whose house stood five hundred metres from the plant, said: Barič does not exist any more.",
+   "shots": [
+    {
+     "k": "clip",
+     "v": "ai_06pp",
+     "ss": 1.0,
+     "w": 1,
+     "rate": 0.6,
+     "kb": [
+      [
+       1.16,
+       0.4,
+       0.45
+      ],
+      [
+       1.05,
+       0.6,
+       0.55
+      ]
+     ],
+     "grade": "none",
+     "steady": true,
+     "label": "AI RECONSTRUCTION",
+     "credit": "AI reconstruction · not real footage"
+    },
+    {
+     "k": "quote",
+     "text": "Baric does not exist any more.",
+     "who": "Nenad Jevdjenovic, resident · to AFP/AP/Reuters via Al Jazeera",
+     "w": 1,
+     "size": 66
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o31",
+   "text": "The investigators still cannot reach the centre of the site. Unexploded material has to be cleared first. Until then, the main questions stay open. What started the fire in the drying building. Why one explosion became more than ten. And why houses so close to the fence were destroyed.",
+   "shots": [
+    {
+     "k": "clip",
+     "v": "ai_03pp",
+     "ss": 3.0,
+     "w": 1,
+     "rate": 0.5,
+     "kb": [
+      [
+       1.04,
+       0.42,
+       0.52
+      ],
+      [
+       1.18,
+       0.58,
+       0.46
+      ]
+     ],
+     "grade": "none",
+     "steady": true,
+     "label": "AI RECONSTRUCTION",
+     "credit": "AI reconstruction · not real footage"
+    },
+    {
+     "k": "type",
+     "lines": [
+      "WHAT STARTED THE FIRE?",
+      "WHY DID IT SPREAD?",
+      "WHY SO CLOSE TO HOMES?"
+     ],
+     "w": 1,
+     "left": true,
+     "sfx": "tick"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o32",
+   "text": "For now, the official answer is the same as it was at sunrise. The cause is unknown.",
+   "shots": [
+    {
+     "k": "stat",
+     "big": "CAUSE UNKNOWN",
+     "size": 130,
+     "sub": "investigation ongoing · as of December 14, 2026"
+    }
+   ],
+   "tail": 1.2
+  },
+  {
+   "t": "vo",
+   "id": "o33",
+   "text": "At three fourteen on a Saturday morning, a call came in from Block A. Twenty four minutes later, a town of six thousand people woke up to a different life.",
+   "shots": [
+    {
+     "k": "clip",
+     "v": "ai_07pp",
+     "ss": 3.0,
+     "w": 1,
+     "rate": 0.5,
+     "kb": [
+      [
+       1.18,
+       0.6,
+       0.45
+      ],
+      [
+       1.05,
+       0.4,
+       0.52
+      ]
+     ],
+     "grade": "none",
+     "steady": true,
+     "label": "AI RECONSTRUCTION",
+     "credit": "AI reconstruction · not real footage"
+    },
+    {
+     "k": "clip",
+     "v": "ai_01pp",
+     "ss": 0.0,
+     "w": 1,
+     "rate": 0.6,
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.6
+      ],
+      [
+       1.17,
+       0.5,
+       0.42
+      ]
+     ],
+     "grade": "none",
+     "steady": true,
+     "label": "AI RECONSTRUCTION",
+     "credit": "AI reconstruction · not real footage"
+    }
+   ],
+   "tail": 2.5
+  },
+  {
+   "t": "hold",
+   "dur": 9.0,
+   "shots": [
+    {
+     "k": "end",
+     "lines": [
+      "In memory of the fourteen people who died in Barič.",
+      "Facts as reported by Reuters, AP, AFP, BBC Serbian, Vreme, B92 and Serbian officials, Dec 12–14, 2026",
+      "All moving images are AI reconstructions, not footage of the event · X posts shown are unverified claims",
+      "Sources for every fact are listed in the description"
+     ]
+    }
+   ],
+   "id": "end"
+  },
+  {
+   "t": "hold",
+   "dur": 6.0,
+   "shots": [
+    {
+     "k": "brand",
+     "sub": "Secret cases. Hidden truths.",
+     "sfx": [
+      {
+       "src": "boom1_far",
+       "vol": 0.35,
+       "at": 0.3
+      }
+     ]
+    }
+   ],
+   "id": "brand"
+  }
+ ],
+ "music": [
+  {
+   "at": "open",
+   "until": "o03",
+   "src": "mu_drone_d",
+   "vol": 0.5,
+   "fin": 30
+  },
+  {
+   "at": "o03",
+   "until": "title",
+   "src": "mu_gathering_darkness",
+   "vol": 0.3,
+   "fin": 20
+  },
+  {
+   "at": "title",
+   "until": "ch1",
+   "src": "mu_lightless_dawn",
+   "vol": 0.5,
+   "fin": 10
+  },
+  {
+   "at": "o05",
+   "until": "ch2",
+   "src": "mu_long_note_two",
+   "vol": 0.26
+  },
+  {
+   "at": "o10",
+   "until": "o16",
+   "src": "mu_ossuary_air",
+   "vol": 0.26
+  },
+  {
+   "at": "o16",
+   "until": "ch4",
+   "src": "mu_interloper",
+   "vol": 0.24
+  },
+  {
+   "at": "o21",
+   "until": "ch5",
+   "src": "mu_dark_walk",
+   "vol": 0.22
+  },
+  {
+   "at": "o30",
+   "until": "brand",
+   "src": "mu_heartbreaking",
+   "vol": 0.3,
+   "uoff": 5
+  }
+ ],
+ "sfx": [
+  {
+   "at": "o02",
+   "src": "subhum",
+   "vol": 0.25
+  }
+ ],
+ "credits": {}
+}

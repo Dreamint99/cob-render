@@ -1,0 +1,506 @@
+{
+  "id": "se2-c7-2",
+  "course": "এসএসসি English 2nd Paper (Grammar)",
+  "chapter": "The Adverb",
+  "lessonNo": "পাঠ ২",
+  "title": "Adverb-এর প্রকারভেদ — Manner, Place, Time, Frequency",
+  "next": "Adverb of Degree ও Interrogative — তীব্রতা ও প্রশ্ন",
+  "checks": [
+    [
+      "4",
+      4,
+      "প্যাসেজে চারটি adverb: hard, abroad, today, often"
+    ],
+    [
+      "1+1+1+1",
+      4,
+      "Manner, Place, Time, Frequency — চার প্রকার, প্রতিটা ১টি করে"
+    ],
+    [
+      "2+1",
+      3,
+      "Manner, Place, Time — ক্রিয়ার পরে বসার তিন প্রকার"
+    ],
+    [
+      "2+2",
+      4,
+      "Shared অনুচ্ছেদে দুটো প্রশ্ন + সৃজনশীলে দুটো বাক্যের তুলনা"
+    ]
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "ভাবো তো…",
+      "q": "‘সে দ্রুত দৌড়ায়’ — ‘দ্রুত’ শব্দটা কী জানায়?",
+      "stage": {
+        "zoom": 1.35,
+        "lanes": [
+          560
+        ],
+        "ground": "road",
+        "ents": [
+          {
+            "id": "p1",
+            "kind": "person",
+            "x": 520,
+            "y": 560,
+            "label": "সে"
+          }
+        ]
+      },
+      "vo": "ধরো, তোমার বন্ধু দৌড়াচ্ছে। তুমি বললে, সে দৌড়াচ্ছে। কিন্তু কীভাবে দৌড়াচ্ছে? কোথায়? কখন? এই প্রশ্নের উত্তর যে শব্দগুলো দেয়, তারাই ক্রিয়াবিশেষণ। আজ এদের চার প্রকার দেখব।",
+      "frames": 415
+    },
+    {
+      "type": "title",
+      "kicker": "English Grammar · অধ্যায় ৭ · The Adverb",
+      "title": "Adverb-এর প্রকারভেদ",
+      "formula": "Manner · Place · Time · Frequency",
+      "sub": "কীভাবে, কোথায়, কখন, কতবার",
+      "vo": "আজকের পাঠ Adverb-এর চার প্রধান প্রকার। Manner, Place, Time আর Frequency। প্রতিটার একটা প্রশ্ন আছে। সেই প্রশ্ন দিয়েই চিনে নিতে পারবে।",
+      "frames": 321
+    },
+    {
+      "type": "predict",
+      "q": "‘He always speaks the truth.’ — ‘always’ কোন প্রশ্নের উত্তর দেয়?",
+      "o": [
+        "কীভাবে? (Manner)",
+        "কোথায়? (Place)",
+        "কতবার? (Frequency)"
+      ],
+      "a": 2,
+      "hold": 120,
+      "vo": "আগে নিজে ভাবো। always শব্দটা বাক্যে কী বলছে? সে কীভাবে কথা বলে, নাকি কতবার সত্য বলে? মনে মনে একটা উত্তর বেছে নাও।",
+      "frames": 280
+    },
+    {
+      "type": "table",
+      "head": "চার প্রকার এক নজরে",
+      "cols": [
+        "প্রকার",
+        "প্রশ্ন",
+        "উদাহরণ"
+      ],
+      "rows": [
+        [
+          "Manner",
+          "কীভাবে?",
+          "He speaks loudly."
+        ],
+        [
+          "Place",
+          "কোথায়?",
+          "Come here."
+        ],
+        [
+          "Time",
+          "কখন?",
+          "I saw him yesterday."
+        ],
+        [
+          "Frequency",
+          "কতবার?",
+          "He often comes."
+        ]
+      ],
+      "hlRow": 0,
+      "note": "Manner, Place, Time-এর adverb সাধারণত ক্রিয়ার পরে বসে",
+      "vo": "দেখো, চারটা প্রকার, চারটা প্রশ্ন। কীভাবে হলে Manner। কোথায় হলে Place। কখন হলে Time। আর কতবার হলে Frequency। প্রতি সারিতে একটা করে উদাহরণ আছে।",
+      "frames": 373
+    },
+    {
+      "type": "book",
+      "page": 112,
+      "book": "English Grammar and Composition — ৯ম-১০ম শ্রেণি",
+      "title": "The Adverb",
+      "marks": [
+        {
+          "phrase": "adverb of manner",
+          "kind": "hl",
+          "c": "y",
+          "note": "কীভাবে — ক্রিয়া কীভাবে হচ্ছে",
+          "n": 1,
+          "at": 0.3,
+          "boxes": [
+            [
+              0.8013,
+              0.788,
+              0.0984,
+              0.0129
+            ],
+            [
+              0.1737,
+              0.8182,
+              0.0821,
+              0.0091
+            ]
+          ],
+          "score": 1.0
+        },
+        {
+          "phrase": "adverb of time",
+          "kind": "circle",
+          "c": "p",
+          "note": "কখন — ঘটনাটা কোন সময়ে",
+          "n": 2,
+          "at": 0.65,
+          "boxes": [
+            [
+              0.7172,
+              0.9167,
+              0.1561,
+              0.0129
+            ]
+          ],
+          "score": 1.0
+        }
+      ],
+      "vo": "তোমার English Grammar and Composition বইটা খোলো, পৃষ্ঠা ১১২। এখানে দুটো জিনিস দাগ দিয়ে রাখো। প্রথমটা adverb of manner, যা বলে ক্রিয়া কীভাবে হচ্ছে। দ্বিতীয়টা adverb of time, যা বলে কখন হচ্ছে।",
+      "frames": 476,
+      "img": "book/p117.jpg",
+      "ar": 0.7632,
+      "pdf": 117
+    },
+    {
+      "type": "grammar",
+      "head": "শব্দ কোথায় বসে — Frequency-র জায়গা",
+      "rows": [
+        [
+          "Rahim|s",
+          "often|d",
+          "visits|v",
+          "us|o"
+        ],
+        [
+          "Rahim|s",
+          "is|v",
+          "often|d",
+          "late|a"
+        ]
+      ],
+      "labels": [
+        "সাধারণ ক্রিয়া",
+        "be-ক্রিয়া"
+      ],
+      "notes": [
+        "often কর্তা আর ক্রিয়ার মাঝে বসেছে",
+        "be-ক্রিয়া থাকলে often যায় is-এর পরে"
+      ],
+      "lang": "en",
+      "vo": "দেখো, Rahim-এর পরে often, তারপর visits। প্রথম সারিতে often ক্রিয়ার আগে। দ্বিতীয় সারিতে is-এর পরে often বসেছে, কারণ এখানে be-ক্রিয়া আছে। দুই জায়গাতেই often কর্তা আর মূল শব্দের মাঝে।",
+      "frames": 466
+    },
+    {
+      "type": "mistake",
+      "head": "সাবধান!",
+      "wrong": "He often is late.",
+      "right": "He is often late.",
+      "why": "be-ক্রিয়া থাকলে Frequency adverb সাধারণত is-এর পরে বসে",
+      "vo": "সাবধান! অনেকে often-কে is-এর আগে বসিয়ে দেয়: He often is late। এটা ভুল। সঠিক হবে He is often late। be-ক্রিয়া থাকলে often বসে is-এর পরে।",
+      "frames": 376
+    },
+    {
+      "type": "story",
+      "title": "কোথায়, কখন, কতবার",
+      "kind": "fiction",
+      "panels": [
+        {
+          "text": "ঢাকার একটা মেসে থাকে রহিম। সে রোজ বই নিয়ে বসে।",
+          "draw": [
+            "person",
+            "book"
+          ]
+        },
+        {
+          "text": "বন্ধু করিম জিজ্ঞেস করল, তুমি কোথায় পড়ো?",
+          "draw": "home"
+        },
+        {
+          "text": "রহিম বলল, আমি আমার ছোট ঘরে বসে পড়ি। প্রায়ই রাত দশটার পরে।",
+          "draw": "clock"
+        }
+      ],
+      "lesson": "কোথায় (Place), কখন (Time) আর কতবার (Frequency) — এই উত্তরগুলো ক্রিয়াকে বিশেষিত করে।",
+      "lessonAt": 0.8,
+      "vo": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। এটা একটা কাল্পনিক গল্প। রহিম বন্ধুকে বলল সে কোথায় পড়ে, কখন পড়ে আর কতবার। এই তিনটা উত্তরই এক একটা adverb-এর কাজ।",
+      "frames": 397
+    },
+    {
+      "type": "quizQ",
+      "q": "কোন বাক্যে adverb of time আছে?",
+      "o": [
+        "He runs fast.",
+        "I saw him yesterday.",
+        "She lives here.",
+        "They often sing."
+      ],
+      "a": 1,
+      "hold": 150,
+      "vo": "এবার তোমার পালা। কোন বাক্যে কখন বোঝানো হয়েছে? প্রশ্নটা মনে রাখো: কখন? ভাবার জন্য একটু সময় নাও।",
+      "frames": 246
+    },
+    {
+      "type": "quizA",
+      "q": "কোন বাক্যে adverb of time আছে?",
+      "o": [
+        "He runs fast.",
+        "I saw him yesterday.",
+        "She lives here.",
+        "They often sing."
+      ],
+      "a": 1,
+      "ex": "yesterday = কখন? → Time",
+      "vo": "সঠিক উত্তর খ, I saw him yesterday। Yesterday বলছে ঘটনাটা কখন ঘটেছে, তাই Time। fast কীভাবে, here কোথায়, often কতবার।",
+      "frames": 358
+    },
+    {
+      "type": "recap",
+      "items": [
+        "Manner — কীভাবে? (fast, loudly)",
+        "Place — কোথায়? (here, home)",
+        "Time — কখন? (yesterday, now)",
+        "Frequency — কতবার? (often, always) — সাধারণত ক্রিয়ার আগে"
+      ],
+      "vo": "আজ শিখলাম চার প্রকার: কীভাবে, কোথায়, কখন আর কতবার। প্রশ্ন দিয়ে চিনবে। Frequency শব্দটা সাধারণত ক্রিয়ার আগে বসে।",
+      "frames": 308
+    },
+    {
+      "type": "outro",
+      "head": "পরের পাঠ: Adverb of Degree ও Interrogative",
+      "vo": "পরের পাঠে দেখব very, too আর quite-এর মতো তীব্রতা বোঝানো শব্দ, আর where, why দিয়ে প্রশ্ন করার ক্রিয়াবিশেষণ। অনুশীলন আর এআই শিক্ষক পাবে এআই ইউনিভার্সিটি একাডেমিতে।",
+      "frames": 404
+    }
+  ],
+  "voice": "6fKdJFZHa5oCXNSVGieE",
+  "map": [
+    "Adverb-এর কাজ",
+    "প্রকারভেদ",
+    "Degree ও Interrogative",
+    "Adverbial"
+  ],
+  "no": 2,
+  "page": {
+    "lede": "এই পাঠ শেষে তুমি Manner, Place, Time আর Frequency — চার প্রকার adverb চিনে তাদের সঠিক জায়গায় বসাতে পারবে।",
+    "explain": [
+      "Adverb-এর মূল কাজ ক্রিয়াকে সংশোধন করা। ক্রিয়া কীভাবে, কোথায়, কখন বা কতবার হচ্ছে — এই তথ্যগুলো adverb দেয়।",
+      "প্রশ্ন করলে চেনা সহজ। কীভাবে? উত্তর দিলে Manner। কোথায়? উত্তর দিলে Place। কখন? উত্তর দিলে Time। কতবার? উত্তর দিলে Frequency।",
+      "উদাহরণ: He works hard (কীভাবে — Manner); He lives abroad (কোথায় — Place); He came today (কখন — Time); He often comes (কতবার — Frequency)।",
+      "অবস্থানের নিয়ম মনে রাখো। Manner, Place আর Time-এর adverb সাধারণত ক্রিয়ার পরে বসে। Frequency-র adverb সাধারণত কর্তা আর ক্রিয়ার মাঝে বসে। be-ক্রিয়া থাকলে Frequency adverb is, am, are-এর পরে বসে।"
+    ],
+    "terms": [
+      {
+        "t": "Adverb of Manner",
+        "d": "ক্রিয়া কীভাবে হচ্ছে তা বোঝায়। প্রশ্ন: কীভাবে? উদাহরণ: loudly, hard।"
+      },
+      {
+        "t": "Adverb of Place",
+        "d": "ক্রিয়া কোথায় হচ্ছে তা বোঝায়। প্রশ্ন: কোথায়? উদাহরণ: here, abroad, upstairs।"
+      },
+      {
+        "t": "Adverb of Time",
+        "d": "ক্রিয়া কখন হচ্ছে বা হয়েছে তা বোঝায়। প্রশ্ন: কখন? উদাহরণ: today, yesterday, now।"
+      },
+      {
+        "t": "Adverb of Frequency",
+        "d": "ক্রিয়াটি কতবার ঘটে তা বোঝায়। প্রশ্ন: কতবার? উদাহরণ: always, often, rarely।"
+      }
+    ],
+    "formulas": [],
+    "examples": [
+      {
+        "q": "‘She sings beautifully.’ — beautifully কোন প্রকার?",
+        "steps": [
+          "প্রশ্ন: সে কীভাবে গায়?",
+          "উত্তর: beautifully — সুন্দরভাবে",
+          "প্রকার: Manner"
+        ],
+        "ans": "Manner (কীভাবে)"
+      },
+      {
+        "q": "‘They rarely visit us.’ — rarely কোন প্রকার?",
+        "steps": [
+          "প্রশ্ন: তারা কতবার দেখা করে?",
+          "উত্তর: rarely — খুব কমই",
+          "প্রকার: Frequency"
+        ],
+        "ans": "Frequency (কতবার)"
+      }
+    ],
+    "tips": [
+      "প্রশ্ন দিয়ে চেনো: কীভাবে, কোথায়, কখন, কতবার। উত্তরটা এই চারটার কোনটা, সেটাই প্রকার।",
+      "অনেকে always, often-কে বাক্যের শেষে বসায়। Frequency adverb সাধারণত কর্তা আর ক্রিয়ার মাঝে বসে।",
+      "একই বাক্যে একাধিক adverb থাকতে পারে। প্রতিটার প্রশ্ন আলাদা করে ভাবো।"
+    ],
+    "story": {
+      "title": "কোথায়, কখন, কতবার",
+      "kind": "fiction",
+      "text": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। এটা একটা কাল্পনিক গল্প। ঢাকার একটা মেসে থাকে রহিম। তার বন্ধু করিম একদিন জিজ্ঞেস করল, তুমি কোথায় পড়ো? রহিম বলল, আমি আমার ছোট ঘরে বসে পড়ি। করিম আবার জিজ্ঞেস করল, কখন? রহিম হেসে বলল, আমি প্রায়ই রাত দশটার পরে পড়ি। করিম বুঝল, রহিমের উত্তরে তিনটা প্রশ্নের জবাব আছে: কোথায়, কখন আর কতবার। এই শব্দগুলোই Adverb-এর আসল কাজ।",
+      "lesson": "কোথায় (Place), কখন (Time) আর কতবার (Frequency) — এগুলো ক্রিয়াকে বিশেষিত করে।",
+      "source": ""
+    },
+    "mcq": [
+      {
+        "q": "কোন adverb-টি কীভাবে (Manner) বোঝায়?",
+        "o": [
+          "yesterday",
+          "carefully",
+          "upstairs",
+          "always"
+        ],
+        "a": 1,
+        "ex": "carefully = কীভাবে কাজটি হয়েছে; বাকিগুলো কখন, কোথায়, কতবার বোঝায়"
+      },
+      {
+        "q": "‘They live upstairs.’ — upstairs কোন প্রকার?",
+        "o": [
+          "Manner",
+          "Time",
+          "Frequency",
+          "Place"
+        ],
+        "a": 3,
+        "ex": "upstairs = কোথায়? → Place"
+      },
+      {
+        "q": "কোন বাক্যের adverb ‘কখন?’ প্রশ্নের উত্তর দেয়?",
+        "o": [
+          "She came yesterday.",
+          "He lives nearby.",
+          "They talk rarely.",
+          "He sings beautifully."
+        ],
+        "a": 0,
+        "ex": "yesterday = কখন ঘটেছে → Time"
+      },
+      {
+        "q": "‘It hardly rains here.’ — hardly কোন প্রকার?",
+        "o": [
+          "Place",
+          "Manner",
+          "Frequency",
+          "Time"
+        ],
+        "a": 2,
+        "ex": "hardly = খুব কম বা প্রায় না, অর্থাৎ কতবার → Frequency"
+      }
+    ],
+    "multi": [
+      {
+        "stmts": [
+          "Frequency adverb সাধারণত কর্তা ও ক্রিয়ার মাঝে বসে।",
+          "Manner adverb সাধারণত ক্রিয়ার পরে বসে।",
+          "Place adverb ‘কীভাবে?’ প্রশ্নের উত্তর দেয়।"
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও ii",
+          "i ও iii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "a": 0,
+        "ex": "i ও ii সঠিক; iii ভুল, কারণ ‘কীভাবে?’-এর উত্তর Manner দেয়, Place নয়"
+      },
+      {
+        "stmts": [
+          "‘Yesterday’ একটা Time adverb।",
+          "‘Often’ একটা Place adverb।",
+          "‘Here’ একটা Place adverb।"
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও ii",
+          "i ও iii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "a": 1,
+        "ex": "i ও iii সঠিক; often Frequency-র উদাহরণ, তাই ii ভুল"
+      }
+    ],
+    "shared": {
+      "stem": "Rahim is a careful student. He studies at home every night. He rarely watches TV on weekdays.",
+      "items": [
+        {
+          "q": "‘at home’ কোন প্রকারের adverbial?",
+          "o": [
+            "Manner",
+            "Place",
+            "Time",
+            "Frequency"
+          ],
+          "a": 1,
+          "ex": "কোথায় পড়ে? → at home → Place"
+        },
+        {
+          "q": "‘rarely’ কোন প্রকারের adverb?",
+          "o": [
+            "Place",
+            "Time",
+            "Frequency",
+            "Manner"
+          ],
+          "a": 2,
+          "ex": "rarely = খুব কমই, অর্থাৎ কতবার → Frequency"
+        }
+      ]
+    },
+    "cq": {
+      "stem": "তানিয়া প্রতিদিন সকালে বাগানে কাজ করে। সে গাছগুলোতে খুব যত্ন নিয়ে পানি দেয়। সে সপ্তাহে দুইবার নদীর পাড়ে বেড়াতে যায়। গতকাল সে আমাদের বাড়িতেও এসেছিল।",
+      "parts": [
+        {
+          "k": "ক",
+          "q": "‘She waters the plants carefully.’ — বাক্যের adverb-টি কোন প্রকার?",
+          "marks": 1,
+          "ans": "carefully — কীভাবে পানি দেয় তা বলছে, তাই Manner adverb।"
+        },
+        {
+          "k": "খ",
+          "q": "‘Tania works in the garden every morning.’ — বাক্যের দুটি adverbial শনাক্ত করে প্রকার লেখো।",
+          "marks": 2,
+          "ans": "in the garden — কোথায়? → Place। every morning — কখন? → Time।"
+        },
+        {
+          "k": "গ",
+          "q": "‘She goes to the river twice a week.’ — twice a week কোন প্রকার? এর সাথে ‘often’ যোগ করে নতুন বাক্য লেখো।",
+          "marks": 3,
+          "ans": "প্রদত্ত: twice a week। আমরা জানি: কতবার বোঝালে Frequency। উত্তর: Frequency adverbial। নতুন বাক্য: She often goes to the river."
+        },
+        {
+          "k": "ঘ",
+          "q": "‘Rahela always wakes up early.’ ও ‘Rahela wakes up always early.’ — কোন বাক্যটি সঠিক? কারণসহ তুলনা করো।",
+          "marks": 4,
+          "ans": "প্রথম বাক্য সঠিক: always কর্তা ও ক্রিয়ার মাঝে বসেছে, যা Frequency adverb-এর স্বাভাবিক জায়গা। দ্বিতীয় বাক্যে always ক্রিয়ার পরে বসায় বাক্যটি অস্বাভাবিক লাগে। সিদ্ধান্ত: Frequency adverb কর্তা-ক্রিয়ার মাঝে বসাবে।"
+        }
+      ]
+    },
+    "diag": [
+      {
+        "q": "Adverb মূলত কোন শব্দকে সংশোধন করে?",
+        "o": [
+          "শুধু বিশেষ্যকে",
+          "ক্রিয়াকে (কীভাবে, কোথায়, কখন ইত্যাদি)",
+          "শুধু সর্বনামকে",
+          "শুধু প্রশ্নবোধক চিহ্নকে"
+        ],
+        "a": 1,
+        "ex": "Adverb-এর মূল কাজ ক্রিয়াকে সংশোধন করা"
+      },
+      {
+        "q": "‘She sings beautifully.’ — beautifully কোন প্রকার?",
+        "o": [
+          "Time",
+          "Manner",
+          "Place",
+          "Frequency"
+        ],
+        "a": 1,
+        "ex": "সে কীভাবে গায়? → beautifully → Manner"
+      }
+    ]
+  },
+  "review": {
+    "checks_failed": [],
+    "blind": []
+  }
+}

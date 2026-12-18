@@ -1,0 +1,96 @@
+{
+  "id": "clinic-names",
+  "kind": "clinic",
+  "theme": "amadeus",
+  "shorts": true,
+  "title": "নাম লেখার ৭টা ভুল",
+  "goal": "নাম এন্ট্রির সাতটা চেনা ভুল — কোনটা সিস্টেম ধরে, কোনটা ধরে না",
+  "mistakes": [
+    {
+      "head": "স্ল্যাশ ছাড়া নাম",
+      "setup": [
+        "AN20DECDACDXB",
+        "SS1Y1"
+      ],
+      "wrong": "NM1KARIM RAHMAN MR",
+      "right": "NM1RAHMAN/KARIM MR",
+      "why": "পদবি / নাম — মাঝে স্ল্যাশ"
+    },
+    {
+      "head": "যাত্রীর সংখ্যা নেই",
+      "setup": [
+        "AN20DECDACDXB",
+        "SS1Y1"
+      ],
+      "wrong": "NMRAHMAN/KARIM MR",
+      "right": "NM1RAHMAN/KARIM MR",
+      "why": "NM-এর পরে সংখ্যা: NM1"
+    },
+    {
+      "head": "নাম আগে, পদবি পরে",
+      "setup": [
+        "AN20DECDACDXB",
+        "SS1Y1"
+      ],
+      "silent": true,
+      "wrong": "NM1KARIM/RAHMAN MR",
+      "between": [
+        "XE1"
+      ],
+      "right": "NM1RAHMAN/KARIM MR",
+      "why": "পাসপোর্টের Surname আগে"
+    },
+    {
+      "head": "টাইটেল বাদ",
+      "setup": [
+        "AN20DECDACDXB",
+        "SS1Y1"
+      ],
+      "silent": true,
+      "wrong": "NM1RAHMAN/KARIM",
+      "between": [
+        "XE1"
+      ],
+      "right": "NM1RAHMAN/KARIM MR",
+      "why": "MR / MRS / MS / MSTR / MISS দিন"
+    },
+    {
+      "head": "শিশুর জন্মতারিখ নেই",
+      "setup": [
+        "AN20DECDACDXB",
+        "SS1Y1"
+      ],
+      "wrong": "NM1RAHMAN/SAMI MSTR(CHD)",
+      "right": "NM1RAHMAN/SAMI MSTR(CHD/10MAR18)",
+      "why": "CHD-র সাথে জন্মতারিখ",
+      "silent": true,
+      "between": [
+        "XE1"
+      ]
+    },
+    {
+      "head": "ইনফ্যান্ট আলাদা যাত্রী হিসেবে",
+      "setup": [
+        "AN20DECDACDXB",
+        "SS1Y1"
+      ],
+      "wrong": "NM1RAHMAN/AYAN INF",
+      "right": "NM1RAHMAN/KARIM MR(INFAYAN/15JAN26)",
+      "why": "ইনফ্যান্ট বড়র নামের সাথে",
+      "silent": true,
+      "between": [
+        "XE1"
+      ]
+    },
+    {
+      "head": "নামে সংখ্যা বা চিহ্ন",
+      "setup": [
+        "AN20DECDACDXB",
+        "SS1Y1"
+      ],
+      "wrong": "NM1RAHMAN/KARIM2 MR",
+      "right": "NM1RAHMAN/KARIM MR",
+      "why": "নামে শুধু A–Z অক্ষর"
+    }
+  ]
+}

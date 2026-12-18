@@ -1,0 +1,63 @@
+{
+  "id": "clinic-tl-rf-s3",
+  "kind": "short",
+  "format": "short",
+  "theme": "amadeus",
+  "date": "2026-11-05",
+  "hook": [
+    "RF-এ নাম নেই — ",
+    "ঠিক করার উপায়"
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "sub": "",
+      "vo": "RF-এ নাম নেই   ঠিক করার উপায়। চলুন দেখি কীভাবে ঠিক করবেন।",
+      "frames": 131
+    },
+    {
+      "type": "fix",
+      "fresh": true,
+      "head": "RF-এ নাম নেই",
+      "task": "RF-এ নাম নেই",
+      "setup": [
+        "AN20DECDACDXB",
+        "SS1Y1",
+        "NM1RAHMAN/KARIM MR"
+      ],
+      "wrong": {
+        "cmd": "RF",
+        "rows": [
+          {
+            "k": "err",
+            "t": "INVALID FORMAT"
+          },
+          {
+            "k": "tip",
+            "t": "RF + নাম — কে এই বুকিং করতে বললেন (যাত্রী নিজে, তার আত্মীয় বা আপনি)। যেমন RF KARIM। Galileo: R.KARIM।"
+          }
+        ],
+        "err": true
+      },
+      "right": {
+        "cmd": "RF KARIM",
+        "rows": [
+          {
+            "t": "RF KARIM"
+          }
+        ]
+      },
+      "why": "RF-এর পরে যাত্রীর নাম লিখতে হয়",
+      "vo": "আজ একটি খুব সাধারণ ভুল দেখি। RF লিখে এন্টার দিলে ল্যাব জানায় INVALID FORMAT, কারণ এখানে নামটা নেই। ঠিক উপায় হলো RF এর পাশে নাম লেখা, যেমন RF KARIM।",
+      "frames": 389
+    },
+    {
+      "type": "cta",
+      "head": "নিজে হাতে চালিয়ে শিখুন",
+      "sub": "টিকেটিং ল্যাবে আজই অনুশীলন করুন",
+      "url": "aiuniversitybd.com/gds-lab",
+      "vo": "নিজে হাতে চালিয়ে দেখতে চাইলে AI University-র টিকেটিং ল্যাবে আজই অনুশীলন করুন।",
+      "frames": 154
+    }
+  ]
+}

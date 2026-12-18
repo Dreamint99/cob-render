@@ -1,0 +1,68 @@
+{
+  "id": "walk-sabre",
+  "kind": "walkthrough",
+  "theme": "sabre",
+  "signin": true,
+  "title": "Sabre: সাইন-ইন থেকে ই-টিকিট — এক টানে",
+  "goal": "একই বুকিং Sabre-এর নিজস্ব এন্ট্রি দিয়ে",
+  "receipt": true,
+  "parts": [
+    {
+      "task": "Sabre · ঢাকা → দুবাই · ২০ ডিসেম্বর",
+      "steps": [
+        {
+          "cmd": "SI*1234",
+          "note": "সাইন-ইন"
+        },
+        {
+          "cmd": "AUBLAB",
+          "note": "পাসওয়ার্ড"
+        },
+        {
+          "cmd": "120DECDACDXB",
+          "note": "অ্যাভেইলেবিলিটি"
+        },
+        {
+          "cmd": "01Y1",
+          "note": "সিট নিই"
+        },
+        {
+          "cmd": "-RAHMAN/KARIM MR",
+          "note": "নাম"
+        },
+        {
+          "cmd": "9DAC01711000000",
+          "note": "ফোন"
+        },
+        {
+          "cmd": "7TAW20NOV/",
+          "note": "টিকেটিং টাইম লিমিট"
+        },
+        {
+          "cmd": "6KARIM",
+          "note": "রিসিভড ফ্রম"
+        },
+        {
+          "cmd": "ER",
+          "note": "PNR সেভ"
+        },
+        {
+          "cmd": "WPRQ",
+          "note": "ভাড়া + PQ সেভ"
+        },
+        {
+          "cmd": "ER",
+          "note": "আবার সেভ"
+        },
+        {
+          "cmd": "W¥PQ1¥FCASH",
+          "note": "পেমেন্ট ও টিকিট ইস্যু"
+        },
+        {
+          "cmd": "ITR",
+          "note": "ই-টিকিট রসিদ"
+        }
+      ]
+    }
+  ]
+}

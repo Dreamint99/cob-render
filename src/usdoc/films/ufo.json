@@ -1,0 +1,3770 @@
+{
+ "id": "ufo",
+ "title": "UNRESOLVED",
+ "voice": {
+  "ref": "fd176117735446968cca7911ee4da42b",
+  "speed": 1.0,
+  "name": "DEEP STORY (fish.audio library voice)"
+ },
+ "seq": [
+  {
+   "t": "hold",
+   "dur": 4.5,
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "JULY 19, 1952 · 11:40 PM",
+      "WASHINGTON NATIONAL AIRPORT · AIR ROUTE TRAFFIC CONTROL CENTER"
+     ],
+     "w": 1,
+     "sfx": [
+      {
+       "src": "subhum",
+       "vol": 0.35
+      }
+     ]
+    }
+   ],
+   "id": "open",
+   "chapter": "Cold open"
+  },
+  {
+   "t": "vo",
+   "id": "o01",
+   "text": "Just before midnight, in the radar room at Washington National Airport, a controller named Edward Nugent noticed something on his screen. Seven small targets, clustered together, about fifteen miles south-southwest of the city.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "dca_atc",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.22,
+       0.45,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "label": "Representative footage",
+     "credit": "FAA · Washington National ATC, 1958"
+    },
+    {
+     "k": "radar",
+     "w": 1.3,
+     "blips": [
+      {
+       "x": -0.22,
+       "y": 0.42,
+       "at": 0.12
+      },
+      {
+       "x": -0.16999999999999998,
+       "y": 0.44,
+       "at": 0.16999999999999998
+      },
+      {
+       "x": -0.26,
+       "y": 0.45999999999999996,
+       "at": 0.22
+      },
+      {
+       "x": -0.2,
+       "y": 0.49,
+       "at": 0.27
+      },
+      {
+       "x": -0.14,
+       "y": 0.48,
+       "at": 0.32
+      },
+      {
+       "x": -0.24,
+       "y": 0.39,
+       "at": 0.37
+      },
+      {
+       "x": -0.16,
+       "y": 0.39999999999999997,
+       "at": 0.42000000000000004
+      }
+     ],
+     "marks": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "text": "NATIONAL"
+      },
+      {
+       "x": 0.28,
+       "y": 0.06,
+       "text": "ANDREWS"
+      },
+      {
+       "x": 0.05,
+       "y": -0.12,
+       "text": "CAPITOL"
+      }
+     ],
+     "head": "RADAR · WASHINGTON ARTCC",
+     "note": "RECONSTRUCTION",
+     "label": "RECONSTRUCTION",
+     "sfx": [
+      {
+       "src": "ping",
+       "vol": 0.25,
+       "at": 1.0
+      },
+      {
+       "src": "ping",
+       "vol": 0.2,
+       "at": 5.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o02",
+   "text": "They weren't on any flight plan. According to the controllers, some of them drifted slowly. Others moved away faster than any airplane of the day. Over the next few hours, targets showed up over the White House and the Capitol, some of the most restricted airspace in the country.",
+   "shots": [
+    {
+     "k": "radar",
+     "w": 1.2,
+     "blips": [
+      {
+       "x": -0.22,
+       "y": 0.42,
+       "at": 0.12,
+       "drift": [
+        -0.006,
+        -0.004
+       ]
+      },
+      {
+       "x": -0.16999999999999998,
+       "y": 0.44,
+       "at": 0.16999999999999998,
+       "drift": [
+        0.0,
+        -0.004
+       ]
+      },
+      {
+       "x": -0.26,
+       "y": 0.45999999999999996,
+       "at": 0.22,
+       "drift": [
+        0.006,
+        -0.004
+       ]
+      },
+      {
+       "x": -0.2,
+       "y": 0.49,
+       "at": 0.27,
+       "drift": [
+        -0.006,
+        -0.004
+       ]
+      },
+      {
+       "x": -0.14,
+       "y": 0.48,
+       "at": 0.32,
+       "drift": [
+        0.0,
+        -0.004
+       ]
+      },
+      {
+       "x": -0.24,
+       "y": 0.39,
+       "at": 0.37,
+       "drift": [
+        0.006,
+        -0.004
+       ]
+      },
+      {
+       "x": -0.16,
+       "y": 0.39999999999999997,
+       "at": 0.42000000000000004,
+       "drift": [
+        -0.006,
+        -0.004
+       ]
+      },
+      {
+       "x": 0.03,
+       "y": -0.1,
+       "at": 0.55
+      },
+      {
+       "x": 0.06,
+       "y": -0.13,
+       "at": 0.65
+      }
+     ],
+     "marks": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "text": "NATIONAL"
+      },
+      {
+       "x": 0.28,
+       "y": 0.06,
+       "text": "ANDREWS"
+      },
+      {
+       "x": 0.05,
+       "y": -0.12,
+       "text": "CAPITOL"
+      }
+     ],
+     "head": "RADAR · WASHINGTON ARTCC",
+     "label": "RECONSTRUCTION"
+    },
+    {
+     "k": "photo",
+     "img": "dca_ike",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.18,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "label": "Representative footage",
+     "credit": "National Archives · Washington National Airport, 1952"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o03",
+   "text": "A Capital Airlines pilot flying near the city reported six white lights with no tails, moving fast. At Andrews Air Force Base, people on the ground reported lights that changed from red, to orange, to green.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "dca_ike",
+     "kb": [
+      [
+       1.25,
+       0.3,
+       0.4
+      ],
+      [
+       1.4,
+       0.3,
+       0.38
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "label": "Representative footage",
+     "credit": "National Archives"
+    },
+    {
+     "k": "map",
+     "cam": [
+      [
+       -77.0,
+       38.86,
+       1400
+      ],
+      [
+       -76.95,
+       38.85,
+       2600
+      ]
+     ],
+     "w": 1,
+     "geo": "east",
+     "relief": false,
+     "kx": 0.8,
+     "pins": [
+      {
+       "ll": [
+        -77.04,
+        38.85
+       ],
+       "name": "National Airport",
+       "at": 0.05
+      },
+      {
+       "ll": [
+        -76.87,
+        38.81
+       ],
+       "name": "Andrews AFB",
+       "at": 0.3,
+       "red": true
+      },
+      {
+       "ll": [
+        -77.01,
+        38.89
+       ],
+       "name": "The Capitol",
+       "at": 0.5,
+       "side": "l"
+      }
+     ],
+     "sfx": "whoosh"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o04",
+   "text": "A week later, it happened again. This time Air Force jets were sent up to intercept. And by the end of the month, this was the headline.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "f94",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "U.S. Air Force · Lockheed F-94 Starfire",
+     "label": "Representative footage"
+    }
+   ]
+  },
+  {
+   "t": "hold",
+   "dur": 4.0,
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "SAUCERS SWARM OVER CAPITAL",
+      "NEWSPAPER HEADLINE · JULY 1952"
+     ],
+     "w": 1,
+     "sfx": "stamp"
+    },
+    {
+     "k": "black",
+     "w": 0.15
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o05",
+   "text": "For seventy-four years, most of the government's paperwork on those nights sat in boxes. Then, on December eleventh, 2026, the Pentagon put it online. More than fifty files from that one summer. And three reels of audio, from the press conference the Air Force called to explain it.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "pentagon08",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.18,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "cool",
+     "credit": "The Pentagon, 2008 · David B. Gleason, CC BY-SA 2.0"
+    },
+    {
+     "k": "doc",
+     "img": "d_samford",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.3
+      ],
+      [
+       1.5,
+       0.5,
+       0.2
+      ]
+     ],
+     "hl": [],
+     "w": 1,
+     "sfx": "page",
+     "credit": "DOW-UAP-D267 · Samford press conference transcript"
+    }
+   ]
+  },
+  {
+   "t": "sync",
+   "id": "s01",
+   "v": "a_samford1",
+   "a": 175.1,
+   "b": 191.95,
+   "shots": [
+    {
+     "k": "tape",
+     "head": "AUDIO · DOW-UAP-PR171",
+     "sub": "U.S. Air Force press conference · the Pentagon · July 29, 1952",
+     "who": "Maj. Gen. John A. Samford, USAF Director of Intelligence",
+     "caps": [
+      [
+       0,
+       6.4,
+       "…there have remained a percentage of this total, in the order of 20%,"
+      ],
+      [
+       6.4,
+       14.8,
+       "of reports that have come from credible observers"
+      ],
+      [
+       14.8,
+       16.85,
+       "of relatively incredible things."
+      ]
+     ],
+     "w": 1,
+     "sfx": [
+      {
+       "src": "tapehiss",
+       "vol": 0.18
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o06",
+   "text": "It was the latest batch in the largest release of UFO records in American history. Nine releases in seven months. Six hundred and two files, from the Pentagon, the FBI, the CIA, NASA, and others. Videos, photographs, audio recordings, and decades of paper. And every one of them carries the same official label.",
+   "shots": [
+    {
+     "k": "ledger",
+     "rows": [
+      "DOW-UAP-D215       AIR INTELLIGENCE INFORMATION REPORT, WASHINGTON, D.C., 1952            [PDF]",
+      "DOW-UAP-D218       AIR INTELLIGENCE INFORMATION REPORT, MARYLAND, 1952                    [PDF]",
+      "DOW-UAP-D226       AIR INTELLIGENCE INFORMATION REPORT, VIRGINIA, 1952                    [PDF]",
+      "DOW-UAP-D233       EXCERPT FROM USAF UFO REPORT, VIRGINIA, 1952                           [PDF]",
+      "DOW-UAP-D245       FLYING OBJECT REPORT, MARYLAND, 1952                                   [PDF]",
+      "DOW-UAP-D250       PROJECT BLUE BOOK CASE FILE, VIRGINIA, 1952                            [PDF]",
+      "DOW-UAP-D251       PROJECT BLUE BOOK CASE FILE, VIRGINIA, 1952                            [PDF]",
+      "DOW-UAP-D258       PROJECT BLUE BOOK CASE FILE, WASHINGTON, D.C., 1952                    [PDF]",
+      "DOW-UAP-D261       PROJECT BLUE BOOK CASE FILE, VIRGINIA, 1952                            [PDF]",
+      "DOW-UAP-D276       SMOKE OBJECT AARO MEMORANDUM FOR RECORD, 2026                          [PDF]",
+      "DOW-UAP-PR171      GENERAL SAMFORD PRESS CONFERENCE, PART 1, WASHINGTON, D.C., 1952       [AUD]",
+      "DOW-UAP-PR172      GENERAL SAMFORD PRESS CONFERENCE, PART 2, WASHINGTON, D.C., 1952       [AUD]",
+      "DOW-UAP-PR173      GENERAL SAMFORD PRESS CONFERENCE, PART 3, WASHINGTON, D.C., 1952       [AUD]",
+      "18_100754_ General 1946-7_Vol_2                                                                        [PDF]",
+      "18_6369445_General_1948_Vol_1                                                                        [PDF]",
+      "255_413270_UFO's_and_Defense_What_Should_we_Prepare_For                                                                        [PDF]",
+      "331_120752_Numeric_Files_1944–1945_37153_German_Armament_Equipment_Documents                                                                        [PDF]",
+      "341_110448_Records_Relating_to_the_Collection_and_Dissemination_of_Intelligence_1948-1955-TS_CONT_No.2_2-5300-2-5399                                                                        [PDF]",
+      "341_110677_Numerical_File,_5-2500                                                                        [PDF]",
+      "342_HS1-416511228_319.1 Flying Discs 1949                                                                        [PDF]",
+      "38_143685_box_Incident_Summaries_101-172                                                                        [PDF]",
+      "38_143685_box_Incident_Summaries_173-233                                                                        [PDF]",
+      "38_143685_box7_Incident_Summaries_1-100                                                                        [PDF]",
+      "59_214434_SP 16 [7.18.1963]                                                                        [PDF]",
+      "59_64634_711.5612[7-2852                                                                        [PDF]",
+      "65_HS1-101634279_100-DE-18221_Serial_844                                                                        [PDF]",
+      "65_HS1-101634279_100-DE-26505                                                                        [PDF]",
+      "65_HS1-834228961_62-HQ-83894_Section_001                                                                        [PDF]",
+      "65_HS1-834228961_62-HQ-83894_Section_002                                                                        [PDF]",
+      "65_HS1-834228961_62-HQ-83894_Section_003                                                                        [PDF]",
+      "65_HS1-834228961_62-HQ-83894_Section_004                                                                        [PDF]",
+      "65_HS1-834228961_62-HQ-83894_Section_005                                                                        [PDF]",
+      "65_HS1-834228961_62-HQ-83894_Section_006                                                                        [PDF]",
+      "65_HS1-834228961_62-HQ-83894_Section_007                                                                        [PDF]",
+      "65_HS1-834228961_62-HQ-83894_Section_008                                                                        [PDF]",
+      "65_HS1-834228961_62-HQ-83894_Section_009                                                                        [PDF]",
+      "65_HS1-834228961_62-HQ-83894_Section_010                                                                        [PDF]",
+      "65_HS1-834228961_62-HQ-83894_Serial_130                                                                        [PDF]",
+      "65_HS1-834228961_62-HQ-83894_Serial_153                                                                        [PDF]",
+      "65_HS1-834228961_62-HQ-83894_Serial_164                                                                        [PDF]",
+      "65_HS1-834228961_62-HQ-83894_Serial_220                                                                        [PDF]",
+      "65_HS1-834228961_62-HQ-83894_Serial_403                                                                        [PDF]",
+      "65_HS1-834228961_62-HQ-83894_Serial_438                                                                        [PDF]",
+      "65_HS1-834228961_62-HQ-83894_Serial_449                                                                        [PDF]",
+      "65_HS1-834228961_62-HQ-83894_SUB_A                                                                        [PDF]",
+      "CIA-UAP-002        SCIENTIFIC ADVISORY PANEL ON UNIDENTIFIED FLYING OBJECTS, REPORT, 1952 [PDF]",
+      "CIA-UAP-003        THE CENTRAL INTELLIGENCE AGENCY AND OVERHEAD RECONNAISSANCE; THE U-2 A [PDF]",
+      "CIA-UAP-004, CASE 17708 (CLOSED) and DR. Leon Davidson                                                                        [PDF]",
+      "CIA-UAP-005        GERMAN SCIENTIST'S ARTICLE ON 'FLYING DISCS'                           [PDF]",
+      "CIA-UAP-006        SIGHTING OF UNCONVENTIONAL AIRCRAFT                                    [PDF]",
+      "CIA-UAP-007, Current Status Of Unidentified Flying Objects (UFO) Project.                                                                        [PDF]",
+      "CIA-UAP-008, Speculative Paper By N Kardashev and A Sakharov on Charged Mass in Space at Conference on Origins Of Life ARMENIA, 6-8 SEPTEMBER 1971/LOW SCIENTIFIC LEVEL OF OTHER SOVIET PAPER [PDF]",
+      "CIA-UAP-009, Unknown Flying Objects Observed Over Budapest                                                                        [PDF]",
+      "CIA-UAP-010        REPORT ON CONVERSATIONS WITH SOVIET SCIENTISTS ON SUBJECT OF UNIDENTIF [PDF]",
+      "CIA-UAP-011, The Sary Shagan Weapons Testing Range                                                                        [PDF]",
+      "CIA-UAP-012, Combating Fatigue In Crewmembers                                                                        [PDF]",
+      "CIA-UAP-013, Report of Unusual Flying Object Sightings and Attendant Scientific Activity                                                                        [PDF]",
+      "CIA-UAP-014, British activity in the Field of \"Unidentified Flying Objects\"                                                                        [PDF]",
+      "CIA-UAP-015, Project Blue Book Special Report No. 14 (Analysis of Reports of Unidentified Aerial Objects)                                                                        [PDF]",
+      "CIA-UAP-016, Sightings of Unidentified Flying Objects in Ladakh NEPAL, SIKKIM AND BHUTAN                                               [PDF]",
+      "CIA-UAP-017, Placement on High Alert Due to Perceived Aggressive Foreign Posturing                                                                        [PDF]",
+      "CIA-UAP-018, Report of Unusual Flying Object Sightings and Attendant Scientific Activity                                                                        [PDF]",
+      "CIA-UAP-019, Australian Dept of Defense Scientific and Intel Aspects of the UFO Problem                                                                        [PDF]",
+      "CIA-UAP-D001       INTELLIGENCE INFORMATION REPORT, USSR, 1973                            [PDF]",
+      "CIA-UAP-D020       MEMORANDUM ON UNCONVENTIONAL AIRCRAFT SIGHTINGS, 1955                  [PDF]",
+      "CIA-UAP-D021       ANALYSIS OF UNCONVENTIONAL AIRCRAFT SIGHTINGS, 1955                    [PDF]",
+      "CIA-UAP-D022       UNIDENTIFIED FLYING OBJECT REPORTED NEAR PUERTO RICO, 1965             [PDF]",
+      "CIA-UAP-D023       BRIEFING NOTES FOR MR. WALTER ELDER                                    [PDF]",
+      "CIA-UAP-D024       APPROVAL IN PRINCIPLE, RESEARCH CONCERNED WITH UFOS, 1952              [PDF]",
+      "CIA-UAP-D025       PROPOSAL TO CONSIDER PSYCHOLOGICAL WARFARE IMPLICATIONS OF UFO-RELATED [PDF]",
+      "CIA-UAP-D026       SUMMARY ASSESSMENT OF \"FLYING SAUCERS,\" 1952                           [PDF]",
+      "CIA-UAP-D027       OFFICE OF SCIENTIFIC INTELLIGENCE BRIEFING ON \"FLYING SAUCERS,\" 1952   [PDF]",
+      "CIA-UAP-D028       ASSESSMENT OF NATIONAL SECURITY ISSUES RELATING TO \"FLYING SAUCERS,\" 1 [PDF]",
+      "CIA-UAP-D029       OFFICIAL DIARY ENTRY ON \"FLYING SAUCERS,\" 1952                         [PDF]",
+      "DOE-UAP-D001       ENHANCED PANTEX IMAGERY                                                [PDF]",
+      "DOE-UAP-D002       JAMES TUCK CORRESPONDENCE, 1970S                                       [PDF]",
+      "DOE-UAP-D003       PAJARITO ASTRONOMERS INVITATION, 1986                                  [PDF]",
+      "DOE-UAP-D004       LOS ALAMOS CONFERENCE ON AERIAL PHENOMENA, 1949                        [PDF]",
+      "DOE-UAP-D005       PANTEX UNIDENTIFIED OBJECT INCIDENT REPORT, 2015                       [PDF]",
+      "DOS-UAP-D001       DIPLOMATIC CABLE, BRAZIL, NOVEMBER 14, 1963                            [PDF]",
+      "DOS-UAP-D002       DIPLOMATIC CABLE, BRAZIL, NOVEMBER 20, 1963                            [PDF]",
+      "DOW-UAP-D003       MISSION REPORT, ARABIAN GULF, 2020                                     [PDF]",
+      "DOW-UAP-D004       MISSION REPORT, ARABIAN GULF, 2020                                     [PDF]",
+      "DOW-UAP-D005       MISSION REPORT, ARABIAN GULF, 2020                                     [PDF]",
+      "DOW-UAP-D006       MISSION REPORT, ARABIAN GULF, 2020                                     [PDF]",
+      "DOW-UAP-D007       MISSION REPORT, ARABIAN GULF, 2020                                     [PDF]",
+      "DOW-UAP-D008       MISSION REPORT, DJIBOUTI, 2025                                         [PDF]",
+      "DOW-UAP-D010       MISSION REPORT, MIDDLE EAST, MAY 2022                                  [PDF]",
+      "DOW-UAP-D012       MISSION REPORT, IRAQ, MAY 2022                                         [PDF]",
+      "DOW-UAP-D014       MISSION REPORT, IRAQ, MAY 2022                                         [PDF]",
+      "DOW-UAP-D016       MISSION REPORT, SYRIA, JULY 2022                                       [PDF]",
+      "DOW-UAP-D017       UAP REPORTED AT SANDIA BASE, 1948-1950                                 [PDF]",
+      "DOW-UAP-D018       MISSION REPORT, IRAQ, DECEMBER 2022                                    [PDF]",
+      "DOW-UAP-D019       MISSION REPORT, SYRIA, FEBRUARY 21, 2023                               [PDF]",
+      "DOW-UAP-D020       MISSION REPORT, IRAQ, 2023                                             [PDF]",
+      "DOW-UAP-D023       MISSION REPORT, UNITED ARAB EMIRATES, OCTOBER 2023                     [PDF]",
+      "DOW-UAP-D025       MISSION REPORT, GREECE, JANUARY 2024                                   [PDF]",
+      "DOW-UAP-D027       MISSION REPORT, UNITED ARAB EMIRATES, OCTOBER 2023                     [PDF]",
+      "DOW-UAP-D028       MISSION REPORT, IRAQ, SEPTEMBER 2024                                   [PDF]",
+      "DOW-UAP-D032       MISSION REPORT, SYRIA, OCTOBER 2024                                    [PDF]",
+      "DOW-UAP-D033       MISSION REPORT, GREECE, OCTOBER 2023                                   [PDF]",
+      "DOW-UAP-D035       MISSION REPORT, GREECE, OCTOBER 2023                                   [PDF]",
+      "DOW-UAP-D038       RANGE FOULER DEBRIEF, MIDDLE EAST, MAY 2020                            [PDF]",
+      "DOW-UAP-D042       RANGE FOULER DEBRIEF, ARABIAN GULF, 2023                               [PDF]",
+      "DOW-UAP-D044       RANGE FOULER REPORTING FORM, GULF OF ADEN, OCTOBER 2020                [PDF]",
+      "DOW-UAP-D048       DEPARTMENT OF THE AIR FORCE REPORT, 1996                               [PDF]",
+      "DOW-UAP-D049       LAUNCH SUMMARY, VANDENBERG AFB, 2000                                   [PDF]",
+      "DOW-UAP-D050       EMAIL CORRESPONDENCE, INDOPACOM, APRIL 2025                            [PDF]",
+      "DOW-UAP-D051       EMAIL CORRESPONDENCE, PACIFIC TIME ZONE, MARCH 2023                    [PDF]",
+      "DOW-UAP-D052       EMAIL CORRESPONDENCE, NA, AUGUST 2024                                  [PDF]",
+      "DOW-UAP-D054       MISSION REPORT, MEDITERRANEAN SEA, NA                                  [PDF]",
+      "DOW-UAP-D055       MISSION REPORT, SYRIA, NOVEMBER 2016                                   [PDF]",
+      "DOW-UAP-D056       RANGE FOULER DEBRIEF, ARABIAN SEA, AUGUST 2020                         [PDF]",
+      "DOW-UAP-D057       RANGE FOULER REPORTING FORM, GULF OF ADEN, SEPTEMBER 2020              [PDF]",
+      "DOW-UAP-D058       RANGE FOULER DEBRIEF, NA, OCTOBER 2020                                 [PDF]",
+      "DOW-UAP-D060       MISSION REPORT, ARABIAN GULF, AUGUST 2020                              [PDF]",
+      "DOW-UAP-D061       MISSION REPORT, ARABIAN GULF, AUGUST 2020                              [PDF]",
+      "DOW-UAP-D062       MISSION REPORT, STRAIT OF HORMUZ, SEPTEMBER 2020                       [PDF]",
+      "DOW-UAP-D063       MISSION REPORT, STRAIT OF HORMUZ, OCTOBER 2020                         [PDF]",
+      "DOW-UAP-D064       MISSION REPORT, IRAN, NOVEMBER 2020                                    [PDF]",
+      "DOW-UAP-D065       MISSION REPORT, ARABIAN GULF, JULY 2020                                [PDF]",
+      "DOW-UAP-D074       MISSION REPORT, SYRIA, NOVEMBER 2023                                   [PDF]",
+      "DOW-UAP-D075       MISSION REPORT, GULF OF ADEN, JULY 2024                                [PDF]",
+      "DOW-UAP-D077       AARO UNRESOLVED CASE ANALYSIS UPDATE: WESTERN UNITED STATES EVENT      [PDF]",
+      "DOW-UAP-D078       NOTIONAL MAP: WESTERN UNITED STATES EVENT                              [PDF]",
+      "DOW-UAP-D079       NARRATIVE STATEMENT 1, WESTERN UNITED STATES EVENT, 2023               [PDF]",
+      "DOW-UAP-D080       NARRATIVE STATEMENT 2, WESTERN UNITED STATES EVENT, 2023               [PDF]",
+      "DOW-UAP-D081       NARRATIVE STATEMENT 3, WESTERN UNITED STATES EVENT, 2023               [PDF]",
+      "DOW-UAP-D082       NARRATIVE STATEMENT 4, WESTERN UNITED STATES EVENT, 2023               [PDF]",
+      "DOW-UAP-D083       NARRATIVE STATEMENT 5, WESTERN UNITED STATES EVENT, 2023               [PDF]",
+      "DOW-UAP-D084       US ARMY-FLYING-SAUCER-STUDY_1949                                       [PDF]",
+      "DOW-UAP-D085_Transmission-of-CIA-Scientific-Advisory-Panel-Rept_1953                                                                        [PDF]",
+      "DOW-UAP-D086       USNAVY-REPORT-OF-FLYING-DISCS_1948                                     [PDF]",
+      "DOW-UAP-D087       U.S. AIR FORCE ANALYSIS OF FLYING OBJECTS IN THE UNITED STATES, 1-100  [PDF]",
+      "DOW-UAP-D088       U.S. AIR FORCE ANALYSIS OF FLYING OBJECTS IN THE UNITED STATES, 101-17 [PDF]",
+      "DOW-UAP-D089       RANGE FOULER DEBRIEF, EASTERN UNITED STATES, 2020                      [PDF]",
+      "DOW-UAP-D090       RANGE FOULER DEBRIEF, EASTERN UNITED STATES, 2019                      [PDF]",
+      "DOW-UAP-D091       RANGE FOULER DEBRIEF, ATLANTIC OCEAN, 2020                             [PDF]",
+      "DOW-UAP-D092       DEPARTMENT OF THE AIR FORCE COMMITTEE TO REVIEW PROJECT BLUEBOOK, 1966 [PDF]",
+      "DOW-UAP-D093       ANALYSIS OF FLYING OBJECT INCIDENTS IN THE UNITED STATES, 1948         [PDF]",
+      "DOW-UAP-D094       ANALYSIS OF FLYING OBJECT INCIDENTS IN THE UNITED STATES, 1949         [PDF]",
+      "DOW-UAP-D095       JOINT U.S.-CANADIAN AVIATION PROJECTS AND UFO SIGHTING REPORTS, 1954-1 [PDF]",
+      "DOW-UAP-D096       CORRESPONDENCE RELATING TO PROJECT BLUE BOOK, 1955                     [PDF]",
+      "DOW-UAP-D097       PROJECT SIGN PROGRESS REPORT, 1948                                     [PDF]",
+      "DOW-UAP-D098       FILM ANALYSIS OF UNIDENTIFIED OBJECTS, 1953                            [PDF]",
+      "DOW-UAP-D099       INTELLIGENCE REVIEW OF \"GHOST ROCKET\" INCIDENTS, 1947                  [PDF]",
+      "DOW-UAP-D100       AIR MATERIEL COMMAND REPORT ON UNIDENTIFIED FLYING OBJECTS, 1947-1948  [PDF]",
+      "DOW-UAP-D101       INTELLIGENCE INFORMATION REPORT, UNRESOLVED UAP REPORT, GULF OF OMAN,  [PDF]",
+      "DOW-UAP-D102       PROJECT BLUE BOOK FILE ON TREMONTON FILM, UTAH, 1952                   [PDF]",
+      "DOW-UAP-D103       PROJECT BLUE BOOK PHOTO FILE RELATING TO TREMONTON FILM, UTAH, 1952    [PDF]",
+      "DOW-UAP-D104       FINAL PERSONNEL RECORD FOR NEWHOUSE, DELBERT C., U.S. NAVY, 1957       [PDF]",
+      "DOW-UAP-D105       U.S. AIR FORCE FLYING DISCS FILE, 1952                                 [PDF]",
+      "DOW-UAP-D106       MISSION REPORT, IRAQ, 2022                                             [PDF]",
+      "DOW-UAP-D107       MISSION REPORT, MIDDLE EAST, 2025                                      [PDF]",
+      "DOW-UAP-D108       MISSION REPORT, MIDDLE EAST, 2025                                      [PDF]",
+      "DOW-UAP-D109       MISSION REPORT, MIDDLE EAST, 2022                                      [PDF]",
+      "DOW-UAP-D110       AAWSAP STATEMENT OF OBJECTIVES, JULY 2008                              [PDF]",
+      "DOW-UAP-D111       AAWSAP SOLICITATION AND ORIGINAL ORDER, SEPTEMBER 2008                 [PDF]",
+      "DOW-UAP-D112       AAWSAP CONTRACT MODIFICATION P00001, SEPTEMBER 2009                    [PDF]",
+      "DOW-UAP-D113       AAWSAP CONTRACT MODIFICATION P00002, FEBRUARY 2010                     [PDF]",
+      "DOW-UAP-D114       AAWSAP CONTRACT MODIFICATION P00003, MAY 2010                          [PDF]",
+      "DOW-UAP-D115       AAWSAP CONTRACT MODIFICATION P00004, MAY 2010                          [PDF]",
+      "DOW-UAP-D116       AAWSAP CONTRACT MODIFICATION P00005, SEPTEMBER 2010                    [PDF]",
+      "DOW-UAP-D117       AAWSAP DIRD, METALLIC GLASSES FOR AEROSPACE APPLICATIONS, DECEMBER 200 [PDF]",
+      "DOW-UAP-D118       AAWSAP DIRD, AEROSPACE APPLICATIONS OF PROGRAMMABLE MATTER, DECEMBER 2 [PDF]",
+      "DOW-UAP-D119       AAWSAP DIRD, BIOMATERIALS, JANUARY 2010                                [PDF]",
+      "DOW-UAP-D120       AAWSAP DIRD, MATERIALS FOR ADVANCED AEROSPACE PLATFORMS, JANUARY 2010  [PDF]",
+      "DOW-UAP-D121       AAWSAP DIRD, PULSED HIGH-POWER MICROWAVE SOURCE TECHNOLOGY, JANUARY 20 [PDF]",
+      "DOW-UAP-D122       AAWSAP DIRD, INVISIBILITY CLOAKING THEORY AND EXPERIMENTS, MARCH 2010  [PDF]",
+      "DOW-UAP-D123       AAWSAP DIRD, POSITRON AEROSPACE PROPULSION, MARCH 2010                 [PDF]",
+      "DOW-UAP-D124       AAWSAP DIRD, SPACE ACCESS: WHERE WE’VE BEEN AND WHERE WE COULD GO, MAR [PDF]",
+      "DOW-UAP-D125       AAWSAP DIRD, INERTIAL ELECTROSTATIC CONFINEMENT FUSION, MARCH 2010     [PDF]",
+      "DOW-UAP-D126       AAWSAP DIRD, ADVANCED NUCLEAR PROPULSION FOR MANNED DEEP SPACE MISSION [PDF]",
+      "DOW-UAP-D127       AAWSAP DIRD, AN INTRODUCTION TO THE STATISTICAL DRAKE EQUATION, MARCH  [PDF]",
+      "DOW-UAP-D128       AAWSAP DIRD, ANOMALOUS ACUTE AND SUBACUTE FIELD EFFECTS ON HUMAN BIOLO [PDF]",
+      "DOW-UAP-D129       AAWSAP DIRD, METALLIC SPINTRONICS, MARCH 2010                          [PDF]",
+      "DOW-UAP-D130       AAWSAP DIRD, TECHNOLOGICAL APPROACHES TO CONTROLLING EXTERNAL DEVICES, [PDF]",
+      "DOW-UAP-D131       AAWSAP DIRD, THE ROLE OF SUPERCONDUCTORS IN GRAVITY RESEARCH, MARCH 20 [PDF]",
+      "DOW-UAP-D132       AAWSAP DIRD, ADVANCED SPACE PROPULSION BASED ON VACUUM (SPACETIME METR [PDF]",
+      "DOW-UAP-D133       AAWSAP DIRD, THE SPACE COMMUNICATION IMPLICATIONS OF QUANTUM ENTANGLEM [PDF]",
+      "DOW-UAP-D134       AAWSAP DIRD, MAVERICK INVENTOR VERSUS CORPORATE INVENTOR: WHERE WILL T [PDF]",
+      "DOW-UAP-D135       AAWSAP DIRD, ANTIGRAVITY FOR AEROSPACE APPLICATIONS, MARCH 2010        [PDF]",
+      "DOW-UAP-D136       AAWSAP DIRD, BIOSENSORS AND BIOMEMS: A SURVEY OF THE PRESENT FIELD, MA [PDF]",
+      "DOW-UAP-D137       AAWSAP DIRD, STATE OF THE ART AND EVOLUTION OF HIGH-ENERGY LASERS, MAR [PDF]",
+      "DOW-UAP-D138       AAWSAP DIRD, WARP DRIVE, DARK ENERGY, AND THE MANIPULATION OF EXTRA DI [PDF]",
+      "DOW-UAP-D139       AAWSAP DIRD, TRAVERSABLE WORMHOLES, STARGATES, AND NEGATIVE ENERGY, AP [PDF]",
+      "DOW-UAP-D140       AAWSAP DIRD, HIGH-FREQUENCY GRAVITATIONAL WAVE COMMUNICATIONS, APRIL 2 [PDF]",
+      "DOW-UAP-D141       AAWSAP DIRD, METAMATERIALS FOR AEROSPACE APPLICATIONS, APRIL 2010      [PDF]",
+      "DOW-UAP-D142       AAWSAP DIRD, CONCEPTS FOR EXTRACTING ENERGY FROM THE QUANTUM VACUUM, A [PDF]",
+      "DOW-UAP-D143       AAWSAP DIRD, LASER LIGHTCRAFT NANOSATELLITES, NOVEMBER 2010            [PDF]",
+      "DOW-UAP-D144       AAWSAP DIRD, COCKPITS IN THE ERA OF BREAKTHROUGH FLIGHT, NOVEMBER 2010 [PDF]",
+      "DOW-UAP-D145       AAWSAP DIRD, ANEUTRONIC FUSION PROPULSION I, NOVEMBER 2010             [PDF]",
+      "DOW-UAP-D146       AAWSAP DIRD, ANEUTRONIC FUSION PROPULSION II, NOVEMBER 2010            [PDF]",
+      "DOW-UAP-D147       AAWSAP DIRD, ULTRACAPACITORS AS ENERGY AND POWER STORAGE DEVICES, NOVE [PDF]",
+      "DOW-UAP-D148       AAWSAP DIRD, DETECTION AND HIGH-RESOLUTION TRACKING OF VEHICLES AT HYP [PDF]",
+      "DOW-UAP-D149       AAWSAP DIRD, MHD AIR BREATHING PROPULSION AND POWER FOR AEROSPACE APPL [PDF]",
+      "DOW-UAP-D150       AAWSAP DIRD, QUANTUM COMPUTING AND UTILIZING ORGANIC MOLECULES IN AUTO [PDF]",
+      "DOW-UAP-D151       AAWSAP DIRD, COGNITIVE LIMITS ON SIMULTANEOUS CONTROL OF MULTIPLE UNMA [PDF]",
+      "DOW-UAP-D152       AAWSAP DIRD, NEGATIVE MASS PROPULSION, JANUARY 2011                    [PDF]",
+      "DOW-UAP-D153       AAWSAP DIRD, QUANTUM TOMOGRAPHY OF NEGATIVE ENERGY STATES IN THE VACUU [PDF]",
+      "DOW-UAP-D154       TRANSCRIPT OF A PRESENTATION BY CAPTAIN EDWARD J. RUPPELT, 1952        [PDF]",
+      "DOW-UAP-D155       AIR INTELLIGENCE INFORMATION REPORT, SAUDI ARABIA, 1957                [PDF]",
+      "DOW-UAP-D156       AIR INTELLIGENCE INFORMATION REPORT, GUAM, 1956                        [PDF]",
+      "DOW-UAP-D157       AIR INTELLIGENCE INFORMATION REPORT, ITALY, 1952                       [PDF]",
+      "DOW-UAP-D158       FLYING OBJECT REPORT, CANADA, 1953                                     [PDF]",
+      "DOW-UAP-D159       AIR INTELLIGENCE INFORMATION REPORT, GERMANY, 1953                     [PDF]",
+      "DOW-UAP-D160       AIR INTELLIGENCE INFORMATION REPORT, MOROCCO, 1953                     [PDF]",
+      "DOW-UAP-D161       AIR INTELLIGENCE INFORMATION REPORT, ALASKA, 1953                      [PDF]",
+      "DOW-UAP-D162       AIR INTELLIGENCE INFORMATION REPORT, ALASKA, 1953                      [PDF]",
+      "DOW-UAP-D163       AIR INTELLIGENCE INFORMATION REPORT, SWEDEN, 1953                      [PDF]",
+      "DOW-UAP-D164       FLYING OBJECT REPORT, INDIANA, 1953                                    [PDF]",
+      "DOW-UAP-D165       UNRESOLVED RADAR DETECTION, NORTH AMERICA, 2023                        [PDF]",
+      "DOW-UAP-D166       MUFON REPORTS PREPARED FOR BAASS, NOVEMBER 2008                        [PDF]",
+      "DOW-UAP-D167       PROJECT CAPELLA, DECEMBER 2008                                         [PDF]",
+      "DOW-UAP-D168       BAASS PROJECT MANAGEMENT PLAN, DECEMBER 2008                           [PDF]",
+      "DOW-UAP-D169       BAASS MONTHLY REPORT, MARCH 2009                                       [PDF]",
+      "DOW-UAP-D170       BAASS MONTHLY REPORT, APRIL 2009                                       [PDF]",
+      "DOW-UAP-D171       BAASS MONTHLY REPORT, JUNE 2009                                        [PDF]",
+      "DOW-UAP-D172       BAASS TEN-MONTH REPORT, JULY 2009                                      [PDF]",
+      "DOW-UAP-D173       BAASS MONTHLY REPORT, NOVEMBER 2009                                    [PDF]",
+      "DOW-UAP-D174       UTAH RANCH INVESTIGATION REPORT, APRIL 2010                            [PDF]",
+      "DOW-UAP-D175       BAASS SELF-ASSESSMENT OF UAP ANALYSIS CAPABILITIES, NOVEMBER 2010      [PDF]",
+      "DOW-UAP-D176       TRIANGULAR UAP AARO MEMORANDUM FOR RECORD, 2026                        [PDF]",
+      "DOW-UAP-D177       UNRESOLVED UAP REPORT, CATALINA ISLAND, 1955                           [PDF]",
+      "DOW-UAP-D178       UNRESOLVED UAP REPORT, CATALINA ISLAND, 1953                           [PDF]",
+      "DOW-UAP-D179       AIR INTELLIGENCE INFORMATION REPORT, CATALINA ISLAND, 1952             [PDF]",
+      "DOW-UAP-D180       FINAL PERSONNEL RECORD FOR MCCOY, HOWARD M., U.S. AIR FORCE, 1954      [PDF]",
+      "DOW-UAP-D181       UNRESOLVED UAP REPORT, CATALINA ISLAND, 1949                           [PDF]",
+      "DOW-UAP-D182       AAWSAP STATEMENT OF WORK, AUGUST 2008                                  [PDF]",
+      "DOW-UAP-D183-Correspondence from Senator Harry Reid JUNE 2009                                                              [PDF]",
+      "DOW-UAP-D184       AAWSAP TALKING PAPER FOR SENATOR REID ENGAGEMENT, MAY 2009             [PDF]",
+      "DOW-UAP-D185       REVIEW OF AAWSAP SPECIAL ACCESS PROGRAM REQUEST, NOVEMBER 2009         [PDF]",
+      "DOW-UAP-D186       DIA INFORMATION MEMORANDUM ON AATIP (AAWSAP), DECEMBER 2010            [PDF]",
+      "DOW-UAP-D187       DIA TALKING PAPER FOR SENATOR REID ENGAGEMENT, JANUARY 2009            [PDF]",
+      "DOW-UAP-D188       REVIEW OF AAWSAP CONTRACT DELIVERABLES OCTOBER 2009                    [PDF]",
+      "DOW-UAP-D189       AIR INTELLIGENCE INFORMATION REPORT, VIRGINIA, 1957                    [PDF]",
+      "DOW-UAP-D190       AIR INTELLIGENCE INFORMATION REPORT, MASSACHUSETTS, 1957               [PDF]",
+      "DOW-UAP-D191       AIR INTELLIGENCE INFORMATION REPORT, TEXAS, 1957                       [PDF]",
+      "DOW-UAP-D192       AIR INTELLIGENCE INFORMATION REPORT, NEBRASKA, 1957                    [PDF]",
+      "DOW-UAP-D193       AIR INTELLIGENCE INFORMATION REPORT, NEW MEXICO, 1957                  [PDF]",
+      "DOW-UAP-D194       AIR INTELLIGENCE INFORMATION REPORT, NEW MEXICO, 1957                  [PDF]",
+      "DOW-UAP-D195       AIR INTELLIGENCE INFORMATION REPORT, NEW MEXICO, 1957                  [PDF]",
+      "DOW-UAP-D196       AIR INTELLIGENCE INFORMATION REPORT, WASHINGTON, 1957                  [PDF]",
+      "DOW-UAP-D197       AIR INTELLIGENCE INFORMATION REPORT, MICHIGAN, 1957                    [PDF]",
+      "DOW-UAP-D198       AIR INTELLIGENCE INFORMATION REPORT, JAPAN, 1957                       [PDF]",
+      "DOW-UAP-D199       AIR INTELLIGENCE INFORMATION REPORT, IRAN, 1957                        [PDF]",
+      "DOW-UAP-D200       AIR INTELLIGENCE INFORMATION REPORT, PERU, 1957                        [PDF]",
+      "DOW-UAP-D201       AIR INTELLIGENCE INFORMATION REPORT, IRAN, 1957                        [PDF]",
+      "DOW-UAP-D202       AIR INTELLIGENCE INFORMATION REPORT, PERU, 1957                        [PDF]",
+      "DOW-UAP-D203       AIR INTELLIGENCE INFORMATION REPORT, CALIFORNIA, 1957                  [PDF]",
+      "DOW-UAP-D204       AIR INTELLIGENCE INFORMATION REPORT, VIRGINIA, 1957                    [PDF]",
+      "DOW-UAP-D205       AIR INTELLIGENCE INFORMATION REPORT, JAPAN, 1956                       [PDF]",
+      "DOW-UAP-D206       UNRESOLVED UAP REPORT, CALIFORNIA, 1953                                [PDF]",
+      "DOW-UAP-D207       UNRESOLVED UAP REPORT, CALIFORNIA, 1956                                [PDF]",
+      "DOW-UAP-D208       UNRESOLVED UAP REPORT, CALIFORNIA, 1965                                [PDF]",
+      "DOW-UAP-D209       UNRESOLVED UAP REPORT, CALIFORNIA, 1955                                [PDF]",
+      "DOW-UAP-D210       UNRESOLVED UAP REPORT, CALIFORNIA, 1957                                [PDF]",
+      "DOW-UAP-D211       UNRESOLVED UAP REPORT, CALIFORNIA, 1956                                [PDF]",
+      "DOW-UAP-D212       UNRESOLVED UAP REPORT, CALIFORNIA, 1966                                [PDF]",
+      "DOW-UAP-D213       UNRESOLVED UAP REPORT, CALIFORNIA, 1949                                [PDF]",
+      "DOW-UAP-D214       U.S. AIR FORCE FLYING DISCS FILE, 1952                                 [PDF]",
+      "DOW-UAP-D216       AIR INTELLIGENCE INFORMATION REPORT, WASHINGTON, D.C., 1952            [PDF]",
+      "DOW-UAP-D217       AIR INTELLIGENCE INFORMATION REPORT, WASHINGTON, D.C., 1952            [PDF]",
+      "DOW-UAP-D219       AIR INTELLIGENCE INFORMATION REPORT, VIRGINIA, 1952                    [PDF]",
+      "DOW-UAP-D220       AIR INTELLIGENCE INFORMATION REPORT, MARYLAND, 1952                    [PDF]",
+      "DOW-UAP-D221       AIR INTELLIGENCE INFORMATION REPORT, VIRGINIA, 1952                    [PDF]",
+      "DOW-UAP-D222       AIR INTELLIGENCE INFORMATION REPORT, VIRGINIA, 1952                    [PDF]",
+      "DOW-UAP-D223       AIR INTELLIGENCE INFORMATION REPORT, WASHINGTON, D.C., 1952            [PDF]",
+      "DOW-UAP-D224       AIR INTELLIGENCE INFORMATION REPORT, VIRGINIA, 1952                    [PDF]",
+      "DOW-UAP-D225       AIR INTELLIGENCE INFORMATION REPORT, WASHINGTON, D.C., 1952            [PDF]",
+      "DOW-UAP-D227       AIR INTELLIGENCE INFORMATION REPORT, VIRGINIA, 1952                    [PDF]",
+      "DOW-UAP-D228       AIR INTELLIGENCE INFORMATION REPORT, VIRGINIA, 1952                    [PDF]",
+      "DOW-UAP-D229       FLYING OBJECT REPORT, VIRGINIA, 1952                                   [PDF]",
+      "DOW-UAP-D230       FLYING OBJECT REPORT, WASHINGTON, D.C., 1952                           [PDF]",
+      "DOW-UAP-D231       FLYING OBJECT REPORT, WASHINGTON, D.C., 1952                           [PDF]",
+      "DOW-UAP-D232       FLYING OBJECT REPORT, WASHINGTON, D.C., 1952                           [PDF]",
+      "DOW-UAP-D234       FLYING OBJECT REPORT, WASHINGTON, D.C., 1952                           [PDF]",
+      "DOW-UAP-D235       FLYING OBJECT REPORT, VIRGINIA AND WEST VIRGINIA, 1952                 [PDF]",
+      "DOW-UAP-D236       FLYING OBJECT REPORT, VIRGINIA, 1952                                   [PDF]",
+      "DOW-UAP-D237       FLYING OBJECT REPORT, WASHINGTON, D.C., 1952                           [PDF]",
+      "DOW-UAP-D238       FLASH CIRVIS EVALUATION, 1952                                          [PDF]",
+      "DOW-UAP-D239       FLYING OBJECT REPORT, WASHINGTON, D.C., 1952                           [PDF]",
+      "DOW-UAP-D240       FLYING OBJECT REPORT, MARYLAND, 1952                                   [PDF]",
+      "DOW-UAP-D241       FLYING OBJECT REPORT, MARYLAND, 1952                                   [PDF]",
+      "DOW-UAP-D242       FLYING OBJECT REPORT, VIRGINIA, 1952                                   [PDF]",
+      "DOW-UAP-D243       FLYING OBJECT REPORT, MARYLAND, 1952                                   [PDF]",
+      "DOW-UAP-D244       FLYING OBJECT REPORT, VIRGINIA, 1952                                   [PDF]",
+      "DOW-UAP-D246       FLYING OBJECT REPORT, WASHINGTON, D.C., 1952                           [PDF]",
+      "DOW-UAP-D247       PROJECT BLUE BOOK CASE FILE, VIRGINIA, 1952                            [PDF]",
+      "DOW-UAP-D248       PROJECT BLUE BOOK CASE FILE, MARYLAND, 1952                            [PDF]",
+      "DOW-UAP-D249       PROJECT BLUE BOOK CASE FILE, MARYLAND, 1952                            [PDF]",
+      "DOW-UAP-D252       PROJECT BLUE BOOK CASE FILE, WASHINGTON, D.C., 1952                    [PDF]",
+      "DOW-UAP-D253       PROJECT BLUE BOOK CASE FILE, VIRGINIA, 1952                            [PDF]",
+      "DOW-UAP-D254       PROJECT BLUE BOOK CASE FILE, VIRGINIA, 1952                            [PDF]",
+      "DOW-UAP-D255       PROJECT BLUE BOOK CASE FILE, WASHINGTON, D.C., 1952                    [PDF]",
+      "DOW-UAP-D256       PROJECT BLUE BOOK CASE FILE, WASHINGTON, D.C., 1952                    [PDF]",
+      "DOW-UAP-D257       PROJECT BLUE BOOK CASE FILE, WASHINGTON, D.C., 1952                    [PDF]",
+      "DOW-UAP-D259       PROJECT BLUE BOOK CASE FILE, WASHINGTON, D.C., 1952                    [PDF]",
+      "DOW-UAP-D260       PROJECT BLUE BOOK CASE FILE, WASHINGTON, D.C., 1952                    [PDF]",
+      "DOW-UAP-D262       PROJECT BLUE BOOK CASE FILE, VIRGINIA, 1952                            [PDF]",
+      "DOW-UAP-D263       PROJECT BLUE BOOK CASE FILE, VIRGINIA, 1952                            [PDF]",
+      "DOW-UAP-D264       PROJECT BLUE BOOK CASE FILE, WASHINGTON, D.C., 1952                    [PDF]",
+      "DOW-UAP-D265       PROJECT BLUE BOOK JULY 1952 FILE, FOLDER 1, WASHINGTON, D.C., 1952     [PDF]",
+      "DOW-UAP-D266       PROJECT BLUE BOOK JULY 1952 FILE, FOLDER 2, WASHINGTON, D.C., 1952     [PDF]",
+      "DOW-UAP-D267       GENERAL SAMFORD PRESS CONFERENCE TRANSCRIPT, WASHINGTON, D.C., 1952    [PDF]",
+      "DOW-UAP-D268       U.S. NAVY AVIATION HAZARD REPORT, ATLANTIC OCEAN, 2013                 [PDF]",
+      "DOW-UAP-D269       U.S. NAVY AVIATION HAZARD REPORT, ATLANTIC OCEAN, 2013                 [PDF]",
+      "DOW-UAP-D270       U.S. NAVY AVIATION HAZARD REPORT, ATLANTIC OCEAN, 2014                 [PDF]",
+      "DOW-UAP-D271       U.S. NAVY AVIATION HAZARD REPORT, ATLANTIC OCEAN, 2013                 [PDF]",
+      "DOW-UAP-D272       U.S. NAVY AVIATION HAZARD REPORT, ATLANTIC OCEAN, 2014                 [PDF]",
+      "DOW-UAP-D273       U.S. NAVY AVIATION HAZARD REPORT, ATLANTIC OCEAN, 2014                 [PDF]",
+      "DOW-UAP-D274       U.S. NAVY AVIATION HAZARD REPORT, ATLANTIC OCEAN, 2019                 [PDF]",
+      "DOW-UAP-D275       U.S. NAVY AVIATION HAZARD REPORT, ATLANTIC OCEAN, 2014                 [PDF]",
+      "DOW-UAP-D277- Flying_Saucers_March_1948_to_July_1952                                                                        [PDF]",
+      "DOW-UAP-PR019      UNRESOLVED UAP REPORT, MIDDLE EAST, MAY 2022                           [VID]",
+      "DOW-UAP-PR020      UNRESOLVED UAP REPORT, KUWAIT, MAY 2022                                [PDF]",
+      "DOW-UAP-PR021      UNRESOLVED UAP REPORT, IRAQ, MAY 2022                                  [VID]",
+      "DOW-UAP-PR022      UNRESOLVED UAP REPORT, SYRIA, JULY 2022                                [VID]",
+      "DOW-UAP-PR023      UNRESOLVED UAP REPORT, IRAQ, DECEMBER 2022                             [VID]",
+      "DOW-UAP-PR024      UNRESOLVED UAP REPORT, MIDDLE EAST, 2023                               [VID]",
+      "DOW-UAP-PR026      UNRESOLVED UAP REPORT, UNITED ARAB EMIRATES, OCTOBER 2023              [VID]",
+      "DOW-UAP-PR027      UNRESOLVED UAP REPORT, UNITED ARAB EMIRATES, OCTOBER 2023              [VID]",
+      "DOW-UAP-PR028      UNRESOLVED UAP REPORT, GREECE, JANUARY 2024                            [VID]",
+      "DOW-UAP-PR029      UNRESOLVED UAP REPORT, UNITED ARAB EMIRATES, JUNE 2024                 [VID]",
+      "DOW-UAP-PR030      UNRESOLVED UAP REPORT, MIDDLE EAST, 2023                               [VID]",
+      "DOW-UAP-PR031      UNRESOLVED UAP REPORT, SYRIA, OCTOBER 2024                             [VID]",
+      "DOW-UAP-PR032      UNRESOLVED UAP REPORT, SYRIA, OCTOBER 2024                             [VID]",
+      "DOW-UAP-PR033      UNRESOLVED UAP REPORT, SYRIA, OCTOBER 2024                             [VID]",
+      "DOW-UAP-PR034      UNRESOLVED UAP REPORT, GREECE, OCTOBER 2023                            [VID]",
+      "DOW-UAP-PR035      UNRESOLVED UAP REPORT, GREECE, OCTOBER 2023                            [VID]",
+      "DOW-UAP-PR036      UNRESOLVED UAP REPORT, MIDDLE EAST, MAY 2020                           [VID]",
+      "DOW-UAP-PR037      UNRESOLVED UAP REPORT, MIDDLE EAST, 2020                               [VID]",
+      "DOW-UAP-PR038      UNRESOLVED UAP REPORT, MIDDLE EAST, 2013                               [VID]",
+      "DOW-UAP-PR039      UNRESOLVED UAP REPORT, MIDDLE EAST, 2020                               [VID]",
+      "DOW-UAP-PR040      UNRESOLVED UAP REPORT, MIDDLE EAST, 2020                               [VID]",
+      "DOW-UAP-PR041      UNRESOLVED UAP REPORT, MIDDLE EAST, 2020                               [VID]",
+      "DOW-UAP-PR042      UNRESOLVED UAP REPORT, MIDDLE EAST, 2020                               [VID]",
+      "DOW-UAP-PR043      UNRESOLVED UAP REPORT, AFRICA, 2025                                    [VID]",
+      "DOW-UAP-PR044      UNRESOLVED UAP REPORT, MIDDLE EAST, 2020                               [VID]",
+      "DOW-UAP-PR045      UNRESOLVED UAP REPORT, MIDDLE EAST, 2020                               [VID]",
+      "DOW-UAP-PR046      UNRESOLVED UAP REPORT, INDOPACOM, 2024                                 [VID]",
+      "DOW-UAP-PR047      UNRESOLVED UAP REPORT, INDOPACOM, 2023                                 [VID]",
+      "DOW-UAP-PR048      UNRESOLVED UAP REPORT, INDOPACOM, 2024                                 [VID]",
+      "DOW-UAP-PR049      UNRESOLVED UAP REPORT, DEPARTMENT OF THE ARMY, 2026                    [VID]",
+      "DOW-UAP-PR050      \"4 UAP FORMATION IRAN 26 AUG 2022 OVER WATER [CALLSIGN]\"               [VID]",
+      "DOW-UAP-PR051      \"SYRIAN UAP INSTANT ACCELERATION\"                                      [VID]",
+      "DOW-UAP-PR052      \"UAP USO FORMATION [CALLSIGN] (MISSION)\"                               [VID]",
+      "DOW-UAP-PR053      \"CIGAR SHAPED OR FAST SPHERICAL UAP CLIP 15 OCT 22\"                    [VID]",
+      "DOW-UAP-PR054      \"SPHERICAL UAP ERRATIC MOVEMENT [CALLSIGN] (MISSION) 2022\"             [VID]",
+      "DOW-UAP-PR055      \"SPHERICAL UAP OVER AFG IN AND OUT OF CLOUDS 23 NOV 2020\"              [VID]",
+      "DOW-UAP-PR056      \"SPHERICAL UAP PULSING OVER WATER [CALLSIGN]\"                          [VID]",
+      "DOW-UAP-PR057a     \"SPHERICAL UAP IN CLOUDS\"                                              [VID]",
+      "DOW-UAP-PR057b     \"[PLATFORM] OBSERVES UAP IN EAST CHINA SEA 05 JAN 2023 INDOPACOM\"      [VID]",
+      "DOW-UAP-PR058      \"[CALLSIGN] (MISSION) UAP\"                                             [VID]",
+      "DOW-UAP-PR059      \"NAG UAP 1 JUN 20\"                                                     [VID]",
+      "DOW-UAP-PR060      \"SPHERICAL UAP [CALLSIGN] 2021/04/12 OBJ 2\"                            [VID]",
+      "DOW-UAP-PR061      \"SPHERICAL UAP [CALLSIGN] 2021/04/12 VID 0\"                            [VID]",
+      "DOW-UAP-PR062      \"SPHERICAL UAP [CALLSIGN] 2021/04/12 VID 1\"                            [VID]",
+      "DOW-UAP-PR063      \"SPHERICAL UAP [CALLSIGN] 2021/04/12 VID 2\"                            [VID]",
+      "DOW-UAP-PR064      \"AFSOC KABUL UAP JUL 2017\"                                             [VID]",
+      "DOW-UAP-PR065      \"USCG C-144 TYNDALL UAP 2 TIC TAC IR HOT 24 APRIL 2024\"                [VID]",
+      "DOW-UAP-PR066      \"USCG C-144 TYNDALL UAP 1 TIC TAC IR HOT 24 APRIL 2024\"                [VID]",
+      "DOW-UAP-PR067      \"MULTIPLE SPHERICAL UAP USO NEAR SUB. [CALLSIGN] 2022/03/25 IN AND OUT [VID]",
+      "DOW-UAP-PR068      \"IIR 1 666 S0151 23/VIDEO FOOTAGE OF UNIDENTIFIED AERIAL PHENOMENON (U [VID]",
+      "DOW-UAP-PR069      \"F/A-18 FLIR UAP\"                                                      [VID]",
+      "DOW-UAP-PR070      \"IIR 1 655 S0301 23/EGLIN AFB AIRCREW OBSERVED UNIDENTIFIED AERIAL PHE [VID]",
+      "DOW-UAP-PR071      \"USAF ANG F-16C (CALLSIGN [CALLSIGN]) SHOOTS DOWN UAP OVER LAKE HURON  [VID]",
+      "DOW-UAP-PR072      \"ADMINISTRATIVE REVISION: IIR 1777 J0032 22 KAZAKHSTAN - UAP IN THE VI [VID]",
+      "DOW-UAP-PR073      IIR 1 655 S0053 23/SEVERAL UNIDENTIFIED AERIAL PHENOMENON ENCOUNTERED  [VID]",
+      "DOW-UAP-PR074      \"[CALLSIGN] (MISSION)HD_20220613\"                                      [VID]",
+      "DOW-UAP-PR075      \"09JUN2021 [PLATFORM] OBSERVED UAP IN THE ECS\"                         [VID]",
+      "DOW-UAP-PR076      \"03 JANUARY 2021 [CALLSIGN] (MISSION) OBSERVES UAP\"                    [VID]",
+      "DOW-UAP-PR077      \"2 NOVEMBER 2020 [CALLSIGN] [CALLSIGN] OBSERVES AND TRACKS UAP 1 OF 2\" [VID]",
+      "DOW-UAP-PR078      \"2 NOVEMBER 2020 [CALLSIGN] [CALLSIGN] OBSERVES AND TRACKS UAP 2 OF 2\" [VID]",
+      "DOW-UAP-PR079      \"29 OCTOBER 2020 [CALLSIGN] (MISSION) OBSERVES 3 FAST MOVING UAP'S\"    [VID]",
+      "DOW-UAP-PR080      \"20 OCTOBER 2020 [CALLSIGN] [CALLSIGN] OBSERVES UAP\"                   [VID]",
+      "DOW-UAP-PR081      \"18 OCT 2020 [CALLSIGN] OBSERVES UAP\"                                  [VID]",
+      "DOW-UAP-PR082      \"16 OCT 2020 [CALLSIGN] VIEWS UAP\"                                     [VID]",
+      "DOW-UAP-PR083      \"7 OCTOBER 2020 [CALLSIGN] OBSERVES UAP\"                               [VID]",
+      "DOW-UAP-PR084      \"17 SEPT 2020 [CALLSIGN] OBSERVES UAP\"                                 [VID]",
+      "DOW-UAP-PR085      \"16 SEPT 2020 [CALLSIGN] [CALLSIGN] OBSERVES UAP\"                      [VID]",
+      "DOW-UAP-PR086      \"UAP FROM DEC 2019 (EAST COAST)\"                                       [VID]",
+      "DOW-UAP-PR087      \"05 SEPTEMBER 2020 [CALLSIGN] UAP\"                                     [VID]",
+      "DOW-UAP-PR088      \"31 AUG [CALLSIGN] [CALLSIGN] OBSERVES UAP\"                            [VID]",
+      "DOW-UAP-PR089      \"31 AUG [CALLSIGN] [CALLSIGN] OBSERVES UAP PART2\"                      [VID]",
+      "DOW-UAP-PR090      \"24 AUG 2020 [CALLSIGN] (MISSION) OBSERVES UAP\"                        [VID]",
+      "DOW-UAP-PR091      \"21 AUG [CALLSIGN] OBSERVES UAP IN PERSIAN GULF\"                       [VID]",
+      "DOW-UAP-PR092      \"08 AUG 2020 [CALLSIGN] [CALLSIGN] UAP OBSERVATION\"                    [VID]",
+      "DOW-UAP-PR093      \"MAY 05 2020 GULF OF ARABIA [CALLSIGN] (PLATFORM) DUAL UAP\"            [VID]",
+      "DOW-UAP-PR094      \"[CALLSIGN] (MISSION) - HD 2020-02-13\"                                 [VID]",
+      "DOW-UAP-PR095      \"MAY 05 2020 GULF OF ARABIA [CALLSIGN] (PLATFORM) DUAL UAP\"            [VID]",
+      "DOW-UAP-PR096      \"HH11 03 JULY 2018 UAPS\"                                               [VID]",
+      "DOW-UAP-PR097      \"HI-RES: [CALLSIGN] OBSERVES UAP ON 25SEP19 AT 2135Z\"                  [VID]",
+      "DOW-UAP-PR098      \"UFOS IN FORMATION OVER PERSIAN GULF?\"                                 [VID]",
+      "DOW-UAP-PR099      \"HI-RES: [CALLSIGN] OBSERVES UAP ON 25SEP19 AT 1715Z\"                  [VID]",
+      "DOW-UAP-PR100      UNRESOLVED UAP REPORT, YELLOW SEA, 2023                                [VID]",
+      "DOW-UAP-PR101      UNRESOLVED UAP REPORT, SOUTH CHINA SEA, 2024                           [VID]",
+      "DOW-UAP-PR102      UNRESOLVED UAP REPORT, EAST CHINA SEA, 2024                            [VID]",
+      "DOW-UAP-PR103      UNRESOLVED UAP REPORT, EAST CHINA SEA, 2024                            [VID]",
+      "DOW-UAP-PR104      UNRESOLVED UAP REPORT, YELLOW SEA, 2025                                [VID]",
+      "DOW-UAP-PR105      UNRESOLVED UAP REPORT, EAST CHINA SEA, 2025                            [VID]",
+      "DOW-UAP-PR106      UNRESOLVED UAP REPORT, EASTERN UNITED STATES, 2020                     [VID]",
+      "DOW-UAP-PR107      UNRESOLVED UAP REPORT, EASTERN UNITED STATES, 2020                     [VID]",
+      "DOW-UAP-PR108      UNRESOLVED UAP REPORT, WESTERN UNITED STATES, 2020                     [VID]",
+      "DOW-UAP-PR109      UNRESOLVED UAP REPORT, EASTERN UNITED STATES, 2015                     [VID]",
+      "DOW-UAP-PR110      UNRESOLVED UAP REPORT, EASTERN UNITED STATES, 2020                     [VID]",
+      "DOW-UAP-PR111      UNRESOLVED UAP REPORT, EASTERN UNITED STATES, 2020                     [VID]",
+      "DOW-UAP-PR112      UNRESOLVED UAP REPORT, EASTERN UNITED STATES, 2019                     [VID]",
+      "DOW-UAP-PR113      UNRESOLVED UAP REPORT, WESTERN UNITED STATES, 1996                     [VID]",
+      "DOW-UAP-PR114      UNRESOLVED UAP REPORT, ATLANTIC OCEAN, 2016                            [VID]",
+      "DOW-UAP-PR115      UNRESOLVED UAP REPORT, GULF OF AMERICA, 2019                           [VID]",
+      "DOW-UAP-PR116      UNRESOLVED UAP REPORT, ATLANTIC OCEAN, 2020                            [VID]",
+      "DOW-UAP-PR117      UNRESOLVED UAP REPORT, GULF OF OMAN, 2021                              [VID]",
+      "DOW-UAP-PR118      UNRESOLVED UAP REPORT, GULF OF OMAN, 2021                              [VID]",
+      "DOW-UAP-PR119      UNRESOLVED UAP REPORT, GULF OF OMAN, 2021                              [VID]",
+      "DOW-UAP-PR120      UNRESOLVED UAP REPORT, GULF OF OMAN, 2021                              [VID]",
+      "DOW-UAP-PR121      UNRESOLVED UAP REPORT, GULF OF OMAN, 2021                              [VID]",
+      "DOW-UAP-PR122      UNRESOLVED UAP REPORT, GULF OF OMAN, 2021                              [VID]",
+      "DOW-UAP-PR123      UNRESOLVED UAP REPORT, PACIFIC OCEAN, 2019                             [VID]",
+      "DOW-UAP-PR124      UNRESOLVED UAP REPORT, PACIFIC OCEAN, 2019                             [VID]",
+      "DOW-UAP-PR125      UNRESOLVED UAP REPORT, PACIFIC OCEAN, 2019                             [VID]",
+      "DOW-UAP-PR126      UNRESOLVED UAP REPORT, PACIFIC OCEAN, 2019                             [VID]",
+      "DOW-UAP-PR127      UNRESOLVED UAP REPORT, PACIFIC OCEAN, 2019                             [VID]",
+      "DOW-UAP-PR130      UNRESOLVED UAP REPORT, IRAQ, 2022                                      [PDF]",
+      "DOW-UAP-PR131      UNRESOLVED UAP REPORT, IRAQ, 2022                                      [PDF]",
+      "DOW-UAP-PR133      UNRESOLVED UAP REPORT, MIDDLE EAST, 2025                               [VID]",
+      "DOW-UAP-PR134      UNRESOLVED UAP REPORT, MIDDLE EAST, 2025                               [VID]",
+      "DOW-UAP-PR135      UNRESOLVED UAP REPORT, MIDDLE EAST, 2025                               [VID]",
+      "DOW-UAP-PR136      UNRESOLVED UAP REPORT, MIDDLE EAST, 2023                               [VID]",
+      "DOW-UAP-PR140      UNRESOLVED UAP REPORT, MIDDLE EAST, 2022                               [VID]",
+      "DOW-UAP-PR141      UNRESOLVED UAP REPORT, MIDDLE EAST, 2022                               [VID]",
+      "DOW-UAP-PR142      UNRESOLVED UAP REPORT, MIDDLE EAST, 2025                               [VID]",
+      "DOW-UAP-PR143      UNRESOLVED UAP REPORT, YELLOW SEA, 2023                                [VID]",
+      "DOW-UAP-PR144      UNRESOLVED UAP REPORT, YELLOW SEA, 2023                                [VID]",
+      "DOW-UAP-PR148      UNRESOLVED UAP REPORT, EAST CHINA SEA, 2023                            [VID]",
+      "DOW-UAP-PR149      UNRESOLVED UAP REPORT, MIDDLE EAST, 2023                               [VID]",
+      "DOW-UAP-PR150      UNRESOLVED UAP REPORT, YELLOW SEA, 2023                                [VID]",
+      "DOW-UAP-PR151      UNRESOLVED UAP REPORT, YELLOW SEA, 2023                                [VID]",
+      "DOW-UAP-PR152      UNRESOLVED UAP REPORT, YELLOW SEA, 2023                                [VID]",
+      "DOW-UAP-PR159      HISTORICAL FILM OF REPORTED UFOS, UTAH, 1952                           [VID]",
+      "DOW-UAP-PR160      PRESENTATION BY CAPTAIN EDWARD J. RUPPELT, 1952                        [AUD]",
+      "DOW-UAP-PR166      UNRESOLVED UAP REPORT, MIDDLE EAST, 2020                               [VID]",
+      "DOW-UAP-PR168      UNRESOLVED UAP REPORT, MIDDLE EAST, 2026                               [VID]",
+      "DOW-UAP-PR169      UNRESOLVED UAP REPORT, MIDDLE EAST, 2023                               [VID]",
+      "EOP-UAP-D001       NASC INQUIRY INTO BAHIA, BRAZIL INCIDENT, NOVEMBER 13, 1963            [PDF]",
+      "EOP-UAP-D002       MEMORANDUM ON INTERAGENCY COORDINATION FOR THE RECOVERY OF FOREIGN MAT [PDF]",
+      "FAA-UAP-D001       SKYWATCH INCIDENT REPORT, ATLANTIC OCEAN, 2015                         [PDF]",
+      "FAA-UAP-D002       SKYWATCH INCIDENT REPORT, ATLANTIC OCEAN, 2016                         [PDF]",
+      "FAA-UAP-D003       SKYWATCH INCIDENT REPORT, ATLANTIC OCEAN, 2016                         [PDF]",
+      "FAA-UAP-D004       SKYWATCH INCIDENT REPORT, ATLANTIC OCEAN, 2016                         [PDF]",
+      "FAA-UAP-D005       SKYWATCH INCIDENT REPORT, ATLANTIC OCEAN, 2020                         [PDF]",
+      "FAA-UAP-D006       SKYWATCH INCIDENT REPORT, WASHINGTON, 2022                             [PDF]",
+      "FAA-UAP-D007       SKYWATCH INCIDENT REPORT, VIRGINIA, 2023                               [PDF]",
+      "FAA-UAP-D008       SKYWATCH INCIDENT REPORT, VERMONT, 2023                                [PDF]",
+      "FAA-UAP-D009       SKYWATCH INCIDENT REPORT, ARIZONA, 2023                                [PDF]",
+      "FAA-UAP-D010       SKYWATCH INCIDENT REPORT, CALIFORNIA, 2023                             [PDF]",
+      "FAA-UAP-D011       SKYWATCH INCIDENT REPORT, FLORIDA, 2024                                [PDF]",
+      "FAA-UAP-D012       SKYWATCH INCIDENT REPORT, CALIFORNIA, 2024                             [PDF]",
+      "FBI Photo A001                                                                            [IMG]",
+      "FBI Photo A002                                                                            [IMG]",
+      "FBI Photo A003                                                                            [IMG]",
+      "FBI Photo A004                                                                            [IMG]",
+      "FBI Photo A005                                                                            [IMG]",
+      "FBI Photo A006                                                                            [IMG]",
+      "FBI Photo A007                                                                            [IMG]",
+      "FBI Photo A008                                                                            [IMG]",
+      "FBI Photo B001                                                                            [PDF]",
+      "FBI Photo B002                                                                            [PDF]",
+      "FBI Photo B003                                                                            [PDF]",
+      "FBI Photo B004                                                                            [PDF]",
+      "FBI Photo B005                                                                            [PDF]",
+      "FBI Photo B006                                                                            [PDF]",
+      "FBI Photo B007                                                                            [PDF]",
+      "FBI Photo B008                                                                            [PDF]",
+      "FBI Photo B009                                                                            [PDF]",
+      "FBI Photo B010                                                                            [PDF]",
+      "FBI Photo B011                                                                            [PDF]",
+      "FBI Photo B012                                                                            [PDF]",
+      "FBI Photo B013                                                                            [PDF]",
+      "FBI Photo B014                                                                            [PDF]",
+      "FBI Photo B015                                                                            [PDF]",
+      "FBI Photo B016                                                                            [PDF]",
+      "FBI Photo B017                                                                            [PDF]",
+      "FBI Photo B018                                                                            [PDF]",
+      "FBI Photo B019                                                                            [PDF]",
+      "FBI Photo B020                                                                            [PDF]",
+      "FBI Photo B021                                                                            [PDF]",
+      "FBI Photo B022                                                                            [PDF]",
+      "FBI Photo B023                                                                            [PDF]",
+      "FBI Photo B024                                                                            [PDF]",
+      "FBI September 2023 Sighting - Composite Sketch                                                                        [PDF]",
+      "FBI September 2023 Sighting - Serial 003                                                                        [PDF]",
+      "FBI September 2023 Sighting - Serial 004                                                                        [PDF]",
+      "FBI September 2023 Sighting - Serial 005                                                                        [PDF]",
+      "FBI-UAP-D001       FD-302, UNRESOLVED UAP REPORT, COLORADO SPRINGS, 2022                  [PDF]",
+      "FBI-UAP-D002, FD-1057 UNRESOLVED UAP REPORT, COLORADO SPRINGS, 2022                          [PDF]",
+      "FBI-UAP-D003, Digital Rendering, Unresolved UAP Report, Colorado Springs 2022                                                                   [PDF]",
+      "FBI-UAP-D004       FD-1057-02, NORTHEASTERN UNITED STATES, 2024                           [PDF]",
+      "FBI-UAP-D005       FD-1057-04, NORTHEASTERN UNITED STATES, 2024                           [PDF]",
+      "FBI-UAP-D006       FD-1057-05, NORTHEASTERN UNITED STATES, 2024                           [PDF]",
+      "FBI-UAP-D007       FD-1057-06, NORTHEASTERN UNITED STATES, 2024                           [PDF]",
+      "FBI-UAP-D008       FD-1057-07, NORTHEASTERN UNITED STATES, 2024                           [PDF]",
+      "FBI-UAP-D009       FD-302-67, \"NORTHEASTERN ORB SIGHTING,\" 2026                           [PDF]",
+      "FBI-UAP-D010       FD-302-71, \"NORTHEASTERN ORB SIGHTING,\" 2026                           [PDF]",
+      "FBI-UAP-D011       D/FBI CORRESPONDENCE REFERRAL, 1949                                    [PDF]",
+      "FBI-UAP-D012       NEWARK FIELD OFFICE, 1952-1967                                         [PDF]",
+      "FBI-UAP-D013       WASHINGTON STATE ‘UFO’ INVESTIGATION, 1952-1960                        [PDF]",
+      "FBI-UAP-D014       CORRESPONDENCE RELATING TO UFO SIGHTINGS, 1967, 1974                   [PDF]",
+      "FBI-UAP-D014, Digital Rendering, Narrative Statement 1-1 WESTERN UNITED STATES EVENT, 2023                                      [IMG]",
+      "FBI-UAP-D015, Digital Rendering, Narrative Statement 1-2 WESTERN UNITED STATES EVENT, 2023                                      [IMG]",
+      "FBI-UAP-D016       DIGITAL RENDERING, NARRATIVE STATEMENT 2-1, WESTERN UNITED STATES EVEN [IMG]",
+      "FBI-UAP-D017       DIGITAL RENDERING, NARRATIVE STATEMENT 2-2, WESTERN UNITED STATES EVEN [IMG]",
+      "FBI-UAP-D018       DIGITAL RENDERING, NARRATIVE STATEMENT 2-3, WESTERN UNITED STATES EVEN [IMG]",
+      "FBI-UAP-D019       DIGITAL RENDERING, NARRATIVE STATEMENT 2-4, WESTERN UNITED STATES EVEN [IMG]",
+      "FBI-UAP-D020       DIGITAL RENDERING, NARRATIVE STATEMENT 2-5, WESTERN UNITED STATES EVEN [IMG]",
+      "FBI-UAP-D021       DIGITAL RENDERING, NARRATIVE STATEMENT 1-3, WESTERN UNITED STATES EVEN [IMG]",
+      "FBI-UAP-D022       DIGITAL RENDERING, NARRATIVE STATEMENT 2-6, WESTERN UNITED STATES EVEN [IMG]",
+      "FBI-UAP-D023       DIGITAL RENDERING, NARRATIVE STATEMENT 2-7, WESTERN UNITED STATES EVEN [IMG]",
+      "FBI-UAP-D024       FD-302, \"AIRBORNE LIGHTS AND TRIANGLE,\" 2002, 2023-2024                [PDF]",
+      "FBI-UAP-D025       DIGITAL RENDERING, \"AIRBORNE TRIANGLE,\" 2002                           [IMG]",
+      "FBI-UAP-D026       FD-302, \"DARK TRANSLUCENT TRIANGLE,\" 2023                              [PDF]",
+      "FBI-UAP-D027       DIGITAL RENDERING, \"DARK TRANSLUCENT TRIANGLE,\" 2023                   [PDF]",
+      "FBI-UAP-D028       FD-302, \"DARK TRIANGLE WITH LIGHTS,\" 2011                              [PDF]",
+      "FBI-UAP-D029       DIGITAL RENDERING, \"DARK TRIANGLE WITH LIGHTS,\" 2011                   [IMG]",
+      "FBI-UAP-D030       FD-302, \"LARGE TRIANGLE WITH RED LIGHTS,\" 2023                         [PDF]",
+      "FBI-UAP-D031       DIGITAL RENDERING, \"LARGE TRIANGLE WITH RED LIGHTS,\" 2023              [IMG]",
+      "FBI-UAP-D032       FD-302, \"SLOW-MOVING OBJECTS,\" 2026                                    [PDF]",
+      "FBI-UAP-D033       FD-302, \"THERMALLY ELEVATED AERIAL OBJECT,\" 2026                       [PDF]",
+      "FBI-UAP-D037       FD-302, \"MULTIPLE RED LIGHTS,\" 2026                                    [PDF]",
+      "FBI-UAP-D038       DIGITAL RENDERING 1, \"MULTIPLE RED LIGHTS,\" 2026                       [PDF]",
+      "FBI-UAP-D039       DIGITAL RENDERING 2, \"MULTIPLE RED LIGHTS,\" 2026                       [PDF]",
+      "FBI-UAP-D040       FD-302, \"MULTIPLE RED LIGHTS,\" 2026                                    [PDF]",
+      "FBI-UAP-D041       DIGITAL RENDERING 1, \"MULTIPLE RED LIGHTS,\" 2026                       [PDF]",
+      "FBI-UAP-D042       DIGITAL RENDERING 2, \"MULTIPLE RED LIGHTS,\" 2026                       [PDF]",
+      "FBI-UAP-D043       FD-302, UNIDENTIFIED AERIAL OBJECT OBSERVATION REPORT, 2026            [PDF]",
+      "FBI-UAP-PR001      \"TRIANGLE ORBS,\" NORTHEASTERN UNITED STATES, 2021                      [VID]",
+      "FBI-UAP-PR002      \"RED ORB ROTATION,\" NORTHEASTERN UNITED STATES, 2022                   [VID]",
+      "FBI-UAP-PR003      \"ORBS OVER THE POND,\" 2024                                             [VID]",
+      "FBI-UAP-PR004      \"NORTHEASTERN ORB SIGHTING,\" 2025                                      [VID]",
+      "FBI-UAP-PR005, Digital Recreation, Narrative Statement 3-1 WESTERN UNITED STATES EVENT, 2023                                      [VID]",
+      "FBI-UAP-PR006, Digital Recreation, Narrative Statement 3-2 WESTERN UNITED STATES EVENT, 2023                                      [VID]",
+      "FBI-UAP-PR007      \"SLOW-MOVING OBJECTS,\" 2026                                            [VID]",
+      "ICA-UAP-D001       ANALYSIS: COLORADO SPRINGS UAP INCIDENT, 2022                          [PDF]",
+      "LLE-UAP-D001       TRANSCRIPT OF AN UNRESOLVED UAP REPORT, COLORADO, OCTOBER 2023         [PDF]",
+      "LLE-UAP-D002       TRANSCRIPT OF AN UNRESOLVED UAP REPORT, COLORADO, OCTOBER 2023         [PDF]",
+      "LLE-UAP-D003       TRANSCRIPT OF AN UNRESOLVED UAP REPORT, COLORADO, OCTOBER 2023         [PDF]",
+      "LLE-UAP-D004       TRANSCRIPT OF AN UNRESOLVED UAP REPORT, COLORADO, JANUARY 2024         [PDF]",
+      "LLE-UAP-PR001      UNRESOLVED UAP REPORT, COLORADO, 2023                                  [VID]",
+      "LLE-UAP-PR002      UNRESOLVED UAP REPORT, COLORADO, OCTOBER 2023                          [VID]",
+      "LLE-UAP-PR003      UNRESOLVED UAP REPORT, COLORADO, OCTOBER 2023                          [VID]",
+      "LLE-UAP-PR004      UNRESOLVED UAP REPORT, COLORADO, JANUARY 2024                          [VID]",
+      "NARA-UAP-D001      INFORMAL CORRESPONDENCE CONCERNING UFO RECOVERY, GEORGE W. BUSH PRESID [PDF]",
+      "NARA-UAP-D002      GEORGE W. BUSH PRESIDENTIAL LIBRARY, INFORMAL CORRESPONDENCE CONCERNIN [PDF]",
+      "NASA-UAP-D001      APOLLO 12 TRANSCRIPT, 1969                                             [PDF]",
+      "NASA-UAP-D002      APOLLO 17 TRANSCRIPT, 1972                                             [PDF]",
+      "NASA-UAP-D003      GEMINI 7 TRANSCRIPT, 1965                                              [PDF]",
+      "NASA-UAP-D003A     GEMINI 7 AUDIO EXCERPT, 1965                                           [AUD]",
+      "NASA-UAP-D004      APOLLO 11 TECHNICAL CREW DEBRIEFING, 1969                              [PDF]",
+      "NASA-UAP-D005      APOLLO 17 CREW DEBRIEFING FOR SCIENCE, 1973                            [PDF]",
+      "NASA-UAP-D006      APOLLO 17 TECHNICAL CREW DEBRIEFING, 1973                              [PDF]",
+      "NASA-UAP-D007      SKYLAB TECHNICAL CREW DEBRIEFING 1973                                  [PDF]",
+      "NASA-UAP-D008      APOLLO 12 MEDICAL DEBRIEFING - TAPE 12, 1969                           [AUD]",
+      "NASA-UAP-D009      APOLLO 17 AUDIO EXCERPT, DECEMBER 7, 1972                              [AUD]",
+      "NASA-UAP-D010      MERCURY ATLAS 9 AUDIO EXCERPT, MAY 15, 1963                            [AUD]",
+      "NASA-UAP-D011      MERCURY ATLAS 9 AUDIO EXCERPT, MAY 15, 1963                            [AUD]",
+      "NASA-UAP-D012      MERCURY ATLAS 8 AUDIO EXCERPT, OCTOBER 3, 1962                         [AUD]",
+      "NASA-UAP-D013      MERCURY ATLAS 7, MAY 24, 1962                                          [AUD]",
+      "NASA-UAP-D014      MERCURY-REDSTONE 4, JULY 21, 1961                                      [AUD]",
+      "NASA-UAP-D015      ASTRONAUT SCIENTIFIC DEBRIEFINGS, 1962-1963                            [PDF]",
+      "NASA-UAP-D016      PRELIMINARY GEMINI 4 CREW DEBRIEFING, PART I, 1965                     [PDF]",
+      "NASA-UAP-D017      PRELIMINARY GEMINI 4 CREW DEBRIEFING, PART II, 1965                    [PDF]",
+      "NASA-UAP-D018, Gemini 4 Experiment Debriefing 1967                                                                   [PDF]",
+      "NASA-UAP-D019      GEMINI 5 TECHNICAL DEBRIEFING, PART I, 1965                            [PDF]",
+      "NASA-UAP-D020      GEMINI 5 TECHNICAL DEBRIEFING, PART II, 1965                           [PDF]",
+      "NASA-UAP-D021, Gemini 7 Technical Debriefing 1965                                                                   [PDF]",
+      "NASA-UAP-D022, Gemini 9 Debriefing 1966                                                                   [PDF]",
+      "NASA-UAP-D023, Interview Excerpt with Astronaut Gordon Cooper 1962                                                                   [AUD]",
+      "NASA-UAP-D024, \"Apollo 16 Scientific Debriefing\"                                                                        [AUD]",
+      "NASA-UAP-D025, \"Apollo 16 Scientific Debriefing\"                                                                        [AUD]",
+      "NASA-UAP-D026      APOLLO 14 DEBRIEFING, 1971                                             [AUD]",
+      "NASA-UAP-D027      APOLLO 14 DEBRIEFING (CONTINUED), 1971                                 [AUD]",
+      "NASA-UAP-D028      APOLLO 17 CREW MEDICAL DEBRIEFING, 1972                                [AUD]",
+      "NASA-UAP-D029      APOLLO 17 CREW MEDICAL DEBRIEFING (CONTINUED), 1972                    [AUD]",
+      "NASA-UAP-D030      STS-80 UNIDENTIFIED OBJECT IMAGE 1, 1996                               [IMG]",
+      "NASA-UAP-D031      STS-80 UNIDENTIFIED OBJECT IMAGE 2, 1996                               [IMG]",
+      "NASA-UAP-D032      STS-80 UNIDENTIFIED OBJECT IMAGE 3, 1996                               [IMG]",
+      "NASA-UAP-VM001     APOLLO 12, 1969                                                        [IMG]",
+      "NASA-UAP-VM002     APOLLO 12, 1969                                                        [IMG]",
+      "NASA-UAP-VM003     APOLLO 12, 1969                                                        [IMG]",
+      "NASA-UAP-VM004     APOLLO 12, 1969                                                        [IMG]",
+      "NASA-UAP-VM005     APOLLO 12, 1969                                                        [IMG]",
+      "NASA-UAP-VM006     APOLLO 17, 1972                                                        [IMG]",
+      "ODNI-UAP-D001      USPER NARRATIVE, SENIOR USIC OFFICIAL                                  [PDF]",
+      "State Department UAP Cable 001 PAPUA NEW GUINEA, JANUARY 28, 1985                                     [PDF]",
+      "State Department UAP Cable 002 KAZAKHSTAN, JANUARY 31, 1994                                           [PDF]",
+      "State Department UAP Cable 003 TBILISI, GEORGIA, OCTOBER 30, 2001                                     [PDF]",
+      "State Department UAP Cable 004 ASHGABAT, TURKMENISTAN, NOVEMBER 5, 2004                               [PDF]",
+      "State Department UAP Cable 005 MEXICO, SEPTEMBER 16, 2003                                             [PDF]",
+      "USG-UAP-D001, Congressional WHITE HOUSE, UFO-RELATED CONSTITUENT CORRESPONDENCE, 1998              [PDF]",
+      "USG-UAP-D002       INTERAGENCY CORRESPONDENCE CONCERNING SPACE FRAGMENTS, 1962-1964       [PDF]",
+      "USPER Statement about UAP Sighting                                                                        [PDF]",
+      "Western US Event                                                                          [PDF]"
+     ],
+     "n": 602,
+     "sub": "files released under PURSUE",
+     "hi": 40,
+     "hiAt": 0.6,
+     "w": 1.6,
+     "sfx": "tick"
+    },
+    {
+     "k": "map",
+     "cam": [
+      [
+       20,
+       25,
+       4.2
+      ],
+      [
+       0,
+       28,
+       5.0
+      ]
+     ],
+     "w": 1,
+     "geo": "world",
+     "relief": false,
+     "kx": 0.8,
+     "pins": [
+      {
+       "ll": [
+        58.5,
+        24.8
+       ],
+       "name": "Gulf of Oman",
+       "at": 0.05
+      },
+      {
+       "ll": [
+        69.27,
+        34.95
+       ],
+       "name": "Afghanistan",
+       "at": 0.12,
+       "side": "l"
+      },
+      {
+       "ll": [
+        125.5,
+        29.0
+       ],
+       "name": "East China Sea",
+       "at": 0.19
+      },
+      {
+       "ll": [
+        -82.3,
+        44.8
+       ],
+       "name": "Lake Huron",
+       "at": 0.26,
+       "side": "l"
+      },
+      {
+       "ll": [
+        -104.8,
+        38.83
+       ],
+       "name": "Colorado",
+       "at": 0.33
+      },
+      {
+       "ll": [
+        -101.56,
+        35.32
+       ],
+       "name": "Texas",
+       "at": 0.4
+      },
+      {
+       "ll": [
+        -66.0,
+        18.6
+       ],
+       "name": "Puerto Rico",
+       "at": 0.47
+      },
+      {
+       "ll": [
+        -77.04,
+        38.85
+       ],
+       "name": "Washington",
+       "at": 0.54,
+       "red": true
+      }
+     ],
+     "sfx": "whoosh"
+    }
+   ]
+  },
+  {
+   "t": "hold",
+   "dur": 2.6,
+   "shots": [
+    {
+     "k": "stat",
+     "big": "UNRESOLVED",
+     "size": 150,
+     "sub": "",
+     "sfx": [
+      {
+       "src": "stamp",
+       "vol": 0.5,
+       "at": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "hold",
+   "dur": 7.5,
+   "shots": [
+    {
+     "k": "title",
+     "title": "UNRESOLVED",
+     "sub": "Inside the Pentagon's UFO files",
+     "sfx": [
+      {
+       "src": "boom_hit",
+       "vol": 0.6,
+       "at": 0.3
+      },
+      {
+       "src": "riser",
+       "vol": 0.25,
+       "at": 0
+      }
+     ]
+    }
+   ],
+   "id": "title"
+  },
+  {
+   "t": "hold",
+   "id": "ch1",
+   "dur": 5.5,
+   "chapter": "The Order",
+   "shots": [
+    {
+     "k": "card",
+     "kicker": "Chapter One",
+     "title": "The Order",
+     "sfx": [
+      {
+       "src": "boom_hit",
+       "vol": 0.5,
+       "at": 0.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o07",
+   "text": "It started with a post. On February nineteenth, 2026, President Trump wrote that, based on the tremendous interest, he would direct the Secretary of War and other agencies to begin identifying and releasing government files on alien life, U.A.P., and U.F.O.s.",
+   "shots": [
+    {
+     "k": "post",
+     "name": "Donald J. Trump",
+     "meta": "Truth Social · February 19, 2026",
+     "text": "Based on the tremendous interest shown, I will be directing the Secretary of War, and other relevant Departments and Agencies, to begin the process of identifying and releasing Government files related to alien and extraterrestrial life, unidentified aerial phenomena (UAP), and unidentified flying objects (UFOs)...",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o08",
+   "text": "The program got a name built around an acronym. The Presidential Unsealing and Reporting System for U.A.P. Encounters. PURSUE. U.A.P. is the government's newer term. Unidentified anomalous phenomena.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "PURSUE",
+      "PRESIDENTIAL UNSEALING AND REPORTING SYSTEM FOR UAP ENCOUNTERS"
+     ],
+     "w": 1,
+     "sfx": "tick"
+    },
+    {
+     "k": "type",
+     "lines": [
+      "UAP",
+      "UNIDENTIFIED ANOMALOUS PHENOMENA"
+     ],
+     "w": 1
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o09",
+   "text": "The Department of War, with the Office of the Director of National Intelligence, would search the whole government. The job, it said, meant reviewing tens of millions of records, many existing only on paper, spanning many decades.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "pentagon08",
+     "kb": [
+      [
+       1.15,
+       0.5,
+       0.5
+      ],
+      [
+       1.3,
+       0.55,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "cool",
+     "credit": "The Pentagon, 2008 · David B. Gleason, CC BY-SA 2.0"
+    },
+    {
+     "k": "quote",
+     "text": "...tens of millions of records, many existing only on paper, spanning many decades.",
+     "who": "Department of War · PURSUE directive",
+     "w": 1,
+     "size": 60
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o10",
+   "text": "The first release came on May eighth. A hundred and fifty-eight files, free to download, no security clearance needed. The Secretary of War, Pete Hegseth, put it this way.",
+   "shots": [
+    {
+     "k": "ledger",
+     "rows": [
+      "DOW-UAP-D154       TRANSCRIPT OF A PRESENTATION BY CAPTAIN EDWARD J. RUPPELT, 1952        [PDF]",
+      "DOW-UAP-D155       AIR INTELLIGENCE INFORMATION REPORT, SAUDI ARABIA, 1957                [PDF]",
+      "DOW-UAP-D156       AIR INTELLIGENCE INFORMATION REPORT, GUAM, 1956                        [PDF]",
+      "DOW-UAP-D157       AIR INTELLIGENCE INFORMATION REPORT, ITALY, 1952                       [PDF]",
+      "DOW-UAP-D158       FLYING OBJECT REPORT, CANADA, 1953                                     [PDF]",
+      "DOW-UAP-D159       AIR INTELLIGENCE INFORMATION REPORT, GERMANY, 1953                     [PDF]",
+      "DOW-UAP-D160       AIR INTELLIGENCE INFORMATION REPORT, MOROCCO, 1953                     [PDF]",
+      "DOW-UAP-D161       AIR INTELLIGENCE INFORMATION REPORT, ALASKA, 1953                      [PDF]",
+      "DOW-UAP-D162       AIR INTELLIGENCE INFORMATION REPORT, ALASKA, 1953                      [PDF]",
+      "DOW-UAP-D163       AIR INTELLIGENCE INFORMATION REPORT, SWEDEN, 1953                      [PDF]",
+      "DOW-UAP-D164       FLYING OBJECT REPORT, INDIANA, 1953                                    [PDF]",
+      "DOW-UAP-D165       UNRESOLVED RADAR DETECTION, NORTH AMERICA, 2023                        [PDF]",
+      "DOW-UAP-D166       MUFON REPORTS PREPARED FOR BAASS, NOVEMBER 2008                        [PDF]",
+      "DOW-UAP-D167       PROJECT CAPELLA, DECEMBER 2008                                         [PDF]",
+      "DOW-UAP-D168       BAASS PROJECT MANAGEMENT PLAN, DECEMBER 2008                           [PDF]",
+      "DOW-UAP-D169       BAASS MONTHLY REPORT, MARCH 2009                                       [PDF]",
+      "DOW-UAP-D170       BAASS MONTHLY REPORT, APRIL 2009                                       [PDF]",
+      "DOW-UAP-D171       BAASS MONTHLY REPORT, JUNE 2009                                        [PDF]",
+      "DOW-UAP-D172       BAASS TEN-MONTH REPORT, JULY 2009                                      [PDF]",
+      "DOW-UAP-D173       BAASS MONTHLY REPORT, NOVEMBER 2009                                    [PDF]",
+      "DOW-UAP-D174       UTAH RANCH INVESTIGATION REPORT, APRIL 2010                            [PDF]",
+      "DOW-UAP-D175       BAASS SELF-ASSESSMENT OF UAP ANALYSIS CAPABILITIES, NOVEMBER 2010      [PDF]",
+      "DOW-UAP-D176       TRIANGULAR UAP AARO MEMORANDUM FOR RECORD, 2026                        [PDF]",
+      "DOW-UAP-D177       UNRESOLVED UAP REPORT, CATALINA ISLAND, 1955                           [PDF]",
+      "DOW-UAP-D178       UNRESOLVED UAP REPORT, CATALINA ISLAND, 1953                           [PDF]",
+      "DOW-UAP-D179       AIR INTELLIGENCE INFORMATION REPORT, CATALINA ISLAND, 1952             [PDF]",
+      "DOW-UAP-D180       FINAL PERSONNEL RECORD FOR MCCOY, HOWARD M., U.S. AIR FORCE, 1954      [PDF]",
+      "DOW-UAP-D181       UNRESOLVED UAP REPORT, CATALINA ISLAND, 1949                           [PDF]",
+      "DOW-UAP-D182       AAWSAP STATEMENT OF WORK, AUGUST 2008                                  [PDF]",
+      "DOW-UAP-D183-Correspondence from Senator Harry Reid JUNE 2009                                                              [PDF]",
+      "DOW-UAP-D184       AAWSAP TALKING PAPER FOR SENATOR REID ENGAGEMENT, MAY 2009             [PDF]",
+      "DOW-UAP-D185       REVIEW OF AAWSAP SPECIAL ACCESS PROGRAM REQUEST, NOVEMBER 2009         [PDF]",
+      "DOW-UAP-D186       DIA INFORMATION MEMORANDUM ON AATIP (AAWSAP), DECEMBER 2010            [PDF]",
+      "DOW-UAP-D187       DIA TALKING PAPER FOR SENATOR REID ENGAGEMENT, JANUARY 2009            [PDF]",
+      "DOW-UAP-D188       REVIEW OF AAWSAP CONTRACT DELIVERABLES OCTOBER 2009                    [PDF]",
+      "DOW-UAP-D189       AIR INTELLIGENCE INFORMATION REPORT, VIRGINIA, 1957                    [PDF]",
+      "DOW-UAP-D190       AIR INTELLIGENCE INFORMATION REPORT, MASSACHUSETTS, 1957               [PDF]",
+      "DOW-UAP-D191       AIR INTELLIGENCE INFORMATION REPORT, TEXAS, 1957                       [PDF]",
+      "DOW-UAP-D192       AIR INTELLIGENCE INFORMATION REPORT, NEBRASKA, 1957                    [PDF]",
+      "DOW-UAP-D193       AIR INTELLIGENCE INFORMATION REPORT, NEW MEXICO, 1957                  [PDF]",
+      "DOW-UAP-D194       AIR INTELLIGENCE INFORMATION REPORT, NEW MEXICO, 1957                  [PDF]",
+      "DOW-UAP-D195       AIR INTELLIGENCE INFORMATION REPORT, NEW MEXICO, 1957                  [PDF]",
+      "DOW-UAP-D196       AIR INTELLIGENCE INFORMATION REPORT, WASHINGTON, 1957                  [PDF]",
+      "DOW-UAP-D197       AIR INTELLIGENCE INFORMATION REPORT, MICHIGAN, 1957                    [PDF]",
+      "DOW-UAP-D198       AIR INTELLIGENCE INFORMATION REPORT, JAPAN, 1957                       [PDF]",
+      "DOW-UAP-D199       AIR INTELLIGENCE INFORMATION REPORT, IRAN, 1957                        [PDF]",
+      "DOW-UAP-D200       AIR INTELLIGENCE INFORMATION REPORT, PERU, 1957                        [PDF]",
+      "DOW-UAP-D201       AIR INTELLIGENCE INFORMATION REPORT, IRAN, 1957                        [PDF]",
+      "DOW-UAP-D202       AIR INTELLIGENCE INFORMATION REPORT, PERU, 1957                        [PDF]",
+      "DOW-UAP-D203       AIR INTELLIGENCE INFORMATION REPORT, CALIFORNIA, 1957                  [PDF]",
+      "DOW-UAP-D204       AIR INTELLIGENCE INFORMATION REPORT, VIRGINIA, 1957                    [PDF]",
+      "DOW-UAP-D205       AIR INTELLIGENCE INFORMATION REPORT, JAPAN, 1956                       [PDF]",
+      "DOW-UAP-D206       UNRESOLVED UAP REPORT, CALIFORNIA, 1953                                [PDF]",
+      "DOW-UAP-D207       UNRESOLVED UAP REPORT, CALIFORNIA, 1956                                [PDF]",
+      "DOW-UAP-D208       UNRESOLVED UAP REPORT, CALIFORNIA, 1965                                [PDF]",
+      "DOW-UAP-D209       UNRESOLVED UAP REPORT, CALIFORNIA, 1955                                [PDF]",
+      "DOW-UAP-D210       UNRESOLVED UAP REPORT, CALIFORNIA, 1957                                [PDF]",
+      "DOW-UAP-D211       UNRESOLVED UAP REPORT, CALIFORNIA, 1956                                [PDF]",
+      "DOW-UAP-D212       UNRESOLVED UAP REPORT, CALIFORNIA, 1966                                [PDF]",
+      "DOW-UAP-D213       UNRESOLVED UAP REPORT, CALIFORNIA, 1949                                [PDF]",
+      "DOW-UAP-D214       U.S. AIR FORCE FLYING DISCS FILE, 1952                                 [PDF]",
+      "DOW-UAP-D216       AIR INTELLIGENCE INFORMATION REPORT, WASHINGTON, D.C., 1952            [PDF]",
+      "DOW-UAP-D217       AIR INTELLIGENCE INFORMATION REPORT, WASHINGTON, D.C., 1952            [PDF]",
+      "DOW-UAP-D219       AIR INTELLIGENCE INFORMATION REPORT, VIRGINIA, 1952                    [PDF]",
+      "DOW-UAP-D220       AIR INTELLIGENCE INFORMATION REPORT, MARYLAND, 1952                    [PDF]",
+      "DOW-UAP-D221       AIR INTELLIGENCE INFORMATION REPORT, VIRGINIA, 1952                    [PDF]",
+      "DOW-UAP-D222       AIR INTELLIGENCE INFORMATION REPORT, VIRGINIA, 1952                    [PDF]",
+      "DOW-UAP-D223       AIR INTELLIGENCE INFORMATION REPORT, WASHINGTON, D.C., 1952            [PDF]",
+      "DOW-UAP-D224       AIR INTELLIGENCE INFORMATION REPORT, VIRGINIA, 1952                    [PDF]",
+      "DOW-UAP-D225       AIR INTELLIGENCE INFORMATION REPORT, WASHINGTON, D.C., 1952            [PDF]",
+      "DOW-UAP-D227       AIR INTELLIGENCE INFORMATION REPORT, VIRGINIA, 1952                    [PDF]",
+      "DOW-UAP-D228       AIR INTELLIGENCE INFORMATION REPORT, VIRGINIA, 1952                    [PDF]",
+      "DOW-UAP-D229       FLYING OBJECT REPORT, VIRGINIA, 1952                                   [PDF]",
+      "DOW-UAP-D230       FLYING OBJECT REPORT, WASHINGTON, D.C., 1952                           [PDF]",
+      "DOW-UAP-D231       FLYING OBJECT REPORT, WASHINGTON, D.C., 1952                           [PDF]",
+      "DOW-UAP-D232       FLYING OBJECT REPORT, WASHINGTON, D.C., 1952                           [PDF]",
+      "DOW-UAP-D234       FLYING OBJECT REPORT, WASHINGTON, D.C., 1952                           [PDF]",
+      "DOW-UAP-D235       FLYING OBJECT REPORT, VIRGINIA AND WEST VIRGINIA, 1952                 [PDF]",
+      "DOW-UAP-D236       FLYING OBJECT REPORT, VIRGINIA, 1952                                   [PDF]",
+      "DOW-UAP-D237       FLYING OBJECT REPORT, WASHINGTON, D.C., 1952                           [PDF]",
+      "DOW-UAP-D238       FLASH CIRVIS EVALUATION, 1952                                          [PDF]",
+      "DOW-UAP-D239       FLYING OBJECT REPORT, WASHINGTON, D.C., 1952                           [PDF]",
+      "DOW-UAP-D240       FLYING OBJECT REPORT, MARYLAND, 1952                                   [PDF]",
+      "DOW-UAP-D241       FLYING OBJECT REPORT, MARYLAND, 1952                                   [PDF]",
+      "DOW-UAP-D242       FLYING OBJECT REPORT, VIRGINIA, 1952                                   [PDF]",
+      "DOW-UAP-D243       FLYING OBJECT REPORT, MARYLAND, 1952                                   [PDF]",
+      "DOW-UAP-D244       FLYING OBJECT REPORT, VIRGINIA, 1952                                   [PDF]",
+      "DOW-UAP-D246       FLYING OBJECT REPORT, WASHINGTON, D.C., 1952                           [PDF]",
+      "DOW-UAP-D247       PROJECT BLUE BOOK CASE FILE, VIRGINIA, 1952                            [PDF]",
+      "DOW-UAP-D248       PROJECT BLUE BOOK CASE FILE, MARYLAND, 1952                            [PDF]",
+      "DOW-UAP-D249       PROJECT BLUE BOOK CASE FILE, MARYLAND, 1952                            [PDF]",
+      "DOW-UAP-D252       PROJECT BLUE BOOK CASE FILE, WASHINGTON, D.C., 1952                    [PDF]",
+      "DOW-UAP-D253       PROJECT BLUE BOOK CASE FILE, VIRGINIA, 1952                            [PDF]",
+      "DOW-UAP-D254       PROJECT BLUE BOOK CASE FILE, VIRGINIA, 1952                            [PDF]",
+      "DOW-UAP-D255       PROJECT BLUE BOOK CASE FILE, WASHINGTON, D.C., 1952                    [PDF]",
+      "DOW-UAP-D256       PROJECT BLUE BOOK CASE FILE, WASHINGTON, D.C., 1952                    [PDF]",
+      "DOW-UAP-D257       PROJECT BLUE BOOK CASE FILE, WASHINGTON, D.C., 1952                    [PDF]",
+      "DOW-UAP-D259       PROJECT BLUE BOOK CASE FILE, WASHINGTON, D.C., 1952                    [PDF]",
+      "DOW-UAP-D260       PROJECT BLUE BOOK CASE FILE, WASHINGTON, D.C., 1952                    [PDF]",
+      "DOW-UAP-D262       PROJECT BLUE BOOK CASE FILE, VIRGINIA, 1952                            [PDF]"
+     ],
+     "n": 158,
+     "sub": "Release 01 · May 8, 2026",
+     "speed": 1.2
+    }
+   ]
+  },
+  {
+   "t": "hold",
+   "dur": 6.0,
+   "shots": [
+    {
+     "k": "quote",
+     "text": "These files, hidden behind classifications, have long fueled justified speculation.",
+     "who": "Pete Hegseth, Secretary of War · May 2026",
+     "w": 1,
+     "size": 62
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o11",
+   "text": "After that, a new batch every few weeks. Sixty-four files in May. Seventy-two in June. Then forty. Forty-one. Seventy-five. Twenty-eight. Forty-three. And in December, eighty-one more. Six hundred and two in all.",
+   "shots": [
+    {
+     "k": "timeline",
+     "items": [
+      [
+       "MAY 8",
+       "158 files"
+      ],
+      [
+       "MAY 22",
+       "64"
+      ],
+      [
+       "JUN 12",
+       "72"
+      ],
+      [
+       "JUL 10",
+       "40"
+      ],
+      [
+       "AUG 7",
+       "41"
+      ],
+      [
+       "SEP 18",
+       "75"
+      ],
+      [
+       "OCT 23",
+       "28"
+      ],
+      [
+       "NOV 20",
+       "43"
+      ],
+      [
+       "DEC 11",
+       "81"
+      ]
+     ],
+     "focus": 8,
+     "w": 1.4,
+     "sfx": "tick"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o12",
+   "text": "But at the top of the website, there's a sentence that frames everything that follows. These are unresolved cases. Meaning, in the government's words, it is unable to make a definitive determination on the nature of what was observed. Often, it says, because there simply isn't enough data.",
+   "shots": [
+    {
+     "k": "doc",
+     "head": [
+      "PRESIDENTIAL UNSEALING AND REPORTING SYSTEM FOR UAP ENCOUNTERS",
+      "war.gov/UFO · directive"
+     ],
+     "lines": [
+      "THE MATERIALS ARCHIVED HERE ARE UNRESOLVED CASES,",
+      "MEANING THE GOVERNMENT IS UNABLE TO MAKE A DEFINITIVE",
+      "DETERMINATION ON THE NATURE OF THE OBSERVED PHENOMENA.",
+      "THIS CAN OCCUR FOR A VARIETY OF REASONS, INCLUDING",
+      "A LACK OF SUFFICIENT DATA..."
+     ],
+     "w": 1,
+     "hl": [
+      {
+       "line": 0,
+       "at": 0.15,
+       "d": 0.12
+      },
+      {
+       "line": 1,
+       "at": 0.3,
+       "d": 0.12
+      },
+      {
+       "line": 2,
+       "at": 0.45,
+       "d": 0.1
+      },
+      {
+       "line": 4,
+       "at": 0.75,
+       "d": 0.1
+      }
+     ],
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.35
+      ],
+      [
+       1.3,
+       0.5,
+       0.4
+      ]
+     ],
+     "sfx": "page"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o13",
+   "text": "Not proof of anything. Not explained, either. Just unresolved. And the oldest of the new files begin in that same summer as the lights over Washington.",
+   "shots": [
+    {
+     "k": "stat",
+     "big": "UNRESOLVED",
+     "size": 130,
+     "sub": "“unable to make a definitive determination”"
+    }
+   ],
+   "tail": 1.0
+  },
+  {
+   "t": "hold",
+   "id": "ch2",
+   "dur": 5.5,
+   "chapter": "The Summer of 1952",
+   "shots": [
+    {
+     "k": "card",
+     "kicker": "Chapter Two",
+     "title": "The Summer of 1952",
+     "sfx": [
+      {
+       "src": "boom_hit",
+       "vol": 0.5,
+       "at": 0.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o14",
+   "text": "By 1952, the Air Force had been collecting reports of flying saucers for five years. Ever since June 1947, when a private pilot named Kenneth Arnold reported nine fast objects near Mount Rainier, and a newspaper gave the world a new phrase.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "arnold_hl",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.3,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "fit": "print",
+     "grade": "archive",
+     "credit": "Chicago Sun, June 26, 1947"
+    },
+    {
+     "k": "photo",
+     "img": "arnold_drw",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "fit": "print",
+     "grade": "archive",
+     "credit": "Kenneth Arnold's sketch for the Army Air Forces, 1947"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o15",
+   "text": "Two weeks later came Roswell. The local Army airfield announced it had recovered a flying disc, then said it was a weather balloon. Decades later, the Air Force said the debris came from a secret balloon program, Project Mogul, built to listen for Soviet nuclear tests.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "roswell_hl",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.4
+      ],
+      [
+       1.35,
+       0.5,
+       0.3
+      ]
+     ],
+     "w": 1,
+     "fit": "print",
+     "grade": "archive",
+     "credit": "Roswell Daily Record, July 8, 1947",
+     "sfx": "page"
+    },
+    {
+     "k": "photo",
+     "img": "ramey",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "Fort Worth Star-Telegram / UT Arlington Library"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o16",
+   "text": "By the spring of 1952, the investigation had a new chief. A young Air Force captain named Edward Ruppelt. In March, he gave a presentation on what the Air Force had learned so far. The recording is in the new files.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "ruppelt",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.35
+      ],
+      [
+       1.25,
+       0.5,
+       0.3
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "U.S. Air Force",
+     "lt": [
+      "Capt. Edward J. Ruppelt",
+      "Head of Project Blue Book, 1951–1953"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "sync",
+   "id": "s02",
+   "v": "a_ruppelt",
+   "a": 317.9,
+   "b": 331.0,
+   "shots": [
+    {
+     "k": "tape",
+     "head": "AUDIO · DOW-UAP-PR160",
+     "sub": "Presentation by Capt. Edward J. Ruppelt · March 1952",
+     "who": "Capt. Edward J. Ruppelt, U.S. Air Force",
+     "caps": [
+      [
+       0,
+       3.8,
+       "We've gone through these reports and come up with the fact that about 20 percent"
+      ],
+      [
+       3.8,
+       7.9,
+       "are very good reports offered by very reliable people,"
+      ],
+      [
+       7.9,
+       13.1,
+       "and just absolutely no conclusions can be drawn."
+      ]
+     ],
+     "w": 1,
+     "sfx": [
+      {
+       "src": "tapehiss",
+       "vol": 0.18
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o17",
+   "text": "Ruppelt's office became Project Blue Book. And that summer, it got a case it would argue about for years.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "ruppelt",
+     "kb": [
+      [
+       1.3,
+       0.5,
+       0.3
+      ],
+      [
+       1.45,
+       0.5,
+       0.28
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "U.S. Air Force"
+    }
+   ],
+   "tail": 0.8
+  },
+  {
+   "t": "vo",
+   "id": "o18",
+   "text": "July second, 1952. Near Tremonton, Utah, a Navy photographer named Delbert Newhouse was driving with his family when he saw a group of bright objects in the sky. Twelve to fourteen of them. He pulled over, took out his sixteen-millimeter camera, and filmed them.",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       -112.0,
+       41.7,
+       160
+      ],
+      [
+       -112.16,
+       41.71,
+       420
+      ]
+     ],
+     "w": 1,
+     "geo": "usa",
+     "relief": false,
+     "kx": 0.8,
+     "pins": [
+      {
+       "ll": [
+        -112.16,
+        41.71
+       ],
+       "name": "Tremonton, Utah",
+       "sub": "July 2, 1952",
+       "at": 0.15,
+       "red": true
+      }
+     ],
+     "sfx": "whoosh"
+    },
+    {
+     "k": "clip",
+     "v": "v_tremonton",
+     "ss": 9.0,
+     "w": 1.3,
+     "grade": "film52",
+     "weave": true,
+     "credit": "DOW-UAP-PR159 · Delbert C. Newhouse, 1952"
+    }
+   ]
+  },
+  {
+   "t": "hold",
+   "dur": 5.5,
+   "shots": [
+    {
+     "k": "clip",
+     "v": "v_tremonton",
+     "ss": 12.5,
+     "w": 1,
+     "grade": "film52",
+     "weave": true,
+     "credit": "DOW-UAP-PR159 · Kodachrome 16 mm, Tremonton, Utah",
+     "stamp": "JULY 2, 1952 · TREMONTON, UTAH"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o19",
+   "text": "The Air Force file rates Newhouse as honest and reliable, with more than a thousand hours of experience in aerial photography. Its analysts considered birds, balloons, even a mirage. Later assessments leaned toward seabirds catching the sun. But the film, the file concedes, doesn't show enough detail to be sure.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "d_tremonton",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.3
+      ],
+      [
+       1.4,
+       0.5,
+       0.35
+      ]
+     ],
+     "hl": [],
+     "w": 1,
+     "sfx": "page",
+     "credit": "DOW-UAP-D102 · Project Blue Book file on the Tremonton film"
+    },
+    {
+     "k": "clip",
+     "v": "v_tremonton",
+     "ss": 16.0,
+     "w": 1,
+     "grade": "film52",
+     "weave": true,
+     "rate": 0.6,
+     "credit": "DOW-UAP-PR159"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o20",
+   "text": "Seventeen days later, the radar screens in Washington lit up.",
+   "shots": [
+    {
+     "k": "radar",
+     "w": 1,
+     "blips": [
+      {
+       "x": -0.22,
+       "y": 0.42,
+       "at": 0.12
+      },
+      {
+       "x": -0.16999999999999998,
+       "y": 0.44,
+       "at": 0.16999999999999998
+      },
+      {
+       "x": -0.26,
+       "y": 0.45999999999999996,
+       "at": 0.22
+      },
+      {
+       "x": -0.2,
+       "y": 0.49,
+       "at": 0.27
+      },
+      {
+       "x": -0.14,
+       "y": 0.48,
+       "at": 0.32
+      },
+      {
+       "x": -0.24,
+       "y": 0.39,
+       "at": 0.37
+      },
+      {
+       "x": -0.16,
+       "y": 0.39999999999999997,
+       "at": 0.42000000000000004
+      }
+     ],
+     "marks": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "text": "NATIONAL"
+      },
+      {
+       "x": 0.28,
+       "y": 0.06,
+       "text": "ANDREWS"
+      },
+      {
+       "x": 0.05,
+       "y": -0.12,
+       "text": "CAPITOL"
+      }
+     ],
+     "head": "RADAR · JULY 19, 1952",
+     "label": "RECONSTRUCTION",
+     "sfx": {
+      "src": "ping",
+      "vol": 0.25,
+      "at": 0.4
+     }
+    }
+   ],
+   "tail": 1.2
+  },
+  {
+   "t": "vo",
+   "id": "o21",
+   "text": "Those nights are the heart of the newest release. An Air Force intelligence report from the morning of July twentieth logs sightings at Andrews Air Force Base from just after midnight until half past five. One to six objects. Lights changing color. Irregular movement. It also notes that several of the witnesses thought they might have been looking at stars. The radar targets, it says, were the only positive report.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "d_aiir52",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.3
+      ],
+      [
+       1.45,
+       0.45,
+       0.35
+      ]
+     ],
+     "hl": [],
+     "w": 1.2,
+     "sfx": "page",
+     "credit": "DOW-UAP-D215 · Air Intelligence Information Report, July 1952"
+    },
+    {
+     "k": "doc",
+     "img": "d_aiir52@2",
+     "kb": [
+      [
+       1.1,
+       0.5,
+       0.4
+      ],
+      [
+       1.5,
+       0.5,
+       0.5
+      ]
+     ],
+     "hl": [],
+     "w": 1,
+     "sfx": "page",
+     "credit": "DOW-UAP-D215"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o22",
+   "text": "The next weekend, the sightings spread south. In Newport News, Virginia, a man on the roof of the local newspaper building watched a glowing object for half an hour. He said it looked like a rotating mirror chandelier. Air Force interceptors sent to investigate made radar contact with four objects, flying in a V.",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       -76.8,
+       38.0,
+       260
+      ],
+      [
+       -76.5,
+       37.1,
+       700
+      ]
+     ],
+     "w": 1,
+     "geo": "east",
+     "relief": false,
+     "kx": 0.8,
+     "pins": [
+      {
+       "ll": [
+        -77.04,
+        38.85
+       ],
+       "name": "Washington",
+       "at": 0.05,
+       "side": "l"
+      },
+      {
+       "ll": [
+        -76.47,
+        37.03
+       ],
+       "name": "Newport News",
+       "sub": "July 26, 1952",
+       "at": 0.35,
+       "red": true
+      }
+     ],
+     "routes": [
+      {
+       "pts": [
+        [
+         -77.04,
+         38.85
+        ],
+        [
+         -76.8,
+         38.2
+        ],
+        [
+         -76.47,
+         37.03
+        ]
+       ],
+       "at": 0.15,
+       "d": 0.4
+      }
+     ],
+     "sfx": "whoosh"
+    },
+    {
+     "k": "doc",
+     "img": "d_bb_va",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.3
+      ],
+      [
+       1.4,
+       0.5,
+       0.35
+      ]
+     ],
+     "hl": [],
+     "w": 1,
+     "sfx": "page",
+     "credit": "DOW-UAP-D250 · Project Blue Book case file, Virginia, 1952"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o23",
+   "text": "Back near Washington that same night, jets were scrambled again. And just outside the city, in Mount Rainier, Maryland, a woman looking out of her window at four in the morning reported a vivid orange ball of fire.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "f94b",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.45,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "U.S. Air Force · F-94C Starfire",
+     "label": "Representative footage"
+    },
+    {
+     "k": "doc",
+     "img": "d_flyob",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.3
+      ],
+      [
+       1.4,
+       0.5,
+       0.4
+      ]
+     ],
+     "hl": [],
+     "w": 1,
+     "sfx": "page",
+     "credit": "DOW-UAP-D243 · Flying Object Report, Maryland, July 27, 1952"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o24",
+   "text": "Three days later, on July twenty-ninth, the Air Force's Director of Intelligence, Major General John Samford, faced a room full of reporters at the Pentagon.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "JULY 29, 1952",
+      "THE PENTAGON · PRESS CONFERENCE"
+     ],
+     "w": 1
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o25",
+   "text": "His explanation for the radar returns was the weather. Temperature inversions. Layers of warm air over cool air, that can bend a radar beam and put targets on a screen where nothing is there. But he also told them this.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "d_samford@4",
+     "kb": [
+      [
+       1.1,
+       0.5,
+       0.4
+      ],
+      [
+       1.45,
+       0.5,
+       0.45
+      ]
+     ],
+     "hl": [],
+     "w": 1,
+     "sfx": "page",
+     "credit": "DOW-UAP-D267"
+    }
+   ]
+  },
+  {
+   "t": "sync",
+   "id": "s03",
+   "v": "a_samford1",
+   "a": 325.2,
+   "b": 345.1,
+   "shots": [
+    {
+     "k": "tape",
+     "head": "AUDIO · DOW-UAP-PR171",
+     "sub": "U.S. Air Force press conference · July 29, 1952",
+     "who": "Maj. Gen. John A. Samford",
+     "caps": [
+      [
+       0,
+       6.8,
+       "…there has been no pattern that reveals"
+      ],
+      [
+       6.8,
+       13.4,
+       "anything remotely like purpose, or remotely like consistency,"
+      ],
+      [
+       13.4,
+       19.9,
+       "that we can in any way associate with any menace to the United States."
+      ]
+     ],
+     "w": 1,
+     "sfx": [
+      {
+       "src": "tapehiss",
+       "vol": 0.18
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o26",
+   "text": "And when a reporter asked if the whole thing might be a secret American weapon, he said this.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "d_samford@25",
+     "kb": [
+      [
+       1.1,
+       0.5,
+       0.5
+      ],
+      [
+       1.4,
+       0.5,
+       0.55
+      ]
+     ],
+     "hl": [],
+     "w": 1,
+     "sfx": "page",
+     "credit": "DOW-UAP-D267"
+    }
+   ],
+   "tail": 0.4
+  },
+  {
+   "t": "sync",
+   "id": "s04",
+   "v": "a_samford3",
+   "a": 846.25,
+   "b": 858.3,
+   "shots": [
+    {
+     "k": "tape",
+     "head": "AUDIO · DOW-UAP-PR173",
+     "sub": "U.S. Air Force press conference · July 29, 1952",
+     "who": "Maj. Gen. John A. Samford",
+     "caps": [
+      [
+       0,
+       4.5,
+       "…some very highly secret new weapon that we're working on that's causing all this.",
+       "REPORTER"
+      ],
+      [
+       4.55,
+       10.2,
+       "We have nothing that has no mass and unlimited power.",
+       "SAMFORD"
+      ],
+      [
+       10.2,
+       12.1,
+       "(laughter)",
+       "ROOM"
+      ]
+     ],
+     "w": 1,
+     "sfx": [
+      {
+       "src": "tapehiss",
+       "vol": 0.18
+      }
+     ]
+    }
+   ],
+   "tail": 1.0
+  },
+  {
+   "t": "vo",
+   "id": "o27",
+   "text": "Behind closed doors, the reaction went further. That autumn, the director of the C.I.A., Walter Bedell Smith, drafted a memo proposing that the National Security Council consider the psychological warfare implications of flying saucers. The C.I.A.'s papers counted about fifteen hundred official reports since 1947. The Air Force, they said, considered about one in five unexplained.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "d_cia_psy",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.3
+      ],
+      [
+       1.4,
+       0.5,
+       0.35
+      ]
+     ],
+     "hl": [],
+     "w": 1.2,
+     "sfx": "page",
+     "credit": "CIA-UAP-D025 · draft memorandum, October 1952"
+    },
+    {
+     "k": "stat",
+     "sub": "official UFO reports to the U.S. government, 1947–1952",
+     "w": 1,
+     "n": 1500,
+     "pre": "~",
+     "srcl": "CIA-UAP-D025"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o28",
+   "text": "The agency also asked for approval to convene a panel of leading scientists to weigh the evidence. That panel met in January 1953. And after that, publicly at least, the government's interest began to cool.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "d_cia_panel",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.3
+      ],
+      [
+       1.35,
+       0.5,
+       0.4
+      ]
+     ],
+     "hl": [],
+     "w": 1,
+     "sfx": "page",
+     "credit": "CIA-UAP-D024 · approval in principle, 1952"
+    }
+   ],
+   "tail": 1.0
+  },
+  {
+   "t": "hold",
+   "id": "ch3",
+   "dur": 5.5,
+   "chapter": "The Long Silence",
+   "shots": [
+    {
+     "k": "card",
+     "kicker": "Chapter Three",
+     "title": "The Long Silence",
+     "sfx": [
+      {
+       "src": "boom_hit",
+       "vol": 0.5,
+       "at": 0.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o29",
+   "text": "Project Blue Book went on for seventeen years. By the time the Air Force shut it down, in December 1969, it had logged twelve thousand, six hundred and eighteen reports. Seven hundred and one were never identified. The official conclusion: no evidence that any of them were extraterrestrial vehicles.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "bb_staff",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "U.S. Air Force · Project Blue Book staff, 1963"
+    },
+    {
+     "k": "stat",
+     "sub": "reports logged by Project Blue Book, 1952–1969",
+     "w": 1,
+     "n": 12618,
+     "srcl": "U.S. Air Force"
+    },
+    {
+     "k": "stat",
+     "sub": "never identified",
+     "w": 1,
+     "n": 701,
+     "red": true,
+     "srcl": "U.S. Air Force"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o30",
+   "text": "But some reports from that era came from people who were very hard to dismiss. December sixteenth, 1953. Kelly Johnson, Lockheed's chief engineer, the man who would go on to design the U-2 spy plane and the SR-71, was at his ranch in California when he saw a dark, elliptical object in the sky.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "kelly",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.35
+      ],
+      [
+       1.22,
+       0.5,
+       0.3
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "U.S. Air Force",
+     "lt": [
+      "Clarence “Kelly” Johnson",
+      "Chief engineer, Lockheed"
+     ]
+    },
+    {
+     "k": "doc",
+     "img": "d_lockheed",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.3
+      ],
+      [
+       1.4,
+       0.5,
+       0.35
+      ]
+     ],
+     "hl": [],
+     "w": 1,
+     "sfx": "page",
+     "credit": "DOW-UAP-D206 · Lockheed report, California, 1953"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o31",
+   "text": "At about the same time, a Lockheed test crew flying off the coast near Point Mugu reported something similar. Dark. Stationary. Then moving west, and gone. Johnson sent the reports to the Air Force himself, and asked for comments.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "d_lockheed@2",
+     "kb": [
+      [
+       1.1,
+       0.5,
+       0.4
+      ],
+      [
+       1.45,
+       0.5,
+       0.45
+      ]
+     ],
+     "hl": [],
+     "w": 1,
+     "sfx": "page",
+     "credit": "DOW-UAP-D206"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o32",
+   "text": "In November 1964, near Puerto Rico, a Navy pilot described a delta-shaped object about the size of a jet fighter. According to C.I.A. briefing notes, the radar aboard the destroyer U.S.S. Gyatt tracked a contact at more than thirty-eight hundred knots, for twenty-one minutes. That's more than four thousand miles an hour.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "gyatt",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.55,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "U.S. Navy · USS Gyatt (DDG-1)"
+    },
+    {
+     "k": "doc",
+     "img": "d_gyatt",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.3
+      ],
+      [
+       1.4,
+       0.5,
+       0.35
+      ]
+     ],
+     "hl": [],
+     "w": 1,
+     "sfx": "page",
+     "credit": "CIA-UAP-D022 · memoranda, 1965"
+    },
+    {
+     "k": "stat",
+     "sub": "knots, tracked for 21 minutes",
+     "w": 1,
+     "n": 3800,
+     "pre": ">",
+     "srcl": "CIA-UAP-D023 · USS Gyatt radar"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o33",
+   "text": "And in December 1965, about two hundred miles above the Earth, the crew of Gemini 7 radioed Houston.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "gem7",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "none",
+     "credit": "NASA · Gemini 7, December 1965"
+    }
+   ]
+  },
+  {
+   "t": "sync",
+   "id": "s05",
+   "v": "a_gemini7",
+   "a": 63.8,
+   "b": 80.4,
+   "shots": [
+    {
+     "k": "tape",
+     "head": "AUDIO · NASA · GEMINI 7",
+     "sub": "Gemini 7 air-to-ground · December 1965",
+     "who": "Frank Borman, Gemini 7 commander · NASA mission control",
+     "caps": [
+      [
+       0.2,
+       4.6,
+       "Bogey at ten o'clock high.",
+       "BORMAN"
+      ],
+      [
+       4.6,
+       10.8,
+       "This is Houston. Say again, Seven.",
+       "HOUSTON"
+      ],
+      [
+       12.0,
+       15.2,
+       "Bogey at ten o'clock high.",
+       "BORMAN"
+      ],
+      [
+       15.2,
+       16.6,
+       "Roger.",
+       "HOUSTON"
+      ]
+     ],
+     "w": 1,
+     "sfx": [
+      {
+       "src": "static",
+       "vol": 0.12
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o34",
+   "text": "Seven years later, on the last Apollo mission, a photograph of the lunar sky caught three dots in a triangle. Under PURSUE, the Pentagon has opened a case on it. It says it has obtained the original film, and that a preliminary analysis suggests a physical object in the scene. It doesn't say what kind.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "i_apollo17",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.45
+      ],
+      [
+       1.9,
+       0.67,
+       0.2
+      ]
+     ],
+     "w": 1,
+     "grade": "none",
+     "credit": "NASA-UAP-VM006 · Apollo 17, December 1972"
+    },
+    {
+     "k": "photo",
+     "img": "i_apollo17",
+     "kb": [
+      [
+       2.6,
+       0.668,
+       0.175
+      ],
+      [
+       3.0,
+       0.668,
+       0.175
+      ]
+     ],
+     "w": 1,
+     "grade": "none",
+     "credit": "NASA-UAP-VM006 · detail"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o35",
+   "text": "For decades after that, the story mostly left official hands. Then the sensors got better.",
+   "shots": [
+    {
+     "k": "black"
+    }
+   ],
+   "tail": 1.0
+  },
+  {
+   "t": "hold",
+   "id": "ch4",
+   "dur": 5.5,
+   "chapter": "The Sensors",
+   "shots": [
+    {
+     "k": "card",
+     "kicker": "Chapter Four",
+     "title": "The Sensors",
+     "sfx": [
+      {
+       "src": "boom_hit",
+       "vol": 0.5,
+       "at": 0.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o36",
+   "text": "November 2004. Off southern California, Navy pilots from the U.S.S. Nimitz chased an object one of them described as a white oval, about forty feet long. A weapons officer recorded it on infrared. He called it a Tic Tac.",
+   "shots": [
+    {
+     "k": "clip",
+     "v": "v_flir1",
+     "ss": 18.0,
+     "w": 1.4,
+     "fit": "evidence",
+     "ev": {
+      "id": "FLIR1",
+      "date": "November 14, 2004",
+      "place": "Off southern California",
+      "sensor": "F/A-18 infrared pod",
+      "src": "U.S. Navy · released April 2020",
+      "status": "UNIDENTIFIED"
+     },
+     "credit": "U.S. Department of War · PURSUE"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o37",
+   "text": "Ten years later, crews from the U.S.S. Theodore Roosevelt recorded more. In December 2017, two of the videos were published by the New York Times. In 2020, the Pentagon released all three officially.",
+   "shots": [
+    {
+     "k": "clip",
+     "v": "v_gimbal",
+     "ss": 12.0,
+     "w": 1,
+     "fit": "evidence",
+     "ev": {
+      "id": "GIMBAL",
+      "date": "January 2015",
+      "place": "Off the U.S. East Coast",
+      "sensor": "F/A-18 infrared pod",
+      "src": "U.S. Navy · released April 2020",
+      "status": "UNIDENTIFIED"
+     },
+     "credit": "U.S. Department of War · PURSUE"
+    },
+    {
+     "k": "clip",
+     "v": "v_gofast",
+     "ss": 15.0,
+     "w": 1,
+     "fit": "evidence",
+     "ev": {
+      "id": "GOFAST",
+      "date": "2015",
+      "place": "Off the U.S. East Coast",
+      "sensor": "F/A-18 infrared pod",
+      "src": "U.S. Navy · released April 2020",
+      "status": "UNIDENTIFIED"
+     },
+     "credit": "U.S. Department of War · PURSUE"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o38",
+   "text": "In 2022, the Pentagon set up an office to handle all of it. The All-domain Anomaly Resolution Office. A year later, a former intelligence officer, David Grusch, told Congress under oath that the United States had a secret program to retrieve crashed craft, and had recovered what he called non-human biologics. The Pentagon said it had found no verifiable information to back that up.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "hearing",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "cool",
+     "credit": "U.S. House of Representatives · July 26, 2023"
+    },
+    {
+     "k": "photo",
+     "img": "grusch",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.4
+      ],
+      [
+       1.25,
+       0.5,
+       0.35
+      ]
+     ],
+     "w": 1,
+     "grade": "cool",
+     "credit": "U.S. House of Representatives",
+     "lt": [
+      "David Grusch",
+      "Former intelligence officer · House hearing, July 2023"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o39",
+   "text": "In 2024, that office published a history of the government's involvement with UFOs. It found no evidence of extraterrestrial technology. That's the backdrop to PURSUE. And it's part of why the newest files are so strange to read.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "aaro_rep",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.35
+      ],
+      [
+       1.3,
+       0.5,
+       0.3
+      ]
+     ],
+     "hl": [],
+     "w": 1,
+     "sfx": "page",
+     "credit": "AARO · Historical Record Report, Vol. 1, 2024"
+    }
+   ],
+   "tail": 0.6
+  },
+  {
+   "t": "vo",
+   "id": "o40",
+   "text": "September eighth, 2021. A U.S. special operations AC-130 gunship is flying a night live-fire training exercise over the Gulf of Oman. After the crew drops a flare, they report two objects over the water. Stationary. About four feet across. Less than twenty feet above the surface.",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       52,
+       25,
+       60
+      ],
+      [
+       58.5,
+       24.8,
+       170
+      ]
+     ],
+     "w": 1,
+     "geo": "world",
+     "relief": false,
+     "kx": 0.8,
+     "pins": [
+      {
+       "ll": [
+        58.5,
+        24.8
+       ],
+       "name": "Gulf of Oman",
+       "sub": "September 8, 2021",
+       "at": 0.2,
+       "red": true
+      }
+     ],
+     "sfx": "whoosh"
+    },
+    {
+     "k": "photo",
+     "img": "ac130",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "cool",
+     "credit": "U.S. Air Force · AC-130J Ghostrider",
+     "label": "Representative footage"
+    },
+    {
+     "k": "doc",
+     "img": "d_oman",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.3
+      ],
+      [
+       1.4,
+       0.5,
+       0.4
+      ]
+     ],
+     "hl": [],
+     "w": 1,
+     "sfx": "page",
+     "credit": "DOW-UAP-D101 · Intelligence Information Report"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o41",
+   "text": "Over the rest of the flight, they log about twenty-five more on the infrared sensor. They call them cold orbs. They estimate their speeds at anywhere from two hundred and fifty to thirteen hundred miles an hour, and describe them as maneuvering aggressively, flying in formations, and appearing to react to the aircraft's weapons.",
+   "shots": [
+    {
+     "k": "clip",
+     "v": "v_oman1",
+     "ss": 0.0,
+     "w": 1.2,
+     "fit": "evidence",
+     "ev": {
+      "id": "DOW-UAP-PR117",
+      "date": "September 8, 2021",
+      "place": "Gulf of Oman",
+      "sensor": "AC-130J infrared, filmed on a phone",
+      "src": "U.S. Central Command"
+     },
+     "credit": "U.S. Department of War · PURSUE"
+    },
+    {
+     "k": "clip",
+     "v": "v_oman3",
+     "ss": 0.0,
+     "w": 1,
+     "fit": "evidence",
+     "ev": {
+      "id": "DOW-UAP-PR119",
+      "date": "September 8, 2021",
+      "place": "Gulf of Oman",
+      "sensor": "AC-130J infrared, filmed on a phone",
+      "src": "U.S. Central Command"
+     },
+     "credit": "U.S. Department of War · PURSUE"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o42",
+   "text": "There's a reason it looks like this. The plane's video recorder wasn't working that night. What survives was filmed on a phone, pointed at the sensor screen.",
+   "shots": [
+    {
+     "k": "clip",
+     "v": "v_oman4",
+     "ss": 0.0,
+     "w": 1,
+     "fit": "evidence",
+     "ev": {
+      "id": "DOW-UAP-PR120",
+      "date": "September 8, 2021",
+      "place": "Gulf of Oman",
+      "sensor": "Phone recording of a sensor display",
+      "src": "U.S. Central Command"
+     },
+     "credit": "U.S. Department of War · PURSUE"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o43",
+   "text": "That's true of much of the modern material. Dozens of the clips came from a classified network where military users had uploaded them, under titles they wrote themselves. A.A.R.O. says many of them lack a substantiated chain of custody.",
+   "shots": [
+    {
+     "k": "clip",
+     "v": "v_syria",
+     "ss": 6.2,
+     "w": 1,
+     "fit": "evidence",
+     "ev": {
+      "id": "DOW-UAP-PR051",
+      "date": "2021",
+      "place": "Central Command area",
+      "sensor": "Infrared",
+      "src": "Uploader title: “Syrian UAP instant acceleration”"
+     },
+     "credit": "U.S. Department of War · PURSUE"
+    },
+    {
+     "k": "clip",
+     "v": "v_iran4",
+     "ss": 0.0,
+     "w": 1,
+     "fit": "evidence",
+     "ev": {
+      "id": "DOW-UAP-PR050",
+      "date": "August 26, 2022",
+      "place": "Over water (uploader title: Iran)",
+      "sensor": "Infrared",
+      "src": "Uploader title: “4 UAP Formation”"
+     },
+     "credit": "U.S. Department of War · PURSUE"
+    },
+    {
+     "k": "clip",
+     "v": "v_sub",
+     "ss": 0.0,
+     "w": 1,
+     "fit": "evidence",
+     "ev": {
+      "id": "DOW-UAP-PR067",
+      "date": "March 25, 2022",
+      "place": "At sea",
+      "sensor": "Infrared",
+      "src": "Uploader title: “Multiple Spherical UAP … in and out of water”"
+     },
+     "credit": "U.S. Department of War · PURSUE"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o44",
+   "text": "One of those titles reads: Air National Guard F-16 shoots down U.A.P. over Lake Huron, February twelfth, 2023. That shoot-down really happened. It was one of several unidentified objects brought down over North America that month, days after the Chinese balloon. The debris in Lake Huron was never recovered.",
+   "shots": [
+    {
+     "k": "clip",
+     "v": "v_huron",
+     "ss": 12.5,
+     "w": 1.3,
+     "fit": "evidence",
+     "ev": {
+      "id": "DOW-UAP-PR071",
+      "date": "February 12, 2023",
+      "place": "Lake Huron",
+      "sensor": "Infrared",
+      "src": "Uploader title: “F-16C … Shoots Down UAP over Lake Huron”"
+     },
+     "credit": "U.S. Department of War · PURSUE",
+     "crop": "1480:830:217:119"
+    },
+    {
+     "k": "photo",
+     "img": "huron",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "cool",
+     "credit": "Lake Huron in winter",
+     "label": "Representative footage"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o45",
+   "text": "From the East China Sea, in 2024, nine seconds of infrared. A.A.R.O.'s description: a football-shaped body with three projections. The person who reported it gave no description at all.",
+   "shots": [
+    {
+     "k": "clip",
+     "v": "v_indopac",
+     "ss": 0.0,
+     "w": 1,
+     "fit": "evidence",
+     "ev": {
+      "id": "DOW-UAP-PR046",
+      "date": "2024",
+      "place": "East China Sea",
+      "sensor": "Infrared",
+      "src": "U.S. Indo-Pacific Command"
+     },
+     "credit": "U.S. Department of War · PURSUE",
+     "rate": 0.8
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o46",
+   "text": "September first, 2015. Over the Pantex Plant near Amarillo, Texas, where America assembles and takes apart its nuclear weapons, an unidentified object entered the airspace. The Energy Department's incident report, and an enhanced image from a ground surveillance radar tower, are in the files.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "pantex",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "cool",
+     "credit": "U.S. Department of Energy · Pantex Plant"
+    },
+    {
+     "k": "doc",
+     "img": "d_pantex_img",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.4
+      ],
+      [
+       1.3,
+       0.5,
+       0.45
+      ]
+     ],
+     "hl": [],
+     "w": 1,
+     "sfx": "page",
+     "credit": "DOE-UAP-D001 · enhanced Pantex imagery"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o47",
+   "text": "And then there are the triangles. A former military pilot told the F.B.I. about a night at Bagram Air Base, in Afghanistan, in 2002. The bureau turned his description into this image. In Colorado Springs, in 2023, another witness described a large triangle with red lights. The F.B.I. made this one.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "i_bagram",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.15,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "none",
+     "credit": "FBI-UAP-D025 · FBI digital rendering",
+     "label": "FBI DIGITAL RENDERING · 2026"
+    },
+    {
+     "k": "photo",
+     "img": "i_colo",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.15,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "none",
+     "credit": "FBI-UAP-D031 · FBI digital rendering",
+     "label": "FBI DIGITAL RENDERING · 2026"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o48",
+   "text": "That October, a police officer in Colorado filmed a light for fifteen minutes. The officer described it as silent, with flashing red, blue, and green lights. A.A.R.O. notes that phone cameras zoomed in on a distant light can distort its shape and motion.",
+   "shots": [
+    {
+     "k": "clip",
+     "v": "v_colo2",
+     "ss": 60.0,
+     "w": 1,
+     "fit": "evidence",
+     "ev": {
+      "id": "LLE-UAP-PR002",
+      "date": "October 2023",
+      "place": "Colorado",
+      "sensor": "Phone camera (bottom half blurred by AARO)",
+      "src": "Local law enforcement"
+     },
+     "credit": "U.S. Department of War · PURSUE",
+     "grade": "none"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o49",
+   "text": "And in the newest release, a memo A.A.R.O. wrote this year, about two federal employees at a sensitive national security site. They described a self-contained, smoke-like object, about four feet off the ground, gliding two or three hundred feet at a constant speed. Then it was gone. Silent. No exhaust. No heat signature. A.A.R.O. says it warrants further investigation.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "d_smoke",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.3
+      ],
+      [
+       1.4,
+       0.5,
+       0.35
+      ]
+     ],
+     "hl": [],
+     "w": 1.2,
+     "sfx": "page",
+     "credit": "DOW-UAP-D276 · AARO memorandum for record"
+    },
+    {
+     "k": "quote",
+     "text": "...a self-contained, smoke-like object...",
+     "who": "Witnesses, AARO memorandum for record · 2026",
+     "w": 1,
+     "size": 64
+    }
+   ]
+  },
+  {
+   "t": "hold",
+   "id": "ch5",
+   "dur": 5.5,
+   "chapter": "Unresolved",
+   "shots": [
+    {
+     "k": "card",
+     "kicker": "Chapter Five",
+     "title": "Unresolved",
+     "sfx": [
+      {
+       "src": "boom_hit",
+       "vol": 0.5,
+       "at": 0.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o50",
+   "text": "So what is in the six hundred and two files? Sightings. Radar tracks. Phone videos of screens. F.B.I. interviews, and memos, and case files. Cases the government once explained, and cases it never could.",
+   "shots": [
+    {
+     "k": "ledger",
+     "rows": [
+      "DOW-UAP-D263       PROJECT BLUE BOOK CASE FILE, VIRGINIA, 1952                            [PDF]",
+      "DOW-UAP-D264       PROJECT BLUE BOOK CASE FILE, WASHINGTON, D.C., 1952                    [PDF]",
+      "DOW-UAP-D265       PROJECT BLUE BOOK JULY 1952 FILE, FOLDER 1, WASHINGTON, D.C., 1952     [PDF]",
+      "DOW-UAP-D266       PROJECT BLUE BOOK JULY 1952 FILE, FOLDER 2, WASHINGTON, D.C., 1952     [PDF]",
+      "DOW-UAP-D267       GENERAL SAMFORD PRESS CONFERENCE TRANSCRIPT, WASHINGTON, D.C., 1952    [PDF]",
+      "DOW-UAP-D268       U.S. NAVY AVIATION HAZARD REPORT, ATLANTIC OCEAN, 2013                 [PDF]",
+      "DOW-UAP-D269       U.S. NAVY AVIATION HAZARD REPORT, ATLANTIC OCEAN, 2013                 [PDF]",
+      "DOW-UAP-D270       U.S. NAVY AVIATION HAZARD REPORT, ATLANTIC OCEAN, 2014                 [PDF]",
+      "DOW-UAP-D271       U.S. NAVY AVIATION HAZARD REPORT, ATLANTIC OCEAN, 2013                 [PDF]",
+      "DOW-UAP-D272       U.S. NAVY AVIATION HAZARD REPORT, ATLANTIC OCEAN, 2014                 [PDF]",
+      "DOW-UAP-D273       U.S. NAVY AVIATION HAZARD REPORT, ATLANTIC OCEAN, 2014                 [PDF]",
+      "DOW-UAP-D274       U.S. NAVY AVIATION HAZARD REPORT, ATLANTIC OCEAN, 2019                 [PDF]",
+      "DOW-UAP-D275       U.S. NAVY AVIATION HAZARD REPORT, ATLANTIC OCEAN, 2014                 [PDF]",
+      "DOW-UAP-D277- Flying_Saucers_March_1948_to_July_1952                                                                        [PDF]",
+      "DOW-UAP-PR019      UNRESOLVED UAP REPORT, MIDDLE EAST, MAY 2022                           [VID]",
+      "DOW-UAP-PR020      UNRESOLVED UAP REPORT, KUWAIT, MAY 2022                                [PDF]",
+      "DOW-UAP-PR021      UNRESOLVED UAP REPORT, IRAQ, MAY 2022                                  [VID]",
+      "DOW-UAP-PR022      UNRESOLVED UAP REPORT, SYRIA, JULY 2022                                [VID]",
+      "DOW-UAP-PR023      UNRESOLVED UAP REPORT, IRAQ, DECEMBER 2022                             [VID]",
+      "DOW-UAP-PR024      UNRESOLVED UAP REPORT, MIDDLE EAST, 2023                               [VID]",
+      "DOW-UAP-PR026      UNRESOLVED UAP REPORT, UNITED ARAB EMIRATES, OCTOBER 2023              [VID]",
+      "DOW-UAP-PR027      UNRESOLVED UAP REPORT, UNITED ARAB EMIRATES, OCTOBER 2023              [VID]",
+      "DOW-UAP-PR028      UNRESOLVED UAP REPORT, GREECE, JANUARY 2024                            [VID]",
+      "DOW-UAP-PR029      UNRESOLVED UAP REPORT, UNITED ARAB EMIRATES, JUNE 2024                 [VID]",
+      "DOW-UAP-PR030      UNRESOLVED UAP REPORT, MIDDLE EAST, 2023                               [VID]",
+      "DOW-UAP-PR031      UNRESOLVED UAP REPORT, SYRIA, OCTOBER 2024                             [VID]",
+      "DOW-UAP-PR032      UNRESOLVED UAP REPORT, SYRIA, OCTOBER 2024                             [VID]",
+      "DOW-UAP-PR033      UNRESOLVED UAP REPORT, SYRIA, OCTOBER 2024                             [VID]",
+      "DOW-UAP-PR034      UNRESOLVED UAP REPORT, GREECE, OCTOBER 2023                            [VID]",
+      "DOW-UAP-PR035      UNRESOLVED UAP REPORT, GREECE, OCTOBER 2023                            [VID]",
+      "DOW-UAP-PR036      UNRESOLVED UAP REPORT, MIDDLE EAST, MAY 2020                           [VID]",
+      "DOW-UAP-PR037      UNRESOLVED UAP REPORT, MIDDLE EAST, 2020                               [VID]",
+      "DOW-UAP-PR038      UNRESOLVED UAP REPORT, MIDDLE EAST, 2013                               [VID]",
+      "DOW-UAP-PR039      UNRESOLVED UAP REPORT, MIDDLE EAST, 2020                               [VID]",
+      "DOW-UAP-PR040      UNRESOLVED UAP REPORT, MIDDLE EAST, 2020                               [VID]",
+      "DOW-UAP-PR041      UNRESOLVED UAP REPORT, MIDDLE EAST, 2020                               [VID]",
+      "DOW-UAP-PR042      UNRESOLVED UAP REPORT, MIDDLE EAST, 2020                               [VID]",
+      "DOW-UAP-PR043      UNRESOLVED UAP REPORT, AFRICA, 2025                                    [VID]",
+      "DOW-UAP-PR044      UNRESOLVED UAP REPORT, MIDDLE EAST, 2020                               [VID]",
+      "DOW-UAP-PR045      UNRESOLVED UAP REPORT, MIDDLE EAST, 2020                               [VID]",
+      "DOW-UAP-PR046      UNRESOLVED UAP REPORT, INDOPACOM, 2024                                 [VID]",
+      "DOW-UAP-PR047      UNRESOLVED UAP REPORT, INDOPACOM, 2023                                 [VID]",
+      "DOW-UAP-PR048      UNRESOLVED UAP REPORT, INDOPACOM, 2024                                 [VID]",
+      "DOW-UAP-PR049      UNRESOLVED UAP REPORT, DEPARTMENT OF THE ARMY, 2026                    [VID]",
+      "DOW-UAP-PR050      \"4 UAP FORMATION IRAN 26 AUG 2022 OVER WATER [CALLSIGN]\"               [VID]",
+      "DOW-UAP-PR051      \"SYRIAN UAP INSTANT ACCELERATION\"                                      [VID]",
+      "DOW-UAP-PR052      \"UAP USO FORMATION [CALLSIGN] (MISSION)\"                               [VID]",
+      "DOW-UAP-PR053      \"CIGAR SHAPED OR FAST SPHERICAL UAP CLIP 15 OCT 22\"                    [VID]",
+      "DOW-UAP-PR054      \"SPHERICAL UAP ERRATIC MOVEMENT [CALLSIGN] (MISSION) 2022\"             [VID]",
+      "DOW-UAP-PR055      \"SPHERICAL UAP OVER AFG IN AND OUT OF CLOUDS 23 NOV 2020\"              [VID]",
+      "DOW-UAP-PR056      \"SPHERICAL UAP PULSING OVER WATER [CALLSIGN]\"                          [VID]",
+      "DOW-UAP-PR057a     \"SPHERICAL UAP IN CLOUDS\"                                              [VID]",
+      "DOW-UAP-PR057b     \"[PLATFORM] OBSERVES UAP IN EAST CHINA SEA 05 JAN 2023 INDOPACOM\"      [VID]",
+      "DOW-UAP-PR058      \"[CALLSIGN] (MISSION) UAP\"                                             [VID]",
+      "DOW-UAP-PR059      \"NAG UAP 1 JUN 20\"                                                     [VID]",
+      "DOW-UAP-PR060      \"SPHERICAL UAP [CALLSIGN] 2021/04/12 OBJ 2\"                            [VID]",
+      "DOW-UAP-PR061      \"SPHERICAL UAP [CALLSIGN] 2021/04/12 VID 0\"                            [VID]",
+      "DOW-UAP-PR062      \"SPHERICAL UAP [CALLSIGN] 2021/04/12 VID 1\"                            [VID]",
+      "DOW-UAP-PR063      \"SPHERICAL UAP [CALLSIGN] 2021/04/12 VID 2\"                            [VID]",
+      "DOW-UAP-PR064      \"AFSOC KABUL UAP JUL 2017\"                                             [VID]",
+      "DOW-UAP-PR065      \"USCG C-144 TYNDALL UAP 2 TIC TAC IR HOT 24 APRIL 2024\"                [VID]",
+      "DOW-UAP-PR066      \"USCG C-144 TYNDALL UAP 1 TIC TAC IR HOT 24 APRIL 2024\"                [VID]",
+      "DOW-UAP-PR067      \"MULTIPLE SPHERICAL UAP USO NEAR SUB. [CALLSIGN] 2022/03/25 IN AND OUT [VID]",
+      "DOW-UAP-PR068      \"IIR 1 666 S0151 23/VIDEO FOOTAGE OF UNIDENTIFIED AERIAL PHENOMENON (U [VID]",
+      "DOW-UAP-PR069      \"F/A-18 FLIR UAP\"                                                      [VID]",
+      "DOW-UAP-PR070      \"IIR 1 655 S0301 23/EGLIN AFB AIRCREW OBSERVED UNIDENTIFIED AERIAL PHE [VID]",
+      "DOW-UAP-PR071      \"USAF ANG F-16C (CALLSIGN [CALLSIGN]) SHOOTS DOWN UAP OVER LAKE HURON  [VID]",
+      "DOW-UAP-PR072      \"ADMINISTRATIVE REVISION: IIR 1777 J0032 22 KAZAKHSTAN - UAP IN THE VI [VID]",
+      "DOW-UAP-PR073      IIR 1 655 S0053 23/SEVERAL UNIDENTIFIED AERIAL PHENOMENON ENCOUNTERED  [VID]",
+      "DOW-UAP-PR074      \"[CALLSIGN] (MISSION)HD_20220613\"                                      [VID]",
+      "DOW-UAP-PR075      \"09JUN2021 [PLATFORM] OBSERVED UAP IN THE ECS\"                         [VID]",
+      "DOW-UAP-PR076      \"03 JANUARY 2021 [CALLSIGN] (MISSION) OBSERVES UAP\"                    [VID]",
+      "DOW-UAP-PR077      \"2 NOVEMBER 2020 [CALLSIGN] [CALLSIGN] OBSERVES AND TRACKS UAP 1 OF 2\" [VID]",
+      "DOW-UAP-PR078      \"2 NOVEMBER 2020 [CALLSIGN] [CALLSIGN] OBSERVES AND TRACKS UAP 2 OF 2\" [VID]",
+      "DOW-UAP-PR079      \"29 OCTOBER 2020 [CALLSIGN] (MISSION) OBSERVES 3 FAST MOVING UAP'S\"    [VID]",
+      "DOW-UAP-PR080      \"20 OCTOBER 2020 [CALLSIGN] [CALLSIGN] OBSERVES UAP\"                   [VID]",
+      "DOW-UAP-PR081      \"18 OCT 2020 [CALLSIGN] OBSERVES UAP\"                                  [VID]",
+      "DOW-UAP-PR082      \"16 OCT 2020 [CALLSIGN] VIEWS UAP\"                                     [VID]",
+      "DOW-UAP-PR083      \"7 OCTOBER 2020 [CALLSIGN] OBSERVES UAP\"                               [VID]",
+      "DOW-UAP-PR084      \"17 SEPT 2020 [CALLSIGN] OBSERVES UAP\"                                 [VID]",
+      "DOW-UAP-PR085      \"16 SEPT 2020 [CALLSIGN] [CALLSIGN] OBSERVES UAP\"                      [VID]",
+      "DOW-UAP-PR086      \"UAP FROM DEC 2019 (EAST COAST)\"                                       [VID]",
+      "DOW-UAP-PR087      \"05 SEPTEMBER 2020 [CALLSIGN] UAP\"                                     [VID]",
+      "DOW-UAP-PR088      \"31 AUG [CALLSIGN] [CALLSIGN] OBSERVES UAP\"                            [VID]",
+      "DOW-UAP-PR089      \"31 AUG [CALLSIGN] [CALLSIGN] OBSERVES UAP PART2\"                      [VID]",
+      "DOW-UAP-PR090      \"24 AUG 2020 [CALLSIGN] (MISSION) OBSERVES UAP\"                        [VID]",
+      "DOW-UAP-PR091      \"21 AUG [CALLSIGN] OBSERVES UAP IN PERSIAN GULF\"                       [VID]",
+      "DOW-UAP-PR092      \"08 AUG 2020 [CALLSIGN] [CALLSIGN] UAP OBSERVATION\"                    [VID]",
+      "DOW-UAP-PR093      \"MAY 05 2020 GULF OF ARABIA [CALLSIGN] (PLATFORM) DUAL UAP\"            [VID]",
+      "DOW-UAP-PR094      \"[CALLSIGN] (MISSION) - HD 2020-02-13\"                                 [VID]",
+      "DOW-UAP-PR095      \"MAY 05 2020 GULF OF ARABIA [CALLSIGN] (PLATFORM) DUAL UAP\"            [VID]",
+      "DOW-UAP-PR096      \"HH11 03 JULY 2018 UAPS\"                                               [VID]",
+      "DOW-UAP-PR097      \"HI-RES: [CALLSIGN] OBSERVES UAP ON 25SEP19 AT 2135Z\"                  [VID]",
+      "DOW-UAP-PR098      \"UFOS IN FORMATION OVER PERSIAN GULF?\"                                 [VID]",
+      "DOW-UAP-PR099      \"HI-RES: [CALLSIGN] OBSERVES UAP ON 25SEP19 AT 1715Z\"                  [VID]",
+      "DOW-UAP-PR100      UNRESOLVED UAP REPORT, YELLOW SEA, 2023                                [VID]",
+      "DOW-UAP-PR101      UNRESOLVED UAP REPORT, SOUTH CHINA SEA, 2024                           [VID]",
+      "DOW-UAP-PR102      UNRESOLVED UAP REPORT, EAST CHINA SEA, 2024                            [VID]",
+      "DOW-UAP-PR103      UNRESOLVED UAP REPORT, EAST CHINA SEA, 2024                            [VID]",
+      "DOW-UAP-PR104      UNRESOLVED UAP REPORT, YELLOW SEA, 2025                                [VID]",
+      "DOW-UAP-PR105      UNRESOLVED UAP REPORT, EAST CHINA SEA, 2025                            [VID]",
+      "DOW-UAP-PR106      UNRESOLVED UAP REPORT, EASTERN UNITED STATES, 2020                     [VID]",
+      "DOW-UAP-PR107      UNRESOLVED UAP REPORT, EASTERN UNITED STATES, 2020                     [VID]",
+      "DOW-UAP-PR108      UNRESOLVED UAP REPORT, WESTERN UNITED STATES, 2020                     [VID]",
+      "DOW-UAP-PR109      UNRESOLVED UAP REPORT, EASTERN UNITED STATES, 2015                     [VID]",
+      "DOW-UAP-PR110      UNRESOLVED UAP REPORT, EASTERN UNITED STATES, 2020                     [VID]",
+      "DOW-UAP-PR111      UNRESOLVED UAP REPORT, EASTERN UNITED STATES, 2020                     [VID]",
+      "DOW-UAP-PR112      UNRESOLVED UAP REPORT, EASTERN UNITED STATES, 2019                     [VID]",
+      "DOW-UAP-PR113      UNRESOLVED UAP REPORT, WESTERN UNITED STATES, 1996                     [VID]",
+      "DOW-UAP-PR114      UNRESOLVED UAP REPORT, ATLANTIC OCEAN, 2016                            [VID]",
+      "DOW-UAP-PR115      UNRESOLVED UAP REPORT, GULF OF AMERICA, 2019                           [VID]",
+      "DOW-UAP-PR116      UNRESOLVED UAP REPORT, ATLANTIC OCEAN, 2020                            [VID]",
+      "DOW-UAP-PR117      UNRESOLVED UAP REPORT, GULF OF OMAN, 2021                              [VID]",
+      "DOW-UAP-PR118      UNRESOLVED UAP REPORT, GULF OF OMAN, 2021                              [VID]",
+      "DOW-UAP-PR119      UNRESOLVED UAP REPORT, GULF OF OMAN, 2021                              [VID]",
+      "DOW-UAP-PR120      UNRESOLVED UAP REPORT, GULF OF OMAN, 2021                              [VID]",
+      "DOW-UAP-PR121      UNRESOLVED UAP REPORT, GULF OF OMAN, 2021                              [VID]",
+      "DOW-UAP-PR122      UNRESOLVED UAP REPORT, GULF OF OMAN, 2021                              [VID]",
+      "DOW-UAP-PR123      UNRESOLVED UAP REPORT, PACIFIC OCEAN, 2019                             [VID]",
+      "DOW-UAP-PR124      UNRESOLVED UAP REPORT, PACIFIC OCEAN, 2019                             [VID]"
+     ],
+     "n": 602,
+     "sub": "files · nine releases",
+     "speed": 1.4,
+     "w": 1.2
+    },
+    {
+     "k": "clip",
+     "v": "v_fa18",
+     "ss": 0.0,
+     "w": 1,
+     "fit": "evidence",
+     "ev": {
+      "id": "DOW-UAP-PR069",
+      "date": "Not stated in file",
+      "place": "Not stated in file",
+      "sensor": "Infrared",
+      "src": "Uploader title: “F/A-18 FLIR UAP”"
+     },
+     "credit": "U.S. Department of War · PURSUE",
+     "crop": "1440:1080:220:0"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o51",
+   "text": "What isn't in them matters just as much. No recovered craft. No bodies. Nothing the government says confirms anything from somewhere else. And when it labels a file unresolved, the reason it gives most often is the simplest one. Not enough data.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "NO RECOVERED CRAFT",
+      "NO BIOLOGICAL MATERIAL",
+      "NO CONFIRMED NON-HUMAN ORIGIN"
+     ],
+     "w": 1,
+     "left": true,
+     "sfx": "tick"
+    },
+    {
+     "k": "stat",
+     "big": "NOT ENOUGH DATA",
+     "size": 110,
+     "sub": "the most common reason a case stays unresolved"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o52",
+   "text": "Which is almost exactly what General Samford told those reporters in 1952, about one of the best witnesses he had.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "d_samford",
+     "kb": [
+      [
+       1.3,
+       0.5,
+       0.5
+      ],
+      [
+       1.5,
+       0.5,
+       0.55
+      ]
+     ],
+     "hl": [],
+     "w": 1,
+     "sfx": "page",
+     "credit": "DOW-UAP-D267"
+    }
+   ],
+   "tail": 0.3
+  },
+  {
+   "t": "sync",
+   "id": "s06",
+   "v": "a_samford3",
+   "a": 164.1,
+   "b": 175.0,
+   "shots": [
+    {
+     "k": "tape",
+     "head": "AUDIO · DOW-UAP-PR173",
+     "sub": "U.S. Air Force press conference · July 29, 1952",
+     "who": "Maj. Gen. John A. Samford",
+     "caps": [
+      [
+       0,
+       4.5,
+       "But he had no measuring devices to measure this thing or these things"
+      ],
+      [
+       4.5,
+       10.9,
+       "that need to have measurement before it can become anything other than a sighting."
+      ]
+     ],
+     "w": 1,
+     "sfx": [
+      {
+       "src": "tapehiss",
+       "vol": 0.18
+      }
+     ]
+    }
+   ],
+   "tail": 0.8
+  },
+  {
+   "t": "vo",
+   "id": "o53",
+   "text": "Seventy-four years later, the ask is the same. The Pentagon says it welcomes analysis from outside the government, and that the next batch of files is already being prepared.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "pentagon08",
+     "kb": [
+      [
+       1.2,
+       0.5,
+       0.5
+      ],
+      [
+       1.35,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "cool",
+     "credit": "The Pentagon, 2008 · David B. Gleason, CC BY-SA 2.0"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o54",
+   "text": "Somewhere in those files, there may be an answer that nobody has noticed yet. Or there may only be stars, and birds, and balloons, and weather. Seen by people who were honest enough to say what they couldn't explain.",
+   "shots": [
+    {
+     "k": "clip",
+     "v": "v_tremonton",
+     "ss": 19.0,
+     "w": 1,
+     "grade": "film52",
+     "weave": true,
+     "rate": 0.5,
+     "credit": "DOW-UAP-PR159"
+    },
+    {
+     "k": "photo",
+     "img": "i_colo",
+     "kb": [
+      [
+       1.15,
+       0.5,
+       0.5
+      ],
+      [
+       1.3,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "none",
+     "credit": "FBI-UAP-D031"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o55",
+   "text": "For now, that night in 1952 is still in the record. Seven small targets, fifteen miles south-southwest of Washington. Unresolved.",
+   "shots": [
+    {
+     "k": "radar",
+     "w": 1.4,
+     "blips": [
+      {
+       "x": -0.22,
+       "y": 0.42,
+       "at": 0.12
+      },
+      {
+       "x": -0.16999999999999998,
+       "y": 0.44,
+       "at": 0.16999999999999998
+      },
+      {
+       "x": -0.26,
+       "y": 0.45999999999999996,
+       "at": 0.22
+      },
+      {
+       "x": -0.2,
+       "y": 0.49,
+       "at": 0.27
+      },
+      {
+       "x": -0.14,
+       "y": 0.48,
+       "at": 0.32
+      },
+      {
+       "x": -0.24,
+       "y": 0.39,
+       "at": 0.37
+      },
+      {
+       "x": -0.16,
+       "y": 0.39999999999999997,
+       "at": 0.42000000000000004
+      }
+     ],
+     "marks": [
+      {
+       "x": 0,
+       "y": 0.0,
+       "text": "NATIONAL"
+      },
+      {
+       "x": 0.28,
+       "y": 0.06,
+       "text": "ANDREWS"
+      },
+      {
+       "x": 0.05,
+       "y": -0.12,
+       "text": "CAPITOL"
+      }
+     ],
+     "head": "RADAR · JULY 19, 1952 · 11:40 PM",
+     "label": "RECONSTRUCTION",
+     "sfx": {
+      "src": "ping",
+      "vol": 0.22,
+      "at": 0.5
+     }
+    }
+   ],
+   "tail": 2.5
+  },
+  {
+   "t": "hold",
+   "dur": 9.0,
+   "shots": [
+    {
+     "k": "end",
+     "lines": [
+      "UNRESOLVED",
+      "All files quoted are public records released under PURSUE at war.gov/UFO",
+      "Archive audio and film: U.S. Department of War, NASA · Music: Kevin MacLeod (incompetech.com), CC BY 3.0",
+      "Sources for every fact are listed in the description"
+     ]
+    }
+   ],
+   "id": "end"
+  },
+  {
+   "t": "hold",
+   "dur": 6.0,
+   "shots": [
+    {
+     "k": "brand",
+     "sub": "Secret cases. Hidden truths.",
+     "sfx": [
+      {
+       "src": "boom1_far",
+       "vol": 0.35,
+       "at": 0.3
+      }
+     ]
+    }
+   ],
+   "id": "brand"
+  }
+ ],
+ "music": [
+  {
+   "at": "open",
+   "until": "o04",
+   "src": "mu_drone_d",
+   "vol": 0.5,
+   "fin": 30
+  },
+  {
+   "at": "o04",
+   "until": "s01",
+   "src": "mu_gathering_darkness",
+   "vol": 0.28,
+   "fin": 20
+  },
+  {
+   "at": "o06",
+   "until": "title",
+   "src": "mu_phantom_from_space",
+   "vol": 0.3,
+   "fin": 20
+  },
+  {
+   "at": "title",
+   "until": "ch1",
+   "src": "mu_lightless_dawn",
+   "vol": 0.5,
+   "fin": 10
+  },
+  {
+   "at": "o07",
+   "until": "o12",
+   "src": "mu_long_note_two",
+   "vol": 0.28
+  },
+  {
+   "at": "o12",
+   "until": "ch2",
+   "src": "mu_interloper",
+   "vol": 0.26,
+   "fin": 10
+  },
+  {
+   "at": "o14",
+   "until": "s02",
+   "src": "mu_echoes_of_time",
+   "vol": 0.24
+  },
+  {
+   "at": "o17",
+   "until": "o20",
+   "src": "mu_ossuary_air",
+   "vol": 0.26
+  },
+  {
+   "at": "o20",
+   "until": "o24",
+   "src": "mu_drone_d",
+   "vol": 0.45
+  },
+  {
+   "at": "o24",
+   "until": "ch3",
+   "src": "mu_darkest_child",
+   "vol": 0.22
+  },
+  {
+   "at": "o29",
+   "until": "ch4",
+   "src": "mu_long_note_three",
+   "vol": 0.26
+  },
+  {
+   "at": "o36",
+   "until": "o40",
+   "src": "mu_phantom_from_space",
+   "vol": 0.24
+  },
+  {
+   "at": "o40",
+   "until": "o46",
+   "src": "mu_ossuary_turn",
+   "vol": 0.24
+  },
+  {
+   "at": "o46",
+   "until": "ch5",
+   "src": "mu_gathering_darkness",
+   "vol": 0.24
+  },
+  {
+   "at": "o50",
+   "until": "o54",
+   "src": "mu_dark_walk",
+   "vol": 0.22
+  },
+  {
+   "at": "o54",
+   "until": "brand",
+   "src": "mu_heartbreaking",
+   "vol": 0.3,
+   "uoff": 5
+  }
+ ],
+ "sfx": [
+  {
+   "at": "o20",
+   "src": "subhum",
+   "vol": 0.25
+  },
+  {
+   "at": "o55",
+   "src": "subhum",
+   "vol": 0.25
+  }
+ ],
+ "credits": {}
+}

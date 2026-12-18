@@ -1,0 +1,3154 @@
+{
+ "id": "cooper",
+ "title": "NORJAK",
+ "voice": {
+  "ref": "fd176117735446968cca7911ee4da42b",
+  "speed": 1.0,
+  "name": "DEEP STORY (fish.audio library voice)"
+ },
+ "seq": [
+  {
+   "t": "hold",
+   "dur": 4.2,
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "NOVEMBER 24, 1971",
+      "10,000 FEET · SOUTHWEST WASHINGTON"
+     ],
+     "w": 1,
+     "sfx": {
+      "src": "wind",
+      "vol": 0.35
+     }
+    }
+   ],
+   "id": "open",
+   "chapter": "Cold open"
+  },
+  {
+   "t": "vo",
+   "id": "c01",
+   "text": "Eight o'clock at night. The day before Thanksgiving. A Boeing 727 is crawling south through a winter storm, flying so slowly it is barely staying in the air. Its wheels are down. Its flaps are out. And the cabin is empty, except for one man.",
+   "shots": [
+    {
+     "k": "jet",
+     "preset": "side",
+     "w": 1.4,
+     "note": "RECONSTRUCTION",
+     "sfx": {
+      "src": "cabin",
+      "vol": 0.25
+     }
+    },
+    {
+     "k": "clip",
+     "v": "v_fogair",
+     "ss": 2.0,
+     "w": 1,
+     "grade": "night",
+     "label": "Representative footage"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c02",
+   "text": "Up front, the four crew members can't see him. They've been told to stay in the cockpit, with the door shut. All they have is a panel of warning lights. And at about eight o'clock, one of them comes on.",
+   "shots": [
+    {
+     "k": "clip",
+     "v": "v_cockpitn",
+     "ss": 4.0,
+     "w": 1,
+     "grade": "night",
+     "label": "Representative footage"
+    },
+    {
+     "k": "black"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c03",
+   "text": "The rear stairs. A staircase built into the belly of the tail, unfolding down into the dark.",
+   "shots": [
+    {
+     "k": "jet",
+     "preset": "stair",
+     "w": 1,
+     "stair": [
+      0.15,
+      0.6
+     ],
+     "note": "RECONSTRUCTION",
+     "sfx": {
+      "src": "wind",
+      "vol": 0.5,
+      "at": 1.0
+     }
+    }
+   ],
+   "tail": 1.0
+  },
+  {
+   "t": "vo",
+   "id": "c04",
+   "text": "Thirteen minutes later, the tail suddenly lurches. The crew feels it in the controls. Then, nothing.",
+   "shots": [
+    {
+     "k": "jet",
+     "preset": "jump",
+     "w": 1,
+     "open": 1,
+     "bump": 0.55,
+     "note": "RECONSTRUCTION",
+     "sfx": {
+      "src": "boom1_far",
+      "vol": 0.55,
+      "at": 3.2
+     }
+    }
+   ],
+   "tail": 1.6
+  },
+  {
+   "t": "hold",
+   "dur": 2.2,
+   "shots": [
+    {
+     "k": "black"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c05",
+   "text": "When the plane lands in Reno, Nevada, late that night, the FBI is waiting. The man is gone. So are two parachutes, and two hundred thousand dollars in twenty-dollar bills.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "jet_land",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "night",
+     "label": "Representative footage",
+     "credit": "Documerica / National Archives"
+    },
+    {
+     "k": "photo",
+     "img": "money",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.25,
+       0.45,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "fit": "print",
+     "credit": "FBI"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c06",
+   "text": "He had given the airline a name. Dan Cooper. It was almost certainly fake. In the fifty-five years since, through more than eight hundred suspects and one of the longest investigations in the history of the FBI, nobody has ever proved who he was. Or whether he lived through the night.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "sk_b",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.35,
+       0.5,
+       0.42
+      ]
+     ],
+     "w": 1,
+     "fit": "print",
+     "grade": "bw",
+     "credit": "FBI"
+    },
+    {
+     "k": "photo",
+     "img": "poster",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.35
+      ],
+      [
+       1.2,
+       0.5,
+       0.3
+      ]
+     ],
+     "w": 1,
+     "fit": "print",
+     "rot": 1.5,
+     "credit": "FBI"
+    },
+    {
+     "k": "photo",
+     "img": "sk_a",
+     "kb": [
+      [
+       1.2,
+       0.5,
+       0.42
+      ],
+      [
+       1.5,
+       0.5,
+       0.4
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "FBI"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c07",
+   "text": "The FBI called the case Norjak. Northwest hijacking. The rest of the world calls him D.B. Cooper.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "FBI CASE NAME: NORJAK",
+      "NORTHWEST HIJACKING"
+     ],
+     "w": 1
+    }
+   ],
+   "w": 1,
+   "tail": 0.6
+  },
+  {
+   "t": "hold",
+   "dur": 7.5,
+   "shots": [
+    {
+     "k": "title",
+     "title": "NORJAK",
+     "sub": "The D.B. Cooper hijacking",
+     "sfx": {
+      "src": "boom_hit",
+      "vol": 0.6,
+      "at": 0.3
+     }
+    }
+   ],
+   "id": "title"
+  },
+  {
+   "t": "hold",
+   "id": "ch1",
+   "dur": 5.5,
+   "chapter": "Flight 305",
+   "shots": [
+    {
+     "k": "card",
+     "kicker": "Chapter One",
+     "title": "Flight 305",
+     "sfx": {
+      "src": "boom_hit",
+      "vol": 0.5,
+      "at": 0.2
+     }
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c08",
+   "text": "Portland, Oregon. Wednesday, November twenty-fourth, 1971. The day before Thanksgiving, one of the busiest travel days of the year.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "pdx_over",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.45,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "credit": "Documerica / National Archives",
+     "loc": "Portland International Airport"
+    },
+    {
+     "k": "photo",
+     "img": "pdx1",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.18,
+       0.55,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "credit": "Documerica / National Archives"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c09",
+   "text": "At the Northwest Orient Airlines counter, a quiet man in a dark suit buys a one-way ticket on Flight 305 to Seattle. A short hop, about half an hour in the air. He pays cash. Twenty dollars. He gives his name as Dan Cooper.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "pdx2",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.55
+      ]
+     ],
+     "w": 1,
+     "credit": "Documerica / National Archives"
+    },
+    {
+     "k": "photo",
+     "img": "ticket",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.35,
+       0.42,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "fit": "print",
+     "credit": "FBI",
+     "sfx": "stamp"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c10",
+   "text": "The people who saw him that day described him almost exactly the same way. A man in his mid-forties. Five foot ten to six feet. About a hundred and seventy-five pounds. Brown eyes. A white shirt, a thin black tie, a dark raincoat. And a briefcase.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "sk_a",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.15,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "fit": "print",
+     "grade": "bw",
+     "credit": "FBI composite sketch, 1971"
+    },
+    {
+     "k": "type",
+     "lines": [
+      "MID-40s · 5'10\"–6'0\" · 170–180 LBS",
+      "BROWN EYES · DARK SUIT · BLACK TIE · RAINCOAT"
+     ],
+     "w": 1,
+     "left": true
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c11",
+   "text": "Flight 305 is a Boeing 727, tail number N-four-six-seven-U-S. At two-fifty in the afternoon it pushes back on schedule, with about three dozen passengers and six crew. Cooper takes a seat in the very last row. Row eighteen.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "nw727_70",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.25,
+       0.45,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "label": "Representative footage",
+     "credit": "Northwest Orient 727, 1970"
+    },
+    {
+     "k": "jet",
+     "preset": "cabin",
+     "w": 1.3,
+     "seat": "18",
+     "note": "RECONSTRUCTION · NORTHWEST 727-51 CABIN",
+     "labels": [
+      {
+       "p": [
+        -6.05,
+        0,
+        2.2
+       ],
+       "text": "Row 18",
+       "at": 0.35,
+       "red": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c12",
+   "text": "He orders a drink. Bourbon and soda. He lights a cigarette.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "psa_int",
+     "kb": [
+      [
+       1.1,
+       0.5,
+       0.5
+      ],
+      [
+       1.3,
+       0.5,
+       0.6
+      ]
+     ],
+     "w": 1,
+     "label": "Representative footage",
+     "credit": "727 cabin · Photo: San Diego Air & Space Museum"
+    }
+   ],
+   "tail": 1.0
+  },
+  {
+   "t": "vo",
+   "id": "c13",
+   "text": "A little after three o'clock, as the plane climbs out over the Columbia River, he hands a folded note to the flight attendant sitting nearest to him, on the jump seat by the rear stairs. Her name is Florence Schaffner.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "col_twi",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.18,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "credit": "Documerica / National Archives",
+     "loc": "Columbia River"
+    },
+    {
+     "k": "clip",
+     "v": "v_takeoff",
+     "ss": 6.0,
+     "w": 1,
+     "grade": "cool",
+     "label": "Representative footage"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c14",
+   "text": "She assumes it's a lonely businessman's phone number, and slips it into her purse without reading it. According to her account, he leans over and tells her she'd better look at it.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "psa_int",
+     "kb": [
+      [
+       1.6,
+       0.4,
+       0.75
+      ],
+      [
+       1.9,
+       0.4,
+       0.8
+      ]
+     ],
+     "w": 1,
+     "grade": "cool",
+     "label": "Representative footage",
+     "credit": "Photo: San Diego Air & Space Museum"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c15",
+   "text": "The note's exact wording is lost, because Cooper later took it back. But as she remembered it, it said something like this.",
+   "shots": [
+    {
+     "k": "black"
+    }
+   ]
+  },
+  {
+   "t": "hold",
+   "dur": 6.0,
+   "shots": [
+    {
+     "k": "doc",
+     "head": [
+      "NOTE HANDED TO FLIGHT ATTENDANT, FLIGHT 305",
+      "As recalled by the crew · the original was never recovered"
+     ],
+     "lines": [
+      "MISS —",
+      "I HAVE A BOMB IN MY BRIEFCASE.",
+      "I WANT YOU TO SIT BY ME."
+     ],
+     "w": 1,
+     "hl": [
+      {
+       "line": 1,
+       "at": 0.25,
+       "d": 0.3
+      }
+     ],
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.35
+      ],
+      [
+       1.35,
+       0.5,
+       0.3
+      ]
+     ],
+     "sfx": "page"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c16",
+   "text": "She sits down beside him. He opens the briefcase, just a crack. The FBI's own description of what she saw: a mass of wires, and red colored sticks.",
+   "shots": [
+    {
+     "k": "jet",
+     "preset": "cabin",
+     "w": 1,
+     "seat": "18E",
+     "note": "RECONSTRUCTION"
+    },
+    {
+     "k": "quote",
+     "text": "...a mass of wires and red colored sticks.",
+     "who": "FBI case history",
+     "w": 1,
+     "size": 72
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c17",
+   "text": "Then he tells her what he wants.",
+   "shots": [
+    {
+     "k": "black"
+    }
+   ],
+   "tail": 0.6
+  },
+  {
+   "t": "vo",
+   "id": "c18",
+   "text": "Two hundred thousand dollars, in twenty-dollar bills. Four parachutes. A fuel truck waiting in Seattle. And no funny stuff.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "$200,000 IN $20 BILLS",
+      "FOUR PARACHUTES · TWO BACK, TWO FRONT",
+      "A FUEL TRUCK WAITING IN SEATTLE"
+     ],
+     "w": 1.6,
+     "left": true,
+     "sfx": "tick"
+    }
+   ],
+   "tail": 1.0
+  },
+  {
+   "t": "vo",
+   "id": "c19",
+   "text": "Schaffner carries the message forward to the cockpit. Captain William Scott radios Northwest's operations office. The airline calls the police and the FBI. And the airline's president gives an order that is hard to imagine today. Pay him. Give him whatever he wants.",
+   "shots": [
+    {
+     "k": "clip",
+     "v": "v_cockpitn",
+     "ss": 43.0,
+     "w": 1,
+     "grade": "night",
+     "label": "Representative footage"
+    },
+    {
+     "k": "photo",
+     "img": "sea_air",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.55,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "credit": "Documerica / National Archives",
+     "loc": "Seattle"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c20",
+   "text": "The passengers are told there's a minor mechanical problem, and that the plane will circle for a while to burn off fuel. For almost two hours, Flight 305 loops over Puget Sound.",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       -122.5,
+       47.0,
+       300
+      ],
+      [
+       -122.4,
+       47.3,
+       520
+      ]
+     ],
+     "w": 1.3,
+     "geo": "pnw",
+     "water": "pnw_water",
+     "relief": false,
+     "kx": 0.7,
+     "hlw": [
+      "Columbia"
+     ],
+     "pins": [
+      {
+       "ll": [
+        -122.309,
+        47.449
+       ],
+       "name": "Seattle-Tacoma",
+       "at": 0.1,
+       "red": true
+      },
+      {
+       "ll": [
+        -122.597,
+        45.589
+       ],
+       "name": "Portland",
+       "at": 0.05,
+       "side": "l"
+      }
+     ],
+     "routes": [
+      {
+       "pts": [
+        [
+         -122.597,
+         45.589
+        ],
+        [
+         -122.75,
+         46.3
+        ],
+        [
+         -122.6,
+         47.0
+        ],
+        [
+         -122.55,
+         47.45
+        ],
+        [
+         -122.35,
+         47.65
+        ],
+        [
+         -122.15,
+         47.5
+        ],
+        [
+         -122.3,
+         47.2
+        ],
+        [
+         -122.55,
+         47.3
+        ],
+        [
+         -122.4,
+         47.55
+        ],
+        [
+         -122.2,
+         47.42
+        ]
+       ],
+       "at": 0.15,
+       "d": 0.75
+      }
+     ],
+     "sfx": "whoosh"
+    },
+    {
+     "k": "photo",
+     "img": "sea_jet",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.4
+      ],
+      [
+       1.2,
+       0.5,
+       0.35
+      ]
+     ],
+     "w": 1,
+     "credit": "Documerica / National Archives",
+     "label": "Representative footage"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c21",
+   "text": "In the last row, Cooper is calm. Polite, even. Looking out of the window, he says it looks like Tacoma down there. He seems to know the area well, down to the air force base below them. Tina Mucklow, the flight attendant now sitting with him, later recalled him saying this:",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "sea_i5",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.4
+      ]
+     ],
+     "w": 1,
+     "credit": "Documerica / National Archives"
+    },
+    {
+     "k": "jet",
+     "preset": "side",
+     "w": 1,
+     "night": false,
+     "clouds": true,
+     "note": "RECONSTRUCTION"
+    }
+   ]
+  },
+  {
+   "t": "hold",
+   "dur": 6.0,
+   "shots": [
+    {
+     "k": "quote",
+     "text": "It's not because I have a grudge against your airline, it's just because I have a grudge.",
+     "who": "Dan Cooper, as recalled by flight attendant Tina Mucklow",
+     "w": 1,
+     "size": 58
+    }
+   ]
+  },
+  {
+   "t": "hold",
+   "id": "ch2",
+   "dur": 5.5,
+   "chapter": "Ten Thousand Twenties",
+   "shots": [
+    {
+     "k": "card",
+     "kicker": "Chapter Two",
+     "title": "Ten Thousand Twenties",
+     "sfx": {
+      "src": "boom_hit",
+      "vol": 0.5,
+      "at": 0.2
+     }
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c22",
+   "text": "On the ground, agents are racing. At the Seattle First National Bank, they pull together ten thousand twenty-dollar bills. Before the money leaves the building, every single bill is photographed on microfilm, so its serial number is on record.",
+   "shots": [
+    {
+     "k": "stat",
+     "sub": "twenty-dollar bills, every serial number recorded",
+     "w": 1,
+     "n": 10000,
+     "srcl": "FBI"
+    },
+    {
+     "k": "photo",
+     "img": "money",
+     "kb": [
+      [
+       1.1,
+       0.3,
+       0.4
+      ],
+      [
+       1.5,
+       0.3,
+       0.35
+      ]
+     ],
+     "w": 1,
+     "fit": "contain",
+     "credit": "FBI",
+     "sfx": "page"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c23",
+   "text": "Altogether, the money weighs about twenty pounds. It goes into a cloth bank bag.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "money",
+     "kb": [
+      [
+       1.6,
+       0.6,
+       0.6
+      ],
+      [
+       1.9,
+       0.62,
+       0.58
+      ]
+     ],
+     "w": 1,
+     "fit": "contain",
+     "grade": "archive",
+     "credit": "FBI"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c24",
+   "text": "The parachutes are harder. Four are found. Two main chutes for the back, and two smaller reserves for the front. One of the reserves, nobody noticed, is a dummy. A training chute, sewn shut.",
+   "shots": [
+    {
+     "k": "clip",
+     "v": "v_pack",
+     "ss": 15.0,
+     "w": 1,
+     "label": "Representative footage",
+     "credit": "U.S. Army"
+    },
+    {
+     "k": "clip",
+     "v": "v_team62",
+     "ss": 80.0,
+     "w": 1,
+     "label": "Representative footage",
+     "credit": "U.S. Army, 1962",
+     "grade": "bw"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c24b",
+   "text": "He was particular about them, too. When the nearby air force base offered military parachutes, he turned them down. He wanted civilian chutes, the kind you open yourself, with a ripcord.",
+   "shots": [
+    {
+     "k": "clip",
+     "v": "v_team62",
+     "ss": 400.0,
+     "w": 1,
+     "label": "Representative footage",
+     "credit": "U.S. Army, 1962",
+     "grade": "bw"
+    },
+    {
+     "k": "clip",
+     "v": "v_static",
+     "ss": 12.0,
+     "w": 1,
+     "label": "Representative footage",
+     "credit": "U.S. Air Force"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c25",
+   "text": "A little before six, Flight 305 lands at Seattle-Tacoma and taxis to a remote corner of the airfield. Cooper orders the cabin lights dimmed and the window shades pulled down, so nobody outside can see in.",
+   "shots": [
+    {
+     "k": "clip",
+     "v": "v_pdx",
+     "ss": 120.0,
+     "w": 1,
+     "label": "Representative footage",
+     "grade": "night"
+    },
+    {
+     "k": "photo",
+     "img": "jet_fumes",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "night",
+     "label": "Representative footage",
+     "credit": "Documerica / National Archives"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c26",
+   "text": "Tina Mucklow walks down the rear stairs, alone, and comes back up with the money. Then the parachutes. Only then does he let the passengers go. Most of them walked off the plane without ever knowing they'd been hijacked.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "nw_stair",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.25,
+       0.45,
+       0.6
+      ]
+     ],
+     "w": 1,
+     "credit": "Robert Rynerson / CC BY 2.5",
+     "loc": "Northwest 727 rear airstair · 1975"
+    },
+    {
+     "k": "jet",
+     "preset": "stair",
+     "w": 1,
+     "open": 1,
+     "night": true,
+     "note": "RECONSTRUCTION"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c27",
+   "text": "Florence Schaffner and the second flight attendant, Alice Hancock, are released too. Four people stay aboard with him. The captain. The first officer. The flight engineer. And Tina Mucklow.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "crew",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.15,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "fit": "print",
+     "grade": "bw",
+     "credit": "Marilyn Newton",
+     "lt": [
+      "The crew of Flight 305",
+      "after the hijacking"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c28",
+   "text": "Then he gives the crew his flight plan. They will fly to Mexico City. Landing gear down. Flaps at fifteen degrees. Below ten thousand feet. The cabin unpressurized. As slow as the plane can safely fly. And they will take off with the rear stairs down.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "DESTINATION: MEXICO CITY",
+      "GEAR DOWN · FLAPS 15°",
+      "BELOW 10,000 FT · UNPRESSURIZED",
+      "AS SLOW AS POSSIBLE",
+      "REAR STAIRS DOWN"
+     ],
+     "w": 1.5,
+     "left": true,
+     "sfx": "tick"
+    },
+    {
+     "k": "jet",
+     "preset": "profile",
+     "w": 1,
+     "stair": [
+      0.2,
+      0.35
+     ],
+     "labels": [
+      {
+       "p": [
+        -19.5,
+        -3.4,
+        0
+       ],
+       "text": "Aft airstair",
+       "at": 0.45
+      }
+     ],
+     "note": "RECONSTRUCTION"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c29",
+   "text": "The crew says the 727 can't take off like that. He doesn't argue. The stairs can come down once they're in the air. It was a detail few people outside aviation would have known. Years later, it would send investigators hunting for a man with military training.",
+   "shots": [
+    {
+     "k": "jet",
+     "preset": "profile",
+     "w": 1,
+     "open": 1,
+     "labels": [
+      {
+       "p": [
+        -19.5,
+        -3.4,
+        0
+       ],
+       "text": "Opens in flight",
+       "at": 0.1
+      }
+     ],
+     "note": "RECONSTRUCTION"
+    },
+    {
+     "k": "photo",
+     "img": "c22",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.4,
+       0.55
+      ]
+     ],
+     "w": 1,
+     "credit": "U.S. Air Force",
+     "label": "Boeing 727 (Air Force C-22)"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c30",
+   "text": "They'll need fuel to reach Mexico, so they agree on a stop in Reno, Nevada. At about seven-forty, Flight 305 takes off again, into the dark. Somewhere behind it, out of sight, two Air Force fighter jets are following.",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       -122.4,
+       46.6,
+       120
+      ],
+      [
+       -121.4,
+       43.6,
+       70
+      ]
+     ],
+     "w": 1.3,
+     "geo": "pnw",
+     "water": "pnw_water",
+     "relief": false,
+     "kx": 0.7,
+     "hl": [
+      "Washington",
+      "Oregon"
+     ],
+     "hlw": [
+      "Columbia"
+     ],
+     "pins": [
+      {
+       "ll": [
+        -122.309,
+        47.449
+       ],
+       "name": "Seattle-Tacoma",
+       "sub": "7:40 PM",
+       "at": 0.05,
+       "red": true
+      },
+      {
+       "ll": [
+        -119.768,
+        39.499
+       ],
+       "name": "Reno",
+       "at": 0.55,
+       "side": "l"
+      }
+     ],
+     "routes": [
+      {
+       "pts": [
+        [
+         -122.309,
+         47.449
+        ],
+        [
+         -122.47,
+         47.15
+        ],
+        [
+         -122.72,
+         46.75
+        ],
+        [
+         -122.78,
+         46.35
+        ],
+        [
+         -122.66,
+         46.08
+        ],
+        [
+         -122.563,
+         45.957
+        ],
+        [
+         -122.52,
+         45.75
+        ],
+        [
+         -122.35,
+         45.45
+        ],
+        [
+         -121.9,
+         44.7
+        ],
+        [
+         -121.3,
+         43.6
+        ],
+        [
+         -120.5,
+         41.6
+        ],
+        [
+         -119.768,
+         39.499
+        ]
+       ],
+       "at": 0.1,
+       "d": 0.7
+      }
+     ],
+     "labels": [
+      {
+       "ll": [
+        -120.3,
+        47.3
+       ],
+       "text": "Washington",
+       "at": 0.05
+      },
+      {
+       "ll": [
+        -120.6,
+        44.1
+       ],
+       "text": "Oregon",
+       "at": 0.2
+      }
+     ],
+     "sfx": "whoosh"
+    },
+    {
+     "k": "jet",
+     "preset": "front",
+     "w": 1,
+     "night": true,
+     "note": "RECONSTRUCTION",
+     "sfx": {
+      "src": "cabin",
+      "vol": 0.3
+     }
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c31",
+   "text": "Cooper sends Mucklow forward to the cockpit and tells her to stay there. The last time she sees him, he is standing in the aisle, tying something around his waist. Probably the bag of money.",
+   "shots": [
+    {
+     "k": "jet",
+     "preset": "cabin",
+     "w": 1,
+     "seat": "18",
+     "note": "RECONSTRUCTION"
+    },
+    {
+     "k": "black"
+    }
+   ],
+   "tail": 1.5
+  },
+  {
+   "t": "hold",
+   "id": "ch3",
+   "dur": 5.5,
+   "chapter": "Into the Night",
+   "shots": [
+    {
+     "k": "card",
+     "kicker": "Chapter Three",
+     "title": "Into the Night",
+     "sfx": {
+      "src": "boom_hit",
+      "vol": 0.5,
+      "at": 0.2
+     }
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c32",
+   "text": "From here on, no one saw anything. Everything we know about the next few minutes comes from the cockpit. From instruments, and lights, and the way the plane felt in the pilots' hands.",
+   "shots": [
+    {
+     "k": "clip",
+     "v": "v_cockpitn",
+     "ss": 50.0,
+     "w": 1,
+     "grade": "night",
+     "label": "Representative footage"
+    },
+    {
+     "k": "jet",
+     "preset": "side",
+     "w": 1,
+     "note": "RECONSTRUCTION"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c33",
+   "text": "At about eight o'clock, the warning light comes on. The rear stairs are open. The crew calls back on the intercom, to ask if there's anything he needs. According to their account, the answer is a single word. No.",
+   "shots": [
+    {
+     "k": "jet",
+     "preset": "rear",
+     "w": 1,
+     "stair": [
+      0.05,
+      0.4
+     ],
+     "note": "RECONSTRUCTION",
+     "sfx": {
+      "src": "wind",
+      "vol": 0.5,
+      "at": 1.0
+     }
+    }
+   ],
+   "tail": 1.0
+  },
+  {
+   "t": "vo",
+   "id": "c34",
+   "text": "Outside, it is one of the worst possible nights to be in the open air. Driving rain. Wind. Freezing temperatures at that height. A thick deck of cloud, the FBI said later, hiding the ground completely.",
+   "shots": [
+    {
+     "k": "clip",
+     "v": "v_lightning",
+     "ss": 5.0,
+     "w": 1,
+     "credit": "NOAA / CIRA",
+     "grade": "none"
+    },
+    {
+     "k": "clip",
+     "v": "v_frzrain",
+     "ss": 2.0,
+     "w": 1,
+     "grade": "night",
+     "label": "Representative footage"
+    },
+    {
+     "k": "jet",
+     "preset": "stair",
+     "w": 1,
+     "open": 1,
+     "note": "RECONSTRUCTION",
+     "sfx": {
+      "src": "rain",
+      "vol": 0.35
+     }
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c35",
+   "text": "Then, at about eight thirteen, the tail suddenly pitches. The crew has to re-trim the controls to level the plane. Most investigators believe that was the moment. The stairs, springing back up, as the weight of a man left them.",
+   "shots": [
+    {
+     "k": "jet",
+     "preset": "jump",
+     "w": 1.6,
+     "open": 1,
+     "jumper": 0.42,
+     "bump": 0.47,
+     "note": "RECONSTRUCTION · 8:13 PM",
+     "sfx": [
+      {
+       "src": "wind",
+       "vol": 0.6
+      },
+      {
+       "src": "boom1_far",
+       "vol": 0.5,
+       "at": 5.0
+      }
+     ]
+    }
+   ],
+   "tail": 1.4
+  },
+  {
+   "t": "vo",
+   "id": "c36",
+   "text": "If that's right, he stepped off the bottom of a staircase into the night, somewhere over the forests of southwest Washington. In a business suit. In loafers.",
+   "shots": [
+    {
+     "k": "clip",
+     "v": "v_ra1",
+     "ss": 39.0,
+     "w": 1,
+     "label": "Representative footage",
+     "credit": "U.S. Army",
+     "grade": "night"
+    },
+    {
+     "k": "clip",
+     "v": "v_team62",
+     "ss": 240.0,
+     "w": 1,
+     "label": "Representative footage",
+     "credit": "U.S. Army, 1962",
+     "grade": "bw"
+    },
+    {
+     "k": "clip",
+     "v": "v_fogair",
+     "ss": 4.0,
+     "w": 1,
+     "label": "Representative footage",
+     "grade": "night"
+    }
+   ],
+   "tail": 1.0
+  },
+  {
+   "t": "vo",
+   "id": "c36b",
+   "text": "The two fighter jets shadowing the airliner saw nothing. In that darkness, in that cloud, a man under a parachute would have been all but invisible.",
+   "shots": [
+    {
+     "k": "clip",
+     "v": "v_abtrain",
+     "ss": 57.0,
+     "w": 1,
+     "label": "Representative footage",
+     "grade": "night",
+     "credit": "U.S. Army"
+    },
+    {
+     "k": "jet",
+     "preset": "rear",
+     "w": 1,
+     "open": 1,
+     "note": "RECONSTRUCTION"
+    }
+   ]
+  },
+  {
+   "t": "hold",
+   "dur": 8.0,
+   "shots": [
+    {
+     "k": "quote",
+     "text": "No experienced parachutist would have jumped in the pitch-black night, in the rain, with a 200-mile-an-hour wind in his face, wearing loafers and a trench coat.",
+     "who": "FBI Special Agent Larry Carr, 2007",
+     "w": 1,
+     "size": 54
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c37",
+   "text": "The plane flies on, its stairs hanging open. Late that night it lands in Reno. Agents and police surround it, and wait. Finally, they go in.",
+   "shots": [
+    {
+     "k": "jet",
+     "preset": "front",
+     "w": 1,
+     "night": true,
+     "open": 1,
+     "note": "RECONSTRUCTION"
+    },
+    {
+     "k": "photo",
+     "img": "jet_land",
+     "kb": [
+      [
+       1.2,
+       0.6,
+       0.5
+      ],
+      [
+       1.35,
+       0.6,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "night",
+     "label": "Representative footage",
+     "credit": "Documerica / National Archives"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c38",
+   "text": "The cabin is empty.",
+   "shots": [
+    {
+     "k": "black"
+    }
+   ],
+   "tail": 1.6
+  },
+  {
+   "t": "vo",
+   "id": "c39",
+   "text": "He left behind very little. Two of the four parachutes. Eight Raleigh cigarette butts in the armrest ashtray. And a black clip-on tie from J.C. Penney, with a gold tie clip. He had taken it off before he jumped.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "EVIDENCE RECOVERED · RENO",
+      "2 PARACHUTES · 8 RALEIGH CIGARETTE BUTTS",
+      "1 BLACK J.C. PENNEY CLIP-ON TIE · TIE CLIP"
+     ],
+     "w": 1.2,
+     "left": true,
+     "sfx": "tick"
+    },
+    {
+     "k": "jet",
+     "preset": "cabin",
+     "w": 1,
+     "seat": "18E",
+     "note": "ROW 18 · WHERE THE TIE WAS FOUND"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c40",
+   "text": "The tie would sit in an evidence box for thirty years, before anyone found a way to make it talk.",
+   "shots": [
+    {
+     "k": "black"
+    }
+   ],
+   "tail": 1.0
+  },
+  {
+   "t": "hold",
+   "id": "ch4",
+   "dur": 5.5,
+   "chapter": "The Hunt",
+   "shots": [
+    {
+     "k": "card",
+     "kicker": "Chapter Four",
+     "title": "The Hunt",
+     "sfx": {
+      "src": "boom_hit",
+      "vol": 0.5,
+      "at": 0.2
+     }
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c41",
+   "text": "By the next morning, the hijacking is national news. And the hijacker has a new name. In the rush to report the story, a wire service calls him D.B. Cooper.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "\"D.B. COOPER\""
+     ],
+     "w": 1
+    },
+    {
+     "k": "photo",
+     "img": "dbc",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.42
+      ]
+     ],
+     "w": 1,
+     "fit": "print",
+     "grade": "bw",
+     "credit": "FBI"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c42",
+   "text": "Agents had briefly questioned a man in Portland with the initials D.B. He had nothing to do with it. But the name stuck. The FBI's own verdict:",
+   "shots": [
+    {
+     "k": "quote",
+     "text": "It was apparently a myth created by the press.",
+     "who": "FBI",
+     "w": 1,
+     "size": 72
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c43",
+   "text": "Working back from the crew's timings, the plane's speed and the wind, the FBI estimates where a jump at eight thirteen would have come down. Around the small town of Ariel, near Lake Merwin, on the Lewis River. About twenty-five miles north of Portland.",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       -122.5,
+       46.4,
+       220
+      ],
+      [
+       -122.6,
+       45.92,
+       900
+      ]
+     ],
+     "w": 1.6,
+     "geo": "pnw",
+     "water": "pnw_water",
+     "relief": false,
+     "kx": 0.7,
+     "hlw": [
+      "Columbia",
+      "Lewis",
+      "Lake Merwin"
+     ],
+     "routes": [
+      {
+       "pts": [
+        [
+         -122.309,
+         47.449
+        ],
+        [
+         -122.47,
+         47.15
+        ],
+        [
+         -122.72,
+         46.75
+        ],
+        [
+         -122.78,
+         46.35
+        ],
+        [
+         -122.66,
+         46.08
+        ],
+        [
+         -122.563,
+         45.957
+        ],
+        [
+         -122.52,
+         45.75
+        ],
+        [
+         -122.35,
+         45.45
+        ]
+       ],
+       "at": 0.05,
+       "d": 0.5,
+       "red": true
+      }
+     ],
+     "pins": [
+      {
+       "ll": [
+        -122.597,
+        45.589
+       ],
+       "name": "Portland",
+       "at": 0.1,
+       "side": "l"
+      },
+      {
+       "ll": [
+        -122.563,
+        45.957
+       ],
+       "name": "Ariel",
+       "sub": "estimated jump area",
+       "at": 0.55,
+       "red": true
+      }
+     ],
+     "areas": [
+      {
+       "ll": [
+        -122.563,
+        45.957
+       ],
+       "r": 0.07,
+       "at": 0.6,
+       "red": true
+      }
+     ],
+     "labels": [
+      {
+       "ll": [
+        -122.43,
+        46.02
+       ],
+       "text": "Lewis River",
+       "at": 0.6,
+       "size": 20,
+       "o": 0.8
+      }
+     ],
+     "sfx": "whoosh"
+    },
+    {
+     "k": "photo",
+     "img": "merwin",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.25,
+       0.5,
+       0.55
+      ]
+     ],
+     "w": 1,
+     "credit": "Ryan Harvey / CC BY-SA 2.0",
+     "loc": "Lake Merwin, Washington"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c44",
+   "text": "It is some of the most rugged, heavily wooded country in the state. Dense Douglas fir. Steep ravines. Rivers swollen with winter rain.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "fir_aerial",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.3,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "credit": "Documerica / National Archives"
+    },
+    {
+     "k": "clip",
+     "v": "v_fogair",
+     "ss": 0.0,
+     "w": 1,
+     "label": "Representative footage",
+     "grade": "cool"
+    },
+    {
+     "k": "clip",
+     "v": "v_molalla",
+     "ss": 3.0,
+     "w": 1,
+     "label": "Representative footage",
+     "credit": "BLM Oregon & Washington"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c45",
+   "text": "In the weeks that follow, and again in the spring of 1972, hundreds of soldiers, deputies and agents comb the area on foot and by helicopter. They find nothing. No parachute. No money. No body.",
+   "shots": [
+    {
+     "k": "clip",
+     "v": "v_hrtwoods",
+     "ss": 3.0,
+     "w": 1,
+     "label": "Representative footage",
+     "credit": "FBI"
+    },
+    {
+     "k": "clip",
+     "v": "v_static",
+     "ss": 1.0,
+     "w": 1,
+     "label": "Representative footage",
+     "credit": "U.S. Air Force"
+    },
+    {
+     "k": "clip",
+     "v": "v_creek",
+     "ss": 5.0,
+     "w": 1,
+     "label": "Representative footage",
+     "grade": "cool"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c46",
+   "text": "According to files the FBI released in 2025, the Bureau even had an Air Force SR-71 spy plane fly the route, to photograph it from above. The weather was so bad, the pictures showed nothing useful.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "vlake",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "credit": "Pete Forsyth / CC BY 3.0",
+     "grade": "cool"
+    },
+    {
+     "k": "type",
+     "lines": [
+      "FBI FILES · RELEASED 2025",
+      "SR-71 OVERFLIGHT · NOTHING USEFUL"
+     ],
+     "w": 1,
+     "left": true
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c46b",
+   "text": "Seven years later, in November 1978, a deer hunter in the woods near Castle Rock, Washington, found a small placard. It carried the printed instructions for lowering the rear stairs of a 727. It came from Flight 305. It had fallen under the flight path, well north of where the searchers had been looking.",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       -122.7,
+       46.1,
+       420
+      ],
+      [
+       -122.8,
+       46.2,
+       600
+      ]
+     ],
+     "w": 1,
+     "geo": "pnw",
+     "water": "pnw_water",
+     "relief": false,
+     "kx": 0.7,
+     "hlw": [
+      "Columbia",
+      "Cowlitz",
+      "Lewis",
+      "Lake Merwin"
+     ],
+     "routes": [
+      {
+       "pts": [
+        [
+         -122.309,
+         47.449
+        ],
+        [
+         -122.47,
+         47.15
+        ],
+        [
+         -122.72,
+         46.75
+        ],
+        [
+         -122.78,
+         46.35
+        ],
+        [
+         -122.66,
+         46.08
+        ],
+        [
+         -122.563,
+         45.957
+        ],
+        [
+         -122.52,
+         45.75
+        ]
+       ],
+       "at": 0.05,
+       "d": 0.4
+      }
+     ],
+     "pins": [
+      {
+       "ll": [
+        -122.91,
+        46.275
+       ],
+       "name": "Castle Rock",
+       "sub": "placard found, Nov. 1978",
+       "at": 0.45,
+       "red": true,
+       "side": "l"
+      },
+      {
+       "ll": [
+        -122.563,
+        45.957
+       ],
+       "name": "Ariel",
+       "at": 0.2
+      }
+     ],
+     "sfx": "whoosh"
+    },
+    {
+     "k": "jet",
+     "preset": "profile",
+     "w": 1,
+     "open": 1,
+     "labels": [
+      {
+       "p": [
+        -17.5,
+        -2.6,
+        0
+       ],
+       "text": "Stair instructions placard",
+       "at": 0.2
+      }
+     ],
+     "note": "RECONSTRUCTION"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c47",
+   "text": "Meanwhile, FBI artists work with the flight attendants on a face. The first composite sketch is ready within days. A second, refined version, finished in 1973, becomes the face the world knows.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "sk_a2",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.15,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "fit": "print",
+     "grade": "bw",
+     "credit": "FBI · Composite A, 1971"
+    },
+    {
+     "k": "photo",
+     "img": "sk_b73",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.42
+      ]
+     ],
+     "w": 1,
+     "fit": "print",
+     "grade": "bw",
+     "rot": 1.2,
+     "credit": "FBI · Composite B, 1973"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c48",
+   "text": "And other people get ideas. In 1972 alone, there are thirty-one hijackings in American airspace. Nineteen of the hijackers demand money. Several of them ask for parachutes.",
+   "shots": [
+    {
+     "k": "stat",
+     "sub": "hijackings in U.S. airspace in 1972",
+     "w": 1,
+     "n": 31,
+     "srcl": "FAA records, as reported"
+    },
+    {
+     "k": "photo",
+     "img": "psa_to",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "archive",
+     "label": "Representative footage",
+     "credit": "Photo: San Diego Air & Space Museum"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c49",
+   "text": "In April 1972, a former Army Green Beret named Richard McCoy hijacks a United Airlines 727, collects half a million dollars, and jumps from its rear stairs over Utah. He is arrested two days later.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "united727",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "archive",
+     "label": "United Airlines 727",
+     "credit": "Photo: San Diego Air & Space Museum"
+    },
+    {
+     "k": "clip",
+     "v": "v_ra1",
+     "ss": 60.0,
+     "w": 1,
+     "label": "Representative footage",
+     "credit": "U.S. Army"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c50",
+   "text": "The answer from the Federal Aviation Administration is a small metal flap, fitted under the rear door of every 727. In flight, the rushing air pushes it into place, and the stairs can't be lowered. It's known as the Cooper vane.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "vane",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.4,
+       0.5,
+       0.55
+      ]
+     ],
+     "w": 1,
+     "credit": "Tank67 / public domain",
+     "lt": [
+      "The \"Cooper vane\"",
+      "fitted to Boeing 727s from 1972"
+     ]
+    },
+    {
+     "k": "jet",
+     "preset": "profile",
+     "w": 1,
+     "open": 0,
+     "labels": [
+      {
+       "p": [
+        -16.2,
+        -2.0,
+        0
+       ],
+       "text": "Cooper vane",
+       "at": 0.2
+      }
+     ],
+     "note": "RECONSTRUCTION"
+    }
+   ],
+   "tail": 1.0
+  },
+  {
+   "t": "hold",
+   "id": "ch5",
+   "dur": 5.5,
+   "chapter": "The Money",
+   "shots": [
+    {
+     "k": "card",
+     "kicker": "Chapter Five",
+     "title": "The Money",
+     "sfx": {
+      "src": "boom_hit",
+      "vol": 0.5,
+      "at": 0.2
+     }
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c51",
+   "text": "For eight years, not one of the ten thousand serial numbers turns up. Not in a bank. Not in a store. Anywhere.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "money",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.1,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "fit": "print",
+     "grade": "bw",
+     "credit": "FBI"
+    }
+   ],
+   "tail": 1.0
+  },
+  {
+   "t": "vo",
+   "id": "c52",
+   "text": "Then, on a Sunday in February 1980, a family is clearing a spot for a campfire on a sandy beach on the Columbia River, about ten miles northwest of Vancouver, Washington. A place called Tena Bar.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "col_low",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.25,
+       0.5,
+       0.55
+      ]
+     ],
+     "w": 1,
+     "credit": "Documerica / National Archives",
+     "loc": "Columbia River sandbars, 1973"
+    },
+    {
+     "k": "map",
+     "cam": [
+      [
+       -122.6,
+       45.75,
+       900
+      ],
+      [
+       -122.74,
+       45.72,
+       1800
+      ]
+     ],
+     "w": 1,
+     "geo": "pnw",
+     "water": "pnw_water",
+     "relief": false,
+     "kx": 0.7,
+     "hlw": [
+      "Columbia"
+     ],
+     "pins": [
+      {
+       "ll": [
+        -122.77,
+        45.72
+       ],
+       "name": "Tena Bar",
+       "sub": "Feb. 10, 1980",
+       "at": 0.3,
+       "red": true
+      },
+      {
+       "ll": [
+        -122.67,
+        45.64
+       ],
+       "name": "Vancouver",
+       "at": 0.1
+      }
+     ],
+     "sfx": "whoosh"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c53",
+   "text": "Eight-year-old Brian Ingram is raking the sand when he uncovers three bundles of rotting twenty-dollar bills.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "col_sunset",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.6
+      ],
+      [
+       1.2,
+       0.5,
+       0.7
+      ]
+     ],
+     "w": 1,
+     "credit": "Documerica / National Archives",
+     "grade": "archive"
+    }
+   ],
+   "tail": 0.8
+  },
+  {
+   "t": "vo",
+   "id": "c54",
+   "text": "The FBI checks the serial numbers. They match. Two hundred and ninety bills. Five thousand, eight hundred dollars. The first, and so far the only, piece of the ransom ever found.",
+   "shots": [
+    {
+     "k": "stat",
+     "sub": "of the ransom, found at Tena Bar, February 1980",
+     "w": 1,
+     "n": 5800,
+     "pre": "$",
+     "srcl": "FBI"
+    },
+    {
+     "k": "photo",
+     "img": "money",
+     "kb": [
+      [
+       1.5,
+       0.4,
+       0.45
+      ],
+      [
+       1.8,
+       0.4,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "fit": "contain",
+     "credit": "FBI"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c54b",
+   "text": "Agents went back to the beach with shovels, and dug. They turned up a few more scraps of rotted bills. Nothing else.",
+   "shots": [
+    {
+     "k": "clip",
+     "v": "v_foglake",
+     "ss": 4.0,
+     "w": 1,
+     "label": "Representative footage",
+     "grade": "cool"
+    },
+    {
+     "k": "photo",
+     "img": "col_low",
+     "kb": [
+      [
+       1.4,
+       0.35,
+       0.6
+      ],
+      [
+       1.6,
+       0.35,
+       0.62
+      ]
+     ],
+     "w": 1,
+     "credit": "Documerica / National Archives"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c55",
+   "text": "It should have cracked the case. Instead, it made it stranger. Tena Bar is about twenty miles from the estimated landing zone. On a different river. How did three bundles of cash end up there?",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       -122.62,
+       45.85,
+       650
+      ],
+      [
+       -122.66,
+       45.84,
+       820
+      ]
+     ],
+     "w": 1,
+     "geo": "pnw",
+     "water": "pnw_water",
+     "relief": false,
+     "kx": 0.7,
+     "hlw": [
+      "Columbia",
+      "Lewis",
+      "Lake Merwin"
+     ],
+     "pins": [
+      {
+       "ll": [
+        -122.563,
+        45.957
+       ],
+       "name": "Estimated jump area",
+       "at": 0.1,
+       "red": true
+      },
+      {
+       "ll": [
+        -122.77,
+        45.72
+       ],
+       "name": "Tena Bar",
+       "at": 0.3,
+       "side": "l"
+      }
+     ],
+     "dist": {
+      "a": [
+       -122.563,
+       45.957
+      ],
+      "b": [
+       -122.77,
+       45.72
+      ],
+      "text": "≈ 20 MILES",
+      "at": 0.45,
+      "dy": -40
+     },
+     "routes": [
+      {
+       "pts": [
+        [
+         -122.563,
+         45.957
+        ],
+        [
+         -122.62,
+         45.93
+        ],
+        [
+         -122.7,
+         45.9
+        ],
+        [
+         -122.78,
+         45.86
+        ],
+        [
+         -122.78,
+         45.78
+        ],
+        [
+         -122.77,
+         45.72
+        ]
+       ],
+       "at": 0.6,
+       "d": 0.35
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c56",
+   "text": "Some argued the money had washed down the Lewis River into the Columbia. Others pointed out that the bundles were still together, and that bills floating loose for years should have come apart. Some thought it had been buried there. Another theory blamed river dredging, years before, that had dumped sand on the beach.",
+   "shots": [
+    {
+     "k": "clip",
+     "v": "v_clack",
+     "ss": 3.0,
+     "w": 1,
+     "label": "Representative footage",
+     "credit": "BLM Oregon & Washington"
+    },
+    {
+     "k": "photo",
+     "img": "lewis_falls",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.55
+      ]
+     ],
+     "w": 1,
+     "credit": "jhvanwa / CC0",
+     "loc": "Lewis River, Washington"
+    },
+    {
+     "k": "clip",
+     "v": "v_foglake",
+     "ss": 1.0,
+     "w": 1,
+     "label": "Representative footage",
+     "grade": "cool"
+    }
+   ]
+  },
+  {
+   "t": "hold",
+   "dur": 7.0,
+   "shots": [
+    {
+     "k": "quote",
+     "text": "Maybe a hydrologist can use the latest technology to trace the $5,800...",
+     "who": "FBI Special Agent Larry Carr, 2007",
+     "w": 1,
+     "size": 60
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c57",
+   "text": "In 1986, a federal judge divided the money. The FBI kept fourteen bills as evidence. Brian Ingram and the insurance company split the rest. In 2008, Ingram sold fifteen of his bills at auction, for about thirty-seven thousand dollars.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "money",
+     "kb": [
+      [
+       1.2,
+       0.7,
+       0.5
+      ],
+      [
+       1.4,
+       0.7,
+       0.55
+      ]
+     ],
+     "w": 1,
+     "fit": "contain",
+     "grade": "archive",
+     "credit": "FBI"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c58",
+   "text": "The other one hundred and ninety-four thousand dollars has never been found.",
+   "shots": [
+    {
+     "k": "stat",
+     "sub": "of the ransom still missing",
+     "w": 1,
+     "n": 194200,
+     "pre": "$",
+     "red": true,
+     "srcl": "FBI"
+    }
+   ],
+   "tail": 1.4
+  },
+  {
+   "t": "hold",
+   "id": "ch6",
+   "dur": 5.5,
+   "chapter": "Who Was Dan Cooper?",
+   "shots": [
+    {
+     "k": "card",
+     "kicker": "Chapter Six",
+     "title": "Who Was Dan Cooper?",
+     "sfx": {
+      "src": "boom_hit",
+      "vol": 0.5,
+      "at": 0.2
+     }
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c59",
+   "text": "Over the years, the FBI considered more than eight hundred suspects. It eliminated all but a couple of dozen.",
+   "shots": [
+    {
+     "k": "stat",
+     "sub": "suspects considered by the FBI",
+     "w": 1,
+     "n": 800,
+     "post": "+",
+     "srcl": "FBI"
+    },
+    {
+     "k": "photo",
+     "img": "sk_b",
+     "kb": [
+      [
+       1.4,
+       0.5,
+       0.4
+      ],
+      [
+       1.7,
+       0.5,
+       0.38
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "FBI"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c60",
+   "text": "Richard McCoy, the copycat, looked like a perfect fit. A paratrooper. A hijacker. The same method, the same type of plane. But the flight attendants said he didn't match their man. And the FBI says that on Thanksgiving Day, 1971, McCoy was at home in Utah, having dinner with his family. He escaped from prison in 1974, and was killed in a shootout with FBI agents that same year.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "RICHARD FLOYD McCOY JR.",
+      "HIJACKED UNITED FLIGHT 855 · APRIL 7, 1972"
+     ],
+     "w": 1,
+     "left": true
+    },
+    {
+     "k": "photo",
+     "img": "sk_a2",
+     "kb": [
+      [
+       1.3,
+       0.5,
+       0.45
+      ],
+      [
+       1.5,
+       0.5,
+       0.42
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "FBI"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c61",
+   "text": "Kenneth Christiansen, a former Northwest employee and paratrooper, was named by his family decades later. The FBI said he didn't match the description. Duane Weber, who reportedly told his wife on his deathbed that he was Dan Cooper, was ruled out by DNA.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "KENNETH CHRISTIANSEN · \"DIDN'T MATCH THE PHYSICAL DESCRIPTION\"",
+      "DUANE WEBER · \"RULED OUT BY DNA TESTING\""
+     ],
+     "w": 1.2,
+     "left": true
+    },
+    {
+     "k": "photo",
+     "img": "poster",
+     "kb": [
+      [
+       1.5,
+       0.5,
+       0.3
+      ],
+      [
+       1.8,
+       0.5,
+       0.28
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "FBI"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c62",
+   "text": "Others came and went. A Vietnam veteran named Robert Rackstraw, the subject of a 2016 television special. A man named L.D. Cooper, named by his niece in 2011. Each time, no proof.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "sk_b73",
+     "kb": [
+      [
+       1.6,
+       0.5,
+       0.42
+      ],
+      [
+       1.9,
+       0.5,
+       0.4
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "FBI"
+    }
+   ],
+   "tail": 0.8
+  },
+  {
+   "t": "vo",
+   "id": "c63",
+   "text": "There is another theory, about the name itself. In the 1960s, a French-language comic book series followed the adventures of a fictional test pilot and paratrooper. His name was Dan Cooper. The FBI has suggested the hijacker may have borrowed his alias from it.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "\"DAN COOPER\"",
+      "Belgian comic-book hero · test pilot · paratrooper"
+     ],
+     "w": 1
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c64",
+   "text": "And then there is the tie. In 2001, FBI scientists lifted a partial DNA profile from it. It has never been matched to anyone, and it may not even belong to the hijacker.",
+   "shots": [
+    {
+     "k": "jet",
+     "preset": "cabin",
+     "w": 1,
+     "seat": "18E",
+     "note": "THE TIE WAS FOUND IN ROW 18"
+    },
+    {
+     "k": "type",
+     "lines": [
+      "2001 · PARTIAL DNA PROFILE",
+      "FROM THE TIE"
+     ],
+     "w": 1,
+     "left": true
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c65",
+   "text": "Later, a team of volunteer scientists calling themselves the Citizen Sleuths examined particles on the tie under an electron microscope. They reported finding titanium, cerium and strontium sulfide, materials they linked to aerospace and chemical plants. They suggested Cooper may have worked in the industry. A later rescan found some of those particles weren't what they first seemed.",
+   "shots": [
+    {
+     "k": "clip",
+     "v": "v_engine",
+     "ss": 10.0,
+     "w": 1,
+     "label": "Representative footage",
+     "credit": "U.S. Department of Defense",
+     "grade": "cool"
+    },
+    {
+     "k": "type",
+     "lines": [
+      "TITANIUM · CERIUM · STRONTIUM SULFIDE",
+      "as reported by Citizen Sleuths"
+     ],
+     "w": 1,
+     "left": true
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c66",
+   "text": "And in December 2025, according to a report the following year, the FBI quietly returned a parachute rig it had seized from the McCoy family property in North Carolina. A rig some amateur investigators had claimed was Cooper's. The Bureau didn't say why.",
+   "shots": [
+    {
+     "k": "clip",
+     "v": "v_pack",
+     "ss": 21.0,
+     "w": 1,
+     "label": "Representative footage",
+     "credit": "U.S. Army",
+     "grade": "cool"
+    }
+   ],
+   "tail": 1.0
+  },
+  {
+   "t": "hold",
+   "id": "ch7",
+   "dur": 5.5,
+   "chapter": "The Night He Got Away",
+   "shots": [
+    {
+     "k": "card",
+     "kicker": "Chapter Seven",
+     "title": "The Night He Got Away",
+     "sfx": {
+      "src": "boom_hit",
+      "vol": 0.5,
+      "at": 0.2
+     }
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c67",
+   "text": "On July eighth, 2016, after forty-five years, the FBI stepped back. Its Seattle field office announced that it was redirecting the resources assigned to the case.",
+   "shots": [
+    {
+     "k": "doc",
+     "head": [
+      "FEDERAL BUREAU OF INVESTIGATION · SEATTLE DIVISION",
+      "Update on Investigation of 1971 Hijacking by D.B. Cooper",
+      "July 12, 2016"
+     ],
+     "lines": [
+      "Following one of the longest and most exhaustive investigations in our history, on July 8, 2016, the FBI redirected resources allocated to the D.B. Cooper case in order to focus on other investigative priorities.",
+      "Evidence obtained during the course of the investigation will now be preserved for historical purposes at FBI Headquarters in Washington, D.C.",
+      "...none of the well-meaning tips or applications of new investigative technology have yielded the necessary proof."
+     ],
+     "w": 1.4,
+     "hl": [
+      {
+       "line": 0,
+       "at": 0.2,
+       "d": 0.55
+      }
+     ],
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.45
+      ],
+      [
+       1.35,
+       0.5,
+       0.4
+      ]
+     ],
+     "sfx": "page"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c68",
+   "text": "None of the tips, it said, and none of the new technology, had produced the proof it needed.",
+   "shots": [
+    {
+     "k": "doc",
+     "head": [
+      "FEDERAL BUREAU OF INVESTIGATION · SEATTLE DIVISION",
+      "Update on Investigation of 1971 Hijacking by D.B. Cooper",
+      "July 12, 2016"
+     ],
+     "lines": [
+      "Following one of the longest and most exhaustive investigations in our history, on July 8, 2016, the FBI redirected resources allocated to the D.B. Cooper case in order to focus on other investigative priorities.",
+      "Evidence obtained during the course of the investigation will now be preserved for historical purposes at FBI Headquarters in Washington, D.C.",
+      "...none of the well-meaning tips or applications of new investigative technology have yielded the necessary proof."
+     ],
+     "w": 1,
+     "hl": [
+      {
+       "line": 0,
+       "at": 0.0,
+       "d": 0.01
+      },
+      {
+       "line": 2,
+       "at": 0.1,
+       "d": 0.6
+      }
+     ],
+     "kb": [
+      [
+       1.6,
+       0.5,
+       0.6
+      ],
+      [
+       1.8,
+       0.5,
+       0.62
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c69",
+   "text": "The evidence was boxed up and sent to FBI headquarters, to be kept for history. The case file, more than a hundred parts of it, is now being released, piece by piece, in the FBI's online vault.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "FBI VAULT · D.B. COOPER",
+      "PARTS 01–123 · 1971–1992"
+     ],
+     "w": 1
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c70",
+   "text": "So what happened to Dan Cooper? The FBI's best guess is the simplest one. That a man with little real parachute experience stepped out into a freezing storm, at night, over a forest, with a dummy reserve chute strapped to his chest. Agents who worked the case have said he probably never even got his parachute open.",
+   "shots": [
+    {
+     "k": "clip",
+     "v": "v_abtrain",
+     "ss": 52.0,
+     "w": 1,
+     "label": "Representative footage",
+     "grade": "night",
+     "credit": "U.S. Army"
+    },
+    {
+     "k": "clip",
+     "v": "v_fogair",
+     "ss": 6.0,
+     "w": 1,
+     "label": "Representative footage",
+     "grade": "night"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c71",
+   "text": "But no body has ever been found. No parachute. No briefcase. And nearly all of the money is still out there, somewhere.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "fir_moss",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.3,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "credit": "Documerica / National Archives",
+     "grade": "cool"
+    }
+   ],
+   "tail": 1.2
+  },
+  {
+   "t": "hold",
+   "dur": 7.0,
+   "shots": [
+    {
+     "k": "quote",
+     "text": "But he came from somewhere and from someone. And that is what we want to know.",
+     "who": "FBI Special Agent Larry Carr, 2009",
+     "w": 1,
+     "size": 58
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c72",
+   "text": "Fifty-five years later, it's still the night he got away with it. Or the night he didn't. And somewhere under the trees of southwest Washington, there may still be an answer, waiting.",
+   "shots": [
+    {
+     "k": "jet",
+     "preset": "rear",
+     "w": 1,
+     "open": 1,
+     "note": "RECONSTRUCTION",
+     "sfx": {
+      "src": "wind",
+      "vol": 0.4
+     }
+    }
+   ],
+   "tail": 3.0
+  },
+  {
+   "t": "hold",
+   "dur": 9.0,
+   "shots": [
+    {
+     "k": "end",
+     "lines": [
+      "NORJAK",
+      "Written, researched and edited for this channel",
+      "Archive: FBI · National Archives (Documerica) · U.S. Army · U.S. Air Force · NOAA · BLM · San Diego Air & Space Museum",
+      "Music: Kevin MacLeod (incompetech.com), CC BY 3.0 · Full sources in the description"
+     ]
+    }
+   ],
+   "id": "end"
+  }
+ ],
+ "music": [
+  {
+   "at": "open",
+   "until": "c05",
+   "src": "mu_drone_d",
+   "vol": 0.55,
+   "fin": 30
+  },
+  {
+   "at": "c05",
+   "until": "title",
+   "src": "mu_gathering_darkness",
+   "vol": 0.3,
+   "fin": 20
+  },
+  {
+   "at": "title",
+   "until": "ch1",
+   "src": "mu_lightless_dawn",
+   "vol": 0.55,
+   "fin": 10
+  },
+  {
+   "at": "c08",
+   "until": "c15",
+   "src": "mu_long_note_two",
+   "vol": 0.3
+  },
+  {
+   "at": "c15",
+   "until": "c19",
+   "src": "mu_interloper",
+   "vol": 0.32,
+   "fin": 10
+  },
+  {
+   "at": "c19",
+   "until": "ch2",
+   "src": "mu_ossuary_air",
+   "vol": 0.26
+  },
+  {
+   "at": "c22",
+   "until": "c28",
+   "src": "mu_darkest_child",
+   "vol": 0.24
+  },
+  {
+   "at": "c28",
+   "until": "ch3",
+   "src": "mu_interloper",
+   "vol": 0.26
+  },
+  {
+   "at": "c32",
+   "until": "c37",
+   "src": "mu_drone_d",
+   "vol": 0.55,
+   "off": 0
+  },
+  {
+   "at": "c37",
+   "until": "ch4",
+   "src": "mu_ossuary_turn",
+   "vol": 0.26
+  },
+  {
+   "at": "c41",
+   "until": "c48",
+   "src": "mu_echoes_of_time",
+   "vol": 0.24
+  },
+  {
+   "at": "c48",
+   "until": "ch5",
+   "src": "mu_gathering_darkness",
+   "vol": 0.24
+  },
+  {
+   "at": "c51",
+   "until": "c57",
+   "src": "mu_long_note_three",
+   "vol": 0.3
+  },
+  {
+   "at": "c57",
+   "until": "ch6",
+   "src": "mu_dark_walk",
+   "vol": 0.22
+  },
+  {
+   "at": "c59",
+   "until": "ch7",
+   "src": "mu_darkest_child",
+   "vol": 0.22
+  },
+  {
+   "at": "c67",
+   "until": "c72",
+   "src": "mu_long_note_two",
+   "vol": 0.28
+  },
+  {
+   "at": "c72",
+   "until": "end",
+   "src": "mu_heartbreaking",
+   "vol": 0.3,
+   "uoff": 7
+  }
+ ],
+ "sfx": [
+  {
+   "at": "c35",
+   "src": "rain",
+   "vol": 0.25
+  },
+  {
+   "at": "c34",
+   "src": "cabin",
+   "vol": 0.2
+  }
+ ],
+ "credits": {}
+}

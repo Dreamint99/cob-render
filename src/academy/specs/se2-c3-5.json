@@ -1,0 +1,481 @@
+{
+  "id": "se2-c3-5",
+  "course": "এসএসসি English 2nd Paper (Grammar)",
+  "chapter": "Adjectives",
+  "lessonNo": "পাঠ ৫",
+  "title": "Superlative — ব্যবহার ও অনুশীলন",
+  "next": "অধ্যায়ের যাচাই ও সৃজনশীল অনুশীলন",
+  "checks": [
+    [
+      "3",
+      3,
+      "Superlative এর জন্য ৩ টি উদাহরণ"
+    ],
+    [
+      "1",
+      1,
+      "এক syllable বিশেষণে -est"
+    ]
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "ভাবো তো…",
+      "q": "তিন বন্ধুর মধ্যে কে সবচেয়ে লম্বা — কীভাবে বলবে?",
+      "stage": {
+        "zoom": 1.35,
+        "lanes": [
+          560
+        ],
+        "ground": "road",
+        "ents": [
+          {
+            "id": "p1",
+            "kind": "person",
+            "x": 520,
+            "y": 560,
+            "label": "Rima"
+          },
+          {
+            "id": "p2",
+            "kind": "person",
+            "x": 860,
+            "y": 560,
+            "label": "John"
+          },
+          {
+            "id": "p3",
+            "kind": "person",
+            "x": 1200,
+            "y": 560,
+            "label": "Karim"
+          }
+        ]
+      },
+      "vo": "ধরো তিনজন বন্ধু — রিমা, জন আর করিম। তিনজনের মধ্যে কে সবচেয়ে লম্বা? তিন বা তার বেশির মধ্যে সবচেয়ে বোঝাতে আমরা superlative ব্যবহার করি। আজ সেটাই শিখব।",
+      "frames": 389
+    },
+    {
+      "type": "title",
+      "kicker": "এসএসসি English 2nd Paper · অধ্যায় ৩ · Adjectives",
+      "title": "Superlative — সবচেয়ে",
+      "formula": "the + adjective + -est / most + adjective",
+      "sub": "তিন বা তার বেশি জিনিসের মধ্যে সবচেয়ে বেশি গুণ",
+      "vo": "আজকের পাঠ Superlative। তিন বা তার বেশি জিনিসের মধ্যে যখন একটাকে সবচেয়ে বেশি গুণসম্পন্ন বলি, তখন superlative লাগে। সামনে the বসে, আর শেষে -est বা most।",
+      "frames": 409
+    },
+    {
+      "type": "predict",
+      "q": "January is ___ month in Bangladesh. কোনটা সঠিক?",
+      "o": [
+        "cold",
+        "colder",
+        "coldest"
+      ],
+      "a": 2,
+      "hold": 120,
+      "vo": "নিজে আগে ভাবো। তিন বা তার বেশি মাসের মধ্যে জানুয়ারি সবচেয়ে ঠান্ডা — তাই কোন রূপ বসবে?",
+      "frames": 210
+    },
+    {
+      "type": "grammar",
+      "head": "Superlative গঠন — শব্দ কীভাবে বদলায়",
+      "rows": [
+        [
+          "cold|a",
+          "→",
+          "colder|a",
+          "→",
+          "coldest|r"
+        ],
+        [
+          "interesting|a",
+          "→",
+          "more interesting|a",
+          "→",
+          "most interesting|r"
+        ],
+        [
+          "dirty|a",
+          "→",
+          "dirtier|a",
+          "→",
+          "dirtiest|r"
+        ]
+      ],
+      "notes": [
+        "এক syllable: -est যোগ করো",
+        "দুই বা তার বেশি syllable: most যোগ করো",
+        "y শেষে থাকলে y → -iest"
+      ],
+      "labels": [
+        "এক syllable",
+        "দীর্ঘ শব্দ",
+        "y-তে শেষ"
+      ],
+      "lang": "en",
+      "vo": "দেখো, শব্দটা বদলাচ্ছে। cold থেকে coldest — এক syllable হলে শেষে -est। interesting-এর আগে most বসে। আর dirty-র y বদলে iest হয়ে যায়।",
+      "frames": 366
+    },
+    {
+      "type": "mistake",
+      "head": "সাবধান!",
+      "wrong": "the most cold month",
+      "right": "[g:the coldest month]",
+      "why": "এক syllable শব্দে most নয়, -est বসে",
+      "vo": "সাবধান! অনেকে লেখে the most cold। এটা ভুল। cold এক syllable শব্দ, তাই শেষে -est লাগবে।",
+      "frames": 251
+    },
+    {
+      "type": "steps",
+      "head": "উদাহরণ — বোর্ডের ধাঁচে",
+      "given": "Tanvir, Sakib, Rafi — তিনজনের মধ্যে Rafi সবচেয়ে সুন্দর।",
+      "lines": [
+        {
+          "t": "Rafi is handsome.",
+          "why": "Positive"
+        },
+        {
+          "t": "Rafi is more handsome than…",
+          "why": "দুজনের তুলনা হলে Comparative"
+        },
+        {
+          "t": "[g:Rafi is the most handsome of the three.]",
+          "why": "তিনের বেশি হলে superlative"
+        }
+      ],
+      "vo": "উদাহরণ। তিনজনের মধ্যে রফি সবচেয়ে সুন্দর। তিনের বেশি হলে the সঙ্গে superlative লাগে। তাই লিখব: Rafi is the most handsome of the three।",
+      "frames": 352
+    },
+    {
+      "type": "compare",
+      "head": "Comparative বনাম Superlative",
+      "left": {
+        "title": "Comparative (দুজন)",
+        "items": [
+          "taller than",
+          "more interesting than",
+          "দুটির মধ্যে"
+        ],
+        "tone": "plain"
+      },
+      "right": {
+        "title": "Superlative (তিন+)",
+        "items": [
+          "the tallest",
+          "the most interesting",
+          "তিন বা তার বেশির মধ্যে"
+        ],
+        "tone": "good"
+      },
+      "vo": "মনে রাখো: দুজনের তুলনা হলে comparative, তিন বা তার বেশি হলে superlative। দুটোর পার্থক্য এখানেই।",
+      "frames": 244
+    },
+    {
+      "type": "story",
+      "title": "তিনজনের ছবি",
+      "kind": "fiction",
+      "panels": [
+        {
+          "text": "রাজশাহীর একটা স্কুলে তিন বন্ধু — সোহেল, তানভীর আর রুমানা।",
+          "draw": [
+            "people"
+          ]
+        },
+        {
+          "text": "ক্লাসে আঁকার প্রতিযোগিতা। তিনজনই ছবি আঁকল।",
+          "draw": [
+            "pen"
+          ]
+        },
+        {
+          "text": "শিক্ষক তিনটা ছবি দেখে বললেন, রুমানারটা সবচেয়ে সুন্দর।",
+          "draw": [
+            "star"
+          ]
+        },
+        {
+          "text": "তিনের মধ্যে রুমানার ছবিই সবচেয়ে সুন্দর।",
+          "draw": [
+            "check"
+          ]
+        }
+      ],
+      "lesson": "তিনের বেশির মধ্যে তুলনায় superlative — the most beautiful",
+      "lessonAt": 0.8,
+      "vo": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। এটা একটা কাল্পনিক গল্প। তিনজনের ছবি দেখে শিক্ষক কী বললেন? রুমানার ছবিই সবচেয়ে সুন্দর। দেখো, তিনের মধ্যে সবচেয়ে — সেটাই superlative।",
+      "frames": 426
+    },
+    {
+      "type": "quizQ",
+      "q": "Which is correct? Ayesha is ___ student in our class.",
+      "o": [
+        "the most brilliant",
+        "more brilliant",
+        "brilliantest",
+        "most brilliant"
+      ],
+      "a": 0,
+      "hold": 150,
+      "vo": "এবার তোমার পালা। আয়েশা আমাদের ক্লাসের সবচেয়ে মেধাবী ছাত্রী — কোন বাক্যটি ঠিক? একটু ভেবে নাও।",
+      "frames": 220
+    },
+    {
+      "type": "quizA",
+      "q": "Which is correct? Ayesha is ___ student in our class.",
+      "o": [
+        "the most brilliant",
+        "more brilliant",
+        "brilliantest",
+        "most brilliant"
+      ],
+      "a": 0,
+      "ex": "তিনের বেশির মধ্যে সবচেয়ে — the most brilliant",
+      "vo": "সঠিক উত্তর ক, the most brilliant। more লিখলে তুমি তুলনা দুজনের করছ। brilliantest বা most-এর আগে the না থাকলে ভুল।",
+      "frames": 292
+    },
+    {
+      "type": "recap",
+      "items": [
+        "তিন বা তার বেশির মধ্যে তুলনা হলে superlative",
+        "সামনে সাধারণত the বসে",
+        "এক syllable → -est, দীর্ঘ শব্দে most",
+        "y-তে শেষ হলে y → -iest"
+      ],
+      "vo": "আজ শিখলাম: তিন বা তার বেশির মধ্যে সবচেয়ে বোঝাতে superlative। the সঙ্গে -est বা most বসে। এরপর অনুশীলনে আরও চর্চা করবে।",
+      "frames": 313
+    },
+    {
+      "type": "outro",
+      "head": "পরের পাঠ: অধ্যায়ের যাচাই ও সৃজনশীল অনুশীলন",
+      "vo": "পরের পাঠে পুরো অধ্যায় যাচাই করব এবং সৃজনশীল প্রশ্নের অনুশীলন করব।",
+      "frames": 156
+    }
+  ],
+  "voice": "6fKdJFZHa5oCXNSVGieE",
+  "map": [
+    "Positive ও Comparative",
+    "Superlative",
+    "অধ্যায়ের যাচাই"
+  ],
+  "no": 5,
+  "page": {
+    "lede": "এই পাঠ শেষে তুমি তিন বা তার বেশি জিনিসের মধ্যে সবচেয়ে বোঝাতে superlative সঠিকভাবে ব্যবহার করতে পারবে।",
+    "explain": [
+      "তিন বা তার বেশি জিনিসের মধ্যে যখন একটিকে সবচেয়ে বেশি গুণসম্পন্ন বলি, তখন superlative ব্যবহার হয়।",
+      "Superlative-এর আগে সাধারণত the বসে।",
+      "গঠন নির্ভর করে শব্দের syllable-এর ওপর। এক syllable হলে -est, দুই বা বেশি syllable হলে most।",
+      "দুজনের তুলনায় comparative, তিন বা তার বেশিতে superlative — এই পার্থক্য মনে রাখা জরুরি।"
+    ],
+    "terms": [
+      {
+        "t": "Superlative",
+        "d": "তিন বা তার বেশি জিনিসের মধ্যে সবচেয়ে বেশি গুণ বোঝানোর বিশেষণের রূপ।"
+      },
+      {
+        "t": "Irregular adjective",
+        "d": "যেসব বিশেষণের তুলনামূলক ও উত্তম রূপ নিয়ম মানে না, যেমন good → best।"
+      }
+    ],
+    "formulas": [
+      "the + adjective + -est (এক syllable): the tallest",
+      "the + most + adjective (দীর্ঘ শব্দ): the most beautiful"
+    ],
+    "examples": [
+      {
+        "q": "Rahim is ___ boy in the class. (tall)",
+        "steps": [
+          "তিনের বেশির মধ্যে তুলনা — superlative",
+          "tall এক syllable — -est যোগ",
+          "the + tallest"
+        ],
+        "ans": "the tallest"
+      },
+      {
+        "q": "This is ___ book in the library. (interesting)",
+        "steps": [
+          "তিনের বেশি বই — superlative",
+          "interesting দীর্ঘ শব্দ — most",
+          "the + most interesting"
+        ],
+        "ans": "the most interesting"
+      }
+    ],
+    "tips": [
+      "good → best, bad → worst — এগুলো মুখস্থ রাখো।",
+      "একই বাক্যে the আর most/-est দুটোই লাগে, একটা বাদ দিও না।",
+      "দুজনের তুলনায় than ব্যবহার করো, superlative-এ of/in ব্যবহার করো।"
+    ],
+    "story": {
+      "title": "তিনজনের ছবি",
+      "kind": "fiction",
+      "text": "আচ্ছা, এবার তোমাকে একটা ছোট গল্প শোনাই। এটা একটা কাল্পনিক গল্প। রাজশাহীর একটা স্কুলে তিন বন্ধু ছিল — সোহেল, তানভীর আর রুমানা। ক্লাসে আঁকার প্রতিযোগিতা হলো, তিনজনই ছবি আঁকল। শিক্ষক তিনটা ছবি দেখে বললেন, রুমানার ছবিটাই সবচেয়ে সুন্দর। তিনজনের মধ্যে তুলনা হলে তাই superlative লাগে: Rumana's painting is the most beautiful of the three। গল্পটা থেকে আমরা শিখলাম, তিনের বেশির মধ্যে তুলনায় the সঙ্গে superlative বসে।",
+      "lesson": "তিন বা তার বেশির মধ্যে তুলনায় superlative ব্যবহার হয়।",
+      "source": ""
+    },
+    "mcq": [
+      {
+        "q": "Choose the correct form: Dhaka is ___ city in Bangladesh.",
+        "o": [
+          "big",
+          "bigger",
+          "the biggest",
+          "most big"
+        ],
+        "a": 2,
+        "ex": "তিন বা তার বেশি শহরের মধ্যে — the + biggest"
+      },
+      {
+        "q": "Choose the correct form: January is ___ month in Bangladesh.",
+        "o": [
+          "the most cold",
+          "the coldest",
+          "more cold",
+          "colder"
+        ],
+        "a": 1,
+        "ex": "cold এক syllable, তাই -est; সঙ্গে the"
+      },
+      {
+        "q": "Choose the correct form: This is ___ film of the year.",
+        "o": [
+          "more exciting",
+          "exciting",
+          "excitingest",
+          "the most exciting"
+        ],
+        "a": 3,
+        "ex": "দীর্ঘ শব্দে most, সঙ্গে the"
+      },
+      {
+        "q": "Which is the superlative of 'good'?",
+        "o": [
+          "best",
+          "gooder",
+          "more good",
+          "goodest"
+        ],
+        "a": 0,
+        "ex": "good একটি irregular adjective — superlative best"
+      }
+    ],
+    "multi": [
+      {
+        "stmts": [
+          "Superlative-এর আগে সাধারণত the বসে।",
+          "দুজনের তুলনায় superlative ব্যবহার হয়।",
+          "bad-এর superlative worst।"
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও ii",
+          "i ও iii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "a": 1,
+        "ex": "i সঠিক, ii ভুল (দুজনের তুলনায় comparative), iii সঠিক"
+      },
+      {
+        "stmts": [
+          "good-এর superlative gooder।",
+          "bad-এর superlative worst।",
+          "dirty-র superlative dirtiest।"
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও ii",
+          "i ও iii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "a": 2,
+        "ex": "i ভুল (good → best), ii ও iii সঠিক"
+      }
+    ],
+    "shared": {
+      "stem": "Rafi, Tanvir ও Sakib তিন বন্ধু। ক্রিকেট খেলায় Rafi সবচেয়ে দ্রুত রান নেয়। Tanvir ভালো বোলিং করে, কিন্তু Sakib সবচেয়ে ভালো ফিল্ডার।",
+      "items": [
+        {
+          "q": "Rafi is ___ runner of the three.",
+          "o": [
+            "fast",
+            "faster",
+            "the fastest",
+            "most fast"
+          ],
+          "a": 2,
+          "ex": "তিনের মধ্যে সবচেয়ে — the fastest"
+        },
+        {
+          "q": "Sakib is ___ fielder of the three.",
+          "o": [
+            "good",
+            "better",
+            "the good",
+            "the best"
+          ],
+          "a": 3,
+          "ex": "good-এর superlative best, সঙ্গে the"
+        }
+      ]
+    },
+    "cq": {
+      "stem": "সুমির পরিবারে তিন ভাইবোন। বড় ভাই সবচেয়ে লম্বা, মেজ বোন সবচেয়ে বুদ্ধিমতী, আর ছোট ভাই সবচেয়ে বেশি খেলাধুলা করে।",
+      "parts": [
+        {
+          "k": "ক",
+          "q": "Superlative কী?",
+          "marks": 1,
+          "ans": "তিন বা তার বেশি জিনিসের মধ্যে সবচেয়ে বেশি গুণ বোঝানোর বিশেষণের রূপ।"
+        },
+        {
+          "k": "খ",
+          "q": "'সবচেয়ে বুদ্ধিমতী' ইংরেজিতে কীভাবে লিখবে?",
+          "marks": 2,
+          "ans": "the most intelligent — intelligent দীর্ঘ শব্দ, তাই most; সঙ্গে the।"
+        },
+        {
+          "k": "গ",
+          "q": "'বড় ভাই সবচেয়ে লম্বা' — ইংরেজিতে লেখো।",
+          "marks": 3,
+          "ans": "এক syllable tall → tallest; The elder brother is the tallest।"
+        },
+        {
+          "k": "ঘ",
+          "q": "তুমি কেন superlative আর comparative আলাদা করবে? যুক্তিসহ লেখো।",
+          "marks": 4,
+          "ans": "তিন বা তার বেশি হলে superlative, দুজনের হলে comparative — সংখ্যার ওপর নির্ভর করে বলে আলাদা ব্যবহার।"
+        }
+      ]
+    },
+    "diag": [
+      {
+        "q": "Superlative-এর সাথে সাধারণত কোন শব্দ বসে?",
+        "o": [
+          "a",
+          "the",
+          "an",
+          "some"
+        ],
+        "a": 1,
+        "ex": "the + superlative"
+      },
+      {
+        "q": "'Good'-এর superlative কী?",
+        "o": [
+          "gooder",
+          "better",
+          "best",
+          "goodest"
+        ],
+        "a": 2,
+        "ex": "good irregular — best"
+      }
+    ]
+  },
+  "review": {
+    "checks_failed": [],
+    "blind": []
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "queue-schedule-change",
+  "kind": "walkthrough",
+  "theme": "amadeus",
+  "title": "কিউ: শিডিউল চেঞ্জ সামলানো",
+  "goal": "এয়ারলাইন ফ্লাইটের সময় বদলালে PNR শিডিউল চেঞ্জ কিউতে আসে: কিউ গোনা, কিউতে ঢোকা, UN/TK লাইন পড়া, নতুন সময় মেনে নেওয়া (ERK), কিউ শেষ করা। যাত্রীকে নতুন সময় জানাতে হবে — এটা বলবেন।",
+  "parts": [
+    {
+      "task": "সময় বদল → কিউ ১ → মেনে নেওয়া",
+      "setup": [
+        "AN20DECDACDXB",
+        "SS1Y1",
+        "NM1RAHMAN/KARIM MR",
+        "AP DAC 01711000000",
+        "TKOK",
+        "RF KARIM",
+        "ER"
+      ],
+      "steps": [
+        {
+          "cmd": "LAB/SKCHG",
+          "note": "ল্যাবের প্রশিক্ষণ এন্ট্রি: এয়ারলাইন সময় বদলাল"
+        },
+        {
+          "cmd": "QT",
+          "note": "কোন কিউতে কয়টা"
+        },
+        {
+          "cmd": "QS1",
+          "note": "কিউ ১-এ কাজ শুরু"
+        },
+        {
+          "cmd": "ERK",
+          "note": "নতুন সময় মেনে সেভ (TK → HK)"
+        },
+        {
+          "cmd": "QN",
+          "note": "পরের PNR — কিউ শেষ"
+        },
+        {
+          "cmd": "QT",
+          "note": "কিউ এখন খালি"
+        }
+      ]
+    }
+  ],
+  "notes": "LAB/SKCHG is a training-only entry of this lab that simulates the airline changing the flight time; say clearly that in a real GDS the airline does this, not the agent."
+}

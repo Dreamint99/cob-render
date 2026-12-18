@@ -1,0 +1,43 @@
+{
+  "id": "post-refund",
+  "kind": "walkthrough",
+  "theme": "amadeus",
+  "title": "টিকিট রিফান্ড: TRF থেকে TRFP",
+  "goal": "অব্যবহৃত টিকিটের রিফান্ড: রিফান্ড রেকর্ড খোলা, হিসাব দেখা, প্রসেস করা",
+  "parts": [
+    {
+      "task": "অব্যবহৃত টিকিটের রিফান্ড",
+      "setup": [
+        "AN20DECDACDXB",
+        "SS1Y1",
+        "NM1RAHMAN/KARIM MR",
+        "AP DAC 01711000000",
+        "TKOK",
+        "RF KARIM",
+        "ER",
+        "FXP",
+        "FPCASH",
+        "ER",
+        "TTP"
+      ],
+      "steps": [
+        {
+          "cmd": "RT",
+          "note": "PNR খুলি"
+        },
+        {
+          "cmd": "TRF/L5",
+          "note": "রিফান্ড রেকর্ড"
+        },
+        {
+          "cmd": "TRFP",
+          "note": "রিফান্ড প্রসেস"
+        },
+        {
+          "cmd": "RT",
+          "note": "রিফান্ডের পর PNR"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4013 @@
+{
+ "id": "courier",
+ "title": "The Courier",
+ "voice": {
+  "ref": "bf322df2096a46f18c579d0baa36f41d",
+  "speed": 0.95,
+  "name": "Adrian (fish.audio official voice)"
+ },
+ "seq": [
+  {
+   "t": "hold",
+   "dur": 3.2,
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "SUNDAY, MAY 1, 2011",
+      "WASHINGTON, D.C."
+     ],
+     "w": 1
+    }
+   ],
+   "id": "open",
+   "chapter": "Cold open"
+  },
+  {
+   "t": "vo",
+   "id": "c01",
+   "text": "A little after three-thirty in the afternoon. In a cramped conference room off the White House Situation Room, the most senior people in the American government are crowded around a single screen.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "sitroom",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.18,
+       0.45,
+       0.45
+      ]
+     ],
+     "w": 1.3,
+     "stamp": "MAY 1, 2011 · 3:32 PM EDT",
+     "credit": "Pete Souza / The White House"
+    },
+    {
+     "k": "photo",
+     "img": "sit_before",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.15,
+       0.55,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "credit": "Pete Souza / The White House"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c02",
+   "text": "The President is not at the head of the table. He's off to one side, in a small chair, leaning forward. Nobody in this room is speaking.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "sitroom",
+     "kb": [
+      [
+       1.9,
+       0.33,
+       0.42
+      ],
+      [
+       2.3,
+       0.33,
+       0.42
+      ]
+     ],
+     "w": 1,
+     "credit": "Pete Souza / The White House"
+    },
+    {
+     "k": "photo",
+     "img": "sitroom",
+     "kb": [
+      [
+       2.0,
+       0.74,
+       0.56
+      ],
+      [
+       2.35,
+       0.74,
+       0.54
+      ]
+     ],
+     "w": 1,
+     "credit": "Pete Souza / The White House"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c03",
+   "text": "On the screen is a grainy view, from high above, of a house seven thousand miles away, in a quiet town in northern Pakistan. Nobody in this room has ever seen the man they believe is inside. Not once. Not even in a photograph.",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       10,
+       30,
+       5.6
+      ],
+      [
+       40,
+       32,
+       7.5
+      ]
+     ],
+     "w": 1.4,
+     "geo": "world",
+     "kx": 0.86,
+     "relief": false,
+     "pins": [
+      {
+       "ll": [
+        -77.04,
+        38.9
+       ],
+       "name": "Washington",
+       "at": 0.05,
+       "pulse": false
+      },
+      {
+       "ll": [
+        73.24,
+        34.17
+       ],
+       "name": "Abbottabad",
+       "sub": "Pakistan",
+       "at": 0.25,
+       "red": true
+      }
+     ],
+     "routes": [
+      {
+       "pts": [
+        [
+         -77.04,
+         38.9
+        ],
+        [
+         -40,
+         50
+        ],
+        [
+         10,
+         50
+        ],
+        [
+         45,
+         42
+        ],
+        [
+         73.24,
+         34.17
+        ]
+       ],
+       "at": 0.1,
+       "d": 0.45
+      }
+     ],
+     "dist": {
+      "a": [
+       -77.04,
+       38.9
+      ],
+      "b": [
+       73.24,
+       34.17
+      ],
+      "text": "≈ 7,000 MILES",
+      "at": 0.55,
+      "dy": -70
+     },
+     "sfx": "whoosh"
+    },
+    {
+     "k": "photo",
+     "img": "cia_aerial",
+     "kb": [
+      [
+       1.2,
+       0.47,
+       0.55
+      ],
+      [
+       1.6,
+       0.44,
+       0.55
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "CIA",
+     "loc": "Abbottabad, Pakistan"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c04",
+   "text": "They think it's Osama bin Laden. They are not sure. The President would later put the odds at fifty-five, forty-five. Barely better than a coin toss.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "fbi_poster",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.45
+      ],
+      [
+       1.25,
+       0.5,
+       0.38
+      ]
+     ],
+     "w": 1,
+     "fit": "print",
+     "grade": "archive",
+     "credit": "FBI"
+    },
+    {
+     "k": "quote",
+     "text": "At the end of the day, this was still a 55/45 situation.",
+     "who": "President Obama · 60 Minutes, May 2011",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c05",
+   "text": "And right now, the operation is going wrong.",
+   "shots": [
+    {
+     "k": "clip",
+     "v": "v_soar",
+     "ss": 20.0,
+     "w": 1,
+     "label": "Representative footage",
+     "credit": "U.S. Department of Defense",
+     "grade": "night"
+    }
+   ],
+   "tail": 0.4
+  },
+  {
+   "t": "hold",
+   "dur": 2.5,
+   "shots": [
+    {
+     "k": "black",
+     "sfx": {
+      "src": "boom1_far",
+      "vol": 0.6
+     }
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c06",
+   "text": "For almost ten years, the most wanted man in the world had simply disappeared. The United States had fought a war to catch him, offered twenty-five million dollars for him, and spent years listening to every call it could reach. None of it had worked.",
+   "shots": [
+    {
+     "k": "clip",
+     "v": "v_raid",
+     "ss": 26.0,
+     "w": 1,
+     "label": "Representative footage",
+     "credit": "U.S. Army",
+     "grade": "night"
+    },
+    {
+     "k": "photo",
+     "img": "fbi_deceased",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.3
+      ],
+      [
+       1.3,
+       0.5,
+       0.25
+      ]
+     ],
+     "w": 1,
+     "fit": "print",
+     "rot": 1.0,
+     "credit": "FBI"
+    },
+    {
+     "k": "photo",
+     "img": "cia_seal",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.1,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "fit": "print",
+     "credit": "CIA"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c07",
+   "text": "In the end, it wasn't a satellite that found him. It wasn't a drone, or a tip-off, or a lucky break. It was a nickname, first heard in an interrogation room years earlier. The name of a man nobody could find either. A courier.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "cia_aerial_05",
+     "kb": [
+      [
+       1.1,
+       0.5,
+       0.5
+      ],
+      [
+       1.5,
+       0.52,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "CIA"
+    },
+    {
+     "k": "photo",
+     "img": "model2",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.55
+      ],
+      [
+       1.25,
+       0.5,
+       0.6
+      ]
+     ],
+     "w": 1,
+     "credit": "CIA Museum"
+    },
+    {
+     "k": "black"
+    }
+   ],
+   "w": 1
+  },
+  {
+   "t": "hold",
+   "dur": 7.5,
+   "shots": [
+    {
+     "k": "title",
+     "title": "THE COURIER",
+     "sub": "The ten-year hunt for Osama bin Laden",
+     "sfx": {
+      "src": "boom_hit",
+      "vol": 0.6,
+      "at": 0.3
+     }
+    }
+   ],
+   "id": "title"
+  },
+  {
+   "t": "hold",
+   "id": "ch1",
+   "dur": 5.5,
+   "chapter": "The Man Who Walked Away",
+   "shots": [
+    {
+     "k": "card",
+     "kicker": "Chapter One",
+     "title": "The Man Who Walked Away",
+     "sfx": {
+      "src": "boom_hit",
+      "vol": 0.5,
+      "at": 0.2
+     }
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c08",
+   "text": "To understand how they found him, you have to go back to how they lost him.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "tb_coalition",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.55,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "credit": "U.S. Department of Defense"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c09",
+   "text": "Osama bin Laden was born in Saudi Arabia in 1957, the seventeenth of fifty-seven children of a construction magnate. In the 1980s he went to Afghanistan to support the fight against the Soviet occupation. In 1988, he and his closest followers founded a new organization. They called it al-Qaeda. The base.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "fbi_poster",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.5,
+       0.5,
+       0.3
+      ]
+     ],
+     "w": 1,
+     "fit": "print",
+     "credit": "FBI"
+    },
+    {
+     "k": "map",
+     "cam": [
+      [
+       67,
+       33,
+       60
+      ],
+      [
+       68,
+       34,
+       95
+      ]
+     ],
+     "w": 1,
+     "hl": [
+      "Afghanistan"
+     ],
+     "labels": [
+      {
+       "ll": [
+        66,
+        33.5
+       ],
+       "text": "Afghanistan",
+       "at": 0.1
+      },
+      {
+       "ll": [
+        71,
+        29
+       ],
+       "text": "Pakistan",
+       "at": 0.2
+      }
+     ],
+     "pins": [
+      {
+       "ll": [
+        69.17,
+        34.53
+       ],
+       "name": "Kabul",
+       "at": 0.3
+      }
+     ]
+    },
+    {
+     "k": "type",
+     "lines": [
+      "AL-QAEDA",
+      "\"THE BASE\" · FOUNDED 1988"
+     ],
+     "w": 1
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c10",
+   "text": "In the 1990s, he declared war on the United States. In August 1998, his followers bombed the American embassies in Kenya and Tanzania, killing two hundred and twenty-four people. In October 2000, a small boat packed with explosives blew a hole in the side of the destroyer USS Cole, in Yemen, killing seventeen American sailors.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "nairobi",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.1,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "fit": "print",
+     "credit": "ODNI",
+     "loc": "Nairobi, Kenya · August 7, 1998"
+    },
+    {
+     "k": "photo",
+     "img": "daressalaam",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.1,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "fit": "print",
+     "rot": 1.3,
+     "credit": "U.S. Department of State",
+     "loc": "Dar es Salaam, Tanzania"
+    },
+    {
+     "k": "stat",
+     "sub": "people killed in the two embassy bombings",
+     "w": 1,
+     "big": "224",
+     "srcl": "9/11 Commission Report"
+    },
+    {
+     "k": "photo",
+     "img": "cole",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.35,
+       0.5,
+       0.55
+      ]
+     ],
+     "w": 1,
+     "credit": "U.S. Navy",
+     "loc": "Aden, Yemen · October 12, 2000"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c11",
+   "text": "By the summer of 2001, American intelligence could feel something coming. On August sixth, the President's Daily Brief, the most closely held intelligence document in Washington, carried a headline.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "pdb",
+     "hl": [],
+     "kb": [
+      [
+       0.95,
+       0.5,
+       0.5
+      ],
+      [
+       1.05,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "credit": "The White House · declassified 2004"
+    },
+    {
+     "k": "doc",
+     "img": "pdb",
+     "hl": [
+      {
+       "r": [
+        0.175,
+        0.125,
+        0.65,
+        0.155
+       ],
+       "at": 0.25,
+       "d": 0.35
+      }
+     ],
+     "kb": [
+      [
+       1.6,
+       0.42,
+       0.2
+      ],
+      [
+       1.9,
+       0.42,
+       0.15
+      ]
+     ],
+     "w": 1,
+     "credit": "The White House · declassified 2004",
+     "sfx": "page"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c12",
+   "text": "'Bin Ladin Determined To Strike in US.' It warned that the FBI had seen, quote, 'patterns of suspicious activity in this country consistent with preparations for hijackings.' It didn't say where. It didn't say when.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "pdb",
+     "hl": [
+      {
+       "r": [
+        0.175,
+        0.125,
+        0.65,
+        0.155
+       ],
+       "at": 0.0,
+       "d": 0.01
+      }
+     ],
+     "kb": [
+      [
+       2.2,
+       0.42,
+       0.14
+      ],
+      [
+       2.4,
+       0.42,
+       0.14
+      ]
+     ],
+     "w": 1,
+     "credit": "The White House · declassified 2004"
+    },
+    {
+     "k": "doc",
+     "img": "pdb2",
+     "hl": [
+      {
+       "r": [
+        0.33,
+        0.162,
+        0.735,
+        0.183
+       ],
+       "at": 0.1,
+       "d": 0.2
+      },
+      {
+       "r": [
+        0.232,
+        0.184,
+        0.74,
+        0.204
+       ],
+       "at": 0.32,
+       "d": 0.2
+      },
+      {
+       "r": [
+        0.232,
+        0.205,
+        0.33,
+        0.225
+       ],
+       "at": 0.53,
+       "d": 0.06
+      }
+     ],
+     "kb": [
+      [
+       1.9,
+       0.48,
+       0.18
+      ],
+      [
+       2.2,
+       0.48,
+       0.2
+      ]
+     ],
+     "w": 2,
+     "credit": "The White House · declassified 2004"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c13",
+   "text": "Thirty-six days later, it said both.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "SEPTEMBER 11, 2001"
+     ],
+     "w": 1
+    }
+   ],
+   "tail": 1.2
+  },
+  {
+   "t": "vo",
+   "id": "c14",
+   "text": "Nineteen men hijacked four airliners. Two struck the towers of the World Trade Center. One struck the Pentagon. One came down in a field in Pennsylvania, after its passengers fought back. Two thousand, nine hundred and seventy-seven people were killed.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "gz_fema2",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.4
+      ]
+     ],
+     "w": 1,
+     "credit": "Bri Rodriguez / FEMA",
+     "loc": "New York · September 2001"
+    },
+    {
+     "k": "photo",
+     "img": "pentagon",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.25,
+       0.45,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "credit": "U.S. Air Force",
+     "loc": "The Pentagon"
+    },
+    {
+     "k": "photo",
+     "img": "gz_navy",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.35
+      ],
+      [
+       1.15,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "credit": "U.S. Navy"
+    },
+    {
+     "k": "stat",
+     "sub": "people killed on September 11, 2001",
+     "w": 1,
+     "big": "2,977",
+     "srcl": "9/11 Memorial & Museum"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c15",
+   "text": "Two hundred and fifty miles up, aboard the International Space Station, the astronaut Frank Culbertson, the only American off the planet that day, grabbed a camera and photographed the smoke rising over New York.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "iss2",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.15,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "credit": "NASA"
+    },
+    {
+     "k": "photo",
+     "img": "iss1",
+     "kb": [
+      [
+       1.2,
+       0.5,
+       0.5
+      ],
+      [
+       1.6,
+       0.55,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "credit": "NASA / Expedition 3"
+    }
+   ],
+   "tail": 2.0
+  },
+  {
+   "t": "vo",
+   "id": "c16",
+   "text": "Less than a month later, American and British bombs began falling on Afghanistan, where the Taliban had given al-Qaeda a home. By mid-November, Kabul had fallen. Bin Laden retreated east with his bodyguards and hundreds of fighters, to a place he knew well: the caves and ridges of Tora Bora, in the White Mountains on the Pakistani border.",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       67,
+       33.5,
+       70
+      ],
+      [
+       70.3,
+       34.2,
+       200
+      ]
+     ],
+     "w": 1.5,
+     "hl": [
+      "Afghanistan"
+     ],
+     "pins": [
+      {
+       "ll": [
+        69.17,
+        34.53
+       ],
+       "name": "Kabul",
+       "sub": "fell Nov. 13, 2001",
+       "at": 0.15
+      },
+      {
+       "ll": [
+        70.2,
+        34.1
+       ],
+       "name": "Tora Bora",
+       "at": 0.55,
+       "red": true,
+       "side": "l"
+      }
+     ],
+     "labels": [
+      {
+       "ll": [
+        66,
+        33
+       ],
+       "text": "Afghanistan",
+       "at": 0.05
+      },
+      {
+       "ll": [
+        72,
+        33.2
+       ],
+       "text": "Pakistan",
+       "at": 0.3
+      }
+     ],
+     "routes": [
+      {
+       "pts": [
+        [
+         69.17,
+         34.53
+        ],
+        [
+         69.7,
+         34.4
+        ],
+        [
+         70.2,
+         34.1
+        ]
+       ],
+       "at": 0.35,
+       "d": 0.25,
+       "red": true
+      }
+     ],
+     "sfx": "whoosh"
+    },
+    {
+     "k": "photo",
+     "img": "juliet",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.15,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "fit": "print",
+     "grade": "bw",
+     "credit": "U.S. Government",
+     "loc": "Tora Bora, December 2001"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c17",
+   "text": "For days in December, American aircraft pounded the mountain. On the ground, there were fewer than a hundred American commandos: CIA officers and Delta Force operators, working alongside Afghan militias whose loyalty was, at best, uncertain.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "tb_strikes",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.12,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "fit": "print",
+     "credit": "U.S. Government",
+     "loc": "Tora Bora, December 2001"
+    },
+    {
+     "k": "clip",
+     "v": "v_raid",
+     "ss": 232.0,
+     "w": 1,
+     "label": "Representative footage",
+     "credit": "U.S. Army"
+    },
+    {
+     "k": "photo",
+     "img": "tb_soldiers",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.4
+      ],
+      [
+       1.2,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "credit": "Rick Scavetta / U.S. Army"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c18",
+   "text": "A CIA officer on the scene asked for some eight hundred Army Rangers to block the passes into Pakistan. The request was turned down. Commanders worried about a large American footprint, and relied on Afghan and Pakistani forces to seal the border.",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       70.2,
+       34.1,
+       380
+      ],
+      [
+       70.25,
+       34.05,
+       520
+      ]
+     ],
+     "w": 1,
+     "hl": [
+      "Afghanistan"
+     ],
+     "areas": [
+      {
+       "ll": [
+        70.2,
+        34.1
+       ],
+       "r": 0.12,
+       "at": 0.05,
+       "red": true
+      }
+     ],
+     "pins": [
+      {
+       "ll": [
+        70.2,
+        34.1
+       ],
+       "name": "Tora Bora",
+       "at": 0.02,
+       "red": true,
+       "side": "l"
+      }
+     ],
+     "routes": [
+      {
+       "pts": [
+        [
+         70.2,
+         34.1
+        ],
+        [
+         70.45,
+         33.98
+        ],
+        [
+         70.75,
+         33.85
+        ]
+       ],
+       "at": 0.35,
+       "d": 0.35,
+       "wd": 4
+      },
+      {
+       "pts": [
+        [
+         70.2,
+         34.1
+        ],
+        [
+         70.5,
+         34.15
+        ],
+        [
+         70.85,
+         34.05
+        ]
+       ],
+       "at": 0.45,
+       "d": 0.3,
+       "wd": 4
+      }
+     ],
+     "labels": [
+      {
+       "ll": [
+        70.9,
+        33.85
+       ],
+       "text": "Pakistan",
+       "at": 0.3,
+       "size": 30,
+       "o": 0.7
+      }
+     ]
+    },
+    {
+     "k": "clip",
+     "v": "v_raid",
+     "ss": 158.0,
+     "w": 1,
+     "label": "Representative footage",
+     "credit": "U.S. Army",
+     "grade": "night"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c19",
+   "text": "A Senate report would later put it bluntly.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "tb_coalition",
+     "kb": [
+      [
+       1.15,
+       0.5,
+       0.5
+      ],
+      [
+       1.3,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "U.S. Department of Defense"
+    }
+   ]
+  },
+  {
+   "t": "hold",
+   "dur": 4.5,
+   "shots": [
+    {
+     "k": "quote",
+     "text": "Osama bin Laden was within our grasp at Tora Bora.",
+     "who": "Senate Foreign Relations Committee · Tora Bora Revisited, 2009",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c20",
+   "text": "On or around December sixteenth, 2001, he slipped away, over the mountains, into Pakistan. And then he was gone.",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       70.4,
+       34.0,
+       300
+      ],
+      [
+       71.2,
+       33.8,
+       160
+      ]
+     ],
+     "w": 1,
+     "hl": [
+      "Pakistan"
+     ],
+     "routes": [
+      {
+       "pts": [
+        [
+         70.2,
+         34.1
+        ],
+        [
+         70.6,
+         33.95
+        ],
+        [
+         71.0,
+         33.85
+        ],
+        [
+         71.5,
+         33.7
+        ]
+       ],
+       "at": 0.05,
+       "d": 0.5,
+       "red": true,
+       "wd": 4
+      }
+     ],
+     "pins": [
+      {
+       "ll": [
+        70.2,
+        34.1
+       ],
+       "name": "Tora Bora",
+       "at": 0.0,
+       "side": "l"
+      },
+      {
+       "ll": [
+        71.5,
+        33.7
+       ],
+       "name": "?",
+       "at": 0.55,
+       "red": true
+      }
+     ],
+     "labels": [
+      {
+       "ll": [
+        71.9,
+        33.3
+       ],
+       "text": "Pakistan",
+       "at": 0.2
+      }
+     ]
+    }
+   ],
+   "tail": 1.5
+  },
+  {
+   "t": "vo",
+   "id": "c21",
+   "text": "No phone. No radio. A man who had once sat for interviews with American television became a ghost: an occasional voice on a tape, a face on a video, dropped off at an Arabic television station by people nobody managed to follow.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "fbi_poster",
+     "kb": [
+      [
+       1.6,
+       0.5,
+       0.28
+      ],
+      [
+       2.1,
+       0.5,
+       0.25
+      ]
+     ],
+     "w": 1,
+     "fit": "contain",
+     "grade": "bw",
+     "credit": "FBI"
+    },
+    {
+     "k": "clip",
+     "v": "v_raid",
+     "ss": 96.0,
+     "w": 1,
+     "label": "Representative footage",
+     "credit": "U.S. Army",
+     "grade": "bw"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c22",
+   "text": "The State Department offered a reward of up to twenty-five million dollars. He had been on the FBI's Ten Most Wanted list since 1999. Nobody came forward.",
+   "shots": [
+    {
+     "k": "stat",
+     "n": 25000000,
+     "pre": "$",
+     "sub": "Reward authorized for information on bin Laden, December 2001",
+     "srcl": "U.S. Department of State"
+    },
+    {
+     "k": "photo",
+     "img": "fbi_poster",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.12,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "fit": "print",
+     "rot": -2,
+     "credit": "FBI"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c23",
+   "text": "So the hunters started asking a different question. If bin Laden would never touch a phone, then somebody had to carry his messages, his letters, his orders. Somebody he trusted with his life. Find that person, and you might find him.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "cia_wall",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.15,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "credit": "CIA",
+     "grade": "cool"
+    },
+    {
+     "k": "type",
+     "lines": [
+      "FIND THE MESSENGER."
+     ],
+     "w": 1
+    }
+   ],
+   "tail": 1.0
+  },
+  {
+   "t": "hold",
+   "id": "ch2",
+   "dur": 5.5,
+   "chapter": "A Name Without a Face",
+   "shots": [
+    {
+     "k": "card",
+     "kicker": "Chapter Two",
+     "title": "A Name Without a Face",
+     "sfx": {
+      "src": "boom_hit",
+      "vol": 0.5,
+      "at": 0.2
+     }
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c24",
+   "text": "In the years after 9/11, the CIA and its partners captured hundreds of suspected al-Qaeda members, in Pakistan, in Afghanistan, and beyond. Many were held in secret prisons overseas, and questioned for months.",
+   "shots": [
+    {
+     "k": "clip",
+     "v": "v_raid",
+     "ss": 52.0,
+     "w": 1,
+     "label": "Representative footage",
+     "credit": "U.S. Army",
+     "grade": "bw"
+    },
+    {
+     "k": "photo",
+     "img": "ksm",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.08,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "fit": "print",
+     "grade": "bw",
+     "credit": "CIA"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c25",
+   "text": "Detainees gave up many names. One of them wasn't a real name at all. It was an Arabic nickname, a nom de guerre: Abu Ahmed al-Kuwaiti. Officials later said detainees described him as a trusted courier, close to the top of al-Qaeda.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "ABU AHMED AL-KUWAITI",
+      "nom de guerre · \"the Kuwaiti\""
+     ],
+     "w": 1.2
+    },
+    {
+     "k": "doc",
+     "head": [
+      "BACKGROUND BRIEFING BY SENIOR ADMINISTRATION OFFICIALS",
+      "ON THE KILLING OF OSAMA BIN LADEN",
+      "May 2, 2011 · 12:03 A.M. EDT"
+     ],
+     "lines": [
+      "SENIOR ADMINISTRATION OFFICIAL: ...",
+      "From the time that we first recognized bin Laden as a threat, the U.S. gathered leads on individuals in bin Laden's inner circle, including his personal couriers.",
+      "Detainees in the post-9/11 period flagged for us individuals who may have been providing direct support to bin Laden and his deputy...",
+      "Detainees gave us his nom de guerre or his nickname and identified him as both a protégé of Khalid Sheikh Mohammed... and a trusted assistant of Abu Faraj al-Libi..."
+     ],
+     "hl": [
+      {
+       "line": 3,
+       "at": 0.3,
+       "d": 0.35
+      }
+     ],
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.45
+      ],
+      [
+       1.45,
+       0.5,
+       0.4
+      ]
+     ],
+     "credit": "Transcript · The White House",
+     "sfx": "page"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c26",
+   "text": "It was a thread. It was also one of hundreds.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "1 OF HUNDREDS"
+     ],
+     "w": 1
+    }
+   ],
+   "tail": 0.8
+  },
+  {
+   "t": "vo",
+   "id": "c27",
+   "text": "On March first, 2003, Pakistani and American agents raided a house in Rawalpindi, and captured Khalid Sheikh Mohammed, the man who had planned the September eleventh attacks.",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       72.5,
+       33.8,
+       240
+      ],
+      [
+       73.07,
+       33.6,
+       600
+      ]
+     ],
+     "w": 1,
+     "hl": [
+      "Pakistan"
+     ],
+     "pins": [
+      {
+       "ll": [
+        73.07,
+        33.6
+       ],
+       "name": "Rawalpindi",
+       "sub": "March 1, 2003",
+       "at": 0.3,
+       "red": true
+      },
+      {
+       "ll": [
+        73.05,
+        33.69
+       ],
+       "name": "Islamabad",
+       "at": 0.15,
+       "side": "l"
+      }
+     ],
+     "sfx": "whoosh"
+    },
+    {
+     "k": "photo",
+     "img": "ksm",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.25,
+       0.45,
+       0.4
+      ]
+     ],
+     "w": 1,
+     "credit": "CIA",
+     "lt": [
+      "Khalid Sheikh Mohammed",
+      "Captured in Rawalpindi, March 2003"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c28",
+   "text": "Two years later, al-Qaeda's next operations chief, Abu Faraj al-Libi, was captured too. According to later reporting in The New York Times, both men insisted they had never heard of the courier.",
+   "shots": [
+    {
+     "k": "clip",
+     "v": "v_raid",
+     "ss": 114.0,
+     "w": 1,
+     "label": "Representative footage",
+     "credit": "U.S. Army",
+     "grade": "bw"
+    },
+    {
+     "k": "type",
+     "lines": [
+      "\"NEVER HEARD OF HIM.\""
+     ],
+     "w": 1
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c29",
+   "text": "To the analysts, that was the tell. Two of the most senior men in al-Qaeda, going out of their way to protect someone who supposedly didn't matter.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "cia_wall",
+     "kb": [
+      [
+       1.3,
+       0.5,
+       0.35
+      ],
+      [
+       1.5,
+       0.5,
+       0.35
+      ]
+     ],
+     "w": 1,
+     "grade": "cool",
+     "credit": "CIA"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c30",
+   "text": "How much of this came out of the CIA's harsh interrogations is still fiercely disputed. A 2014 Senate Intelligence Committee study concluded the key information did not come from those techniques. The CIA rejected that conclusion. What isn't in dispute is what came next: years of slow, careful, unglamorous work.",
+   "shots": [
+    {
+     "k": "quote",
+     "text": "...was not related to the use of the CIA's enhanced interrogation techniques.",
+     "who": "Senate Intelligence Committee study, 2014",
+     "size": 56,
+     "w": 1.2
+    },
+    {
+     "k": "quote",
+     "text": "...insufficient to distinguish Abu Ahmad from many other Bin Ladin associates.",
+     "who": "CIA response, 2013",
+     "size": 56
+    },
+    {
+     "k": "photo",
+     "img": "cia_seal",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.15,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "fit": "print",
+     "grade": "cool",
+     "credit": "CIA"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c31",
+   "text": "A nickname is not a person. The hunters needed a real name, a family, a phone number. U.S. officials later said it took until about four years before the raid to learn who he really was. Pakistani officials have since named him as Ibrahim Saeed Ahmed. The nickname, al-Kuwaiti, simply means: the Kuwaiti.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "IBRAHIM SAEED AHMED",
+      "a.k.a. ABU AHMED AL-KUWAITI"
+     ],
+     "w": 1
+    },
+    {
+     "k": "photo",
+     "img": "cia_wall",
+     "kb": [
+      [
+       1.2,
+       0.3,
+       0.5
+      ],
+      [
+       1.35,
+       0.35,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "cool",
+     "credit": "CIA"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c32",
+   "text": "Even then, finding him was another matter. By every later account, he was careful. For years, he was a name without a face.",
+   "shots": [
+    {
+     "k": "clip",
+     "v": "v_raid",
+     "ss": 140.0,
+     "w": 1,
+     "label": "Representative footage",
+     "credit": "U.S. Army",
+     "grade": "bw"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c33",
+   "text": "Meanwhile, the hunt itself was losing steam. American attention and resources turned to Iraq. In late 2005, the CIA quietly closed Alec Station, the unit it had dedicated to bin Laden since 1996.",
+   "shots": [
+    {
+     "k": "timeline",
+     "items": [
+      [
+       "1996",
+       "CIA creates a unit to track bin Laden"
+      ],
+      [
+       "2001",
+       "September 11 · Tora Bora"
+      ],
+      [
+       "2003",
+       "Iraq war · KSM captured"
+      ],
+      [
+       "2005",
+       "Bin Laden unit closed"
+      ]
+     ],
+     "focus": 3,
+     "w": 1.4
+    },
+    {
+     "k": "photo",
+     "img": "cia_seal",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "fit": "print",
+     "grade": "bw",
+     "credit": "CIA"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c34",
+   "text": "And the hunt had a price. On December thirtieth, 2009, at a base in Khost, Afghanistan, the CIA met an informant it hoped would lead it to al-Qaeda's leadership. He was a double agent. He detonated a suicide vest, killing seven CIA officers and contractors, a Jordanian intelligence officer, and an Afghan driver.",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       69.5,
+       33.8,
+       200
+      ],
+      [
+       69.92,
+       33.34,
+       420
+      ]
+     ],
+     "w": 1,
+     "hl": [
+      "Afghanistan"
+     ],
+     "pins": [
+      {
+       "ll": [
+        69.92,
+        33.34
+       ],
+       "name": "Khost",
+       "sub": "December 30, 2009",
+       "at": 0.2,
+       "red": true
+      }
+     ]
+    },
+    {
+     "k": "stat",
+     "sub": "CIA officers and contractors killed at Khost",
+     "w": 1,
+     "big": "7",
+     "srcl": "CIA"
+    },
+    {
+     "k": "photo",
+     "img": "cia_wall",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.25,
+       0.5,
+       0.4
+      ]
+     ],
+     "w": 1,
+     "credit": "CIA",
+     "loc": "CIA Memorial Wall, Langley, Virginia"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c35",
+   "text": "Each of them is a star on this wall, at CIA headquarters.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "cia_wall",
+     "kb": [
+      [
+       1.6,
+       0.5,
+       0.38
+      ],
+      [
+       1.9,
+       0.5,
+       0.38
+      ]
+     ],
+     "w": 1,
+     "credit": "CIA"
+    }
+   ],
+   "tail": 1.8
+  },
+  {
+   "t": "vo",
+   "id": "c36",
+   "text": "Then, in the summer of 2010, came a break.",
+   "shots": [
+    {
+     "k": "black"
+    },
+    {
+     "k": "clip",
+     "v": "v_raid",
+     "ss": 168.0,
+     "w": 1,
+     "label": "Representative footage",
+     "credit": "U.S. Army",
+     "grade": "night"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c37",
+   "text": "According to an account later reported by The Washington Post, U.S. intelligence intercepted a phone call between al-Kuwaiti and an old friend. The friend asked what he was doing these days. His answer was vague.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "INTERCEPTED CALL · 2010",
+      "as reported by The Washington Post"
+     ],
+     "w": 1,
+     "left": true,
+     "sfx": {
+      "src": "tick",
+      "vol": 0.3
+     }
+    }
+   ]
+  },
+  {
+   "t": "hold",
+   "dur": 4.0,
+   "shots": [
+    {
+     "k": "quote",
+     "text": "I'm back with the people I was with before.",
+     "who": "Abu Ahmed al-Kuwaiti · as reported",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c38",
+   "text": "There was a pause. Then the friend said: May God facilitate.",
+   "shots": [
+    {
+     "k": "quote",
+     "text": "May God facilitate.",
+     "who": "His friend · as reported",
+     "w": 1
+    }
+   ],
+   "tail": 1.2
+  },
+  {
+   "t": "vo",
+   "id": "c39",
+   "text": "The exchange has never been officially confirmed. But to the people listening, it sounded like a man who had gone back to work at the very top.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "cia_seal",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.15,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "fit": "print",
+     "grade": "bw",
+     "credit": "CIA"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c40",
+   "text": "That summer, according to later reporting, they spotted his white Suzuki near Peshawar, noted the plate, and began to follow it. Not to a cave in the tribal areas, where everyone had been looking. To a city.",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       71.3,
+       34.0,
+       260
+      ],
+      [
+       72.4,
+       34.1,
+       200
+      ]
+     ],
+     "w": 1.6,
+     "hl": [
+      "Pakistan"
+     ],
+     "pins": [
+      {
+       "ll": [
+        71.57,
+        34.01
+       ],
+       "name": "Peshawar",
+       "at": 0.1
+      },
+      {
+       "ll": [
+        73.24,
+        34.17
+       ],
+       "name": "Abbottabad",
+       "at": 0.75,
+       "red": true
+      }
+     ],
+     "routes": [
+      {
+       "pts": [
+        [
+         71.57,
+         34.01
+        ],
+        [
+         72.0,
+         34.0
+        ],
+        [
+         72.6,
+         33.95
+        ],
+        [
+         73.0,
+         34.05
+        ],
+        [
+         73.24,
+         34.17
+        ]
+       ],
+       "at": 0.25,
+       "d": 0.5,
+       "red": true
+      }
+     ],
+     "labels": [
+      {
+       "ll": [
+        70.6,
+        33.4
+       ],
+       "text": "Tribal areas",
+       "at": 0.05,
+       "size": 22,
+       "o": 0.4
+      }
+     ],
+     "sfx": "whoosh"
+    },
+    {
+     "k": "photo",
+     "img": "cia_aerial",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.4,
+       0.46,
+       0.55
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "CIA"
+    }
+   ]
+  },
+  {
+   "t": "hold",
+   "id": "ch3",
+   "dur": 5.5,
+   "chapter": "The House in Abbottabad",
+   "shots": [
+    {
+     "k": "card",
+     "kicker": "Chapter Three",
+     "title": "The House in Abbottabad",
+     "sfx": {
+      "src": "boom_hit",
+      "vol": 0.5,
+      "at": 0.2
+     }
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c41",
+   "text": "Abbottabad is a garrison town in the green hills of northern Pakistan, about thirty-five miles north of the capital, Islamabad. It is cool in summer, and popular with retired military officers. About a mile from the courier's new home is the Pakistan Military Academy: the country's West Point.",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       73.1,
+       33.9,
+       420
+      ],
+      [
+       73.24,
+       34.15,
+       1600
+      ]
+     ],
+     "w": 1.5,
+     "hl": [
+      "Pakistan"
+     ],
+     "pins": [
+      {
+       "ll": [
+        73.05,
+        33.69
+       ],
+       "name": "Islamabad",
+       "at": 0.05,
+       "side": "l"
+      },
+      {
+       "ll": [
+        73.24,
+        34.17
+       ],
+       "name": "Abbottabad",
+       "at": 0.2,
+       "red": true
+      },
+      {
+       "ll": [
+        73.27,
+        34.205
+       ],
+       "name": "Military Academy, Kakul",
+       "at": 0.7
+      }
+     ],
+     "dist": {
+      "a": [
+       73.05,
+       33.69
+      ],
+      "b": [
+       73.24,
+       34.17
+      ],
+      "text": "≈ 35 MILES",
+      "at": 0.3,
+      "dx": 120
+     }
+    },
+    {
+     "k": "photo",
+     "img": "cia_aerial",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.15,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "CIA"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c42",
+   "text": "At the end of a narrow dirt road, at the edge of town, stood a compound unlike anything around it.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "cia_aerial_0411",
+     "kb": [
+      [
+       1.0,
+       0.75,
+       0.5
+      ],
+      [
+       1.5,
+       0.75,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "CIA",
+     "cap": "2011"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c43",
+   "text": "According to the officials who briefed reporters after the raid, it was built in 2005. It was roughly eight times larger than the other homes in the area. Its outer walls rose twelve to eighteen feet, topped with barbed wire. Two security gates guarded the way in.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "cia_aerial_0411",
+     "kb": [
+      [
+       1.0,
+       0.25,
+       0.5
+      ],
+      [
+       1.3,
+       0.25,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "CIA",
+     "cap": "2004 · before construction"
+    },
+    {
+     "k": "compound",
+     "preset": "reveal",
+     "w": 1.6,
+     "build": true,
+     "note": "RECONSTRUCTION · after DIA diagram, May 2011"
+    },
+    {
+     "k": "compound",
+     "preset": "walls",
+     "w": 1,
+     "person": true,
+     "labels": [
+      {
+       "p": [
+        10,
+        5.5,
+        20.5
+       ],
+       "text": "Walls: 12–18 feet",
+       "at": 0.25
+      }
+     ],
+     "note": "RECONSTRUCTION · person for scale"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c44",
+   "text": "The main house had three floors. Its third-floor terrace was hidden behind a seven-foot privacy wall.",
+   "shots": [
+    {
+     "k": "compound",
+     "preset": "terrace",
+     "w": 1,
+     "hl": [
+      "privacy",
+      "house3"
+     ],
+     "labels": [
+      {
+       "p": [
+        17,
+        8.5,
+        -3
+       ],
+       "text": "Seven-foot privacy wall",
+       "at": 0.2
+      }
+     ],
+     "note": "RECONSTRUCTION"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c45",
+   "text": "And then there were the things it didn't have. For a property worth about a million dollars, it had no telephone line, and no internet connection. Unlike their neighbors, the people inside didn't put their trash out for collection. They burned it.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "dia_diagram",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.4,
+       0.35,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "fit": "contain",
+     "grade": "none",
+     "credit": "Defense Intelligence Agency"
+    },
+    {
+     "k": "doc",
+     "head": [
+      "BACKGROUND BRIEFING BY SENIOR ADMINISTRATION OFFICIALS",
+      "May 2, 2011"
+     ],
+     "lines": [
+      "...the compound is valued at approximately $1 million but has no telephone or Internet service connected to it.",
+      "The brothers had no explainable source of wealth.",
+      "Unlike other residents in the area who put the trash out for collection, the residents burn their trash."
+     ],
+     "hl": [
+      {
+       "line": 0,
+       "at": 0.15,
+       "d": 0.3
+      },
+      {
+       "line": 2,
+       "at": 0.6,
+       "d": 0.25
+      }
+     ],
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.4
+      ],
+      [
+       1.35,
+       0.5,
+       0.33
+      ]
+     ],
+     "credit": "Transcript · The White House",
+     "sfx": "page"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c46",
+   "text": "One official told reporters: When we saw the compound where the brothers lived, we were shocked by what we saw.",
+   "shots": [
+    {
+     "k": "quote",
+     "text": "When we saw the compound where the brothers lived, we were shocked by what we saw.",
+     "who": "Senior administration official · May 2, 2011",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c47",
+   "text": "Officially, the house belonged to the courier and his brother, Abrar, living under false names. But the CIA counted more people than two families could explain. A third family lived there, whose size and makeup, officials said, matched the members of bin Laden's family most likely to be with him.",
+   "shots": [
+    {
+     "k": "compound",
+     "preset": "orbit",
+     "w": 1.5,
+     "hl": [
+      "house1",
+      "house2",
+      "house3"
+     ],
+     "labels": [
+      {
+       "p": [
+        10,
+        10,
+        -9
+       ],
+       "text": "Main house · third family",
+       "at": 0.3
+      },
+      {
+       "p": [
+        11,
+        4,
+        15
+       ],
+       "text": "Guest house · the courier",
+       "at": 0.55
+      }
+     ],
+     "note": "RECONSTRUCTION"
+    },
+    {
+     "k": "photo",
+     "img": "model4",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.55,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "credit": "CIA Museum"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c48",
+   "text": "From above, analysts noticed a man who walked in circles in the courtyard, day after day. He never left. They could never get a clear look at his face. They called him: the pacer.",
+   "shots": [
+    {
+     "k": "compound",
+     "preset": "top",
+     "w": 1,
+     "labels": [
+      {
+       "p": [
+        22,
+        0.5,
+        -2
+       ],
+       "text": "\"The pacer\"",
+       "at": 0.4
+      }
+     ],
+     "note": "RECONSTRUCTION"
+    },
+    {
+     "k": "photo",
+     "img": "cia_aerial_05",
+     "kb": [
+      [
+       1.3,
+       0.5,
+       0.5
+      ],
+      [
+       1.8,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "CIA"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c49",
+   "text": "The CIA watched the house for months. It never got a photograph. Never recorded a voice. Never collected a single strand of DNA. Every piece of evidence was circumstantial. A tall man. A wall too high. A family that never left.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "model3",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.3,
+       0.45,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "credit": "CIA Museum"
+    },
+    {
+     "k": "photo",
+     "img": "model1",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.6
+      ],
+      [
+       1.15,
+       0.5,
+       0.55
+      ]
+     ],
+     "w": 1,
+     "credit": "CIA Museum"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c50",
+   "text": "When the case reached the President, his advisers disagreed. CIA Director Leon Panetta put his confidence at around eighty percent. Others put it at sixty. One official, the head of the National Counterterrorism Center, put it at forty.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "panetta",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.35
+      ],
+      [
+       1.12,
+       0.5,
+       0.3
+      ]
+     ],
+     "w": 1,
+     "fit": "print",
+     "credit": "CIA",
+     "lt": [
+      "Leon Panetta",
+      "Director, CIA"
+     ]
+    },
+    {
+     "k": "timeline",
+     "items": [
+      [
+       "40%",
+       "Counterterrorism Center"
+      ],
+      [
+       "60%",
+       "CIA deputy"
+      ],
+      [
+       "80%",
+       "CIA Director"
+      ]
+     ],
+     "focus": 1
+    },
+    {
+     "k": "photo",
+     "img": "donilon",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.15,
+       0.4,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "credit": "Pete Souza / The White House"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c51",
+   "text": "The President would have to decide on odds he later called fifty-five, forty-five.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "donilon",
+     "kb": [
+      [
+       1.4,
+       0.35,
+       0.4
+      ],
+      [
+       1.6,
+       0.35,
+       0.4
+      ]
+     ],
+     "w": 1,
+     "credit": "Pete Souza / The White House"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c52",
+   "text": "There were three ways to do it. The first: bombs. Stealth bombers could flatten the compound. But that would kill the women and children inside, maybe neighbors too, and leave no body, and no proof of who had been there.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "OPTION 1",
+      "AIR STRIKE"
+     ],
+     "w": 1
+    },
+    {
+     "k": "compound",
+     "preset": "night",
+     "w": 1.6,
+     "labels": [
+      {
+       "p": [
+        10,
+        8,
+        -9
+       ],
+       "text": "No body · no proof",
+       "at": 0.3,
+       "red": true
+      }
+     ],
+     "note": "RECONSTRUCTION"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c53",
+   "text": "The second: a small, precise missile, aimed at the pacer as he walked. But one shot. If it missed, or if it wasn't him, he would be gone for good.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "OPTION 2",
+      "PRECISION STRIKE"
+     ],
+     "w": 1
+    },
+    {
+     "k": "compound",
+     "preset": "top",
+     "w": 1.4,
+     "night": true,
+     "labels": [
+      {
+       "p": [
+        22,
+        0.5,
+        -2
+       ],
+       "text": "One shot",
+       "at": 0.3,
+       "red": true
+      }
+     ],
+     "note": "RECONSTRUCTION"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c54",
+   "text": "The third: send people in. Helicopters, deep inside Pakistan, without telling the Pakistani government. If it worked, there would be proof. If it went wrong, Americans could be killed or captured, and the relationship with a nuclear-armed country could collapse overnight.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "OPTION 3",
+      "RAID"
+     ],
+     "w": 1
+    },
+    {
+     "k": "clip",
+     "v": "v_soar",
+     "ss": 33.0,
+     "w": 1.4,
+     "label": "Representative footage",
+     "credit": "U.S. Department of Defense",
+     "grade": "night"
+    },
+    {
+     "k": "map",
+     "cam": [
+      [
+       71.8,
+       34.2,
+       160
+      ],
+      [
+       72.0,
+       34.2,
+       180
+      ]
+     ],
+     "w": 1,
+     "hl": [
+      "Pakistan",
+      "Afghanistan"
+     ],
+     "pins": [
+      {
+       "ll": [
+        70.45,
+        34.43
+       ],
+       "name": "Jalalabad",
+       "at": 0.1,
+       "side": "l"
+      },
+      {
+       "ll": [
+        73.24,
+        34.17
+       ],
+       "name": "Abbottabad",
+       "at": 0.1,
+       "red": true
+      }
+     ],
+     "routes": [
+      {
+       "pts": [
+        [
+         70.45,
+         34.43
+        ],
+        [
+         71.3,
+         34.55
+        ],
+        [
+         72.3,
+         34.4
+        ],
+        [
+         73.24,
+         34.17
+        ]
+       ],
+       "at": 0.25,
+       "d": 0.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c55",
+   "text": "The raid was planned under Vice Admiral William McRaven, commander of the Joint Special Operations Command, and himself a Navy SEAL. The teams rehearsed on life-size models of the compound.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "mcraven",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.35
+      ],
+      [
+       1.12,
+       0.5,
+       0.3
+      ]
+     ],
+     "w": 1,
+     "fit": "print",
+     "credit": "U.S. Navy",
+     "lt": [
+      "Vice Adm. William McRaven",
+      "Commander, Joint Special Operations Command"
+     ]
+    },
+    {
+     "k": "clip",
+     "v": "v_sqt",
+     "ss": 71.0,
+     "w": 1,
+     "label": "Representative footage",
+     "credit": "U.S. Navy",
+     "grade": "cool"
+    },
+    {
+     "k": "photo",
+     "img": "model3",
+     "kb": [
+      [
+       1.2,
+       0.5,
+       0.55
+      ],
+      [
+       1.4,
+       0.5,
+       0.55
+      ]
+     ],
+     "w": 1,
+     "credit": "CIA Museum"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c56",
+   "text": "On Thursday, April twenty-eighth, the President met his advisers one last time and told them he would sleep on it. That night, he decided. On Friday morning, before flying to Alabama to see tornado damage, he told his team: it's a go.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "handshake",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.45,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "credit": "Pete Souza / The White House",
+     "stamp": "APRIL 29, 2011"
+    },
+    {
+     "k": "photo",
+     "img": "sit_before",
+     "kb": [
+      [
+       1.1,
+       0.5,
+       0.5
+      ],
+      [
+       1.3,
+       0.4,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "credit": "Pete Souza / The White House"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c57",
+   "text": "On Saturday night, he went to the White House Correspondents' Dinner, and told jokes, as if nothing in the world was happening.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "speech_photo",
+     "kb": [
+      [
+       1.2,
+       0.5,
+       0.5
+      ],
+      [
+       1.3,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "Pete Souza / The White House"
+    }
+   ],
+   "tail": 1.0
+  },
+  {
+   "t": "hold",
+   "id": "ch4",
+   "dur": 5.5,
+   "chapter": "Forty Minutes",
+   "shots": [
+    {
+     "k": "card",
+     "kicker": "Chapter Four",
+     "title": "Forty Minutes",
+     "sfx": {
+      "src": "boom_hit",
+      "vol": 0.5,
+      "at": 0.2
+     }
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c58",
+   "text": "Sunday, May first. Late at night in Afghanistan. Two specially modified Black Hawk helicopters lift off from Jalalabad. On board: twenty-three Navy SEALs, an interpreter, and a dog named Cairo.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "jbad",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "night",
+     "credit": "U.S. Army",
+     "loc": "Jalalabad Airfield, Afghanistan",
+     "stamp": "MAY 1, 2011 · 1:51 PM EDT"
+    },
+    {
+     "k": "clip",
+     "v": "v_soa",
+     "ss": 15.5,
+     "w": 1,
+     "label": "Representative footage",
+     "credit": "U.S. Army",
+     "grade": "night",
+     "sfx": {
+      "src": "heli",
+      "vol": 0.5,
+      "at": 0
+     }
+    },
+    {
+     "k": "stat",
+     "sub": "Navy SEALs · 1 interpreter · 1 dog",
+     "w": 1,
+     "big": "23",
+     "srcl": "Associated Press"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c59",
+   "text": "They fly east, low through the mountain valleys, into Pakistani airspace. Larger Chinook helicopters, with backup forces and fuel, are staged inside Pakistan in case something goes wrong. The flight takes about an hour and a half.",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       70.4,
+       34.4,
+       300
+      ],
+      [
+       72.5,
+       34.25,
+       230
+      ]
+     ],
+     "w": 1.6,
+     "hl": [
+      "Pakistan",
+      "Afghanistan"
+     ],
+     "pins": [
+      {
+       "ll": [
+        70.45,
+        34.43
+       ],
+       "name": "Jalalabad",
+       "at": 0.02,
+       "side": "l"
+      },
+      {
+       "ll": [
+        73.24,
+        34.17
+       ],
+       "name": "Abbottabad",
+       "at": 0.6,
+       "red": true
+      }
+     ],
+     "routes": [
+      {
+       "pts": [
+        [
+         70.45,
+         34.43
+        ],
+        [
+         71.0,
+         34.55
+        ],
+        [
+         71.6,
+         34.5
+        ],
+        [
+         72.3,
+         34.35
+        ],
+        [
+         73.24,
+         34.17
+        ]
+       ],
+       "at": 0.1,
+       "d": 0.65,
+       "red": true
+      }
+     ],
+     "labels": [
+      {
+       "ll": [
+        71.9,
+        33.6
+       ],
+       "text": "Pakistan",
+       "at": 0.2
+      }
+     ],
+     "dist": {
+      "a": [
+       70.45,
+       34.43
+      ],
+      "b": [
+       73.24,
+       34.17
+      ],
+      "text": "≈ 150 MILES",
+      "at": 0.5,
+      "dy": -60
+     },
+     "sfx": "whoosh"
+    },
+    {
+     "k": "clip",
+     "v": "v_soar",
+     "ss": 16.0,
+     "w": 1,
+     "label": "Representative footage",
+     "credit": "U.S. Department of Defense",
+     "grade": "night",
+     "sfx": {
+      "src": "heli",
+      "vol": 0.4,
+      "at": 0
+     }
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c60",
+   "text": "In Washington it's mid-afternoon. In the Situation Room, they're watching a feed from a drone circling high over Abbottabad. They can see the compound. They cannot see inside it.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "sitroom",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.12,
+       0.52,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "credit": "Pete Souza / The White House",
+     "stamp": "MAY 1, 2011 · 3:30 PM EDT"
+    },
+    {
+     "k": "compound",
+     "preset": "night",
+     "w": 1.0,
+     "note": "RECONSTRUCTION"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c61",
+   "text": "At three-thirty, Washington time, half past midnight in Abbottabad, the first Black Hawk arrives over the compound and tries to hover above the courtyard. It begins to sink.",
+   "shots": [
+    {
+     "k": "compound",
+     "preset": "night",
+     "w": 1.2,
+     "labels": [
+      {
+       "p": [
+        10,
+        9,
+        -9
+       ],
+       "text": "Main house",
+       "at": 0.2
+      }
+     ],
+     "note": "RECONSTRUCTION",
+     "stamp": "12:30 AM · ABBOTTABAD"
+    },
+    {
+     "k": "clip",
+     "v": "v_soar",
+     "ss": 36.0,
+     "w": 1,
+     "label": "Representative footage",
+     "credit": "U.S. Department of Defense",
+     "grade": "night",
+     "sfx": {
+      "src": "heli",
+      "vol": 0.5,
+      "at": 0
+     }
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c62",
+   "text": "The helicopter has lost lift. The high walls, and the warm air trapped inside them, are working against the rotors. The pilot fights it down. Its tail strikes the compound wall, and the Black Hawk comes to rest at an angle, in the dirt.",
+   "shots": [
+    {
+     "k": "clip",
+     "v": "v_soar",
+     "ss": 49.0,
+     "w": 1,
+     "label": "Representative footage",
+     "credit": "U.S. Department of Defense",
+     "grade": "night",
+     "sfx": {
+      "src": "boom1_far",
+      "vol": 0.45,
+      "at": 3.5
+     }
+    },
+    {
+     "k": "compound",
+     "preset": "night",
+     "w": 1,
+     "hl": [
+      "walls"
+     ],
+     "labels": [
+      {
+       "p": [
+        -55,
+        3.5,
+        13
+       ],
+       "text": "Walls up to 18 feet",
+       "at": 0.3
+      }
+     ],
+     "note": "RECONSTRUCTION"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c63",
+   "text": "In the room in Washington, nobody speaks. Then the word comes back. Nobody on board is hurt.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "sitroom",
+     "kb": [
+      [
+       2.0,
+       0.33,
+       0.42
+      ],
+      [
+       2.2,
+       0.33,
+       0.42
+      ]
+     ],
+     "w": 1,
+     "credit": "Pete Souza / The White House"
+    },
+    {
+     "k": "photo",
+     "img": "sitroom",
+     "kb": [
+      [
+       2.1,
+       0.75,
+       0.55
+      ],
+      [
+       2.3,
+       0.75,
+       0.55
+      ]
+     ],
+     "w": 1,
+     "credit": "Pete Souza / The White House"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c64",
+   "text": "The second helicopter, which was meant to put a team on the roof, sets down outside the walls instead. Less than a minute in, the plan is broken. What is left is training.",
+   "shots": [
+    {
+     "k": "clip",
+     "v": "v_raid",
+     "ss": 61.0,
+     "w": 1,
+     "label": "Representative footage",
+     "credit": "U.S. Army",
+     "grade": "night"
+    },
+    {
+     "k": "clip",
+     "v": "v_raid",
+     "ss": 70.0,
+     "w": 1,
+     "label": "Representative footage",
+     "credit": "U.S. Army",
+     "grade": "night"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c65",
+   "text": "The SEALs blast through walls and gates. In the guest house, the courier is killed in an exchange of fire. In the main house, his brother, Abrar, and Abrar's wife are killed. On the stairs, they shoot a young man, one of bin Laden's adult sons.",
+   "shots": [
+    {
+     "k": "compound",
+     "preset": "night",
+     "w": 1,
+     "hl": [
+      "guest"
+     ],
+     "labels": [
+      {
+       "p": [
+        11,
+        4,
+        15
+       ],
+       "text": "Guest house",
+       "at": 0.1,
+       "red": true
+      }
+     ],
+     "note": "RECONSTRUCTION"
+    },
+    {
+     "k": "compound",
+     "preset": "orbit",
+     "w": 1,
+     "night": true,
+     "hl": [
+      "house1",
+      "house2"
+     ],
+     "labels": [
+      {
+       "p": [
+        10,
+        7,
+        -9
+       ],
+       "text": "Main house",
+       "at": 0.1,
+       "red": true
+      }
+     ],
+     "note": "RECONSTRUCTION"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c66",
+   "text": "On the third floor, they find a tall man with a beard. A woman rushes toward them and is shot in the leg. The man is shot and killed. He was not armed.",
+   "shots": [
+    {
+     "k": "compound",
+     "preset": "terrace",
+     "w": 1.3,
+     "night": true,
+     "hl": [
+      "house3"
+     ],
+     "labels": [
+      {
+       "p": [
+        8.5,
+        9.5,
+        -10
+       ],
+       "text": "Third floor",
+       "at": 0.15,
+       "red": true
+      }
+     ],
+     "note": "RECONSTRUCTION",
+     "stamp": "3:39 PM EDT"
+    },
+    {
+     "k": "black"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c67",
+   "text": "Over the radio, the message goes back to McRaven in Jalalabad, and from him to CIA Director Leon Panetta, who is relaying events to the White House. Geronimo. E K I A. Enemy killed in action.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "panetta",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.35
+      ],
+      [
+       1.1,
+       0.5,
+       0.35
+      ]
+     ],
+     "w": 1,
+     "fit": "print",
+     "credit": "CIA"
+    },
+    {
+     "k": "type",
+     "lines": [
+      "GERONIMO — EKIA",
+      "enemy killed in action"
+     ],
+     "w": 1,
+     "sfx": {
+      "src": "stamp",
+      "vol": 0.4,
+      "at": 0.3
+     }
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c68",
+   "text": "The SEALs still have work to do. They sweep the house, filling bags with computers, hard drives, memory sticks and paper. The CIA would later describe the haul as the size of a small college library.",
+   "shots": [
+    {
+     "k": "clip",
+     "v": "v_raid",
+     "ss": 186.0,
+     "w": 1,
+     "label": "Representative footage",
+     "credit": "U.S. Army",
+     "grade": "night"
+    },
+    {
+     "k": "quote",
+     "text": "The size of a small college library.",
+     "who": "Tom Donilon, National Security Adviser, on the CIA's description · May 8, 2011",
+     "w": 1,
+     "size": 56
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c69",
+   "text": "Then they rig the damaged Black Hawk with explosives and destroy it, so its secrets won't be left behind. A backup helicopter comes in to carry the rest of the team. At ten past four, Washington time, about forty minutes after they arrived, they are gone.",
+   "shots": [
+    {
+     "k": "clip",
+     "v": "v_soar",
+     "ss": 1.0,
+     "w": 1,
+     "label": "Representative footage",
+     "credit": "U.S. Department of Defense",
+     "grade": "night",
+     "sfx": {
+      "src": "boom1_far",
+      "vol": 0.5,
+      "at": 1.5
+     }
+    },
+    {
+     "k": "type",
+     "lines": [
+      "4:10 PM EDT",
+      "team and materials leave Abbottabad"
+     ],
+     "w": 1
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c70",
+   "text": "Pakistan's air force scrambles fighter jets. By then, the helicopters have left Pakistani airspace.",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       72.5,
+       34.25,
+       230
+      ],
+      [
+       71.0,
+       34.4,
+       260
+      ]
+     ],
+     "w": 1,
+     "hl": [
+      "Pakistan",
+      "Afghanistan"
+     ],
+     "routes": [
+      {
+       "pts": [
+        [
+         73.24,
+         34.17
+        ],
+        [
+         72.3,
+         34.35
+        ],
+        [
+         71.6,
+         34.5
+        ],
+        [
+         71.0,
+         34.55
+        ],
+        [
+         70.45,
+         34.43
+        ]
+       ],
+       "at": 0.05,
+       "d": 0.7
+      }
+     ],
+     "pins": [
+      {
+       "ll": [
+        70.45,
+        34.43
+       ],
+       "name": "Jalalabad",
+       "sub": "5:53 PM EDT",
+       "at": 0.7,
+       "side": "l"
+      },
+      {
+       "ll": [
+        73.24,
+        34.17
+       ],
+       "name": "Abbottabad",
+       "at": 0.0,
+       "red": true
+      }
+     ]
+    }
+   ],
+   "tail": 1.0
+  },
+  {
+   "t": "hold",
+   "id": "ch5",
+   "dur": 5.5,
+   "chapter": "Justice",
+   "shots": [
+    {
+     "k": "card",
+     "kicker": "Chapter Five",
+     "title": "Justice",
+     "sfx": {
+      "src": "boom_hit",
+      "vol": 0.5,
+      "at": 0.2
+     }
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c71",
+   "text": "Back in Jalalabad, the body is laid out. Nobody has a tape measure. So a SEAL lies down next to it, to compare their heights. The FBI's wanted poster had listed bin Laden at six foot four to six foot six.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "jbad",
+     "kb": [
+      [
+       1.2,
+       0.5,
+       0.5
+      ],
+      [
+       1.35,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "night",
+     "credit": "U.S. Army"
+    },
+    {
+     "k": "photo",
+     "img": "fbi_poster",
+     "kb": [
+      [
+       1.7,
+       0.6,
+       0.72
+      ],
+      [
+       2.0,
+       0.6,
+       0.72
+      ]
+     ],
+     "w": 1,
+     "fit": "contain",
+     "credit": "FBI"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c72",
+   "text": "When the President heard, he couldn't resist. We donated a sixty-million-dollar helicopter to this operation, he said. Could we not afford to buy a tape measure?",
+   "shots": [
+    {
+     "k": "quote",
+     "text": "We donated a $60 million helicopter to this operation. Could we not afford to buy a tape measure?",
+     "who": "President Obama, as recalled by The White House",
+     "w": 1,
+     "size": 56
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c73",
+   "text": "DNA from the body was later compared with samples from bin Laden's relatives. Officials said it was a near-certain match.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "sit_after",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.15,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "credit": "Pete Souza / The White House"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c74",
+   "text": "At eleven thirty-five that night, the President walked down the long hallway of the White House, to a podium in the East Room.",
+   "shots": [
+    {
+     "k": "clip",
+     "v": "v_whtv",
+     "ss": 100.0,
+     "w": 1,
+     "credit": "White House Communications Agency / Obama Presidential Library",
+     "grade": "none",
+     "stamp": "MAY 1, 2011 · 11:35 PM EDT"
+    }
+   ]
+  },
+  {
+   "t": "sync",
+   "v": "v_speech",
+   "a": 5.1,
+   "b": 25.5,
+   "id": "sp1",
+   "shots": [
+    {
+     "k": "clip",
+     "sync": true,
+     "grade": "none",
+     "credit": "The White House",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c75",
+   "text": "Outside the White House gates, and at Ground Zero in New York, crowds gathered through the night.",
+   "shots": [
+    {
+     "k": "clip",
+     "v": "v_nyc1",
+     "ss": 0.0,
+     "w": 1,
+     "credit": "U.S. Marine Corps",
+     "grade": "none",
+     "loc": "Ground Zero, New York · May 2, 2011"
+    },
+    {
+     "k": "photo",
+     "img": "kandahar",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.15,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "fit": "print",
+     "credit": "U.S. Army",
+     "loc": "Kandahar, Afghanistan"
+    }
+   ]
+  },
+  {
+   "t": "sync",
+   "v": "v_speech",
+   "a": 435.1,
+   "b": 444.4,
+   "id": "sp2",
+   "shots": [
+    {
+     "k": "clip",
+     "sync": true,
+     "grade": "none",
+     "credit": "The White House",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c76",
+   "text": "Within a day, the body was washed, wrapped in a white sheet, and committed to the sea from the deck of the aircraft carrier USS Carl Vinson, in the North Arabian Sea. Officials said no one wanted a grave that could become a shrine.",
+   "shots": [
+    {
+     "k": "clip",
+     "v": "v_vinson",
+     "ss": 41.0,
+     "w": 1,
+     "label": "Representative footage",
+     "credit": "U.S. Navy",
+     "grade": "cool"
+    },
+    {
+     "k": "photo",
+     "img": "vinson1",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.15,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "credit": "U.S. Navy",
+     "loc": "USS Carl Vinson · Arabian Sea, April 2011"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c77",
+   "text": "In Pakistan, the raid caused fury: over the violation of the country's sovereignty, and over a question nobody could answer comfortably. How had the most wanted man on Earth lived for five or six years, about a mile from the national military academy? Pakistan denied knowing he was there.",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       73.05,
+       33.95,
+       240
+      ],
+      [
+       73.2,
+       34.12,
+       420
+      ]
+     ],
+     "w": 1.4,
+     "hl": [
+      "Pakistan"
+     ],
+     "pins": [
+      {
+       "ll": [
+        73.05,
+        33.69
+       ],
+       "name": "Islamabad",
+       "at": 0.02,
+       "side": "l"
+      },
+      {
+       "ll": [
+        73.24,
+        34.17
+       ],
+       "name": "The compound",
+       "at": 0.15,
+       "red": true,
+       "side": "l"
+      },
+      {
+       "ll": [
+        73.27,
+        34.205
+       ],
+       "name": "Military Academy, Kakul · about a mile away",
+       "at": 0.4
+      }
+     ]
+    },
+    {
+     "k": "photo",
+     "img": "cia_aerial",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.45,
+       0.55
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "CIA"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c78",
+   "text": "In February 2012, Pakistani authorities demolished the compound.",
+   "shots": [
+    {
+     "k": "compound",
+     "preset": "reveal",
+     "w": 1,
+     "note": "RECONSTRUCTION"
+    }
+   ],
+   "tail": 1.2
+  },
+  {
+   "t": "vo",
+   "id": "c79",
+   "text": "The files the SEALs carried out told the rest of the story. In 2017, the CIA released nearly four hundred and seventy thousand of them. They show a man who spent his final years writing long letters, worrying about his movement's public image, and still trying to direct it from a single house, through messages hand-carried on memory sticks. By a courier.",
+   "shots": [
+    {
+     "k": "stat",
+     "sub": "files released by the CIA from the Abbottabad raid, November 2017",
+     "w": 1,
+     "n": 470000,
+     "srcl": "CIA"
+    },
+    {
+     "k": "photo",
+     "img": "model2",
+     "kb": [
+      [
+       1.1,
+       0.5,
+       0.5
+      ],
+      [
+       1.3,
+       0.5,
+       0.6
+      ]
+     ],
+     "w": 1,
+     "credit": "CIA Museum"
+    },
+    {
+     "k": "photo",
+     "img": "model4",
+     "kb": [
+      [
+       1.3,
+       0.6,
+       0.5
+      ],
+      [
+       1.5,
+       0.6,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "credit": "CIA Museum"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c80",
+   "text": "For almost a decade, the most powerful intelligence system in the world searched for one man. It found him through another: a man most people have never heard of. A nickname in an interrogation room. A phone call. A white car on the road to Abbottabad.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "cia_wall",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.1,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "cool",
+     "credit": "CIA"
+    },
+    {
+     "k": "photo",
+     "img": "cia_aerial_0411",
+     "kb": [
+      [
+       1.2,
+       0.75,
+       0.5
+      ],
+      [
+       1.4,
+       0.75,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "CIA"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c81",
+   "text": "Bin Laden had survived by trusting no technology. Only people. In the end, it was the person he trusted most who led them to his door.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "sitroom",
+     "kb": [
+      [
+       2.3,
+       0.5,
+       0.6
+      ],
+      [
+       1.0,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "credit": "Pete Souza / The White House"
+    }
+   ],
+   "tail": 3.0
+  },
+  {
+   "t": "hold",
+   "dur": 9.0,
+   "shots": [
+    {
+     "k": "end",
+     "lines": [
+      "THE COURIER",
+      "Written, researched and edited for this channel",
+      "Archive: The White House · CIA · FBI · NASA · U.S. Department of Defense · National Archives",
+      "Full sources in the description"
+     ]
+    }
+   ],
+   "id": "end"
+  }
+ ],
+ "music": [
+  {
+   "at": "open",
+   "until": "c05",
+   "src": "drone",
+   "vol": 0.5,
+   "fin": 30
+  },
+  {
+   "at": "c05",
+   "until": "c06",
+   "src": "pulse",
+   "vol": 0.45,
+   "fin": 10,
+   "fout": 20
+  },
+  {
+   "at": "c06",
+   "until": "title",
+   "src": "m_mystery",
+   "vol": 0.28
+  },
+  {
+   "at": "title",
+   "until": "ch1",
+   "src": "theme",
+   "vol": 0.55,
+   "fin": 15
+  },
+  {
+   "at": "c08",
+   "until": "c13",
+   "src": "m_sad",
+   "vol": 0.22
+  },
+  {
+   "at": "c14",
+   "until": "c16",
+   "src": "score_b",
+   "vol": 0.2
+  },
+  {
+   "at": "c16",
+   "until": "ch2",
+   "src": "m_mystery",
+   "vol": 0.22
+  },
+  {
+   "at": "c24",
+   "until": "c36",
+   "src": "score",
+   "vol": 0.2
+  },
+  {
+   "at": "c36",
+   "until": "ch3",
+   "src": "drone",
+   "vol": 0.35
+  },
+  {
+   "at": "c41",
+   "until": "c52",
+   "src": "m_mystery",
+   "vol": 0.2
+  },
+  {
+   "at": "c52",
+   "until": "ch4",
+   "src": "score_b",
+   "vol": 0.22
+  },
+  {
+   "at": "c58",
+   "until": "c66",
+   "src": "score_c",
+   "vol": 0.26
+  },
+  {
+   "at": "c66",
+   "until": "c67",
+   "src": "pulse",
+   "vol": 0.35
+  },
+  {
+   "at": "c67",
+   "until": "ch5",
+   "src": "score",
+   "vol": 0.2
+  },
+  {
+   "at": "c71",
+   "until": "c74",
+   "src": "m_sad",
+   "vol": 0.2
+  },
+  {
+   "at": "c74",
+   "until": "c76",
+   "src": "m_majestic",
+   "vol": 0.18
+  },
+  {
+   "at": "c76",
+   "until": "end",
+   "src": "m_sad",
+   "vol": 0.22,
+   "uoff": 6
+  }
+ ],
+ "credits": {}
+}

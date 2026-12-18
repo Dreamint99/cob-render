@@ -1,0 +1,148 @@
+{
+  "id": "clinic-save-s4",
+  "kind": "short",
+  "format": "short",
+  "theme": "amadeus",
+  "date": "2026-11-05",
+  "hook": [
+    "রিসিভড ফ্রম নেই — ",
+    "ঠিক করার উপায়"
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "sub": "",
+      "vo": "রিসিভড ফ্রম নেই   ঠিক করার উপায়। চলুন দেখি কীভাবে ঠিক করবেন।",
+      "frames": 138
+    },
+    {
+      "type": "fix",
+      "fresh": true,
+      "head": "রিসিভড ফ্রম নেই",
+      "task": "রিসিভড ফ্রম নেই",
+      "setup": [
+        "AN20DECDACDXB",
+        "SS1Y1",
+        "NM1RAHMAN/KARIM MR",
+        "AP DAC 01711000000",
+        "TKOK"
+      ],
+      "wrong": {
+        "cmd": "ER",
+        "rows": [
+          {
+            "k": "err",
+            "t": "NEED RECEIVED FROM"
+          },
+          {
+            "k": "tip",
+            "t": "শেষে RF দিতে হয় — কে বুকিং চাইলেন। যেমন RF KARIM। তারপর আবার ER।"
+          }
+        ],
+        "err": true
+      },
+      "right": {
+        "cmd": "RF KARIM",
+        "rows": [
+          {
+            "t": "RF KARIM"
+          }
+        ]
+      },
+      "why": "ER-এর আগে RF KARIM দিতে হয়, কে বুকিং চাইলেন।",
+      "vo": "আজকে দেখব রিসিভড ফ্রম নেই — এই ভুলটা কেন হয়। ল্যাব প্রথমে ER চাপতে দিল না, উত্তর এল NEED RECEIVED FROM। তাই আগে RF দিতে হবে, তারপর ER।",
+      "after": {
+        "cmd": "ER",
+        "rows": [
+          {
+            "t": "RP/DACAUBLAB/DACAUBLAB            AA/SU  05NOV26/0900Z   2P2VKF",
+            "sp": [
+              [
+                41,
+                48,
+                "date"
+              ],
+              [
+                57,
+                63,
+                "loc"
+              ]
+            ]
+          },
+          {
+            "t": "  1.RAHMAN/KARIM MR",
+            "sp": [
+              [
+                2,
+                3,
+                "num"
+              ]
+            ]
+          },
+          {
+            "t": "  2 FZ 6408  Y 20DEC S DACDXB HK1  0130 0505   E0 7M8",
+            "sp": [
+              [
+                4,
+                11,
+                "fl"
+              ],
+              [
+                15,
+                20,
+                "date"
+              ],
+              [
+                23,
+                29,
+                "city"
+              ],
+              [
+                30,
+                33,
+                "ok"
+              ]
+            ]
+          },
+          {
+            "t": "  3 AP DAC 01711000000",
+            "sp": [
+              [
+                7,
+                10,
+                "city"
+              ]
+            ]
+          },
+          {
+            "t": "  4 TK OK05NOV/DACAUBLAB"
+          },
+          {
+            "t": "  5 SSR ADTK 1A TO FZ BY 08NOV 2359 DAC OTHERWISE WILL BE XLD",
+            "sp": [
+              [
+                25,
+                30,
+                "date"
+              ],
+              [
+                36,
+                39,
+                "city"
+              ]
+            ]
+          }
+        ]
+      },
+      "frames": 358
+    },
+    {
+      "type": "cta",
+      "head": "নিজে হাতে চালিয়ে শিখুন",
+      "sub": "টিকেটিং ল্যাবে আজই অনুশীলন করুন",
+      "url": "aiuniversitybd.com/gds-lab",
+      "vo": "নিজে হাতে চালিয়ে দেখতে চাইলে AI University-র টিকেটিং ল্যাবে আজই অনুশীলন করুন।",
+      "frames": 154
+    }
+  ]
+}

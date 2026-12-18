@@ -1,0 +1,518 @@
+{
+  "id": "se2-c3-1",
+  "course": "এসএসসি English 2nd Paper (Grammar)",
+  "chapter": "Adjectives",
+  "lessonNo": "পাঠ ১",
+  "title": "বিশেষণ — পরিচয়, কাজ ও তিন রূপ",
+  "next": "Comparative ও Superlative গঠনের নিয়ম",
+  "checks": [
+    [
+      "3",
+      3,
+      "Positive, Comparative, Superlative — তিনটি রূপ"
+    ],
+    [
+      "2",
+      2,
+      "বিশেষণের দুটি কাজ: noun modifier ও complement"
+    ],
+    [
+      "1",
+      1,
+      "এক syllable বিশেষণে -er যোগ (mild → milder)"
+    ]
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "ভাবো তো…",
+      "q": "একটা বাক্য: 'The mango is sweet.' — 'sweet' শব্দটা কী করছে?",
+      "stage": {
+        "zoom": 1.3,
+        "lanes": [
+          560
+        ],
+        "ground": "plain",
+        "ents": [
+          {
+            "id": "m1",
+            "kind": "box",
+            "x": 620,
+            "y": 560,
+            "w": 90,
+            "label": "আম",
+            "color": "y"
+          }
+        ]
+      },
+      "vo": "ধরো একটা আম হাতে নিলে। বললে, আমটা মিষ্টি। এই মিষ্টি শব্দটা কী করল? আমের কথা আরও একটু জানাল। আজ এই ছোট্ট শব্দটাকেই চিনব — ওর নাম বিশেষণ।",
+      "frames": 383
+    },
+    {
+      "type": "title",
+      "kicker": "এসএসসি English 2nd Paper · অধ্যায় ৩ · Adjectives",
+      "title": "বিশেষণ (Adjective)",
+      "formula": "noun → কেমন? কয়টা? কোনটা?",
+      "sub": "কাজ, তিন রূপ — একসাথে বুঝে নেব",
+      "vo": "আজকের পাঠ বিশেষণ। বিশেষণ হলো সেই শব্দ, যা noun বা pronoun-এর সম্পর্কে আরও তথ্য দেয়। মুখস্থ না করে আগে কয়েকটা বাক্য দেখি।",
+      "frames": 314
+    },
+    {
+      "type": "predict",
+      "q": "নিচের কোন শব্দটি বিশেষণ?",
+      "o": [
+        "run",
+        "beautiful",
+        "quickly"
+      ],
+      "a": 1,
+      "hold": 120,
+      "vo": "আগে নিজে বেছে নাও। run একটা ক্রিয়া, quickly একটা ক্রিয়াবিশেষণ। আর beautiful? সে কেমন সুন্দর, তা বলে — তাই বিশেষণ।",
+      "frames": 285
+    },
+    {
+      "type": "points",
+      "head": "বিশেষণ দুইভাবে কাজ করে",
+      "items": [
+        "Noun modifier — noun-এর আগে বসে: a delicious pitha",
+        "Complement — বাক্য পূর্ণ করে: The pitha is delicious",
+        "অর্থাৎ বিশেষণ noun-কে বর্ণনা করে বা বাক্যের অসম্পূর্ণতা পূরণ করে",
+        "মনে রেখো: noun-এর গুণ বলে, তাই 'কেমন?' প্রশ্নের উত্তর"
+      ],
+      "vo": "বিশেষণ দুইভাবে কাজ করে। এক, noun-এর আগে বসে তাকে বর্ণনা করে — যেমন ডেলিশাস পিঠা। দুই, বাক্যের শেষে বসে বাক্য পূর্ণ করে — যেমন পিঠাটা সুস্বাদু। দুই ক্ষেত্রেই এটা noun-এর গুণ বলে।",
+      "frames": 472
+    },
+    {
+      "type": "table",
+      "head": "বিশেষণের তিন রূপ",
+      "cols": [
+        "রূপ",
+        "কখন ব্যবহার",
+        "উদাহরণ"
+      ],
+      "rows": [
+        [
+          "Positive",
+          "তুলনা ছাড়া",
+          "The temperature is moderate."
+        ],
+        [
+          "Comparative",
+          "দুটির তুলনা",
+          "The gourds are bigger than before."
+        ],
+        [
+          "Superlative",
+          "সবচেয়ে বেশি/কম",
+          "January is the coldest month."
+        ]
+      ],
+      "hlRow": 1,
+      "note": "একই বিশেষণ তিন রূপে বদলায়",
+      "vo": "একই বিশেষণ তিন রূপে আসে। Positive মানে সাধারণ বর্ণনা — আবহাওয়া মৃদু। Comparative দুটো জিনিসের তুলনা করে — বড় আর ভালো। Superlative অনেকের মধ্যে সবচেয়ে — জানুয়ারি সবচেয়ে ঠান্ডা মাস। এই তিন রূপ চিনতে পারলেই অর্ধেক কাজ হয়ে যায়।",
+      "frames": 545
+    },
+    {
+      "type": "book",
+      "page": 22,
+      "book": "English Grammar and Composition — ৯ম-১০ম শ্রেণি",
+      "title": "Adjectives",
+      "marks": [
+        {
+          "phrase": "fantastic!",
+          "kind": "hl",
+          "c": "y",
+          "n": 1,
+          "note": "বিশেষণ — weather কেমন",
+          "at": 0.2,
+          "boxes": [
+            [
+              0.2169,
+              0.5196,
+              0.094,
+              0.0134
+            ]
+          ],
+          "score": 1.0
+        },
+        {
+          "phrase": "coldest",
+          "kind": "hl",
+          "c": "p",
+          "n": 2,
+          "note": "Superlative রূপ",
+          "at": 0.5,
+          "boxes": [
+            [
+              0.1009,
+              0.6134,
+              0.0727,
+              0.0129
+            ]
+          ],
+          "score": 1.0
+        },
+        {
+          "phrase": "delicious",
+          "kind": "circle",
+          "c": "b",
+          "note": "noun-এর আগে বসেছে",
+          "at": 0.8,
+          "boxes": [
+            [
+              0.7317,
+              0.6364,
+              0.094,
+              0.0134
+            ]
+          ],
+          "score": 1.0
+        }
+      ],
+      "vo": "তোমার English Grammar বইটা খোলো, পৃষ্ঠা বাইশ। এখানে Rima-র চিঠিতে কয়েকটা শব্দ বোল্ড করা। fantastic দেখো — আবহাওয়া কেমন, তার বর্ণনা। coldest এসেছে তিন রূপের শেষ ধাপে। delicious শব্দটা pitha-র আগে বসে তাকে বর্ণনা করছে।",
+      "frames": 514,
+      "img": "book/p27.jpg",
+      "ar": 0.7632,
+      "pdf": 27
+    },
+    {
+      "type": "mistake",
+      "head": "সাবধান!",
+      "wrong": "She is very beauty.",
+      "right": "She is very [g:beautiful].",
+      "why": "beauty noun, বিশেষণ হবে beautiful",
+      "vo": "সাবধান! অনেকে noun আর বিশেষণ গুলিয়ে ফেলে। beauty হলো সৌন্দর্য — একটা noun। বর্ণনা করতে হলে বিশেষণ beautiful লিখতে হবে।",
+      "frames": 305
+    },
+    {
+      "type": "cards",
+      "head": "শব্দ চিনে নাও",
+      "cards": [
+        {
+          "front": "moderate",
+          "sub": "মাঝারি",
+          "back": "Positive রূপ — তুলনা ছাড়া",
+          "c": "y"
+        },
+        {
+          "front": "bigger",
+          "sub": "বড়তর",
+          "back": "Comparative — দুটির তুলনা",
+          "c": "b"
+        },
+        {
+          "front": "coldest",
+          "sub": "সবচেয়ে ঠান্ডা",
+          "back": "Superlative — সর্বোচ্চ ধাপ",
+          "c": "p"
+        }
+      ],
+      "vo": "মনে রাখার জন্য তিনটা শব্দ। moderate মানে মাঝারি — সাধারণ অবস্থা। bigger মানে বড়তর — দুটির তুলনা। coldest মানে সবচেয়ে ঠান্ডা — অনেকের মধ্যে সর্বোচ্চ।",
+      "frames": 407
+    },
+    {
+      "type": "story",
+      "title": "একটি কাল্পনিক গল্প",
+      "kind": "fiction",
+      "panels": [
+        {
+          "text": "রিমা তার চিঠিতে লিখল: আজকের আবহাওয়া চমৎকার।",
+          "draw": "sun",
+          "c": "y"
+        },
+        {
+          "text": "সে বলল, পিঠা খুব সুস্বাদু।",
+          "draw": "food",
+          "c": "o"
+        },
+        {
+          "text": "শেষে দেখল, তার বাবার সবজি সবচেয়ে ভালো।",
+          "draw": "tree",
+          "c": "g"
+        }
+      ],
+      "lesson": "চমৎকার, সুস্বাদু, সবচেয়ে ভালো — তিনটাই বিশেষণ, noun-এর গুণ বলছে",
+      "lessonAt": 0.8,
+      "vo": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। রিমা চিঠি লিখছে। আবহাওয়া চমৎকার, পিঠা সুস্বাদু, বাবার সবজি সবচেয়ে ভালো। এই গল্প থেকে পাঠের কথা মিলল — প্রতিটা বিশেষণ কোনো noun-এর গুণ বলছে।",
+      "frames": 472
+    },
+    {
+      "type": "quizQ",
+      "q": "কোন বাক্যে 'strong' noun-এর আগে বসে noun modifier হিসেবে কাজ করছে?",
+      "o": [
+        "He runs strong every day.",
+        "The wind is strong today.",
+        "The strong wind is cold.",
+        "The sun shines strongly."
+      ],
+      "a": 2,
+      "hold": 150,
+      "vo": "এবার তোমার পালা। চারটা বাক্যেই strong বা তার রূপ আছে। কোনটায় সে সরাসরি noun-এর আগে বসে wind-কে বর্ণনা করছে? একটু ভেবে বেছে নাও।",
+      "frames": 301
+    },
+    {
+      "type": "quizA",
+      "q": "কোন বাক্যে 'strong' noun-এর আগে বসে noun modifier হিসেবে কাজ করছে?",
+      "o": [
+        "He runs strong every day.",
+        "The wind is strong today.",
+        "The strong wind is cold.",
+        "The sun shines strongly."
+      ],
+      "a": 2,
+      "ex": "strong, wind-এর আগে বসে তাকে বর্ণনা করছে — noun modifier।",
+      "vo": "সঠিক উত্তর গ, The strong wind is cold। এখানে strong সরাসরি wind-এর আগে বসে তাকে বর্ণনা করছে। দ্বিতীয় বাক্যে strong বাক্যের শেষে complement, আর প্রথম ও চতুর্থটিতে শব্দটা ক্রিয়ার কাজ করার জায়গায় বসেছে।",
+      "frames": 482
+    },
+    {
+      "type": "recap",
+      "items": [
+        "বিশেষণ noun বা pronoun-এর গুণ বলে",
+        "দুইভাবে কাজ: noun-এর আগে বা বাক্য পূর্ণ করে",
+        "তিন রূপ: Positive, Comparative, Superlative",
+        "তুলনার নিয়ম পরের পাঠে — এখন শুধু চেনো"
+      ],
+      "vo": "আজ শিখলাম: বিশেষণ noun-এর গুণ বলে। এটা দুইভাবে কাজ করে। আর তিনটা রূপ আছে। তুলনার নিয়ম পরের পাঠে শিখব।",
+      "frames": 266
+    },
+    {
+      "type": "outro",
+      "head": "পরের পাঠ: Comparative ও Superlative গঠনের নিয়ম",
+      "vo": "পরের পাঠে দেখব কীভাবে বিশেষণে -er, -est, more, most যোগ হয়। অনুশীলন আর এআই শিক্ষক পাবে এআই ইউনিভার্সিটি একাডেমিতে।",
+      "frames": 319
+    }
+  ],
+  "voice": "6fKdJFZHa5oCXNSVGieE",
+  "map": [
+    "বিশেষণ — পরিচয়, কাজ ও তিন রূপ",
+    "Comparative ও Superlative গঠনের নিয়ম",
+    "তুলনার ব্যবহার — than",
+    "তুলনা — than, as…as",
+    "Superlative — ব্যবহার ও অনুশীলন"
+  ],
+  "no": 1,
+  "page": {
+    "lede": "এই পাঠ শেষে তুমি বিশেষণ চিনবে, তার দুটি কাজ আর তিন রূপ বলতে পারবে।",
+    "explain": [
+      "বিশেষণ হলো সেই শব্দ, যা noun বা pronoun-এর সম্পর্কে তথ্য দেয় — কেমন, কয়টা, কোনটা।",
+      "বিশেষণ দুইভাবে কাজ করে: noun-এর আগে বসে modifier হিসেবে, অথবা বাক্য পূর্ণ করে complement হিসেবে।",
+      "একই বিশেষণ তিন রূপে ব্যবহার হয় — Positive, Comparative, Superlative।",
+      "বইয়ের চিঠিতে late, humid, strong, delicious — এগুলো সবই বিশেষণ।"
+    ],
+    "terms": [
+      {
+        "t": "Adjective (বিশেষণ)",
+        "d": "noun বা pronoun-এর গুণ, অবস্থা বা সংখ্যা বোঝায়।"
+      },
+      {
+        "t": "Noun modifier",
+        "d": "noun-এর আগে বসে তাকে বর্ণনা করে।"
+      },
+      {
+        "t": "Complement",
+        "d": "বাক্যের শেষে বসে বাক্যকে অর্থপূর্ণ ও সম্পূর্ণ করে।"
+      },
+      {
+        "t": "Positive",
+        "d": "তুলনা ছাড়া বিশেষণের মূল রূপ।"
+      }
+    ],
+    "formulas": [],
+    "examples": [
+      {
+        "q": "'The temperature is moderate.' — moderate কী করছে?",
+        "steps": [
+          "temperature একটা noun",
+          "moderate তার অবস্থা বলছে",
+          "বাক্যের শেষে বসে complement হিসেবে কাজ করছে"
+        ],
+        "ans": "moderate একটি বিশেষণ, complement হিসেবে কাজ করছে।"
+      },
+      {
+        "q": "'a delicious pitha' — delicious কী করছে?",
+        "steps": [
+          "pitha একটা noun",
+          "delicious তার আগে বসেছে",
+          "এটি noun modifier"
+        ],
+        "ans": "delicious একটি বিশেষণ, noun modifier হিসেবে কাজ করছে।"
+      }
+    ],
+    "tips": [
+      "noun আর বিশেষণ গুলিয়ো না: beauty (noun) — beautiful (adjective)।",
+      "বাক্যে 'কেমন?' প্রশ্ন করে উত্তর পেলে সেটা প্রায়ই বিশেষণ।",
+      "তিন রূপ মনে রাখতে: সাধারণ → তুলনা → সবচেয়ে।"
+    ],
+    "story": {
+      "title": "একটি কাল্পনিক গল্প",
+      "kind": "fiction",
+      "text": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। রিমা তার বন্ধুকে চিঠি লিখছে। সে লিখল, আবহাওয়া চমৎকার, শীতের সকালটা আরামদায়ক। তারপর লিখল, মায়ের বানানো পিঠা খুব সুস্বাদু। শেষে সে লিখল, বাবার সবজির বাগানে এবার সবচেয়ে ভালো ফল ফলেছে। চিঠির প্রতিটা গুণবাচক শব্দ — চমৎকার, আরামদায়ক, সুস্বাদু, ভালো — এগুলোই বিশেষণ, যারা noun-এর গুণ বলে।",
+      "lesson": "চমৎকার, সুস্বাদু, সবচেয়ে ভালো — এগুলো বিশেষণ, noun-এর গুণ বলে।",
+      "source": ""
+    },
+    "mcq": [
+      {
+        "q": "কোন শব্দটি বিশেষণ?",
+        "o": [
+          "quickly",
+          "beautiful",
+          "run",
+          "happiness"
+        ],
+        "a": 1,
+        "ex": "beautiful কেমন তা বলে, তাই বিশেষণ।"
+      },
+      {
+        "q": "'Many foreigners like winter.' — Many কী?",
+        "o": [
+          "Noun",
+          "Verb",
+          "Adjective",
+          "Adverb"
+        ],
+        "a": 2,
+        "ex": "Many foreigners-এর আগে বসে foreigners-কে বর্ণনা করছে — বিশেষণ।"
+      },
+      {
+        "q": "বিশেষণের তিন রূপ কোনটি?",
+        "o": [
+          "Present, Past, Future",
+          "Positive, Comparative, Superlative",
+          "Singular, Plural, Common",
+          "Active, Passive, Neuter"
+        ],
+        "a": 1,
+        "ex": "বিশেষণের তিন রূপ: Positive, Comparative, Superlative।"
+      },
+      {
+        "q": "কোন বাক্যে বিশেষণ complement হিসেবে কাজ করছে?",
+        "o": [
+          "The gourds are bigger.",
+          "He runs fast.",
+          "She reads books.",
+          "They come today."
+        ],
+        "a": 0,
+        "ex": "bigger বাক্যের শেষে বসে বাক্য পূর্ণ করছে।"
+      }
+    ],
+    "multi": [
+      {
+        "stmts": [
+          "Adjective noun বা pronoun-এর গুণ বলে",
+          "Adjective কেবল noun-এর আগে বসতে পারে",
+          "Adjective বাক্যের শেষে complement হতে পারে"
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও ii",
+          "i ও iii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "a": 1,
+        "ex": "i সঠিক, ii ভুল (complement হিসেবেও বসে), iii সঠিক।"
+      },
+      {
+        "stmts": [
+          "Positive রূপ তুলনা ছাড়া ব্যবহৃত হয়",
+          "Comparative দুটির তুলনা করে",
+          "Superlative দুটির তুলনা করে"
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও ii",
+          "i ও iii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "a": 0,
+        "ex": "i ও ii সঠিক; iii ভুল — দুটির তুলনা Comparative করে, Superlative অনেকের মধ্যে সর্বোচ্চ বোঝায়।"
+      }
+    ],
+    "shared": {
+      "stem": "Rima লিখেছে: 'The weather is fantastic. It is moderate and not humid. January is the coldest month in Bangladesh.'",
+      "items": [
+        {
+          "q": "বাক্যে fantastic কোন ধরনের শব্দ?",
+          "o": [
+            "Noun",
+            "Adjective",
+            "Verb",
+            "Preposition"
+          ],
+          "a": 1,
+          "ex": "fantastic আবহাওয়া কেমন তা বলে — বিশেষণ।"
+        },
+        {
+          "q": "coldest শব্দটি কোন রূপে?",
+          "o": [
+            "Positive",
+            "Comparative",
+            "Superlative",
+            "Noun"
+          ],
+          "a": 2,
+          "ex": "সবচেয়ে ঠান্ডা — অনেকের মধ্যে সর্বোচ্চ, তাই Superlative।"
+        }
+      ]
+    },
+    "cq": {
+      "stem": "রহিম ও করিম দুই বন্ধু। রহিম বলল, তার নতুন বইটি খুব সুন্দর এবং পুরনো বইয়ের চেয়ে দামি। করিম বলল, তার সাইকেলটি সবচেয়ে দ্রুতগামী।",
+      "parts": [
+        {
+          "k": "ক",
+          "q": "বিশেষণ কী? একটি উদাহরণ দাও।",
+          "marks": 1,
+          "ans": "বিশেষণ হলো noun বা pronoun-এর গুণ বলে। যেমন: beautiful।"
+        },
+        {
+          "k": "খ",
+          "q": "উদ্দীপক থেকে একটি বিশেষণ চিহ্নিত করে তার কাজ ব্যাখ্যা করো।",
+          "marks": 2,
+          "ans": "'সুন্দর' বিশেষণ, বইয়ের গুণ বর্ণনা করছে। এটি noun-এর আগে বসে noun modifier হিসেবে কাজ করছে।"
+        },
+        {
+          "k": "গ",
+          "q": "উদ্দীপকের 'দামি' বিশেষণটির রূপ কী? বাক্যে ব্যবহার করে দেখাও।",
+          "marks": 3,
+          "ans": "'দামি' তুলনামূলক রূপ, Comparative। যেমন: My book is more expensive than the old one।"
+        },
+        {
+          "k": "ঘ",
+          "q": "উদ্দীপকের দুটি বিশেষণের রূপের তুলনা করে মতামত দাও।",
+          "marks": 4,
+          "ans": "'সুন্দর' Positive, 'দামি' Comparative, 'দ্রুতগামী' Superlative। প্রথমটি সাধারণ গুণ, দ্বিতীয়টি দুইয়ের তুলনা, তৃতীয়টি সর্বোচ্চ। তিন রূপই একই বিশেষণের বিভিন্ন স্তর বোঝায়।"
+        }
+      ]
+    },
+    "diag": [
+      {
+        "q": "নিচের কোনটি বিশেষণ নয়?",
+        "o": [
+          "happy",
+          "quick",
+          "run",
+          "clean"
+        ],
+        "a": 2,
+        "ex": "run একটি ক্রিয়া।"
+      },
+      {
+        "q": "বিশেষণের কাজ কোনটি?",
+        "o": [
+          "ক্রিয়ার কাজ বলা",
+          "noun-এর গুণ বলা",
+          "বাক্যের সময় বলা",
+          "শব্দ যুক্ত করা"
+        ],
+        "a": 1,
+        "ex": "বিশেষণ noun বা pronoun-এর গুণ বর্ণনা করে।"
+      }
+    ]
+  },
+  "review": {
+    "checks_failed": [],
+    "blind": []
+  }
+}

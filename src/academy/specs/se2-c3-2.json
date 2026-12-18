@@ -1,0 +1,509 @@
+{
+  "id": "se2-c3-2",
+  "course": "এসএসসি English 2nd Paper (Grammar)",
+  "chapter": "Adjectives",
+  "lessonNo": "পাঠ ২",
+  "title": "Comparative ও Superlative গঠনের নিয়ম",
+  "next": "তুলনার ব্যবহার — than ও Activity 1-3",
+  "checks": [],
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "ভাবো তো…",
+      "q": "একজন বলে 'gooder', আরেকজন বলে 'better' — কোনটা ঠিক?",
+      "stage": {
+        "zoom": 1.35,
+        "lanes": [
+          560
+        ],
+        "ground": "plain",
+        "ents": [
+          {
+            "id": "p1",
+            "kind": "person",
+            "x": 520,
+            "y": 560,
+            "label": "রিমা"
+          },
+          {
+            "id": "p2",
+            "kind": "person",
+            "x": 1000,
+            "y": 560,
+            "label": "করিম"
+          }
+        ]
+      },
+      "vo": "দুজন বন্ধু একই প্রশ্ন নিয়ে তর্ক করছে। একজন বলছে gooder, আরেকজন বলছে better। কে ঠিক? আজ নিজেই বের করব, কীভাবে বিশেষণের তুলনামূলক আর সর্বোচ্চ রূপ বানাতে হয়।",
+      "frames": 389
+    },
+    {
+      "type": "title",
+      "kicker": "এসএসসি English Grammar · অধ্যায় ৩ · Adjectives",
+      "title": "Comparative ও Superlative গঠন",
+      "formula": "Positive → Comparative → Superlative",
+      "sub": "নিয়মগুলো চাবির মতো — একবার বুঝলে সব শব্দে খাটবে",
+      "vo": "আজকের পাঠ, বিশেষণের তুলনামূলক আর সর্বোচ্চ রূপ গঠনের নিয়ম। মনে রেখো, তিনটি রূপ — মূল, তুলনামূলক, সর্বোচ্চ।",
+      "frames": 301
+    },
+    {
+      "type": "predict",
+      "q": "'mild' শব্দের তুলনামূলক রূপ কোনটি?",
+      "o": [
+        "mild more",
+        "milder",
+        "mildest"
+      ],
+      "a": 1,
+      "hold": 120,
+      "vo": "আগে নিজে অনুমান করো। mild-এর তুলনামূলক রূপ কী হবে? মনে মনে একটা বেছে নাও।",
+      "frames": 174
+    },
+    {
+      "type": "table",
+      "head": "এক-সিলেবলের বিশেষণ",
+      "cols": [
+        "Positive",
+        "Comparative",
+        "Superlative",
+        "নিয়ম"
+      ],
+      "rows": [
+        [
+          "mild",
+          "milder",
+          "mildest",
+          "শেষে -er / -est"
+        ],
+        [
+          "big",
+          "bigger",
+          "biggest",
+          "শেষ বর্ণ দ্বিগুণ + -er / -est"
+        ],
+        [
+          "nice",
+          "nicer",
+          "nicest",
+          "-e থাকলে শুধু -r / -st"
+        ]
+      ],
+      "hlRow": 1,
+      "note": "big-এ একটা স্বরবর্ণ আর একটা ব্যঞ্জনবর্ণ — তাই g দ্বিগুণ",
+      "vo": "দেখো, mild-এ শেষে সরাসরি er আর est বসল। big-এ শেষের g দ্বিগুণ হয়ে bigger আর biggest। আর nice-এর শেষে e আছে, তাই শুধু r আর st যোগ হয়।",
+      "frames": 400
+    },
+    {
+      "type": "table",
+      "head": "দুই বা তার বেশি সিলেবলের বিশেষণ",
+      "cols": [
+        "Positive",
+        "Comparative",
+        "Superlative",
+        "নিয়ম"
+      ],
+      "rows": [
+        [
+          "interesting",
+          "more interesting",
+          "most interesting",
+          "আগে more / most"
+        ],
+        [
+          "dirty",
+          "dirtier",
+          "dirtiest",
+          "y → ier / iest"
+        ]
+      ],
+      "hlCol": 3,
+      "note": "y-এ শেষ হলে y বদলে ier আর iest",
+      "vo": "দীর্ঘ শব্দ, যেমন interesting-এর আগে বসে more আর most। আর y-তে শেষ হওয়া শব্দ, যেমন dirty — y সরে গিয়ে ier আর iest আসে।",
+      "frames": 364
+    },
+    {
+      "type": "book",
+      "page": 24,
+      "book": "English Grammar (৯ম-১০ম)",
+      "title": "Adjectives",
+      "marks": [
+        {
+          "phrase": "by changing y to –ier",
+          "kind": "hl",
+          "c": "y",
+          "note": "y সরে গিয়ে ier বসে",
+          "n": 1,
+          "at": 0.35,
+          "boxes": [
+            [
+              0.3505,
+              0.6182,
+              0.2132,
+              0.0167
+            ]
+          ],
+          "score": 1.0
+        },
+        {
+          "phrase": "irregular adjectives",
+          "kind": "circle",
+          "c": "r",
+          "note": "নিয়ম মানে না — মুখস্থ",
+          "n": 2,
+          "at": 0.7,
+          "boxes": [
+            [
+              0.1737,
+              0.7995,
+              0.1962,
+              0.0167
+            ]
+          ],
+          "score": 1.0
+        }
+      ],
+      "vo": "তোমার English Grammar বইটা খোলো, পৃষ্ঠা 24। এখানে y-তে শেষ হওয়া শব্দের নিয়মটা হলুদ করা। y সরে গিয়ে ier বসে। আর এই লাইনটা দেখো, irregular adjectives। এগুলো কোনো নিয়ম মানে না, তাই আলাদা করে মুখস্থ করতে হয়।",
+      "frames": 491,
+      "img": "book/p29.jpg",
+      "ar": 0.7632,
+      "pdf": 29
+    },
+    {
+      "type": "cards",
+      "head": "অনিয়মিত বিশেষণ — মুখস্থ করো",
+      "cards": [
+        {
+          "front": "good",
+          "sub": "ভালো",
+          "back": "better → best",
+          "c": "g"
+        },
+        {
+          "front": "bad",
+          "sub": "খারাপ",
+          "back": "worse → worst",
+          "c": "p"
+        },
+        {
+          "front": "far",
+          "sub": "দূর",
+          "back": "farther → farthest",
+          "c": "b"
+        }
+      ],
+      "vo": "কিছু শব্দ কোনো নিয়ম মানে না। good, bad, far — এগুলো আলাদা করে মুখস্থ করতে হয়। good থেকে better আর best, bad থেকে worse আর worst।",
+      "frames": 344
+    },
+    {
+      "type": "mistake",
+      "head": "সাবধান!",
+      "wrong": "good → gooder",
+      "right": "good → better",
+      "why": "good একটা অনিয়মিত বিশেষণ; তার নিজস্ব রূপ আছে",
+      "vo": "অনেকে good-এর সাথে নিয়ম মিলিয়ে er যোগ করে gooder লেখে। এটা ভুল। good অনিয়মিত, তাই এর তুলনামূলক রূপ better।",
+      "frames": 277
+    },
+    {
+      "type": "memory",
+      "head": "মনে রাখার চাবি",
+      "big": "e থাকলে r-st, y থাকলে ier-iest",
+      "lines": [
+        "এক সিলেবল → er / est",
+        "দুই বা বেশি সিলেবল → more / most"
+      ],
+      "vo": "একটা সহজ চাবি। এক সিলেবলের শব্দে er আর est। দীর্ঘ শব্দে more আর most। শেষে e থাকলে শুধু r আর st, y থাকলে ier আর iest।",
+      "frames": 421
+    },
+    {
+      "type": "story",
+      "title": "রাকিব আর সুমির রচনা",
+      "kind": "fiction",
+      "panels": [
+        {
+          "text": "রাকিব আর সুমি দুজনেই ক্লাসে সেরা রচনা লিখতে চায়।",
+          "draw": "person"
+        },
+        {
+          "text": "রাকিব বলল, আমার রচনা তোমারটার চেয়ে better।",
+          "draw": "book",
+          "c": "g"
+        },
+        {
+          "text": "সুমি বলল, বিচারক ঠিক করবেন কোনটা best।",
+          "draw": "star",
+          "c": "y"
+        }
+      ],
+      "lesson": "good-এর তুলনামূলক better, সর্বোচ্চ best — এগুলো নিয়মে চলে না, আলাদা করে মনে রাখতে হয়",
+      "lessonAt": 0.8,
+      "vo": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। এটা একটা কাল্পনিক গল্প, বানানো। রাকিব আর সুমি দুজনেই ক্লাসে সেরা রচনা লিখতে চায়। গল্পের শেষে এই কথাটাই মাথায় রেখো: good-এর তুলনামূলক better, সর্বোচ্চ best, এগুলো নিয়মে চলে না।",
+      "frames": 536
+    },
+    {
+      "type": "quizQ",
+      "q": "সঠিক সর্বোচ্চ রূপ কোনটি? (fat → ?)",
+      "o": [
+        "fatest",
+        "fattest",
+        "fatter",
+        "most fat"
+      ],
+      "a": 1,
+      "hold": 150,
+      "vo": "এবার তোমার পালা। fat শব্দের সর্বোচ্চ রূপ কী? শেষের বর্ণটা মনে রেখো।",
+      "frames": 160
+    },
+    {
+      "type": "quizA",
+      "q": "সঠিক সর্বোচ্চ রূপ কোনটি? (fat → ?)",
+      "o": [
+        "fatest",
+        "fattest",
+        "fatter",
+        "most fat"
+      ],
+      "a": 1,
+      "ex": "fat — এক সিলেবল, শেষে স্বর ও ব্যঞ্জন; t দ্বিগুণ হয়ে fattest",
+      "vo": "সঠিক উত্তর খ, fattest। fat-এর শেষে একটা স্বর আর একটা ব্যঞ্জন, তাই t দ্বিগুণ হয়ে est যোগ হয়। fatest লিখলে t দ্বিগুণ হয় না।",
+      "frames": 328
+    },
+    {
+      "type": "recap",
+      "items": [
+        "এক সিলেবল: -er / -est (e থাকলে -r / -st)",
+        "স্বর+ব্যঞ্জনে শেষ: ব্যঞ্জন দ্বিগুণ + -er / -est",
+        "দীর্ঘ শব্দ: more / most",
+        "y → ier / iest; good, bad, far অনিয়মিত"
+      ],
+      "vo": "আজ শিখলাম: এক সিলেবলে er আর est, দীর্ঘ শব্দে more আর most। y থাকলে ier আর iest। আর good, bad, far আলাদা করে মনে রাখতে হয়।",
+      "frames": 391
+    },
+    {
+      "type": "outro",
+      "head": "পরের পাঠ: তুলনার ব্যবহার — than",
+      "vo": "পরের পাঠে দেখব, দুটো জিনিস তুলনা করতে than কীভাবে বসে। অনুশীলনের জন্য এআই ইউনিভার্সিটি একাডেমিতে এসো।",
+      "frames": 253
+    }
+  ],
+  "page": {
+    "lede": "এই পাঠ শেষে তুমি বিশেষণের তুলনামূলক ও সর্বোচ্চ রূপ সঠিকভাবে গঠন করতে পারবে।",
+    "explain": [
+      "বিশেষণের তিনটি রূপ আছে — Positive (মূল), Comparative (দুটির তুলনা), Superlative (তিন বা তার বেশির মধ্যে সবচেয়ে বেশি বা কম)।",
+      "শব্দের সিলেবল ও শেষের বর্ণ দেখে ঠিক করা হয় কোন নিয়ম খাটবে। এক সিলেবলে er/est, দীর্ঘ শব্দে more/most।",
+      "y-তে শেষ হওয়া শব্দে y সরে গিয়ে ier/iest বসে। কিছু শব্দ নিয়ম মানে না — তাদের রূপ মুখস্থ করতে হয়।"
+    ],
+    "terms": [
+      {
+        "t": "Comparative",
+        "d": "দুটি জিনিস বা ব্যক্তির মধ্যে তুলনা বোঝাতে বিশেষণের যে রূপ ব্যবহৃত হয়।"
+      },
+      {
+        "t": "Superlative",
+        "d": "তিন বা তার বেশি জিনিসের মধ্যে সবচেয়ে বেশি গুণ বোঝাতে বিশেষণের রূপ।"
+      },
+      {
+        "t": "Irregular adjective",
+        "d": "যে বিশেষণ নিয়মে চলে না, যেমন good — better, best।"
+      }
+    ],
+    "formulas": [
+      "এক সিলেবল: + er / + est",
+      "দীর্ঘ শব্দ: more + বিশেষণ / most + বিশেষণ"
+    ],
+    "examples": [
+      {
+        "q": "tall-এর তুলনামূলক ও সর্বোচ্চ রূপ লেখো।",
+        "steps": [
+          "tall এক সিলেবল, শেষে ব্যঞ্জন",
+          "তুলনামূলক: taller",
+          "সর্বোচ্চ: tallest"
+        ],
+        "ans": "taller, tallest"
+      },
+      {
+        "q": "happy-এর তুলনামূলক রূপ লেখো।",
+        "steps": [
+          "happy-তে শেষে y আছে",
+          "y → ier",
+          "happier"
+        ],
+        "ans": "happier"
+      }
+    ],
+    "tips": [
+      "good, bad, far-এর রূপ নিয়ম দিয়ে বানানো যায় না — মুখস্থ করো।",
+      "interesting-এর মতো দীর্ঘ শব্দে er/est যোগ করো না; more/most বসাও।"
+    ],
+    "story": {
+      "title": "রাকিব আর সুমির রচনা",
+      "kind": "fiction",
+      "text": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। এটা একটা কাল্পনিক গল্প, বানানো। রাকিব আর সুমি দুজনেই ক্লাসে সবচেয়ে ভালো রচনা লিখতে চায়। একদিন রাকিব বলল, আমার রচনা তোমারটার চেয়ে better। সুমি হেসে বলল, ঠিক আছে, তবে শিক্ষক বলবেন কোনটা best। রাকিব ভাবল, good শব্দটার রূপ তো নিয়মে বানানো যায় না, সে তো better আর best-ই বলে। দুজন মিলে বিষয়টা খাতায় লিখে রাখল। শেষে দেখা গেল, দুজনেরই লেখার উন্নতি হয়েছে, আর তারা বুঝল অনিয়মিত শব্দ মুখস্থ করাই ভালো।",
+      "lesson": "good-এর তুলনামূলক better, সর্বোচ্চ best — অনিয়মিত রূপ মনে রাখার দরকার।",
+      "source": ""
+    },
+    "mcq": [
+      {
+        "q": "'hot'-এর তুলনামূলক রূপ কোনটি?",
+        "o": [
+          "hoter",
+          "hotter",
+          "more hot",
+          "hottest"
+        ],
+        "a": 1,
+        "ex": "hot এক সিলেবল, শেষে স্বর+ব্যঞ্জন — t দ্বিগুণ + er"
+      },
+      {
+        "q": "'beautiful'-এর সর্বোচ্চ রূপ কোনটি?",
+        "o": [
+          "beautifulest",
+          "beautifullest",
+          "more beautiful",
+          "most beautiful"
+        ],
+        "a": 3,
+        "ex": "দীর্ঘ শব্দে সর্বোচ্চ রূপে most বসে"
+      },
+      {
+        "q": "'easy'-এর সর্বোচ্চ রূপ কোনটি?",
+        "o": [
+          "easyest",
+          "easier",
+          "easiest",
+          "most easy"
+        ],
+        "a": 2,
+        "ex": "y বদলে iest — easiest"
+      },
+      {
+        "q": "'far'-এর তুলনামূলক রূপ কোনটি?",
+        "o": [
+          "farther",
+          "farer",
+          "more far",
+          "farest"
+        ],
+        "a": 0,
+        "ex": "far অনিয়মিত — farther, farthest"
+      }
+    ],
+    "multi": [
+      {
+        "stmts": [
+          "'nice' শব্দের তুলনামূলক রূপ nicer",
+          "'bad' শব্দের তুলনামূলক রূপ badder",
+          "'big' শব্দের সর্বোচ্চ রূপ biggest"
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও ii",
+          "i ও iii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "a": 1,
+        "ex": "bad অনিয়মিত — worse, worst; তাই ii ভুল"
+      },
+      {
+        "stmts": [
+          "'dirty' শব্দের তুলনামূলক রূপ interestinger",
+          "'good' শব্দের তুলনামূলক রূপ better",
+          "'big' শব্দের সর্বোচ্চ রূপ biggest"
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও ii",
+          "i ও iii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "a": 2,
+        "ex": "dirty-এর রূপ dirtier, তাই i ভুল; better ও biggest সঠিক"
+      }
+    ],
+    "shared": {
+      "stem": "Rima ও Karim দুজনেই একটা নতুন বই পড়েছে। Rima বলল, বইটা খুব interesting। Karim বলল, তার আগের বইটা এর চেয়ে boring ছিল, আর এটা সবচেয়ে মজার।",
+      "items": [
+        {
+          "q": "'interesting'-এর তুলনামূলক রূপ কোনটি?",
+          "o": [
+            "interestinger",
+            "more interesting",
+            "most interesting",
+            "interesting"
+          ],
+          "a": 1,
+          "ex": "দীর্ঘ শব্দে তুলনামূলক রূপ হয় more দিয়ে"
+        },
+        {
+          "q": "'boring'-এর সর্বোচ্চ রূপ কোনটি?",
+          "o": [
+            "most boring",
+            "boringest",
+            "more boring",
+            "boringer"
+          ],
+          "a": 0,
+          "ex": "দীর্ঘ শব্দে সর্বোচ্চ রূপ হয় most দিয়ে"
+        }
+      ]
+    },
+    "cq": {
+      "stem": "একটি স্কুলের বার্ষিক প্রতিবেদনে লেখা হয়েছে, এ বছর দশম শ্রেণির ছাত্রছাত্রীদের ফলাফল আগের বছরের চেয়ে ভালো। রাহুল এই শ্রেণির সবচেয়ে ভালো ছাত্র। তার পড়ার সময় বেশি, আর শিক্ষকরা বলেন তার লেখা সবচেয়ে সুন্দর।",
+      "parts": [
+        {
+          "k": "ক",
+          "q": "good-এর তুলনামূলক রূপ লেখো।",
+          "marks": 1,
+          "ans": "better"
+        },
+        {
+          "k": "খ",
+          "q": "'beautiful' শব্দের তুলনামূলক ও সর্বোচ্চ রূপ লেখো।",
+          "marks": 2,
+          "ans": "more beautiful, most beautiful"
+        },
+        {
+          "k": "গ",
+          "q": "'big' ও 'interesting' শব্দ দুটির তুলনামূলক রূপ লিখে বাক্য গঠন করো।",
+          "marks": 3,
+          "ans": "bigger (এক সিলেবল, g দ্বিগুণ); more interesting (দীর্ঘ শব্দ)। বাক্য: This book is more interesting than that one."
+        },
+        {
+          "k": "ঘ",
+          "q": "রাহুল ও অন্য একজন ছাত্রের মধ্যে তুলনা করে সর্বোচ্চ রূপ ব্যবহার করে তিনটি বাক্য লেখো এবং যুক্তি দাও।",
+          "marks": 4,
+          "ans": "তিন বা বেশি জিনিসের মধ্যে সর্বোচ্চ রূপ ব্যবহার করতে হয়। যেমন: Rahul is the best student in the class। যুক্তি: শিক্ষকের মূল্যায়ন ও ফলাফল দেখে সিদ্ধান্ত নেওয়া হয়েছে।"
+        }
+      ]
+    },
+    "diag": [
+      {
+        "q": "'fat'-এর তুলনামূলক রূপ কোনটি?",
+        "o": [
+          "fater",
+          "fatter",
+          "more fat",
+          "fattest"
+        ],
+        "a": 1,
+        "ex": "t দ্বিগুণ + er"
+      },
+      {
+        "q": "'funny'-এর সর্বোচ্চ রূপ কোনটি?",
+        "o": [
+          "funnyest",
+          "most funny",
+          "funniest",
+          "funnier"
+        ],
+        "a": 2,
+        "ex": "y → iest"
+      }
+    ]
+  },
+  "review": {
+    "checks_failed": [],
+    "blind": []
+  }
+}

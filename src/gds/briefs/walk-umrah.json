@@ -1,0 +1,80 @@
+{
+  "id": "walk-umrah",
+  "kind": "walkthrough",
+  "theme": "amadeus",
+  "title": "ওমরাহ যাত্রী: স্বামী-স্ত্রীর জেদ্দা রিটার্ন বুকিং",
+  "goal": "ওমরাহ যাত্রী দম্পতির ঢাকা–জেদ্দা–ঢাকা বুকিং: দুজনের নাম, DOCS, হুইলচেয়ার অনুরোধ, টিকিট",
+  "receipt": true,
+  "parts": [
+    {
+      "task": "ঢাকা ⇄ জেদ্দা · ২ জন",
+      "steps": [
+        {
+          "cmd": "AN20DECDACJED",
+          "note": "যাওয়ার ফ্লাইট"
+        },
+        {
+          "cmd": "SS2Y1",
+          "note": "২টা সিট"
+        },
+        {
+          "cmd": "AN10JANJEDDAC",
+          "note": "ফেরার ফ্লাইট"
+        },
+        {
+          "cmd": "SS2Y1",
+          "note": "ফেরার ২টা সিট"
+        },
+        {
+          "cmd": "NM1UDDIN/ABDUL MR",
+          "note": "স্বামী"
+        },
+        {
+          "cmd": "NM1UDDIN/RAHIMA MRS",
+          "note": "স্ত্রী"
+        },
+        {
+          "cmd": "AP DAC 01711000000",
+          "note": "ফোন"
+        },
+        {
+          "cmd": "SR WCHR/P2",
+          "note": "বয়স্ক যাত্রীর হুইলচেয়ার"
+        },
+        {
+          "cmd": "TKOK",
+          "note": "টিকেটিং"
+        },
+        {
+          "cmd": "RF ABDUL",
+          "note": "রিসিভড ফ্রম"
+        },
+        {
+          "cmd": "ER",
+          "note": "PNR সেভ"
+        }
+      ]
+    },
+    {
+      "task": "ভাড়া, পেমেন্ট ও টিকিট",
+      "steps": [
+        {
+          "cmd": "FXP",
+          "note": "দুজনের ভাড়া"
+        },
+        {
+          "cmd": "FPCASH",
+          "note": "পেমেন্ট"
+        },
+        {
+          "cmd": "ER",
+          "note": "সেভ"
+        },
+        {
+          "cmd": "TTP",
+          "note": "দুটো টিকিট"
+        }
+      ]
+    }
+  ]
+}

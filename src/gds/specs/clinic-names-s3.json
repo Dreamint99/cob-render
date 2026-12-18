@@ -1,0 +1,132 @@
+{
+  "id": "clinic-names-s3",
+  "kind": "short",
+  "format": "short",
+  "theme": "amadeus",
+  "date": "2026-11-05",
+  "hook": [
+    "নাম আগে, পদবি পরে — ",
+    "ঠিক করার উপায়"
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "sub": "",
+      "vo": "নাম আগে, পদবি পরে   ঠিক করার উপায়। চলুন দেখি কীভাবে ঠিক করবেন।",
+      "frames": 149
+    },
+    {
+      "type": "fix",
+      "fresh": true,
+      "head": "নাম আগে, পদবি পরে",
+      "task": "নাম আগে, পদবি পরে",
+      "setup": [
+        "AN20DECDACDXB",
+        "SS1Y1"
+      ],
+      "wrong": {
+        "cmd": "NM1KARIM/RAHMAN MR",
+        "silent": true,
+        "rows": [
+          {
+            "t": "RP/DACAUBLAB/                (নতুন PNR - এখনো সেভ হয়নি)",
+            "k": "warn"
+          },
+          {
+            "t": "  1.KARIM/RAHMAN MR",
+            "sp": [
+              [
+                2,
+                3,
+                "num"
+              ]
+            ]
+          },
+          {
+            "t": "  2 FZ 6408  Y 20DEC S DACDXB HK1  0130 0505   E0 7M8",
+            "sp": [
+              [
+                4,
+                11,
+                "fl"
+              ],
+              [
+                15,
+                20,
+                "date"
+              ],
+              [
+                23,
+                29,
+                "city"
+              ],
+              [
+                30,
+                33,
+                "ok"
+              ]
+            ]
+          }
+        ]
+      },
+      "right": {
+        "cmd": "NM1RAHMAN/KARIM MR",
+        "rows": [
+          {
+            "t": "RP/DACAUBLAB/                (নতুন PNR - এখনো সেভ হয়নি)",
+            "k": "warn"
+          },
+          {
+            "t": "  1.RAHMAN/KARIM MR",
+            "sp": [
+              [
+                2,
+                3,
+                "num"
+              ]
+            ]
+          },
+          {
+            "t": "  2 FZ 6408  Y 20DEC S DACDXB HK1  0130 0505   E0 7M8",
+            "sp": [
+              [
+                4,
+                11,
+                "fl"
+              ],
+              [
+                15,
+                20,
+                "date"
+              ],
+              [
+                23,
+                29,
+                "city"
+              ],
+              [
+                30,
+                33,
+                "ok"
+              ]
+            ]
+          }
+        ]
+      },
+      "why": "পাসপোর্টের Surname আগে, নাম পরে",
+      "vo": "আজকে দেখব একটা খুব সাধারণ ভুল, যেটা অনেকেই করেন: নাম লেখার সময় পদবি আগে বসিয়ে দেওয়া। ল্যাব আমাদের 'NM1KARIM/RAHMAN MR' লিখতে দিয়েছে, আর সে সেটা মেনেও নিয়েছে, কোনো error দেখায়নি। কিন্তু আসলে এটা ভুল। সঠিক হলো 'NM1RAHMAN/KARIM MR' — পাসপোর্টের Surname আগে, তারপর First name লিখতে হবে।",
+      "between": [
+        "XE1"
+      ],
+      "frames": 719
+    },
+    {
+      "type": "cta",
+      "head": "নিজে হাতে চালিয়ে শিখুন",
+      "sub": "টিকেটিং ল্যাবে আজই অনুশীলন করুন",
+      "url": "aiuniversitybd.com/gds-lab",
+      "vo": "নিজে হাতে চালিয়ে দেখতে চাইলে AI University-র টিকেটিং ল্যাবে আজই অনুশীলন করুন।",
+      "frames": 158
+    }
+  ]
+}

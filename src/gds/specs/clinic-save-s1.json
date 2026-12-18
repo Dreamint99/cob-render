@@ -1,0 +1,197 @@
+{
+  "id": "clinic-save-s1",
+  "kind": "short",
+  "format": "short",
+  "theme": "amadeus",
+  "date": "2026-11-05",
+  "hook": [
+    "নাম দেওয়া হয়নি — ",
+    "ঠিক করার উপায়"
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "sub": "",
+      "vo": "নাম দেওয়া হয়নি   ঠিক করার উপায়। চলুন দেখি কীভাবে ঠিক করবেন।",
+      "frames": 131
+    },
+    {
+      "type": "fix",
+      "fresh": true,
+      "head": "নাম দেওয়া হয়নি",
+      "task": "নাম দেওয়া হয়নি",
+      "setup": [
+        "AN20DECDACDXB",
+        "SS1Y1",
+        "AP DAC 01711000000",
+        "TKOK",
+        "RF KARIM"
+      ],
+      "wrong": {
+        "cmd": "ER",
+        "rows": [
+          {
+            "k": "err",
+            "t": "NEED NAME"
+          },
+          {
+            "k": "tip",
+            "t": "যাত্রীর নাম (NM) ছাড়া PNR সেভ হয় না।"
+          }
+        ],
+        "err": true
+      },
+      "right": {
+        "cmd": "NM1RAHMAN/KARIM MR",
+        "rows": [
+          {
+            "t": "RP/DACAUBLAB/                (নতুন PNR - এখনো সেভ হয়নি)",
+            "k": "warn"
+          },
+          {
+            "t": "  1.RAHMAN/KARIM MR",
+            "sp": [
+              [
+                2,
+                3,
+                "num"
+              ]
+            ]
+          },
+          {
+            "t": "  2 FZ 6408  Y 20DEC S DACDXB HK1  0130 0505   E0 7M8",
+            "sp": [
+              [
+                4,
+                11,
+                "fl"
+              ],
+              [
+                15,
+                20,
+                "date"
+              ],
+              [
+                23,
+                29,
+                "city"
+              ],
+              [
+                30,
+                33,
+                "ok"
+              ]
+            ]
+          },
+          {
+            "t": "  3 AP DAC 01711000000",
+            "sp": [
+              [
+                7,
+                10,
+                "city"
+              ]
+            ]
+          },
+          {
+            "t": "  4 TK OK05NOV/DACAUBLAB"
+          }
+        ]
+      },
+      "why": "যাত্রীর নাম (NM) ছাড়া PNR সেভ হয় না",
+      "vo": "আজ আমরা একটা সাধারণ ভুল দেখব — যাত্রীর নাম না দিয়েই PNR সেভ করতে যাওয়া। ল্যাব আমাদের ER কমান্ডে বাধা দিল, আর বলল নাম ছাড়া PNR সেভ হয় না।",
+      "after": {
+        "cmd": "ER",
+        "rows": [
+          {
+            "t": "RP/DACAUBLAB/DACAUBLAB            AA/SU  05NOV26/0900Z   GXMCB4",
+            "sp": [
+              [
+                41,
+                48,
+                "date"
+              ],
+              [
+                57,
+                63,
+                "loc"
+              ]
+            ]
+          },
+          {
+            "t": "  1.RAHMAN/KARIM MR",
+            "sp": [
+              [
+                2,
+                3,
+                "num"
+              ]
+            ]
+          },
+          {
+            "t": "  2 FZ 6408  Y 20DEC S DACDXB HK1  0130 0505   E0 7M8",
+            "sp": [
+              [
+                4,
+                11,
+                "fl"
+              ],
+              [
+                15,
+                20,
+                "date"
+              ],
+              [
+                23,
+                29,
+                "city"
+              ],
+              [
+                30,
+                33,
+                "ok"
+              ]
+            ]
+          },
+          {
+            "t": "  3 AP DAC 01711000000",
+            "sp": [
+              [
+                7,
+                10,
+                "city"
+              ]
+            ]
+          },
+          {
+            "t": "  4 TK OK05NOV/DACAUBLAB"
+          },
+          {
+            "t": "  5 SSR ADTK 1A TO FZ BY 08NOV 2359 DAC OTHERWISE WILL BE XLD",
+            "sp": [
+              [
+                25,
+                30,
+                "date"
+              ],
+              [
+                36,
+                39,
+                "city"
+              ]
+            ]
+          }
+        ]
+      },
+      "frames": 316
+    },
+    {
+      "type": "cta",
+      "head": "নিজে হাতে চালিয়ে শিখুন",
+      "sub": "টিকেটিং ল্যাবে আজই অনুশীলন করুন",
+      "url": "aiuniversitybd.com/gds-lab",
+      "vo": "নিজে হাতে চালিয়ে দেখতে চাইলে AI University-র টিকেটিং ল্যাবে আজই অনুশীলন করুন।",
+      "frames": 158
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "id": "clinic-save",
+  "kind": "clinic",
+  "theme": "amadeus",
+  "shorts": true,
+  "title": "PNR সেভ হচ্ছে না? ৫টা কারণ",
+  "goal": "ER দিলে যে ৫টা কারণে PNR সেভ হয় না, আর প্রতিটার সমাধান",
+  "mistakes": [
+    {
+      "head": "নাম দেওয়া হয়নি",
+      "setup": [
+        "AN20DECDACDXB",
+        "SS1Y1",
+        "AP DAC 01711000000",
+        "TKOK",
+        "RF KARIM"
+      ],
+      "wrong": "ER",
+      "right": "NM1RAHMAN/KARIM MR",
+      "after": "ER",
+      "why": "নাম ছাড়া PNR হয় না"
+    },
+    {
+      "head": "ফোন নম্বর নেই",
+      "setup": [
+        "AN20DECDACDXB",
+        "SS1Y1",
+        "NM1RAHMAN/KARIM MR",
+        "TKOK",
+        "RF KARIM"
+      ],
+      "wrong": "ER",
+      "right": "AP DAC 01711000000",
+      "after": "ER",
+      "why": "যোগাযোগের নম্বর বাধ্যতামূলক"
+    },
+    {
+      "head": "টিকেটিং এলিমেন্ট নেই",
+      "setup": [
+        "AN20DECDACDXB",
+        "SS1Y1",
+        "NM1RAHMAN/KARIM MR",
+        "AP DAC 01711000000",
+        "RF KARIM"
+      ],
+      "wrong": "ER",
+      "right": "TKTL20NOV",
+      "after": "ER",
+      "why": "TKTL বা TKOK লাগবেই"
+    },
+    {
+      "head": "রিসিভড ফ্রম নেই",
+      "setup": [
+        "AN20DECDACDXB",
+        "SS1Y1",
+        "NM1RAHMAN/KARIM MR",
+        "AP DAC 01711000000",
+        "TKOK"
+      ],
+      "wrong": "ER",
+      "right": "RF KARIM",
+      "after": "ER",
+      "why": "কে বুকিং চাইলেন — RF দিন"
+    },
+    {
+      "head": "ফ্লাইটই নেওয়া হয়নি",
+      "setup": [
+        "NM1RAHMAN/KARIM MR",
+        "AP DAC 01711000000",
+        "TKOK",
+        "RF KARIM",
+        "AN20DECDACDXB"
+      ],
+      "wrong": "ER",
+      "right": "SS1Y1",
+      "after": "ER",
+      "why": "সেগমেন্ট ছাড়া PNR সেভ হয় না"
+    }
+  ]
+}

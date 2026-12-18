@@ -1,0 +1,424 @@
+{
+  "id": "se2-c7-4",
+  "course": "এসএসসি English 2nd Paper (Grammar)",
+  "chapter": "The Adverb",
+  "lessonNo": "পাঠ ৪",
+  "title": "Adverb-এর অবস্থান ও Adverbial Phrase",
+  "next": "Adverbial — সব ধরনের ক্রিয়াবিশেষণ (Purpose ও Clause সহ)",
+  "checks": [
+    [
+      "2+2",
+      4,
+      "placeholder check"
+    ]
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "ভাবো তো…",
+      "q": "\"He speaks loudly\" — এখানে loudly কোথায় বসেছে?",
+      "stage": {
+        "zoom": 1.35,
+        "lanes": [
+          560
+        ],
+        "ground": "road",
+        "ents": [
+          {
+            "id": "p1",
+            "kind": "person",
+            "x": 560,
+            "y": 560,
+            "label": "He"
+          },
+          {
+            "id": "s1",
+            "kind": "balloon",
+            "x": 760,
+            "y": 420,
+            "label": "loudly"
+          }
+        ]
+      },
+      "vo": "ধরো একজন বক্তা মাইক ছাড়াই খুব জোরে কথা বলছে। বাক্যে 'loudly' শব্দটা কোথায় বসবে? ক্রিয়ার আগে, নাকি পরে? আজ সেটাই দেখব।",
+      "frames": 316
+    },
+    {
+      "type": "title",
+      "kicker": "The Adverb · পাঠ ৪",
+      "title": "Adverb-এর অবস্থান",
+      "formula": "Verb + Adverb  ·  Subject + Adverb of frequency + Verb",
+      "sub": "কোথায় বসবে, তা ঠিক করে অর্থ আর ধরন",
+      "vo": "আজকের পাঠ: ক্রিয়াবিশেষণ বাক্যের কোথায় বসে, আর তিনটা শব্দের গুচ্ছ কীভাবে একটা Adverbial Phrase হয়।",
+      "frames": 230
+    },
+    {
+      "type": "predict",
+      "q": "\"He ___ speaks the truth.\" — কোথায় 'always' বসবে?",
+      "o": [
+        "He always speaks the truth.",
+        "He speaks the truth always.",
+        "Always he speaks the truth."
+      ],
+      "a": 0,
+      "hold": 120,
+      "vo": "আগে নিজে ঠিক করো। always একটা frequency adverb। এটা কি ক্রিয়ার আগে বসবে, নাকি পরে?",
+      "frames": 199
+    },
+    {
+      "type": "points",
+      "head": "কোথায় বসে — একনজরে",
+      "items": [
+        "Manner, Place, Time adverb → সাধারণত ক্রিয়ার পরে (speaks loudly)",
+        "Frequency adverb → সাধারণত Subject ও Verb-এর মাঝে (always speaks)",
+        "Degree adverb → Adjective বা Adverb-এর আগে (very busy)",
+        "Interrogative adverb → বাক্যের শুরুতে (Where was he born?)"
+      ],
+      "vo": "মনে রাখো চারটা নিয়ম। জায়গা, সময়, ধরন — এগুলো সাধারণত ক্রিয়ার পরে বসে। আর কতবার হয়, এমন শব্দ বসে কর্তা আর ক্রিয়ার মাঝখানে। তীব্রতা বোঝায় যেসব শব্দ, সেগুলো বসে বিশেষণ বা অন্য ক্রিয়াবিশেষণের আগে। আর প্রশ্নবোধক adverb সবসময় বাক্যের শুরুতে আসে।",
+      "frames": 647
+    },
+    {
+      "type": "compare",
+      "head": "ভুল বনাম সঠিক",
+      "left": {
+        "title": "ভুল",
+        "items": [
+          "He speaks loudly always",
+          "It rains hardly here",
+          "Where he was born?"
+        ],
+        "tone": "bad"
+      },
+      "right": {
+        "title": "সঠিক",
+        "items": [
+          "He always speaks loudly",
+          "It hardly rains here",
+          "Where was he born?"
+        ],
+        "tone": "good"
+      },
+      "vo": "বাম পাশের বাক্যগুলো ভুল। ডান পাশে ঠিক করে সাজানো। লক্ষ করো, frequency adverb ক্রিয়ার আগে, আর প্রশ্নের adverb শুরুতে।",
+      "frames": 288
+    },
+    {
+      "type": "points",
+      "head": "Adverbial Phrase কী?",
+      "items": [
+        "একটা শব্দের বদলে তিন-চার শব্দের গুচ্ছ",
+        "পুরো গুচ্ছটা মিলে ক্রিয়াকে সংশোধন করে",
+        "উদাহরণ: to school, in the afternoon, very hard",
+        "এদের একসাথে বলা হয় Adverbial"
+      ],
+      "vo": "অনেক সময় একটা শব্দ যথেষ্ট হয় না। তখন কয়েকটা শব্দ মিলে একটা গুচ্ছ হয়। যেমন 'to school' — এই গুচ্ছটা পুরো ক্রিয়ার কাজ বোঝায়। এই গুচ্ছকে বলে Adverbial Phrase।",
+      "frames": 386
+    },
+    {
+      "type": "steps",
+      "head": "উদাহরণ",
+      "given": "Rewrite: \"He is going to school.\" — এখানে adverbial phrase কোনটি?",
+      "lines": [
+        {
+          "t": "প্রশ্ন: going কোন ক্রিয়া?",
+          "why": "মূল ক্রিয়া"
+        },
+        {
+          "t": "কোথায় যাচ্ছে? → to school",
+          "why": "স্থান বোঝায়"
+        },
+        {
+          "t": "[g:to school] = Adverbial of place"
+        }
+      ],
+      "vo": "দেখো, going একটা ক্রিয়া। প্রশ্ন করি, কোথায় যাচ্ছে? উত্তর to school। এই দুটো শব্দ মিলে স্থান বোঝায়, তাই এটা adverbial of place।",
+      "frames": 334
+    },
+    {
+      "type": "mistake",
+      "head": "সাবধান!",
+      "wrong": "He visits me thrice a week always",
+      "right": "[g:He visits me thrice a week.]",
+      "why": "একই বাক্যে দুটো frequency গুচ্ছ থাকলে অর্থ ও স্থান দুটোই ভুল হয়",
+      "vo": "সাবধান! অনেকে একই বাক্যে দুবার সময় বা frequency বসিয়ে দেয়। একবার প্রকাশ করাই যথেষ্ট।",
+      "frames": 213
+    },
+    {
+      "type": "quizQ",
+      "q": "সঠিক বাক্যটি কোনটি?",
+      "o": [
+        "She sings beautifully always.",
+        "She always sings beautifully.",
+        "Always she beautifully sings.",
+        "She sings always beautifully."
+      ],
+      "a": 1,
+      "hold": 150,
+      "vo": "এবার তোমার পালা। সঠিক বাক্যটি বেছে নাও। frequency adverb কোথায় বসে, মনে করে দেখো।",
+      "frames": 194
+    },
+    {
+      "type": "quizA",
+      "q": "সঠিক বাক্যটি কোনটি?",
+      "o": [
+        "She sings beautifully always.",
+        "She always sings beautifully.",
+        "Always she beautifully sings.",
+        "She sings always beautifully."
+      ],
+      "a": 1,
+      "ex": "frequency adverb → Subject ও Verb-এর মাঝে",
+      "vo": "সঠিক উত্তর খ। always বসেছে sings-এর আগে। বাকিগুলোতে adverb ভুল জায়গায়।",
+      "frames": 187
+    },
+    {
+      "type": "recap",
+      "items": [
+        "Manner, Place, Time → ক্রিয়ার পরে",
+        "Frequency → Subject ও Verb-এর মাঝে",
+        "Degree → Adjective/Adverb-এর আগে",
+        "Interrogative → বাক্যের শুরুতে",
+        "একাধিক শব্দের গুচ্ছ = Adverbial Phrase"
+      ],
+      "vo": "আজ শিখলাম: adverb-এর অবস্থান ধরন অনুযায়ী বদলায়। আর কয়েক শব্দের গুচ্ছও একটা adverbial।",
+      "frames": 219
+    },
+    {
+      "type": "outro",
+      "head": "পরের পাঠ: Adverbial — সব ধরনের ক্রিয়াবিশেষণ",
+      "vo": "পরের পাঠে দেখব Purpose আর Clause সহ সব ধরনের adverbial। অনুশীলন আর এআই শিক্ষক পাবে এআই ইউনিভার্সিটি একাডেমিতে।",
+      "frames": 274
+    }
+  ],
+  "voice": "6fKdJFZHa5oCXNSVGieE",
+  "map": [
+    "Adverb-এর পরিচয়",
+    "প্রকারভেদ",
+    "Degree ও Interrogative",
+    "অবস্থান ও Adverbial Phrase",
+    "সব ধরনের Adverbial"
+  ],
+  "no": 4,
+  "page": {
+    "lede": "এই পাঠ শেষে তুমি জানবে Adverb বাক্যের কোথায় বসে, আর কয়েক শব্দের গুচ্ছ কীভাবে Adverbial Phrase হয়।",
+    "explain": [
+      "Adverb-এর অবস্থান তার ধরনের ওপর নির্ভর করে। Manner, Place ও Time adverb সাধারণত ক্রিয়ার পরে বসে।",
+      "Frequency adverb (always, often, rarely) সাধারণত Subject ও Verb-এর মাঝে বসে।",
+      "Degree adverb (very, too, quite) বিশেষণ বা অন্য adverb-এর আগে বসে তীব্রতা বাড়ায় বা কমায়।",
+      "Interrogative adverb (where, when, how, why) প্রশ্ন করতে বাক্যের শুরুতে বসে।",
+      "একাধিক শব্দ মিলে যখন একটি adverb-এর কাজ করে, তাকে Adverbial Phrase বলে। যেমন: to school, in the afternoon।"
+    ],
+    "terms": [
+      {
+        "t": "Adverb",
+        "d": "যে শব্দ ক্রিয়া, বিশেষণ বা অন্য adverb-কে সংশোধন করে।"
+      },
+      {
+        "t": "Adverbial Phrase",
+        "d": "একাধিক শব্দের গুচ্ছ, যা একটি adverb-এর মতো কাজ করে।"
+      },
+      {
+        "t": "Frequency adverb",
+        "d": "কতবার ঘটে তা বোঝায়, যেমন always, often।"
+      },
+      {
+        "t": "Degree adverb",
+        "d": "তীব্রতা বোঝায়, যেমন very, quite।"
+      }
+    ],
+    "formulas": [],
+    "examples": [
+      {
+        "q": "Rewrite the correct position of 'often': He ___ visits me.",
+        "steps": [
+          "often frequency adverb",
+          "Subject ও Verb-এর মাঝে বসবে"
+        ],
+        "ans": "He often visits me."
+      },
+      {
+        "q": "Find the adverbial phrase: She went to the market in the morning.",
+        "steps": [
+          "to the market → স্থান",
+          "in the morning → সময়"
+        ],
+        "ans": "to the market; in the morning"
+      }
+    ],
+    "tips": [
+      "Frequency adverb সবসময় Subject ও Verb-এর মাঝে — এই নিয়মটা মনে রাখো।",
+      "একই বাক্যে একই ধরনের adverb দুবার বসালে ভুল হয়।",
+      "প্রশ্নের adverb সবসময় বাক্যের শুরুতে আসে।"
+    ],
+    "story": {
+      "title": "একটা ছোট্ট ক্লাসের গল্প",
+      "kind": "fiction",
+      "text": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। রিয়া নামের একটি মেয়ে প্রতিদিন স্কুলে যাওয়ার আগে ইংরেজি বাক্য লিখত। একদিন সে দেখল, তার লেখা 'She sings always beautifully' বাক্যটি শিক্ষক ঠিক করে দিলেন: 'She always sings beautifully।' রিয়া বুঝল, frequency adverb কোথায় বসে তা জানলে বাক্য সহজেই ঠিক হয়।",
+      "lesson": "Frequency adverb সাধারণত Subject ও Verb-এর মাঝে বসে।",
+      "source": ""
+    },
+    "mcq": [
+      {
+        "q": "Which sentence is correct?",
+        "o": [
+          "He speaks loudly.",
+          "He loudly speaks.",
+          "He speaks always loudly.",
+          "Loudly he speaks."
+        ],
+        "a": 0,
+        "ex": "Manner adverb সাধারণত ক্রিয়ার পরে বসে।"
+      },
+      {
+        "q": "Choose the correct position of 'rarely': They ___ eat together.",
+        "o": [
+          "rarely",
+          "eat rarely",
+          "rarely eat",
+          "eat together rarely"
+        ],
+        "a": 0,
+        "ex": "rarely frequency adverb, তাই eat-এর আগে বসবে।"
+      },
+      {
+        "q": "Which is an interrogative adverb?",
+        "o": [
+          "always",
+          "where",
+          "very",
+          "quite"
+        ],
+        "a": 1,
+        "ex": "where প্রশ্ন করে স্থান জানতে ব্যবহৃত হয়।"
+      },
+      {
+        "q": "Which is an adverbial phrase?",
+        "o": [
+          "quickly",
+          "to school",
+          "always",
+          "very"
+        ],
+        "a": 1,
+        "ex": "to school একাধিক শব্দের গুচ্ছ।"
+      }
+    ],
+    "multi": [
+      {
+        "stmts": [
+          "Frequency adverb সাধারণত Subject ও Verb-এর মাঝে বসে।",
+          "Interrogative adverb বাক্যের শেষে বসে।",
+          "Degree adverb বিশেষণের আগে বসে।"
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও ii",
+          "i ও iii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "a": 1,
+        "ex": "i সঠিক, ii ভুল (শুরুতে বসে), iii সঠিক।"
+      },
+      {
+        "stmts": [
+          "Manner adverb সাধারণত ক্রিয়ার পরে বসে।",
+          "Adverbial phrase একটি শব্দ হয়।",
+          "Frequency adverb ক্রিয়ার আগে বসে।"
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও ii",
+          "i ও iii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "a": 1,
+        "ex": "i সঠিক, ii ভুল (একাধিক শব্দ), iii সঠিক।"
+      }
+    ],
+    "shared": {
+      "stem": "Rina is a good student. She always studies hard in the evening. She goes to the library to read books.",
+      "items": [
+        {
+          "q": "Which phrase is an adverbial of time?",
+          "o": [
+            "hard",
+            "in the evening",
+            "always",
+            "good"
+          ],
+          "a": 1,
+          "ex": "in the evening সময় বোঝায়।"
+        },
+        {
+          "q": "Which phrase is an adverbial of place?",
+          "o": [
+            "to the library",
+            "always",
+            "good",
+            "hard"
+          ],
+          "a": 0,
+          "ex": "to the library স্থান বোঝায়।"
+        }
+      ]
+    },
+    "cq": {
+      "stem": "রাকিব প্রতিদিন সকালে স্কুলে যায়। সে খুব দ্রুত হাঁটে। সে প্রায়ই বন্ধুদের সাথে পার্কে খেলে।",
+      "parts": [
+        {
+          "k": "ক",
+          "q": "একটি frequency adverb চিহ্নিত করো।",
+          "marks": 1,
+          "ans": "প্রায়ই (often)।"
+        },
+        {
+          "k": "খ",
+          "q": "'দ্রুত হাঁটে' — এখানে adverb-এর ধরন ব্যাখ্যা করো।",
+          "marks": 2,
+          "ans": "দ্রুত (quickly) manner adverb; এটি ক্রিয়াকে কীভাবে তা বলে।"
+        },
+        {
+          "k": "গ",
+          "q": "'সকালে স্কুলে যায়' বাক্যের adverbial phrase দুটি চিহ্নিত করো এবং ধরন লেখো।",
+          "marks": 3,
+          "ans": "সকালে — time; স্কুলে — place। উভয়ই adverbial phrase।"
+        },
+        {
+          "k": "ঘ",
+          "q": "'সে প্রায়ই বন্ধুদের সাথে পার্কে খেলে' — adverb-এর অবস্থান যুক্তিসহ ব্যাখ্যা করো।",
+          "marks": 4,
+          "ans": "প্রায়ই frequency adverb, তাই Subject ও Verb-এর মাঝে বসেছে। পার্কে place adverbial, ক্রিয়ার পরে বসেছে।"
+        }
+      ]
+    },
+    "diag": [
+      {
+        "q": "Adverb সাধারণত কী সংশোধন করে?",
+        "o": [
+          "Noun",
+          "Verb",
+          "Pronoun",
+          "Article"
+        ],
+        "a": 1,
+        "ex": "Adverb মূলত ক্রিয়াকে সংশোধন করে।"
+      },
+      {
+        "q": "'always' কোন ধরনের adverb?",
+        "o": [
+          "Place",
+          "Time",
+          "Frequency",
+          "Manner"
+        ],
+        "a": 2,
+        "ex": "always কতবার ঘটে তা বোঝায়।"
+      }
+    ]
+  },
+  "review": {
+    "checks_failed": [],
+    "blind": []
+  }
+}

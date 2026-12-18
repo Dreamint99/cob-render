@@ -1,0 +1,610 @@
+{
+  "id": "se2-c3-3",
+  "course": "এসএসসি English 2nd Paper (Grammar)",
+  "chapter": "Adjectives",
+  "lessonNo": "পাঠ ৩",
+  "title": "তুলনার ব্যবহার — than ও Activity 1-3",
+  "next": "তুলনা — than, as…as ও অনুশীলন",
+  "checks": [],
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "ভাবো তো…",
+      "q": "দুটো রেস্তোরাঁর একটায় খাবার বেশি দামি — কীভাবে বলবে?",
+      "stage": {
+        "zoom": 1.35,
+        "lanes": [
+          560
+        ],
+        "ground": "road",
+        "ents": [
+          {
+            "id": "s1",
+            "kind": "cart",
+            "x": 520,
+            "y": 560,
+            "label": "সস্তা"
+          },
+          {
+            "id": "s2",
+            "kind": "cart",
+            "x": 1000,
+            "y": 560,
+            "label": "দামি"
+          }
+        ]
+      },
+      "vo": "ধরো দুটো রেস্তোরাঁ। একটার খাবার সস্তা, আরেকটার দামি। তুমি কি শুধু বলবে দামি? নাকি বলবে একটা আরেকটার চেয়ে দামি? এই ছোট্ট 'চেয়ে'-র কাজটাই আজকের পাঠ।",
+      "frames": 360
+    },
+    {
+      "type": "title",
+      "kicker": "English 2nd Paper · Adjectives · পাঠ ৩",
+      "title": "তুলনার ব্যবহার — than",
+      "formula": "A + comparative + than + B",
+      "sub": "দুটো জিনিসের মধ্যে পার্থক্য বলার উপায়",
+      "vo": "আজকের পাঠ তুলনার ব্যবহার, অর্থাৎ than শব্দটা কীভাবে কাজ করে। আগে দেখব কখন comparative লাগে, তারপর বইয়ের অনুশীলন ধরে ধরে করব।",
+      "frames": 319
+    },
+    {
+      "type": "points",
+      "head": "Comparative কখন ব্যবহার হয়?",
+      "items": [
+        "দুটো বা তার বেশি জিনিসের পার্থক্য বলতে",
+        "তথ্য ও মতামত দিতে",
+        "তুলনা ও বৈপরীত্য দেখাতে",
+        "দুটোর মধ্যে তুলনায় than বসে"
+      ],
+      "vo": "Comparative adjective ব্যবহার হয় দুটো জিনিসের পার্থক্য বলতে। যেমন তথ্য দিতে, মতামত দিতে, কিংবা তুলনা করতে। আর দুটোর মাঝে তুলনা হলে সাধারণত than বসে।",
+      "frames": 380
+    },
+    {
+      "type": "grammar",
+      "head": "than-এর আগে-পরে",
+      "rows": [
+        [
+          "The service|s",
+          "was|v",
+          "quicker|a",
+          "than|p",
+          "the one|x"
+        ],
+        [
+          "The curry|s",
+          "was|v",
+          "thicker|a",
+          "than|p",
+          "what I like|x"
+        ]
+      ],
+      "notes": [
+        "comparative + than + তুলনার দ্বিতীয় অংশ",
+        "than-এর পরে pronoun (I, mine) বা পুরো অংশ আসতে পারে"
+      ],
+      "lang": "en",
+      "vo": "দেখো, quicker আর thicker — এরা comparative। এদের পরে than বসেছে। আর than-এর পরে pronoun বা পুরো একটা অংশ আসতে পারে, যেমন I বা mine।",
+      "frames": 337
+    },
+    {
+      "type": "mistake",
+      "head": "সাবধান!",
+      "wrong": "more quicker than",
+      "right": "quicker than",
+      "why": "Short adjective-এ more লাগে না; শুধু -er যোগ হয়",
+      "vo": "সাবধান! অনেকে লেখে more quicker। এটা ভুল। Quick একটা ছোট বিশেষণ, তাই শুধু -er। More লাগে বড় বিশেষণে, যেমন more interesting।",
+      "frames": 328
+    },
+    {
+      "type": "table",
+      "head": "Activity 1 — ক্লু চিনি",
+      "cols": [
+        "বাক্য",
+        "Rule"
+      ],
+      "rows": [
+        [
+          "That was the costliest food",
+          "Rule 5 (উদাহরণ)"
+        ],
+        [
+          "The service was quicker",
+          "Rule ……"
+        ],
+        [
+          "the curry was thicker",
+          "Rule ……"
+        ],
+        [
+          "it was lighter",
+          "Rule ……"
+        ]
+      ],
+      "hlRow": 1,
+      "note": "বই অনুযায়ী প্রতিটি adjective কোন নিয়মে গঠিত তা খুঁজে বের করো",
+      "vo": "এবার Activity এক। বইয়ের বাক্যগুলোতে কোন adjective কোন নিয়ম মেনে তৈরি, তা খুঁজতে হবে। প্রথম উদাহরণটা বইয়েই দেওয়া আছে। বাকিগুলো তুমি নিজে বের করো।",
+      "frames": 339
+    },
+    {
+      "type": "book",
+      "page": 25,
+      "book": "English Grammar and Composition — ৯ম-১০ম শ্রেণি",
+      "title": "Adjectives",
+      "marks": [
+        {
+          "phrase": "We use comparative adjectives",
+          "kind": "hl",
+          "c": "y",
+          "note": "তুলনার জন্য comparative",
+          "at": 0.1,
+          "boxes": [
+            [
+              0.1718,
+              0.1431,
+              0.311,
+              0.0167
+            ]
+          ],
+          "score": 1.0
+        },
+        {
+          "phrase": "to tell about the differences",
+          "kind": "circle",
+          "c": "b",
+          "n": 1,
+          "note": "পার্থক্য বলতে",
+          "at": 0.5,
+          "boxes": [
+            [
+              0.1718,
+              0.1722,
+              0.279,
+              0.0134
+            ]
+          ],
+          "score": 1.0
+        }
+      ],
+      "vo": "তোমার English Grammar বইটা খোলো, পৃষ্ঠা ২৫। এখানে লেখা আছে comparative adjective কখন লাগে। হলুদ দাগ দিয়ে দেখো, এটাই মূল কথা। আর নীল বৃত্তে পার্থক্য বলার কথা।",
+      "frames": 371,
+      "img": "book/p30.jpg",
+      "ar": 0.7632,
+      "pdf": 30
+    },
+    {
+      "type": "table",
+      "head": "Activity 3 — Runi আর Bony",
+      "cols": [
+        "Adjective",
+        "তুলনা"
+      ],
+      "rows": [
+        [
+          "exciting",
+          "more exciting than"
+        ],
+        [
+          "violent",
+          "more violent than"
+        ],
+        [
+          "romantic",
+          "more romantic than"
+        ],
+        [
+          "funny",
+          "funnier than"
+        ]
+      ],
+      "hlRow": 3,
+      "note": "দুই-syllable বা বড় শব্দে more, ছোট শব্দে -er",
+      "vo": "Activity তিনে Runi আর Bony সিনেমা নিয়ে কথা বলছে। Exciting আর romantic বড় শব্দ, তাই more বসে। Funny একটা শব্দ যার শেষে y, তাই y বদলে ier হয়ে funnier হলো।",
+      "frames": 426
+    },
+    {
+      "type": "steps",
+      "head": "উদাহরণ — Activity 4 ধরনে",
+      "given": "She is good at English. I am not.",
+      "lines": [
+        {
+          "t": "She is [g:better] than [g:I]",
+          "why": "good-এর comparative better"
+        },
+        {
+          "t": "She is better than I",
+          "why": "than-এর পরে subject pronoun"
+        }
+      ],
+      "vo": "ধরো বলতে চাই, সে ইংরেজিতে ভালো, আমি নই। Good-এর comparative হলো better। তারপর than বসিয়ে বলি: She is better than I। এখানে I হলো subject pronoun।",
+      "frames": 369
+    },
+    {
+      "type": "story",
+      "title": "দুই বন্ধুর বইয়ের দোকান",
+      "kind": "fiction",
+      "panels": [
+        {
+          "text": "রিনা আর বনি ক্লাস শেষে রাস্তায় একটা নতুন বইয়ের দোকান দেখল।",
+          "draw": [
+            "people",
+            "book"
+          ]
+        },
+        {
+          "text": "রিনা বলল, এখানকার বই আগের দোকানের চেয়ে সস্তা।",
+          "draw": "coin"
+        },
+        {
+          "text": "বনি বলল, আমাদের স্কুলের লাইব্রেরি এই দোকানের চেয়ে অনেক বড়।",
+          "draw": "home"
+        }
+      ],
+      "lesson": "দুটো জিনিসের তুলনায় comparative আর than বসে — cheaper than, bigger than।",
+      "lessonAt": 0.8,
+      "vo": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। এটা একটা কাল্পনিক গল্প। রিনা আর বনি রাস্তায় একটা নতুন বইয়ের দোকান দেখল। রিনা বলল, এখানকার বই আগের দোকানের চেয়ে সস্তা। গল্পটা থেকে মনে রাখো, তুলনায় দুটো জিনিস থাকে, আর মাঝখানে বসে than।",
+      "frames": 556
+    },
+    {
+      "type": "quizQ",
+      "q": "Her house is ___ than mine. সঠিক রূপ কোনটি?",
+      "o": [
+        "more beautiful",
+        "beautifuller",
+        "most beautiful",
+        "beautiful"
+      ],
+      "a": 0,
+      "hold": 150,
+      "vo": "এবার তোমার পালা। Her house is এর পরে ফাঁকা। Beautiful একটা বড় শব্দ, তাই কোন রূপটি সঠিক? ভাবার জন্য একটু সময় নাও।",
+      "frames": 277
+    },
+    {
+      "type": "quizA",
+      "q": "Her house is ___ than mine. সঠিক রূপ কোনটি?",
+      "o": [
+        "more beautiful",
+        "beautifuller",
+        "most beautiful",
+        "beautiful"
+      ],
+      "a": 0,
+      "ex": "Beautiful তিন syllable, তাই more beautiful; than-এর পরে mine",
+      "vo": "সঠিক উত্তর ক, more beautiful। Beautiful লম্বা শব্দ, তাই more বসে। Beautifuller ভুল, আর most হলো superlative, তুলনায় than লাগে না।",
+      "frames": 339
+    },
+    {
+      "type": "khata",
+      "stem": "Asif গতিতে দ্রুত, Rony ব্যাটিংয়ে ভালো। কোচ বলেন, Rony-র শট Asif-এর চেয়ে শক্তিশালী।",
+      "parts": [
+        {
+          "k": "ক",
+          "m": 1,
+          "q": "Comparative adjective কী?",
+          "lines": [
+            {
+              "t": "দুটোর তুলনায় বিশেষণের রূপ, যেমন stronger",
+              "tick": 1
+            }
+          ]
+        },
+        {
+          "k": "খ",
+          "m": 2,
+          "q": "Good-এর comparative লেখো এবং একটি বাক্য দাও।",
+          "lines": [
+            {
+              "t": "Good → better (অনিয়মিত রূপ)",
+              "tick": 1
+            },
+            {
+              "t": "Rony is better than Asif.",
+              "tick": 1
+            }
+          ]
+        },
+        {
+          "k": "গ",
+          "m": 3,
+          "q": "Strong-এর comparative দিয়ে বাক্য লেখো।",
+          "lines": [
+            {
+              "t": "প্রদত্ত: Strong — এক syllable",
+              "k": "label",
+              "tick": 1
+            },
+            {
+              "t": "strong + er = stronger",
+              "k": "box",
+              "tick": 1
+            },
+            {
+              "t": "Rony's shot is stronger than Asif's.",
+              "k": "ans",
+              "tick": 1
+            }
+          ],
+          "miss": {
+            "line": 1,
+            "t": "সূত্র না লিখলে এখানে নম্বর কাটে"
+          }
+        },
+        {
+          "k": "ঘ",
+          "m": 4,
+          "q": "উদ্দীপকে দুজনের তুলনা বিশ্লেষণ করো।",
+          "lines": [
+            {
+              "t": "Asif: গতিতে দ্রুত, Rony: ব্যাটিংয়ে ভালো",
+              "tick": 1
+            },
+            {
+              "t": "Rony-র শট বেশি শক্তিশালী",
+              "tick": 1
+            },
+            {
+              "t": "তুলনা: ব্যাটিংয়ে Rony এগিয়ে",
+              "tick": 1
+            },
+            {
+              "t": "সিদ্ধান্ত: ব্যাটিংয়ে Rony বেশি শক্তিশালী",
+              "k": "ans",
+              "tick": 1
+            }
+          ],
+          "miss": {
+            "line": 2,
+            "t": "শুধু 'ভালো' লিখে তুলনা না করলে নম্বর কাটে"
+          }
+        }
+      ],
+      "key": {
+        "title": "যেকোনো প্রশ্নে খাটে",
+        "items": [
+          "দুটোর তুলনা → comparative + than",
+          "ছোট শব্দে -er, লম্বা শব্দে more",
+          "অনিয়মিত রূপ (good, bad) মুখস্থ করো",
+          "সিদ্ধান্তে কে কোথায় এগিয়ে, স্পষ্ট লেখো"
+        ],
+        "at": 0.84
+      },
+      "vo": "এবার খাতায় দেখাই, সৃজনশীল প্রশ্নের উত্তর কীভাবে লিখতে হয়। ক-তে এক লাইনে সংজ্ঞা, এক নম্বর। খ-তে Good-এর রূপ আর বাক্য, দুই নম্বর। গ-তে আগে সূত্র লিখি, তারপর উত্তর; সূত্র না লিখলে নম্বর কাটে। ঘ-তে তুলনা করে সিদ্ধান্ত লিখতে হয়।",
+      "frames": 568
+    },
+    {
+      "type": "recap",
+      "items": [
+        "দুটোর তুলনায় comparative + than",
+        "ছোট adjective-এ -er, বড় adjective-এ more",
+        "y শেষ হলে y → ier",
+        "than-এর পরে subject বা possessive pronoun"
+      ],
+      "vo": "আজ শিখলাম: দুটোর তুলনায় comparative আর than বসে। ছোট শব্দে -er, বড় শব্দে more। y শেষ হলে ier। আর than-এর পরে pronoun।",
+      "frames": 352
+    },
+    {
+      "type": "outro",
+      "head": "পরের পাঠ: তুলনা — than, as…as ও অনুশীলন",
+      "vo": "পরের পাঠে দেখব কীভাবে as…as দিয়ে সমান তুলনা করতে হয়। আরও অনুশীলন পাবে এআই ইউনিভার্সিটি একাডেমিতে।",
+      "frames": 239
+    }
+  ],
+  "page": {
+    "lede": "এই পাঠ শেষে তুমি দুটো জিনিসের তুলনায় than সঠিকভাবে বসাতে পারবে।",
+    "explain": [
+      "দুটো জিনিসের মধ্যে পার্থক্য বলতে comparative adjective ব্যবহার হয়। যেমন quicker, thicker, lighter।",
+      "দুটোর তুলনা হলে comparative-এর পরে than বসে। than-এর পরে subject বা possessive pronoun আসতে পারে।",
+      "বইয়ের Activity 1-3 থেকে বোঝা যায়, adjective-এর আকার দেখেই তার গঠন নিয়ম ঠিক হয়।"
+    ],
+    "terms": [
+      {
+        "t": "Comparative adjective",
+        "d": "দুটো জিনিস বা ব্যক্তির মধ্যে তুলনা বোঝায় এমন বিশেষণের রূপ"
+      },
+      {
+        "t": "than",
+        "d": "তুলনায় দ্বিতীয় জিনিসটির আগে বসে, যেমন bigger than"
+      },
+      {
+        "t": "Possessive pronoun",
+        "d": "মালিকানা বোঝায়, যেমন mine, yours"
+      }
+    ],
+    "formulas": [
+      "A + be + comparative + than + B"
+    ],
+    "examples": [
+      {
+        "q": "Shapla is taller than ___ (I)।",
+        "steps": [
+          "Tall ছোট শব্দ → taller",
+          "than-এর পরে subject pronoun → I"
+        ],
+        "ans": "I"
+      },
+      {
+        "q": "Her bag is more expensive than ___ (mine)।",
+        "steps": [
+          "Expensive বড় শব্দ → more expensive",
+          "than-এর পরে possessive pronoun → mine"
+        ],
+        "ans": "mine"
+      }
+    ],
+    "tips": [
+      "Short adjective-এ more লাগে না, শুধু -er।",
+      "y শেষ হলে y বদলে ier লেখো, যেমন dirty → dirtier।",
+      "Than-এর আগে সবসময় comparative থাকবে, superlative নয়।"
+    ],
+    "story": {
+      "title": "দুই বন্ধুর বইয়ের দোকান",
+      "kind": "fiction",
+      "text": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। এটা একটা কাল্পনিক গল্প। রিনা আর বনি ক্লাস শেষে রাস্তায় একটা নতুন বইয়ের দোকান দেখল। রিনা বলল, এখানকার বই আগের দোকানের চেয়ে সস্তা। বনি বলল, হ্যাঁ, কিন্তু আমাদের স্কুলের লাইব্রেরি এই দোকানের চেয়ে অনেক বড়, আর সেখানে বইও বেশি। দুজনেই হেসে উঠল। তারা বুঝল, দুটো জিনিস তুলনা করতে হলে comparative লাগে, আর মাঝখানে বসে than।",
+      "lesson": "দুটো জিনিসের তুলনায় comparative আর than বসে।",
+      "source": ""
+    },
+    "mcq": [
+      {
+        "q": "Choose the correct form: This road is ___ than that one।",
+        "o": [
+          "wider",
+          "more wide",
+          "widest",
+          "most wide"
+        ],
+        "a": 0,
+        "ex": "Wide একটা ছোট শব্দ, তাই -er"
+      },
+      {
+        "q": "Choose the correct form: My bag is ___ than yours।",
+        "o": [
+          "more heavy",
+          "heaviest",
+          "heavier",
+          "heavy"
+        ],
+        "a": 2,
+        "ex": "Heavy-এর y বদলে ier"
+      },
+      {
+        "q": "Choose the correct form: This film is ___ than the other।",
+        "o": [
+          "interestinger",
+          "interestingest",
+          "most interesting",
+          "more interesting"
+        ],
+        "a": 3,
+        "ex": "Interesting বড় শব্দ, তাই more"
+      },
+      {
+        "q": "Choose the correct form: She is ___ than her sister।",
+        "o": [
+          "more tall",
+          "taller",
+          "tallest",
+          "most tall"
+        ],
+        "a": 1,
+        "ex": "Tall ছোট শব্দ, তাই -er"
+      }
+    ],
+    "multi": [
+      {
+        "stmts": [
+          "Quick-এর comparative quicker",
+          "Good-এর comparative gooder",
+          "Funny-এর comparative funnier"
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও ii",
+          "i ও iii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "a": 1,
+        "ex": "Good-এর comparative better, gooder ভুল"
+      },
+      {
+        "stmts": [
+          "Than-এর পরে pronoun বসতে পারে",
+          "Comparative-এর আগে than বসে",
+          "Big-এর comparative bigger"
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "ii ও iii",
+          "i, ii ও iii",
+          "i ও iii",
+          "i ও ii"
+        ],
+        "a": 2,
+        "ex": "Than comparative-এর পরে বসে, আগে নয়"
+      }
+    ],
+    "shared": {
+      "stem": "Rima বলে, আমাদের গ্রামের বাড়ি শহরের বাড়ির চেয়ে বড়। তবে শহরের রাস্তা গ্রামের রাস্তার চেয়ে চওড়া।",
+      "items": [
+        {
+          "q": "ফাঁকা জায়গায় সঠিক রূপ বসাও: Our village house is ___ the city house.",
+          "o": [
+            "bigger than",
+            "biggest",
+            "more big",
+            "big"
+          ],
+          "a": 0,
+          "ex": "Bigger + than — তুলনায় than দরকার"
+        },
+        {
+          "q": "ফাঁকা জায়গায় সঠিক রূপ বসাও: The city road is ___ the village road.",
+          "o": [
+            "widest",
+            "more wide",
+            "wider than",
+            "wide"
+          ],
+          "a": 2,
+          "ex": "Wide-এর comparative wider, সঙ্গে than"
+        }
+      ]
+    },
+    "cq": {
+      "stem": "Asif এবং Rony দুজনই ক্রিকেট খেলে। Asif গতিতে দ্রুত, Rony ব্যাটিংয়ে ভালো। তাদের কোচ বলেন, Rony-র শট Asif-এর চেয়ে শক্তিশালী।",
+      "parts": [
+        {
+          "k": "ক",
+          "q": "Comparative adjective কী?",
+          "marks": 1,
+          "ans": "দুটো জিনিসের তুলনায় ব্যবহৃত adjective-এর রূপ, যেমন stronger।"
+        },
+        {
+          "k": "খ",
+          "q": "Good-এর comparative লেখো।",
+          "marks": 2,
+          "ans": "Good-এর comparative better। যেমন Rony is better than Asif।"
+        },
+        {
+          "k": "গ",
+          "q": "Strong-এর comparative দিয়ে বাক্য লেখো।",
+          "marks": 3,
+          "ans": "Strong একটা ছোট শব্দ, তাই stronger। বাক্য: Rony's shot is stronger than Asif's।"
+        },
+        {
+          "k": "ঘ",
+          "q": "উদ্দীপকের তুলনা বিশ্লেষণ করো।",
+          "marks": 4,
+          "ans": "Asif গতিতে দ্রুত আর Rony ব্যাটিংয়ে ভালো। Rony-র শট শক্তিশালী, তাই ব্যাটিংয়ে Rony এগিয়ে। সিদ্ধান্ত: দুটোই ভালো, তবে ব্যাটিংয়ে Rony বেশি শক্তিশালী।"
+        }
+      ]
+    },
+    "diag": [
+      {
+        "q": "সঠিক বাক্যটি কোনটি?",
+        "o": [
+          "She is more taller than I",
+          "She is taller than I",
+          "She is tallest than I",
+          "She is taller then I"
+        ],
+        "a": 1,
+        "ex": "Tall-এর comparative taller, than-এর পরে I"
+      },
+      {
+        "q": "Good-এর comparative কোনটি?",
+        "o": [
+          "gooder",
+          "goodest",
+          "more good",
+          "better"
+        ],
+        "a": 3,
+        "ex": "Good অনিয়মিত; comparative better"
+      }
+    ]
+  },
+  "no": 3,
+  "review": {
+    "checks_failed": [],
+    "blind": []
+  }
+}

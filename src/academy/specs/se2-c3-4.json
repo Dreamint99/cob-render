@@ -1,0 +1,623 @@
+{
+  "id": "se2-c3-4",
+  "course": "এসএসসি English 2nd Paper (Grammar)",
+  "chapter": "Adjectives",
+  "lessonNo": "পাঠ ৪",
+  "title": "তুলনা — than, as…as ও অনুশীলন",
+  "next": "Superlative — ব্যবহার ও অনুশীলন",
+  "checks": [
+    [
+      "4",
+      4,
+      "page.mcq-এর প্রতি প্রশ্নে অপশন সংখ্যা"
+    ],
+    [
+      "4",
+      4,
+      "page.mcq-এর প্রশ্ন সংখ্যা"
+    ],
+    [
+      "2",
+      2,
+      "page.multi-এর প্রশ্ন সংখ্যা"
+    ],
+    [
+      "2",
+      2,
+      "page.shared-এর উপ-প্রশ্ন সংখ্যা"
+    ],
+    [
+      "2",
+      2,
+      "page.diag-এর প্রশ্ন সংখ্যা"
+    ],
+    [
+      "4",
+      4,
+      "page.cq-এর অংশ (ক, খ, গ, ঘ)"
+    ],
+    [
+      "1+2+3+4",
+      10,
+      "সৃজনশীলের মোট নম্বর"
+    ]
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "kicker": "ভাবো তো…",
+      "q": "দুই বন্ধু, রহিম আর করিম — কে বেশি লম্বা?",
+      "stage": {
+        "zoom": 1.35,
+        "lanes": [
+          560
+        ],
+        "ground": "none",
+        "ents": [
+          {
+            "id": "p1",
+            "kind": "person",
+            "x": 520,
+            "y": 560,
+            "label": "রহিম",
+            "color": "b"
+          },
+          {
+            "id": "p2",
+            "kind": "person",
+            "x": 1000,
+            "y": 560,
+            "label": "করিম",
+            "color": "p"
+          }
+        ]
+      },
+      "vo": "ধরো তোমার দুই বন্ধু, রহিম আর করিম। দুজনকে পাশাপাশি দাঁড় করালে কে বেশি লম্বা, সেটা তুমি এক নজরেই বলতে পারো। ইংরেজিতেও ঠিক এভাবেই আমরা দুটো জিনিস তুলনা করি। আজ সেই তুলনার কৌশলটাই শিখব।",
+      "frames": 461
+    },
+    {
+      "type": "title",
+      "kicker": "এসএসসি ইংরেজি ২য় পত্র · Grammar · অধ্যায় ৩ · Adjectives",
+      "title": "তুলনা — than ও as…as",
+      "formula": "A + comparative + than + B",
+      "sub": "দুটো জিনিসের মধ্যে পার্থক্য ও মিল বলার উপায়",
+      "vo": "আজকের পাঠ তুলনা। দুটো জিনিসের মধ্যে পার্থক্য বলতে আমরা than ব্যবহার করি। আর মিল বোঝাতে as…as। দুটোই একটু একটু করে নিজে বানাব।",
+      "frames": 331
+    },
+    {
+      "type": "predict",
+      "q": "সঠিক বাক্যটা কোনটি?",
+      "o": [
+        "She is taller than I.",
+        "She is taller than me.",
+        "She is more tall than I."
+      ],
+      "a": 0,
+      "hold": 120,
+      "vo": "আগে নিজে বেছে নাও। একটি মেয়ে আমার চেয়ে লম্বা। কোন বাক্যটা ঠিক? মনে মনে একটা বেছে নাও।",
+      "frames": 195
+    },
+    {
+      "type": "morph",
+      "head": "than-এর গঠন",
+      "size": 100,
+      "rows": [
+        [
+          "tall",
+          "→",
+          "taller"
+        ],
+        [
+          "taller",
+          "+",
+          "than",
+          "+",
+          "I"
+        ],
+        [
+          "She",
+          "is",
+          "taller",
+          "than",
+          "I"
+        ]
+      ],
+      "notes": [
+        "একাক্ষর বিশেষণে -er যোগ হয়",
+        "than-এর পরে subject pronoun বসে",
+        "পূর্ণ বাক্য: She is taller than I"
+      ],
+      "box": "A + comparative + than + pronoun",
+      "vo": "প্রথমে tall থেকে taller হলো, মানে আরও লম্বা। তারপর taller-এর পরে than বসল। than-এর পরে subject pronoun, যেমন I। সব মিলিয়ে: She is taller than I. বলো তো, I-এর জায়গায় me হলে কেমন শোনায়? কথ্যে চলে, কিন্তু পরীক্ষায় I লিখবে।",
+      "frames": 564
+    },
+    {
+      "type": "steps",
+      "head": "উদাহরণ — possessive pronoun",
+      "given": "Her house is beautiful. My house isn't. → Her house is ... than mine.",
+      "lines": [
+        {
+          "t": "beautiful → more beautiful",
+          "why": "দীর্ঘ বিশেষণে more ব্যবহার"
+        },
+        {
+          "t": "Her house is more beautiful than mine",
+          "why": "mine = my house"
+        },
+        {
+          "t": "[g:Her house is more beautiful than mine.]"
+        }
+      ],
+      "vo": "এবার অন্য উদাহরণ। তার বাড়ি সুন্দর, আমার বাড়ি নয়। beautiful দুই সিলেবলের বেশি, তাই more লাগবে। আর than-এর পরে my house-এর বদলে বসে mine। তাই হবে: Her house is more beautiful than mine.",
+      "frames": 486
+    },
+    {
+      "type": "mistake",
+      "head": "সাবধান!",
+      "wrong": "She is more tall than I.",
+      "right": "[g:She is taller than I.]",
+      "why": "tall একাক্ষর, তাই -er; more ব্যবহার হয় না",
+      "vo": "সাবধান! অনেকে tall-এর আগে more বসিয়ে দেয়। কিন্তু tall একটাই সিলেবল, তাই taller হবে। more লাগে লম্বা শব্দে, যেমন interesting।",
+      "frames": 305
+    },
+    {
+      "type": "points",
+      "head": "as…as — সমতা বোঝাতে",
+      "items": [
+        "দুটো জিনিসের গুণ সমান হলে as…as",
+        "প্রথম as-এর পরে বিশেষণের মূল রূপ",
+        "দ্বিতীয় as-এর পরে তুলনার বস্তু বা pronoun",
+        "নেতিবাচক হলে not as…as"
+      ],
+      "vo": "মিল বোঝাতে as দিয়ে as বসাই। প্রথম as-এর পরে বিশেষণের মূল রূপ থাকে, দ্বিতীয় as-এর পরে তুলনার বিষয়। যেমন: You work hard, I work hard too — I work as hard as you. আর না বোঝালে বসে not as…as।",
+      "frames": 497
+    },
+    {
+      "type": "book",
+      "page": 28,
+      "book": "English Grammar and Composition — ৯ম-১০ম শ্রেণি",
+      "title": "Adjectives",
+      "marks": [
+        {
+          "phrase": "Complete the rewritten comparisons using",
+          "kind": "circle",
+          "note": "অনুশীলনের নির্দেশ: তুলনা লিখতে as…as",
+          "n": 1,
+          "c": "r",
+          "at": 0.3,
+          "boxes": [
+            [
+              0.7492,
+              0.301,
+              0.1423,
+              0.0163
+            ],
+            [
+              0.1047,
+              0.3249,
+              0.2915,
+              0.0158
+            ]
+          ],
+          "score": 1.0
+        },
+        {
+          "phrase": "My pencil isn't as new as yours.",
+          "kind": "hl",
+          "note": "নেতিবাচক সমতায় not as…as",
+          "n": 2,
+          "c": "y",
+          "at": 0.7,
+          "boxes": [
+            [
+              0.1762,
+              0.389,
+              0.3141,
+              0.0144
+            ]
+          ],
+          "score": 1.0
+        }
+      ],
+      "vo": "তোমার English Grammar and Composition বইটা খোলো, পৃষ্ঠা আঠাশ। ছয় নম্বর অনুশীলনের নির্দেশটা দেখো, তুলনা লিখতে as…as ব্যবহার করতে বলা হয়েছে। উদাহরণটা খেয়াল করো: My pencil isn't as new as yours. এখানে না বোঝাতে not বসেছে, আর দুই পাশে একই মূল বিশেষণ।",
+      "frames": 610,
+      "img": "book/p33.jpg",
+      "ar": 0.7632,
+      "pdf": 33
+    },
+    {
+      "type": "story",
+      "title": "একটা ছোট্ট কাল্পনিক গল্প",
+      "kind": "fiction",
+      "panels": [
+        {
+          "text": "রিমা আর রাজু একদিন ঠিক করল, কে বেশি দ্রুত দৌড়ায়।",
+          "draw": [
+            "person",
+            "people"
+          ]
+        },
+        {
+          "text": "রাজু: আমি তোমার চেয়ে দ্রুত! রিমা: আমি তোমার মতোই দ্রুত।",
+          "draw": "flag"
+        },
+        {
+          "text": "দৌড় শেষে দেখা গেল, দুজনেই সমান সময়ে পৌঁছেছে।",
+          "draw": "star"
+        }
+      ],
+      "lesson": "পার্থক্য বোঝাতে than, সমতা বোঝাতে as…as।",
+      "lessonAt": 0.8,
+      "vo": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। এটা একটা কাল্পনিক গল্প। রিমা আর তার ভাই রাজু কে বেশি দ্রুত দৌড়ায়, তাই নিয়ে একদিন বাজি ধরল। শেষে দেখা গেল দুজন সমান সময়ে পৌঁছেছে। গল্পটা থেকে মনে রাখো: পার্থক্যে than, সমতায় as…as।",
+      "frames": 572
+    },
+    {
+      "type": "quizQ",
+      "q": "সঠিক শূন্যস্থান: My pencil isn't ____ new ____ yours.",
+      "o": [
+        "as … as",
+        "more … than",
+        "so … than",
+        "the … as"
+      ],
+      "a": 0,
+      "hold": 150,
+      "vo": "এবার তোমার পালা। আমার পেন্সিল তোমারটার মতো নতুন নয়। শূন্যস্থানে কোন জোড়াটি বসবে? একটু ভেবে নাও।",
+      "frames": 212
+    },
+    {
+      "type": "quizA",
+      "q": "সঠিক শূন্যস্থান: My pencil isn't ____ new ____ yours.",
+      "o": [
+        "as … as",
+        "more … than",
+        "so … than",
+        "the … as"
+      ],
+      "a": 0,
+      "ex": "not as new as yours — সমতা নেতিবাচক",
+      "vo": "সঠিক উত্তর ক, as…as। সমতা বোঝাতে এই জোড়াই লাগে। more…than লিখলে তুমি পার্থক্য বুঝিয়েছ, সমতা নয়।",
+      "frames": 260
+    },
+    {
+      "type": "khata",
+      "stem": "রাজিব ও করিম দুই বন্ধু। রাজিবের বাড়ি বড়, করিমের বাড়ি ছোট। পড়াশোনায় দুজনেই সমান ভালো।",
+      "parts": [
+        {
+          "k": "ক",
+          "m": 1,
+          "q": "Comparative adjective কী?",
+          "lines": [
+            {
+              "t": "Comparative = দুটোর তুলনায় বিশেষণের রূপ",
+              "tick": 1
+            }
+          ]
+        },
+        {
+          "k": "খ",
+          "m": 2,
+          "q": "as…as-এর ব্যবহার ব্যাখ্যা করো।",
+          "lines": [
+            {
+              "t": "সংজ্ঞা: গুণ সমান হলে as + বিশেষণ + as",
+              "k": "label",
+              "tick": 1
+            },
+            {
+              "t": "যেমন: Karim is as good as Rajib.",
+              "tick": 1
+            }
+          ]
+        },
+        {
+          "k": "গ",
+          "m": 3,
+          "q": "উদ্দীপক থেকে তুলনামূলক বাক্য লেখো।",
+          "lines": [
+            {
+              "t": "প্রদত্ত: রাজিবের বাড়ি বড়, করিমের ছোট",
+              "k": "label"
+            },
+            {
+              "t": "A + comparative + than + B",
+              "k": "box"
+            },
+            {
+              "t": "Rajib's house is bigger than Karim's.",
+              "tick": 1
+            },
+            {
+              "t": "Karim is as good in study as Rajib.",
+              "tick": 2
+            }
+          ],
+          "miss": {
+            "line": 1,
+            "t": "সূত্র না লিখলে এখানে নম্বর কাটে"
+          }
+        },
+        {
+          "k": "ঘ",
+          "m": 4,
+          "q": "উদ্দীপকের দুই বন্ধুর মধ্যে তুলনা করে কোনটি ভালো বলা যায়, যুক্তিসহ লেখো।",
+          "lines": [
+            {
+              "t": "তুলনা: বাড়িতে রাজিব এগিয়ে (bigger)",
+              "tick": 1
+            },
+            {
+              "t": "পড়াশোনায় দুজন সমান (as…as)",
+              "tick": 1
+            },
+            {
+              "t": "উত্তর: বাড়ির দিক থেকে রাজিব ভালো",
+              "k": "ans",
+              "tick": 2
+            }
+          ],
+          "miss": {
+            "line": 2,
+            "t": "যুক্তি ও সিদ্ধান্ত না লিখলে ঘ-তে নম্বর কাটে"
+          }
+        }
+      ],
+      "key": {
+        "title": "যেকোনো প্রশ্নে খাটে",
+        "items": [
+          "পার্থক্য? → comparative + than",
+          "সমতা? → as + মূল রূপ + as",
+          "না-সমতা? → not as + মূল রূপ + as",
+          "than-এর পরে pronoun: I, he, mine"
+        ],
+        "at": 0.84
+      },
+      "vo": "খাতায় সৃজনশীলের উত্তর কীভাবে লিখবে, দেখো। ক-তে এক লাইনে সংজ্ঞা। খ-তে সংজ্ঞা আর একটা উদাহরণ। গ-তে বাক্য লেখার আগে সূত্রটা লেখো: comparative plus than। সূত্র না লিখলে পরীক্ষক গ-তে নম্বর কাটেন। ঘ-তে যুক্তি, তুলনা আর সিদ্ধান্ত, তিনটাই লাগে।",
+      "frames": 610
+    },
+    {
+      "type": "recap",
+      "items": [
+        "পার্থক্য: comparative + than",
+        "সমতা: as + বিশেষণ + as",
+        "than-এর পরে pronoun: I, he, mine",
+        "একাক্ষরে -er, দীর্ঘ শব্দে more"
+      ],
+      "vo": "আজ শিখলাম: পার্থক্য বোঝাতে comparative আর than। সমতা বোঝাতে as…as। than-এর পরে pronoun বসে, আর শব্দের দৈর্ঘ্য দেখে -er নাকি more ঠিক করতে হবে।",
+      "frames": 371
+    },
+    {
+      "type": "outro",
+      "head": "পরের পাঠ: Superlative — ব্যবহার ও অনুশীলন",
+      "vo": "পরের পাঠে দেখব, অনেকের মধ্যে সবচেয়ে বেশি বা কম বোঝাতে the-সহ superlative কীভাবে লাগে। অনুশীলন আর এআই শিক্ষক পাবে এআই ইউনিভার্সিটি একাডেমিতে।",
+      "frames": 344
+    }
+  ],
+  "voice": "6fKdJFZHa5oCXNSVGieE",
+  "map": [
+    "Positive ও Comparative",
+    "than ও as…as",
+    "Superlative"
+  ],
+  "no": 4,
+  "page": {
+    "lede": "এই পাঠ শেষে তুমি দুটো জিনিসের পার্থক্য (than) ও সমতা (as…as) বাক্যে প্রকাশ করতে পারবে।",
+    "explain": [
+      "দুটো জিনিসের তুলনা করতে comparative adjective-এর পরে than বসে। যেমন: She is taller than I.",
+      "than-এর পরে subject pronoun (I, he, she) বা possessive pronoun (mine, yours) বসতে পারে।",
+      "দুটো জিনিস সমান হলে as + বিশেষণ + as ব্যবহার হয়। না বোঝালে not as…as।"
+    ],
+    "terms": [
+      {
+        "t": "Comparative",
+        "d": "দুটো জিনিসের মধ্যে তুলনা বোঝায় এমন বিশেষণের রূপ।"
+      },
+      {
+        "t": "than",
+        "d": "পার্থক্যের তুলনায় দ্বিতীয় বস্তুটির আগে বসে।"
+      },
+      {
+        "t": "as…as",
+        "d": "দুটো জিনিসের গুণ সমান বোঝাতে ব্যবহার হয়।"
+      }
+    ],
+    "formulas": [
+      "Comparative + than: A + is + taller + than + B",
+      "Equal: A + is + as + adjective + as + B"
+    ],
+    "examples": [
+      {
+        "q": "Rewrite: Your school bag is expensive. My school bag isn't.",
+        "steps": [
+          "নেতিবাচক সমতা → not as…as",
+          "My school bag isn't as expensive as yours."
+        ],
+        "ans": "My school bag isn't as expensive as yours."
+      },
+      {
+        "q": "Complete: Urmila is good at English. I'm not. → She is ... than I.",
+        "steps": [
+          "good → better (irregular)",
+          "She is better than I."
+        ],
+        "ans": "She is better than I."
+      }
+    ],
+    "tips": [
+      "tall, big, nice-এর মতো একাক্ষরে -er/-r, দীর্ঘ শব্দে more।",
+      "than-এর পরে pronoun: I লিখবে, me নয় (পরীক্ষায়)।",
+      "as…as-এর মাঝে বিশেষণের মূল রূপ থাকে, comparative নয়।"
+    ],
+    "story": {
+      "title": "একটা ছোট্ট কাল্পনিক গল্প",
+      "kind": "fiction",
+      "text": "আচ্ছা, এবার তোমাকে একটা ছোট্ট গল্প শোনাই। এটা একটা কাল্পনিক গল্প। রিমা আর তার ভাই রাজু একদিন ঠিক করল, কে বেশি দ্রুত দৌড়াতে পারে। রাজু বলল, সে রিমার চেয়ে দ্রুত। রিমা হেসে বলল, আমি তোমার মতোই দ্রুত। শেষে দৌড় শেষ হলে দেখা গেল, দুজনেই সমান সময়ে পৌঁছেছে। এই গল্প থেকে মনে রাখো: পার্থক্য বোঝাতে than, আর সমতা বোঝাতে as…as।",
+      "lesson": "পার্থক্য বোঝাতে than, সমতা বোঝাতে as…as।",
+      "source": ""
+    },
+    "mcq": [
+      {
+        "q": "She is ____ than I.",
+        "o": [
+          "as tall",
+          "taller",
+          "tallest",
+          "more tall"
+        ],
+        "a": 1,
+        "ex": "tall একাক্ষর, তাই -er যোগ হয়: taller।"
+      },
+      {
+        "q": "My bag is ____ than yours.",
+        "o": [
+          "more heavy",
+          "heavyer",
+          "heavier",
+          "as heavy"
+        ],
+        "a": 2,
+        "ex": "heavy → heavier (y → ier)।"
+      },
+      {
+        "q": "Her house is ____ than mine.",
+        "o": [
+          "beautifuler",
+          "most beautiful",
+          "beautiful",
+          "more beautiful"
+        ],
+        "a": 3,
+        "ex": "beautiful দীর্ঘ বিশেষণ, তাই more beautiful।"
+      },
+      {
+        "q": "He is ____ as I.",
+        "o": [
+          "as tall",
+          "taller",
+          "tallest",
+          "more tall"
+        ],
+        "a": 0,
+        "ex": "সমতায় as + মূল রূপ + as: as tall as।"
+      }
+    ],
+    "multi": [
+      {
+        "stmts": [
+          "Comparative-এর পরে than বসে।",
+          "as…as দিয়ে পার্থক্য বোঝানো হয়।",
+          "than-এর পরে pronoun বসতে পারে।"
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও ii",
+          "i ও iii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "a": 1,
+        "ex": "as…as সমতা বোঝায়, পার্থক্য নয়; বাকি দুটো সঠিক।"
+      },
+      {
+        "stmts": [
+          "good-এর comparative হলো better।",
+          "as…as দিয়ে সমতা বোঝানো হয়।",
+          "tall-এর comparative হলো more tall।"
+        ],
+        "q": "নিচের কোনটি সঠিক?",
+        "o": [
+          "i ও ii",
+          "i ও iii",
+          "ii ও iii",
+          "i, ii ও iii"
+        ],
+        "a": 0,
+        "ex": "tall-এর comparative taller; more tall ভুল।"
+      }
+    ],
+    "shared": {
+      "stem": "Rima and Tuli are sisters. Rima is 15 years old. Tuli is 13 years old. Rima is taller than Tuli. But Tuli is as clever as Rima.",
+      "items": [
+        {
+          "q": "Who is taller?",
+          "o": [
+            "Tuli",
+            "both",
+            "Rima",
+            "none"
+          ],
+          "a": 2,
+          "ex": "Rima is taller than Tuli।"
+        },
+        {
+          "q": "How is Tuli compared to Rima in cleverness?",
+          "o": [
+            "as clever as",
+            "more clever",
+            "less clever",
+            "cleverer"
+          ],
+          "a": 0,
+          "ex": "দুজনেই সমান চতুর, তাই as clever as।"
+        }
+      ]
+    },
+    "cq": {
+      "stem": "রাজিব ও করিম দুই বন্ধু। রাজিবের বাড়ি বড়, করিমের বাড়ি ছোট। রাজিবের পড়াশোনা ভালো, করিমের পড়াশোনা রাজিবের মতোই ভালো।",
+      "parts": [
+        {
+          "k": "ক",
+          "q": "Comparative adjective কী?",
+          "marks": 1,
+          "ans": "দুটো জিনিসের তুলনা বোঝাতে বিশেষণের যে রূপ হয়, যেমন bigger, better।"
+        },
+        {
+          "k": "খ",
+          "q": "as…as-এর ব্যবহার ব্যাখ্যা করো।",
+          "marks": 2,
+          "ans": "দুটো জিনিসের গুণ সমান বোঝাতে as + বিশেষণ + as ব্যবহার হয়। যেমন: Karim is as good as Rajib."
+        },
+        {
+          "k": "গ",
+          "q": "উদ্দীপক থেকে তুলনামূলক বাক্য লেখো।",
+          "marks": 3,
+          "ans": "প্রদত্ত: রাজিবের বাড়ি বড়, করিমের ছোট। সূত্র: A + comparative + than + B। উত্তর: Rajib's house is bigger than Karim's. Karim is as good in study as Rajib."
+        },
+        {
+          "k": "ঘ",
+          "q": "উদ্দীপকের দুই বন্ধুর মধ্যে তুলনা করে কোনটি ভালো বলা যায়, যুক্তিসহ লেখো।",
+          "marks": 4,
+          "ans": "তুলনা: বাড়ির দিক থেকে রাজিব এগিয়ে, কারণ তার বাড়ি বড়। পড়াশোনায় দুজন সমান, তাই সেখানে কাউকে এগিয়ে বলা যায় না। সিদ্ধান্ত: বাড়ির বিচারে রাজিব ভালো, পড়াশোনায় দুজনই সমান।"
+        }
+      ]
+    },
+    "diag": [
+      {
+        "q": "She is taller ____ I. — শূন্যস্থানে কোনটি?",
+        "o": [
+          "as",
+          "than",
+          "more",
+          "the"
+        ],
+        "a": 1,
+        "ex": "পার্থক্যে comparative-এর পরে than।"
+      },
+      {
+        "q": "সমতা বোঝাতে কোন গঠনটি ঠিক?",
+        "o": [
+          "more … than",
+          "so … than",
+          "the … most",
+          "as … as"
+        ],
+        "a": 3,
+        "ex": "সমতায় as…as।"
+      }
+    ]
+  },
+  "review": {
+    "checks_failed": [],
+    "blind": []
+  }
+}

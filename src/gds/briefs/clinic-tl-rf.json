@@ -1,0 +1,54 @@
+{
+  "id": "clinic-tl-rf",
+  "kind": "clinic",
+  "theme": "amadeus",
+  "shorts": true,
+  "title": "টাইম লিমিট আর RF-এর ভুল",
+  "goal": "টিকেটিং টাইম লিমিট আর রিসিভড ফ্রম নিয়ে চেনা ভুল",
+  "mistakes": [
+    {
+      "head": "টাইম লিমিট ফ্লাইটের পরে",
+      "setup": [
+        "AN20DECDACDXB",
+        "SS1Y1",
+        "NM1RAHMAN/KARIM MR"
+      ],
+      "wrong": "TKTL25DEC",
+      "right": "TKTL20NOV",
+      "why": "লিমিট ফ্লাইটের আগের তারিখ"
+    },
+    {
+      "head": "TKTL-এ তারিখ নেই",
+      "setup": [
+        "AN20DECDACDXB",
+        "SS1Y1",
+        "NM1RAHMAN/KARIM MR"
+      ],
+      "wrong": "TKTL",
+      "right": "TKTL20NOV",
+      "why": "TKTL + তারিখ, অথবা TKOK"
+    },
+    {
+      "head": "RF-এ নাম নেই",
+      "setup": [
+        "AN20DECDACDXB",
+        "SS1Y1",
+        "NM1RAHMAN/KARIM MR"
+      ],
+      "wrong": "RF",
+      "right": "RF KARIM",
+      "why": "RF-এর পরে কে বললেন"
+    },
+    {
+      "head": "পার হয়ে যাওয়া তারিখে লিমিট",
+      "setup": [
+        "AN20DECDACDXB",
+        "SS1Y1",
+        "NM1RAHMAN/KARIM MR"
+      ],
+      "wrong": "TKTL01NOV",
+      "right": "TKTL20NOV",
+      "why": "লিমিট আজ থেকে ফ্লাইটের আগের মধ্যে"
+    }
+  ]
+}

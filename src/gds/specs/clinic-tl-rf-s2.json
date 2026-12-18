@@ -1,0 +1,102 @@
+{
+  "id": "clinic-tl-rf-s2",
+  "kind": "short",
+  "format": "short",
+  "theme": "amadeus",
+  "date": "2026-11-05",
+  "hook": [
+    "TKTL-এ তারিখ নেই — ",
+    "ঠিক করার উপায়"
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "sub": "",
+      "vo": "TKTL-এ তারিখ নেই   ঠিক করার উপায়। চলুন দেখি কীভাবে ঠিক করবেন।",
+      "frames": 139
+    },
+    {
+      "type": "fix",
+      "fresh": true,
+      "head": "TKTL-এ তারিখ নেই",
+      "task": "TKTL-এ তারিখ নেই",
+      "setup": [
+        "AN20DECDACDXB",
+        "SS1Y1",
+        "NM1RAHMAN/KARIM MR"
+      ],
+      "wrong": {
+        "cmd": "TKTL",
+        "rows": [
+          {
+            "k": "err",
+            "t": "INVALID FORMAT"
+          },
+          {
+            "k": "tip",
+            "t": "টিকিটিং টাইম লিমিট: TKTL20NOV — এই তারিখের মধ্যে টিকিট না করলে বুকিং বাতিল হতে পারে। এখনই টিকিট করলে TKOK। Galileo: T.TAU/20NOV।"
+          }
+        ],
+        "err": true
+      },
+      "right": {
+        "cmd": "TKTL20NOV",
+        "rows": [
+          {
+            "t": "RP/DACAUBLAB/                (নতুন PNR - এখনো সেভ হয়নি)",
+            "k": "warn"
+          },
+          {
+            "t": "  1.RAHMAN/KARIM MR",
+            "sp": [
+              [
+                2,
+                3,
+                "num"
+              ]
+            ]
+          },
+          {
+            "t": "  2 FZ 6408  Y 20DEC S DACDXB HK1  0130 0505   E0 7M8",
+            "sp": [
+              [
+                4,
+                11,
+                "fl"
+              ],
+              [
+                15,
+                20,
+                "date"
+              ],
+              [
+                23,
+                29,
+                "city"
+              ],
+              [
+                30,
+                33,
+                "ok"
+              ]
+            ]
+          },
+          {
+            "t": "  3 TK TL20NOV/DACAUBLAB"
+          }
+        ]
+      },
+      "why": "TKTL + তারিখ, অথবা TKOK",
+      "vo": "অনেকেই TKTL লেখার সময় তারিখ বাদ দিয়ে ফেলেন। ল্যাব এখানে সরাসরি INVALID FORMAT দেখিয়েছে। সঠিক উপায় হলো TKTL এর সঙ্গে তারিখ যোগ করা, যেমন TKTL20NOV।",
+      "frames": 440
+    },
+    {
+      "type": "cta",
+      "head": "নিজে হাতে চালিয়ে শিখুন",
+      "sub": "টিকেটিং ল্যাবে আজই অনুশীলন করুন",
+      "url": "aiuniversitybd.com/gds-lab",
+      "vo": "নিজে হাতে চালিয়ে দেখতে চাইলে AI University-র টিকেটিং ল্যাবে আজই অনুশীলন করুন।",
+      "frames": 158
+    }
+  ]
+}

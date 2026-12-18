@@ -1,0 +1,44 @@
+{
+  "id": "split-pnr",
+  "kind": "walkthrough",
+  "theme": "amadeus",
+  "title": "PNR স্প্লিট: একজন যাত্রী আলাদা করা",
+  "goal": "দুজনের PNR থেকে একজনকে আলাদা করা (একজনের তারিখ বদলাবে বলে)",
+  "parts": [
+    {
+      "task": "২ জনের PNR → যাত্রী ২ আলাদা",
+      "setup": [
+        "AN20DECDACDXB",
+        "SS2Y1",
+        "NM1RAHMAN/KARIM MR",
+        "NM1RAHMAN/SALMA MRS",
+        "AP DAC 01711000000",
+        "TKOK",
+        "RF KARIM",
+        "ER"
+      ],
+      "steps": [
+        {
+          "cmd": "RT",
+          "note": "দুজনের PNR"
+        },
+        {
+          "cmd": "SP2",
+          "note": "যাত্রী ২ আলাদা"
+        },
+        {
+          "cmd": "RF KARIM",
+          "note": "রিসিভড ফ্রম"
+        },
+        {
+          "cmd": "ER",
+          "note": "সেভ"
+        },
+        {
+          "cmd": "RT",
+          "note": "এখন PNR"
+        }
+      ]
+    }
+  ]
+}
