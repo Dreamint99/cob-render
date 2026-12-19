@@ -4,10 +4,10 @@ import React from "react";
 import { AbsoluteFill, Audio, Img, Sequence, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig, Easing } from "remotion";
 
 export const KETUMI_LEN = 630;
-const C = { bg1: "#3a2fd0", bg2: "#1d1784", ink: "#160f3d", yel: "#ffd84a", mint: "#3fe0b0", red: "#ff4d5e", cream: "#fff6dc", white: "#ffffff", lime: "#9be15d" };
-const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
-const ease = Easing.bezier(0.22, 1, 0.36, 1);
-const T = (f: number, a: number, b: number, x = 0, y = 1) => interpolate(f, [a, b], [x, y], { ...clamp, easing: ease });
+export const C = { bg1: "#3a2fd0", bg2: "#1d1784", ink: "#160f3d", yel: "#ffd84a", mint: "#3fe0b0", red: "#ff4d5e", cream: "#fff6dc", white: "#ffffff", lime: "#9be15d" };
+export const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
+export const ease = Easing.bezier(0.22, 1, 0.36, 1);
+export const T = (f: number, a: number, b: number, x = 0, y = 1) => interpolate(f, [a, b], [x, y], { ...clamp, easing: ease });
 
 if (typeof document !== "undefined") {
   for (const [fam, file] of [["Baloo", "BalooDa2.ttf"], ["Hind", "HindSiliguri-Bold.ttf"]]) {
@@ -15,15 +15,15 @@ if (typeof document !== "undefined") {
     ff.load().then(() => document.fonts.add(ff)).catch(() => {});
   }
 }
-const HEAD = "Baloo, 'Baloo Da 2', sans-serif", BODY = "Hind, 'Hind Siliguri', sans-serif";
+export const HEAD = "Baloo, 'Baloo Da 2', sans-serif", BODY = "Hind, 'Hind Siliguri', sans-serif";
 
-const useSp = (start: number, damping = 12, stiffness = 140) => {
+export const useSp = (start: number, damping = 12, stiffness = 140) => {
   const f = useCurrentFrame(); const { fps } = useVideoConfig();
   return spring({ frame: f - start, fps, config: { damping, stiffness } });
 };
 
 // ---------- background: night sky, moon, twinkling stars, drifting clouds ----------
-const Sky: React.FC = () => {
+export const Sky: React.FC = () => {
   const f = useCurrentFrame();
   return (
     <AbsoluteFill style={{ background: `radial-gradient(900px 900px at 30% ${25 + Math.sin(f / 60) * 3}%, #5a4ff0 0%, transparent 60%), linear-gradient(180deg, ${C.bg1}, ${C.bg2})` }}>
@@ -44,12 +44,12 @@ const Sky: React.FC = () => {
 };
 
 // ---------- sticker primitives (thick ink outline + offset shadow, like the site) ----------
-const Sticker: React.FC<{ bg: string; color?: string; style?: React.CSSProperties; children: React.ReactNode; r?: number; sh?: number }> = ({ bg, color = C.ink, style, children, r = 34, sh = 12 }) => (
+export const Sticker: React.FC<{ bg: string; color?: string; style?: React.CSSProperties; children: React.ReactNode; r?: number; sh?: number }> = ({ bg, color = C.ink, style, children, r = 34, sh = 12 }) => (
   <div style={{ background: bg, color, border: `7px solid ${C.ink}`, borderRadius: r, boxShadow: `${sh}px ${sh}px 0 ${C.ink}`, ...style }}>{children}</div>
 );
 
 // lime blob mascot with blinking eyes
-const Blob: React.FC<{ size?: number; color?: string; mood?: "happy" | "wow" | "love"; t?: number }> = ({ size = 220, color = C.lime, mood = "happy", t = 0 }) => {
+export const Blob: React.FC<{ size?: number; color?: string; mood?: "happy" | "wow" | "love"; t?: number }> = ({ size = 220, color = C.lime, mood = "happy", t = 0 }) => {
   const f = useCurrentFrame();
   const blink = (f + t) % 70 < 4 ? 0.15 : 1, bob = Math.sin((f + t) / 9) * 6;
   return (
@@ -78,7 +78,7 @@ const Blob: React.FC<{ size?: number; color?: string; mood?: "happy" | "wow" | "
 };
 
 // chat bubble that pops in
-const Bubble: React.FC<{ at: number; side: "l" | "r"; text: string; y: number; bg?: string }> = ({ at, side, text, y, bg }) => {
+export const Bubble: React.FC<{ at: number; side: "l" | "r"; text: string; y: number; bg?: string }> = ({ at, side, text, y, bg }) => {
   const s = useSp(at, 11, 170);
   const f = useCurrentFrame();
   if (f < at) return null;
@@ -90,7 +90,7 @@ const Bubble: React.FC<{ at: number; side: "l" | "r"; text: string; y: number; b
 };
 
 // phone mockup holding a real screenshot
-const Phone: React.FC<{ src: string; w?: number; style?: React.CSSProperties; children?: React.ReactNode }> = ({ src, w = 640, style, children }) => {
+export const Phone: React.FC<{ src: string; w?: number; style?: React.CSSProperties; children?: React.ReactNode }> = ({ src, w = 640, style, children }) => {
   const h = w * (1688 / 780);
   return (
     <div style={{ position: "absolute", width: w + 36, height: h + 36, borderRadius: 72, background: C.ink, padding: 18, boxShadow: `18px 18px 0 rgba(10,6,40,.55)`, ...style }}>

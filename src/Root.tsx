@@ -39,6 +39,7 @@ import { CoffinReport, CF_LEN } from "./investigation/Coffin";
 import { FlightCancel, FLIGHT_LEN } from "./news/stories/FlightCancel";
 import { TinkerFeature, TINKER_LEN } from "./feature/Tinker";
 import { KeTumiReel, KETUMI_LEN } from "./ketumi/KeTumiReel";
+import { KeTumiFriends, FRIENDS_LEN } from "./ketumi/KeTumiFriends";
 import { MasumFeature, MASUM_LEN } from "./feature/Masum";
 import { Masum2, MASUM2_LEN } from "./feature/Masum2";
 import { DataReel, REELS as DATA_REELS } from "./investigation/DataReel";
@@ -181,6 +182,7 @@ export const Root = () => (
     <Composition id="FeatureMasum" component={MasumFeature} durationInFrames={MASUM_LEN} fps={30} width={1920} height={1080} />
     <Composition id="FeatureTinker" component={TinkerFeature} durationInFrames={TINKER_LEN} fps={30} width={1920} height={1080} />
     <Composition id="KeTumiReel" component={KeTumiReel} durationInFrames={KETUMI_LEN} fps={30} width={1080} height={1920} />
+    <Composition id="KeTumiFriends" component={KeTumiFriends} durationInFrames={FRIENDS_LEN} fps={30} width={1080} height={1920} />
     <Composition id="NewsFlightCancel" component={FlightCancel} durationInFrames={FLIGHT_LEN} fps={30} width={1920} height={1080} />
     <Composition id="InvCoffin" component={CoffinReport} durationInFrames={CF_LEN} fps={30} width={1920} height={1080} />
     <Composition id="InvHoneyTrap" component={HoneyTrap} durationInFrames={HT_LEN} fps={30} width={1920} height={1080} />
