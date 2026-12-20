@@ -10,7 +10,7 @@ import { AbsoluteFill, Audio, Img, Sequence, interpolate, staticFile, useCurrent
 export type Scene = { kind: string; label: string; icon: string; title: string; vo: string; n?: number; big?: string; kick?: string; chips?: string[]; stat?: string[]; steps?: string[][]; src: string; frames: number;
   viz?: string; tag?: string; alerts?: string[][]; nodes?: string[][]; num?: number; suffix?: string; note?: string; myth?: string; fact?: string;
   app?: string; path?: string[]; final?: { kind: string; label?: string; to?: boolean; options?: string[]; from?: number; pick?: number }; items?: (string | string[])[];
-  center?: string; ring?: (string | number)[][]; cards?: string[][] };
+  center?: string; ring?: (string | number)[][]; cards?: string[][]; img?: string; credit?: string; pos?: string };
 export type Spec = { id: string; title: string; topic?: string; handle?: string; name?: string; scenes: Scene[] };
 export const reelTotal = (s: Spec) => s.scenes.reduce((a, x) => a + x.frames, 0);
 
@@ -381,6 +381,7 @@ const Art: React.FC<{ s: Scene; spec: Spec }> = ({ s, spec }) => {
   if (s.viz === "list") return <ListArt s={s} />;
   if (s.viz === "radial") return <RadialArt s={s} />;
   if (s.viz === "cards") return <CardsArt s={s} />;
+  if (s.viz === "photo") return <PhotoArt s={s} />;
   const k = keyOf(s);
   if (k === "hook") return <HookArt />;
   if (k === "why") return <WhyArt />;
@@ -590,6 +591,20 @@ const CardsArt: React.FC<{ s: Scene }> = ({ s }) => {
       <div style={abs(40, 30, { display: "flex", alignItems: "center", gap: 12 })}><div style={{ width: 10, height: 10, borderRadius: 5, background: ACC }} /><div style={{ ...bnT(650), fontSize: 26, color: ACC }}>{tag}</div></div>
       <div style={abs(40, 78, { right: 40, ...bnT(650), fontSize: H > 220 ? 46 : 40, lineHeight: 1.22, color: INK })}>{txt}</div>
     </Panel>; })}</>;
+};
+
+// a real photograph (Wikimedia Commons) in a tall card with a slow push-in, one big highlight and the credit
+const PhotoArt: React.FC<{ s: Scene }> = ({ s }) => {
+  const f = useCurrentFrame(); const k = t(f, 0, s.frames); const pb = t(f, 18, 40);
+  return <Panel x={60} y={466} w={960} h={750} d={0} ry={-4} style={{ overflow: "hidden", padding: 0 }}>
+    <Img src={staticFile(s.img || "")} style={{ position: "absolute", inset: 0, width: "100%", height: "100%", objectFit: "cover", objectPosition: s.pos || "50% 50%",
+      transform: `scale(${1.06 + 0.12 * k}) translate(${(k - 0.5) * -18}px, ${(k - 0.5) * -10}px)`, filter: "saturate(1.08) contrast(1.04)" }} />
+    <div style={{ position: "absolute", inset: 0, background: "linear-gradient(180deg, rgba(8,8,10,.15) 0%, rgba(8,8,10,0) 40%, rgba(8,8,10,.85) 100%)" }} />
+    {s.big ? <div style={abs(40, 590, { right: 40, opacity: pb, transform: `translateY(${(1 - pb) * 30}px)` })}>
+      <span style={{ ...bnT(700), fontSize: 64, lineHeight: 1.1, color: INK, background: ACC, padding: "6px 22px 10px", borderRadius: 16, boxDecorationBreak: "clone", WebkitBoxDecorationBreak: "clone" }}>{s.big}</span>
+    </div> : null}
+    {s.credit ? <div style={abs(24, 20, { right: 24, textAlign: "right", fontFamily: "InterV", fontWeight: 500, fontSize: 17, color: "rgba(255,255,255,.78)", textShadow: "0 1px 6px rgba(0,0,0,.8)" })}>{s.credit}</div> : null}
+  </Panel>;
 };
 
 /* ---------- scene shell: zoom-through transition + slow camera push ---------- */
