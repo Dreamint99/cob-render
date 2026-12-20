@@ -1,0 +1,4454 @@
+{
+ "id": "df-theranos",
+ "title": "THERANOS",
+ "file": "04",
+ "voice": {
+  "ref": "fd176117735446968cca7911ee4da42b",
+  "speed": 1.0,
+  "name": "DEEP STORY (fish.audio library voice)"
+ },
+ "seq": [
+  {
+   "t": "hold",
+   "dur": 3.4,
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "SEPTEMBER 8, 2014",
+      "PIER 48 · SAN FRANCISCO"
+     ],
+     "w": 1
+    }
+   ],
+   "id": "open",
+   "chapter": "Cold open"
+  },
+  {
+   "t": "vo",
+   "id": "t01",
+   "text": "A September afternoon on a pier in San Francisco. A thirty-year-old woman in a black turtleneck walks out onto a white stage, in front of a technology conference.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "df_th_stage",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.35
+      ],
+      [
+       1.15,
+       0.5,
+       0.3
+      ]
+     ],
+     "w": 1,
+     "fit": "contain",
+     "loc": "TechCrunch Disrupt · San Francisco, Sept. 8, 2014"
+    },
+    {
+     "k": "photo",
+     "img": "df_th_shieber2",
+     "kb": [
+      [
+       1.05,
+       0.4,
+       0.5
+      ],
+      [
+       1.2,
+       0.32,
+       0.45
+      ]
+     ],
+     "w": 1
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "t02",
+   "text": "Her company says it can run hundreds of lab tests from a few drops of blood, pricked from a finger. Cheaper. Faster. No needles.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "df_th_shieber",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.25,
+       0.62,
+       0.5
+      ]
+     ],
+     "w": 1
+    },
+    {
+     "k": "photo",
+     "img": "df_th_tube",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.45
+      ],
+      [
+       1.25,
+       0.5,
+       0.3
+      ]
+     ],
+     "w": 1,
+     "label": "Representative footage"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "t03",
+   "text": "Private investors have just bought shares at a price that values the company at about nine billion dollars.",
+   "shots": [
+    {
+     "k": "counter",
+     "to": 9000000000,
+     "from": 0,
+     "label": "what private share prices said Theranos was worth",
+     "src": "Forbes / Fortune, 2014 · implied by private share sales",
+     "fmt": {
+      "pre": "$"
+     },
+     "w": 1,
+     "sfx": [
+      {
+       "src": "boom_hit",
+       "vol": 0.35,
+       "at": 0.4
+      }
+     ],
+     "kicker": "Theranos · valuation, 2014",
+     "size": 150
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "t04",
+   "text": "Forbes puts her own stake at four and a half billion. She owns more than half of the company, and almost all of the votes.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "df_th_holmes14",
+     "kb": [
+      [
+       1.1,
+       0.4,
+       0.35
+      ],
+      [
+       1.3,
+       0.38,
+       0.3
+      ]
+     ],
+     "w": 1,
+     "lt": [
+      "Elizabeth Holmes",
+      "Founder & CEO, Theranos"
+     ]
+    },
+    {
+     "k": "photo",
+     "img": "df_th_krejci",
+     "kb": [
+      [
+       1.1,
+       0.45,
+       0.45
+      ],
+      [
+       1.3,
+       0.42,
+       0.4
+      ]
+     ],
+     "w": 1
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "t05",
+   "text": "Nobody on that stage asks the obvious question. Of all those tests, how many does her machine actually run?",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "df_th_shieber2",
+     "kb": [
+      [
+       1.6,
+       0.3,
+       0.45
+      ],
+      [
+       1.85,
+       0.3,
+       0.42
+      ]
+     ],
+     "w": 1
+    },
+    {
+     "k": "black",
+     "w": 1,
+     "sfx": {
+      "src": "subhum",
+      "vol": 0.3
+     }
+    }
+   ],
+   "tail": 1.0
+  },
+  {
+   "t": "vo",
+   "id": "t06",
+   "text": "The answer was sitting in her own laboratory. In the years that followed, it would cost investors hundreds of millions of dollars, wipe out two years of patients' results, and send two people to federal prison.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "df_th_newark",
+     "kb": [
+      [
+       1.05,
+       0.6,
+       0.5
+      ],
+      [
+       1.25,
+       0.7,
+       0.55
+      ]
+     ],
+     "w": 1,
+     "loc": "Newark, California"
+    },
+    {
+     "k": "photo",
+     "img": "df_th_bryan",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.3,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "credit": "U.S. Bureau of Prisons"
+    }
+   ],
+   "tail": 0.8
+  },
+  {
+   "t": "hold",
+   "dur": 5.5,
+   "shots": [
+    {
+     "k": "dfopen",
+     "title": "The $9 Billion Blood Test",
+     "w": 1,
+     "sfx": [
+      {
+       "src": "boom_hit",
+       "vol": 0.45,
+       "at": 0.5
+      }
+     ]
+    }
+   ],
+   "id": "dfopen"
+  },
+  {
+   "t": "vo",
+   "id": "t07",
+   "text": "This is the story of Theranos, told the way the court records tell it. In numbers. Nine billion dollars of value. About a hundred thousand dollars of revenue. And twelve.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "df_th_logo",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.1,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "fit": "print"
+    },
+    {
+     "k": "type",
+     "lines": [
+      "$9,000,000,000",
+      "$100,000",
+      "12"
+     ],
+     "w": 1,
+     "sfx": "tick"
+    }
+   ],
+   "tail": 1.0
+  },
+  {
+   "t": "hold",
+   "dur": 7.5,
+   "shots": [
+    {
+     "k": "title",
+     "title": "THERANOS",
+     "sub": "The $9 billion blood test that didn't work",
+     "sfx": {
+      "src": "boom_hit",
+      "vol": 0.6,
+      "at": 0.3
+     }
+    }
+   ],
+   "id": "title"
+  },
+  {
+   "t": "hold",
+   "id": "ch1",
+   "dur": 5.5,
+   "chapter": "One Tiny Drop",
+   "shots": [
+    {
+     "k": "card",
+     "kicker": "Chapter One",
+     "title": "One Tiny Drop",
+     "sfx": [
+      {
+       "src": "boom_hit",
+       "vol": 0.5,
+       "at": 0.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c01",
+   "text": "Elizabeth Holmes founded Theranos in 2003. She was nineteen, in her second year at Stanford. She left college to run it. The idea, as the S.E.C. describes it, was small-sample testing: easier access to results, and earlier diagnosis.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "df_th_quad",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.55,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "loc": "Stanford University"
+    },
+    {
+     "k": "split",
+     "img_split": "df_th_holmes14",
+     "head": "Elizabeth Holmes",
+     "rows": [
+      {
+       "l": "Founded Theranos",
+       "vt": "2003 · age 19"
+      },
+      {
+       "l": "Voting power after 2014",
+       "vt": "over 99%",
+       "c": "amber"
+      },
+      {
+       "l": "Forbes estimate, 2014",
+       "v": 4500000000.0,
+       "fmt": {
+        "pre": "$",
+        "unit": "B"
+       }
+      }
+     ],
+     "w": 1,
+     "src2": "SEC complaint, 2018 · Forbes, 2014",
+     "pos": "40% 30%"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c02",
+   "text": "According to the S.E.C., her pitch to investors began with her own fear of needles. A normal blood test takes vials of blood from a vein. Theranos would need one drop, from a fingertip.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "df_th_secpdf@11",
+     "kb": [
+      [
+       1.35,
+       0.4,
+       0.74
+      ],
+      [
+       1.6,
+       0.35,
+       0.76
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.135,
+        0.738,
+        0.88,
+        0.79
+       ],
+       "at": 0.3,
+       "d": 0.35
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "SEC complaint · SEC v. Holmes & Theranos, Mar. 2018"
+    },
+    {
+     "k": "photo",
+     "img": "df_th_draw",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.4
+      ],
+      [
+       1.2,
+       0.55,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "label": "Representative footage",
+     "credit": "Sgt. Christopher Bigelow, U.S. Army"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c03",
+   "text": "The plan was a small box that could do the work of a whole laboratory on that drop. It could sit in a pharmacy, a doctor's office, even on a battlefield. For its first five years, the S.E.C. says, Theranos worked on that analyzer and on studies for drug companies. The earliest version could run only a few tests.",
+   "shots": [
+    {
+     "k": "clip",
+     "v": "df_th_au700",
+     "ss": 1.0,
+     "w": 1,
+     "label": "Representative footage",
+     "rate": 0.8,
+     "credit": "Shanel, CC BY-SA 4.0"
+    },
+    {
+     "k": "photo",
+     "img": "df_th_analyzer",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.25,
+       0.48,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "label": "Representative footage"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c04",
+   "text": "Inside the company, the box went by several names. The one that matters is the Edison. It was, the appeals court later noted, the only device Theranos ever developed that was actually used on patients.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "df_th_ca9@12",
+     "kb": [
+      [
+       1.45,
+       0.5,
+       0.2
+      ],
+      [
+       1.7,
+       0.55,
+       0.22
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.46,
+        0.209,
+        0.745,
+        0.245
+       ],
+       "at": 0.25,
+       "d": 0.4
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "U.S. Court of Appeals, 9th Cir. · U.S. v. Holmes & Balwani, 2025"
+    },
+    {
+     "k": "type",
+     "lines": [
+      "\"EDISON\"",
+      "a.k.a. 3.5 · TPS"
+     ],
+     "w": 1,
+     "sfx": "tick"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c05",
+   "text": "In 2009, a software executive named Ramesh Balwani, known as Sunny, joined the company. He became its president and chief operating officer. Evidence at both trials showed that he oversaw the lab that tested patients. Holmes, the S.E.C. says, focused on the device, the board and the big relationships. Balwani ran software, personnel and operations.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "df_th_balwani2",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.4
+      ],
+      [
+       1.2,
+       0.45,
+       0.38
+      ]
+     ],
+     "w": 1,
+     "lt": [
+      "Ramesh \"Sunny\" Balwani",
+      "President & COO, 2009–2016"
+     ]
+    },
+    {
+     "k": "doc",
+     "img": "df_th_ca9@11",
+     "kb": [
+      [
+       1.45,
+       0.5,
+       0.4
+      ],
+      [
+       1.7,
+       0.55,
+       0.41
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.45,
+        0.391,
+        0.745,
+        0.427
+       ],
+       "at": 0.3,
+       "d": 0.4
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "U.S. Court of Appeals, 9th Cir. · U.S. v. Holmes & Balwani, 2025"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c05b",
+   "text": "He arrived, the S.E.C. says, when Theranos was on the verge of running out of money. Holmes turned to him to guarantee a line of credit. From then until 2016, the two of them were the only senior managing executives the company had.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "df_th_secpdf@5",
+     "kb": [
+      [
+       1.4,
+       0.55,
+       0.15
+      ],
+      [
+       1.65,
+       0.6,
+       0.17
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.135,
+        0.13,
+        0.88,
+        0.19
+       ],
+       "at": 0.2,
+       "d": 0.45
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "SEC complaint · SEC v. Holmes & Theranos, Mar. 2018"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c06",
+   "text": "In 2010, Theranos went after Walgreens, the biggest drugstore chain in America. Holmes told its executives the device could run about ninety percent of the tests a big central lab could run, and that it was already deployed on military helicopters. In July 2010, Walgreens signed. The deal came with a hundred million dollar innovation fee.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "df_th_walgreens",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.45,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "label": "Representative footage"
+    },
+    {
+     "k": "doc",
+     "img": "df_th_secpdf@6",
+     "kb": [
+      [
+       1.4,
+       0.5,
+       0.4
+      ],
+      [
+       1.6,
+       0.5,
+       0.44
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.135,
+        0.33,
+        0.88,
+        0.37
+       ],
+       "at": 0.15,
+       "d": 0.3
+      },
+      {
+       "r": [
+        0.135,
+        0.45,
+        0.88,
+        0.49
+       ],
+       "at": 0.5,
+       "d": 0.3
+      }
+     ],
+     "w": 1.2,
+     "sfx": "page",
+     "credit": "SEC complaint · SEC v. Holmes & Theranos, Mar. 2018"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c06b",
+   "text": "A national grocery chain signed up that September, after Holmes told its chief executive that Theranos had miniaturized the conventional laboratory. Court records later name the two retailers: Walgreens and Safeway.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "df_th_secpdf@6",
+     "kb": [
+      [
+       1.4,
+       0.45,
+       0.58
+      ],
+      [
+       1.6,
+       0.45,
+       0.6
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.135,
+        0.57,
+        0.88,
+        0.615
+       ],
+       "at": 0.3,
+       "d": 0.4
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "SEC complaint · SEC v. Holmes & Theranos, Mar. 2018"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c07",
+   "text": "On paper, it was a breakthrough. In the accounts, it was something else. Theranos had no revenue at all in 2012 or 2013, its controller later testified. It lost fifty-seven million dollars one year, and ninety-two million the next.",
+   "shots": [
+    {
+     "k": "cols",
+     "head": "Theranos, before the launch",
+     "items": [
+      [
+       "2012 net loss",
+       57000000.0,
+       "red"
+      ],
+      [
+       "2013 net loss",
+       92000000.0,
+       "red"
+      ],
+      [
+       "Cash, Nov. 2013",
+       15000000.0,
+       "grey"
+      ]
+     ],
+     "src": "Trial testimony · 9th Cir. opinion, 2025",
+     "fmt": {
+      "pre": "$",
+      "unit": "M"
+     },
+     "w": 1.4,
+     "sfx": "tick",
+     "sub": "Revenue in 2012 and 2013: none"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c08",
+   "text": "By November 2013, Balwani told Holmes, the company was down to fifteen million dollars in cash. It was spending up to two million dollars a week.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "df_th_ca9@15",
+     "kb": [
+      [
+       1.45,
+       0.5,
+       0.38
+      ],
+      [
+       1.7,
+       0.55,
+       0.4
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.255,
+        0.391,
+        0.745,
+        0.427
+       ],
+       "at": 0.2,
+       "d": 0.45
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "U.S. Court of Appeals, 9th Cir. · U.S. v. Holmes & Balwani, 2025"
+    },
+    {
+     "k": "type",
+     "lines": [
+      "NOVEMBER 2013",
+      "CASH · $15 MILLION",
+      "SPENDING · UP TO $2 MILLION A WEEK"
+     ],
+     "w": 1,
+     "left": true,
+     "sfx": "tick"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c08b",
+   "text": "And the device wasn't ready. As the September 2013 launch approached, the S.E.C. says, it became clear to Holmes that the newer machine, the miniLab, would not be ready in time. So in July 2013, engineers were told to modify other companies' analyzers to handle finger-prick samples. They had two months.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "df_th_secpdf@7",
+     "kb": [
+      [
+       1.35,
+       0.55,
+       0.45
+      ],
+      [
+       1.6,
+       0.55,
+       0.55
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.135,
+        0.405,
+        0.88,
+        0.43
+       ],
+       "at": 0.15,
+       "d": 0.3
+      },
+      {
+       "r": [
+        0.135,
+        0.6,
+        0.88,
+        0.66
+       ],
+       "at": 0.55,
+       "d": 0.3
+      }
+     ],
+     "w": 1.2,
+     "sfx": "page",
+     "credit": "SEC complaint · SEC v. Holmes & Theranos, Mar. 2018"
+    },
+    {
+     "k": "clip",
+     "v": "df_th_au700",
+     "ss": 6.0,
+     "w": 1,
+     "label": "Representative footage",
+     "rate": 0.7,
+     "credit": "Shanel, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c09",
+   "text": "Seven or eight weeks of money. Theranos had just opened for business that September. First at a Walgreens in Palo Alto, then in stores around Phoenix, Arizona.",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       -118,
+       35.5,
+       70
+      ],
+      [
+       -116.5,
+       35.0,
+       95
+      ]
+     ],
+     "w": 1.2,
+     "geo": "usa",
+     "relief": false,
+     "kx": 0.8,
+     "pins": [
+      {
+       "ll": [
+        -122.147,
+        37.411
+       ],
+       "name": "Palo Alto",
+       "sub": "first store · Sept. 2013",
+       "at": 0.15
+      },
+      {
+       "ll": [
+        -112.074,
+        33.448
+       ],
+       "name": "Phoenix",
+       "sub": "Wellness Centers",
+       "at": 0.6,
+       "red": true
+      }
+     ],
+     "routes": [
+      {
+       "pts": [
+        [
+         -122.147,
+         37.411
+        ],
+        [
+         -117.5,
+         35.8
+        ],
+        [
+         -112.074,
+         33.448
+        ]
+       ],
+       "at": 0.3,
+       "d": 0.4,
+       "red": true
+      }
+     ],
+     "sfx": "whoosh"
+    },
+    {
+     "k": "photo",
+     "img": "df_th_phoenix",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.55,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "loc": "Phoenix, Arizona"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c10",
+   "text": "They were called Theranos Wellness Centers. There would be about forty of them in the Phoenix area. You walked into the drugstore, paid, and gave a little blood. The prices were a fraction of what a traditional lab charged. Results would be back, the company said, in hours.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "df_th_walg_int",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.55
+      ]
+     ],
+     "w": 1,
+     "label": "Representative footage"
+    },
+    {
+     "k": "photo",
+     "img": "df_th_checkblood",
+     "kb": [
+      [
+       1.05,
+       0.35,
+       0.4
+      ],
+      [
+       1.2,
+       0.3,
+       0.35
+      ]
+     ],
+     "w": 1,
+     "label": "Representative footage"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c11",
+   "text": "The company also needed credibility. It built a board out of famous names. Two former secretaries of state, George Shultz and Henry Kissinger. A former secretary of defense, William Perry. Former senators Sam Nunn and Bill Frist. A retired Marine general, James Mattis.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "df_th_shultz",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.3
+      ],
+      [
+       1.15,
+       0.5,
+       0.28
+      ]
+     ],
+     "w": 1,
+     "fit": "print",
+     "lt": [
+      "George Shultz",
+      "Board member · former Secretary of State"
+     ]
+    },
+    {
+     "k": "photo",
+     "img": "df_th_kissinger",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.4
+      ],
+      [
+       1.15,
+       0.5,
+       0.38
+      ]
+     ],
+     "w": 1,
+     "lt": [
+      "Henry Kissinger",
+      "Board member · former Secretary of State"
+     ]
+    },
+    {
+     "k": "photo",
+     "img": "df_th_perry",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.35
+      ],
+      [
+       1.1,
+       0.5,
+       0.3
+      ]
+     ],
+     "w": 1,
+     "fit": "print",
+     "lt": [
+      "William Perry",
+      "Board member · former Secretary of Defense"
+     ]
+    },
+    {
+     "k": "photo",
+     "img": "df_th_mattis",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.3
+      ],
+      [
+       1.1,
+       0.5,
+       0.28
+      ]
+     ],
+     "w": 1,
+     "fit": "print",
+     "lt": [
+      "Gen. James Mattis",
+      "Board member · U.S. Marine Corps"
+     ]
+    }
+   ],
+   "w": 1.6
+  },
+  {
+   "t": "vo",
+   "id": "c12",
+   "text": "None of them was a laboratory scientist. But they opened doors in Washington and on Wall Street. And at the end of 2013, with weeks of cash left, Theranos went looking for money.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "df_th_carter",
+     "kb": [
+      [
+       1.05,
+       0.45,
+       0.5
+      ],
+      [
+       1.2,
+       0.42,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "credit": "U.S. Dept. of Defense · Holmes with William Perry and Ashton Carter, April 2013"
+    },
+    {
+     "k": "photo",
+     "img": "df_th_dod",
+     "kb": [
+      [
+       1.1,
+       0.5,
+       0.4
+      ],
+      [
+       1.3,
+       0.48,
+       0.38
+      ]
+     ],
+     "w": 1
+    }
+   ],
+   "tail": 1.2
+  },
+  {
+   "t": "hold",
+   "id": "ch2",
+   "dur": 5.5,
+   "chapter": "Nine Billion",
+   "shots": [
+    {
+     "k": "card",
+     "kicker": "Chapter Two",
+     "title": "Nine Billion",
+     "sfx": [
+      {
+       "src": "boom_hit",
+       "vol": 0.5,
+       "at": 0.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "d01",
+   "text": "Between late 2013 and 2015, Theranos raised more than seven hundred million dollars in two rounds of funding, according to the S.E.C. Close to a billion in all, by some press counts.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "df_th_secpdf@11",
+     "kb": [
+      [
+       1.35,
+       0.5,
+       0.48
+      ],
+      [
+       1.6,
+       0.5,
+       0.49
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.135,
+        0.468,
+        0.88,
+        0.519
+       ],
+       "at": 0.25,
+       "d": 0.45
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "SEC complaint · SEC v. Holmes & Theranos, Mar. 2018"
+    },
+    {
+     "k": "counter",
+     "to": 700000000,
+     "from": 0,
+     "label": "raised from investors, late 2013 to 2015",
+     "src": "SEC complaint, Mar. 2018",
+     "fmt": {
+      "pre": "$"
+     },
+     "w": 1,
+     "sfx": "tick",
+     "kicker": "More than",
+     "per": "two rounds · C-1 and C-2"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "d02",
+   "text": "These were not ordinary venture funds. According to court documents later reported by the Wall Street Journal, the Walton family put in a hundred and fifty million dollars. Rupert Murdoch, a hundred and twenty-five million. The DeVos family, a hundred million. The Cox family, another hundred million.",
+   "shots": [
+    {
+     "k": "bars",
+     "head": "Who put in the most",
+     "rows": [
+      {
+       "l": "Walton family",
+       "v": 150000000.0
+      },
+      {
+       "l": "Rupert Murdoch",
+       "v": 125000000.0,
+       "hi": true
+      },
+      {
+       "l": "DeVos family",
+       "v": 100000000.0
+      },
+      {
+       "l": "Cox family",
+       "v": 100000000.0
+      },
+      {
+       "l": "Partner Fund Management",
+       "v": 96000000.0
+      },
+      {
+       "l": "Carlos Slim",
+       "v": 30000000.0
+      },
+      {
+       "l": "Riley Bechtel",
+       "v": 6200000.0
+      },
+      {
+       "l": "Robert Kraft",
+       "v": 1000000.0
+      }
+     ],
+     "src": "WSJ, May 2018 · from court documents (via Fortune)",
+     "fmt": {
+      "pre": "$",
+      "unit": "M",
+      "dec": 0
+     },
+     "w": 1.5,
+     "sfx": "tick",
+     "sub": "Investments, as reported from court documents"
+    },
+    {
+     "k": "photo",
+     "img": "df_th_murdoch",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.4
+      ],
+      [
+       1.2,
+       0.45,
+       0.35
+      ]
+     ],
+     "w": 1,
+     "lt": [
+      "Rupert Murdoch",
+      "Investor · $125 million"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "d03",
+   "text": "How do you persuade people like that? Not with a spreadsheet. Two juries heard the same answer. You show them.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "df_th_pagemill",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.6,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "loc": "Page Mill Road · Palo Alto"
+    }
+   ],
+   "tail": 0.8
+  },
+  {
+   "t": "vo",
+   "id": "d04",
+   "text": "Potential investors usually met Holmes at headquarters in Palo Alto. Then they were walked to another room for a demonstration. A finger was pricked. The sample went into a Theranos device.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "df_th_secpdf@11",
+     "kb": [
+      [
+       1.35,
+       0.5,
+       0.82
+      ],
+      [
+       1.6,
+       0.5,
+       0.84
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.135,
+        0.825,
+        0.88,
+        0.86
+       ],
+       "at": 0.3,
+       "d": 0.35
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "SEC complaint · SEC v. Holmes & Theranos, Mar. 2018"
+    },
+    {
+     "k": "photo",
+     "img": "df_th_fortune15",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.4
+      ],
+      [
+       1.25,
+       0.5,
+       0.35
+      ]
+     ],
+     "w": 1
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "d05",
+   "text": "Except, employees testified, the device was sometimes running what they called a null protocol. It was doing nothing. Some of the visitors' blood was carried off and tested on ordinary commercial machines.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "df_th_ca9@15",
+     "kb": [
+      [
+       1.45,
+       0.5,
+       0.17
+      ],
+      [
+       1.7,
+       0.55,
+       0.18
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.255,
+        0.155,
+        0.745,
+        0.209
+       ],
+       "at": 0.2,
+       "d": 0.45
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "U.S. Court of Appeals, 9th Cir. · U.S. v. Holmes & Balwani, 2025"
+    },
+    {
+     "k": "quote",
+     "text": "...the device was running a \"null protocol\" while some of the VIP samples were surreptitiously run on third-party devices.",
+     "who": "U.S. Court of Appeals, 9th Circuit, 2025",
+     "w": 1,
+     "size": 50
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "d05b",
+   "text": "It wasn't the first time. Before the launch, Walgreens executives were given a tour of the clinical lab, the S.E.C. says, past rows of miniLabs, machines that could only be used for research. The executives assumed their own blood was being tested on them. Some of it went to the modified commercial machines.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "df_th_secpdf@8",
+     "kb": [
+      [
+       1.4,
+       0.5,
+       0.25
+      ],
+      [
+       1.6,
+       0.5,
+       0.3
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.135,
+        0.2,
+        0.88,
+        0.32
+       ],
+       "at": 0.2,
+       "d": 0.5
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "SEC complaint · SEC v. Holmes & Theranos, Mar. 2018"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "d06",
+   "text": "Investors got a binder. In it were reports carrying the logos of drug companies like Pfizer and GlaxoSmithKline. Holmes admitted at trial that she put those logos on the reports herself. The companies testified they never validated the technology.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "df_th_ca9@17",
+     "kb": [
+      [
+       1.45,
+       0.5,
+       0.4
+      ],
+      [
+       1.7,
+       0.5,
+       0.42
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.255,
+        0.373,
+        0.745,
+        0.427
+       ],
+       "at": 0.25,
+       "d": 0.45
+      }
+     ],
+     "w": 1.2,
+     "sfx": "page",
+     "credit": "U.S. Court of Appeals, 9th Cir. · U.S. v. Holmes & Balwani, 2025"
+    },
+    {
+     "k": "type",
+     "lines": [
+      "PFIZER · GLAXOSMITHKLINE · SCHERING-PLOUGH",
+      "LOGOS ADDED BY HOLMES",
+      "NO INDEPENDENT VALIDATION"
+     ],
+     "w": 1,
+     "left": true,
+     "sfx": "tick"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "d07",
+   "text": "Then there was the military. On a recorded call with investors in December 2013, Holmes said Theranos had been doing a lot of work for special operations command. Investors testified they understood the device was being used in the field.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "df_th_medevac",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.25,
+       0.55,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "label": "Representative footage",
+     "credit": "U.S. Marine Corps · Sgt. Gabriela Garcia · Helmand, 2013"
+    },
+    {
+     "k": "quote",
+     "text": "...we have also been doing a lot of work for special operations command in the context of missions in remote areas.",
+     "who": "Elizabeth Holmes, investor call, Dec. 2013 (quoted by the 9th Circuit)",
+     "w": 1,
+     "size": 50
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "d08",
+   "text": "General Mattis, who sat on the board, testified that it never was. Never put into the field by the military. Never installed on a medevac. Never used to treat a service member on the battlefield.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "df_th_mattis",
+     "kb": [
+      [
+       1.2,
+       0.5,
+       0.28
+      ],
+      [
+       1.4,
+       0.5,
+       0.26
+      ]
+     ],
+     "w": 1,
+     "fit": "print"
+    },
+    {
+     "k": "doc",
+     "img": "df_th_ca9@16",
+     "kb": [
+      [
+       1.45,
+       0.5,
+       0.22
+      ],
+      [
+       1.7,
+       0.5,
+       0.23
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.255,
+        0.191,
+        0.745,
+        0.264
+       ],
+       "at": 0.15,
+       "d": 0.5
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "U.S. Court of Appeals, 9th Cir. · U.S. v. Holmes & Balwani, 2025"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "d09",
+   "text": "One investor testified he was told Theranos had earned two hundred million dollars from the Defense Department. The S.E.C. found it had earned about three hundred thousand, from three contracts.",
+   "shots": [
+    {
+     "k": "compare",
+     "head": "Revenue from the U.S. military",
+     "a": {
+      "l": "Told an investor",
+      "v": 200000000.0,
+      "vt": "$200M"
+     },
+     "b": {
+      "l": "Actual",
+      "sub": "three DOD contracts",
+      "v": 300000.0,
+      "vt": "$300,000",
+      "c": "red"
+     },
+     "src": "9th Cir. opinion (trial testimony) · SEC complaint ¶68",
+     "fmt": {},
+     "w": 1,
+     "sfx": "tick",
+     "verdict": "÷ 667"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "d10",
+   "text": "The financial forecasts told the same story. Investors were told Theranos would bring in more than a hundred million dollars in 2014 and about a billion in 2015. One was shown a 2014 result of a hundred and eight million.",
+   "shots": [
+    {
+     "k": "line",
+     "head": "Revenue: what investors were shown vs. what came in",
+     "series": [
+      {
+       "name": "Shown to an investor, Aug. 2015",
+       "pts": [
+        [
+         2014,
+         108000000.0
+        ],
+        [
+         2015,
+         240000000.0
+        ],
+        [
+         2016,
+         750000000.0
+        ]
+       ],
+       "c": "amber"
+      },
+      {
+       "name": "Actual",
+       "pts": [
+        [
+         2014,
+         100000.0
+        ],
+        [
+         2015,
+         1940000.0
+        ]
+       ],
+       "c": "red"
+      }
+     ],
+     "src": "SEC complaint ¶85–86 · IRS filing cited by the 9th Cir.",
+     "fmt": {
+      "pre": "$",
+      "unit": "M"
+     },
+     "w": 1.4,
+     "sfx": "whoosh",
+     "xticks": [
+      2014,
+      2015,
+      2016
+     ],
+     "yticks": [
+      0,
+      250000000.0,
+      500000000.0,
+      750000000.0
+     ],
+     "ymax": 820000000.0,
+     "note": "2015 actual = total income reported to the IRS"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "d11",
+   "text": "The real revenue in 2014, according to the S.E.C., was a little more than a hundred thousand dollars. A thousand times less than the investors were told.",
+   "shots": [
+    {
+     "k": "compare",
+     "head": "2014 revenue",
+     "a": {
+      "l": "Told investors",
+      "v": 100000000.0,
+      "vt": "$100M+"
+     },
+     "b": {
+      "l": "Actual",
+      "v": 100000.0,
+      "vt": "≈ $100,000",
+      "c": "red"
+     },
+     "src": "SEC complaint ¶83, ¶86",
+     "fmt": {},
+     "w": 1,
+     "sfx": "tick",
+     "verdict": "÷ 1,000"
+    },
+    {
+     "k": "doc",
+     "img": "df_th_secpdf@19",
+     "kb": [
+      [
+       1.4,
+       0.55,
+       0.6
+      ],
+      [
+       1.6,
+       0.55,
+       0.62
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.135,
+        0.598,
+        0.88,
+        0.64
+       ],
+       "at": 0.2,
+       "d": 0.4
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "SEC complaint · SEC v. Holmes & Theranos, Mar. 2018"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "d11b",
+   "text": "Even the Walgreens partnership was not what investors heard. While Holmes and Balwani described it as expanding, a Walgreens witness testified, it was contracting. Walgreens cut back the number of stores, partly because so many customers still had blood drawn from a vein, not a finger.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "df_th_ca9@16",
+     "kb": [
+      [
+       1.45,
+       0.5,
+       0.62
+      ],
+      [
+       1.7,
+       0.5,
+       0.66
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.255,
+        0.59,
+        0.745,
+        0.718
+       ],
+       "at": 0.2,
+       "d": 0.55
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "U.S. Court of Appeals, 9th Cir. · U.S. v. Holmes & Balwani, 2025"
+    },
+    {
+     "k": "photo",
+     "img": "df_th_draw",
+     "kb": [
+      [
+       1.2,
+       0.5,
+       0.4
+      ],
+      [
+       1.35,
+       0.55,
+       0.4
+      ]
+     ],
+     "w": 1,
+     "label": "Representative footage"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "d12",
+   "text": "To keep control as the money came in, Holmes had the board create a new class of shares with a hundred votes each. Afterwards she owned just over half the company, and more than ninety-nine percent of the votes.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "df_th_secpdf@11",
+     "kb": [
+      [
+       1.35,
+       0.5,
+       0.34
+      ],
+      [
+       1.6,
+       0.5,
+       0.38
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.135,
+        0.256,
+        0.88,
+        0.33
+       ],
+       "at": 0.15,
+       "d": 0.4
+      },
+      {
+       "r": [
+        0.135,
+        0.39,
+        0.88,
+        0.43
+       ],
+       "at": 0.55,
+       "d": 0.3
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "SEC complaint · SEC v. Holmes & Theranos, Mar. 2018"
+    },
+    {
+     "k": "photo",
+     "img": "df_th_holmes14",
+     "kb": [
+      [
+       1.3,
+       0.4,
+       0.3
+      ],
+      [
+       1.5,
+       0.38,
+       0.26
+      ]
+     ],
+     "w": 1
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "d13",
+   "text": "In 2014 those shares sold at a price that valued Theranos at about nine billion dollars. Fortune put Holmes on its cover. Forbes put her fortune at four and a half billion. Set those numbers side by side. The revenue is the small red square. You may need to look closely.",
+   "shots": [
+    {
+     "k": "squares",
+     "head": "Theranos in 2014, three numbers",
+     "items": [
+      {
+       "l": "Revenue, 2014",
+       "v": 100000.0,
+       "vt": "$100,000",
+       "c": "red"
+      },
+      {
+       "l": "Raised, 2013–15",
+       "v": 700000000.0,
+       "vt": "$700M+",
+       "c": "grey"
+      },
+      {
+       "l": "Valuation, 2014",
+       "v": 9000000000.0,
+       "vt": "$9B"
+      }
+     ],
+     "src": "SEC complaint, 2018 · Forbes, 2014",
+     "fmt": {},
+     "w": 1.3,
+     "sfx": "tick"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "d14",
+   "text": "Nine billion dollars, on about a hundred thousand dollars of revenue. Investors could accept a gap like that for one reason. They believed the machine worked. In a lab across the bay, in Newark, California, the people running it were not so sure.",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       -122.25,
+       37.55,
+       260
+      ],
+      [
+       -122.15,
+       37.5,
+       420
+      ]
+     ],
+     "w": 1,
+     "geo": "usa",
+     "relief": false,
+     "kx": 0.8,
+     "pins": [
+      {
+       "ll": [
+        -122.147,
+        37.411
+       ],
+       "name": "Palo Alto",
+       "sub": "headquarters",
+       "at": 0.1
+      },
+      {
+       "ll": [
+        -122.041,
+        37.529
+       ],
+       "name": "Newark",
+       "sub": "clinical lab",
+       "at": 0.45,
+       "red": true
+      },
+      {
+       "ll": [
+        -122.387,
+        37.774
+       ],
+       "name": "San Francisco",
+       "at": 0.25,
+       "side": "l"
+      }
+     ],
+     "sfx": "whoosh"
+    },
+    {
+     "k": "photo",
+     "img": "df_th_saltponds",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.55,
+       0.55
+      ]
+     ],
+     "w": 1,
+     "loc": "Newark, California"
+    }
+   ],
+   "tail": 1.2
+  },
+  {
+   "t": "hold",
+   "id": "ch3",
+   "dur": 5.5,
+   "chapter": "Twelve Tests",
+   "shots": [
+    {
+     "k": "card",
+     "kicker": "Chapter Three",
+     "title": "Twelve Tests",
+     "sfx": [
+      {
+       "src": "boom_hit",
+       "vol": 0.5,
+       "at": 0.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e01",
+   "text": "The test menu Theranos published listed more than two hundred blood tests. According to the S.E.C., its own analyzer ran about twelve of them.",
+   "shots": [
+    {
+     "k": "dots",
+     "head": "Tests on the menu vs. tests on Theranos's own device",
+     "n": 200,
+     "k_": 12,
+     "label": "tests ran on Theranos's own analyzer, out of more than 200 on its menu",
+     "src": "SEC complaint ¶5, Mar. 2018",
+     "w": 1,
+     "sfx": "tick",
+     "big": "12",
+     "cols": 20,
+     "cell": 36
+    },
+    {
+     "k": "doc",
+     "img": "df_th_secpdf@2",
+     "kb": [
+      [
+       1.35,
+       0.5,
+       0.8
+      ],
+      [
+       1.6,
+       0.5,
+       0.82
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.135,
+        0.8,
+        0.88,
+        0.855
+       ],
+       "at": 0.25,
+       "d": 0.45
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "SEC complaint · SEC v. Holmes & Theranos, Mar. 2018"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e02",
+   "text": "The appeals court put it more starkly. Theranos developed some three hundred small-sample tests while Holmes ran it. Only twelve were ever run on the Edison.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "df_th_ca9@12",
+     "kb": [
+      [
+       1.45,
+       0.5,
+       0.5
+      ],
+      [
+       1.7,
+       0.5,
+       0.52
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.255,
+        0.482,
+        0.745,
+        0.536
+       ],
+       "at": 0.25,
+       "d": 0.45
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "U.S. Court of Appeals, 9th Cir. · U.S. v. Holmes & Balwani, 2025"
+    },
+    {
+     "k": "compare",
+     "head": "The pitch vs. the device",
+     "a": {
+      "l": "Claimed",
+      "sub": "\"more than 1,000 laboratory tests\"",
+      "v": 1000,
+      "vt": "1,000+"
+     },
+     "b": {
+      "l": "Ever run on the Edison",
+      "v": 12,
+      "vt": "12",
+      "c": "red"
+     },
+     "src": "WSJ, Sept. 2013 (quoted in SEC complaint ¶38) · 9th Cir., 2025",
+     "fmt": {},
+     "w": 1,
+     "sfx": "tick",
+     "verdict": "≈ 1%"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e03",
+   "text": "So where did everyone else's blood go? At the peak, the S.E.C. says, fifty to sixty tests ran on commercial analyzers made by other companies, which Theranos had modified for tiny samples. The other hundred-plus ran on the same kind of machines any lab uses, or were sent out to other labs. None of it was visible from the drugstore counter.",
+   "shots": [
+    {
+     "k": "flow",
+     "head": "Where a Theranos blood sample went",
+     "nodes": [
+      {
+       "id": "s",
+       "l": "Patient sample",
+       "sub": "Walgreens · Arizona",
+       "x": 0.04,
+       "y": 0.5,
+       "at": 0.0
+      },
+      {
+       "id": "e",
+       "l": "Theranos device",
+       "sub": "≈ 12 tests",
+       "x": 0.66,
+       "y": 0.08,
+       "c": "red",
+       "at": 0.2
+      },
+      {
+       "id": "m",
+       "l": "Modified third-party analyzers",
+       "sub": "≈ 50–60 tests",
+       "x": 0.66,
+       "y": 0.5,
+       "c": "grey",
+       "at": 0.38
+      },
+      {
+       "id": "o",
+       "l": "Standard machines / outside labs",
+       "sub": "100-plus tests",
+       "x": 0.66,
+       "y": 0.92,
+       "c": "grey",
+       "at": 0.56
+      }
+     ],
+     "edges": [
+      {
+       "a": "s",
+       "b": "e",
+       "v": 12,
+       "c": "red",
+       "at": 0.12,
+       "l": "12"
+      },
+      {
+       "a": "s",
+       "b": "m",
+       "v": 55,
+       "c": "grey",
+       "at": 0.3,
+       "l": "50–60"
+      },
+      {
+       "a": "s",
+       "b": "o",
+       "v": 100,
+       "c": "grey",
+       "at": 0.48,
+       "l": "100+"
+      }
+     ],
+     "src": "SEC complaint ¶36, Mar. 2018",
+     "w": 1.6,
+     "sfx": "whoosh"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e04",
+   "text": "Walgreens was never told which machines were really running the tests, according to the S.E.C. If it had known, the complaint says, Walgreens would not have paid Theranos early.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "df_th_secpdf@8",
+     "kb": [
+      [
+       1.4,
+       0.5,
+       0.66
+      ],
+      [
+       1.6,
+       0.5,
+       0.68
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.135,
+        0.648,
+        0.88,
+        0.71
+       ],
+       "at": 0.2,
+       "d": 0.45
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "SEC complaint · SEC v. Holmes & Theranos, Mar. 2018"
+    },
+    {
+     "k": "photo",
+     "img": "df_th_walgreens",
+     "kb": [
+      [
+       1.3,
+       0.45,
+       0.35
+      ],
+      [
+       1.5,
+       0.42,
+       0.3
+      ]
+     ],
+     "w": 1,
+     "label": "Representative footage"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e05",
+   "text": "And the Edison itself kept failing. Before a lab tests patients, it runs a quality-control check, a sample with a known answer. Erika Cheung ran those checks. She had joined Theranos straight out of college. When a check fails, the machine is not supposed to be used on patients.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "df_th_checkblood",
+     "kb": [
+      [
+       1.1,
+       0.6,
+       0.45
+      ],
+      [
+       1.3,
+       0.65,
+       0.4
+      ]
+     ],
+     "w": 1,
+     "label": "Representative footage"
+    },
+    {
+     "k": "doc",
+     "img": "df_th_ca9@32",
+     "kb": [
+      [
+       1.45,
+       0.5,
+       0.25
+      ],
+      [
+       1.7,
+       0.5,
+       0.27
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.255,
+        0.209,
+        0.745,
+        0.264
+       ],
+       "at": 0.3,
+       "d": 0.4
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "9th Cir. opinion · on Erika Cheung's testimony"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e06",
+   "text": "At trial she described what she saw. Quote. One out of four failures of every single test that we do on this system. Even when a device was swapped out, she said, something was still going wrong.",
+   "shots": [
+    {
+     "k": "quote",
+     "text": "...there's something still going on that is causing one out of four failures of every single test that we do on this ... system.",
+     "who": "Erika Cheung, former Theranos lab associate · trial testimony quoted by the 9th Circuit",
+     "w": 1,
+     "size": 52
+    },
+    {
+     "k": "doc",
+     "img": "df_th_ca9@32",
+     "kb": [
+      [
+       1.6,
+       0.5,
+       0.78
+      ],
+      [
+       1.85,
+       0.52,
+       0.8
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.255,
+        0.755,
+        0.745,
+        0.81
+       ],
+       "at": 0.1,
+       "d": 0.45
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "9th Cir. opinion · on Erika Cheung's testimony"
+    }
+   ],
+   "tail": 0.8
+  },
+  {
+   "t": "vo",
+   "id": "e07",
+   "text": "Federal inspectors later found the same pattern. In October 2014, according to their report, twenty-nine percent of the quality-control checks on Theranos's own devices came out outside the acceptable range.",
+   "shots": [
+    {
+     "k": "dots",
+     "head": "Quality-control checks on Theranos devices, Oct. 2014",
+     "n": 100,
+     "k_": 29,
+     "label": "of QC checks came out outside the acceptable range",
+     "src": "CMS inspection report (2016), as reported by Fortune",
+     "w": 1,
+     "sfx": "tick",
+     "big": "29%",
+     "cols": 10,
+     "cell": 44
+    },
+    {
+     "k": "photo",
+     "img": "df_th_analyzer",
+     "kb": [
+      [
+       1.3,
+       0.5,
+       0.5
+      ],
+      [
+       1.5,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "label": "Representative footage"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e08",
+   "text": "Two of the lab's directors testified that they had raised alarms. One, Dr. Adam Rosendorff, described the pressure he felt to explain problematic results when doctors and patients complained. The other, Dr. Mark Pandori, testified that the Edison's control failure rate was notably higher than anything he had seen on standard lab equipment.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "df_th_ca9@28",
+     "kb": [
+      [
+       1.45,
+       0.5,
+       0.29
+      ],
+      [
+       1.7,
+       0.5,
+       0.31
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.255,
+        0.245,
+        0.745,
+        0.355
+       ],
+       "at": 0.2,
+       "d": 0.55
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "U.S. Court of Appeals, 9th Cir. · U.S. v. Holmes & Balwani, 2025"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e09",
+   "text": "Another former employee, Tyler Shultz, is the grandson of board member George Shultz. He testified at Holmes's trial too. He and Cheung both went on to speak publicly as whistleblowers.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "df_th_tyler",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.3
+      ],
+      [
+       1.2,
+       0.5,
+       0.28
+      ]
+     ],
+     "w": 1,
+     "fit": "print",
+     "lt": [
+      "Tyler Shultz",
+      "Former Theranos employee"
+     ]
+    },
+    {
+     "k": "photo",
+     "img": "df_th_shultz",
+     "kb": [
+      [
+       1.3,
+       0.5,
+       0.25
+      ],
+      [
+       1.45,
+       0.5,
+       0.22
+      ]
+     ],
+     "w": 1,
+     "fit": "print"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e10",
+   "text": "One reporter was listening. John Carreyrou of the Wall Street Journal. On October 15th, 2015, the Journal published his story.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "df_th_carreyrou",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.35
+      ],
+      [
+       1.2,
+       0.5,
+       0.3
+      ]
+     ],
+     "w": 1,
+     "fit": "print",
+     "lt": [
+      "John Carreyrou",
+      "Reporter, The Wall Street Journal"
+     ]
+    },
+    {
+     "k": "type",
+     "lines": [
+      "OCTOBER 15, 2015",
+      "THE WALL STREET JOURNAL"
+     ],
+     "w": 1,
+     "sfx": "page"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e11",
+   "text": "Citing a former senior employee, it reported that by the end of 2014 Theranos was running only fifteen of the more than two hundred and forty tests it offered on the Edison.",
+   "shots": [
+    {
+     "k": "dots",
+     "head": "What the Wall Street Journal reported, Oct. 2015",
+     "n": 240,
+     "k_": 15,
+     "label": "tests on the Edison by Dec. 2014, out of 240+ offered — per a former senior employee",
+     "src": "Wall Street Journal, Oct. 15, 2015",
+     "w": 1,
+     "sfx": "tick",
+     "big": "15",
+     "cols": 20,
+     "cell": 30,
+     "c": "amber"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e12",
+   "text": "Theranos called the story wrong. It said Edison was an old code name for technology it no longer used. But Washington had already started asking its own questions. And it was about to walk into the lab. Within weeks, federal inspectors were at the door.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "df_th_fortune15",
+     "kb": [
+      [
+       1.3,
+       0.5,
+       0.35
+      ],
+      [
+       1.5,
+       0.5,
+       0.3
+      ]
+     ],
+     "w": 1
+    },
+    {
+     "k": "map",
+     "cam": [
+      [
+       -100,
+       38,
+       22
+      ],
+      [
+       -122.04,
+       37.53,
+       140
+      ]
+     ],
+     "w": 1,
+     "geo": "usa",
+     "relief": false,
+     "kx": 0.8,
+     "pins": [
+      {
+       "ll": [
+        -77.04,
+        38.9
+       ],
+       "name": "Washington",
+       "sub": "FDA · CMS",
+       "at": 0.05,
+       "red": true
+      },
+      {
+       "ll": [
+        -122.041,
+        37.529
+       ],
+       "name": "Newark lab",
+       "at": 0.7
+      }
+     ],
+     "routes": [
+      {
+       "pts": [
+        [
+         -77.04,
+         38.9
+        ],
+        [
+         -100,
+         41
+        ],
+        [
+         -122.041,
+         37.529
+        ]
+       ],
+       "at": 0.15,
+       "d": 0.55,
+       "red": true
+      }
+     ],
+     "sfx": "whoosh"
+    }
+   ],
+   "tail": 1.2
+  },
+  {
+   "t": "hold",
+   "id": "ch4",
+   "dur": 5.5,
+   "chapter": "Immediate Jeopardy",
+   "shots": [
+    {
+     "k": "card",
+     "kicker": "Chapter Four",
+     "title": "Immediate Jeopardy",
+     "sfx": [
+      {
+       "src": "boom_hit",
+       "vol": 0.5,
+       "at": 0.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "f01",
+   "text": "In late August 2015, investigators from the Food and Drug Administration arrived at Theranos in Palo Alto. Their first written observation was about the company's little blood-collection tube. Its design, they wrote, had not been properly validated for its intended use.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "df_th_fda483a@1",
+     "kb": [
+      [
+       1.2,
+       0.45,
+       0.4
+      ],
+      [
+       1.45,
+       0.4,
+       0.47
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.115,
+        0.466,
+        0.66,
+        0.49
+       ],
+       "at": 0.35,
+       "d": 0.4
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "FDA Form 483 · Theranos, Palo Alto, Sept. 2015"
+    },
+    {
+     "k": "photo",
+     "img": "df_th_pagemill",
+     "kb": [
+      [
+       1.2,
+       0.4,
+       0.5
+      ],
+      [
+       1.35,
+       0.35,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "loc": "1701 Page Mill Road · Palo Alto"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "f01b",
+   "text": "Days after the Journal's story, Theranos stopped drawing blood into those little tubes for all of its tests but one, the Journal reported. The one exception was a herpes test, the only Theranos test the F.D.A. had cleared.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "df_th_tube",
+     "kb": [
+      [
+       1.2,
+       0.5,
+       0.25
+      ],
+      [
+       1.4,
+       0.5,
+       0.2
+      ]
+     ],
+     "w": 1,
+     "label": "Representative footage"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "f02",
+   "text": "In November, inspectors from the Centers for Medicare and Medicaid Services went through the clinical lab in Newark. On January 25th, 2016, the agency wrote to Holmes and Balwani. The lab, it found, posed immediate jeopardy to patient health and safety.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "df_th_newark",
+     "kb": [
+      [
+       1.1,
+       0.7,
+       0.55
+      ],
+      [
+       1.3,
+       0.75,
+       0.55
+      ]
+     ],
+     "w": 1,
+     "loc": "Newark, California"
+    },
+    {
+     "k": "doc",
+     "img": "df_th_cmsjan@2",
+     "kb": [
+      [
+       1.4,
+       0.48,
+       0.22
+      ],
+      [
+       1.65,
+       0.48,
+       0.24
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.13,
+        0.212,
+        0.88,
+        0.25
+       ],
+       "at": 0.3,
+       "d": 0.45
+      }
+     ],
+     "w": 1.2,
+     "sfx": "page",
+     "credit": "CMS letter to Theranos · Mar. 18, 2016"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "f03",
+   "text": "It is among the most serious findings a lab can get. Theranos had failed five of the core conditions a federal lab must meet. The first was hematology, the blood-cell tests.",
+   "shots": [
+    {
+     "k": "tx",
+     "head": "CMS survey of the Newark lab, completed Dec. 2015",
+     "cols": [
+      "Code",
+      "Condition a lab must meet",
+      "Finding"
+     ],
+     "rows": [
+      [
+       "D5024",
+       "Hematology",
+       "IMMEDIATE JEOPARDY"
+      ],
+      [
+       "D5400",
+       "Analytic systems",
+       "NOT MET"
+      ],
+      [
+       "D6076",
+       "Laboratory director",
+       "NOT MET"
+      ],
+      [
+       "D6108",
+       "Technical supervisor",
+       "NOT MET"
+      ],
+      [
+       "D6168",
+       "Testing personnel",
+       "NOT MET"
+      ]
+     ],
+     "src": "CMS letter to Theranos, Mar. 18, 2016",
+     "w": 1.3,
+     "sfx": "tick",
+     "widths": [
+      1,
+      2.4,
+      1.6
+     ],
+     "hi": 0
+    },
+    {
+     "k": "doc",
+     "img": "df_th_cmsjan@1",
+     "kb": [
+      [
+       1.3,
+       0.45,
+       0.7
+      ],
+      [
+       1.5,
+       0.45,
+       0.73
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.18,
+        0.66,
+        0.72,
+        0.79
+       ],
+       "at": 0.2,
+       "d": 0.5
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "CMS letter to Theranos · Mar. 18, 2016"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "f04",
+   "text": "The full inspection report ran to a hundred and twenty-one pages. According to accounts of it, one hormone test run on the Edison failed quality control eighty-seven percent of the time.",
+   "shots": [
+    {
+     "k": "stat",
+     "sub": "of quality-control runs failed · one hormone test on the Edison, 2015",
+     "w": 1,
+     "big": "87%",
+     "srcl": "CMS inspection report, as reported by TechCrunch (Mar. 2016)",
+     "red": true
+    },
+    {
+     "k": "type",
+     "lines": [
+      "CMS FORM 2567",
+      "121 PAGES",
+      "RELEASED MARCH 31, 2016"
+     ],
+     "w": 1,
+     "sfx": "page"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "f05",
+   "text": "Theranos brought in a new lab director, Dr. Kingshuk Das. He went back through two years of quality-control data. The lab's conclusion: a possible patient impact for every test reported from its Edison instruments. Das told the jury the device was unsuitable for clinical use.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "df_th_ca9@23",
+     "kb": [
+      [
+       1.45,
+       0.5,
+       0.62
+      ],
+      [
+       1.7,
+       0.55,
+       0.64
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.255,
+        0.627,
+        0.745,
+        0.682
+       ],
+       "at": 0.2,
+       "d": 0.5
+      }
+     ],
+     "w": 1.2,
+     "sfx": "page",
+     "credit": "U.S. Court of Appeals, 9th Cir. · U.S. v. Holmes & Balwani, 2025"
+    },
+    {
+     "k": "quote",
+     "text": "...there [was] a possible patient impact for every test reported from the laboratory's TPS 3.5 [Edison] instruments.",
+     "who": "Theranos Patient Impact Assessment, quoted by the 9th Circuit",
+     "w": 1,
+     "size": 50
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "f06",
+   "text": "In May 2016, Theranos told regulators it had voided two full years of Edison results. Every one from 2014 and 2015. Tens of thousands of corrected reports went out to doctors. Doctors near Phoenix told the Journal they had received them. One said he had sent a patient to the emergency room because of a Theranos result.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "MAY 2016",
+      "EDISON RESULTS, 2014 AND 2015",
+      "VOIDED"
+     ],
+     "w": 1,
+     "sfx": {
+      "src": "boom1_far",
+      "vol": 0.35
+     }
+    },
+    {
+     "k": "photo",
+     "img": "df_th_tube",
+     "kb": [
+      [
+       1.3,
+       0.5,
+       0.3
+      ],
+      [
+       1.5,
+       0.5,
+       0.25
+      ]
+     ],
+     "w": 1,
+     "label": "Representative footage"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "f07",
+   "text": "And that was the small part. By the count in Carreyrou's book, Theranos voided or corrected nearly a million test results in California and Arizona.",
+   "shots": [
+    {
+     "k": "counter",
+     "to": 1000000,
+     "from": 0,
+     "label": "test results voided or corrected in California and Arizona",
+     "src": "John Carreyrou, Bad Blood (2018) · reporter's figure",
+     "fmt": {},
+     "w": 1.2,
+     "sfx": "tick",
+     "kicker": "Nearly",
+     "c": "red"
+    }
+   ],
+   "tail": 0.6
+  },
+  {
+   "t": "vo",
+   "id": "f08",
+   "text": "Arizona's attorney general did his own math. About one and a half million tests sold to more than a hundred and seventy-five thousand people in the state. Roughly one in ten voided or corrected. Theranos agreed to refund all of them. Four point six five million dollars.",
+   "shots": [
+    {
+     "k": "cols",
+     "head": "Theranos in Arizona, 2013–2016",
+     "items": [
+      [
+       "Tests sold",
+       1500000.0,
+       "grey",
+       "≈ 1.5 million"
+      ],
+      [
+       "Voided or corrected",
+       150000.0,
+       "red",
+       "≈ 10%"
+      ],
+      [
+       "People who bought",
+       175000.0,
+       "amber",
+       "175,000+"
+      ]
+     ],
+     "src": "Arizona Attorney General, Apr. 18, 2017",
+     "fmt": {},
+     "w": 1.3,
+     "sfx": "tick",
+     "sub": "Refunds: $4.65 million"
+    },
+    {
+     "k": "photo",
+     "img": "df_th_phoenix",
+     "kb": [
+      [
+       1.3,
+       0.4,
+       0.55
+      ],
+      [
+       1.5,
+       0.35,
+       0.55
+      ]
+     ],
+     "w": 1
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "f09",
+   "text": "Walgreens closed all forty Wellness Centers in June 2016. That November it sued Theranos for a hundred and forty million dollars. And Forbes ran its numbers again. Its new estimate for Theranos was about eight hundred million. For Holmes's stake: zero.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "df_th_walg_int",
+     "kb": [
+      [
+       1.3,
+       0.5,
+       0.5
+      ],
+      [
+       1.45,
+       0.45,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "label": "Representative footage"
+    },
+    {
+     "k": "line",
+     "head": "Theranos value and Holmes's paper fortune (estimates)",
+     "series": [
+      {
+       "name": "Theranos valuation",
+       "pts": [
+        [
+         2014.0,
+         9000000000.0
+        ],
+        [
+         2015.5,
+         9000000000.0
+        ],
+        [
+         2016.42,
+         800000000.0
+        ],
+        [
+         2018.67,
+         0
+        ]
+       ],
+       "c": "amber",
+       "area": true
+      },
+      {
+       "name": "Holmes, Forbes",
+       "pts": [
+        [
+         2014.7,
+         4500000000.0
+        ],
+        [
+         2015.4,
+         4500000000.0
+        ],
+        [
+         2016.42,
+         0
+        ],
+        [
+         2018.67,
+         0
+        ]
+       ],
+       "c": "red"
+      }
+     ],
+     "src": "Forbes 2014–2016 · Theranos dissolution, Sept. 2018",
+     "fmt": {
+      "pre": "$",
+      "unit": "B",
+      "dec": 0
+     },
+     "w": 1.5,
+     "sfx": "whoosh",
+     "xticks": [
+      2014,
+      2015,
+      2016,
+      2017,
+      2018
+     ],
+     "yticks": [
+      0,
+      3000000000.0,
+      6000000000.0,
+      9000000000.0
+     ],
+     "ymax": 9800000000.0,
+     "marks": [
+      {
+       "x": 2015.79,
+       "text": "WSJ story",
+       "c": "red"
+      },
+      {
+       "x": 2016.42,
+       "text": "Forbes: ≈ $0.8B / $0"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "f10",
+   "text": "In July, the regulators made it final. They revoked the lab's federal certificate, imposed a penalty of ten thousand dollars a day, and barred Holmes and Balwani from owning or running a lab for at least two years.",
+   "shots": [
+    {
+     "k": "tx",
+     "head": "CMS sanctions, July 7, 2016",
+     "cols": [
+      "Sanction",
+      "Effective",
+      "Status"
+     ],
+     "rows": [
+      [
+       "CLIA certificate, Newark lab",
+       "Sept. 5, 2016",
+       "REVOKED"
+      ],
+      [
+       "Hematology testing",
+       "July 15, 2016",
+       "LIMITED"
+      ],
+      [
+       "Civil money penalty · $10,000 a day",
+       "July 12, 2016",
+       "IMPOSED"
+      ],
+      [
+       "Medicare & Medicaid payments",
+       "Sept. 5, 2016",
+       "CANCELLED"
+      ],
+      [
+       "Owners & director may run a lab",
+       "2 years",
+       "BARRED"
+      ]
+     ],
+     "src": "CMS letter to Theranos, July 7, 2016",
+     "w": 1.3,
+     "sfx": "tick",
+     "widths": [
+      2.6,
+      1.3,
+      1.2
+     ]
+    },
+    {
+     "k": "doc",
+     "img": "df_th_cmsjul@33",
+     "kb": [
+      [
+       1.4,
+       0.45,
+       0.17
+      ],
+      [
+       1.65,
+       0.45,
+       0.18
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.12,
+        0.158,
+        0.88,
+        0.2
+       ],
+       "at": 0.25,
+       "d": 0.45
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "CMS letter to Theranos · July 7, 2016"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "f11",
+   "text": "In March 2018 the Securities and Exchange Commission charged Holmes, Balwani and Theranos with what it called a massive fraud. Holmes settled without admitting or denying it. She paid a five hundred thousand dollar penalty, gave back nearly nineteen million shares, and gave up control of the company. She could not profit from what was left until more than seven hundred and fifty million dollars had gone back to investors. Balwani fought the charges.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "df_th_secpdf@1",
+     "kb": [
+      [
+       1.1,
+       0.4,
+       0.45
+      ],
+      [
+       1.35,
+       0.35,
+       0.58
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.135,
+        0.58,
+        0.45,
+        0.61
+       ],
+       "at": 0.3,
+       "d": 0.35
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "SEC complaint · SEC v. Holmes & Theranos, Mar. 2018"
+    },
+    {
+     "k": "type",
+     "lines": [
+      "SEC SETTLEMENT · HOLMES",
+      "$500,000 PENALTY",
+      "10-YEAR BAR · PUBLIC COMPANIES",
+      "18.9 MILLION SHARES RETURNED"
+     ],
+     "w": 1,
+     "left": true,
+     "sfx": "tick"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "f12",
+   "text": "Three months later, in June 2018, after an investigation of two and a half years, a federal grand jury in San Jose indicted them both. Conspiracy and wire fraud. Against the investors who paid for Theranos, and against the patients who paid for its tests.",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       -122.1,
+       37.45,
+       300
+      ],
+      [
+       -121.89,
+       37.34,
+       520
+      ]
+     ],
+     "w": 1,
+     "geo": "usa",
+     "relief": false,
+     "kx": 0.8,
+     "pins": [
+      {
+       "ll": [
+        -121.888,
+        37.333
+       ],
+       "name": "San Jose",
+       "sub": "U.S. District Court · N.D. Cal.",
+       "at": 0.3,
+       "red": true
+      },
+      {
+       "ll": [
+        -122.147,
+        37.411
+       ],
+       "name": "Palo Alto",
+       "at": 0.1,
+       "side": "l"
+      }
+     ],
+     "sfx": "whoosh"
+    },
+    {
+     "k": "doc",
+     "img": "df_th_ca9@176",
+     "kb": [
+      [
+       1.2,
+       0.5,
+       0.55
+      ],
+      [
+       1.45,
+       0.5,
+       0.6
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.35,
+        0.55,
+        0.7,
+        0.7
+       ],
+       "at": 0.3,
+       "d": 0.4
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "Third Superseding Indictment · U.S. v. Holmes & Balwani, 2020"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "f13",
+   "text": "That September, Theranos told its shareholders it would dissolve. Its lender, Fortress, which had loaned it sixty-five million dollars, would take the patents. About five million dollars in cash was left for creditors owed at least sixty million. For the shareholders, nothing.",
+   "shots": [
+    {
+     "k": "flow",
+     "head": "Where the money ended up",
+     "nodes": [
+      {
+       "id": "i",
+       "l": "Investors, 2013–15",
+       "sub": "$700M+",
+       "x": 0.06,
+       "y": 0.12,
+       "at": 0.0
+      },
+      {
+       "id": "w",
+       "l": "Walgreens",
+       "sub": "$140M (lawsuit)",
+       "x": 0.06,
+       "y": 0.5,
+       "at": 0.05
+      },
+      {
+       "id": "f",
+       "l": "Fortress loan, 2017",
+       "sub": "$65M · against patents",
+       "x": 0.06,
+       "y": 0.88,
+       "c": "grey",
+       "at": 0.1
+      },
+      {
+       "id": "t",
+       "l": "Theranos",
+       "sub": "dissolved Sept. 2018",
+       "x": 0.46,
+       "y": 0.5,
+       "c": "red",
+       "at": 0.2
+      },
+      {
+       "id": "p",
+       "l": "Fortress",
+       "sub": "takes the patents",
+       "x": 0.9,
+       "y": 0.12,
+       "c": "grey",
+       "at": 0.45
+      },
+      {
+       "id": "c",
+       "l": "Other creditors",
+       "sub": "≈ $5M cash · owed $60M+",
+       "x": 0.9,
+       "y": 0.5,
+       "c": "grey",
+       "at": 0.55
+      },
+      {
+       "id": "s",
+       "l": "Shareholders",
+       "sub": "$0",
+       "x": 0.9,
+       "y": 0.88,
+       "c": "red",
+       "at": 0.65
+      }
+     ],
+     "edges": [
+      {
+       "a": "i",
+       "b": "t",
+       "v": 700,
+       "at": 0.08
+      },
+      {
+       "a": "w",
+       "b": "t",
+       "v": 140,
+       "at": 0.12
+      },
+      {
+       "a": "f",
+       "b": "t",
+       "v": 65,
+       "c": "grey",
+       "at": 0.16
+      },
+      {
+       "a": "t",
+       "b": "p",
+       "v": 65,
+       "c": "grey",
+       "at": 0.42
+      },
+      {
+       "a": "t",
+       "b": "c",
+       "v": 5,
+       "c": "grey",
+       "at": 0.5
+      },
+      {
+       "a": "t",
+       "b": "s",
+       "v": 1,
+       "c": "red",
+       "at": 0.6,
+       "dots": false
+      }
+     ],
+     "src": "SEC complaint, 2018 · Fortune / WSJ, Sept. 5, 2018",
+     "w": 1.6,
+     "sfx": "whoosh"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "f14",
+   "text": "More than seven hundred million dollars went in. Almost nothing came out. Plenty of start-ups fail. Investors lose money every day. Now a jury would decide whether this was a failed company, or a crime.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "df_th_logo",
+     "kb": [
+      [
+       1.1,
+       0.5,
+       0.5
+      ],
+      [
+       1.3,
+       0.62,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "fit": "print"
+    },
+    {
+     "k": "black",
+     "w": 1
+    }
+   ],
+   "tail": 1.2
+  },
+  {
+   "t": "hold",
+   "id": "ch5",
+   "dur": 5.5,
+   "chapter": "The Verdict",
+   "shots": [
+    {
+     "k": "card",
+     "kicker": "Chapter Five",
+     "title": "The Verdict",
+     "sfx": [
+      {
+       "src": "boom_hit",
+       "vol": 0.5,
+       "at": 0.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g01",
+   "text": "Holmes went on trial in San Jose in September 2021, seven years after that stage on the San Francisco waterfront. The trial lasted nearly four months.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "U.S. v. ELIZABETH HOLMES",
+      "SAN JOSE · SEPTEMBER 2021"
+     ],
+     "w": 1,
+     "sfx": "page"
+    },
+    {
+     "k": "doc",
+     "img": "df_th_ca9@18",
+     "kb": [
+      [
+       1.45,
+       0.5,
+       0.44
+      ],
+      [
+       1.7,
+       0.5,
+       0.46
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.255,
+        0.427,
+        0.745,
+        0.482
+       ],
+       "at": 0.3,
+       "d": 0.45
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "U.S. Court of Appeals, 9th Cir. · U.S. v. Holmes & Balwani, 2025"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g02",
+   "text": "The jury heard from investors, from former employees, and from patients. One patient testified that a Theranos test told her she was H.I.V. positive. Two later tests showed she was negative. Another received wrong results about her pregnancy. Investors described what they had been told about the military, the drug companies and the revenue.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "df_th_ca9@18",
+     "kb": [
+      [
+       1.45,
+       0.5,
+       0.2
+      ],
+      [
+       1.7,
+       0.5,
+       0.22
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.255,
+        0.155,
+        0.745,
+        0.282
+       ],
+       "at": 0.25,
+       "d": 0.55
+      }
+     ],
+     "w": 1.2,
+     "sfx": "page",
+     "credit": "U.S. Court of Appeals, 9th Cir. · U.S. v. Holmes & Balwani, 2025"
+    },
+    {
+     "k": "photo",
+     "img": "df_th_draw",
+     "kb": [
+      [
+       1.3,
+       0.55,
+       0.45
+      ],
+      [
+       1.45,
+       0.6,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "label": "Representative footage"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g03",
+   "text": "Holmes testified in her own defense. She admitted adding the drug company logos to those reports. She told the jury she had believed in the technology.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "df_th_krejci",
+     "kb": [
+      [
+       1.3,
+       0.42,
+       0.4
+      ],
+      [
+       1.5,
+       0.4,
+       0.38
+      ]
+     ],
+     "w": 1
+    },
+    {
+     "k": "photo",
+     "img": "df_th_stage",
+     "kb": [
+      [
+       1.5,
+       0.5,
+       0.22
+      ],
+      [
+       1.7,
+       0.5,
+       0.2
+      ]
+     ],
+     "w": 1,
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g04",
+   "text": "On January 3rd, 2022, after seven days of deliberations, the jury came back with a split verdict. Guilty on four counts of defrauding investors. Not guilty on four counts involving patients. On three counts, the jury could not agree. It took the jurors about fifty hours.",
+   "shots": [
+    {
+     "k": "cols",
+     "head": "U.S. v. Holmes · the verdict, Jan. 3, 2022",
+     "items": [
+      [
+       "Guilty",
+       4,
+       "red"
+      ],
+      [
+       "Not guilty",
+       4,
+       "grey"
+      ],
+      [
+       "Hung jury",
+       3,
+       "grey"
+      ]
+     ],
+     "src": "9th Cir. opinion · jury verdict",
+     "fmt": {},
+     "w": 1.3,
+     "sfx": "tick",
+     "sub": "Investor counts: guilty · patient counts: not guilty"
+    },
+    {
+     "k": "doc",
+     "img": "df_th_ca9@18",
+     "kb": [
+      [
+       1.45,
+       0.5,
+       0.58
+      ],
+      [
+       1.7,
+       0.5,
+       0.6
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.255,
+        0.555,
+        0.745,
+        0.645
+       ],
+       "at": 0.2,
+       "d": 0.5
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "U.S. Court of Appeals, 9th Cir. · U.S. v. Holmes & Balwani, 2025"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g05",
+   "text": "The guilty counts were tied to wire transfers. Thirty-eight million dollars on February 6th, 2014. Ninety-nine point nine nine million on October 31st, 2014. Six million more that same day.",
+   "shots": [
+    {
+     "k": "tx",
+     "head": "The investor wires charged in the indictment",
+     "cols": [
+      "Count",
+      "Date",
+      "Wired to Theranos",
+      "Holmes verdict"
+     ],
+     "rows": [
+      [
+       "3",
+       "12/30/2013",
+       "$99,990",
+       "HUNG"
+      ],
+      [
+       "4",
+       "12/31/2013",
+       "$5,349,900",
+       "HUNG"
+      ],
+      [
+       "5",
+       "12/31/2013",
+       "$4,875,000",
+       "HUNG"
+      ],
+      [
+       "6",
+       "2/6/2014",
+       "$38,336,632",
+       "GUILTY"
+      ],
+      [
+       "7",
+       "10/31/2014",
+       "$99,999,984",
+       "GUILTY"
+      ],
+      [
+       "8",
+       "10/31/2014",
+       "$5,999,997",
+       "GUILTY"
+      ]
+     ],
+     "src": "Third Superseding Indictment · 9th Cir. opinion",
+     "w": 1.4,
+     "sfx": "tick",
+     "widths": [
+      0.8,
+      1.4,
+      2,
+      1.4
+     ],
+     "hi": 4
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g06",
+   "text": "Balwani was tried next, by a different jury. On July 7th, 2022, he was convicted on all twelve counts, including the counts involving patients. That made him the only one of the two convicted of defrauding patients.",
+   "shots": [
+    {
+     "k": "split",
+     "img_split": "df_th_balwani",
+     "head": "Ramesh \"Sunny\" Balwani",
+     "rows": [
+      {
+       "l": "President & COO",
+       "vt": "2009–2016"
+      },
+      {
+       "l": "Convicted, July 7, 2022",
+       "vt": "12 of 12 counts",
+       "c": "red"
+      },
+      {
+       "l": "Sentence",
+       "vt": "155 months"
+      }
+     ],
+     "w": 1.2,
+     "src2": "9th Cir. opinion · N.D. Cal. judgment",
+     "pos": "50% 30%"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g07",
+   "text": "For sentencing, the judge found the fraud caused a loss of a hundred and twenty million dollars, to at least ten victims. In November 2022, Judge Edward Davila sentenced Holmes to a hundred and thirty-five months in federal prison. Eleven years and three months. The next month, Balwani got a hundred and fifty-five months. Almost thirteen years.",
+   "shots": [
+    {
+     "k": "counter",
+     "to": 135,
+     "from": 0,
+     "label": "months in federal prison · Elizabeth Holmes",
+     "src": "U.S. District Court, N.D. Cal., Nov. 18, 2022",
+     "fmt": {},
+     "w": 1,
+     "sfx": "tick",
+     "kicker": "Sentence",
+     "per": "Balwani, Dec. 7, 2022: 155 months",
+     "c": "red"
+    },
+    {
+     "k": "doc",
+     "img": "df_th_ca9@19",
+     "kb": [
+      [
+       1.45,
+       0.5,
+       0.3
+      ],
+      [
+       1.7,
+       0.5,
+       0.42
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.255,
+        0.264,
+        0.745,
+        0.282
+       ],
+       "at": 0.15,
+       "d": 0.3
+      },
+      {
+       "r": [
+        0.255,
+        0.518,
+        0.745,
+        0.537
+       ],
+       "at": 0.6,
+       "d": 0.3
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "U.S. Court of Appeals, 9th Cir. · U.S. v. Holmes & Balwani, 2025"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g08",
+   "text": "In May 2023, the judge ordered them to repay four hundred and fifty-two million dollars to the investors and companies they deceived.",
+   "shots": [
+    {
+     "k": "counter",
+     "to": 452047268,
+     "from": 0,
+     "label": "restitution ordered, Holmes and Balwani jointly",
+     "src": "U.S. District Court, N.D. Cal., May 2023 · affirmed by the 9th Cir.",
+     "fmt": {
+      "pre": "$"
+     },
+     "w": 1,
+     "sfx": "tick",
+     "kicker": "Restitution",
+     "c": "red",
+     "size": 140
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g09",
+   "text": "The biggest single sum goes to Rupert Murdoch. A hundred and twenty-five million dollars. Nearly a hundred million to RDV Corporation, the DeVos family's investment office. Forty million to Walgreens. Fourteen and a half million to Safeway.",
+   "shots": [
+    {
+     "k": "bars",
+     "head": "Restitution ordered, by payee",
+     "rows": [
+      {
+       "l": "Rupert Murdoch",
+       "v": 124999997,
+       "hi": true
+      },
+      {
+       "l": "RDV Corporation",
+       "v": 99999984
+      },
+      {
+       "l": "Peer Ventures Group",
+       "v": 93499912
+      },
+      {
+       "l": "PFM Funds",
+       "v": 52639998
+      },
+      {
+       "l": "Walgreens",
+       "v": 40000000,
+       "c": "red"
+      },
+      {
+       "l": "Safeway",
+       "v": 14500000,
+       "c": "red"
+      },
+      {
+       "l": "Lucas Venture Group",
+       "v": 7570005
+      },
+      {
+       "l": "Moseley Family Holdings",
+       "v": 5999997
+      },
+      {
+       "l": "Black Diamond Ventures",
+       "v": 5349900
+      },
+      {
+       "l": "Richard Kovacevich",
+       "v": 4149990,
+       "note": "former board member"
+      }
+     ],
+     "src": "Restitution table · N.D. Cal. judgment, 2023",
+     "fmt": {
+      "pre": "$",
+      "unit": "M"
+     },
+     "w": 1.6,
+     "sfx": "tick",
+     "sub": "Top 10 of 14 payees"
+    },
+    {
+     "k": "doc",
+     "img": "df_th_ca9@136",
+     "kb": [
+      [
+       1.3,
+       0.42,
+       0.55
+      ],
+      [
+       1.5,
+       0.42,
+       0.58
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.26,
+        0.565,
+        0.6,
+        0.64
+       ],
+       "at": 0.3,
+       "d": 0.4
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "U.S. District Court, N.D. Cal. · judgment & restitution table"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g10",
+   "text": "Whether that money will ever be paid is another matter. The company that took it no longer exists. And the court counted the losses of only the investors it could prove were deceived. In May 2023, Holmes reported to a federal prison camp in Bryan, Texas. Balwani went to prison in California.",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       -108,
+       34,
+       30
+      ],
+      [
+       -96.4,
+       30.7,
+       90
+      ]
+     ],
+     "w": 1,
+     "geo": "usa",
+     "relief": false,
+     "kx": 0.8,
+     "pins": [
+      {
+       "ll": [
+        -121.888,
+        37.333
+       ],
+       "name": "San Jose",
+       "at": 0.05
+      },
+      {
+       "ll": [
+        -96.37,
+        30.67
+       ],
+       "name": "Bryan, Texas",
+       "sub": "Federal Prison Camp",
+       "at": 0.5,
+       "red": true
+      }
+     ],
+     "routes": [
+      {
+       "pts": [
+        [
+         -121.888,
+         37.333
+        ],
+        [
+         -108,
+         36
+        ],
+        [
+         -96.37,
+         30.67
+        ]
+       ],
+       "at": 0.15,
+       "d": 0.5,
+       "red": true
+      }
+     ],
+     "sfx": "whoosh"
+    },
+    {
+     "k": "photo",
+     "img": "df_th_bryan",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.45,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "credit": "U.S. Bureau of Prisons"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g11",
+   "text": "Both appealed. In February 2025, the Ninth Circuit affirmed every conviction, both sentences and the restitution order. The vision sold by Holmes and Balwani, the judges wrote, was nothing more than a mirage.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "df_th_ca9@9",
+     "kb": [
+      [
+       1.45,
+       0.5,
+       0.7
+      ],
+      [
+       1.7,
+       0.5,
+       0.72
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.255,
+        0.7,
+        0.745,
+        0.736
+       ],
+       "at": 0.4,
+       "d": 0.45
+      }
+     ],
+     "w": 1.2,
+     "sfx": "page",
+     "credit": "U.S. Court of Appeals, 9th Cir. · U.S. v. Holmes & Balwani, 2025"
+    },
+    {
+     "k": "quote",
+     "text": "But the vision sold by Holmes and Balwani was nothing more than a mirage.",
+     "who": "U.S. Court of Appeals for the Ninth Circuit, Feb. 24, 2025",
+     "w": 1,
+     "size": 58
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g12",
+   "text": "Add it up. Nine billion dollars of value at the peak. About a hundred thousand dollars of revenue. Five million dollars of cash at the end. More than seven hundred million dollars raised. Four hundred and fifty-two million dollars ordered repaid.",
+   "shots": [
+    {
+     "k": "squares",
+     "head": "Theranos: the peak and the end",
+     "items": [
+      {
+       "l": "Cash left, Sept. 2018",
+       "v": 5000000.0,
+       "vt": "≈ $5M",
+       "c": "red"
+      },
+      {
+       "l": "Forbes estimate, June 2016",
+       "v": 800000000.0,
+       "vt": "≈ $800M",
+       "c": "grey"
+      },
+      {
+       "l": "Valuation, 2014",
+       "v": 9000000000.0,
+       "vt": "$9B"
+      }
+     ],
+     "src": "Forbes 2014 & 2016 · Fortune / WSJ, Sept. 2018",
+     "fmt": {},
+     "w": 1.2,
+     "sfx": "tick"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g13",
+   "text": "And twelve. Twelve tests, out of more than two hundred, ever ran on the machine the whole story was built on. Twelve, out of three hundred they developed.",
+   "shots": [
+    {
+     "k": "dots",
+     "head": "The machine at the center of it",
+     "n": 200,
+     "k_": 12,
+     "label": "tests ever run on Theranos's own device",
+     "src": "SEC complaint ¶5 · 9th Cir., 2025",
+     "w": 1,
+     "sfx": "tick",
+     "big": "12",
+     "cols": 20,
+     "cell": 36,
+     "c": "amber"
+    }
+   ],
+   "tail": 1.0
+  },
+  {
+   "t": "vo",
+   "id": "g14",
+   "text": "Go back to that pier in San Francisco, September 2014. A woman on a white stage, promising that one tiny drop would change everything.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "df_th_shieber",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.15,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1
+    },
+    {
+     "k": "photo",
+     "img": "df_th_stage",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.35
+      ],
+      [
+       1.12,
+       0.5,
+       0.3
+      ]
+     ],
+     "w": 1,
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g15",
+   "text": "In a way, it did. It changed the lives of the investors who believed her, the patients who trusted the results, and the employees who refused to stay quiet. The question nobody asked on that stage was simple. Where was that drop of blood actually going?",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "df_th_tube",
+     "kb": [
+      [
+       1.1,
+       0.5,
+       0.4
+      ],
+      [
+       1.3,
+       0.5,
+       0.3
+      ]
+     ],
+     "w": 1,
+     "label": "Representative footage"
+    }
+   ],
+   "tail": 2.5
+  },
+  {
+   "t": "hold",
+   "dur": 9.0,
+   "shots": [
+    {
+     "k": "end",
+     "lines": [
+      "THERANOS",
+      "Documents: SEC complaints (2018) · CMS letters (2016) · FDA Form 483 (2015) · 9th Cir. opinion & N.D. Cal. judgments, U.S. v. Holmes & Balwani",
+      "Photographs: TechCrunch, Max Morse, Kevin Krejci, Stuart Isett (CC BY / CC BY-SA), U.S. Dept. of Defense, U.S. State Dept., Wikimedia Commons contributors",
+      "Music: Kevin MacLeod (incompetech.com), CC BY 3.0 · Sources for every figure are listed in the description"
+     ]
+    }
+   ],
+   "id": "end"
+  },
+  {
+   "t": "hold",
+   "dur": 6.0,
+   "shots": [
+    {
+     "k": "brand",
+     "sub": "Secret cases. Hidden truths.",
+     "sfx": [
+      {
+       "src": "boom1_far",
+       "vol": 0.35,
+       "at": 0.3
+      }
+     ]
+    }
+   ],
+   "id": "brand"
+  }
+ ],
+ "music": [
+  {
+   "at": "open",
+   "until": "t03",
+   "src": "mu_drone_d",
+   "vol": 0.45,
+   "fin": 30
+  },
+  {
+   "at": "t03",
+   "until": "dfopen",
+   "src": "mu_interloper",
+   "vol": 0.26,
+   "fin": 20
+  },
+  {
+   "at": "dfopen",
+   "until": "ch1",
+   "src": "mu_lightless_dawn",
+   "vol": 0.45,
+   "fin": 10
+  },
+  {
+   "at": "c01",
+   "until": "c07",
+   "src": "mu_echoes_of_time",
+   "vol": 0.24
+  },
+  {
+   "at": "c07",
+   "until": "ch2",
+   "src": "mu_dark_walk",
+   "vol": 0.24
+  },
+  {
+   "at": "d01",
+   "until": "d07",
+   "src": "mu_gathering_darkness",
+   "vol": 0.24
+  },
+  {
+   "at": "d07",
+   "until": "ch3",
+   "src": "mu_long_note_two",
+   "vol": 0.25
+  },
+  {
+   "at": "e01",
+   "until": "e06",
+   "src": "mu_ossuary_air",
+   "vol": 0.24
+  },
+  {
+   "at": "e06",
+   "until": "ch4",
+   "src": "mu_darkest_child",
+   "vol": 0.24
+  },
+  {
+   "at": "f01",
+   "until": "f07",
+   "src": "mu_phantom_from_space",
+   "vol": 0.24
+  },
+  {
+   "at": "f07",
+   "until": "ch5",
+   "src": "mu_long_note_three",
+   "vol": 0.26
+  },
+  {
+   "at": "g01",
+   "until": "g07",
+   "src": "mu_ossuary_turn",
+   "vol": 0.24
+  },
+  {
+   "at": "g07",
+   "until": "g12",
+   "src": "mu_dark_fog",
+   "vol": 0.24
+  },
+  {
+   "at": "g12",
+   "until": "brand",
+   "src": "mu_heartbreaking",
+   "vol": 0.3,
+   "uoff": 5
+  }
+ ],
+ "sfx": [
+  {
+   "at": "t05",
+   "src": "subhum",
+   "vol": 0.22
+  },
+  {
+   "at": "f07",
+   "src": "subhum",
+   "vol": 0.25
+  },
+  {
+   "at": "g04",
+   "src": "boom1_far",
+   "vol": 0.3
+  }
+ ],
+ "credits": {
+  "df_th_ca9": "U.S. Court of Appeals (9th Cir.) opinion & N.D. Cal. records, via Supreme Court docket 25-1330",
+  "df_th_cmsjan": "CMS letter to Theranos, Mar. 18, 2016",
+  "df_th_cmsjul": "CMS letter to Theranos, July 7, 2016",
+  "df_th_fda483a": "FDA Form 483, Theranos, Sept. 2015",
+  "df_th_fda483b": "FDA Form 483, Theranos, Aug. 2016",
+  "df_th_holmes14": "Max Morse / TechCrunch, CC BY 2.0",
+  "df_th_stage": "TechCrunch, CC BY 2.0",
+  "df_th_shieber": "TechCrunch, CC BY 2.0",
+  "df_th_shieber2": "TechCrunch, CC BY 2.0",
+  "df_th_krejci": "Kevin Krejci from Near the Pacific Ocean, USA, CC BY 2.0",
+  "df_th_dod": "Glenn Fawcett, U.S. Dept. of Defense",
+  "df_th_carter": "U.S. Dept. of Defense",
+  "df_th_fortune15": "Stuart Isett, CC BY-SA 4.0",
+  "df_th_balwani": "U.S. SEC (testimony video, Aug. 10, 2017)",
+  "df_th_balwani2": "Glenn Fawcett, U.S. Dept. of Defense",
+  "df_th_logo": "Theranos logo",
+  "df_th_shultz": "U.S. Department of State",
+  "df_th_kissinger": "Jay Godwin, LBJ Library",
+  "df_th_mattis": "U.S. Department of Defense",
+  "df_th_murdoch": "Hudson Institute, CC BY 2.0",
+  "df_th_carreyrou": "kellywritershouse, CC BY 2.0",
+  "df_th_tyler": "Jay Dixit, CC BY-SA 4.0",
+  "df_th_pagemill": "BrokenSphere, CC BY 3.0",
+  "df_th_quad": "King of Hearts, CC BY-SA 3.0",
+  "df_th_arches": "Jawed, CC BY-SA 4.0",
+  "df_th_newark": "Alfred Twu, CC0",
+  "df_th_saltponds": "Alfred Twu, CC0",
+  "df_th_walgreens": "Dllu, CC BY-SA 4.0",
+  "df_th_walg_int": "Phillip Pessar, CC BY 2.0",
+  "df_th_bryan": "U.S. Bureau of Prisons",
+  "df_th_tube": "Dotodot, CC BY-SA 4.0",
+  "df_th_checkblood": "National Eye Institute, CC BY 2.0",
+  "df_th_analyzer": "Delfina (Wikimedia Commons), CC BY-SA 4.0",
+  "df_th_au700": "Shanel, CC BY-SA 4.0",
+  "df_th_perry": "Department of Defense",
+  "df_th_nunn": "U.S. Senate",
+  "df_th_frist": "Unknown authorUnknown author",
+  "df_th_phoenix": "Alan Stark from Goodyear, AZ, United States, CC BY-SA 2.0",
+  "df_th_medevac": "Sgt Gabriela Garcia",
+  "df_th_draw": "Sgt. Christopher Bigelow",
+  "df_th_venivid": "MatthewLammers, CC BY-SA 4.0",
+  "df_th_secpdf": "SEC complaint, SEC v. Holmes & Theranos, Mar. 2018"
+ }
+}

@@ -1,0 +1,5697 @@
+{
+ "id": "dc-mkultra",
+ "title": "PROJECT MKULTRA",
+ "voice": {
+  "ref": "fd176117735446968cca7911ee4da42b",
+  "speed": 1.0,
+  "name": "DEEP STORY (fish.audio library voice)"
+ },
+ "seq": [
+  {
+   "t": "hold",
+   "dur": 3.2,
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "NEW YORK CITY",
+      "NOVEMBER 28, 1953"
+     ],
+     "w": 1
+    }
+   ],
+   "id": "open",
+   "chapter": "Cold open"
+  },
+  {
+   "t": "vo",
+   "id": "c1",
+   "text": "In the early hours of November twenty-eighth, 1953, a government scientist went through a closed window on the tenth floor of a New York hotel. What had the C.I.A. given him? And why did the agency later try to destroy every file that could tell us?",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "mk_hotelpa2",
+     "kb": [
+      [
+       1.1,
+       0.5,
+       0.35
+      ],
+      [
+       1.3,
+       0.5,
+       0.3
+      ]
+     ],
+     "w": 1,
+     "grade": "night",
+     "loc": "The former Hotel Statler, Seventh Avenue, New York (recent photo)",
+     "sfx": {
+      "src": "subhum",
+      "vol": 0.25
+     }
+    },
+    {
+     "k": "dc_doc",
+     "dimg": "mk_hearing@80",
+     "kb": [
+      [
+       1.7,
+       0.5,
+       0.75
+      ],
+      [
+       2.1,
+       0.38,
+       0.78
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.1528,
+        0.7811,
+        0.3904,
+        0.8097
+       ],
+       "at": 0.35,
+       "d": 0.4
+      }
+     ],
+     "tab": "CHURCH COMMITTEE",
+     "ref": "Church Committee report, 1976 (reprinted in the 1977 hearing) · p. 397",
+     "cnt": 1
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c2",
+   "text": "His name was Frank Olson. The man sharing his room that night was a C.I.A. officer. In his report he wrote that he woke to a loud crash of glass, and that Olson had crashed through the closed window blind and the closed window.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "mk_hotelplan",
+     "kb": [
+      [
+       1.3,
+       0.5,
+       0.45
+      ],
+      [
+       1.6,
+       0.52,
+       0.4
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "fit": "contain",
+     "loc": "A typical floor of the hotel, as built"
+    },
+    {
+     "k": "dc_doc",
+     "dimg": "mk_hearing@80",
+     "kb": [
+      [
+       1.9,
+       0.5,
+       0.75
+      ],
+      [
+       2.2,
+       0.62,
+       0.7639
+      ]
+     ],
+     "w": 1.3,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.6357,
+        0.7496,
+        0.8356,
+        0.7782
+       ],
+       "at": 0.15,
+       "d": 0.25
+      },
+      {
+       "r": [
+        0.1528,
+        0.781,
+        0.6525,
+        0.8097
+       ],
+       "at": 0.55,
+       "d": 0.3
+      }
+     ],
+     "ref": "Church Committee report, 1976 (reprinted in the 1977 hearing) · p. 397",
+     "cnt": 1
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c3",
+   "text": "Nine days earlier, at a cabin in the Maryland woods, agency officers had put L.S.D. into his after-dinner drink without telling him. His widow and children would not learn that for more than twenty-one years.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "mk_deepcreek",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.45,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "cool",
+     "loc": "Deep Creek Lake, western Maryland",
+     "credit": "Nicolas Raymond, CC BY 2.0"
+    },
+    {
+     "k": "dc_doc",
+     "dimg": "mk_ford_meet@1",
+     "kb": [
+      [
+       1.8,
+       0.5,
+       0.25
+      ],
+      [
+       2.1,
+       0.62,
+       0.22
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.5942,
+        0.1756,
+        0.7586,
+        0.2027
+       ],
+       "at": 0.3,
+       "d": 0.175
+      },
+      {
+       "r": [
+        0.1073,
+        0.2053,
+        0.4788,
+        0.2324
+       ],
+       "at": 0.475,
+       "d": 0.175
+      }
+     ],
+     "tab": "WHITE HOUSE",
+     "ref": "White House statement · July 21, 1975",
+     "cnt": 2
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c4",
+   "text": "The program behind it had a code name. {M.K. Ultra|MKULTRA}. In January 1973, on the director's order, its records were destroyed. For years, everyone believed they were gone. They were not.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "MKULTRA"
+     ],
+     "w": 1,
+     "sfx": "tick"
+    },
+    {
+     "k": "dc_doc",
+     "dimg": "mk_destr75@1",
+     "kb": [
+      [
+       1.9,
+       0.5,
+       0.7476499999999999
+      ],
+      [
+       2.2,
+       0.50905,
+       0.68765
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.4409,
+        0.6736,
+        0.5772,
+        0.7017
+       ],
+       "at": 0.35,
+       "d": 0.25
+      }
+     ],
+     "tab": "INSPECTOR GENERAL",
+     "ref": "CIA Inspector General · Oct. 20, 1975",
+     "cnt": 3,
+     "stamps": [
+      {
+       "text": "DESTROYED",
+       "at": 0.6,
+       "x": 0.55,
+       "y": 0.62,
+       "rot": -10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c5",
+   "text": "This is what the surviving pages say. What the agency did, how it hid the work, and what is still missing.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "mk_hearing@1",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.12,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "ref": "Joint Senate hearing record · 1977",
+     "cnt": 4
+    }
+   ],
+   "tail": 0.8
+  },
+  {
+   "t": "hold",
+   "id": "declass",
+   "dur": 5.8,
+   "shots": [
+    {
+     "k": "dc_open",
+     "sub": "CIA · MKULTRA · 1953–1973",
+     "ref": "JOINT HEARING · 95TH CONGRESS · AUG. 3, 1977",
+     "sfx": [
+      {
+       "src": "stamp",
+       "vol": 0.6,
+       "at": 0.9
+      },
+      {
+       "src": "stamp",
+       "vol": 0.75,
+       "at": 2.1
+      },
+      {
+       "src": "type",
+       "vol": 0.3,
+       "at": 2.8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "hold",
+   "id": "title",
+   "dur": 6.0,
+   "chapter": null,
+   "shots": [
+    {
+     "k": "dc_title",
+     "title": "PROJECT MKULTRA",
+     "sub": "The CIA's secret drug experiments, and the files that survived",
+     "sfx": [
+      {
+       "src": "boom1_far",
+       "vol": 0.4,
+       "at": 0.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "hold",
+   "id": "ch1",
+   "dur": 5.5,
+   "chapter": "The Cabin",
+   "shots": [
+    {
+     "k": "dc_chapter",
+     "n": "FILE 01",
+     "title": "The Cabin",
+     "sfx": [
+      {
+       "src": "drawer",
+       "vol": 0.4,
+       "at": 0.05
+      },
+      {
+       "src": "boom_hit",
+       "vol": 0.45,
+       "at": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a1",
+   "text": "Frank Olson was a civilian biochemist employed by the Army, an expert in airborne disease at Camp Detrick, Maryland, the Army's biological warfare center.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "mk_detrick",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.18,
+       0.55,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "cool",
+     "loc": "Fort Detrick, Frederick, Maryland (gate, recent photo)"
+    },
+    {
+     "k": "dc_doc",
+     "dimg": "mk_ford_sign@1",
+     "kb": [
+      [
+       1.8,
+       0.5,
+       0.2702
+      ],
+      [
+       2.1,
+       0.53785,
+       0.22
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.4149,
+        0.1959,
+        0.6608,
+        0.2245
+       ],
+       "at": 0.3,
+       "d": 0.35
+      }
+     ],
+     "ref": "President Ford, statement on S. 3035 · 1976",
+     "cnt": 5
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a2",
+   "text": "His unit, the Special Operations Division, had three jobs. Judge how open American bases were to germ attack. Develop ways to use biological weapons offensively. And do biological research for the C.I.A.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "mk_hearing@78",
+     "kb": [
+      [
+       1.6,
+       0.5,
+       0.25
+      ],
+      [
+       1.9,
+       0.62,
+       0.22
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.8197,
+        0.145,
+        0.8843,
+        0.1734
+       ],
+       "at": 0.2,
+       "d": 0.175
+      },
+      {
+       "r": [
+        0.0743,
+        0.1642,
+        0.2944,
+        0.193
+       ],
+       "at": 0.375,
+       "d": 0.175
+      }
+     ],
+     "ref": "Church Committee report, 1976 (reprinted in the 1977 hearing) · p. 395",
+     "cnt": 6
+    },
+    {
+     "k": "type",
+     "lines": [
+      "1 · VULNERABILITY TO BIOLOGICAL ATTACK",
+      "2 · OFFENSIVE BIOLOGICAL WEAPONS",
+      "3 · BIOLOGICAL RESEARCH FOR THE CIA"
+     ],
+     "w": 1,
+     "left": true,
+     "sfx": "tick"
+    },
+    {
+     "k": "photo",
+     "img": "mk_detrick_sphere",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "loc": "Camp Detrick test sphere, 1950s"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a3",
+   "text": "His superior, Colonel Vincent Ruwet, described him as outstanding at his work, and wrote that before the experiment he noticed nothing to suggest Olson was of unsound mind.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "mk_ruwet53@1",
+     "kb": [
+      [
+       1.25,
+       0.5,
+       0.3
+      ],
+      [
+       1.5,
+       0.5,
+       0.24
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "ref": "Statement of Lt. Col. Vincent L. Ruwet · 1953",
+     "cnt": 7,
+     "tab": "EXHIBIT"
+    },
+    {
+     "k": "dc_doc",
+     "dimg": "mk_hearing@78",
+     "kb": [
+      [
+       1.9,
+       0.5,
+       0.4326
+      ],
+      [
+       2.2,
+       0.62,
+       0.3726
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.5494,
+        0.3581,
+        0.7376,
+        0.3871
+       ],
+       "at": 0.3,
+       "d": 0.35
+      }
+     ],
+     "ref": "Church Committee report, 1976 (reprinted in the 1977 hearing) · p. 395",
+     "cnt": 6
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a4",
+   "text": "On November eighteenth, 1953, ten scientists from Camp Detrick and the C.I.A. gathered for a review meeting at a cabin on Deep Creek Lake, in western Maryland. Three of them came from the agency's Technical Services Staff.",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       -78.2,
+       39.3,
+       180
+      ],
+      [
+       -78.3,
+       39.3,
+       380
+      ]
+     ],
+     "w": 1,
+     "geo": "world",
+     "relief": false,
+     "kx": 0.8,
+     "pins": [
+      {
+       "ll": [
+        -79.33,
+        39.5
+       ],
+       "name": "Deep Creek Lake",
+       "sub": "Nov. 18–20, 1953",
+       "at": 0.35,
+       "red": true,
+       "side": "l"
+      },
+      {
+       "ll": [
+        -77.43,
+        39.43
+       ],
+       "name": "Camp Detrick",
+       "at": 0.15
+      },
+      {
+       "ll": [
+        -77.04,
+        38.9
+       ],
+       "name": "Washington",
+       "at": 0.2
+      }
+     ],
+     "sfx": "whoosh"
+    },
+    {
+     "k": "dc_doc",
+     "dimg": "mk_hearing@78",
+     "kb": [
+      [
+       1.7,
+       0.5,
+       0.5721
+      ],
+      [
+       2.0,
+       0.62,
+       0.5121
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.5974,
+        0.4976,
+        0.8077,
+        0.5266
+       ],
+       "at": 0.2,
+       "d": 0.35
+      },
+      {
+       "r": [
+        0.6984,
+        0.5126,
+        0.8849,
+        0.5415
+       ],
+       "at": 0.6,
+       "d": 0.2
+      }
+     ],
+     "ref": "Church Committee report, 1976 (reprinted in the 1977 hearing) · p. 395",
+     "cnt": 6
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a5",
+   "text": "One of the three was Sidney Gottlieb, a chemist who ran the chemical division of that staff. With him was another agency officer, Doctor Robert Lashbrook.",
+   "shots": [
+    {
+     "k": "dc_print",
+     "dimg": "mk_gottlieb",
+     "cap": "SIDNEY GOTTLIEB · CHIEF, CHEMICAL DIVISION, TSS",
+     "w": 1,
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.12,
+       0.5,
+       0.45
+      ]
+     ],
+     "tab": "PERSONNEL",
+     "stamps": [
+      {
+       "text": "SUBJECT",
+       "at": 0.3,
+       "x": 0.75,
+       "y": 0.78,
+       "rot": -8
+      }
+     ],
+     "credit": "U.S. Government photo, via National Security Archive"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a6",
+   "text": "After dinner on Thursday, November nineteenth, a bottle of Cointreau was passed around. Lashbrook had put L.S.D. in the bottle. Olson drank about seventy micrograms.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "mk_hearing@77",
+     "kb": [
+      [
+       1.8,
+       0.5,
+       0.6852
+      ],
+      [
+       2.1,
+       0.62,
+       0.6252
+      ]
+     ],
+     "w": 1.2,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.8006,
+        0.611,
+        0.919,
+        0.6394
+       ],
+       "at": 0.2,
+       "d": 0.2
+      },
+      {
+       "r": [
+        0.2104,
+        0.6125,
+        0.5603,
+        0.642
+       ],
+       "at": 0.5,
+       "d": 0.25
+      }
+     ],
+     "ref": "Church Committee report, 1976 (reprinted in the 1977 hearing) · p. 394",
+     "cnt": 6
+    },
+    {
+     "k": "type",
+     "lines": [
+      "THURSDAY, NOVEMBER 19, 1953",
+      "≈ 70 MICROGRAMS OF LSD"
+     ],
+     "w": 1,
+     "sfx": "tick"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a7",
+   "text": "About twenty minutes after they finished their drinks, Gottlieb told the group what they had swallowed. One agency official later claimed the Army men had agreed an unwitting experiment would be desirable.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "mk_hearing@79",
+     "kb": [
+      [
+       1.8,
+       0.5,
+       0.3004
+      ],
+      [
+       2.1,
+       0.62,
+       0.2404
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.6532,
+        0.2252,
+        0.9184,
+        0.2556
+       ],
+       "at": 0.2,
+       "d": 0.35
+      }
+     ],
+     "ref": "Church Committee report, 1976 (reprinted in the 1977 hearing) · p. 396",
+     "cnt": 6
+    },
+    {
+     "k": "dc_doc",
+     "dimg": "mk_hearing@78",
+     "kb": [
+      [
+       1.8,
+       0.5,
+       0.64995
+      ],
+      [
+       2.1,
+       0.53725,
+       0.58995
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.2386,
+        0.5747,
+        0.8359,
+        0.6052
+       ],
+       "at": 0.3,
+       "d": 0.35
+      }
+     ],
+     "ref": "Church Committee report, 1976 (reprinted in the 1977 hearing) · p. 395",
+     "cnt": 6
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a8",
+   "text": "Ruwet said there was no such discussion, and that he would remember one, because his scientists would have strenuously objected to testing on people who did not know.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "mk_hearing@78",
+     "kb": [
+      [
+       1.8,
+       0.5,
+       0.71315
+      ],
+      [
+       2.1,
+       0.38,
+       0.6531499999999999
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.2259,
+        0.6386,
+        0.4696,
+        0.6677
+       ],
+       "at": 0.35,
+       "d": 0.35
+      }
+     ],
+     "ref": "Church Committee report, 1976 (reprinted in the 1977 hearing) · p. 395",
+     "cnt": 6
+    }
+   ],
+   "tail": 0.7
+  },
+  {
+   "t": "vo",
+   "id": "a9",
+   "text": "Six months before, Richard Helms, a senior officer in the clandestine service, had warned that the drug was dynamite, and that he must be told every time anyone intended to use it. Gottlieb went ahead with only his immediate supervisor's approval.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "mk_helms_p",
+     "kb": [
+      [
+       1.08,
+       0.5,
+       0.38
+      ],
+      [
+       1.2,
+       0.5,
+       0.34
+      ]
+     ],
+     "w": 1,
+     "grade": "archive",
+     "lt": [
+      "RICHARD HELMS",
+      "Assistant Deputy Director for Plans, 1953"
+     ],
+     "credit": "CIA photo"
+    },
+    {
+     "k": "dc_doc",
+     "dimg": "mk_hearing@78",
+     "kb": [
+      [
+       1.9,
+       0.5,
+       0.75
+      ],
+      [
+       2.2,
+       0.62,
+       0.6993
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.6201,
+        0.6851,
+        0.7325,
+        0.7135
+       ],
+       "at": 0.25,
+       "d": 0.2
+      }
+     ],
+     "ref": "Church Committee report, 1976 (reprinted in the 1977 hearing) · p. 395",
+     "cnt": 6
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a10",
+   "text": "Within days Olson was frightened and confused. The Senate's report says he showed symptoms of paranoia. His colleagues took him to New York, to a doctor named Harold Abramson, whose own work on L.S.D. was funded indirectly by the agency.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "mk_hearing@77",
+     "kb": [
+      [
+       1.8,
+       0.5,
+       0.75
+      ],
+      [
+       2.1,
+       0.62,
+       0.7020500000000001
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.6946,
+        0.6875,
+        0.9236,
+        0.7166
+       ],
+       "at": 0.25,
+       "d": 0.25
+      }
+     ],
+     "ref": "Church Committee report, 1976 (reprinted in the 1977 hearing) · p. 394",
+     "cnt": 6
+    },
+    {
+     "k": "map",
+     "cam": [
+      [
+       -75.6,
+       39.8,
+       160
+      ],
+      [
+       -75.4,
+       39.9,
+       300
+      ]
+     ],
+     "w": 1,
+     "geo": "world",
+     "relief": false,
+     "kx": 0.8,
+     "pins": [
+      {
+       "ll": [
+        -77.04,
+        38.9
+       ],
+       "name": "Washington",
+       "at": 0.1
+      },
+      {
+       "ll": [
+        -73.99,
+        40.75
+       ],
+       "name": "New York",
+       "sub": "Nov. 24, 1953",
+       "at": 0.45,
+       "red": true
+      }
+     ],
+     "routes": [
+      {
+       "pts": [
+        [
+         -77.04,
+         38.9
+        ],
+        [
+         -75.6,
+         39.9
+        ],
+        [
+         -73.99,
+         40.75
+        ]
+       ],
+       "at": 0.25,
+       "d": 0.4,
+       "red": true
+      }
+     ],
+     "sfx": "whoosh"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a11",
+   "text": "Abramson was an allergist. He held no degree in psychiatry. But he was close to Washington, experienced with L.S.D., and cleared by the C.I.A.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "mk_hearing@80",
+     "kb": [
+      [
+       1.9,
+       0.5,
+       0.32954999999999995
+      ],
+      [
+       2.2,
+       0.62,
+       0.26954999999999996
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.5699,
+        0.2551,
+        0.9191,
+        0.284
+       ],
+       "at": 0.2,
+       "d": 0.3
+      },
+      {
+       "r": [
+        0.3474,
+        0.334,
+        0.5767,
+        0.3633
+       ],
+       "at": 0.65,
+       "d": 0.2
+      }
+     ],
+     "ref": "Church Committee report, 1976 (reprinted in the 1977 hearing) · p. 397",
+     "cnt": 6
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a12",
+   "text": "On Thanksgiving Day they flew him home to his family. On the way from the airport, Olson said he was afraid to face them. So he and Lashbrook turned around and flew back to New York the same day.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "THURSDAY, NOVEMBER 26",
+      "THANKSGIVING"
+     ],
+     "w": 1,
+     "sfx": "tick"
+    },
+    {
+     "k": "dc_doc",
+     "dimg": "mk_hearing@80",
+     "kb": [
+      [
+       1.9,
+       0.5,
+       0.4853
+      ],
+      [
+       2.2,
+       0.38,
+       0.4253
+      ]
+     ],
+     "w": 1.2,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.1629,
+        0.4108,
+        0.4675,
+        0.4398
+       ],
+       "at": 0.3,
+       "d": 0.35
+      }
+     ],
+     "ref": "Church Committee report, 1976 (reprinted in the 1977 hearing) · p. 397",
+     "cnt": 6
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a13",
+   "text": "On Friday night, with no flight until morning, they checked into the Statler. They had martinis and dinner. Lashbrook said Olson seemed cheerful, almost the man he had known before the experiment. At eleven, Olson left a wake-up call and went to bed.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "mk_hotelpa2",
+     "kb": [
+      [
+       1.3,
+       0.3,
+       0.5
+      ],
+      [
+       1.5,
+       0.25,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "night",
+     "loc": "Seventh Avenue entrance (recent photo)"
+    },
+    {
+     "k": "dc_doc",
+     "dimg": "mk_hearing@80",
+     "kb": [
+      [
+       1.8,
+       0.5,
+       0.70035
+      ],
+      [
+       2.1,
+       0.62,
+       0.64035
+      ]
+     ],
+     "w": 1.2,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.489,
+        0.6259,
+        0.9218,
+        0.6548
+       ],
+       "at": 0.3,
+       "d": 0.35
+      },
+      {
+       "r": [
+        0.4385,
+        0.7186,
+        0.8248,
+        0.7474
+       ],
+       "at": 0.7,
+       "d": 0.2
+      }
+     ],
+     "ref": "Church Committee report, 1976 (reprinted in the 1977 hearing) · p. 397",
+     "cnt": 6
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a14",
+   "text": "At about two thirty in the morning, the glass broke.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "mk_hotelpa",
+     "kb": [
+      [
+       1.2,
+       0.5,
+       0.4
+      ],
+      [
+       1.45,
+       0.5,
+       0.35
+      ]
+     ],
+     "w": 1,
+     "grade": "night",
+     "label": "Representative footage",
+     "loc": "A room in the same hotel, decades later",
+     "sfx": {
+      "src": "hit",
+      "vol": 0.5,
+      "at": 0.55
+     }
+    }
+   ],
+   "tail": 1.4
+  },
+  {
+   "t": "vo",
+   "id": "a15",
+   "text": "Lashbrook's first call was to Gottlieb, at home. Then the hotel desk. Then Abramson, who said at first he wanted to be kept out of the thing completely.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "mk_hearing@81",
+     "kb": [
+      [
+       1.8,
+       0.5,
+       0.25
+      ],
+      [
+       2.1,
+       0.38,
+       0.22
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.1592,
+        0.1305,
+        0.542,
+        0.1598
+       ],
+       "at": 0.15,
+       "d": 0.25
+      },
+      {
+       "r": [
+        0.37,
+        0.2085,
+        0.7748,
+        0.2376
+       ],
+       "at": 0.6,
+       "d": 0.25
+      }
+     ],
+     "ref": "Church Committee report, 1976 (reprinted in the 1977 hearing) · p. 398",
+     "cnt": 6
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a16",
+   "text": "The agency made sure the family received death benefits. It did not tell them how he had died. And it gave Lashbrook complete cover, so his connection to the C.I.A. would stay secret.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "mk_hearing@81",
+     "kb": [
+      [
+       1.8,
+       0.5,
+       0.40795
+      ],
+      [
+       2.1,
+       0.38,
+       0.34795
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.1366,
+        0.3336,
+        0.4426,
+        0.3623
+       ],
+       "at": 0.2,
+       "d": 0.35
+      },
+      {
+       "r": [
+        0.5683,
+        0.363,
+        0.8476,
+        0.3919
+       ],
+       "at": 0.6,
+       "d": 0.25
+      }
+     ],
+     "ref": "Church Committee report, 1976 (reprinted in the 1977 hearing) · p. 398",
+     "cnt": 6
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a17",
+   "text": "Inside, the agency's General Counsel called the failure to take reasonable precautions culpable negligence. Director Allen Dulles sent letters criticizing poor judgment. A note told the men these were not reprimands, and nothing would go in their files.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "mk_hearing@81",
+     "kb": [
+      [
+       1.8,
+       0.5,
+       0.6298999999999999
+      ],
+      [
+       2.1,
+       0.62,
+       0.5699
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.739,
+        0.5557,
+        0.8388,
+        0.5841
+       ],
+       "at": 0.25,
+       "d": 0.1
+      },
+      {
+       "r": [
+        0.1341,
+        0.5721,
+        0.2663,
+        0.6005
+       ],
+       "at": 0.35,
+       "d": 0.1
+      }
+     ],
+     "ref": "Church Committee report, 1976 (reprinted in the 1977 hearing) · p. 398",
+     "cnt": 6
+    },
+    {
+     "k": "photo",
+     "img": "mk_dulles",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.35
+      ],
+      [
+       1.18,
+       0.5,
+       0.3
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "lt": [
+      "ALLEN W. DULLES",
+      "Director of Central Intelligence, 1953–61"
+     ]
+    },
+    {
+     "k": "dc_doc",
+     "dimg": "mk_hearing@82",
+     "kb": [
+      [
+       1.9,
+       0.5,
+       0.25
+      ],
+      [
+       2.2,
+       0.57715,
+       0.22
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.4205,
+        0.1645,
+        0.7338,
+        0.193
+       ],
+       "at": 0.25,
+       "d": 0.35
+      }
+     ],
+     "ref": "Church Committee report, 1976 (reprinted in the 1977 hearing) · p. 399",
+     "cnt": 6
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a18",
+   "text": "And the experiment that ended Frank Olson's life did not end the testing. It was the start of ten more years of it.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "mk_ciahq",
+     "kb": [
+      [
+       1.1,
+       0.5,
+       0.5
+      ],
+      [
+       1.3,
+       0.55,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "cool",
+     "loc": "CIA headquarters, Langley, Virginia"
+    }
+   ],
+   "tail": 1.0
+  },
+  {
+   "t": "hold",
+   "id": "ch2",
+   "dur": 5.5,
+   "chapter": "The Umbrella",
+   "shots": [
+    {
+     "k": "dc_chapter",
+     "n": "FILE 02",
+     "title": "The Umbrella",
+     "sfx": [
+      {
+       "src": "drawer",
+       "vol": 0.4,
+       "at": 0.05
+      },
+      {
+       "src": "boom_hit",
+       "vol": 0.45,
+       "at": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "b1",
+   "text": "To understand why, go back to the early nineteen fifties. Washington believed the Soviet Union and China were using drugs in interrogation and brainwashing. The C.I.A. had reports that Moscow had tried to buy the world's supply of L.S.D.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "mk_hearing@75",
+     "kb": [
+      [
+       1.7,
+       0.5,
+       0.6820999999999999
+      ],
+      [
+       2.0,
+       0.5716,
+       0.6221
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.4877,
+        0.6079,
+        0.6555,
+        0.6363
+       ],
+       "at": 0.2,
+       "d": 0.2
+      },
+      {
+       "r": [
+        0.1189,
+        0.7481,
+        0.2953,
+        0.7768
+       ],
+       "at": 0.6,
+       "d": 0.2
+      }
+     ],
+     "ref": "Church Committee report, 1976 (reprinted in the 1977 hearing) · p. 392",
+     "cnt": 6
+    },
+    {
+     "k": "map",
+     "cam": [
+      [
+       20,
+       45,
+       3.6
+      ],
+      [
+       30,
+       47,
+       4.6
+      ]
+     ],
+     "w": 1,
+     "geo": "world",
+     "relief": false,
+     "kx": 0.8,
+     "pins": [
+      {
+       "ll": [
+        37.6,
+        55.75
+       ],
+       "name": "Moscow",
+       "at": 0.3,
+       "red": true
+      },
+      {
+       "ll": [
+        116.4,
+        39.9
+       ],
+       "name": "Beijing",
+       "at": 0.45,
+       "red": true
+      },
+      {
+       "ll": [
+        -77.04,
+        38.9
+       ],
+       "name": "Washington",
+       "at": 0.15
+      }
+     ],
+     "sfx": "whoosh"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "b2",
+   "text": "One officer told the Senate it was hard to convey how frightening it all seemed at the time. We were literally terrified, he said.",
+   "shots": [
+    {
+     "k": "quote",
+     "text": "…we were literally terrified, because this was the one material that we had ever been able to locate that really had potential fantastic possibilities if used wrongly.",
+     "who": "A CIA officer, as quoted in the Church Committee report, 1976",
+     "w": 1,
+     "size": 52
+    }
+   ],
+   "tail": 0.6
+  },
+  {
+   "t": "vo",
+   "id": "b3",
+   "text": "On April third, 1953, Richard Helms proposed a special way to pay for highly sensitive research into the covert use of biological and chemical materials. Ten days later, Director Allen Dulles approved it.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "mk_dulles53",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.45
+      ],
+      [
+       1.18,
+       0.5,
+       0.4
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "loc": "Allen Dulles sworn in as Director, Feb. 26, 1953",
+     "credit": "CIA photo"
+    },
+    {
+     "k": "dc_doc",
+     "dimg": "mk_hearing@73",
+     "kb": [
+      [
+       1.9,
+       0.5,
+       0.3995
+      ],
+      [
+       2.2,
+       0.62,
+       0.3395
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.6256,
+        0.3248,
+        0.7962,
+        0.3542
+       ],
+       "at": 0.3,
+       "d": 0.2
+      }
+     ],
+     "ref": "Church Committee report, 1976 (reprinted in the 1977 hearing) · p. 390",
+     "cnt": 6
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "b4",
+   "text": "Helms spelled out the goal. A chemical that causes a reversible, non-toxic, aberrant mental state. Something that could help in discrediting individuals, eliciting information, and implanting suggestions and other forms of mental control.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "mk_hearing@82",
+     "kb": [
+      [
+       1.7,
+       0.5,
+       0.6427
+      ],
+      [
+       2.0,
+       0.62,
+       0.5827
+      ]
+     ],
+     "w": 1.4,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.3801,
+        0.5684,
+        0.8665,
+        0.597
+       ],
+       "at": 0.15,
+       "d": 0.3
+      },
+      {
+       "r": [
+        0.1577,
+        0.6149,
+        0.8689,
+        0.6433
+       ],
+       "at": 0.55,
+       "d": 0.35
+      }
+     ],
+     "ref": "Helms to Dulles, 4/3/53, as quoted in the Church Committee report",
+     "cnt": 6
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "b5",
+   "text": "In 1963 the agency's Inspector General defined the program in one sentence. Research and development of chemical, biological, and radiological materials capable of employment in clandestine operations to control human behavior.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "mk_ig63@1",
+     "kb": [
+      [
+       1.6,
+       0.5,
+       0.45859999999999995
+      ],
+      [
+       1.85,
+       0.5631999999999999,
+       0.39859999999999995
+      ]
+     ],
+     "w": 1.3,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.2944,
+        0.3852,
+        0.832,
+        0.412
+       ],
+       "at": 0.15,
+       "d": 0.2
+      },
+      {
+       "r": [
+        0.1851,
+        0.4021,
+        0.7522,
+        0.4291
+       ],
+       "at": 0.38,
+       "d": 0.17
+      },
+      {
+       "r": [
+        0.182,
+        0.424,
+        0.8,
+        0.443
+       ],
+       "at": 0.56,
+       "d": 0.15
+      },
+      {
+       "r": [
+        0.1858,
+        0.4361,
+        0.4251,
+        0.4628
+       ],
+       "at": 0.72,
+       "d": 0.12
+      }
+     ],
+     "tab": "INSPECTOR GENERAL",
+     "ref": "CIA IG · Report of Inspection of MKULTRA · July 26, 1963",
+     "cnt": 8,
+     "stamps": [
+      {
+       "text": "SECRET",
+       "at": 0.05,
+       "x": 0.72,
+       "y": 0.08,
+       "rot": -6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "b7",
+   "text": "Under the original plan, six percent of the technical division's research budget could be spent with no formal contracts at all, because contracts would reveal government interest. That share, the Inspector General found, was eventually set at twenty percent.",
+   "shots": [
+    {
+     "k": "dc_bars",
+     "title": "SHARE OF TSD RESEARCH BUDGET",
+     "bars": [
+      [
+       "1953 · spent without contracts",
+       6
+      ],
+      [
+       "Eventually set at",
+       20
+      ]
+     ],
+     "w": 1,
+     "unit": "%",
+     "src": "Church Committee report; CIA Inspector General, 1963",
+     "hi": 1
+    },
+    {
+     "k": "dc_doc",
+     "dimg": "mk_ig63@1",
+     "kb": [
+      [
+       1.8,
+       0.5,
+       0.75
+      ],
+      [
+       2.1,
+       0.3966,
+       0.7363500000000001
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.2854,
+        0.7238,
+        0.5078,
+        0.7489
+       ],
+       "at": 0.3,
+       "d": 0.2
+      }
+     ],
+     "tab": "INSPECTOR GENERAL",
+     "ref": "CIA IG · July 26, 1963 · p. 1",
+     "cnt": 8
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "b8",
+   "text": "Outside researchers got grants from what looked like private foundations. Their own universities and hospitals were not told the money came from the C.I.A.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "mk_hearing@74",
+     "kb": [
+      [
+       1.8,
+       0.5,
+       0.25
+      ],
+      [
+       2.1,
+       0.38245,
+       0.22
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.1502,
+        0.127,
+        0.6147,
+        0.1566
+       ],
+       "at": 0.2,
+       "d": 0.3
+      },
+      {
+       "r": [
+        0.714,
+        0.1288,
+        0.8856,
+        0.1575
+       ],
+       "at": 0.6,
+       "d": 0.15
+      }
+     ],
+     "ref": "Church Committee report, 1976 (reprinted in the 1977 hearing) · p. 391",
+     "cnt": 6
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "b9",
+   "text": "The chain of command looked like this. The Director approved. The clandestine service oversaw it. Gottlieb's chemists designed the work. Front organizations carried the money. And at the far end were universities, hospitals, prisons, and federal narcotics agents.",
+   "shots": [
+    {
+     "k": "dc_org",
+     "title": "WHO RAN MKULTRA",
+     "nodes": [
+      {
+       "id": "dci",
+       "name": "Director of Central Intelligence",
+       "role": "Allen Dulles · approved April 13, 1953",
+       "x": 0.5,
+       "y": 0.17,
+       "at": 0.02,
+       "dimg": "mk_dulles"
+      },
+      {
+       "id": "ddp",
+       "name": "Clandestine service (DD/P)",
+       "role": "Richard Helms · proposed the program",
+       "x": 0.5,
+       "y": 0.38,
+       "at": 0.14,
+       "dimg": "mk_helms_p"
+      },
+      {
+       "id": "tss",
+       "name": "Technical Services Staff · Chemical Division",
+       "role": "Sidney Gottlieb",
+       "x": 0.5,
+       "y": 0.59,
+       "at": 0.27,
+       "dimg": "mk_gottlieb"
+      },
+      {
+       "id": "front",
+       "name": "Front foundations",
+       "role": "e.g. Society for the Investigation of Human Ecology",
+       "x": 0.2,
+       "y": 0.82,
+       "at": 0.42,
+       "red": true
+      },
+      {
+       "id": "inst",
+       "name": "Universities · hospitals · prisons",
+       "role": "80 institutions named in the surviving files",
+       "x": 0.5,
+       "y": 0.84,
+       "at": 0.55
+      },
+      {
+       "id": "fbn",
+       "name": "Bureau of Narcotics agents",
+       "role": "safehouses · New York, San Francisco",
+       "x": 0.8,
+       "y": 0.82,
+       "at": 0.68
+      }
+     ],
+     "edges": [
+      [
+       "dci",
+       "ddp"
+      ],
+      [
+       "ddp",
+       "tss"
+      ],
+      [
+       "tss",
+       "front",
+       {
+        "dash": true
+       }
+      ],
+      [
+       "front",
+       "inst",
+       {
+        "dash": true
+       }
+      ],
+      [
+       "tss",
+       "fbn",
+       {
+        "dash": true
+       }
+      ]
+     ],
+     "w": 1.6,
+     "focus": "front",
+     "focusAt": 0.5
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "b10",
+   "text": "The work was split into numbered subprojects. One hundred and forty-nine of them, according to the files that survived. Drugs and alcohol. Hypnosis. Sleep. Lie detectors. The tricks of stage magicians, for slipping a drug to someone unseen.",
+   "shots": [
+    {
+     "k": "dc_files",
+     "tabs": [
+      "SUBPROJECT 2",
+      "SUBPROJECT 3",
+      "SUBPROJECT 16",
+      "SUBPROJECT 35",
+      "SUBPROJECT 42",
+      "SUBPROJECT 45",
+      "SUBPROJECT 68",
+      "SUBPROJECT 149"
+     ],
+     "pick": 3,
+     "title": "MKULTRA · 149 SUBPROJECTS",
+     "w": 1,
+     "sfx": "drawer"
+    },
+    {
+     "k": "dc_doc",
+     "dimg": "mk_hearing@10",
+     "kb": [
+      [
+       1.6,
+       0.5,
+       0.27
+      ],
+      [
+       1.9,
+       0.38,
+       0.22
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.1529,
+        0.1975,
+        0.4123,
+        0.2225
+       ],
+       "at": 0.35,
+       "d": 0.2
+      },
+      {
+       "r": [
+        0.1504,
+        0.1609,
+        0.3747,
+        0.1856
+       ],
+       "at": 0.1,
+       "d": 0.15
+      }
+     ],
+     "ref": "Adm. Stansfield Turner, prepared statement · Senate hearing · Aug. 3, 1977",
+     "cnt": 9
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "b11",
+   "text": "In May 1955, a draft memo listed what the chemical division was looking for. The first item reads: substances which will promote illogical thinking and impulsiveness to the point where the recipient would be discredited in public.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "mk_hearing@125",
+     "kb": [
+      [
+       1.7,
+       0.5,
+       0.32345
+      ],
+      [
+       2.0,
+       0.5367500000000001,
+       0.26345
+      ]
+     ],
+     "w": 1.4,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.247,
+        0.2503,
+        0.8265,
+        0.2766
+       ],
+       "at": 0.3,
+       "d": 0.15
+      },
+      {
+       "r": [
+        0.1816,
+        0.2631,
+        0.8495,
+        0.2895
+       ],
+       "at": 0.45,
+       "d": 0.15
+      },
+      {
+       "r": [
+        0.1816,
+        0.279,
+        0.4363,
+        0.3023
+       ],
+       "at": 0.6,
+       "d": 0.1
+      }
+     ],
+     "tab": "SUBPROJECT 35",
+     "ref": "Draft memo, 5 May 1955 · hearing Appendix C, p. 123",
+     "cnt": 10
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "b12",
+   "text": "Further down the list: materials that produce amnesia. Physical methods of producing shock and confusion. Substances to help a person withstand torture, coercion, and so-called brain-washing.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "mk_hearing@125",
+     "kb": [
+      [
+       1.6,
+       0.5,
+       0.55
+      ],
+      [
+       1.85,
+       0.5,
+       0.58
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.2473,
+        0.5687,
+        0.8395,
+        0.5957
+       ],
+       "at": 0.2,
+       "d": 0.12
+      },
+      {
+       "r": [
+        0.1806,
+        0.5834,
+        0.4025,
+        0.6091
+       ],
+       "at": 0.33,
+       "d": 0.1
+      },
+      {
+       "r": [
+        0.2347,
+        0.6091,
+        0.6767,
+        0.6366
+       ],
+       "at": 0.5,
+       "d": 0.12
+      },
+      {
+       "r": [
+        0.1816,
+        0.5425,
+        0.5179,
+        0.5682
+       ],
+       "at": 0.72,
+       "d": 0.12
+      }
+     ],
+     "tab": "SUBPROJECT 35",
+     "ref": "Draft memo, 5 May 1955 · hearing Appendix C, p. 123",
+     "cnt": 10
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "b13",
+   "text": "That memo sat in the file of Subproject Thirty-five. Through an intermediary, the agency gave {three hundred and seventy-five thousand dollars|$375,000} to the building fund of a private medical institution, so it looked like a private gift. Federal money then matched it.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "mk_hearing@11",
+     "kb": [
+      [
+       1.75,
+       0.5,
+       0.5426
+      ],
+      [
+       2.05,
+       0.5324,
+       0.48260000000000003
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.313,
+        0.4682,
+        0.7518,
+        0.497
+       ],
+       "at": 0.2,
+       "d": 0.3
+      },
+      {
+       "r": [
+        0.1735,
+        0.5544,
+        0.442,
+        0.5821
+       ],
+       "at": 0.7,
+       "d": 0.2
+      }
+     ],
+     "ref": "Adm. Turner, prepared statement · Senate hearing · Aug. 3, 1977",
+     "cnt": 9
+    },
+    {
+     "k": "stat",
+     "sub": "given secretly, through a cutout, to a hospital building fund",
+     "w": 1,
+     "n": 375000,
+     "pre": "$",
+     "srcl": "CIA statement to the Senate, 1977"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "b14",
+   "text": "In return the agency got space for its own research, and, in the words of one proposal, human patients and volunteers for experimental use.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "mk_hearing@141",
+     "kb": [
+      [
+       1.9,
+       0.5,
+       0.25
+      ],
+      [
+       2.2,
+       0.40085000000000004,
+       0.22
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.2649,
+        0.1163,
+        0.5368,
+        0.1368
+       ],
+       "at": 0.3,
+       "d": 0.3
+      }
+     ],
+     "tab": "SUBPROJECT 35",
+     "ref": "Subproject 35 proposal · hearing Appendix C, p. 139",
+     "cnt": 11
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "b15",
+   "text": "At the federal addiction center in Lexington, Kentucky, prisoners serving drug sentences were given hallucinogens. As a reward, the Senate found, the addicts were provided with the drug of their addiction.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "mk_lexington",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.18,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "loc": "U.S. Public Health Service Hospital, Lexington, Kentucky"
+    },
+    {
+     "k": "dc_doc",
+     "dimg": "mk_hearing@74",
+     "kb": [
+      [
+       1.9,
+       0.5,
+       0.43545
+      ],
+      [
+       2.2,
+       0.62,
+       0.37545
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.3879,
+        0.3607,
+        0.8831,
+        0.3902
+       ],
+       "at": 0.35,
+       "d": 0.25
+      }
+     ],
+     "ref": "Church Committee report, 1976 (reprinted in the 1977 hearing) · p. 391",
+     "cnt": 6
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "b16",
+   "text": "In 1977 the agency counted the outsiders named in the surviving files. One hundred and eighty-five researchers and assistants, at eighty institutions. Forty-four colleges and universities. Fifteen foundations or drug companies. Twelve hospitals or clinics. Three prisons.",
+   "shots": [
+    {
+     "k": "dc_bars",
+     "title": "INSTITUTIONS NAMED IN THE MKULTRA FILES",
+     "bars": [
+      [
+       "Colleges & universities",
+       44
+      ],
+      [
+       "Foundations & drug companies",
+       15
+      ],
+      [
+       "Hospitals & clinics",
+       12
+      ],
+      [
+       "Penal institutions",
+       3
+      ]
+     ],
+     "w": 1,
+     "unit": "institutions",
+     "src": "Adm. Turner, Senate hearing, Aug. 3, 1977",
+     "hi": 0
+    },
+    {
+     "k": "dc_doc",
+     "dimg": "mk_hearing@11",
+     "kb": [
+      [
+       1.8,
+       0.5,
+       0.4673
+      ],
+      [
+       2.1,
+       0.4757,
+       0.4073
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.3434,
+        0.3936,
+        0.608,
+        0.421
+       ],
+       "at": 0.2,
+       "d": 0.2
+      },
+      {
+       "r": [
+        0.5311,
+        0.42,
+        0.7763,
+        0.4475
+       ],
+       "at": 0.6,
+       "d": 0.2
+      }
+     ],
+     "ref": "Adm. Turner, prepared statement · Senate hearing · Aug. 3, 1977",
+     "cnt": 9
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "b17",
+   "text": "But the work that broke every rule did not happen in a laboratory. It happened in rented apartments in New York and San Francisco, run not by scientists, but by a narcotics agent.",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       -98,
+       39,
+       10.5
+      ],
+      [
+       -98,
+       39.5,
+       12
+      ]
+     ],
+     "w": 1,
+     "geo": "world",
+     "relief": false,
+     "kx": 0.8,
+     "pins": [
+      {
+       "ll": [
+        -73.99,
+        40.75
+       ],
+       "name": "New York",
+       "at": 0.3,
+       "red": true
+      },
+      {
+       "ll": [
+        -122.42,
+        37.8
+       ],
+       "name": "San Francisco",
+       "at": 0.5,
+       "red": true,
+       "side": "l"
+      }
+     ],
+     "sfx": "whoosh"
+    }
+   ],
+   "tail": 0.9
+  },
+  {
+   "t": "hold",
+   "id": "ch3",
+   "dur": 5.5,
+   "chapter": "The Safehouses",
+   "shots": [
+    {
+     "k": "dc_chapter",
+     "n": "FILE 03",
+     "title": "The Safehouses",
+     "sfx": [
+      {
+       "src": "drawer",
+       "vol": 0.4,
+       "at": 0.05
+      },
+      {
+       "src": "boom_hit",
+       "vol": 0.45,
+       "at": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "d1",
+   "text": "Three days after Frank Olson died, an internal memo recorded that the C.I.A. had furnished a limited quantity of L.S.D. to a Mr. George White, Chief of the New York District of the Treasury's Narcotics Division.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "mk_kirk53@1",
+     "kb": [
+      [
+       1.7,
+       0.5,
+       0.6569499999999999
+      ],
+      [
+       2.0,
+       0.5086,
+       0.59695
+      ]
+     ],
+     "w": 1.4,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.3281,
+        0.585,
+        0.6891,
+        0.6089
+       ],
+       "at": 0.25,
+       "d": 0.35
+      }
+     ],
+     "tab": "INSPECTOR GENERAL",
+     "ref": "Memo for the Inspector General, 'Use of LSD' · Dec. 1, 1953",
+     "cnt": 12,
+     "stamps": [
+      {
+       "text": "SECRET",
+       "at": 0.05,
+       "x": 0.7,
+       "y": 0.06,
+       "rot": -5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "d2",
+   "text": "In the Senate's words, the final phase of testing was surreptitious administration to unwitting, non-volunteer subjects, in normal life settings, by undercover officers of the Bureau of Narcotics acting for the C.I.A.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "mk_hearing@74",
+     "kb": [
+      [
+       1.75,
+       0.5,
+       0.46685000000000004
+      ],
+      [
+       2.05,
+       0.62,
+       0.40685000000000004
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.5522,
+        0.3925,
+        0.8821,
+        0.4212
+       ],
+       "at": 0.15,
+       "d": 0.2
+      },
+      {
+       "r": [
+        0.0744,
+        0.4222,
+        0.7981,
+        0.4532
+       ],
+       "at": 0.5,
+       "d": 0.3
+      }
+     ],
+     "ref": "Church Committee report, 1976 (reprinted in the 1977 hearing) · p. 391",
+     "cnt": 6
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "d3",
+   "text": "The method was simple. Make contact with someone, sometimes picked at random in a bar. Invite them back to a safehouse. Put the drug in their food or drink. Then watch, through a one-way mirror, with a tape recorder running in the next room.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "mk_telegraph",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.22,
+       0.48,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "night",
+     "loc": "San Francisco, Telegraph Hill (recent photo)",
+     "label": "Representative footage",
+     "credit": "Guilhem Vellut, CC BY 2.0"
+    },
+    {
+     "k": "dc_doc",
+     "dimg": "mk_hearing@83",
+     "kb": [
+      [
+       1.8,
+       0.5,
+       0.34425
+      ],
+      [
+       2.1,
+       0.62,
+       0.28425
+      ]
+     ],
+     "w": 1.3,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.5591,
+        0.2695,
+        0.8926,
+        0.299
+       ],
+       "at": 0.12,
+       "d": 0.15
+      },
+      {
+       "r": [
+        0.299,
+        0.3326,
+        0.7001,
+        0.3622
+       ],
+       "at": 0.65,
+       "d": 0.2
+      }
+     ],
+     "ref": "Church Committee report, 1976 (reprinted in the 1977 hearing) · p. 400",
+     "cnt": 6
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "d4",
+   "text": "There was no consent. No medical screening. No doctors on hand, and no follow-up. The Inspector General noted that some subjects became ill for hours or days, and at least one ended up in hospital.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "NO CONSENT",
+      "NO MEDICAL SCREENING",
+      "NO DOCTORS · NO FOLLOW-UP"
+     ],
+     "w": 1,
+     "left": true,
+     "sfx": "tick"
+    },
+    {
+     "k": "dc_doc",
+     "dimg": "mk_hearing@83",
+     "kb": [
+      [
+       1.9,
+       0.5,
+       0.70615
+      ],
+      [
+       2.2,
+       0.62,
+       0.64615
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.4278,
+        0.6314,
+        0.8386,
+        0.6609
+       ],
+       "at": 0.35,
+       "d": 0.25
+      }
+     ],
+     "ref": "CIA IG, 1963, as quoted in the Church Committee report",
+     "cnt": 6
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "d5",
+   "text": "The files name the subprojects. Subproject Three, in New York. Then Sixteen, called a continuation of Three, for realistic testing. Then Forty-two, which moved the work and paid a seaman to run it.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "mk_hearing@116",
+     "kb": [
+      [
+       1.9,
+       0.5,
+       0.32305
+      ],
+      [
+       2.2,
+       0.38,
+       0.26305
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.1095,
+        0.2514,
+        0.2919,
+        0.2747
+       ],
+       "at": 0.3,
+       "d": 0.2
+      }
+     ],
+     "tab": "SUBPROJECT 16",
+     "ref": "Subproject 16 · hearing Appendix C, p. 114",
+     "cnt": 13
+    },
+    {
+     "k": "dc_doc",
+     "dimg": "mk_hearing@155",
+     "kb": [
+      [
+       2.0,
+       0.5,
+       0.4072
+      ],
+      [
+       2.3,
+       0.38,
+       0.3472
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.1515,
+        0.3365,
+        0.228,
+        0.3579
+       ],
+       "at": 0.35,
+       "d": 0.15
+      }
+     ],
+     "tab": "SUBPROJECT 42",
+     "ref": "Subproject 42 · hearing Appendix C, p. 153",
+     "cnt": 14
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "d6",
+   "text": "In August 1956, Gottlieb signed a memo about Subproject Forty-two's unusual accounts. It existed, he wrote, to give the agency a facility for conducting experiments involving the covert administration of physiologically active materials to unwitting subjects.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "mk_sp42@1",
+     "kb": [
+      [
+       1.45,
+       0.5,
+       0.32
+      ],
+      [
+       1.8,
+       0.5,
+       0.29
+      ]
+     ],
+     "w": 1.4,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.1143,
+        0.2702,
+        0.8837,
+        0.2995
+       ],
+       "at": 0.3,
+       "d": 0.2
+      },
+      {
+       "r": [
+        0.1163,
+        0.2884,
+        0.6667,
+        0.3146
+       ],
+       "at": 0.52,
+       "d": 0.18
+      }
+     ],
+     "tab": "SUBPROJECT 42",
+     "ref": "Gottlieb, memo for the record · Aug. 17, 1956",
+     "cnt": 15,
+     "stamps": [
+      {
+       "text": "SECRET",
+       "at": 0.05,
+       "x": 0.72,
+       "y": 0.04,
+       "rot": -5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "d7",
+   "text": "Helpers were paid small sums in cash, at irregular intervals. Normal receipts were not possible, he explained, because of the highly unorthodox nature of the work. Someone has written two words in the margin. George White.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "mk_sp42@1",
+     "kb": [
+      [
+       1.5,
+       0.5,
+       0.45
+      ],
+      [
+       1.8,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1.2,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.1158,
+        0.4239,
+        0.4231,
+        0.4512
+       ],
+       "at": 0.15,
+       "d": 0.15
+      },
+      {
+       "r": [
+        0.1905,
+        0.4605,
+        0.5865,
+        0.4875
+       ],
+       "at": 0.45,
+       "d": 0.2
+      }
+     ],
+     "tab": "SUBPROJECT 42",
+     "ref": "Gottlieb, memo for the record · Aug. 17, 1956",
+     "cnt": 15
+    },
+    {
+     "k": "dc_doc",
+     "dimg": "mk_sp42@1",
+     "kb": [
+      [
+       1.5,
+       0.5,
+       0.36
+      ],
+      [
+       2.4,
+       0.56,
+       0.31
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "tab": "SUBPROJECT 42",
+     "ref": "Handwritten in the margin: \"George White\"",
+     "cnt": 15
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "d8",
+   "text": "In 1977, Senator Edward Kennedy read from the receipts for the San Francisco apartment. Two-way mirrors. Red bedroom curtains. French can-can dancers. Three framed Toulouse-Lautrec posters with black silk mats.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "mk_hearing@52",
+     "kb": [
+      [
+       1.6,
+       0.5,
+       0.25
+      ],
+      [
+       1.9,
+       0.62,
+       0.22
+      ]
+     ],
+     "w": 1.3,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.6875,
+        0.0911,
+        0.8837,
+        0.1196
+       ],
+       "at": 0.12,
+       "d": 0.12
+      },
+      {
+       "r": [
+        0.2029,
+        0.2758,
+        0.4861,
+        0.3044
+       ],
+       "at": 0.45,
+       "d": 0.12
+      },
+      {
+       "r": [
+        0.4578,
+        0.2914,
+        0.8197,
+        0.3201
+       ],
+       "at": 0.62,
+       "d": 0.15
+      }
+     ],
+     "ref": "Sen. Kennedy · Senate hearing · Aug. 3, 1977",
+     "cnt": 16
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "d9",
+   "text": "And a phrase from the agent's own paperwork: called to the operation, midnight, and climax. Later writers would call the whole thing Operation Midnight Climax.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "mk_hearing@52",
+     "kb": [
+      [
+       2.0,
+       0.5,
+       0.5181
+      ],
+      [
+       2.3,
+       0.38,
+       0.4581
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.0818,
+        0.443,
+        0.621,
+        0.4732
+       ],
+       "at": 0.25,
+       "d": 0.3
+      }
+     ],
+     "ref": "Sen. Kennedy · Senate hearing · Aug. 3, 1977",
+     "cnt": 16,
+     "stamps": [
+      {
+       "text": "MIDNIGHT CLIMAX",
+       "at": 0.7,
+       "x": 0.55,
+       "y": 0.86,
+       "rot": -9
+      }
+     ]
+    }
+   ],
+   "tail": 0.6
+  },
+  {
+   "t": "vo",
+   "id": "d10",
+   "text": "Kennedy asked the C.I.A. director, Admiral Stansfield Turner, how many people had been drugged this way. No idea, Turner said. The agency's principal agent had been dead for two years.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "mk_turner_p",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.35
+      ],
+      [
+       1.15,
+       0.5,
+       0.32
+      ]
+     ],
+     "w": 1,
+     "grade": "archive",
+     "lt": [
+      "ADM. STANSFIELD TURNER",
+      "Director of Central Intelligence, 1977"
+     ]
+    },
+    {
+     "k": "dc_doc",
+     "dimg": "mk_hearing@42",
+     "kb": [
+      [
+       2.0,
+       0.5,
+       0.6980999999999999
+      ],
+      [
+       2.3,
+       0.38439999999999996,
+       0.6381
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.3348,
+        0.6239,
+        0.434,
+        0.6523
+       ],
+       "at": 0.3,
+       "d": 0.15
+      }
+     ],
+     "ref": "Senate hearing · Aug. 3, 1977 · p. 38",
+     "cnt": 16
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "d11",
+   "text": "The secrecy was deliberate. In 1957, the Inspector General wrote that precautions must be taken not only against enemy forces, but to conceal these activities from the American public in general.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "mk_hearing@77",
+     "kb": [
+      [
+       1.8,
+       0.5,
+       0.52345
+      ],
+      [
+       2.1,
+       0.4239,
+       0.46345000000000003
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.1625,
+        0.4485,
+        0.6853,
+        0.4784
+       ],
+       "at": 0.3,
+       "d": 0.25
+      }
+     ],
+     "ref": "CIA IG survey of TSD, 1957, as quoted by the Church Committee",
+     "cnt": 6
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "d13",
+   "text": "In the spring of 1963, an inspector named John Vance stumbled onto the safehouse testing during a routine survey. The Inspector General's report on it was typed in a single copy.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "mk_ig63@1",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.25,
+       0.5,
+       0.42
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "tab": "INSPECTOR GENERAL",
+     "ref": "CIA IG · July 26, 1963",
+     "cnt": 8,
+     "stamps": [
+      {
+       "text": "EYES ONLY",
+       "at": 0.4,
+       "x": 0.62,
+       "y": 0.86,
+       "rot": -6
+      }
+     ]
+    },
+    {
+     "k": "dc_doc",
+     "dimg": "mk_hearing@75",
+     "kb": [
+      [
+       2.0,
+       0.5,
+       0.28445
+      ],
+      [
+       2.3,
+       0.38544999999999996,
+       0.22444999999999998
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.3071,
+        0.2102,
+        0.4638,
+        0.2387
+       ],
+       "at": 0.25,
+       "d": 0.15
+      }
+     ],
+     "ref": "Church Committee report, 1976 (reprinted in the 1977 hearing) · p. 392",
+     "cnt": 6
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "d14",
+   "text": "It contains a sentence that explains a great deal of what came later. Present practice is to maintain no records of the planning and approval of test programs.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "mk_ig63@16",
+     "kb": [
+      [
+       1.5,
+       0.5,
+       0.3
+      ],
+      [
+       1.95,
+       0.55,
+       0.35
+      ]
+     ],
+     "w": 1.3,
+     "sfx": "page",
+     "red": [
+      {
+       "r": [
+        0.5877,
+        0.3249,
+        0.8915,
+        0.3511
+       ],
+       "peel": 0.35
+      },
+      {
+       "r": [
+        0.1989,
+        0.361,
+        0.7774,
+        0.3841
+       ],
+       "peel": 0.35
+      }
+     ],
+     "hl": [
+      {
+       "r": [
+        0.5877,
+        0.3249,
+        0.8915,
+        0.3511
+       ],
+       "at": 0.55,
+       "d": 0.12
+      },
+      {
+       "r": [
+        0.1989,
+        0.361,
+        0.7774,
+        0.3841
+       ],
+       "at": 0.67,
+       "d": 0.18
+      }
+     ],
+     "tab": "INSPECTOR GENERAL",
+     "ref": "CIA IG · Report of Inspection of MKULTRA · 1963 · p. 14",
+     "cnt": 8
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "d15",
+   "text": "Helms, by then head of the clandestine service, told the Inspector General he had briefed Director John McCone, and that the Director indicated no disagreement, and therefore the testing will continue.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "mk_hearing@84",
+     "kb": [
+      [
+       1.9,
+       0.5,
+       0.4835
+      ],
+      [
+       2.2,
+       0.6058,
+       0.4235
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.2891,
+        0.4086,
+        0.9225,
+        0.4384
+       ],
+       "at": 0.35,
+       "d": 0.3
+      }
+     ],
+     "ref": "Church Committee report, 1976 (reprinted in the 1977 hearing) · p. 401",
+     "cnt": 6
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "d16",
+   "text": "It was suspended anyway. In November 1963, Helms, Gottlieb, and the agency's top managers met in the office of the Deputy Director, General Carter. Gottlieb argued for continuing the unwitting tests, because controlled testing, he said, cannot be depended upon for accurate results.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "mk_ig63memo@1",
+     "kb": [
+      [
+       1.4,
+       0.45,
+       0.4
+      ],
+      [
+       1.75,
+       0.45,
+       0.46
+      ]
+     ],
+     "w": 1.3,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.1542,
+        0.4132,
+        0.5008,
+        0.4378
+       ],
+       "at": 0.2,
+       "d": 0.15
+      },
+      {
+       "r": [
+        0.1542,
+        0.4824,
+        0.7033,
+        0.508
+       ],
+       "at": 0.5,
+       "d": 0.15
+      },
+      {
+       "r": [
+        0.1568,
+        0.4957,
+        0.515,
+        0.5187
+       ],
+       "at": 0.66,
+       "d": 0.12
+      }
+     ],
+     "tab": "MEMO FOR THE RECORD",
+     "ref": "CIA memo for the record · Nov. 29, 1963",
+     "cnt": 17
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "d17",
+   "text": "Helms kept pushing. Unwitting testing, he argued, was the only realistic method, because real operational targets would certainly be unwitting. A year later, he put down in writing: we have no answer to the moral issue.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "mk_hearing@84",
+     "kb": [
+      [
+       1.8,
+       0.5,
+       0.7018
+      ],
+      [
+       2.1,
+       0.40805,
+       0.6417999999999999
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.2537,
+        0.6273,
+        0.5624,
+        0.6563
+       ],
+       "at": 0.2,
+       "d": 0.2
+      }
+     ],
+     "ref": "Church Committee report, 1976 (reprinted in the 1977 hearing) · p. 401",
+     "cnt": 6
+    },
+    {
+     "k": "dc_doc",
+     "dimg": "mk_hearing@85",
+     "kb": [
+      [
+       2.0,
+       0.5,
+       0.75
+      ],
+      [
+       2.3,
+       0.62,
+       0.7075499999999999
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.4626,
+        0.6929,
+        0.8798,
+        0.7222
+       ],
+       "at": 0.3,
+       "d": 0.25
+      }
+     ],
+     "ref": "Helms to the DCI, Nov. 9, 1964, as quoted by the Church Committee",
+     "cnt": 6
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "d18",
+   "text": "The safehouse tests ended. But the money had been flowing elsewhere for years, and one subproject was running across the border, in Canada.",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       -74,
+       43,
+       40
+      ],
+      [
+       -73.6,
+       45.4,
+       90
+      ]
+     ],
+     "w": 1,
+     "geo": "world",
+     "relief": false,
+     "kx": 0.8,
+     "pins": [
+      {
+       "ll": [
+        -73.58,
+        45.5
+       ],
+       "name": "Montreal",
+       "sub": "Canada",
+       "at": 0.4,
+       "red": true
+      },
+      {
+       "ll": [
+        -73.99,
+        40.75
+       ],
+       "name": "New York",
+       "at": 0.15
+      }
+     ],
+     "sfx": "whoosh"
+    }
+   ],
+   "tail": 0.8
+  },
+  {
+   "t": "hold",
+   "id": "ch4",
+   "dur": 5.5,
+   "chapter": "Montreal",
+   "shots": [
+    {
+     "k": "dc_chapter",
+     "n": "FILE 04",
+     "title": "Montreal",
+     "sfx": [
+      {
+       "src": "drawer",
+       "vol": 0.4,
+       "at": 0.05
+      },
+      {
+       "src": "boom_hit",
+       "vol": 0.45,
+       "at": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e1",
+   "text": "Subproject Sixty-eight. A draft memo dated February twenty-sixth, 1957, describes a study of the effects upon human behavior of the repetition of verbal signals.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "mk_sp68@1",
+     "kb": [
+      [
+       1.3,
+       0.6,
+       0.3
+      ],
+      [
+       1.65,
+       0.64,
+       0.24
+      ]
+     ],
+     "w": 1.2,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.3675,
+        0.2122,
+        0.9609,
+        0.2474
+       ],
+       "at": 0.45,
+       "d": 0.2
+      },
+      {
+       "r": [
+        0.3681,
+        0.2278,
+        0.5158,
+        0.2611
+       ],
+       "at": 0.65,
+       "d": 0.1
+      }
+     ],
+     "tab": "SUBPROJECT 68",
+     "ref": "CIA draft memo for the record · Feb. 26, 1957",
+     "cnt": 18,
+     "stamps": [
+      {
+       "text": "DRAFT",
+       "at": 0.1,
+       "x": 0.2,
+       "y": 0.1,
+       "rot": -6,
+       "col": "blue"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e2",
+   "text": "The researcher was Doctor Ewen Cameron, chairman of the department of psychiatry at McGill University, and director of its psychiatric hospital, the Allan Memorial Institute, in a mansion on the side of Mount Royal.",
+   "shots": [
+    {
+     "k": "dc_print",
+     "dimg": "mk_cameron",
+     "cap": "DR. D. EWEN CAMERON · McGILL UNIVERSITY",
+     "w": 1,
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.12,
+       0.5,
+       0.45
+      ]
+     ],
+     "tab": "PERSONNEL",
+     "credit": "CMAJ, public domain"
+    },
+    {
+     "k": "photo",
+     "img": "mk_allan",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.22,
+       0.55,
+       0.42
+      ]
+     ],
+     "w": 1,
+     "grade": "cool",
+     "loc": "Allan Memorial Institute (Ravenscrag), Montreal",
+     "credit": "Thomas1313, CC BY-SA 3.0"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e3",
+   "text": "The plan called for drugs to break down the ongoing patterns of a patient's behavior. Artane. Anectine. Bulbocapnine. Curare. L.S.D.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "mk_sp68@1",
+     "kb": [
+      [
+       1.5,
+       0.62,
+       0.42
+      ],
+      [
+       1.85,
+       0.64,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.3598,
+        0.4182,
+        0.9384,
+        0.453
+       ],
+       "at": 0.25,
+       "d": 0.2
+      },
+      {
+       "r": [
+        0.4003,
+        0.4361,
+        0.5795,
+        0.4641
+       ],
+       "at": 0.45,
+       "d": 0.1
+      }
+     ],
+     "tab": "SUBPROJECT 68",
+     "ref": "CIA draft memo · Feb. 26, 1957",
+     "cnt": 18
+    },
+    {
+     "k": "type",
+     "lines": [
+      "ARTANE",
+      "ANECTINE",
+      "BULBOCAPNINE",
+      "CURARE",
+      "LSD-25"
+     ],
+     "w": 1,
+     "left": true,
+     "sfx": "tick"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e4",
+   "text": "The money came through the Society for the Investigation of Human Ecology, acting, the memo says, in the capacity of a cover organization. Thirty-eight thousand, one hundred and eighty dollars, for two years.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "mk_sp68@2",
+     "kb": [
+      [
+       1.4,
+       0.62,
+       0.25
+      ],
+      [
+       1.75,
+       0.66,
+       0.27
+      ]
+     ],
+     "w": 1.3,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.3688,
+        0.2445,
+        0.9969,
+        0.2808
+       ],
+       "at": 0.2,
+       "d": 0.15
+      },
+      {
+       "r": [
+        0.3729,
+        0.2617,
+        0.5835,
+        0.2904
+       ],
+       "at": 0.36,
+       "d": 0.12
+      },
+      {
+       "r": [
+        0.3714,
+        0.277,
+        0.5991,
+        0.3058
+       ],
+       "at": 0.7,
+       "d": 0.15
+      }
+     ],
+     "tab": "SUBPROJECT 68",
+     "ref": "CIA draft memo · Feb. 26, 1957 · p. 2",
+     "cnt": 18
+    },
+    {
+     "k": "stat",
+     "sub": "for two years of Subproject 68, paid through a cover foundation",
+     "w": 1,
+     "n": 38180,
+     "pre": "$",
+     "srcl": "CIA memo, Feb. 26, 1957"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e5",
+   "text": "Then one line. Doctor Cameron, the principal investigator, and his staff will remain completely unwitting of U.S. Government interest.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "mk_sp68@2",
+     "kb": [
+      [
+       1.6,
+       0.64,
+       0.66
+      ],
+      [
+       2.0,
+       0.68,
+       0.69
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "red": [
+      {
+       "r": [
+        0.4195,
+        0.6723,
+        0.9147,
+        0.7
+       ],
+       "peel": 0.3
+      },
+      {
+       "r": [
+        0.4493,
+        0.686,
+        0.9027,
+        0.7193
+       ],
+       "peel": 0.3
+      }
+     ],
+     "hl": [
+      {
+       "r": [
+        0.4493,
+        0.686,
+        0.9027,
+        0.7193
+       ],
+       "at": 0.5,
+       "d": 0.2
+      }
+     ],
+     "tab": "SUBPROJECT 68",
+     "ref": "CIA draft memo · Feb. 26, 1957 · p. 2",
+     "cnt": 18,
+     "stamps": [
+      {
+       "text": "UNWITTING",
+       "at": 0.8,
+       "x": 0.55,
+       "y": 0.78,
+       "rot": -8
+      }
+     ]
+    }
+   ],
+   "tail": 0.7
+  },
+  {
+   "t": "vo",
+   "id": "e6",
+   "text": "So the memo says even the doctor was not to know who was paying. His patients certainly did not. Most had come to the hospital for ordinary treatment.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "mk_allan2",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.45,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "cool",
+     "loc": "Allan Memorial Institute, Montreal",
+     "credit": "The Cosmonaut, CC BY-SA 2.5 CA"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e7",
+   "text": "Canadian reporting and the patients' own accounts describe what Cameron did. Drug-induced sleep for days or weeks. Repeated electroshock. L.S.D. And tape-recorded messages played to patients for hours on end, a technique he called psychic driving.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "DRUG-INDUCED SLEEP",
+      "REPEATED ELECTROSHOCK",
+      "LSD",
+      "\"PSYCHIC DRIVING\""
+     ],
+     "w": 1,
+     "left": true,
+     "sfx": "tick"
+    },
+    {
+     "k": "photo",
+     "img": "mk_allan",
+     "kb": [
+      [
+       1.5,
+       0.45,
+       0.45
+      ],
+      [
+       1.8,
+       0.45,
+       0.42
+      ]
+     ],
+     "w": 1,
+     "grade": "night"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e9",
+   "text": "One patient was Velma Orlikow, the wife of a Canadian member of Parliament. She was admitted in 1957 for depression after giving birth. Her family says she was never the same.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "VELMA ORLIKOW",
+      "ADMITTED 1957 · POSTPARTUM DEPRESSION"
+     ],
+     "w": 1,
+     "left": true
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e10",
+   "text": "She sued the C.I.A., and in 1988 the agency paid compensation to her and other former patients. In 1992 Canada, which had also funded Cameron's work, offered one hundred thousand dollars each to surviving patients. More than seventy were paid.",
+   "shots": [
+    {
+     "k": "stat",
+     "sub": "Canadian payments to surviving former patients, 1992",
+     "w": 1,
+     "n": 100000,
+     "pre": "$",
+     "post": " each",
+     "srcl": "CBC News"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e11",
+   "text": "By the late nineteen sixties, the program was winding down. In 1973 the two men most responsible for it were both about to leave the agency. Before they went, they made a decision about the files.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "mk_ciahq",
+     "kb": [
+      [
+       1.3,
+       0.5,
+       0.5
+      ],
+      [
+       1.5,
+       0.52,
+       0.48
+      ]
+     ],
+     "w": 1,
+     "grade": "night"
+    }
+   ],
+   "tail": 0.9
+  },
+  {
+   "t": "hold",
+   "id": "ch5",
+   "dur": 5.5,
+   "chapter": "Shred Everything",
+   "shots": [
+    {
+     "k": "dc_chapter",
+     "n": "FILE 05",
+     "title": "Shred Everything",
+     "sfx": [
+      {
+       "src": "drawer",
+       "vol": 0.4,
+       "at": 0.05
+      },
+      {
+       "src": "boom_hit",
+       "vol": 0.45,
+       "at": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "f1",
+   "text": "January 1973. Richard Helms was the C.I.A. director, and on his way out. Sidney Gottlieb, now chief of the Technical Services Division, was retiring too.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "mk_helms",
+     "kb": [
+      [
+       1.2,
+       0.33,
+       0.4
+      ],
+      [
+       1.4,
+       0.3,
+       0.38
+      ]
+     ],
+     "w": 1,
+     "grade": "archive",
+     "lt": [
+      "RICHARD HELMS",
+      "Director of Central Intelligence, 1966–73"
+     ],
+     "credit": "Yoichi Okamoto, White House (NARA)"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "f2",
+   "text": "Helms later told the Senate how it happened. Gottlieb came to him and said that he was retiring and that I was retiring, and he thought it would be a good idea if these files were destroyed.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "mk_hearing@86",
+     "kb": [
+      [
+       1.8,
+       0.5,
+       0.75
+      ],
+      [
+       2.1,
+       0.44284999999999997,
+       0.71245
+      ]
+     ],
+     "w": 1.2,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.2021,
+        0.6991,
+        0.6836,
+        0.7258
+       ],
+       "at": 0.2,
+       "d": 0.3
+      },
+      {
+       "r": [
+        0.3378,
+        0.645,
+        0.5141,
+        0.6734
+       ],
+       "at": 0.65,
+       "d": 0.15
+      }
+     ],
+     "ref": "Helms testimony, 9/11/75, as quoted by the Church Committee",
+     "cnt": 6
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "f3",
+   "text": "Why? So that anybody who assisted us in the past, Helms said, would not be subject to follow-up or questions. Embarrassment, if you will.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "mk_hearing@87",
+     "kb": [
+      [
+       2.0,
+       0.5,
+       0.25
+      ],
+      [
+       2.3,
+       0.62,
+       0.22
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.5811,
+        0.1209,
+        0.8479,
+        0.1518
+       ],
+       "at": 0.35,
+       "d": 0.125
+      },
+      {
+       "r": [
+        0.1372,
+        0.1358,
+        0.2078,
+        0.1662
+       ],
+       "at": 0.475,
+       "d": 0.125
+      }
+     ],
+     "ref": "Helms testimony, 9/11/75 · Church Committee report, p. 404",
+     "cnt": 6
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "f4",
+   "text": "It broke the agency's own rule on records, which said retiring files must ensure that the complete story can be reconstructed in later years. At least one of Gottlieb's assistants protested.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "mk_hearing@87",
+     "kb": [
+      [
+       1.8,
+       0.5,
+       0.32675
+      ],
+      [
+       2.1,
+       0.62,
+       0.26675
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.7375,
+        0.2515,
+        0.8923,
+        0.282
+       ],
+       "at": 0.25,
+       "d": 0.2
+      },
+      {
+       "r": [
+        0.4273,
+        0.6373,
+        0.893,
+        0.6638
+       ],
+       "at": 0.65,
+       "d": 0.2
+      }
+     ],
+     "ref": "Church Committee report, 1976 (reprinted in the 1977 hearing) · p. 404",
+     "cnt": 6
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "f5",
+   "text": "A 1975 Inspector General memo fixed the dates. Destruction notices, dated January thirtieth. Then, on Gottlieb's instruction, January thirty-first, 1973. Both the branch files, and records called back from the archives, were destroyed.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "mk_destr75@1",
+     "kb": [
+      [
+       1.5,
+       0.42,
+       0.62
+      ],
+      [
+       1.85,
+       0.42,
+       0.67
+      ]
+     ],
+     "w": 1.3,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.1196,
+        0.6664,
+        0.6617,
+        0.688
+       ],
+       "at": 0.35,
+       "d": 0.15
+      },
+      {
+       "r": [
+        0.1146,
+        0.6785,
+        0.6972,
+        0.7006
+       ],
+       "at": 0.5,
+       "d": 0.15
+      },
+      {
+       "r": [
+        0.1224,
+        0.6906,
+        0.6183,
+        0.7127
+       ],
+       "at": 0.65,
+       "d": 0.15
+      }
+     ],
+     "tab": "INSPECTOR GENERAL",
+     "ref": "CIA Inspector General · Oct. 20, 1975",
+     "cnt": 3
+    },
+    {
+     "k": "dc_doc",
+     "dimg": "mk_destr75@2",
+     "kb": [
+      [
+       1.5,
+       0.45,
+       0.27
+      ],
+      [
+       1.85,
+       0.42,
+       0.28
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.1317,
+        0.2828,
+        0.6496,
+        0.3049
+       ],
+       "at": 0.3,
+       "d": 0.2
+      }
+     ],
+     "tab": "INSPECTOR GENERAL",
+     "ref": "CIA Inspector General · Oct. 20, 1975 · p. 2",
+     "cnt": 3
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "f6",
+   "text": "A presidential commission later counted what was lost. A total of one hundred and fifty-two separate files.",
+   "shots": [
+    {
+     "k": "dc_count",
+     "n": 152,
+     "sub": "separate MKULTRA files ordered destroyed in 1973",
+     "w": 1,
+     "unit": "FILES",
+     "srcl": "Rockefeller Commission, 1975"
+    },
+    {
+     "k": "dc_doc",
+     "dimg": "mk_rock75@2",
+     "kb": [
+      [
+       1.9,
+       0.5,
+       0.75
+      ],
+      [
+       2.2,
+       0.38,
+       0.78
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.2436,
+        0.7975,
+        0.3845,
+        0.8261
+       ],
+       "at": 0.3,
+       "d": 0.2
+      }
+     ],
+     "ref": "Report to the President, Commission on CIA Activities · 1975 · p. 226",
+     "cnt": 19
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "f7",
+   "text": "The same memo recorded one more loss. A box of {M.K. Ultra|MKULTRA} material, retired in March 1974, was recalled by the technical office in January 1975. It was missing, with no satisfactory explanation.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "mk_destr75@2",
+     "kb": [
+      [
+       1.6,
+       0.42,
+       0.44
+      ],
+      [
+       1.95,
+       0.42,
+       0.48
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.1295,
+        0.4441,
+        0.6503,
+        0.4662
+       ],
+       "at": 0.3,
+       "d": 0.15
+      },
+      {
+       "r": [
+        0.126,
+        0.5152,
+        0.6354,
+        0.5408
+       ],
+       "at": 0.6,
+       "d": 0.15
+      }
+     ],
+     "tab": "INSPECTOR GENERAL",
+     "ref": "CIA Inspector General · Oct. 20, 1975 · p. 2",
+     "cnt": 3,
+     "stamps": [
+      {
+       "text": "MISSING",
+       "at": 0.7,
+       "x": 0.62,
+       "y": 0.52,
+       "rot": -8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "f9",
+   "text": "Then came 1975. A commission chaired by Vice President Nelson Rockefeller reported on C.I.A. activities inside the United States. One paragraph described an employee of the Army who was given L.S.D. without his knowledge, and jumped from a tenth floor window.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "mk_rockrep",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.45,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "archive",
+     "loc": "President Ford receives the commission's report, June 1975",
+     "credit": "Gerald R. Ford Library"
+    },
+    {
+     "k": "dc_doc",
+     "dimg": "mk_rock75@3",
+     "kb": [
+      [
+       1.9,
+       0.5,
+       0.75
+      ],
+      [
+       2.2,
+       0.44989999999999997,
+       0.7278
+      ]
+     ],
+     "w": 1.3,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.3722,
+        0.7111,
+        0.5276,
+        0.7445
+       ],
+       "at": 0.35,
+       "d": 0.2
+      }
+     ],
+     "ref": "Rockefeller Commission report · June 1975 · p. 227",
+     "cnt": 19
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "f10",
+   "text": "It did not name him. But when the Washington Post reported it, the Olson family recognized the story.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "mk_ford_meet@2",
+     "kb": [
+      [
+       1.3,
+       0.5,
+       0.4
+      ],
+      [
+       1.6,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "tab": "FAMILY STATEMENT",
+     "ref": "Olson family statement · July 1975 (Ford Library)",
+     "cnt": 2
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "f11",
+   "text": "On July twenty-first, 1975, President Gerald Ford met Alice Olson and her three grown children at the White House, and apologized on behalf of the U.S. Government.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "mk_ford_meet@1",
+     "kb": [
+      [
+       1.8,
+       0.5,
+       0.25
+      ],
+      [
+       2.1,
+       0.62,
+       0.22
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.5942,
+        0.1756,
+        0.7586,
+        0.2027
+       ],
+       "at": 0.35,
+       "d": 0.125
+      },
+      {
+       "r": [
+        0.1073,
+        0.2053,
+        0.4788,
+        0.2324
+       ],
+       "at": 0.475,
+       "d": 0.125
+      }
+     ],
+     "tab": "WHITE HOUSE",
+     "ref": "White House statement · July 21, 1975",
+     "cnt": 2
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "f12",
+   "text": "Congress passed a private bill for the family. Signing it, Ford said the drug would appear to have been a proximate cause of his death, and that he was opposed to giving people drugs without their knowledge and consent.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "mk_ford_sign@1",
+     "kb": [
+      [
+       1.9,
+       0.5,
+       0.46195
+      ],
+      [
+       2.2,
+       0.5492,
+       0.40195000000000003
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.3655,
+        0.3876,
+        0.7329,
+        0.4163
+       ],
+       "at": 0.3,
+       "d": 0.2
+      }
+     ],
+     "ref": "President Ford, statement on S. 3035 · 1976",
+     "cnt": 5
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "f13",
+   "text": "The Senate's Church Committee dug into the drug programs that same year. Helms testified. Gottlieb testified. And the answer was always the same. The records were gone.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "mk_hearing@72",
+     "kb": [
+      [
+       1.2,
+       0.5,
+       0.55
+      ],
+      [
+       1.5,
+       0.5,
+       0.6
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.3048,
+        0.7527,
+        0.7289,
+        0.7812
+       ],
+       "at": 0.4,
+       "d": 0.2
+      }
+     ],
+     "ref": "Church Committee report, 1976 (reprinted in the 1977 hearing) · p. 389",
+     "cnt": 6
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "f14",
+   "text": "As Senator Kennedy put it, no one could be found who remembered the details. Not the director who ordered the documents destroyed. Not the official responsible for the program. Nor any of his associates.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "mk_hearing@7",
+     "kb": [
+      [
+       1.8,
+       0.5,
+       0.3004
+      ],
+      [
+       2.1,
+       0.62,
+       0.2404
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.8501,
+        0.2262,
+        0.8907,
+        0.2546
+       ],
+       "at": 0.3,
+       "d": 0.125
+      },
+      {
+       "r": [
+        0.0945,
+        0.242,
+        0.5457,
+        0.2707
+       ],
+       "at": 0.425,
+       "d": 0.125
+      }
+     ],
+     "ref": "Sen. Kennedy, opening statement · Senate hearing · Aug. 3, 1977",
+     "cnt": 20
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "f15",
+   "text": "We believed that the record, incomplete as it was, was as complete as it was going to be, Kennedy said. Then one man filed a request.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "mk_hearing@7",
+     "kb": [
+      [
+       1.9,
+       0.5,
+       0.3318
+      ],
+      [
+       2.2,
+       0.62,
+       0.2718
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.754,
+        0.2576,
+        0.8921,
+        0.286
+       ],
+       "at": 0.3,
+       "d": 0.15
+      },
+      {
+       "r": [
+        0.0945,
+        0.2719,
+        0.3406,
+        0.3003
+       ],
+       "at": 0.45,
+       "d": 0.15
+      }
+     ],
+     "ref": "Sen. Kennedy · Senate hearing · Aug. 3, 1977",
+     "cnt": 20
+    }
+   ],
+   "tail": 1.0
+  },
+  {
+   "t": "hold",
+   "id": "ch6",
+   "dur": 5.5,
+   "chapter": "The Boxes",
+   "shots": [
+    {
+     "k": "dc_chapter",
+     "n": "FILE 06",
+     "title": "The Boxes",
+     "sfx": [
+      {
+       "src": "drawer",
+       "vol": 0.4,
+       "at": 0.05
+      },
+      {
+       "src": "boom_hit",
+       "vol": 0.45,
+       "at": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g1",
+   "text": "John Marks was a former State Department official turned writer. He filed Freedom of Information requests for the C.I.A.'s records on behavior control. One was logged as {F seventy-six, three seventy-four|F-76-374}.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "mk_hearing@106",
+     "kb": [
+      [
+       2.0,
+       0.5,
+       0.48515
+      ],
+      [
+       2.3,
+       0.38,
+       0.42515000000000003
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.2036,
+        0.4127,
+        0.328,
+        0.4376
+       ],
+       "at": 0.4,
+       "d": 0.15
+      }
+     ],
+     "tab": "OTS MEMO",
+     "ref": "Office of Technical Service memo · June 22, 1977 · hearing Appendix B",
+     "cnt": 21
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g2",
+   "text": "A records officer, Frank Laubinger, took it on. He got permission to search the Retired Records Center, and looked not only in the expected files, but in every file the branch had any conceivable connection with.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "mk_hearing@18",
+     "kb": [
+      [
+       1.8,
+       0.5,
+       0.5816000000000001
+      ],
+      [
+       2.1,
+       0.62,
+       0.5216000000000001
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.5516,
+        0.5073,
+        0.8317,
+        0.5359
+       ],
+       "at": 0.2,
+       "d": 0.15
+      },
+      {
+       "r": [
+        0.3495,
+        0.5382,
+        0.7406,
+        0.5667
+       ],
+       "at": 0.5,
+       "d": 0.25
+      }
+     ],
+     "ref": "Adm. Turner · Senate hearing · Aug. 3, 1977 · p. 14",
+     "cnt": 22
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g3",
+   "text": "Very late in March 1977, he found seven boxes.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "mk_hearing@18",
+     "kb": [
+      [
+       2.0,
+       0.5,
+       0.6431500000000001
+      ],
+      [
+       2.3,
+       0.4117,
+       0.5831500000000001
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.0995,
+        0.5689,
+        0.7239,
+        0.5974
+       ],
+       "at": 0.25,
+       "d": 0.3
+      }
+     ],
+     "ref": "Adm. Turner · Senate hearing · Aug. 3, 1977 · p. 14",
+     "cnt": 22,
+     "stamps": [
+      {
+       "text": "FOUND",
+       "at": 0.7,
+       "x": 0.62,
+       "y": 0.62,
+       "rot": -8
+      }
+     ]
+    }
+   ],
+   "tail": 1.0
+  },
+  {
+   "t": "vo",
+   "id": "g4",
+   "text": "They were not the program files. They were working copies kept by the Budget and Fiscal Section, sent to the records center in 1970. Turner's letter to the Senate put it plainly. Filed under financial accounts.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "mk_hearing@9",
+     "kb": [
+      [
+       1.8,
+       0.5,
+       0.40435
+      ],
+      [
+       2.1,
+       0.40325,
+       0.34435
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.3085,
+        0.3321,
+        0.498,
+        0.3566
+       ],
+       "at": 0.25,
+       "d": 0.15
+      }
+     ],
+     "ref": "Adm. Turner, prepared statement · Senate hearing · Aug. 3, 1977",
+     "cnt": 9
+    },
+    {
+     "k": "dc_doc",
+     "dimg": "mk_hearing@109",
+     "kb": [
+      [
+       1.9,
+       0.5,
+       0.5393
+      ],
+      [
+       2.2,
+       0.38,
+       0.4793
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.1977,
+        0.4653,
+        0.5283,
+        0.4933
+       ],
+       "at": 0.3,
+       "d": 0.2
+      }
+     ],
+     "tab": "DCI LETTER",
+     "ref": "Turner to Sen. Inouye · July 15, 1977",
+     "cnt": 23
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g5",
+   "text": "A memo from June 1977 explains why they survived. Gottlieb had retrieved and destroyed all the {M.K. Ultra|MKULTRA} documents he was able to locate. These, filed with the accountants, he had missed.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "mk_hearing@106",
+     "kb": [
+      [
+       1.6,
+       0.55,
+       0.52
+      ],
+      [
+       1.9,
+       0.58,
+       0.56
+      ]
+     ],
+     "w": 1.3,
+     "sfx": "page",
+     "red": [
+      {
+       "r": [
+        0.4719,
+        0.5564,
+        0.8063,
+        0.5811
+       ],
+       "peel": 0.45
+      },
+      {
+       "r": [
+        0.1276,
+        0.5684,
+        0.6655,
+        0.5929
+       ],
+       "peel": 0.45
+      }
+     ],
+     "tab": "OTS MEMO",
+     "ref": "Office of Technical Service memo · June 22, 1977",
+     "cnt": 21
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g6",
+   "text": "Turner first estimated five thousand pages. It turned out to be closer to eight thousand. One hundred and forty-nine subprojects, and papers on thirty-three more.",
+   "shots": [
+    {
+     "k": "dc_count",
+     "n": 8000,
+     "sub": "pages in the seven boxes, by the CIA's estimate",
+     "w": 1,
+     "unit": "PAGES",
+     "srcl": "Adm. Turner, Senate hearing, 1977"
+    },
+    {
+     "k": "dc_doc",
+     "dimg": "mk_hearing@18",
+     "kb": [
+      [
+       1.9,
+       0.5,
+       0.75
+      ],
+      [
+       2.2,
+       0.62,
+       0.69155
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.592,
+        0.6769,
+        0.8387,
+        0.7062
+       ],
+       "at": 0.3,
+       "d": 0.2
+      }
+     ],
+     "ref": "Adm. Turner · Senate hearing · Aug. 3, 1977 · p. 14",
+     "cnt": 22
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g7",
+   "text": "The agency took more than three months to tell Congress. On July fifteenth, Turner wrote to the Senate Intelligence Committee. I find it my duty to report to you now, he wrote, that our continuing search has uncovered certain papers.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "mk_hearing@109",
+     "kb": [
+      [
+       1.8,
+       0.5,
+       0.46380000000000005
+      ],
+      [
+       2.1,
+       0.62,
+       0.40380000000000005
+      ]
+     ],
+     "w": 1.2,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.5027,
+        0.3899,
+        0.7969,
+        0.4177
+       ],
+       "at": 0.35,
+       "d": 0.25
+      }
+     ],
+     "tab": "DCI LETTER",
+     "ref": "Turner to Sen. Inouye · July 15, 1977",
+     "cnt": 23
+    },
+    {
+     "k": "photo",
+     "img": "mk_turner",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.45
+      ],
+      [
+       1.2,
+       0.55,
+       0.4
+      ]
+     ],
+     "w": 1,
+     "grade": "archive",
+     "loc": "Turner sworn in as Director, with President Carter · March 9, 1977",
+     "credit": "CIA photo"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g8",
+   "text": "On August third, 1977, at seven minutes past nine in the morning, a joint hearing of two Senate committees opened in room twelve-oh-two of the Dirksen Senate Office Building.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "mk_hearing@5",
+     "kb": [
+      [
+       1.6,
+       0.5,
+       0.30479999999999996
+      ],
+      [
+       1.9,
+       0.48614999999999997,
+       0.2448
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.303,
+        0.2319,
+        0.6693,
+        0.2577
+       ],
+       "at": 0.2,
+       "d": 0.2
+      }
+     ],
+     "ref": "Senate hearing · Aug. 3, 1977 · p. 1",
+     "cnt": 20
+    },
+    {
+     "k": "type",
+     "lines": [
+      "AUGUST 3, 1977 · 9:07 A.M.",
+      "ROOM 1202 · DIRKSEN BUILDING"
+     ],
+     "w": 1,
+     "sfx": "tick"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g9",
+   "text": "Kennedy opened with this. One individual, through a Freedom of Information request, accomplished what two U.S. Senate committees could not.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "mk_hearing@7",
+     "kb": [
+      [
+       1.9,
+       0.5,
+       0.36195
+      ],
+      [
+       2.2,
+       0.6057,
+       0.30195
+      ]
+     ],
+     "w": 1.2,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.3194,
+        0.2872,
+        0.892,
+        0.3167
+       ],
+       "at": 0.25,
+       "d": 0.3
+      }
+     ],
+     "ref": "Sen. Kennedy · Senate hearing · Aug. 3, 1977",
+     "cnt": 20
+    }
+   ],
+   "tail": 0.6
+  },
+  {
+   "t": "vo",
+   "id": "g10",
+   "text": "What the boxes added. Six subprojects with evidence of tests on unwitting subjects. Unwitting testing on criminal sexual psychopaths confined at a state hospital. Research on a knockout drug, run in parallel with work on painkillers for cancer patients.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "mk_hearing@10",
+     "kb": [
+      [
+       1.8,
+       0.5,
+       0.25
+      ],
+      [
+       2.1,
+       0.42355000000000004,
+       0.22
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.1732,
+        0.1474,
+        0.6739,
+        0.1742
+       ],
+       "at": 0.15,
+       "d": 0.15
+      }
+     ],
+     "ref": "Adm. Turner, prepared statement · Senate hearing · Aug. 3, 1977",
+     "cnt": 9
+    },
+    {
+     "k": "dc_doc",
+     "dimg": "mk_hearing@11",
+     "kb": [
+      [
+       1.8,
+       0.5,
+       0.75
+      ],
+      [
+       2.1,
+       0.38,
+       0.69155
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.105,
+        0.6781,
+        0.3919,
+        0.705
+       ],
+       "at": 0.3,
+       "d": 0.2
+      },
+      {
+       "r": [
+        0.597,
+        0.2233,
+        0.7052,
+        0.2496
+       ],
+       "at": 0.6,
+       "d": 0.12
+      }
+     ],
+     "ref": "Adm. Turner, prepared statement · Senate hearing · Aug. 3, 1977",
+     "cnt": 9
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g11",
+   "text": "And the names. Of researchers, and of institutions, many of whom never knew who was really paying. The C.I.A., Kennedy said, funded leading researchers, often without their knowledge.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "mk_hearing@7",
+     "kb": [
+      [
+       1.9,
+       0.5,
+       0.75
+      ],
+      [
+       2.2,
+       0.62,
+       0.71515
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.471,
+        0.7007,
+        0.8909,
+        0.7296
+       ],
+       "at": 0.35,
+       "d": 0.15
+      },
+      {
+       "r": [
+        0.0895,
+        0.7167,
+        0.3821,
+        0.7451
+       ],
+       "at": 0.5,
+       "d": 0.15
+      }
+     ],
+     "ref": "Sen. Kennedy · Senate hearing · Aug. 3, 1977",
+     "cnt": 20
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g12",
+   "text": "Senator Daniel Inouye, the committee chairman, asked the agency to report back in three months on what it had done to find the victims, and to help them.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "mk_hearing@39",
+     "kb": [
+      [
+       1.9,
+       0.5,
+       0.75
+      ],
+      [
+       2.2,
+       0.62,
+       0.78
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.8147,
+        0.7729,
+        0.8903,
+        0.8013
+       ],
+       "at": 0.3,
+       "d": 0.125
+      },
+      {
+       "r": [
+        0.0844,
+        0.7883,
+        0.5031,
+        0.8176
+       ],
+       "at": 0.425,
+       "d": 0.125
+      }
+     ],
+     "ref": "Sen. Inouye · Senate hearing · Aug. 3, 1977 · p. 35",
+     "cnt": 20
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g15",
+   "text": "So what do the documents prove? That the director of the C.I.A. approved a program to find drugs that could control human behavior. That it tested them on Americans who never agreed.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "mk_hearing@73",
+     "kb": [
+      [
+       1.2,
+       0.5,
+       0.35
+      ],
+      [
+       1.45,
+       0.5,
+       0.35
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.6256,
+        0.3248,
+        0.7962,
+        0.3542
+       ],
+       "at": 0.2,
+       "d": 0.15
+      }
+     ],
+     "ref": "Church Committee report, 1976 (reprinted in the 1977 hearing) · p. 390",
+     "cnt": 6
+    },
+    {
+     "k": "dc_print",
+     "dimg": "mk_gottlieb",
+     "cap": "SIDNEY GOTTLIEB · RETIRED 1973",
+     "w": 1,
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.12,
+       0.5,
+       0.45
+      ]
+     ],
+     "tab": "PERSONNEL"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g16",
+   "text": "That it hid the money behind foundations, the work from Congress, and the truth from a grieving family. And that when the testing ended, no one involved was disciplined.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "mk_hearing@86",
+     "kb": [
+      [
+       1.9,
+       0.5,
+       0.38275
+      ],
+      [
+       2.2,
+       0.62,
+       0.32275
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.383,
+        0.3083,
+        0.9088,
+        0.3372
+       ],
+       "at": 0.35,
+       "d": 0.25
+      }
+     ],
+     "ref": "Church Committee report, 1976 (reprinted in the 1977 hearing) · p. 403",
+     "cnt": 6
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g17",
+   "text": "And what is still missing? The full files. The names of most of the people dosed in the safehouses. Even how many there were. That number was in the records that were destroyed.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "mk_destr75@1",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.15,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "tab": "INSPECTOR GENERAL",
+     "cnt": 3,
+     "stamps": [
+      {
+       "text": "DESTROYED",
+       "at": 0.2,
+       "x": 0.55,
+       "y": 0.62,
+       "rot": -10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g18",
+   "text": "For Frank Olson's sons, even the official account of his death stayed open. In 1994 they had his body exhumed. A forensic team led by James Starrs reported a head injury it believed came before the fall. Other experts disputed that.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "1994 · EXHUMATION",
+      "FAMILY'S FORENSIC TEAM: HEAD INJURY BEFORE THE FALL",
+      "DISPUTED BY OTHER EXPERTS"
+     ],
+     "w": 1,
+     "left": true,
+     "sfx": "tick"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g19",
+   "text": "In 2012 the sons sued the C.I.A., alleging their father had been murdered. A federal judge dismissed the case the following year. The claim has never been proven, and the agency's account has never been fully believed by the family.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "2012 · FAMILY SUES THE CIA",
+      "2013 · CASE DISMISSED"
+     ],
+     "w": 1,
+     "left": true,
+     "sfx": "tick"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g20",
+   "text": "Twenty years after the glass broke on the tenth floor, the men in charge made sure no one could reconstruct the story. They almost succeeded.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "mk_hotelpa",
+     "kb": [
+      [
+       1.2,
+       0.5,
+       0.4
+      ],
+      [
+       1.45,
+       0.5,
+       0.35
+      ]
+     ],
+     "w": 1,
+     "grade": "night",
+     "label": "Representative footage"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g21",
+   "text": "What saved it was a filing decision nobody remembered, seven boxes kept with the accountants, and one man who kept asking.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "mk_hearing@8",
+     "kb": [
+      [
+       1.9,
+       0.5,
+       0.63825
+      ],
+      [
+       2.2,
+       0.38,
+       0.5782499999999999
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.2168,
+        0.566,
+        0.3365,
+        0.5905
+       ],
+       "at": 0.3,
+       "d": 0.2
+      }
+     ],
+     "ref": "Adm. Turner, prepared statement · Senate hearing · Aug. 3, 1977",
+     "cnt": 24
+    }
+   ],
+   "tail": 2.0
+  },
+  {
+   "t": "hold",
+   "id": "end",
+   "dur": 9.0,
+   "shots": [
+    {
+     "k": "end",
+     "lines": [
+      "PROJECT MKULTRA",
+      "Documents: U.S. Senate (1977 hearing, Church Committee report); CIA (Inspector General 1963 & 1975; MKULTRA subproject files, via CIA reading room and the National Security Archive); Rockefeller Commission (1975); Gerald R. Ford Library",
+      "Photographs: public domain U.S. Government; Kurt Kaiser (CC0); Nicolas Raymond, Guilhem Vellut (CC BY 2.0); Thomas1313 (CC BY-SA 3.0); The Cosmonaut (CC BY-SA 2.5 CA)",
+      "Music: Kevin MacLeod (incompetech.com), CC BY 3.0 · Narration: AI voice"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "hold",
+   "id": "brand",
+   "dur": 6.0,
+   "shots": [
+    {
+     "k": "brand",
+     "sub": "Secret cases. Hidden truths.",
+     "sfx": [
+      {
+       "src": "boom1_far",
+       "vol": 0.35,
+       "at": 0.3
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "music": [
+  {
+   "at": "open",
+   "until": "title",
+   "src": "mu_drone_d",
+   "vol": 0.42,
+   "fin": 20
+  },
+  {
+   "at": "ch1",
+   "until": "a14",
+   "src": "mu_dark_fog",
+   "vol": 0.2,
+   "fin": 40
+  },
+  {
+   "at": "a15",
+   "until": "ch2",
+   "src": "mu_heartbreaking",
+   "vol": 0.16,
+   "fin": 40
+  },
+  {
+   "at": "ch2",
+   "until": "b17",
+   "uoff": 8,
+   "src": "mu_gathering_darkness",
+   "vol": 0.18,
+   "fin": 40
+  },
+  {
+   "at": "ch3",
+   "until": "d10",
+   "src": "mu_interloper",
+   "vol": 0.17,
+   "fin": 40
+  },
+  {
+   "at": "d11",
+   "until": "ch4",
+   "src": "mu_ossuary_air",
+   "vol": 0.17,
+   "fin": 40
+  },
+  {
+   "at": "ch4",
+   "until": "ch5",
+   "src": "mu_lightless_dawn",
+   "vol": 0.17,
+   "fin": 40
+  },
+  {
+   "at": "ch5",
+   "until": "f15",
+   "src": "mu_dark_walk",
+   "vol": 0.18,
+   "fin": 40
+  },
+  {
+   "at": "ch6",
+   "until": "g17",
+   "src": "mu_echoes_of_time",
+   "vol": 0.17,
+   "fin": 40
+  },
+  {
+   "at": "g18",
+   "until": "brand",
+   "uoff": 6,
+   "src": "mu_long_note_two",
+   "vol": 0.22,
+   "fin": 40
+  }
+ ],
+ "sfx": [
+  {
+   "at": "c4",
+   "src": "subhum",
+   "vol": 0.2
+  },
+  {
+   "at": "g3",
+   "src": "boom_hit",
+   "vol": 0.35,
+   "off": 1.2
+  },
+  {
+   "at": "f6",
+   "src": "boom1_far",
+   "vol": 0.3
+  }
+ ],
+ "credits": {
+  "mk_helms_p": "CIA photo",
+  "mk_dulles53": "CIA photo",
+  "mk_cameron": "CMAJ, public domain",
+  "mk_hotelpa": "Kurt Kaiser, CC0",
+  "mk_hotelpa2": "CC0",
+  "mk_turner_p": "U.S. Navy",
+  "mk_turner": "CIA photo",
+  "mk_rockrep": "Gerald R. Ford Library",
+  "mk_detrick": "U.S. Army",
+  "mk_detrick_sphere": "U.S. Army",
+  "mk_lexington": "U.S. Public Health Service",
+  "mk_ciahq": "Carol M. Highsmith (LOC)",
+  "mk_gottlieb": "U.S. Government photo"
+ },
+ "docs_total": 24,
+ "case": "MKULTRA",
+ "style": "declassified"
+}

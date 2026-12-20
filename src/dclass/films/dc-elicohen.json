@@ -1,0 +1,4236 @@
+{
+ "id": "dc-elicohen",
+ "title": "THE DAMASCUS FILE",
+ "voice": {
+  "ref": "fd176117735446968cca7911ee4da42b",
+  "speed": 1.0,
+  "name": "DEEP STORY (fish.audio library voice)"
+ },
+ "seq": [
+  {
+   "t": "hold",
+   "dur": 3.4,
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "MAY 18, 1965",
+      "MARJEH SQUARE · DAMASCUS"
+     ],
+     "w": 1
+    }
+   ],
+   "id": "open",
+   "chapter": "Cold open: Damascus, May 18, 1965"
+  },
+  {
+   "t": "vo",
+   "id": "e01",
+   "text": "On the morning of May eighteenth, 1965, the government of Syria hanged a man in the main square of Damascus. Many people in that city thought they knew who he was. Almost none of them knew his real name.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "ec_marjeh_vdp",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.55
+      ],
+      [
+       1.22,
+       0.5,
+       0.6
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "Willem van de Poll · Nationaal Archief, CC0",
+     "loc": "Marjeh Square · Damascus"
+    },
+    {
+     "k": "photo",
+     "img": "ec_marjeh_fp",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.18,
+       0.42,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "archive",
+     "credit": "Marjeh Square, 1960s · Fortepan / MZSL, CC BY-SA 3.0"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e02",
+   "text": "In Damascus he was Kamel Amin Thaabet. A rich merchant, home from Argentina. A man who gave parties for officers and officials, and lent them money.",
+   "shots": [
+    {
+     "k": "dc_print",
+     "dimg": "ec_damascus63",
+     "cap": "\"KAMEL AMIN THAABET\" · DAMASCUS · 1963",
+     "w": 1,
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.12,
+       0.5,
+       0.45
+      ]
+     ],
+     "tab": "EXHIBIT 1",
+     "rot": -2,
+     "credit": "Public domain (Syria, 1960s) · via Wikimedia Commons"
+    },
+    {
+     "k": "photo",
+     "img": "ec_jalaa_fp",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.55,
+       0.48
+      ]
+     ],
+     "w": 1,
+     "grade": "archive",
+     "credit": "Al-Jalaa Avenue, Damascus, 1960s · Fortepan / MZSL, CC BY-SA 3.0"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e03",
+   "text": "His real name was Eliyahu Cohen. He was born in Egypt. And for three years, from an apartment in one of the best neighborhoods in Damascus, he had been sending Syria's secrets to Israel. By radio.",
+   "shots": [
+    {
+     "k": "dc_print",
+     "dimg": "ec_portrait",
+     "cap": "ELIYAHU (ELI) COHEN · 1924–1965",
+     "w": 1,
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.12,
+       0.5,
+       0.45
+      ]
+     ],
+     "tab": "EXHIBIT 2",
+     "rot": 1.5,
+     "credit": "The State of Israel · public domain",
+     "stamps": [
+      {
+       "text": "IDENTIFIED",
+       "at": 0.55,
+       "x": 0.72,
+       "y": 0.78,
+       "rot": -10
+      }
+     ],
+     "sfx": [
+      {
+       "src": "stamp",
+       "at": 0.55,
+       "vol": 0.6
+      }
+     ]
+    },
+    {
+     "k": "type",
+     "lines": [
+      "KAMEL AMIN THAABET",
+      "=  ELIYAHU COHEN"
+     ],
+     "w": 1,
+     "sfx": "tick"
+    }
+   ],
+   "tail": 0.6
+  },
+  {
+   "t": "vo",
+   "id": "e04",
+   "text": "A military court had convicted him of entering a military area in disguise, and of passing classified information to Israel. Before he died, he asked to see a rabbi.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "head": [
+      "JEWISH TELEGRAPHIC AGENCY · DAILY NEWS BULLETIN",
+      "Dateline Damascus · May 18, 1965"
+     ],
+     "lines": [
+      "...was hanged in a public square in Damascus this morning...",
+      "...the first Israeli executed in Syria.",
+      "The verdict of the court was attached to the body which was left hanging for six hours..."
+     ],
+     "kb": [
+      [
+       1.1,
+       0.5,
+       0.3
+      ],
+      [
+       1.28,
+       0.5,
+       0.33
+      ]
+     ],
+     "w": 1,
+     "sfx": "type",
+     "credit": "Text as quoted in the JTA bulletin of May 19, 1965",
+     "hl": [
+      {
+       "line": 1,
+       "at": 0.35,
+       "d": 0.3
+      }
+     ],
+     "tab": "PRESS · 1965",
+     "cnt": 1
+    },
+    {
+     "k": "dc_print",
+     "dimg": "ec_rabbi",
+     "cap": "WITH RABBI NISSIM ANDABO · MAY 1965",
+     "w": 1,
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.12,
+       0.5,
+       0.45
+      ]
+     ],
+     "tab": "EXHIBIT 3",
+     "rot": -1.5,
+     "credit": "Public domain (Syria, 1960s) · via Wikimedia Commons"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e05",
+   "text": "The Chief Rabbi of Damascus, Nissim Andabo, rode with him to the square. Then Cohen was hanged, in public. The verdict was pinned to his body. He was left there for six hours.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "ec_marjeh_vdp2",
+     "kb": [
+      [
+       1.1,
+       0.5,
+       0.5
+      ],
+      [
+       1.3,
+       0.5,
+       0.55
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "Willem van de Poll · Nationaal Archief, CC0"
+    },
+    {
+     "k": "dc_doc",
+     "head": [
+      "JEWISH TELEGRAPHIC AGENCY · DAILY NEWS BULLETIN",
+      "May 19, 1965"
+     ],
+     "lines": [
+      "The verdict of the court was attached to the body which was left hanging for six hours."
+     ],
+     "kb": [
+      [
+       1.1,
+       0.5,
+       0.3
+      ],
+      [
+       1.28,
+       0.5,
+       0.33
+      ]
+     ],
+     "w": 1,
+     "sfx": "type",
+     "credit": "Text as quoted in the JTA bulletin of May 19, 1965",
+     "hl": [
+      {
+       "line": 0,
+       "at": 0.2,
+       "d": 0.4
+      }
+     ],
+     "cnt": 2
+    }
+   ],
+   "tail": 1.0
+  },
+  {
+   "t": "hold",
+   "dur": 2.0,
+   "shots": [
+    {
+     "k": "black",
+     "sfx": {
+      "src": "boom1_far",
+      "vol": 0.5
+     }
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e06",
+   "text": "Israel never got his body back. And for sixty years, the Syrian state kept what it had taken from him. His papers. His letters. The files of the investigation. Locked away in an intelligence archive.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "ec_damascus65",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "archive",
+     "credit": "Damascus, 1965 · Public domain (Syria, 1960s) · via Wikimedia Commons"
+    },
+    {
+     "k": "dc_files",
+     "tabs": [
+      "1965 · ARREST",
+      "1965 · INVESTIGATION",
+      "1965 · TRIAL",
+      "1965 · VERDICT",
+      "1965 · ????"
+     ],
+     "pick": 4,
+     "title": "SYRIAN INTELLIGENCE · FILE: KAMEL AMIN THAABET",
+     "w": 1,
+     "sfx": "drawer"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e07",
+   "text": "Then, in May 2025, the office of Israel's prime minister announced that the archive was in Israel. About two and a half thousand items. Exactly how it got there is still disputed.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "head": [
+      "PRIME MINISTER'S OFFICE · STATEMENT",
+      "May 18, 2025"
+     ],
+     "lines": [
+      "...a covert and complex Mossad operation, in cooperation with an allied foreign intelligence service."
+     ],
+     "kb": [
+      [
+       1.1,
+       0.5,
+       0.3
+      ],
+      [
+       1.28,
+       0.5,
+       0.33
+      ]
+     ],
+     "w": 1,
+     "sfx": [
+      {
+       "src": "type",
+       "at": 0.0,
+       "vol": 0.4
+      },
+      {
+       "src": "stamp",
+       "at": 0.6,
+       "vol": 0.6
+      }
+     ],
+     "credit": "Text as quoted by Reuters / The Jerusalem Post, May 2025",
+     "hl": [
+      {
+       "line": 0,
+       "at": 0.25,
+       "d": 0.4
+      }
+     ],
+     "stamps": [
+      {
+       "text": "RECEIVED",
+       "at": 0.6,
+       "x": 0.74,
+       "y": 0.8,
+       "rot": 7,
+       "col": "blue"
+      }
+     ],
+     "cnt": 3
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e08",
+   "text": "So who was Kamel Amin Thaabet? How did a clerk from Tel Aviv end up in the living rooms of the men who ran Syria? And after three years, what gave him away?",
+   "shots": [
+    {
+     "k": "dc_print",
+     "dimg": "ec_damascus63",
+     "cap": "\"KAMEL AMIN THAABET\" · 1963",
+     "w": 1,
+     "kb": [
+      [
+       1.15,
+       0.6,
+       0.45
+      ],
+      [
+       1.35,
+       0.62,
+       0.42
+      ]
+     ],
+     "rot": 2,
+     "credit": "Public domain (Syria, 1960s) · via Wikimedia Commons"
+    }
+   ],
+   "tail": 0.8
+  },
+  {
+   "t": "hold",
+   "id": "declass",
+   "dur": 5.8,
+   "shots": [
+    {
+     "k": "dc_open",
+     "sub": "ISRAEL · SYRIA · 1961–1965",
+     "ref": "SYRIAN INTELLIGENCE FILE · \"KAMEL AMIN THAABET\" · ≈ 2,500 ITEMS",
+     "sfx": [
+      {
+       "src": "stamp",
+       "vol": 0.6,
+       "at": 0.9
+      },
+      {
+       "src": "stamp",
+       "vol": 0.75,
+       "at": 2.1
+      },
+      {
+       "src": "type",
+       "vol": 0.3,
+       "at": 2.8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "hold",
+   "id": "title",
+   "dur": 6.0,
+   "chapter": null,
+   "shots": [
+    {
+     "k": "dc_title",
+     "title": "THE DAMASCUS FILE",
+     "sub": "Eli Cohen, Israel's spy in Syria, and the archive that came home",
+     "sfx": [
+      {
+       "src": "boom1_far",
+       "vol": 0.4,
+       "at": 0.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "hold",
+   "id": "ch1",
+   "dur": 5.5,
+   "chapter": "Alexandria",
+   "shots": [
+    {
+     "k": "dc_chapter",
+     "n": "FILE 01",
+     "title": "Alexandria",
+     "sfx": [
+      {
+       "src": "drawer",
+       "vol": 0.4,
+       "at": 0.05
+      },
+      {
+       "src": "boom_hit",
+       "vol": 0.45,
+       "at": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e09",
+   "text": "Eliyahu Cohen was born in Alexandria, Egypt, on December twenty-sixth, 1924. His family were Syrian Jews. His father had come to Egypt from Aleppo.",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       33,
+       33,
+       9
+      ],
+      [
+       31,
+       32,
+       14
+      ]
+     ],
+     "w": 1,
+     "geo": "world",
+     "relief": false,
+     "kx": 0.8,
+     "pins": [
+      {
+       "ll": [
+        29.92,
+        31.2
+       ],
+       "name": "Alexandria",
+       "sub": "born 1924",
+       "at": 0.25,
+       "red": true
+      },
+      {
+       "ll": [
+        37.16,
+        36.2
+       ],
+       "name": "Aleppo",
+       "at": 0.5
+      },
+      {
+       "ll": [
+        31.24,
+        30.04
+       ],
+       "name": "Cairo",
+       "at": 0.6,
+       "side": "l"
+      }
+     ],
+     "sfx": "whoosh"
+    },
+    {
+     "k": "photo",
+     "img": "ec_alex44",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.45,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "archive",
+     "credit": "Alexandria, 1944 · San Diego Air & Space Museum, public domain",
+     "loc": "Alexandria · 1940s"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e10",
+   "text": "He grew up speaking Arabic and French, and later learned English and Hebrew. He studied religion, and then went to university in Cairo. In time he would add Spanish, too.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "ARABIC · FRENCH · ENGLISH · HEBREW",
+      "AND, IN TIME, SPANISH"
+     ],
+     "w": 1,
+     "left": true
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e11",
+   "text": "In 1949 his parents and his brothers left for the new State of Israel. Eli stayed behind. In Egypt he quietly helped Israeli efforts to get Jews out of the country.",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       32.5,
+       31.5,
+       18
+      ],
+      [
+       33.5,
+       31.8,
+       22
+      ]
+     ],
+     "w": 1,
+     "geo": "world",
+     "relief": false,
+     "kx": 0.8,
+     "pins": [
+      {
+       "ll": [
+        29.92,
+        31.2
+       ],
+       "name": "Alexandria",
+       "at": 0.1
+      },
+      {
+       "ll": [
+        34.78,
+        32.08
+       ],
+       "name": "Tel Aviv",
+       "sub": "family emigrates · 1949",
+       "at": 0.35,
+       "red": true
+      }
+     ],
+     "routes": [
+      {
+       "pts": [
+        [
+         29.92,
+         31.2
+        ],
+        [
+         32.4,
+         31.9
+        ],
+        [
+         34.78,
+         32.08
+        ]
+       ],
+       "at": 0.3,
+       "d": 0.5
+      }
+     ],
+     "sfx": "whoosh"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e12",
+   "text": "After Egypt broke up an Israeli sabotage network in 1954, Cohen was arrested and questioned. Nothing could be proved against him, and he was released.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "1954",
+      "ARRESTED · QUESTIONED",
+      "RELEASED · NO EVIDENCE"
+     ],
+     "w": 1,
+     "left": true,
+     "sfx": "tick"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e13",
+   "text": "Then came the Suez war, at the end of 1956. In its aftermath, Cohen was forced out of Egypt. He reached Israel on February eighth, 1957.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "ec_portsaid",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.18,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "archive",
+     "credit": "Port Said, 1956 · public domain",
+     "loc": "Suez war · 1956"
+    },
+    {
+     "k": "type",
+     "lines": [
+      "FEBRUARY 8, 1957",
+      "ARRIVES IN ISRAEL"
+     ],
+     "w": 1
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e14",
+   "text": "In Israel he was nobody in particular. Military intelligence took him on as a translator and analyst. He found the work dull. He applied to the Mossad. The Mossad turned him down.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "ec_mossad_seal",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.1,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "fit": "contain",
+     "credit": "Mossad emblem · public domain"
+    },
+    {
+     "k": "type",
+     "lines": [
+      "MILITARY INTELLIGENCE · TRANSLATOR",
+      "MOSSAD APPLICATION · TURNED DOWN"
+     ],
+     "w": 1,
+     "left": true,
+     "sfx": "tick"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e15",
+   "text": "So he left, and took a job as a clerk in an insurance office in Tel Aviv. In 1959 he married Nadia, an Iraqi-born Jewish woman. They settled in Bat Yam, just south of the city, and would have three children: Sophie, Irit and Shai.",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       34.8,
+       32.05,
+       220
+      ],
+      [
+       34.77,
+       32.04,
+       320
+      ]
+     ],
+     "w": 1,
+     "geo": "world",
+     "relief": false,
+     "kx": 0.8,
+     "pins": [
+      {
+       "ll": [
+        34.78,
+        32.08
+       ],
+       "name": "Tel Aviv",
+       "at": 0.1
+      },
+      {
+       "ll": [
+        34.75,
+        32.02
+       ],
+       "name": "Bat Yam",
+       "sub": "the Cohen family home",
+       "at": 0.35,
+       "red": true,
+       "side": "l"
+      }
+     ]
+    },
+    {
+     "k": "type",
+     "lines": [
+      "MARRIED 1959 · NADIA",
+      "SOPHIE · IRIT · SHAI"
+     ],
+     "w": 1,
+     "left": true
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e16",
+   "text": "Then intelligence came back to him. Its officers had a job in mind, and they needed a man who could pass for a Syrian. According to one account, they found his name in a file of rejected candidates.",
+   "shots": [
+    {
+     "k": "dc_print",
+     "dimg": "ec_portrait",
+     "cap": "COHEN, ELIYAHU · TEL AVIV · c. 1960",
+     "w": 1,
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.4
+      ],
+      [
+       1.15,
+       0.5,
+       0.35
+      ]
+     ],
+     "rot": -1,
+     "credit": "The State of Israel · public domain"
+    }
+   ],
+   "tail": 0.6
+  },
+  {
+   "t": "vo",
+   "id": "e17",
+   "text": "The unit that took him on was called Unit 188. It ran agents in Arab countries for Israeli military intelligence, and its operations were later folded into the Mossad.",
+   "shots": [
+    {
+     "k": "dc_org",
+     "title": "WHO SENT HIM",
+     "nodes": [
+      {
+       "id": "aman",
+       "name": "Military Intelligence (Aman)",
+       "role": "Israel Defense Forces",
+       "x": 0.3,
+       "y": 0.2,
+       "at": 0.05
+      },
+      {
+       "id": "mossad",
+       "name": "Mossad",
+       "role": "took over the unit's operations",
+       "x": 0.7,
+       "y": 0.2,
+       "at": 0.15,
+       "dimg": "ec_mossad_seal"
+      },
+      {
+       "id": "u188",
+       "name": "Unit 188",
+       "role": "ran agents in Arab countries",
+       "x": 0.5,
+       "y": 0.48,
+       "at": 0.3
+      },
+      {
+       "id": "eli",
+       "name": "Eliyahu Cohen",
+       "role": "recruited c. 1960",
+       "x": 0.5,
+       "y": 0.8,
+       "at": 0.5,
+       "red": true,
+       "dimg": "ec_portrait"
+      }
+     ],
+     "edges": [
+      [
+       "aman",
+       "u188"
+      ],
+      [
+       "mossad",
+       "u188",
+       {
+        "dash": true
+       }
+      ],
+      [
+       "u188",
+       "eli"
+      ]
+     ],
+     "w": 1.3,
+     "focus": "eli",
+     "focusAt": 0.6
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e18",
+   "text": "The target was Syria. Syrian army positions on the Golan Heights looked straight down on Israeli farms around the Sea of Galilee, and clashes along that border were frequent.",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       35.7,
+       32.9,
+       160
+      ],
+      [
+       35.75,
+       33.0,
+       230
+      ]
+     ],
+     "w": 1,
+     "geo": "world",
+     "relief": false,
+     "kx": 0.8,
+     "pins": [
+      {
+       "ll": [
+        35.82,
+        33.125
+       ],
+       "name": "Golan Heights",
+       "sub": "Syrian positions",
+       "at": 0.25,
+       "red": true
+      },
+      {
+       "ll": [
+        35.58,
+        32.8
+       ],
+       "name": "Sea of Galilee",
+       "at": 0.4,
+       "side": "l"
+      },
+      {
+       "ll": [
+        36.29,
+        33.51
+       ],
+       "name": "Damascus",
+       "at": 0.55
+      }
+     ],
+     "sfx": "whoosh"
+    },
+    {
+     "k": "photo",
+     "img": "ec_bunker",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.55
+      ]
+     ],
+     "w": 1,
+     "credit": "View from a former Syrian bunker · PanBK, CC BY-SA 3.0",
+     "loc": "Golan Heights"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e19",
+   "text": "Israel wanted someone inside Damascus. Not a visitor, and not a defector. Someone who would live there for years, make friends, and be trusted.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "ec_damascus59",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "archive",
+     "credit": "Damascus, 1959 · H. Grobe, CC BY 3.0",
+     "loc": "Damascus · 1959"
+    }
+   ],
+   "tail": 1.2
+  },
+  {
+   "t": "hold",
+   "id": "ch2",
+   "dur": 5.5,
+   "chapter": "The Legend",
+   "shots": [
+    {
+     "k": "dc_chapter",
+     "n": "FILE 02",
+     "title": "The Legend",
+     "sfx": [
+      {
+       "src": "drawer",
+       "vol": 0.4,
+       "at": 0.05
+      },
+      {
+       "src": "boom_hit",
+       "vol": 0.45,
+       "at": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e20",
+   "text": "The training took months. Cohen learned to drive, to handle weapons, to work a radio, and to encrypt and decode messages. He practiced a Syrian accent, because his new self would be a Syrian Muslim.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "DRIVING · WEAPONS",
+      "RADIO · CRYPTOGRAPHY",
+      "SYRIAN ARABIC ACCENT"
+     ],
+     "w": 1,
+     "left": true,
+     "sfx": "tick"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e21",
+   "text": "The new self had a name. Kamel Amin Thaabet. Born in Beirut to Syrian parents. The family had moved to Argentina in 1948. Now the son was successful, and wanted to come home.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "KAMEL AMIN THAABET",
+      "BORN BEIRUT · SYRIAN PARENTS",
+      "FAMILY TO ARGENTINA · 1948"
+     ],
+     "w": 1,
+     "left": true
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e22",
+   "text": "In 1961 he left Israel for Europe, and, according to later accounts, flew on from Zurich to Buenos Aires. Argentina had one of the largest Syrian and Lebanese communities in the world.",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       -15,
+       10,
+       1.6
+      ],
+      [
+       -25,
+       0,
+       1.9
+      ]
+     ],
+     "w": 1.3,
+     "geo": "world",
+     "relief": false,
+     "kx": 0.8,
+     "pins": [
+      {
+       "ll": [
+        34.78,
+        32.08
+       ],
+       "name": "Tel Aviv",
+       "at": 0.05
+      },
+      {
+       "ll": [
+        8.54,
+        47.37
+       ],
+       "name": "Zurich",
+       "sub": "as later reported",
+       "at": 0.25
+      },
+      {
+       "ll": [
+        -58.38,
+        -34.6
+       ],
+       "name": "Buenos Aires",
+       "sub": "1961",
+       "at": 0.6,
+       "red": true
+      }
+     ],
+     "routes": [
+      {
+       "pts": [
+        [
+         34.78,
+         32.08
+        ],
+        [
+         20,
+         42
+        ],
+        [
+         8.54,
+         47.37
+        ]
+       ],
+       "at": 0.1,
+       "d": 0.25
+      },
+      {
+       "pts": [
+        [
+         8.54,
+         47.37
+        ],
+        [
+         -15,
+         20
+        ],
+        [
+         -40,
+         -15
+        ],
+        [
+         -58.38,
+         -34.6
+        ]
+       ],
+       "at": 0.35,
+       "d": 0.4,
+       "red": true
+      }
+     ],
+     "sfx": "whoosh"
+    },
+    {
+     "k": "photo",
+     "img": "ec_ba62",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.45
+      ],
+      [
+       1.2,
+       0.5,
+       0.4
+      ]
+     ],
+     "w": 1,
+     "grade": "archive",
+     "credit": "Avenida Corrientes, Buenos Aires, 1962 · public domain",
+     "loc": "Buenos Aires · 1960s"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e23",
+   "text": "His job there was to become Kamel. He moved in Arab social circles, and made sure people saw his money. He let it be known that he had large sums to give to the Baath Party, which was banned in Syria at the time.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "BUENOS AIRES · 1961",
+      "A WEALTHY SYRIAN EMIGRANT",
+      "A FRIEND OF THE BAATH PARTY"
+     ],
+     "w": 1,
+     "left": true
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e24",
+   "text": "Popular accounts say that in Buenos Aires he became friends with a Syrian officer named Amin al-Hafiz, who would later become Syria's president. It is one of the most repeated parts of this story. It is also disputed.",
+   "shots": [
+    {
+     "k": "dc_print",
+     "dimg": "ec_hafiz65",
+     "cap": "AMIN AL-HAFIZ · PRESIDENT OF SYRIA · 1965",
+     "w": 1,
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.12,
+       0.5,
+       0.45
+      ]
+     ],
+     "tab": "EXHIBIT 4",
+     "rot": 1.5,
+     "credit": "Public domain (Syria, 1960s) · via Wikimedia Commons",
+     "stamps": [
+      {
+       "text": "DISPUTED",
+       "at": 0.65,
+       "x": 0.7,
+       "y": 0.8,
+       "rot": -8
+      }
+     ],
+     "sfx": [
+      {
+       "src": "stamp",
+       "at": 0.65,
+       "vol": 0.6
+      }
+     ]
+    }
+   ],
+   "tail": 0.4
+  },
+  {
+   "t": "vo",
+   "id": "e25",
+   "text": "Al-Hafiz himself denied it. In 1965 he said he first met Cohen days after his arrest. In 2001 he said that by the time he reached Argentina, Cohen had already left for Damascus. No photograph or record has been published placing the two men together.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "head": [
+      "AMIN AL-HAFIZ · INTERVIEW · 1965"
+     ],
+     "lines": [
+      "I only met Cohen days after his arrest."
+     ],
+     "kb": [
+      [
+       1.1,
+       0.5,
+       0.3
+      ],
+      [
+       1.28,
+       0.5,
+       0.33
+      ]
+     ],
+     "w": 1,
+     "sfx": "type",
+     "credit": "Text as quoted by Al Majalla, 2024",
+     "hl": [
+      {
+       "line": 0,
+       "at": 0.15,
+       "d": 0.4
+      }
+     ],
+     "tab": "THE DISPUTE",
+     "cnt": 4
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e26",
+   "text": "Late in 1961 he went home to Israel, briefly, to see Nadia. Then he set out for Syria. By sea.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "LATE 1961",
+      "BAT YAM · THEN SYRIA"
+     ],
+     "w": 1
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e27",
+   "text": "On a ship from Genoa to Beirut, in January 1962, he got talking to a Syrian businessman named Majed Sheikh al-Ard. They got on well. Sheikh al-Ard offered to take him across the border into Syria. On the way, the ship put in at Alexandria, the city that had forced him out five years before.",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       22,
+       38,
+       4.5
+      ],
+      [
+       30,
+       35,
+       6
+      ]
+     ],
+     "w": 1.3,
+     "geo": "world",
+     "relief": false,
+     "kx": 0.8,
+     "pins": [
+      {
+       "ll": [
+        8.93,
+        44.41
+       ],
+       "name": "Genoa",
+       "at": 0.1
+      },
+      {
+       "ll": [
+        29.92,
+        31.2
+       ],
+       "name": "Alexandria",
+       "at": 0.3,
+       "side": "l"
+      },
+      {
+       "ll": [
+        35.5,
+        33.89
+       ],
+       "name": "Beirut",
+       "sub": "January 1962",
+       "at": 0.6,
+       "side": "l"
+      },
+      {
+       "ll": [
+        36.29,
+        33.51
+       ],
+       "name": "Damascus",
+       "at": 0.75,
+       "red": true
+      }
+     ],
+     "routes": [
+      {
+       "pts": [
+        [
+         8.93,
+         44.41
+        ],
+        [
+         12,
+         38.5
+        ],
+        [
+         22,
+         34
+        ],
+        [
+         29.92,
+         31.2
+        ],
+        [
+         33,
+         33
+        ],
+        [
+         35.5,
+         33.89
+        ]
+       ],
+       "at": 0.15,
+       "d": 0.5
+      },
+      {
+       "pts": [
+        [
+         35.5,
+         33.89
+        ],
+        [
+         36.29,
+         33.51
+        ]
+       ],
+       "at": 0.7,
+       "d": 0.2,
+       "red": true
+      }
+     ],
+     "sfx": "whoosh"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e28",
+   "text": "So Israel's spy entered Syria in the car of a Syrian who had no idea who he was. Sheikh al-Ard helped him rent a furnished apartment. A Syrian account later noted that he had no political or military connections. He was simply useful.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "ec_jalaa_fp",
+     "kb": [
+      [
+       1.15,
+       0.4,
+       0.55
+      ],
+      [
+       1.3,
+       0.4,
+       0.55
+      ]
+     ],
+     "w": 1,
+     "grade": "archive",
+     "credit": "Fortepan / MZSL, CC BY-SA 3.0"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e29",
+   "text": "The apartment was in Abu Rummaneh, a quiet, expensive district of embassies and government buildings. Nearby, according to later accounts, was an intelligence directorate of the Syrian Air Force.",
+   "shots": [
+    {
+     "k": "dc_recon",
+     "w": 1,
+     "sfx": "shutter",
+     "dimg": "ec_iss_damascus2",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.6,
+       0.45,
+       0.42
+      ]
+     ],
+     "coords": "33°31′N 36°17′E",
+     "sensor": "ISS · EXPEDITION 13",
+     "date": "14 SEP 2006",
+     "label": "NASA · ISS imagery, 2006"
+    },
+    {
+     "k": "dc_recon",
+     "w": 1,
+     "sfx": "shutter",
+     "ocean": true,
+     "ll": [
+      36.287,
+      33.518
+     ],
+     "span": [
+      6,
+      0.08
+     ],
+     "coords": "33°31′N 36°17′E",
+     "sensor": "ABU RUMMANEH · DAMASCUS",
+     "date": "FEB 1962",
+     "label": "RECONSTRUCTION"
+    }
+   ],
+   "tail": 0.6
+  },
+  {
+   "t": "hold",
+   "id": "ch3",
+   "dur": 5.5,
+   "chapter": "Abu Rummaneh",
+   "shots": [
+    {
+     "k": "dc_chapter",
+     "n": "FILE 03",
+     "title": "Abu Rummaneh",
+     "sfx": [
+      {
+       "src": "drawer",
+       "vol": 0.4,
+       "at": 0.05
+      },
+      {
+       "src": "boom_hit",
+       "vol": 0.45,
+       "at": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e30",
+   "text": "Syria in 1962 was unstable. It had just broken out of a union with Egypt. Governments rose and fell. In March 1963, officers allied with the Baath Party seized power.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "ec_hafiz_parade",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "archive",
+     "credit": "Amin al-Hafiz at a military parade, 1966 · Public domain (Syria, 1960s) · via Wikimedia Commons"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e31",
+   "text": "For a man who had made himself known as a friend of the Baath Party, that was good news. People who had been out of power were now in charge.",
+   "shots": [
+    {
+     "k": "dc_print",
+     "dimg": "ec_hafiz",
+     "cap": "AMIN AL-HAFIZ · 1963–1966",
+     "w": 1,
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.12,
+       0.5,
+       0.45
+      ]
+     ],
+     "rot": -1,
+     "credit": "Public domain (Syria, 1960s) · via Wikimedia Commons"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e32",
+   "text": "Kamel entertained. Officers, officials and businessmen came to his apartment. According to Israeli accounts, they talked freely there, about their work and about the army. He lent money. People asked his advice.",
+   "shots": [
+    {
+     "k": "dc_print",
+     "dimg": "ec_damascus63",
+     "cap": "ABU RUMMANEH · 1963",
+     "w": 1,
+     "kb": [
+      [
+       1.2,
+       0.35,
+       0.5
+      ],
+      [
+       1.35,
+       0.3,
+       0.5
+      ]
+     ],
+     "rot": 1.5,
+     "credit": "Public domain (Syria, 1960s) · via Wikimedia Commons"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e33",
+   "text": "One friend was George Seif, an official at the Ministry of Information. Seif got him a press pass, and Damascus Radio even put Kamel on the air, on a program for Syrians living abroad. For his appearance, according to a Syrian account, the station played a song by the Lebanese singer Wadih El Safi. Seif, one Israeli account says, even trusted him enough to let him read a classified document.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "GEORGE SEIF",
+      "MINISTRY OF INFORMATION",
+      "→ A PRESS PASS · DAMASCUS RADIO"
+     ],
+     "w": 1,
+     "left": true
+    },
+    {
+     "k": "photo",
+     "img": "ec_marjeh_fp",
+     "kb": [
+      [
+       1.2,
+       0.6,
+       0.5
+      ],
+      [
+       1.35,
+       0.65,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "archive",
+     "credit": "Fortepan / MZSL, CC BY-SA 3.0",
+     "loc": "Damascus · 1960s"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e34",
+   "text": "Another was a nephew of General Abdul Karim Zahreddine, who had been chief of staff of the Syrian army. According to Israeli accounts, the young man took Kamel to see the Syrian positions on the Golan Heights.",
+   "shots": [
+    {
+     "k": "dc_org",
+     "title": "WHO HE KNEW IN DAMASCUS",
+     "nodes": [
+      {
+       "id": "kat",
+       "name": "\"Kamel Amin Thaabet\"",
+       "role": "Eliyahu Cohen",
+       "x": 0.5,
+       "y": 0.48,
+       "at": 0.05,
+       "red": true,
+       "dimg": "ec_damascus63"
+      },
+      {
+       "id": "seif",
+       "name": "George Seif",
+       "role": "Ministry of Information",
+       "x": 0.2,
+       "y": 0.22,
+       "at": 0.2
+      },
+      {
+       "id": "ard",
+       "name": "Majed Sheikh al-Ard",
+       "role": "businessman · the apartment",
+       "x": 0.8,
+       "y": 0.22,
+       "at": 0.3
+      },
+      {
+       "id": "zah",
+       "name": "Nephew of Gen. Zahreddine",
+       "role": "former army chief of staff",
+       "x": 0.2,
+       "y": 0.8,
+       "at": 0.45
+      },
+      {
+       "id": "haf",
+       "name": "Amin al-Hafiz",
+       "role": "friendship disputed",
+       "x": 0.8,
+       "y": 0.8,
+       "at": 0.6,
+       "dimg": "ec_hafiz65"
+      }
+     ],
+     "edges": [
+      [
+       "kat",
+       "seif"
+      ],
+      [
+       "kat",
+       "ard"
+      ],
+      [
+       "kat",
+       "zah"
+      ],
+      [
+       "kat",
+       "haf",
+       {
+        "dash": true
+       }
+      ]
+     ],
+     "w": 1.3,
+     "focus": "zah",
+     "focusAt": 0.55
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e35",
+   "text": "There is a photograph said to show him up there, with two friends from the Syrian army, looking out toward Israel. Civilians, the caption notes, were not normally allowed on the heights.",
+   "shots": [
+    {
+     "k": "dc_print",
+     "dimg": "ec_golan",
+     "cap": "GOLAN HEIGHTS · EARLY 1960s · AS CAPTIONED",
+     "w": 1,
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.12,
+       0.5,
+       0.45
+      ]
+     ],
+     "tab": "EXHIBIT 5",
+     "rot": -2,
+     "credit": "Photo by Syrian military personnel · public domain · via Wikimedia Commons"
+    }
+   ],
+   "tail": 0.6
+  },
+  {
+   "t": "vo",
+   "id": "e36",
+   "text": "According to those accounts, he memorized what he saw: gun positions, trenches, machine-gun posts. Israeli historians say he also reported a plan for three lines of bunkers.",
+   "shots": [
+    {
+     "k": "dc_recon",
+     "w": 1.2,
+     "sfx": "shutter",
+     "ocean": true,
+     "ll": [
+      35.82,
+      33.125
+     ],
+     "span": [
+      3,
+      0.25
+     ],
+     "coords": "33°07′N 35°49′E",
+     "sensor": "GOLAN HEIGHTS · SYRIAN FRONT",
+     "date": "1962–64",
+     "boxes": [
+      {
+       "r": [
+        0.42,
+        0.38,
+        0.5,
+        0.46
+       ],
+       "at": 0.45,
+       "label": "LINE 1"
+      },
+      {
+       "r": [
+        0.52,
+        0.48,
+        0.6,
+        0.56
+       ],
+       "at": 0.6,
+       "label": "LINE 2"
+      },
+      {
+       "r": [
+        0.6,
+        0.3,
+        0.68,
+        0.38
+       ],
+       "at": 0.75,
+       "label": "LINE 3"
+      }
+     ],
+     "label": "RECONSTRUCTION"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e37",
+   "text": "Then there is the most famous story of all. The eucalyptus trees. Cohen, it is said, suggested that the Syrian army plant trees beside its positions, to give the soldiers shade. And in 1967, the story goes, the trees showed Israeli gunners exactly where to aim.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "ec_golan_snow",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.55
+      ]
+     ],
+     "w": 1,
+     "credit": "Golan Heights and Mount Hermon · Uzi Paz, PikiWiki, CC BY 2.5"
+    },
+    {
+     "k": "type",
+     "lines": [
+      "THE EUCALYPTUS STORY"
+     ],
+     "w": 1,
+     "dstamp": {
+      "text": "UNCONFIRMED",
+      "at": 0.55,
+      "x": 0.5,
+      "y": 0.62,
+      "rot": -8
+     },
+     "sfx": [
+      {
+       "src": "stamp",
+       "at": 0.55,
+       "vol": 0.6
+      }
+     ]
+    }
+   ],
+   "w": 1
+  },
+  {
+   "t": "vo",
+   "id": "e38",
+   "text": "It is a good story, and it is still told on tours of the Golan. It is also unconfirmed. One Israeli writer who looked into it noted that it does not appear in the many telegrams Cohen sent from Damascus. And some historians point out that much of the Golan was visible to ordinary aerial reconnaissance anyway.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "ec_trail",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "credit": "Eli Cohen trail, Golan Heights · Avishai Teicher, PikiWiki, CC BY 2.5"
+    },
+    {
+     "k": "type",
+     "lines": [
+      "NOT FOUND IN HIS TELEGRAMS",
+      "NO PRIMARY EVIDENCE PUBLISHED"
+     ],
+     "w": 1,
+     "left": true,
+     "credit": "Israel Hayom, 2020 · Wikipedia summary of historians"
+    }
+   ],
+   "w": 1.2
+  },
+  {
+   "t": "vo",
+   "id": "e39",
+   "text": "A Syrian account goes further. It argues that whatever he saw on the Golan in 1962 was out of date within a year, once the 1963 coup changed the men and the plans.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "WHAT HE SAW IN 1962",
+      "OUT OF DATE AFTER THE 1963 COUP?"
+     ],
+     "w": 1,
+     "credit": "Argument made by Al Majalla, 2024"
+    },
+    {
+     "k": "photo",
+     "img": "ec_quneitra_hq",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "credit": "Former Syrian army headquarters, Quneitra · Rachel Weissler, PikiWiki, CC BY 2.5"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e40",
+   "text": "His reports also covered water. In 1964, Arab states agreed on a plan to divert the headwaters of the Jordan River, upstream of Israel. Part of that work was in Syria. Cohen sent back details of the Syrian plan.",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       35.7,
+       33.0,
+       150
+      ],
+      [
+       35.65,
+       33.15,
+       220
+      ]
+     ],
+     "w": 1,
+     "geo": "world",
+     "relief": false,
+     "kx": 0.8,
+     "pins": [
+      {
+       "ll": [
+        35.65,
+        33.25
+       ],
+       "name": "Jordan headwaters",
+       "at": 0.25,
+       "red": true
+      },
+      {
+       "ll": [
+        35.58,
+        32.8
+       ],
+       "name": "Sea of Galilee",
+       "at": 0.4,
+       "side": "l"
+      },
+      {
+       "ll": [
+        35.82,
+        33.125
+       ],
+       "name": "Quneitra",
+       "at": 0.55
+      }
+     ],
+     "sfx": "whoosh"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e41",
+   "text": "Some Israeli accounts list two army officers, named Hatoum and Dali, among the friends who discussed that plan with him. Hold on to those names.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "COLONEL HATOUM",
+      "COLONEL DALI"
+     ],
+     "w": 1,
+     "left": true,
+     "credit": "As named by the Jewish Virtual Library"
+    }
+   ],
+   "tail": 0.8
+  },
+  {
+   "t": "vo",
+   "id": "e42",
+   "text": "How did the information get out? Mostly by radio. Hidden in the apartment was a transmitter. At set times, Cohen tapped out coded messages in Morse, to a receiving station in Israel.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "· · · —  — · —  · · ·",
+      "DAMASCUS → TEL AVIV"
+     ],
+     "w": 1,
+     "sfx": "tick"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e43",
+   "text": "He also sent letters with hidden messages, and three times he travelled home to Israel in person. On the last visit, in November 1964, his third child was born. He told his handlers he was afraid of being found out. He wanted to stop.",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       34.8,
+       32.6,
+       60
+      ],
+      [
+       35.5,
+       33.0,
+       80
+      ]
+     ],
+     "w": 1,
+     "geo": "world",
+     "relief": false,
+     "kx": 0.8,
+     "pins": [
+      {
+       "ll": [
+        36.29,
+        33.51
+       ],
+       "name": "Damascus",
+       "at": 0.1,
+       "red": true
+      },
+      {
+       "ll": [
+        34.75,
+        32.02
+       ],
+       "name": "Bat Yam",
+       "sub": "November 1964",
+       "at": 0.35,
+       "side": "l"
+      }
+     ],
+     "routes": [
+      {
+       "pts": [
+        [
+         36.29,
+         33.51
+        ],
+        [
+         33,
+         37
+        ],
+        [
+         28,
+         38
+        ],
+        [
+         33,
+         33
+        ],
+        [
+         34.75,
+         32.02
+        ]
+       ],
+       "at": 0.2,
+       "d": 0.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e44",
+   "text": "He was asked to go back one more time.",
+   "shots": [
+    {
+     "k": "black"
+    }
+   ],
+   "tail": 1.5
+  },
+  {
+   "t": "vo",
+   "id": "e45",
+   "text": "Some historians have said that by then he had grown careless, transmitting more often, and for longer. Six decades later, the head of the Mossad would say something very different.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "ec_portrait",
+     "kb": [
+      [
+       1.25,
+       0.5,
+       0.32
+      ],
+      [
+       1.45,
+       0.5,
+       0.3
+      ]
+     ],
+     "w": 1,
+     "fit": "contain",
+     "grade": "bw",
+     "credit": "The State of Israel · public domain"
+    }
+   ],
+   "tail": 1.0
+  },
+  {
+   "t": "hold",
+   "id": "ch4",
+   "dur": 5.5,
+   "chapter": "The Signal",
+   "shots": [
+    {
+     "k": "dc_chapter",
+     "n": "FILE 04",
+     "title": "The Signal",
+     "sfx": [
+      {
+       "src": "drawer",
+       "vol": 0.4,
+       "at": 0.05
+      },
+      {
+       "src": "boom_hit",
+       "vol": 0.45,
+       "at": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e46",
+   "text": "In Damascus, the head of Syrian military intelligence was Colonel Ahmed Suidani. He distrusted the rich, well-connected man from Argentina.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "COL. AHMED SUIDANI",
+      "SYRIAN MILITARY INTELLIGENCE"
+     ],
+     "w": 1,
+     "left": true
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e47",
+   "text": "And his signals officers had a problem. Since 1962, they had been logging an unknown transmitter somewhere in the city. Frequency. Date. Time. One team tried to break the cipher. Another worked with direction-finding equipment from the Soviet Union.",
+   "shots": [
+    {
+     "k": "ledger",
+     "rows": [
+      "1962 · FREQ ??.??? MHz · 21:00",
+      "1962 · FREQ ??.??? MHz · 08:00",
+      "1963 · FREQ ??.??? MHz · 21:30",
+      "1963 · FREQ ??.??? MHz · 07:00",
+      "1964 · FREQ ??.??? MHz · 20:00",
+      "1964 · FREQ ??.??? MHz · 08:00",
+      "1965 · FREQ ??.??? MHz · 07:00"
+     ],
+     "n": 7,
+     "sub": "RECONSTRUCTION · the kind of log Syrian signals kept",
+     "speed": 1.1,
+     "hi": 6,
+     "hiAt": 0.5,
+     "label": "RECONSTRUCTION",
+     "w": 1.3
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e48",
+   "text": "Most accounts say Soviet specialists helped. The equipment could find the general area of a signal. But according to Said Jawish, the Syrian officer who led the search, it could only narrow it down to a kilometer or two. Not a house. Not a room.",
+   "shots": [
+    {
+     "k": "dc_recon",
+     "w": 1.2,
+     "sfx": "shutter",
+     "ocean": true,
+     "ll": [
+      36.287,
+      33.518
+     ],
+     "span": [
+      0.6,
+      0.03
+     ],
+     "coords": "33°31′N 36°17′E",
+     "sensor": "DIRECTION FINDING · SOVIET EQUIPMENT",
+     "date": "JAN 1965",
+     "boxes": [
+      {
+       "r": [
+        0.3,
+        0.3,
+        0.7,
+        0.7
+       ],
+       "at": 0.3,
+       "label": "AREA · 1–2 KM"
+      }
+     ],
+     "label": "RECONSTRUCTION"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e49",
+   "text": "In January 1965, according to several accounts, Syria ordered a period of radio silence for its own transmitters, so that any signal left on the air would stand out.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "JANUARY 1965",
+      "RADIO SILENCE"
+     ],
+     "w": 1,
+     "sfx": "subhum"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e50",
+   "text": "Jawish's team narrowed the search to a triangle south of Abu Rummaneh, then to one building. At first they suspected a pilot who lived there. His travel seemed to match the transmissions. But it wasn't him.",
+   "shots": [
+    {
+     "k": "dc_recon",
+     "w": 1,
+     "sfx": "shutter",
+     "ocean": true,
+     "ll": [
+      36.287,
+      33.518
+     ],
+     "span": [
+      0.05,
+      0.004
+     ],
+     "coords": "33°31′N 36°17′E",
+     "sensor": "SIGNALS COMPANY 134",
+     "date": "JAN 1965",
+     "boxes": [
+      {
+       "r": [
+        0.44,
+        0.44,
+        0.56,
+        0.56
+       ],
+       "at": 0.5,
+       "label": "ONE BUILDING"
+      }
+     ],
+     "label": "RECONSTRUCTION"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e51",
+   "text": "On the roof, Jawish noticed an aerial that had been put up by a professional. A cable ran from it down to an apartment on the fourth floor. The tenant was Kamel Amin Thaabet.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "ROOFTOP AERIAL",
+      "CABLE → 4TH-FLOOR APARTMENT",
+      "TENANT: KAMEL AMIN THAABET"
+     ],
+     "w": 1,
+     "left": true,
+     "sfx": "tick",
+     "credit": "As described by Said Jawish · Al Majalla"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e52",
+   "text": "To be sure, he said, he cut the power three times while the signal was on the air. Each cut showed up in the recording.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "head": [
+      "AL MAJALLA · INTERVIEW WITH SAID JAWISH"
+     ],
+     "lines": [
+      "I cut the power three times using the circuit breaker outside the apartment."
+     ],
+     "kb": [
+      [
+       1.1,
+       0.5,
+       0.3
+      ],
+      [
+       1.28,
+       0.5,
+       0.33
+      ]
+     ],
+     "w": 1,
+     "sfx": "type",
+     "credit": "Text as quoted by Al Majalla",
+     "hl": [
+      {
+       "line": 0,
+       "at": 0.2,
+       "d": 0.45
+      }
+     ],
+     "tab": "THE TRACE",
+     "cnt": 5
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e53",
+   "text": "Most accounts date the raid to January twenty-fourth, 1965. It came at seven in the morning, Jawish said, when a transmission was due. They forced the door, and went in without knocking.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "head": [
+      "JANUARY 24, 1965"
+     ],
+     "lines": [
+      "Syrian police raid the home of Damascus businessman Kamel Amin Tha'abet and arrest him on charges of espionage."
+     ],
+     "kb": [
+      [
+       1.1,
+       0.5,
+       0.3
+      ],
+      [
+       1.28,
+       0.5,
+       0.33
+      ]
+     ],
+     "w": 1,
+     "sfx": [
+      {
+       "src": "hit",
+       "at": 0.0,
+       "vol": 0.5
+      },
+      {
+       "src": "stamp",
+       "at": 0.6,
+       "vol": 0.6
+      }
+     ],
+     "credit": "Text as quoted from the Center for Israel Education timeline",
+     "hl": [
+      {
+       "line": 0,
+       "at": 0.3,
+       "d": 0.4
+      }
+     ],
+     "stamps": [
+      {
+       "text": "ARRESTED",
+       "at": 0.6,
+       "x": 0.72,
+       "y": 0.8,
+       "rot": -9
+      }
+     ],
+     "cnt": 6
+    }
+   ],
+   "tail": 0.6
+  },
+  {
+   "t": "vo",
+   "id": "e54",
+   "text": "Behind a wooden pelmet, inside a Kodak film box, they found a Morse key and a spare set. The main transmitter was in a green leather document case, with its crystals and a notebook of cipher letters.",
+   "shots": [
+    {
+     "k": "dc_files",
+     "tabs": [
+      "EVIDENCE 1 · MORSE KEY",
+      "EVIDENCE 2 · TRANSMITTER",
+      "EVIDENCE 3 · CRYSTALS",
+      "EVIDENCE 4 · CIPHER NOTEBOOK"
+     ],
+     "pick": 1,
+     "title": "SEIZED · ABU RUMMANEH · 24 JAN 1965",
+     "w": 1,
+     "sfx": "drawer"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e55",
+   "text": "Jawish said he told Cohen he was as good as dead. And he said Cohen told them he had encrypted his early messages using a French novel. The Three Musketeers.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "head": [
+      "AL MAJALLA · INTERVIEW WITH SAID JAWISH"
+     ],
+     "lines": [
+      "\"You are as good as dead now. Do you want to live?\"",
+      "He said that he had encrypted his messages using a French book called The Three Musketeers."
+     ],
+     "kb": [
+      [
+       1.1,
+       0.5,
+       0.3
+      ],
+      [
+       1.28,
+       0.5,
+       0.33
+      ]
+     ],
+     "w": 1,
+     "sfx": "type",
+     "credit": "Text as quoted by Al Majalla",
+     "hl": [
+      {
+       "line": 1,
+       "at": 0.45,
+       "d": 0.4
+      }
+     ],
+     "cnt": 7
+    }
+   ],
+   "tail": 0.8
+  },
+  {
+   "t": "vo",
+   "id": "e56",
+   "text": "In December 2022, the director of the Mossad, David Barnea, gave Israel's own verdict on how it happened. He was speaking at the opening of a new museum dedicated to Cohen, in Herzliya, north of Tel Aviv.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "ec_museum",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "credit": "Eli Cohen Museum, Herzliya · Israel Parker, PikiWiki, CC BY 2.5",
+     "loc": "Herzliya · December 2022"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e57",
+   "text": "Eli Cohen was captured, he said, because his transmissions were simply intercepted and triangulated by the enemy. Not because he sent too many. Not because headquarters pushed him. From now on, Barnea said, this is an intelligence fact.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "head": [
+      "MOSSAD DIRECTOR DAVID BARNEA",
+      "Eli Cohen Museum, Herzliya · December 12, 2022"
+     ],
+     "lines": [
+      "Eli Cohen was captured because his transmissions were simply intercepted and triangulated by the enemy.",
+      "From now on, this is an intelligence fact."
+     ],
+     "kb": [
+      [
+       1.1,
+       0.5,
+       0.3
+      ],
+      [
+       1.28,
+       0.5,
+       0.33
+      ]
+     ],
+     "w": 1.4,
+     "sfx": [
+      {
+       "src": "type",
+       "at": 0.0,
+       "vol": 0.4
+      },
+      {
+       "src": "stamp",
+       "at": 0.4,
+       "vol": 0.6
+      }
+     ],
+     "credit": "Text as quoted by Jewish News and The Jerusalem Post",
+     "hl": [
+      {
+       "line": 0,
+       "at": 0.15,
+       "d": 0.35
+      },
+      {
+       "line": 1,
+       "at": 0.65,
+       "d": 0.25
+      }
+     ],
+     "stamps": [
+      {
+       "text": "DECLASSIFIED",
+       "at": 0.4,
+       "x": 0.72,
+       "y": 0.82,
+       "rot": -7
+      }
+     ],
+     "cnt": 8
+    },
+    {
+     "k": "dc_doc",
+     "head": [
+      "MOSSAD DIRECTOR DAVID BARNEA · DECEMBER 2022"
+     ],
+     "lines": [
+      "...was not captured because he sent too many transmissions...",
+      "...because he did not act according to protocol...",
+      "...because headquarters pressured him into transmitting too frequently."
+     ],
+     "kb": [
+      [
+       1.1,
+       0.5,
+       0.3
+      ],
+      [
+       1.28,
+       0.5,
+       0.33
+      ]
+     ],
+     "w": 1,
+     "sfx": "type",
+     "credit": "Text as quoted by The Jerusalem Post, December 2022",
+     "hl": [
+      {
+       "line": 0,
+       "at": 0.1,
+       "d": 0.25
+      },
+      {
+       "line": 2,
+       "at": 0.5,
+       "d": 0.3
+      }
+     ],
+     "cnt": 9
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e58",
+   "text": "He also released the last message Cohen sent as a free man, dated January nineteenth, 1965. It reported that President Amin al-Hafiz had met the Syrian military high command, at five in the afternoon.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "LAST CABLE · JANUARY 19, 1965",
+      "AL-HAFIZ MEETS THE HIGH COMMAND · 17:00"
+     ],
+     "w": 1,
+     "credit": "As described by the Mossad · The Jerusalem Post, 2022"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e59",
+   "text": "After that, nothing. Then the news came from Damascus.",
+   "shots": [
+    {
+     "k": "black",
+     "sfx": {
+      "src": "boom1_far",
+      "vol": 0.4
+     }
+    }
+   ],
+   "tail": 1.0
+  },
+  {
+   "t": "vo",
+   "id": "e59b",
+   "text": "Even in 1965, the stories had started. Early reports from Damascus disagreed about how he had been caught. One said he had been photographed with an Egyptian general on a tour of the border. Another said the authorities had traced a transmitter to his home.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "1965 · REPORT A: A PHOTOGRAPH ON A BORDER TOUR",
+      "1965 · REPORT B: A TRANSMITTER TRACED"
+     ],
+     "w": 1,
+     "left": true,
+     "credit": "As summarized by the Jewish Telegraphic Agency, May 19, 1965"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e60",
+   "text": "In custody, Cohen was tortured. According to a Syrian account, his confession began: My name is Eliyahu Cohen, an Egyptian Jew born in Alexandria.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "head": [
+      "INTERROGATION · DAMASCUS · 1965"
+     ],
+     "lines": [
+      "My name is Eliyahu Cohen, an Egyptian Jew born in Alexandria."
+     ],
+     "kb": [
+      [
+       1.1,
+       0.5,
+       0.3
+      ],
+      [
+       1.28,
+       0.5,
+       0.33
+      ]
+     ],
+     "w": 1,
+     "sfx": [
+      {
+       "src": "type",
+       "at": 0.0,
+       "vol": 0.4
+      },
+      {
+       "src": "stamp",
+       "at": 0.6,
+       "vol": 0.6
+      }
+     ],
+     "credit": "Text as quoted by Al Majalla",
+     "hl": [
+      {
+       "line": 0,
+       "at": 0.25,
+       "d": 0.45
+      }
+     ],
+     "stamps": [
+      {
+       "text": "CONFESSION",
+       "at": 0.6,
+       "x": 0.72,
+       "y": 0.8,
+       "rot": -6
+      }
+     ],
+     "cnt": 10
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e61",
+   "text": "People who had known Kamel were questioned, and some were tried. George Seif, the information official, was sentenced to ten years of hard labor. The women Cohen had dated were all acquitted.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "GEORGE SEIF · 10 YEARS HARD LABOR",
+      "HIS WOMEN FRIENDS · ACQUITTED"
+     ],
+     "w": 1,
+     "left": true,
+     "credit": "As reported by Al Majalla"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e62",
+   "text": "His trial, before a military court, was shown on Syrian television. A Beirut newspaper, al-Hayat, reported one week's delay, because of the celebrations for the anniversary of the 1963 revolution.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "ec_hayat",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.15,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "tab": "AL-HAYAT · BEIRUT · MARCH 1965",
+     "ref": "\"Cohen's trial postponed a week because of the celebration\"",
+     "credit": "al-Hayat, 1965 · public domain · via Wikimedia Commons",
+     "cnt": 11
+    },
+    {
+     "k": "dc_print",
+     "dimg": "ec_dock",
+     "cap": "IN THE DOCK · MILITARY COURT · 1965 · COHEN FIRST LEFT",
+     "w": 1,
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.12,
+       0.5,
+       0.45
+      ]
+     ],
+     "tab": "EXHIBIT 6",
+     "rot": 1,
+     "credit": "Public domain (Syria, 1960s) · via Wikimedia Commons"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e63",
+   "text": "The court was presided over by Salah al-Dalli. A published photograph of the judges names another officer on the bench, Salim Hatum. Whether these were the same Hatoum and Dali that Israeli accounts call his friends, the sources do not make clear.",
+   "shots": [
+    {
+     "k": "dc_print",
+     "dimg": "ec_judges",
+     "cap": "THE COURT · FROM RIGHT: SALIM HATUM, SALAH AL-DHALI, M. R. AL-TAWIL, KHALED ARSLAN",
+     "w": 1,
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.12,
+       0.5,
+       0.45
+      ]
+     ],
+     "tab": "EXHIBIT 7",
+     "rot": -1.5,
+     "credit": "Public domain (Syria, 1960s) · via Wikimedia Commons"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e63b",
+   "text": "Cohen had no defense lawyer. In April 1965, a Swiss newspaper, the Tribune de Genève, protested that two French lawyers had not been allowed to see him. Any accused, whatever his crime, it wrote, may benefit from legal advice.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "head": [
+      "TRIBUNE DE GENÈVE · APRIL 1965",
+      "as reported by the Jewish Telegraphic Agency, April 13, 1965"
+     ],
+     "lines": [
+      "...two French lawyers were not permitted to see the accused during his trial.",
+      "...any accused, whatever his crime, may benefit from legal advice."
+     ],
+     "kb": [
+      [
+       1.1,
+       0.5,
+       0.3
+      ],
+      [
+       1.28,
+       0.5,
+       0.33
+      ]
+     ],
+     "w": 1,
+     "sfx": "type",
+     "credit": "Text as quoted by the JTA, April 13, 1965",
+     "hl": [
+      {
+       "line": 1,
+       "at": 0.45,
+       "d": 0.35
+      }
+     ],
+     "tab": "PRESS · 1965",
+     "cnt": 12
+    },
+    {
+     "k": "dc_doc",
+     "head": [
+      "JEWISH TELEGRAPHIC AGENCY",
+      "May 19, 1965"
+     ],
+     "lines": [
+      "...her appeals as well as requests for counsel, were rejected by the Syrian authorities..."
+     ],
+     "kb": [
+      [
+       1.1,
+       0.5,
+       0.3
+      ],
+      [
+       1.28,
+       0.5,
+       0.33
+      ]
+     ],
+     "w": 1,
+     "sfx": "type",
+     "credit": "Text as quoted in the JTA bulletin of May 19, 1965",
+     "hl": [
+      {
+       "line": 0,
+       "at": 0.3,
+       "d": 0.4
+      }
+     ],
+     "cnt": 13
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e64",
+   "text": "On May eighth, 1965, the court convicted him and sentenced him to death.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "head": [
+      "JEWISH TELEGRAPHIC AGENCY · DAILY NEWS BULLETIN",
+      "May 10, 1965"
+     ],
+     "lines": [
+      "...convicted and sentenced to death yesterday, according to Damascus dispatches."
+     ],
+     "kb": [
+      [
+       1.1,
+       0.5,
+       0.3
+      ],
+      [
+       1.28,
+       0.5,
+       0.33
+      ]
+     ],
+     "w": 1,
+     "sfx": [
+      {
+       "src": "type",
+       "at": 0.0,
+       "vol": 0.4
+      },
+      {
+       "src": "stamp",
+       "at": 0.55,
+       "vol": 0.7
+      }
+     ],
+     "credit": "Text as quoted in the JTA bulletin of May 10, 1965",
+     "hl": [
+      {
+       "line": 0,
+       "at": 0.2,
+       "d": 0.4
+      }
+     ],
+     "stamps": [
+      {
+       "text": "DEATH SENTENCE",
+       "at": 0.55,
+       "x": 0.7,
+       "y": 0.8,
+       "rot": -8
+      }
+     ],
+     "cnt": 14
+    }
+   ],
+   "tail": 1.0
+  },
+  {
+   "t": "vo",
+   "id": "e65",
+   "text": "Israel launched a campaign for his life. The foreign minister, Golda Meir, appealed to governments around the world. Pope Paul the Sixth asked for mercy. So did two European heads of state, and Argentina's vice-president. Belgium, Canada and France also tried to persuade Syria. Israel offered to exchange Syrian prisoners for him.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "ec_golda65",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.45
+      ],
+      [
+       1.2,
+       0.5,
+       0.4
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "Golda Meir, February 1965 · Moshe Pridan, GPO · public domain",
+     "lt": [
+      "Golda Meir",
+      "Foreign Minister of Israel, 1956–1966"
+     ]
+    },
+    {
+     "k": "photo",
+     "img": "ec_pope",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.4
+      ],
+      [
+       1.12,
+       0.5,
+       0.35
+      ]
+     ],
+     "w": 1,
+     "credit": "Pope Paul VI, 1965 · Bernard Gotfryd · Library of Congress, public domain"
+    }
+   ],
+   "w": 1.2
+  },
+  {
+   "t": "vo",
+   "id": "e66",
+   "text": "Nadia Cohen went to the Syrian embassy in Paris to plead for her husband. She was turned away. Syria refused every appeal.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "ec_nadia_sculpt",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.48,
+       0.42
+      ]
+     ],
+     "w": 1,
+     "credit": "\"Nadia waiting for her husband\" · Golan Heights · Shlomo Rodad, PikiWiki, CC BY 2.5"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e67",
+   "text": "Before he died, Cohen wrote to her, in Arabic. Parts of the letter have been published.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "head": [
+      "TO NADIA · MAY 1965",
+      "translated from the Arabic"
+     ],
+     "lines": [
+      "Nadia, I ask your forgiveness.",
+      "You are free to marry another man so the children don't grow up without a father.",
+      "Please, don't waste your time crying over the past. Always look to the future."
+     ],
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.3
+      ],
+      [
+       1.2,
+       0.5,
+       0.3
+      ]
+     ],
+     "w": 1,
+     "sfx": "type",
+     "credit": "Text as quoted by Ynet, May 2025",
+     "tab": "LAST LETTER",
+     "cnt": 15
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e68",
+   "text": "Nadia, I ask your forgiveness. You are free to marry another man, so the children don't grow up without a father. Please, don't waste your time crying over the past. Always look to the future.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "head": [
+      "TO NADIA · MAY 1965",
+      "translated from the Arabic"
+     ],
+     "lines": [
+      "Nadia, I ask your forgiveness.",
+      "You are free to marry another man so the children don't grow up without a father.",
+      "Please, don't waste your time crying over the past. Always look to the future."
+     ],
+     "kb": [
+      [
+       1.2,
+       0.5,
+       0.4
+      ],
+      [
+       1.35,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1.6,
+     "sfx": "page",
+     "credit": "Text as quoted by Ynet, May 2025",
+     "hl": [
+      {
+       "line": 0,
+       "at": 0.05,
+       "d": 0.2
+      },
+      {
+       "line": 1,
+       "at": 0.3,
+       "d": 0.3
+      },
+      {
+       "line": 2,
+       "at": 0.65,
+       "d": 0.3
+      }
+     ],
+     "cnt": 16
+    }
+   ],
+   "tail": 1.5
+  },
+  {
+   "t": "vo",
+   "id": "e69",
+   "text": "On May eighteenth, in Marjeh Square, the sentence was carried out. The verdict pinned to his chest was issued, it said, in the name of the Arab people of Syria.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "ec_marjeh_vdp",
+     "kb": [
+      [
+       1.2,
+       0.5,
+       0.6
+      ],
+      [
+       1.4,
+       0.5,
+       0.62
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "Willem van de Poll · Nationaal Archief, CC0"
+    },
+    {
+     "k": "dc_doc",
+     "head": [
+      "VERDICT · MILITARY COURT · DAMASCUS"
+     ],
+     "lines": [
+      "...in the name of the Arab people of Syria."
+     ],
+     "kb": [
+      [
+       1.1,
+       0.5,
+       0.3
+      ],
+      [
+       1.28,
+       0.5,
+       0.33
+      ]
+     ],
+     "w": 1,
+     "sfx": "type",
+     "credit": "Text as quoted by Al Majalla",
+     "hl": [
+      {
+       "line": 0,
+       "at": 0.3,
+       "d": 0.4
+      }
+     ],
+     "cnt": 17
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e70",
+   "text": "Israel asked, through the United Nations armistice commission, for his body. Its foreign ministry spoke of shock and outrage, and of a travesty of a trial. In parliament a government minister, Israel Galili, said: Israel and the Jewish people will long remember him. The Chief Rabbi asked that special prayers be said for him in every synagogue.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "head": [
+      "JEWISH TELEGRAPHIC AGENCY · DAILY NEWS BULLETIN",
+      "May 20, 1965"
+     ],
+     "lines": [
+      "...shock and outrage...",
+      "...travesty of a trial...",
+      "\"Israel and the Jewish people will long remember him.\""
+     ],
+     "kb": [
+      [
+       1.1,
+       0.5,
+       0.3
+      ],
+      [
+       1.28,
+       0.5,
+       0.33
+      ]
+     ],
+     "w": 1.3,
+     "sfx": "type",
+     "credit": "Text as quoted in the JTA bulletin of May 20, 1965",
+     "hl": [
+      {
+       "line": 2,
+       "at": 0.6,
+       "d": 0.35
+      }
+     ],
+     "cnt": 18
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e71",
+   "text": "The body was never returned. In 2008, a former aide to Syria's ruling family claimed it had been reburied three times, so that Israel could never find it.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "ec_herzl",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "credit": "Memorial stone, Mount Herzl · Tamar Hayardeni, attribution"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e71b",
+   "text": "Nadia Cohen never stopped asking. In 1995, on the thirtieth anniversary, she appealed to President Hafez al-Assad to return her husband's remains. To stop the pain, she said, I am ready to even go to Damascus. She said that when Assad had once been asked about the body, his reply was: What body?",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "head": [
+      "JEWISH TELEGRAPHIC AGENCY · May 21, 1995"
+     ],
+     "lines": [
+      "\"To stop the pain, I am ready to even go to Damascus.\"",
+      "...Assad had once been asked for the body and had responded: \"What body?\""
+     ],
+     "kb": [
+      [
+       1.1,
+       0.5,
+       0.3
+      ],
+      [
+       1.28,
+       0.5,
+       0.33
+      ]
+     ],
+     "w": 1,
+     "sfx": "type",
+     "credit": "Text as quoted by the JTA, May 21, 1995 · Nadia Cohen's account",
+     "hl": [
+      {
+       "line": 0,
+       "at": 0.15,
+       "d": 0.35
+      },
+      {
+       "line": 1,
+       "at": 0.6,
+       "d": 0.3
+      }
+     ],
+     "cnt": 19
+    }
+   ],
+   "tail": 1.2
+  },
+  {
+   "t": "hold",
+   "id": "ch5",
+   "dur": 5.5,
+   "chapter": "The File Comes Home",
+   "shots": [
+    {
+     "k": "dc_chapter",
+     "n": "FILE 05",
+     "title": "The File Comes Home",
+     "sfx": [
+      {
+       "src": "drawer",
+       "vol": 0.4,
+       "at": 0.05
+      },
+      {
+       "src": "boom_hit",
+       "vol": 0.45,
+       "at": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e72",
+   "text": "In Israel, Eli Cohen became more than a man. Streets and neighborhoods were named after him. A memorial stone stands for him on Mount Herzl, in the garden for soldiers who have no known grave.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "ec_trail",
+     "kb": [
+      [
+       1.2,
+       0.5,
+       0.4
+      ],
+      [
+       1.35,
+       0.5,
+       0.42
+      ]
+     ],
+     "w": 1,
+     "credit": "Avishai Teicher, PikiWiki, CC BY 2.5"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e73",
+   "text": "He was played on screen by John Shea, and later by Sacha Baron Cohen. Some of the stories were told so often that nobody asked where they came from.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "THE IMPOSSIBLE SPY · 1987",
+      "THE SPY · 2019"
+     ],
+     "w": 1,
+     "left": true
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e74",
+   "text": "Then, in July 2018, Israel announced that the Mossad had brought something back from Syria. A wristwatch.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "head": [
+      "PRIME MINISTER'S OFFICE · JULY 2018"
+     ],
+     "lines": [
+      "...in a special Mossad operation..."
+     ],
+     "kb": [
+      [
+       1.1,
+       0.5,
+       0.3
+      ],
+      [
+       1.28,
+       0.5,
+       0.33
+      ]
+     ],
+     "w": 1,
+     "sfx": "type",
+     "credit": "Text as quoted by CBS News",
+     "hl": [
+      {
+       "line": 0,
+       "at": 0.2,
+       "d": 0.4
+      }
+     ],
+     "tab": "THE WATCH",
+     "cnt": 20
+    }
+   ],
+   "tail": 0.5
+  },
+  {
+   "t": "vo",
+   "id": "e75",
+   "text": "Cohen had worn it in Damascus until his capture. The Mossad called it part of Eli Cohen's operational image. Part of the Arab identity Israel had built for him. Syria had kept it after his execution.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "head": [
+      "MOSSAD · JULY 2018"
+     ],
+     "lines": [
+      "...part of Eli Cohen's operational image."
+     ],
+     "kb": [
+      [
+       1.1,
+       0.5,
+       0.3
+      ],
+      [
+       1.28,
+       0.5,
+       0.33
+      ]
+     ],
+     "w": 1,
+     "sfx": "type",
+     "credit": "Text as quoted by Voice of America, July 2018",
+     "hl": [
+      {
+       "line": 0,
+       "at": 0.2,
+       "d": 0.4
+      }
+     ],
+     "cnt": 21
+    },
+    {
+     "k": "dc_doc",
+     "head": [
+      "PRIME MINISTER BENJAMIN NETANYAHU · JULY 2018"
+     ],
+     "lines": [
+      "I commend the fighters of the Mossad for the determined and courageous operation."
+     ],
+     "kb": [
+      [
+       1.1,
+       0.5,
+       0.3
+      ],
+      [
+       1.28,
+       0.5,
+       0.33
+      ]
+     ],
+     "w": 1,
+     "sfx": "type",
+     "credit": "Text as quoted by Voice of America, July 2018",
+     "hl": [
+      {
+       "line": 0,
+       "at": 0.25,
+       "d": 0.4
+      }
+     ],
+     "cnt": 22
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e76",
+   "text": "His widow said it had been offered for sale months before. How exactly it was obtained has never been explained. It went on display at Mossad headquarters, and then to the family.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "ec_museum_ex",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.18,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "credit": "Eli Cohen Museum, Herzliya · Israel Parker, PikiWiki, CC BY 2.5"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e77",
+   "text": "Seven years later came something much bigger.",
+   "shots": [
+    {
+     "k": "black"
+    }
+   ],
+   "tail": 0.8
+  },
+  {
+   "t": "vo",
+   "id": "e78",
+   "text": "On May eighteenth, 2025, sixty years to the day after the hanging, the Prime Minister's Office announced that the Mossad had brought to Israel the official Syrian archive on Eli Cohen.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "head": [
+      "PRIME MINISTER'S OFFICE · STATEMENT",
+      "Jerusalem · May 18, 2025"
+     ],
+     "lines": [
+      "...a covert and complex Mossad operation, in cooperation with an allied foreign intelligence service."
+     ],
+     "kb": [
+      [
+       1.1,
+       0.5,
+       0.3
+      ],
+      [
+       1.28,
+       0.5,
+       0.33
+      ]
+     ],
+     "w": 1,
+     "sfx": [
+      {
+       "src": "type",
+       "at": 0.0,
+       "vol": 0.4
+      },
+      {
+       "src": "stamp",
+       "at": 0.55,
+       "vol": 0.6
+      }
+     ],
+     "credit": "Text as quoted by Reuters / The Jerusalem Post",
+     "hl": [
+      {
+       "line": 0,
+       "at": 0.3,
+       "d": 0.4
+      }
+     ],
+     "stamps": [
+      {
+       "text": "RECEIVED",
+       "at": 0.55,
+       "x": 0.74,
+       "y": 0.8,
+       "rot": 7,
+       "col": "blue"
+      }
+     ],
+     "cnt": 23
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e79",
+   "text": "About two thousand five hundred items, the government said. Documents, photographs and personal belongings, most of them never shown in public. The whole file that Syrian intelligence had built on him after his arrest.",
+   "shots": [
+    {
+     "k": "dc_count",
+     "n": 2500,
+     "sub": "documents, photographs and personal items in the Syrian file",
+     "w": 1.3,
+     "unit": "ITEMS",
+     "pre": "≈ ",
+     "srcl": "Prime Minister's Office, May 18, 2025"
+    },
+    {
+     "k": "dc_doc",
+     "head": [
+      "CBS NEWS · MAY 18, 2025"
+     ],
+     "lines": [
+      "...worn folders stuffed with handwritten notes...",
+      "...passports and false identification documents..."
+     ],
+     "kb": [
+      [
+       1.1,
+       0.5,
+       0.3
+      ],
+      [
+       1.28,
+       0.5,
+       0.33
+      ]
+     ],
+     "w": 1,
+     "sfx": "type",
+     "credit": "Text as quoted by CBS News, describing the archive",
+     "hl": [
+      {
+       "line": 0,
+       "at": 0.2,
+       "d": 0.3
+      },
+      {
+       "line": 1,
+       "at": 0.55,
+       "d": 0.3
+      }
+     ],
+     "cnt": 24
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e80",
+   "text": "Inside were letters in his handwriting to his family. Photographs from his years undercover. His forged passports. And the keys to his apartment in Damascus, taken the day he was arrested.",
+   "shots": [
+    {
+     "k": "dc_files",
+     "tabs": [
+      "LETTERS TO HIS FAMILY",
+      "PHOTOGRAPHS",
+      "FORGED PASSPORTS",
+      "APARTMENT KEYS",
+      "HANDWRITTEN NOTES"
+     ],
+     "pick": 3,
+     "title": "THE SYRIAN FILE · ≈ 2,500 ITEMS",
+     "w": 1,
+     "sfx": "drawer"
+    },
+    {
+     "k": "dc_doc",
+     "head": [
+      "ITEMS LISTED · MAY 2025"
+     ],
+     "lines": [
+      "Handwritten letters to his family",
+      "Photographs from his years undercover",
+      "Forged passports",
+      "Keys to his Damascus apartment"
+     ],
+     "kb": [
+      [
+       1.1,
+       0.5,
+       0.3
+      ],
+      [
+       1.28,
+       0.5,
+       0.33
+      ]
+     ],
+     "w": 1,
+     "sfx": "type",
+     "credit": "List as reported by The Times of Israel, May 18, 2025",
+     "hl": [
+      {
+       "line": 3,
+       "at": 0.4,
+       "d": 0.3
+      }
+     ],
+     "cnt": 25
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e81",
+   "text": "There were handwritten notes found in his home, including tasks from the Mossad: to watch a particular person, and to gather information on Syrian army bases at Quneitra, on the Golan Heights.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "head": [
+      "ITEMS LISTED · MAY 2025"
+     ],
+     "lines": [
+      "Handwritten notes from his home",
+      "Mossad tasks: monitoring a target",
+      "Mossad tasks: intelligence on Syrian military bases in Quneitra"
+     ],
+     "kb": [
+      [
+       1.1,
+       0.5,
+       0.3
+      ],
+      [
+       1.28,
+       0.5,
+       0.33
+      ]
+     ],
+     "w": 1,
+     "sfx": "type",
+     "credit": "List as reported by The Times of Israel, May 18, 2025",
+     "hl": [
+      {
+       "line": 2,
+       "at": 0.3,
+       "d": 0.4
+      }
+     ],
+     "cnt": 26
+    },
+    {
+     "k": "photo",
+     "img": "ec_quneitra67",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.6,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "Quneitra, June 1967 · Moshe Milner, GPO · public domain",
+     "loc": "Quneitra · Golan Heights"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e82",
+   "text": "There was the original death sentence. A letter allowing the rabbi of Damascus to be with him in his final hours. And his will, written hours before he was hanged. Until then, Israel had only had a copy.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "head": [
+      "ITEMS LISTED · MAY 2025"
+     ],
+     "lines": [
+      "The original death sentence",
+      "Permission for Rabbi Nissim Andabo to accompany him",
+      "His will, written hours before the execution"
+     ],
+     "kb": [
+      [
+       1.1,
+       0.5,
+       0.3
+      ],
+      [
+       1.28,
+       0.5,
+       0.33
+      ]
+     ],
+     "w": 1,
+     "sfx": "type",
+     "credit": "List as reported by The Times of Israel and Ynet, May 2025",
+     "hl": [
+      {
+       "line": 2,
+       "at": 0.5,
+       "d": 0.35
+      }
+     ],
+     "cnt": 27
+    },
+    {
+     "k": "dc_print",
+     "dimg": "ec_rabbi",
+     "cap": "RABBI NISSIM ANDABO · MAY 1965",
+     "w": 1,
+     "kb": [
+      [
+       1.1,
+       0.5,
+       0.45
+      ],
+      [
+       1.25,
+       0.5,
+       0.42
+      ]
+     ],
+     "rot": 1,
+     "credit": "Public domain (Syria, 1960s) · via Wikimedia Commons"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e83",
+   "text": "And there was a thick orange folder, labelled Nadia Cohen. Syrian intelligence had kept a file on his wife, too. On every letter she sent to world leaders, and to the Syrian president, begging for his life.",
+   "shots": [
+    {
+     "k": "dc_files",
+     "tabs": [
+      "LETTERS",
+      "PHOTOGRAPHS",
+      "PASSPORTS",
+      "KEYS",
+      "\"NADIA COHEN\""
+     ],
+     "pick": 4,
+     "title": "THE SYRIAN FILE · THE ORANGE FOLDER",
+     "w": 1,
+     "sfx": "drawer"
+    }
+   ],
+   "tail": 0.8
+  },
+  {
+   "t": "vo",
+   "id": "e84",
+   "text": "Netanyahu and the Mossad director showed some of the items to Nadia Cohen. Eli is an Israeli legend, Netanyahu said. He's the greatest agent Israeli intelligence has had in the years the state existed.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "head": [
+      "PRIME MINISTER BENJAMIN NETANYAHU · MAY 18, 2025"
+     ],
+     "lines": [
+      "Eli is an Israeli legend. He's the greatest agent Israeli intelligence has had in the years the state existed."
+     ],
+     "kb": [
+      [
+       1.1,
+       0.5,
+       0.3
+      ],
+      [
+       1.28,
+       0.5,
+       0.33
+      ]
+     ],
+     "w": 1,
+     "sfx": "type",
+     "credit": "Text as quoted by CBS News, May 2025",
+     "hl": [
+      {
+       "line": 0,
+       "at": 0.3,
+       "d": 0.4
+      }
+     ],
+     "cnt": 28
+    },
+    {
+     "k": "dc_doc",
+     "head": [
+      "PRIME MINISTER BENJAMIN NETANYAHU · STATEMENT · MAY 18, 2025"
+     ],
+     "lines": [
+      "...will educate generations, and expresses our tireless commitment to returning all of our missing persons."
+     ],
+     "kb": [
+      [
+       1.1,
+       0.5,
+       0.3
+      ],
+      [
+       1.28,
+       0.5,
+       0.33
+      ]
+     ],
+     "w": 1,
+     "sfx": "type",
+     "credit": "Text as quoted by The Times of Israel",
+     "hl": [
+      {
+       "line": 0,
+       "at": 0.3,
+       "d": 0.4
+      }
+     ],
+     "cnt": 29
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e85",
+   "text": "How the archive got out is still not settled. Israel has said only that it was a covert operation, with a partner service it did not name. Reuters, citing three sources, reported that Syria's new leadership approved the handover, after the fall of the Assad government in December 2024.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "head": [
+      "REUTERS · MAY 2025",
+      "as reported by The Jerusalem Post"
+     ],
+     "lines": [
+      "...in a bid to ease Israeli hostility and show goodwill to US President Donald Trump."
+     ],
+     "kb": [
+      [
+       1.1,
+       0.5,
+       0.3
+      ],
+      [
+       1.28,
+       0.5,
+       0.33
+      ]
+     ],
+     "w": 1,
+     "sfx": [
+      {
+       "src": "type",
+       "at": 0.0,
+       "vol": 0.4
+      },
+      {
+       "src": "stamp",
+       "at": 0.6,
+       "vol": 0.6
+      }
+     ],
+     "credit": "Text as quoted by The Jerusalem Post, citing Reuters",
+     "hl": [
+      {
+       "line": 0,
+       "at": 0.3,
+       "d": 0.4
+      }
+     ],
+     "stamps": [
+      {
+       "text": "UNCONFIRMED",
+       "at": 0.6,
+       "x": 0.72,
+       "y": 0.8,
+       "rot": -8
+      }
+     ],
+     "cnt": 30
+    }
+   ],
+   "w": 1.3
+  },
+  {
+   "t": "vo",
+   "id": "e86",
+   "text": "According to a Syrian security source quoted in that report, the file had been found in a state security building, after the old government fell. Israel has not confirmed that account.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "ec_iss_damascus",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.25,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "credit": "Damascus from the ISS, 2013 · NASA, public domain"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e87",
+   "text": "The Mossad said the archive was another step toward one goal. Finding where Eli Cohen is buried. For decades, the government said, it had worked to find every piece of information about him, to shed light on his fate. His body has still not been returned.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "head": [
+      "MOSSAD DIRECTOR DAVID BARNEA · MAY 18, 2025"
+     ],
+     "lines": [
+      "...another step in advancing the investigation to locate the burial place of our man in Damascus."
+     ],
+     "kb": [
+      [
+       1.1,
+       0.5,
+       0.3
+      ],
+      [
+       1.28,
+       0.5,
+       0.33
+      ]
+     ],
+     "w": 1,
+     "sfx": "type",
+     "credit": "Text as quoted by The Times of Israel",
+     "hl": [
+      {
+       "line": 0,
+       "at": 0.3,
+       "d": 0.45
+      }
+     ],
+     "cnt": 31
+    },
+    {
+     "k": "dc_doc",
+     "head": [
+      "PRIME MINISTER'S OFFICE · MAY 18, 2025"
+     ],
+     "lines": [
+      "...to locate every piece of information about Eli Cohen in an attempt to shed light on his fate and burial place."
+     ],
+     "kb": [
+      [
+       1.1,
+       0.5,
+       0.3
+      ],
+      [
+       1.28,
+       0.5,
+       0.33
+      ]
+     ],
+     "w": 1,
+     "sfx": "type",
+     "credit": "Text as quoted by The Times of Israel",
+     "hl": [
+      {
+       "line": 0,
+       "at": 0.3,
+       "d": 0.4
+      }
+     ],
+     "cnt": 32
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e88",
+   "text": "Sixty years on, the file tells the story from the other side. Not the legend that Israel told about him, but what the men who caught him wrote down. What they searched. What they seized. And what they kept, down to the letters of his wife.",
+   "shots": [
+    {
+     "k": "dc_print",
+     "dimg": "ec_dock",
+     "cap": "THE DOCK · DAMASCUS · 1965",
+     "w": 1,
+     "kb": [
+      [
+       1.3,
+       0.2,
+       0.4
+      ],
+      [
+       1.5,
+       0.18,
+       0.38
+      ]
+     ],
+     "rot": -1,
+     "credit": "Public domain (Syria, 1960s) · via Wikimedia Commons"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e89",
+   "text": "In Marjeh Square, traffic still circles the old column. For six hours one morning in 1965, a man with two names was left there for the whole city to see. Only one of those names was ever real.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "ec_marjeh_vdp",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.25,
+       0.5,
+       0.55
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "Willem van de Poll · Nationaal Archief, CC0"
+    }
+   ],
+   "tail": 2.5
+  },
+  {
+   "t": "hold",
+   "id": "end",
+   "dur": 9.0,
+   "shots": [
+    {
+     "k": "end",
+     "lines": [
+      "THE DAMASCUS FILE",
+      "Documents quoted: Jewish Telegraphic Agency bulletins (May 1965) · Israeli Prime Minister's Office and Mossad statements (2018, 2022, 2025) · Al Majalla (interviews with Said Jawish) · Reuters · Ynet · The Times of Israel",
+      "Photographs: public domain (Israel, Syria, NASA, Library of Congress, GPO) and Wikimedia Commons / PikiWiki contributors · Fortepan (CC BY-SA 3.0) · Nationaal Archief (CC0)",
+      "Music: Kevin MacLeod (incompetech.com), CC BY 3.0 · Sources for every fact are listed in the description"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "hold",
+   "id": "brand",
+   "dur": 6.0,
+   "shots": [
+    {
+     "k": "brand",
+     "sub": "Secret cases. Hidden truths.",
+     "sfx": [
+      {
+       "src": "boom1_far",
+       "vol": 0.35,
+       "at": 0.3
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "music": [
+  {
+   "at": "open",
+   "until": "e03",
+   "src": "mu_drone_d",
+   "vol": 0.5,
+   "fin": 30
+  },
+  {
+   "at": "e03",
+   "until": "declass",
+   "src": "mu_gathering_darkness",
+   "vol": 0.28,
+   "fin": 20
+  },
+  {
+   "at": "declass",
+   "until": "ch1",
+   "src": "mu_lightless_dawn",
+   "vol": 0.5,
+   "fin": 10
+  },
+  {
+   "at": "e09",
+   "until": "e16",
+   "src": "mu_echoes_of_time",
+   "vol": 0.24
+  },
+  {
+   "at": "e16",
+   "until": "ch2",
+   "src": "mu_interloper",
+   "vol": 0.26
+  },
+  {
+   "at": "e20",
+   "until": "e27",
+   "src": "mu_dark_walk",
+   "vol": 0.24
+  },
+  {
+   "at": "e27",
+   "until": "ch3",
+   "src": "mu_long_note_two",
+   "vol": 0.26
+  },
+  {
+   "at": "e30",
+   "until": "e37",
+   "src": "mu_ossuary_air",
+   "vol": 0.24
+  },
+  {
+   "at": "e37",
+   "until": "e44",
+   "src": "mu_darkest_child",
+   "vol": 0.24
+  },
+  {
+   "at": "e45",
+   "until": "ch4",
+   "src": "mu_long_note_three",
+   "vol": 0.26
+  },
+  {
+   "at": "e46",
+   "until": "e53",
+   "src": "mu_phantom_from_space",
+   "vol": 0.24
+  },
+  {
+   "at": "e53",
+   "until": "e59",
+   "src": "mu_ossuary_turn",
+   "vol": 0.24
+  },
+  {
+   "at": "e60",
+   "until": "e67",
+   "src": "mu_dark_fog",
+   "vol": 0.22
+  },
+  {
+   "at": "e67",
+   "until": "ch5",
+   "src": "mu_heartbreaking",
+   "vol": 0.28
+  },
+  {
+   "at": "e72",
+   "until": "e78",
+   "src": "mu_echoes_of_time",
+   "vol": 0.22
+  },
+  {
+   "at": "e78",
+   "until": "e86",
+   "src": "mu_interloper",
+   "vol": 0.24
+  },
+  {
+   "at": "e86",
+   "until": "brand",
+   "src": "mu_lightless_dawn",
+   "vol": 0.32,
+   "uoff": 5
+  }
+ ],
+ "sfx": [
+  {
+   "at": "e05",
+   "src": "subhum",
+   "vol": 0.22
+  },
+  {
+   "at": "e49",
+   "src": "subhum",
+   "vol": 0.25
+  }
+ ],
+ "credits": {},
+ "docs_total": 32,
+ "case": "ELI COHEN",
+ "style": "declassified"
+}

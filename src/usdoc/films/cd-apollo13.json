@@ -1,0 +1,4986 @@
+{
+ "id": "cd-apollo13",
+ "title": "THE LIFEBOAT",
+ "voice": {
+  "ref": "fd176117735446968cca7911ee4da42b",
+  "speed": 1.0,
+  "name": "DEEP STORY (fish.audio library voice)"
+ },
+ "seq": [
+  {
+   "t": "hold",
+   "id": "open",
+   "dur": 4.5,
+   "shots": [
+    {
+     "k": "clip",
+     "v": "v_houston",
+     "ss": 467,
+     "w": 1,
+     "credit": "NASA film “Houston, We've Got a Problem” (1970) · National Archives · Earth from Apollo 13",
+     "bid": "open"
+    },
+    {
+     "k": "type",
+     "lines": [
+      "APRIL 13, 1970 · 9:06 P.M. HOUSTON TIME",
+      "APOLLO 13 · 200,000 MILES FROM EARTH"
+     ],
+     "w": 1,
+     "sfx": [
+      {
+       "src": "subhum",
+       "vol": 0.3
+      }
+     ],
+     "bid": "open"
+    }
+   ],
+   "chapter": "Cold open"
+  },
+  {
+   "t": "vo",
+   "id": "c01",
+   "text": "Fifty-five hours and fifty-three minutes into the flight of Apollo 13, the capsule communicator in Houston, Jack Lousma, radioed up one more item. A routine chore. Stir up the cryo tanks.",
+   "shots": [
+    {
+     "k": "clip",
+     "v": "v_houston",
+     "ss": 2,
+     "w": 1,
+     "credit": "NASA film “Houston, We've Got a Problem” (1970) · National Archives · Mission Control, Houston",
+     "bid": "c01"
+    },
+    {
+     "k": "photo",
+     "img": "p_mocr",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.62,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "credit": "NASA / Johnson Space Center · Mission Operations Control Room during Apollo 13",
+     "bid": "c01"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c02",
+   "text": "Command module pilot Jack Swigert flipped the switches. Deep inside the service module, two small fans began to turn in oxygen tank number two. On the ground, the telemetry showed the pressure in that tank starting to climb.",
+   "shots": [
+    {
+     "k": "gauge",
+     "head": "Service module · oxygen tank 2",
+     "sub": "Fans on at 55:53:20 GET · pressure climbs",
+     "items": [
+      {
+       "label": "O2 tank 2 pressure",
+       "v0": 887,
+       "v1": 1008,
+       "unit": " psia",
+       "min": 0,
+       "max": 1100,
+       "danger": 1000
+      }
+     ],
+     "w": 1,
+     "src": "Report of Apollo 13 Review Board, 1970",
+     "bid": "c02"
+    },
+    {
+     "k": "clip",
+     "v": "v_houston",
+     "ss": 1384,
+     "w": 1,
+     "credit": "NASA film “Houston, We've Got a Problem” (1970) · National Archives",
+     "label": "Reconstruction",
+     "rate": 0.6,
+     "bid": "c02"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c03",
+   "text": "Ninety-three seconds after the fans came on, the crew heard a bang.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "55:54:53"
+     ],
+     "w": 1,
+     "sfx": [
+      {
+       "src": "boom_hit",
+       "vol": 0.6,
+       "at": 0.45
+      }
+     ],
+     "bid": "c03"
+    }
+   ],
+   "tail": 1.2
+  },
+  {
+   "t": "sync",
+   "id": "s01",
+   "v": "a_problem",
+   "a": 25.8,
+   "b": 52.6,
+   "shots": [
+    {
+     "k": "tape",
+     "head": "AUDIO · AIR-TO-GROUND",
+     "sub": "Apollo 13 · April 13, 1970 · 55:55 GET",
+     "caps": [
+      [
+       0.7,
+       3.3,
+       "Okay, Houston, we've had a problem here.",
+       "SWIGERT"
+      ],
+      [
+       9.6,
+       11.6,
+       "This is Houston. Say again, please.",
+       "LOUSMA (CAPCOM)"
+      ],
+      [
+       16.2,
+       22.4,
+       "Houston, we've had a problem. We've had a Main B Bus Undervolt.",
+       "LOVELL"
+      ],
+      [
+       23.2,
+       26.2,
+       "Roger. Main B Undervolt.",
+       "LOUSMA"
+      ]
+     ],
+     "w": 1,
+     "who": "NASA air-to-ground & flight director loop · via Apollo Flight Journal",
+     "sfx": [
+      {
+       "src": "tapehiss",
+       "vol": 0.16
+      }
+     ],
+     "bid": "s01"
+    }
+   ],
+   "tail": 0.5
+  },
+  {
+   "t": "vo",
+   "id": "c04",
+   "text": "A master alarm. One of the two main power circuits losing its voltage. Readings that made no sense. On the flight director's loop, the first guess was instruments. An instrumentation problem, not a spacecraft problem.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "p_mcc_o2",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.45
+      ],
+      [
+       1.2,
+       0.45,
+       0.4
+      ]
+     ],
+     "w": 1,
+     "credit": "NASA / Johnson Space Center · Mission Control during the oxygen cell failure",
+     "bid": "c04"
+    },
+    {
+     "k": "clip",
+     "v": "v_houston",
+     "ss": 182,
+     "w": 1,
+     "credit": "NASA film “Houston, We've Got a Problem” (1970) · National Archives",
+     "bid": "c04"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c05",
+   "text": "It was not the instruments. Within three hours, the ship the crew had flown from Earth would be almost dead. Its oxygen was leaking into space, and its fuel cells, the power plant for the whole spacecraft, were shutting down one after another. Apollo 13 was still a day from the Moon, and nearly four days from home.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "p_sm_8500",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.5,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "credit": "NASA · the service module, photographed by the crew on April 17",
+     "grade": "none",
+     "bid": "c05"
+    },
+    {
+     "k": "clip",
+     "v": "v_houston",
+     "ss": 272,
+     "w": 1,
+     "credit": "NASA film “Houston, We've Got a Problem” (1970) · National Archives",
+     "bid": "c05"
+    },
+    {
+     "k": "photo",
+     "img": "p_earth_8725",
+     "kb": [
+      [
+       1.1,
+       0.5,
+       0.5
+      ],
+      [
+       1.5,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "credit": "NASA · AS13-60-8725",
+     "bid": "c05"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c06",
+   "text": "Their only refuge was the lunar module, Aquarius. A lander built to keep two men alive for about two days on the Moon. Could it keep three men alive for four?",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "p_lm_8562",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.3,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "credit": "NASA · Aquarius, AS13-59-8562",
+     "bid": "c06"
+    }
+   ],
+   "tail": 1.0
+  },
+  {
+   "t": "hold",
+   "id": "ident",
+   "dur": 3.0,
+   "shots": [
+    {
+     "k": "cdopen",
+     "n": 5,
+     "sub": null,
+     "sfx": [
+      {
+       "src": "tick",
+       "vol": 0.3
+      },
+      {
+       "src": "tick",
+       "vol": 0.3,
+       "at": 0.27
+      },
+      {
+       "src": "tick",
+       "vol": 0.3,
+       "at": 0.54
+      },
+      {
+       "src": "tick",
+       "vol": 0.3,
+       "at": 0.81
+      },
+      {
+       "src": "tick",
+       "vol": 0.3,
+       "at": 1.08
+      },
+      {
+       "src": "boom_hit",
+       "vol": 0.5,
+       "at": 1.4
+      }
+     ],
+     "bid": "ident"
+    }
+   ]
+  },
+  {
+   "t": "hold",
+   "id": "title",
+   "dur": 7.0,
+   "shots": [
+    {
+     "k": "title",
+     "title": "THE LIFEBOAT",
+     "sub": "Apollo 13 · eighty-seven hours to get home",
+     "sfx": [
+      {
+       "src": "boom_hit",
+       "vol": 0.6,
+       "at": 0.3
+      },
+      {
+       "src": "riser",
+       "vol": 0.25,
+       "at": 0
+      }
+     ],
+     "bid": "title"
+    }
+   ]
+  },
+  {
+   "t": "hold",
+   "id": "ch1",
+   "dur": 5.5,
+   "shots": [
+    {
+     "k": "card",
+     "kicker": "Chapter One",
+     "title": "The Tank",
+     "sfx": [
+      {
+       "src": "boom_hit",
+       "vol": 0.5,
+       "at": 0.2
+      }
+     ],
+     "bid": "ch1"
+    }
+   ],
+   "chapter": "The Tank"
+  },
+  {
+   "t": "vo",
+   "id": "b01",
+   "text": "To understand what failed, you have to go back years before the launch. Because the tank that burst had a history. The Review Board that investigated the accident, chaired by NASA's Edgar Cortright, spent about seven weeks reconstructing it.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "d_rb@1",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.4
+      ],
+      [
+       1.3,
+       0.5,
+       0.38
+      ]
+     ],
+     "hl": [],
+     "w": 1,
+     "sfx": "page",
+     "credit": "NASA · Report of Apollo 13 Review Board, 1970",
+     "bid": "b01"
+    },
+    {
+     "k": "photo",
+     "img": "p_tanktest",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.25,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "NASA · Review Board oxygen tank fire test (S70-41984)",
+     "bid": "b01"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "b02",
+   "text": "Apollo's oxygen tanks were built by Beech Aircraft, for North American Rockwell, the company that built the service module. Inside each tank were heaters and fans. And on the heaters, thermostatic switches, meant to cut the power before the tank got too hot.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "p_tank14",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.3,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "credit": "NASA · CSM oxygen tank, as redesigned for Apollo 14 (S71-16745)",
+     "label": "Representative footage",
+     "bid": "b02"
+    },
+    {
+     "k": "doc",
+     "head": [
+      "OXYGEN TANK NO. 2 · SERIAL HISTORY",
+      "per the Review Board, 1970"
+     ],
+     "lines": [
+      "BUILDER:        BEECH AIRCRAFT CORP.",
+      "CUSTOMER:       NORTH AMERICAN ROCKWELL",
+      "CONTENTS:       LIQUID OXYGEN, ~1,000 PSIA",
+      "INSIDE:         2 HEATERS · 2 FANS",
+      "PROTECTION:     2 THERMOSTATIC SWITCHES"
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "line": 3,
+       "at": 0.4,
+       "d": 0.08
+      },
+      {
+       "line": 4,
+       "at": 0.6,
+       "d": 0.1
+      }
+     ],
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.35
+      ],
+      [
+       1.2,
+       0.5,
+       0.4
+      ]
+     ],
+     "credit": "Summary card · source: Report of Apollo 13 Review Board, 1970",
+     "bid": "b02"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "b03",
+   "text": "The original specifications, from 1962, called for those heaters to run on the spacecraft's twenty-eight volts. In 1965, North American revised them, so the heaters could also run on sixty-five volts from ground equipment at the Cape, to pressurize the tanks faster. Beech never changed the switches to match.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "d_rb@175",
+     "kb": [
+      [
+       1.0,
+       0.45,
+       0.45
+      ],
+      [
+       1.55,
+       0.42,
+       0.57
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.17,
+        0.532,
+        0.52,
+        0.556
+       ],
+       "at": 0.15,
+       "d": 0.1
+      },
+      {
+       "r": [
+        0.29,
+        0.562,
+        0.715,
+        0.587
+       ],
+       "at": 0.32999999999999996,
+       "d": 0.1
+      },
+      {
+       "r": [
+        0.515,
+        0.592,
+        0.765,
+        0.617
+       ],
+       "at": 0.51,
+       "d": 0.1
+      },
+      {
+       "r": [
+        0.085,
+        0.607,
+        0.21,
+        0.632
+       ],
+       "at": 0.6900000000000001,
+       "d": 0.1
+      }
+     ],
+     "w": 1.4,
+     "sfx": "page",
+     "credit": "NASA · Report of Apollo 13 Review Board, 1970, page 5-2",
+     "bid": "b03"
+    },
+    {
+     "k": "stat",
+     "sub": "volts on the pad · the switches were never changed",
+     "w": 1,
+     "n": 65,
+     "pre": "28 → ",
+     "red": true,
+     "srcl": "Report of Apollo 13 Review Board, 1970",
+     "bid": "b03"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "b04",
+   "text": "Nobody caught it. Not NASA, not North American, not Beech. The board's verdict was blunt. It was a serious oversight, in which all parties shared.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "d_rb@175",
+     "kb": [
+      [
+       1.3,
+       0.45,
+       0.68
+      ],
+      [
+       1.6,
+       0.42,
+       0.72
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.535,
+        0.7,
+        0.79,
+        0.725
+       ],
+       "at": 0.3,
+       "d": 0.1
+      },
+      {
+       "r": [
+        0.08,
+        0.712,
+        0.36,
+        0.737
+       ],
+       "at": 0.5,
+       "d": 0.1
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "NASA · Report of Apollo 13 Review Board, 1970, page 5-2",
+     "bid": "b04"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "b05",
+   "text": "The next link came in October 1968, at North American's plant. The shelf holding the oxygen tanks was being lifted out of the service module meant for Apollo 10. One bolt had been left in. The lifting fixture broke, and the shelf dropped about two inches.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "OCTOBER 21, 1968",
+      "NORTH AMERICAN ROCKWELL · SERVICE MODULE 106"
+     ],
+     "w": 1,
+     "sfx": [
+      {
+       "src": "hit",
+       "vol": 0.3,
+       "at": 0.5
+      }
+     ],
+     "bid": "b05"
+    },
+    {
+     "k": "profile",
+     "view": [
+      -10,
+      -2,
+      30,
+      16
+     ],
+     "w": 1,
+     "tilt": 8,
+     "bg": "dark",
+     "head": "Oxygen shelf removal · Oct 21, 1968",
+     "tag": "Reconstruction",
+     "polys": [
+      {
+       "pts": [
+        [
+         0,
+         0
+        ],
+        [
+         20,
+         0
+        ],
+        [
+         20,
+         10
+        ],
+        [
+         0,
+         10
+        ]
+       ],
+       "fill": "#2a2d33",
+       "stroke": "dim",
+       "at": 0.0
+      },
+      {
+       "pts": [
+        [
+         3,
+         5.2
+        ],
+        [
+         17,
+         5.2
+        ],
+        [
+         17,
+         6
+        ],
+        [
+         3,
+         6
+        ]
+       ],
+       "fill": "metal",
+       "stroke": "dim",
+       "at": 0.05,
+       "rise": [
+        6,
+        5.2
+       ],
+       "rat": 0.55,
+       "rd": 0.08
+      }
+     ],
+     "paths": [
+      {
+       "pts": [
+        [
+         10,
+         6
+        ],
+        [
+         10,
+         15
+        ]
+       ],
+       "col": "amber",
+       "w": 3,
+       "at": 0.1,
+       "d": 0.3
+      },
+      {
+       "pts": [
+        [
+         16,
+         6
+        ],
+        [
+         16,
+         4
+        ]
+       ],
+       "col": "red",
+       "w": 3,
+       "at": 0.45,
+       "d": 0.05
+      }
+     ],
+     "pins": [
+      {
+       "p": [
+        10,
+        15
+       ],
+       "name": "Lifting fixture",
+       "at": 0.12
+      },
+      {
+       "p": [
+        16,
+        4
+       ],
+       "name": "One bolt left in",
+       "at": 0.45,
+       "col": "red",
+       "side": "l"
+      },
+      {
+       "p": [
+        3,
+        5.2
+       ],
+       "name": "Shelf drops ~2 in",
+       "sub": "tank no. 2 aboard",
+       "at": 0.6,
+       "col": "red",
+       "side": "l"
+      }
+     ],
+     "src": "Schematic, not to scale · Report of Apollo 13 Review Board, 1970",
+     "bid": "b05"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "b06",
+   "text": "The tank was checked, and nothing obvious was found. The shelf went into a different spacecraft instead, service module one-oh-nine. That ship would fly as Apollo 13. But the Review Board concluded that the jolt had probably knocked a loose fill tube out of place inside the tank.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "p_pad_dusk",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.55
+      ],
+      [
+       1.2,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "credit": "NASA · Apollo 13 on the pad",
+     "bid": "b06"
+    },
+    {
+     "k": "doc",
+     "img": "d_rb@175",
+     "kb": [
+      [
+       1.0,
+       0.45,
+       0.12
+      ],
+      [
+       1.5,
+       0.45,
+       0.12
+      ]
+     ],
+     "hl": [],
+     "w": 1,
+     "sfx": "page",
+     "credit": "NASA · Report of Apollo 13 Review Board, 1970, finding c",
+     "bid": "b06"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "b07",
+   "text": "That mattered in March 1970. After the countdown demonstration test at Kennedy, tank two would not empty the normal way. It stuck at about ninety-two percent. So on March twenty-seventh, technicians tried something new. They boiled the oxygen off with the tank's own heaters, on sixty-five volts, for about eight hours.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "MARCH 27, 1970",
+      "LAUNCH COMPLEX 39A · DETANKING OXYGEN TANK NO. 2"
+     ],
+     "w": 1,
+     "bid": "b07"
+    },
+    {
+     "k": "gauge",
+     "head": "Oxygen tank no. 2 · detanking",
+     "sub": "Normal detanking failed · heaters used to boil the oxygen off",
+     "items": [
+      {
+       "label": "Tank 2 quantity",
+       "v0": 92,
+       "v1": 0,
+       "unit": "%",
+       "min": 0,
+       "max": 100,
+       "danger": 10,
+       "below": true,
+       "d": 0.8
+      },
+      {
+       "label": "Heaters on",
+       "v0": 0,
+       "v1": 8,
+       "unit": " h",
+       "min": 0,
+       "max": 10,
+       "style": "tank",
+       "d": 0.8
+      }
+     ],
+     "w": 1,
+     "src": "Report of Apollo 13 Review Board, 1970",
+     "bid": "b07"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "b08",
+   "text": "The switches were supposed to open at eighty degrees Fahrenheit. When they finally tried to open, the sixty-five volts arced across them and welded them shut. The heaters never switched off. Tests later showed the heater tube may have reached about a thousand degrees in spots. Hot enough to damage the Teflon insulation on the wires to the fans.",
+   "shots": [
+    {
+     "k": "gauge",
+     "head": "Heater tube temperature (estimated)",
+     "sub": "Thermostatic switches welded shut",
+     "items": [
+      {
+       "label": "Heater tube",
+       "v0": 80,
+       "v1": 1000,
+       "unit": " °F",
+       "min": 0,
+       "max": 1100,
+       "danger": 80,
+       "note": "switch rated to open at 80 °F"
+      }
+     ],
+     "w": 1,
+     "src": "Report of Apollo 13 Review Board, 1970",
+     "label": "Reconstruction",
+     "bid": "b08"
+    },
+    {
+     "k": "doc",
+     "img": "d_rb@176",
+     "kb": [
+      [
+       1.2,
+       0.5,
+       0.12
+      ],
+      [
+       1.5,
+       0.52,
+       0.11
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.425,
+        0.09,
+        0.677,
+        0.115
+       ],
+       "at": 0.3,
+       "d": 0.1
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "NASA · Report of Apollo 13 Review Board, 1970, page 5-3",
+     "bid": "b08"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "b09",
+   "text": "Many of the officials who reviewed the work never knew the heaters had run that long. From that day on, the Review Board wrote, tank two was in a hazardous condition. Two weeks later, it was filled with liquid oxygen on the launch pad.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "d_rb@176",
+     "kb": [
+      [
+       1.1,
+       0.5,
+       0.22
+      ],
+      [
+       1.4,
+       0.5,
+       0.26
+      ]
+     ],
+     "hl": [],
+     "w": 1,
+     "sfx": "page",
+     "credit": "NASA · Report of Apollo 13 Review Board, 1970",
+     "bid": "b09"
+    },
+    {
+     "k": "photo",
+     "img": "p_pad_dusk",
+     "kb": [
+      [
+       1.2,
+       0.5,
+       0.5
+      ],
+      [
+       1.4,
+       0.52,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "credit": "NASA",
+     "bid": "b09"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "b10",
+   "text": "There was one more change, and this one was public. About a week before launch, the crew learned they had been exposed to German measles, through the backup crew. Command module pilot Ken Mattingly had no immunity.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "p_crew_orig",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.45
+      ],
+      [
+       1.2,
+       0.5,
+       0.42
+      ]
+     ],
+     "w": 1,
+     "credit": "NASA · the original prime crew: Lovell, Mattingly, Haise (S69-62224)",
+     "lt": [
+      "Thomas K. “Ken” Mattingly II",
+      "Command module pilot, removed April 9, 1970"
+     ],
+     "bid": "b10"
+    },
+    {
+     "k": "photo",
+     "img": "p_tkm_egress",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.4
+      ],
+      [
+       1.2,
+       0.5,
+       0.35
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "NASA · Mattingly in water egress training",
+     "bid": "b10"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "b11",
+   "text": "On the eve of the launch, NASA took him off the flight. His backup, Jack Swigert, got the seat. Mattingly never did come down with the measles. He would end up helping to bring his crew home from the ground.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "p_crew_actual",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.45
+      ],
+      [
+       1.2,
+       0.5,
+       0.4
+      ]
+     ],
+     "w": 1,
+     "credit": "NASA · the crew that flew: Lovell, Swigert, Haise (GPN-2000-001167)",
+     "lt": [
+      "Lovell · Swigert · Haise",
+      "Apollo 13 as flown"
+     ],
+     "bid": "b11"
+    },
+    {
+     "k": "photo",
+     "img": "p_crew_suit",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.18,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "credit": "NASA · the crew before launch (S70-34767)",
+     "bid": "b11"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "b12",
+   "text": "April eleventh, 1970. At thirteen minutes past two in the afternoon, Eastern time, Apollo 13 lifted off from Launch Complex 39A. The commander, Jim Lovell, was making his fourth flight. Fred Haise and Jack Swigert, their first.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "p_launch",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.25,
+       0.5,
+       0.35
+      ]
+     ],
+     "w": 1,
+     "credit": "NASA · launch, April 11, 1970 (S70-34852)",
+     "bid": "b12"
+    },
+    {
+     "k": "clip",
+     "v": "v_houston",
+     "ss": 167,
+     "w": 1,
+     "credit": "NASA film “Houston, We've Got a Problem” (1970) · National Archives",
+     "bid": "b12"
+    },
+    {
+     "k": "clip",
+     "v": "v_houston",
+     "ss": 212,
+     "w": 1,
+     "credit": "NASA film “Houston, We've Got a Problem” (1970) · National Archives",
+     "bid": "b12"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "b13",
+   "text": "On the way up, the center engine of the second stage shut down more than two minutes early, after violent oscillations. The other engines burned longer to make up for it. It was the first scare of the flight.",
+   "shots": [
+    {
+     "k": "clip",
+     "v": "v_houston",
+     "ss": 197,
+     "w": 1,
+     "credit": "NASA film “Houston, We've Got a Problem” (1970) · National Archives",
+     "bid": "b13"
+    },
+    {
+     "k": "stat",
+     "sub": "seconds early · S-II center engine cutoff",
+     "w": 1,
+     "n": 132,
+     "srcl": "Apollo 13 Mission Report MSC-02680",
+     "bid": "b13"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "b14",
+   "text": "Less than three hours after launch, the third stage sent them toward the Moon. At thirty hours, they fired the service module engine to leave the free-return path, the course that would have swung them around the Moon and home without another burn. Now they were aimed at a landing at Fra Mauro.",
+   "shots": [
+    {
+     "k": "clip",
+     "v": "v_houston",
+     "ss": 242,
+     "w": 1,
+     "credit": "NASA film “Houston, We've Got a Problem” (1970) · National Archives · Aquarius in the adapter",
+     "bid": "b14"
+    },
+    {
+     "k": "profile",
+     "view": [
+      -60,
+      -40,
+      260,
+      40
+     ],
+     "w": 1,
+     "bg": "space",
+     "head": "Leaving free return · 30:40 GET",
+     "tag": "Reconstruction",
+     "circles": [
+      {
+       "c": [
+        0,
+        0
+       ],
+       "r": 6,
+       "kind": "earth",
+       "name": "Earth"
+      },
+      {
+       "c": [
+        230,
+        0
+       ],
+       "r": 2,
+       "kind": "moon",
+       "name": "Moon",
+       "at": 0.05
+      }
+     ],
+     "paths": [
+      {
+       "pts": [
+        [
+         6,
+         2
+        ],
+        [
+         60,
+         12
+        ],
+        [
+         130,
+         17
+        ],
+        [
+         190,
+         13
+        ],
+        [
+         222,
+         6
+        ],
+        [
+         222,
+         6
+        ],
+        [
+         231,
+         5
+        ],
+        [
+         236,
+         0
+        ],
+        [
+         233,
+         -4.5
+        ],
+        [
+         225,
+         -5.5
+        ],
+        [
+         225,
+         -5.5
+        ],
+        [
+         190,
+         -12
+        ],
+        [
+         120,
+         -16
+        ],
+        [
+         60,
+         -12
+        ],
+        [
+         6,
+         -2
+        ]
+       ],
+       "col": "dim",
+       "w": 2,
+       "at": 0.05,
+       "d": 0.4,
+       "dash": "6 6"
+      },
+      {
+       "pts": [
+        [
+         6,
+         2
+        ],
+        [
+         60,
+         12
+        ],
+        [
+         130,
+         17
+        ],
+        [
+         190,
+         13
+        ],
+        [
+         222,
+         6
+        ],
+        [
+         230,
+         3
+        ]
+       ],
+       "col": "amber",
+       "w": 3,
+       "at": 0.35,
+       "d": 0.45,
+       "glow": true,
+       "head": true
+      }
+     ],
+     "pins": [
+      {
+       "p": [
+        130,
+        -16
+       ],
+       "name": "Free return",
+       "sub": "abandoned at 30:40 GET",
+       "at": 0.3,
+       "side": "l"
+      },
+      {
+       "p": [
+        228,
+        9
+       ],
+       "name": "Lunar orbit, then Fra Mauro",
+       "at": 0.75,
+       "col": "amber",
+       "up": true
+      }
+     ],
+     "src": "Diagram, not to scale · Apollo 13 Mission Report MSC-02680",
+     "bid": "b14"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "b15",
+   "text": "On the evening of the third day, the crew broadcast a tour of the spacecraft on television. None of the American networks carried it live. Lovell signed off at fifty-five hours, forty-six minutes. Seven minutes later came the request to stir the tanks. And nobody aboard knew what had been done to tank two.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "p_mcc_1970",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.4,
+       0.63,
+       0.3
+      ]
+     ],
+     "w": 1,
+     "credit": "NASA / Johnson Space Center · the TV broadcast on the screen in Mission Control",
+     "bid": "b15"
+    },
+    {
+     "k": "photo",
+     "img": "p_mocr",
+     "kb": [
+      [
+       1.2,
+       0.62,
+       0.35
+      ],
+      [
+       1.45,
+       0.64,
+       0.3
+      ]
+     ],
+     "w": 1,
+     "credit": "NASA / Johnson Space Center",
+     "bid": "b15"
+    }
+   ],
+   "tail": 1.0
+  },
+  {
+   "t": "hold",
+   "id": "ch2",
+   "dur": 5.5,
+   "shots": [
+    {
+     "k": "card",
+     "kicker": "Chapter Two",
+     "title": "Venting",
+     "sfx": [
+      {
+       "src": "boom_hit",
+       "vol": 0.5,
+       "at": 0.2
+      }
+     ],
+     "bid": "ch2"
+    }
+   ],
+   "chapter": "Venting"
+  },
+  {
+   "t": "vo",
+   "id": "e01",
+   "text": "Here is what the telemetry recorded. At fifty-five fifty-three and twenty seconds, the fans in tank two came on. Sixteen seconds later the pressure began to rise. It levelled off, then rose again, to just over a thousand pounds per square inch. Then, at fifty-five fifty-four and fifty-three, the data dropped out for almost two seconds.",
+   "shots": [
+    {
+     "k": "chart",
+     "head": "Oxygen tank 2 pressure",
+     "sub": "Seconds after 55:53:00 GET",
+     "x": [
+      0,
+      120
+     ],
+     "y": [
+      0,
+      1100
+     ],
+     "series": [
+      {
+       "pts": [
+        [
+         0,
+         887
+        ],
+        [
+         20,
+         887
+        ],
+        [
+         36,
+         887
+        ],
+        [
+         60,
+         954
+        ],
+        [
+         75,
+         954
+        ],
+        [
+         105,
+         1008
+        ],
+        [
+         112.8,
+         996
+        ],
+        [
+         113.5,
+         0
+        ]
+       ],
+       "col": "red",
+       "unit": " psia",
+       "label": "tank 2"
+      }
+     ],
+     "w": 1.5,
+     "xt": [
+      [
+       0,
+       "55:53:00"
+      ],
+      [
+       20,
+       "fans on"
+      ],
+      [
+       60,
+       "55:54:00"
+      ],
+      [
+       113,
+       "55:54:53"
+      ]
+     ],
+     "yt": [
+      [
+       0,
+       "0"
+      ],
+      [
+       500,
+       "500"
+      ],
+      [
+       1000,
+       "1,000"
+      ]
+     ],
+     "lines": [
+      {
+       "y": 1008,
+       "label": "peak 1,008 psia"
+      }
+     ],
+     "marks": [
+      {
+       "x": 113.5,
+       "label": "telemetry lost"
+      }
+     ],
+     "src": "Report of Apollo 13 Review Board, 1970",
+     "bid": "e01"
+    },
+    {
+     "k": "photo",
+     "img": "p_rupture",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.3,
+       0.7,
+       0.4
+      ]
+     ],
+     "w": 1,
+     "credit": "NASA · Report of Apollo 13 Review Board, 1970, tank rupture parameters",
+     "bid": "e01"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e02",
+   "text": "When the signal came back, tank two was off the scale, at zero. The board's reconstruction: the damaged fan wiring had shorted, the insulation had caught fire in pure oxygen, and the tank had failed. The blast blew off an entire outer panel of the service module.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "p_tanktest",
+     "kb": [
+      [
+       1.2,
+       0.5,
+       0.45
+      ],
+      [
+       1.45,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "NASA · Review Board fire test of tank wiring (S70-41984)",
+     "label": "Reconstruction",
+     "bid": "e02"
+    },
+    {
+     "k": "photo",
+     "img": "p_sm_8500",
+     "kb": [
+      [
+       1.4,
+       0.45,
+       0.45
+      ],
+      [
+       1.8,
+       0.42,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "credit": "NASA · bay 4, photographed April 17",
+     "bid": "e02"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e03",
+   "text": "The crew couldn't see any of that. They had alarms. Haise reported a pretty large bang associated with the caution and warning. Swigert said the voltages looked good again. Then they didn't.",
+   "shots": [
+    {
+     "k": "clip",
+     "v": "v_houston",
+     "ss": 602,
+     "w": 1,
+     "credit": "NASA film “Houston, We've Got a Problem” (1970) · National Archives · inside the spacecraft",
+     "bid": "e03"
+    },
+    {
+     "k": "clip",
+     "v": "v_houston",
+     "ss": 182,
+     "w": 1,
+     "credit": "NASA film “Houston, We've Got a Problem” (1970) · National Archives",
+     "bid": "e03"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e04",
+   "text": "One after another, the service module's systems began to fail.",
+   "shots": [
+    {
+     "k": "board",
+     "head": "Odyssey · service module systems",
+     "sub": "55:54:53 → 55:58 GET",
+     "rows": [
+      [
+       "O2 TANK 2",
+       "954 PSIA",
+       "OFF-SCALE LOW",
+       0.1,
+       true
+      ],
+      [
+       "MAIN BUS B",
+       "28 V",
+       "UNDERVOLT",
+       0.22,
+       true
+      ],
+      [
+       "FUEL CELL 3",
+       "ON",
+       "NO OUTPUT",
+       0.36,
+       true
+      ],
+      [
+       "FUEL CELL 1",
+       "ON",
+       "NO OUTPUT",
+       0.5,
+       true
+      ],
+      [
+       "O2 TANK 1",
+       "879 PSIA",
+       "FALLING",
+       0.64,
+       true
+      ],
+      [
+       "FUEL CELL 2",
+       "ON",
+       "ON",
+       null,
+       false,
+       "g"
+      ]
+     ],
+     "w": 1.4,
+     "src": "Report of Apollo 13 Review Board, 1970",
+     "bid": "e04"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e05",
+   "text": "The shock had closed the valves that fed two of the three fuel cells. Within about three minutes, fuel cells one and three stopped making power. And the pressure in the other oxygen tank, tank one, was dropping too.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "p_mcc_35012",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.55,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "NASA / Johnson Space Center · Mission Control during the oxygen cell failure (S70-35012)",
+     "bid": "e05"
+    },
+    {
+     "k": "gauge",
+     "head": "Odyssey · oxygen",
+     "sub": "55:54:54 GET",
+     "items": [
+      {
+       "label": "O2 tank 2",
+       "v0": 954,
+       "v1": 0,
+       "unit": " psia",
+       "min": 0,
+       "max": 1100,
+       "danger": 200,
+       "below": true,
+       "d": 0.15
+      },
+      {
+       "label": "O2 tank 1",
+       "v0": 879,
+       "v1": 782,
+       "unit": " psia",
+       "min": 0,
+       "max": 1100,
+       "danger": 200,
+       "below": true,
+       "at": 0.3
+      }
+     ],
+     "w": 1,
+     "src": "Report of Apollo 13 Review Board, 1970",
+     "bid": "e05"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e06",
+   "text": "In Houston, flight director Gene Kranz and his team worked through readings that didn't add up. Two hundred thousand miles away, the crew went to the windows.",
+   "shots": [
+    {
+     "k": "split",
+     "panels": [
+      {
+       "img": "p_kranz",
+       "loc": "Mission Control · Houston",
+       "time": "56:00 GET",
+       "label": "Flight director Gene Kranz",
+       "kb": null,
+       "grade": "bw",
+       "credit": "NASA / Johnson Space Center"
+      },
+      {
+       "img": "p_crew_lm",
+       "loc": "Apollo 13",
+       "time": "56:00 GET",
+       "label": "Lovell, Swigert and Haise",
+       "kb": null,
+       "credit": "NASA"
+      }
+     ],
+     "head": "MEANWHILE",
+     "w": 1.3,
+     "sfx": "whoosh_b",
+     "bid": "e06"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e07",
+   "text": "Fourteen minutes after the bang, Lovell looked out and saw it.",
+   "shots": [
+    {
+     "k": "clip",
+     "v": "v_houston",
+     "ss": 1367,
+     "w": 1,
+     "credit": "NASA film “Houston, We've Got a Problem” (1970) · National Archives",
+     "rate": 0.6,
+     "bid": "e07"
+    }
+   ],
+   "tail": 0.4
+  },
+  {
+   "t": "sync",
+   "id": "s02",
+   "v": "a_venting",
+   "a": 339.6,
+   "b": 362.8,
+   "shots": [
+    {
+     "k": "tape",
+     "head": "AUDIO · AIR-TO-GROUND",
+     "sub": "Apollo 13 · 56:09 GET",
+     "caps": [
+      [
+       1.2,
+       7.0,
+       "Our O2 quantity number 2 tank is reading zero.",
+       "LOVELL"
+      ],
+      [
+       10.4,
+       18.0,
+       "…we are venting something. We are venting something out into the — into space.",
+       "LOVELL"
+      ],
+      [
+       19.4,
+       22.6,
+       "Crew thinks they are venting something!",
+       "KRANZ (FLIGHT LOOP)"
+      ]
+     ],
+     "w": 1,
+     "who": "NASA air-to-ground & flight director loop · via Apollo Flight Journal",
+     "sfx": [
+      {
+       "src": "tapehiss",
+       "vol": 0.16
+      }
+     ],
+     "bid": "s02"
+    }
+   ],
+   "tail": 0.5
+  },
+  {
+   "t": "vo",
+   "id": "e08",
+   "text": "They were venting oxygen, from tank one. The last supply for the one fuel cell still running. Over the next hour and a half, controllers tried to slow it. They couldn't. Tank one was going to empty.",
+   "shots": [
+    {
+     "k": "gauge",
+     "head": "Odyssey · oxygen tank 1",
+     "sub": "56:00 → 56:50 GET · the leak could not be stopped",
+     "items": [
+      {
+       "label": "O2 tank 1",
+       "v0": 782,
+       "v1": 300,
+       "unit": " psia",
+       "min": 0,
+       "max": 1000,
+       "danger": 200,
+       "below": true,
+       "d": 0.9
+      }
+     ],
+     "w": 1,
+     "src": "Report of Apollo 13 Review Board, 1970 · AFJ",
+     "bid": "e08"
+    },
+    {
+     "k": "photo",
+     "img": "p_mcc_35014",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.45,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "NASA / Johnson Space Center · (S70-35014)",
+     "bid": "e08"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e09",
+   "text": "That forced the first big decision. Odyssey, the command module, had batteries and oxygen of its own. But those were meant for the last hours of the flight, for reentry. Use them now, and there would be nothing left to come home with.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "p_console",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.4,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "NASA / Johnson Space Center · (S70-35096)",
+     "bid": "e09"
+    },
+    {
+     "k": "decision",
+     "n": "Decision point 1",
+     "time": "57:00 GET",
+     "q": "Odyssey is dying. Where do the crew stay alive?",
+     "opts": [
+      "Stay in Odyssey · on its reentry batteries",
+      "Move into Aquarius · the lunar module"
+     ],
+     "pick": 1,
+     "at": 0.62,
+     "note": "Odyssey's batteries are saved for reentry",
+     "w": 1.3,
+     "sfx": [
+      {
+       "src": "tick",
+       "vol": 0.3
+      },
+      {
+       "src": "hit",
+       "vol": 0.25,
+       "at": 0.1
+      }
+     ],
+     "bid": "e09"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e10",
+   "text": "At fifty-seven hours, forty-three minutes, the crew moved into Aquarius. By fifty-eight forty, its systems were running and its guidance was aligned. And Odyssey was switched off. The ship they needed to come home in went cold and dark.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "p_crew_lm",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.45,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "credit": "NASA · inside Aquarius",
+     "bid": "e10"
+    },
+    {
+     "k": "board",
+     "head": "Command module Odyssey",
+     "sub": "58:40 GET",
+     "rows": [
+      [
+       "FUEL CELLS",
+       "3 ON",
+       "0",
+       0.15,
+       true
+      ],
+      [
+       "O2 TANKS",
+       "2",
+       "0",
+       0.3,
+       true
+      ],
+      [
+       "CM SYSTEMS",
+       "ON",
+       "POWERED DOWN",
+       0.5,
+       true
+      ],
+      [
+       "REENTRY BATTERIES",
+       "SAVED",
+       "SAVED",
+       null,
+       false,
+       "g"
+      ]
+     ],
+     "w": 1,
+     "src": "Report of Apollo 13 Review Board, 1970",
+     "bid": "e10"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e11",
+   "text": "The lunar module was designed to support two men for about forty-five hours. Now it would have to carry three, around the Moon and back, for close to ninety. And at the very end, the dead command module would have to be brought back to life.",
+   "shots": [
+    {
+     "k": "stat",
+     "sub": "hours · what Aquarius was built for",
+     "w": 1,
+     "n": 45,
+     "srcl": "NASA NSSDC",
+     "bid": "e11"
+    },
+    {
+     "k": "stat",
+     "sub": "hours · what Aquarius would have to give",
+     "w": 1,
+     "n": 90,
+     "red": true,
+     "srcl": "NASA NSSDC",
+     "bid": "e11"
+    },
+    {
+     "k": "photo",
+     "img": "p_lm_8566",
+     "kb": [
+      [
+       1.1,
+       0.5,
+       0.5
+      ],
+      [
+       1.5,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "credit": "NASA · AS13-59-8566",
+     "bid": "e11"
+    }
+   ],
+   "tail": 1.0
+  },
+  {
+   "t": "hold",
+   "id": "ch3",
+   "dur": 5.5,
+   "shots": [
+    {
+     "k": "card",
+     "kicker": "Chapter Three",
+     "title": "The Far Side",
+     "sfx": [
+      {
+       "src": "boom_hit",
+       "vol": 0.5,
+       "at": 0.2
+      }
+     ],
+     "bid": "ch3"
+    }
+   ],
+   "chapter": "The Far Side"
+  },
+  {
+   "t": "vo",
+   "id": "f01",
+   "text": "The quickest way home was a direct abort. Fire the service module's big engine, drop the lunar module, and turn straight around before reaching the Moon.",
+   "shots": [
+    {
+     "k": "profile",
+     "view": [
+      -60,
+      -40,
+      260,
+      40
+     ],
+     "w": 1,
+     "bg": "space",
+     "head": "Abort options · 58 GET",
+     "tag": "Reconstruction",
+     "circles": [
+      {
+       "c": [
+        0,
+        0
+       ],
+       "r": 6,
+       "kind": "earth",
+       "name": "Earth"
+      },
+      {
+       "c": [
+        230,
+        0
+       ],
+       "r": 2,
+       "kind": "moon",
+       "name": "Moon",
+       "at": 0.05
+      }
+     ],
+     "paths": [
+      {
+       "pts": [
+        [
+         6,
+         2
+        ],
+        [
+         60,
+         12
+        ],
+        [
+         100,
+         15
+        ]
+       ],
+       "col": "amber",
+       "w": 3,
+       "at": 0.0,
+       "d": 0.2,
+       "glow": true
+      },
+      {
+       "pts": [
+        [
+         100,
+         15
+        ],
+        [
+         104,
+         6
+        ],
+        [
+         70,
+         -6
+        ],
+        [
+         6,
+         -2
+        ]
+       ],
+       "col": "red",
+       "w": 2,
+       "at": 0.25,
+       "d": 0.35,
+       "dash": "6 6",
+       "head": true
+      },
+      {
+       "pts": [
+        [
+         100,
+         15
+        ],
+        [
+         150,
+         17
+        ],
+        [
+         205,
+         12
+        ],
+        [
+         229,
+         5
+        ],
+        [
+         222,
+         6
+        ],
+        [
+         231,
+         5
+        ],
+        [
+         236,
+         0
+        ],
+        [
+         233,
+         -4.5
+        ],
+        [
+         225,
+         -5.5
+        ],
+        [
+         225,
+         -5.5
+        ],
+        [
+         190,
+         -12
+        ],
+        [
+         120,
+         -16
+        ],
+        [
+         60,
+         -12
+        ],
+        [
+         6,
+         -2
+        ]
+       ],
+       "col": "green",
+       "w": 2,
+       "at": 0.6,
+       "d": 0.35,
+       "dash": "6 6",
+       "head": true
+      }
+     ],
+     "pins": [
+      {
+       "p": [
+        100,
+        15
+       ],
+       "name": "Apollo 13 · 58 GET",
+       "at": 0.05,
+       "up": true
+      },
+      {
+       "p": [
+        70,
+        -6
+       ],
+       "name": "Direct abort",
+       "sub": "needs the SPS engine",
+       "at": 0.35,
+       "col": "red",
+       "side": "l"
+      },
+      {
+       "p": [
+        150,
+        -14
+       ],
+       "name": "Around the Moon",
+       "sub": "uses Aquarius",
+       "at": 0.75,
+       "col": "green"
+      }
+     ],
+     "src": "Diagram, not to scale · Apollo Flight Journal",
+     "bid": "f01"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "f02",
+   "text": "But that engine sat in the damaged service module, and no one knew what shape it was in. It needed a lot of power. And dropping the lunar module meant throwing away the lifeboat. The ground ruled it out.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "p_mcc_return",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.4
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "NASA / Johnson Space Center · (S70-35368)",
+     "bid": "f02"
+    },
+    {
+     "k": "decision",
+     "n": "Decision point 2",
+     "time": "58:00 GET",
+     "q": "How do they turn around?",
+     "opts": [
+      "Direct abort · fire the damaged SPS",
+      "Loop around the Moon · steer with Aquarius"
+     ],
+     "pick": 1,
+     "at": 0.62,
+     "note": "SPS engine not used · Report of Apollo 13 Review Board, 1970",
+     "w": 1.3,
+     "sfx": [
+      {
+       "src": "tick",
+       "vol": 0.3
+      },
+      {
+       "src": "hit",
+       "vol": 0.25,
+       "at": 0.1
+      }
+     ],
+     "bid": "f02"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "f03",
+   "text": "They would go around the Moon instead. But since thirty hours, they had been off the free-return path. So at sixty-one hours, twenty-nine minutes, they lit the lunar module's descent engine, the engine meant to land them at Fra Mauro, for about thirty seconds.",
+   "shots": [
+    {
+     "k": "clip",
+     "v": "v_houston",
+     "ss": 887,
+     "w": 1,
+     "credit": "NASA film “Houston, We've Got a Problem” (1970) · National Archives",
+     "bid": "f03"
+    },
+    {
+     "k": "photo",
+     "img": "p_crew_lm",
+     "kb": [
+      [
+       1.25,
+       0.45,
+       0.45
+      ],
+      [
+       1.45,
+       0.4,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "credit": "NASA",
+     "bid": "f03"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "f04",
+   "text": "It put them back on a free return. But on that course they would come down in the Indian Ocean, south of Mauritius, at about a hundred fifty-two hours. Too slow.",
+   "shots": [
+    {
+     "k": "profile",
+     "view": [
+      -60,
+      -40,
+      260,
+      40
+     ],
+     "w": 1.4,
+     "bg": "space",
+     "head": "Midcourse correction 2 · 61:29 GET",
+     "tag": "Reconstruction",
+     "circles": [
+      {
+       "c": [
+        0,
+        0
+       ],
+       "r": 6,
+       "kind": "earth",
+       "name": "Earth"
+      },
+      {
+       "c": [
+        230,
+        0
+       ],
+       "r": 2,
+       "kind": "moon",
+       "name": "Moon",
+       "at": 0.05
+      }
+     ],
+     "paths": [
+      {
+       "pts": [
+        [
+         6,
+         2
+        ],
+        [
+         60,
+         12
+        ],
+        [
+         130,
+         17
+        ],
+        [
+         190,
+         13
+        ],
+        [
+         222,
+         6
+        ],
+        [
+         222,
+         6
+        ],
+        [
+         231,
+         5
+        ],
+        [
+         236,
+         0
+        ],
+        [
+         233,
+         -4.5
+        ],
+        [
+         225,
+         -5.5
+        ],
+        [
+         225,
+         -5.5
+        ],
+        [
+         190,
+         -12
+        ],
+        [
+         120,
+         -16
+        ],
+        [
+         60,
+         -12
+        ],
+        [
+         6,
+         -2
+        ]
+       ],
+       "col": "amber",
+       "w": 3,
+       "at": 0.05,
+       "d": 0.85,
+       "glow": true,
+       "head": true
+      }
+     ],
+     "marker": {
+      "path": 0,
+      "at": 0.05,
+      "d": 0.85,
+      "label": "AQUARIUS + ODYSSEY"
+     },
+     "pins": [
+      {
+       "p": [
+        60,
+        12
+       ],
+       "name": "Descent engine burn",
+       "sub": "61:29:43 GET · 37.8 ft/s",
+       "at": 0.12,
+       "up": true
+      },
+      {
+       "p": [
+        6,
+        -2
+       ],
+       "name": "Indian Ocean",
+       "sub": "~152 h GET",
+       "at": 0.85,
+       "col": "red",
+       "side": "l"
+      }
+     ],
+     "src": "Diagram, not to scale · Apollo 13 Mission Report MSC-02680",
+     "bid": "f04"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "f05",
+   "text": "Because the real limit was power. Right after the move, Aquarius was drawing about thirty-two amps. At that rate, the controllers worked out, its batteries would last until about a hundred and twenty-four hours. Seven hours short of even the fastest possible landing.",
+   "shots": [
+    {
+     "k": "gauge",
+     "head": "Aquarius · battery power",
+     "sub": "Early power use",
+     "items": [
+      {
+       "label": "Battery draw",
+       "v0": 0,
+       "v1": 31.7,
+       "unit": " A",
+       "min": 0,
+       "max": 40,
+       "danger": 25,
+       "dp": 1
+      },
+      {
+       "label": "Runs out at",
+       "v0": 58,
+       "v1": 124,
+       "unit": " h GET",
+       "min": 50,
+       "max": 160,
+       "style": "tank",
+       "note": "fastest landing: 133 h"
+      }
+     ],
+     "w": 1,
+     "src": "Apollo Flight Journal",
+     "bid": "f05"
+    },
+    {
+     "k": "clip",
+     "v": "v_houston",
+     "ss": 482,
+     "w": 1,
+     "credit": "NASA film “Houston, We've Got a Problem” (1970) · National Archives",
+     "bid": "f05"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "f06",
+   "text": "So they cut. Heaters, displays, the guidance computer whenever it wasn't needed. Eventually the lander was running on about twelve amps, roughly the power of a few household light bulbs. Then there was water. The lunar module's electronics were cooled by evaporating it.",
+   "shots": [
+    {
+     "k": "chart",
+     "head": "Aquarius · power use",
+     "sub": "Hours GET (approximate)",
+     "x": [
+      57,
+      100
+     ],
+     "y": [
+      0,
+      40
+     ],
+     "series": [
+      {
+       "pts": [
+        [
+         57.8,
+         30
+        ],
+        [
+         62,
+         30
+        ],
+        [
+         70,
+         25
+        ],
+        [
+         79.5,
+         22
+        ],
+        [
+         82,
+         12
+        ],
+        [
+         100,
+         12
+        ]
+       ],
+       "col": "amber",
+       "unit": " A",
+       "label": "current"
+      }
+     ],
+     "w": 1,
+     "xt": [
+      [
+       60,
+       "60"
+      ],
+      [
+       80,
+       "80"
+      ],
+      [
+       100,
+       "100"
+      ]
+     ],
+     "yt": [
+      [
+       0,
+       "0"
+      ],
+      [
+       12,
+       "12 A"
+      ],
+      [
+       30,
+       "30 A"
+      ]
+     ],
+     "marks": [
+      {
+       "x": 79.5,
+       "label": "PC+2"
+      }
+     ],
+     "src": "Apollo 13 Mission Report MSC-02680",
+     "label": "Reconstruction",
+     "bid": "f06"
+    },
+    {
+     "k": "clip",
+     "v": "v_houston",
+     "ss": 707,
+     "w": 1,
+     "credit": "NASA film “Houston, We've Got a Problem” (1970) · National Archives",
+     "bid": "f06"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "f07",
+   "text": "The planners had one more chance to speed things up. Two hours after they swept past the Moon's far side, they could fire the descent engine again. A burn the planners called P.C. plus two. Pericynthion, the closest point to the Moon, plus two hours. The flight dynamics team laid out three options.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "p_mcc_35369",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.42
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "NASA / Johnson Space Center · controllers discuss the return (S70-35369)",
+     "bid": "f07"
+    },
+    {
+     "k": "clip",
+     "v": "v_houston",
+     "ss": 1307,
+     "w": 1,
+     "credit": "NASA film “Houston, We've Got a Problem” (1970) · National Archives",
+     "bid": "f07"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "f08",
+   "text": "The fastest meant throwing away the service module, which was shielding the command module's heat shield. Another would burn almost all the descent engine's fuel, leaving nothing for corrections. They took the middle one. A smaller burn, fuel kept in reserve, and a landing in the Pacific at about a hundred forty-two hours.",
+   "shots": [
+    {
+     "k": "decision",
+     "n": "Decision point 3",
+     "time": "PC+2 · 79:27 GET",
+     "q": "Which burn brings them home?",
+     "opts": [
+      "PC+1 · ditch the SM · Pacific ~118 h",
+      "PC+2 · ~860 ft/s · Pacific ~142 h",
+      "PC+2 · all DPS fuel · Atlantic ~133 h"
+     ],
+     "pick": 1,
+     "at": 0.62,
+     "note": "Keeps fuel for corrections and the SM over the heat shield",
+     "w": 1.6,
+     "sfx": [
+      {
+       "src": "tick",
+       "vol": 0.3
+      },
+      {
+       "src": "hit",
+       "vol": 0.25,
+       "at": 0.1
+      }
+     ],
+     "bid": "f08"
+    },
+    {
+     "k": "photo",
+     "img": "p_tkm_kerwin",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "NASA / Johnson Space Center",
+     "bid": "f08"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "f09",
+   "text": "At seventy-seven hours, Apollo 13 passed behind the Moon, out of contact with Earth for about twenty-five minutes. Below them was a surface they would never land on.",
+   "shots": [
+    {
+     "k": "clip",
+     "v": "v_moon",
+     "ss": 20,
+     "w": 1.3,
+     "credit": "NASA · Apollo 13 16 mm film of the Moon (2020 scan)",
+     "bid": "f09"
+    },
+    {
+     "k": "photo",
+     "img": "p_tsiolk",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.3,
+       0.45,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "credit": "NASA · Tsiolkovsky crater, AS13-60-8633",
+     "bid": "f09"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "f10",
+   "text": "On that swing, the three of them went farther from Earth than anyone ever had. Two hundred forty-eight thousand, six hundred fifty-five miles. The record stood for fifty-six years, until Artemis Two passed it in April 2026.",
+   "shots": [
+    {
+     "k": "stat",
+     "sub": "miles from Earth · April 1970",
+     "w": 1,
+     "n": 248655,
+     "red": true,
+     "srcl": "NASA",
+     "bid": "f10"
+    },
+    {
+     "k": "clip",
+     "v": "v_moon",
+     "ss": 70,
+     "w": 1,
+     "credit": "NASA · Apollo 13 16 mm film of the Moon (2020 scan)",
+     "bid": "f10"
+    },
+    {
+     "k": "photo",
+     "img": "p_mosc",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.3,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "credit": "NASA · Mare Moscoviense, AS13-60-8648",
+     "bid": "f10"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "f11",
+   "text": "Behind them, the spent third stage of their own rocket crashed into the Moon, on purpose. The seismometer Apollo 12 had left on the surface recorded the impact.",
+   "shots": [
+    {
+     "k": "clip",
+     "v": "v_moon",
+     "ss": 110,
+     "w": 1,
+     "credit": "NASA · Apollo 13 16 mm film of the Moon (2020 scan)",
+     "bid": "f11"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "f12",
+   "text": "At seventy-nine hours, twenty-seven minutes, the descent engine lit again. Four and a half minutes. Eight hundred sixty feet per second. It cut about nine hours off the trip and moved the landing to the South Pacific.",
+   "shots": [
+    {
+     "k": "profile",
+     "view": [
+      -60,
+      -40,
+      260,
+      40
+     ],
+     "w": 1.4,
+     "bg": "space",
+     "head": "PC+2 burn · 79:27 GET",
+     "tag": "Reconstruction",
+     "circles": [
+      {
+       "c": [
+        0,
+        0
+       ],
+       "r": 6,
+       "kind": "earth",
+       "name": "Earth"
+      },
+      {
+       "c": [
+        230,
+        0
+       ],
+       "r": 2,
+       "kind": "moon",
+       "name": "Moon",
+       "at": 0.05
+      }
+     ],
+     "paths": [
+      {
+       "pts": [
+        [
+         225,
+         -5.5
+        ],
+        [
+         190,
+         -12
+        ],
+        [
+         120,
+         -16
+        ],
+        [
+         60,
+         -12
+        ],
+        [
+         6,
+         -2
+        ]
+       ],
+       "col": "dim",
+       "w": 2,
+       "at": 0.0,
+       "d": 0.2,
+       "dash": "6 6"
+      },
+      {
+       "pts": [
+        [
+         225,
+         -5.5
+        ],
+        [
+         185,
+         -8.5
+        ],
+        [
+         120,
+         -10
+        ],
+        [
+         55,
+         -7
+        ],
+        [
+         6,
+         -1.2
+        ]
+       ],
+       "col": "green",
+       "w": 3,
+       "at": 0.25,
+       "d": 0.6,
+       "glow": true,
+       "head": true
+      }
+     ],
+     "marker": {
+      "path": 1,
+      "at": 0.25,
+      "d": 0.6,
+      "label": "AQUARIUS + ODYSSEY"
+     },
+     "pins": [
+      {
+       "p": [
+        225,
+        -5.5
+       ],
+       "name": "PC+2 burn",
+       "sub": "263.8 s · 860.5 ft/s",
+       "at": 0.2,
+       "side": "l"
+      },
+      {
+       "p": [
+        120,
+        -16
+       ],
+       "name": "Indian Ocean ~152 h",
+       "at": 0.1,
+       "col": "dim",
+       "side": "l"
+      },
+      {
+       "p": [
+        6,
+        -1.2
+       ],
+       "name": "South Pacific",
+       "sub": "~142:53 GET",
+       "at": 0.85,
+       "col": "green",
+       "up": true
+      }
+     ],
+     "src": "Diagram, not to scale · Apollo 13 Mission Report MSC-02680",
+     "bid": "f12"
+    },
+    {
+     "k": "clip",
+     "v": "v_houston",
+     "ss": 632,
+     "w": 1,
+     "credit": "NASA film “Houston, We've Got a Problem” (1970) · National Archives",
+     "bid": "f12"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "f13",
+   "text": "They had a course and a schedule. What they did not have was enough clean air to breathe.",
+   "shots": [
+    {
+     "k": "clip",
+     "v": "v_houston",
+     "ss": 617,
+     "w": 1,
+     "credit": "NASA film “Houston, We've Got a Problem” (1970) · National Archives · inside the spacecraft",
+     "rate": 0.7,
+     "bid": "f13"
+    }
+   ],
+   "tail": 1.0
+  },
+  {
+   "t": "hold",
+   "id": "ch4",
+   "dur": 5.5,
+   "shots": [
+    {
+     "k": "card",
+     "kicker": "Chapter Four",
+     "title": "The Mailbox",
+     "sfx": [
+      {
+       "src": "boom_hit",
+       "vol": 0.5,
+       "at": 0.2
+      }
+     ],
+     "bid": "ch4"
+    }
+   ],
+   "chapter": "The Mailbox"
+  },
+  {
+   "t": "vo",
+   "id": "g01",
+   "text": "Every breath the crew let out added carbon dioxide to the cabin. Canisters of lithium hydroxide scrubbed it out. The Review Board later calculated that getting home would take eighty-five hours of scrubbing. The lunar module's own canisters held fifty-three.",
+   "shots": [
+    {
+     "k": "gauge",
+     "head": "Lithium hydroxide · hours of CO2 removal",
+     "sub": null,
+     "items": [
+      {
+       "label": "Needed",
+       "v0": 0,
+       "v1": 85,
+       "unit": " h",
+       "min": 0,
+       "max": 200,
+       "style": "tank"
+      },
+      {
+       "label": "In Aquarius",
+       "v0": 0,
+       "v1": 53,
+       "unit": " h",
+       "min": 0,
+       "max": 200,
+       "style": "tank",
+       "danger": 85,
+       "below": true
+      },
+      {
+       "label": "In Odyssey",
+       "v0": 0,
+       "v1": 182,
+       "unit": " h",
+       "min": 0,
+       "max": 200,
+       "style": "tank"
+      }
+     ],
+     "w": 1,
+     "src": "Report of Apollo 13 Review Board, 1970",
+     "bid": "g01"
+    },
+    {
+     "k": "clip",
+     "v": "v_houston",
+     "ss": 1292,
+     "w": 1,
+     "credit": "NASA film “Houston, We've Got a Problem” (1970) · National Archives",
+     "bid": "g01"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g02",
+   "text": "The command module had plenty. A hundred eighty-two hours' worth. But its canisters were square, and the lunar module's system took round ones. They would not fit.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "p_mailbox_proto",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.3,
+       0.55,
+       0.55
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "NASA / Johnson Space Center · CM canister and adapter prototype (S70-35013)",
+     "bid": "g02"
+    },
+    {
+     "k": "clip",
+     "v": "v_houston",
+     "ss": 1293,
+     "w": 1,
+     "credit": "NASA film “Houston, We've Got a Problem” (1970) · National Archives",
+     "rate": 0.6,
+     "bid": "g02"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g03",
+   "text": "At eighty hours, thirty minutes, the carbon dioxide warning went off. The normal alarm point was seven point six millimeters of mercury. Flight surgeons agreed to let it go to fifteen. Ground tests had taken subjects to twenty-two, with no ill effects. It kept rising. Ten point seven. Eleven point three. Almost thirteen.",
+   "shots": [
+    {
+     "k": "chart",
+     "head": "Aquarius · carbon dioxide",
+     "sub": "Hours GET",
+     "x": [
+      80,
+      86
+     ],
+     "y": [
+      0,
+      20
+     ],
+     "series": [
+      {
+       "pts": [
+        [
+         80.5,
+         7.6
+        ],
+        [
+         82.42,
+         10.7
+        ],
+        [
+         82.88,
+         11.3
+        ],
+        [
+         83.47,
+         12.9
+        ],
+        [
+         85.37,
+         14.9
+        ]
+       ],
+       "col": "red",
+       "unit": " mm",
+       "dp": 1,
+       "label": "CO2 partial pressure"
+      }
+     ],
+     "w": 1.5,
+     "xt": [
+      [
+       80,
+       "80"
+      ],
+      [
+       82,
+       "82"
+      ],
+      [
+       84,
+       "84"
+      ],
+      [
+       86,
+       "86"
+      ]
+     ],
+     "yt": [
+      [
+       0,
+       "0"
+      ],
+      [
+       7.6,
+       "7.6"
+      ],
+      [
+       15,
+       "15"
+      ]
+     ],
+     "lines": [
+      {
+       "y": 7.6,
+       "label": "normal alarm"
+      },
+      {
+       "y": 15,
+       "label": "new limit"
+      }
+     ],
+     "src": "Apollo Flight Journal · Apollo 13 Mission Report MSC-02680",
+     "bid": "g03"
+    },
+    {
+     "k": "clip",
+     "v": "v_houston",
+     "ss": 1232,
+     "w": 1,
+     "credit": "NASA film “Houston, We've Got a Problem” (1970) · National Archives",
+     "bid": "g03"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g04",
+   "text": "At about eighty-five and a half hours, at fourteen point nine, they switched to the lunar module's spare canister, and the level fell. That bought a few hours. In Houston, engineers had already built something better, using only what the crew had on board. They tested it on the ground and wrote up the steps.",
+   "shots": [
+    {
+     "k": "gauge",
+     "head": "Aquarius · CO2",
+     "sub": "Secondary canister selected · ~85:30 GET",
+     "items": [
+      {
+       "label": "CO2 partial pressure",
+       "v0": 14.9,
+       "v1": 4.6,
+       "unit": " mm Hg",
+       "min": 0,
+       "max": 20,
+       "danger": 15,
+       "dp": 1
+      }
+     ],
+     "w": 1,
+     "src": "Apollo 13 Mission Report MSC-02680 · AFJ",
+     "bid": "g04"
+    },
+    {
+     "k": "photo",
+     "img": "p_mailbox_deke",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.25,
+       0.45,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "NASA / Johnson Space Center · the adapter shown in Mission Control",
+     "bid": "g04"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g05",
+   "text": "At ninety hours, nine minutes, capsule communicator Joe Kerwin started reading it up. Two command module canisters. A roll of the gray tape. Plastic bags from the crew's cooling garments. A cue card. And if they needed to plug a hole, a wet wipe, or a piece of sock.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "p_tkm_kerwin",
+     "kb": [
+      [
+       1.2,
+       0.72,
+       0.45
+      ],
+      [
+       1.4,
+       0.75,
+       0.42
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "NASA / Johnson Space Center",
+     "lt": [
+      "Joseph P. Kerwin",
+      "CAPCOM"
+     ],
+     "bid": "g05"
+    },
+    {
+     "k": "doc",
+     "head": [
+      "AIR-TO-GROUND · 090:09:17 GET",
+      "CAPCOM Joe Kerwin"
+     ],
+     "lines": [
+      "“…two Command Module lithium hydroxide",
+      "canisters, a roll of the gray tape,",
+      "the two LCGs… one LM cue card…”",
+      "",
+      "090:43 — bypass hole:",
+      "“…use a wet wipe, or cut off a piece of sock”"
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "line": 1,
+       "at": 0.3,
+       "d": 0.1
+      },
+      {
+       "line": 5,
+       "at": 0.7,
+       "d": 0.1
+      }
+     ],
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.35
+      ],
+      [
+       1.2,
+       0.5,
+       0.45
+      ]
+     ],
+     "credit": "Transcript · Apollo Flight Journal",
+     "bid": "g05"
+    },
+    {
+     "k": "clip",
+     "v": "v_houston",
+     "ss": 377,
+     "w": 1,
+     "credit": "NASA film “Houston, We've Got a Problem” (1970) · National Archives",
+     "bid": "g05"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g06",
+   "text": "Swigert and Haise built it, step by step, over about an hour. Everyone called it the mailbox. At ninety-one hours and ten minutes, Swigert reported in.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "p_swigert_mb",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.25,
+       0.6,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "credit": "NASA · Swigert with the mailbox (GPN-2002-000055)",
+     "bid": "g06"
+    },
+    {
+     "k": "clip",
+     "v": "v_houston",
+     "ss": 1262,
+     "w": 1,
+     "credit": "NASA film “Houston, We've Got a Problem” (1970) · National Archives · the mailbox aboard Aquarius",
+     "bid": "g06"
+    }
+   ]
+  },
+  {
+   "t": "hold",
+   "id": "h8",
+   "dur": 5.5,
+   "shots": [
+    {
+     "k": "quote",
+     "text": "Our do-it-yourself lithium hydroxide canister change is complete.",
+     "who": "Jack Swigert · 091:10:26 GET",
+     "w": 1,
+     "sfx": [
+      {
+       "src": "tick",
+       "vol": 0.2
+      }
+     ],
+     "bid": "h8"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g07",
+   "text": "It worked. The carbon dioxide fell, and for the rest of the flight it stayed below two millimeters.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "p_mailbox_lm",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.3,
+       0.48,
+       0.42
+      ]
+     ],
+     "w": 1,
+     "credit": "NASA · the “mail box” in Aquarius, AS13-62-8929",
+     "bid": "g07"
+    },
+    {
+     "k": "gauge",
+     "head": "Aquarius · CO2",
+     "sub": null,
+     "items": [
+      {
+       "label": "CO2 partial pressure",
+       "v0": 7.6,
+       "v1": 1.8,
+       "unit": " mm Hg",
+       "min": 0,
+       "max": 20,
+       "danger": 15,
+       "dp": 1,
+       "note": "0.1 to 1.8 mm Hg for the rest of the flight"
+      }
+     ],
+     "w": 1,
+     "src": "Apollo 13 Mission Report MSC-02680",
+     "bid": "g07"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g08",
+   "text": "The air was saved. The cold was another matter. With almost everything switched off, there was little to keep the cabins warm. Aquarius sat in the fifties, Fahrenheit. Odyssey, powered down, fell to about forty-three degrees, and water condensed on its walls and panels.",
+   "shots": [
+    {
+     "k": "gauge",
+     "head": "Cabin temperature",
+     "sub": "Powered-down cabins",
+     "items": [
+      {
+       "label": "Aquarius",
+       "v0": 70,
+       "v1": 55,
+       "unit": " °F",
+       "min": 30,
+       "max": 80
+      },
+      {
+       "label": "Odyssey",
+       "v0": 70,
+       "v1": 43,
+       "unit": " °F",
+       "min": 30,
+       "max": 80,
+       "danger": 45,
+       "below": true
+      }
+     ],
+     "w": 1,
+     "src": "Apollo 13 Mission Report MSC-02680",
+     "bid": "g08"
+    },
+    {
+     "k": "clip",
+     "v": "v_houston",
+     "ss": 1037,
+     "w": 1,
+     "credit": "NASA film “Houston, We've Got a Problem” (1970) · National Archives",
+     "bid": "g08"
+    },
+    {
+     "k": "photo",
+     "img": "p_apparatus",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.25,
+       0.4,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "credit": "NASA · AS13-62-9004",
+     "bid": "g08"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g09",
+   "text": "Water was rationed. They drank fruit juice to keep their electrolytes up. By the end, Lovell had lost fourteen pounds. In the days after the accident, the three of them slept somewhere between eleven and nineteen hours in total.",
+   "shots": [
+    {
+     "k": "gauge",
+     "head": "Aquarius · water",
+     "sub": null,
+     "items": [
+      {
+       "label": "LM water",
+       "v0": 340,
+       "v1": 50,
+       "unit": " lb",
+       "min": 0,
+       "max": 360,
+       "danger": 60,
+       "below": true,
+       "note": "about 50 lb indicated at undocking"
+      }
+     ],
+     "w": 1,
+     "src": "Apollo 13 Mission Report MSC-02680",
+     "bid": "g09"
+    },
+    {
+     "k": "clip",
+     "v": "v_houston",
+     "ss": 1202,
+     "w": 1,
+     "credit": "NASA film “Houston, We've Got a Problem” (1970) · National Archives",
+     "bid": "g09"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g10",
+   "text": "At ninety-seven hours there was a thump. The current spiked above a hundred amps, and outside the window the crew saw a burst of what looked like snowflakes. The likely culprit was a battery in the lunar module's descent stage. The power held.",
+   "shots": [
+    {
+     "k": "clip",
+     "v": "v_houston",
+     "ss": 1337,
+     "w": 1,
+     "credit": "NASA film “Houston, We've Got a Problem” (1970) · National Archives",
+     "bid": "g10"
+    },
+    {
+     "k": "type",
+     "lines": [
+      "097:13:56 GET",
+      "CURRENT SURGE · >100 AMPS · “SNOWFLAKES”"
+     ],
+     "w": 1,
+     "sfx": [
+      {
+       "src": "hit",
+       "vol": 0.3,
+       "at": 0.2
+      }
+     ],
+     "bid": "g10"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g11",
+   "text": "There was one more correction to make. The entry angle was drifting shallow. With the guidance computer off to save power, they would have to fly the burn by hand.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "p_mcc_35014",
+     "kb": [
+      [
+       1.3,
+       0.5,
+       0.5
+      ],
+      [
+       1.5,
+       0.45,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "NASA / Johnson Space Center",
+     "bid": "g11"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g12",
+   "text": "At a hundred five hours, eighteen minutes, they held the spacecraft steady by keeping the line between day and night on the Earth lined up in a sight in the window. Haise handled pitch. Lovell handled roll. Swigert called the start and stop times. Fourteen seconds. The engine was shut down one second early.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "p_earth_home",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.4,
+       0.4,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "credit": "NASA · Earth from Apollo 13 during the journey home",
+     "bid": "g12"
+    },
+    {
+     "k": "decision",
+     "n": "Decision point 4",
+     "time": "105:18 GET",
+     "q": "The computer is off. How do they aim the burn?",
+     "opts": [
+      "Power up the guidance computer",
+      "Fly it by hand · Earth's terminator in the sight"
+     ],
+     "pick": 1,
+     "at": 0.62,
+     "note": "14 s at 10% thrust · 7.8 ft/s",
+     "w": 1.3,
+     "sfx": [
+      {
+       "src": "tick",
+       "vol": 0.3
+      },
+      {
+       "src": "hit",
+       "vol": 0.25,
+       "at": 0.1
+      }
+     ],
+     "bid": "g12"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g13",
+   "text": "It worked. The entry angle came back inside the corridor. Now there were thirty-seven hours left, and a frozen spacecraft that had to be brought back from the dead.",
+   "shots": [
+    {
+     "k": "clip",
+     "v": "v_houston",
+     "ss": 1382,
+     "w": 1,
+     "credit": "NASA film “Houston, We've Got a Problem” (1970) · National Archives",
+     "rate": 0.6,
+     "bid": "g13"
+    }
+   ],
+   "tail": 1.0
+  },
+  {
+   "t": "hold",
+   "id": "ch5",
+   "dur": 5.5,
+   "shots": [
+    {
+     "k": "card",
+     "kicker": "Chapter Five",
+     "title": "Odyssey",
+     "sfx": [
+      {
+       "src": "boom_hit",
+       "vol": 0.5,
+       "at": 0.2
+      }
+     ],
+     "bid": "ch5"
+    }
+   ],
+   "chapter": "Odyssey"
+  },
+  {
+   "t": "vo",
+   "id": "h01",
+   "text": "The command module had been switched off for more than three days. Its reentry batteries were all it had left. And there was no checklist for starting a cold Apollo spacecraft on that little power. It had to be written.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "p_mocr",
+     "kb": [
+      [
+       1.3,
+       0.3,
+       0.6
+      ],
+      [
+       1.5,
+       0.3,
+       0.6
+      ]
+     ],
+     "w": 1,
+     "credit": "NASA / Johnson Space Center",
+     "bid": "h01"
+    },
+    {
+     "k": "clip",
+     "v": "v_houston",
+     "ss": 392,
+     "w": 1,
+     "credit": "NASA film “Houston, We've Got a Problem” (1970) · National Archives",
+     "bid": "h01"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "h02",
+   "text": "In Houston, a team of controllers and astronauts wrote it, working out every switch and every amp. Controller John Aaron was part of that team. And the man reading the procedures up to the crew was Ken Mattingly, the astronaut left on the ground.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "p_tkm_kerwin",
+     "kb": [
+      [
+       1.2,
+       0.28,
+       0.45
+      ],
+      [
+       1.4,
+       0.25,
+       0.42
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "NASA / Johnson Space Center · Mattingly (left) and Kerwin in Mission Control",
+     "lt": [
+      "Ken Mattingly",
+      "Read up the reactivation checklist"
+     ],
+     "bid": "h02"
+    },
+    {
+     "k": "clip",
+     "v": "v_houston",
+     "ss": 975,
+     "w": 1,
+     "credit": "NASA film “Houston, We've Got a Problem” (1970) · National Archives",
+     "bid": "h02"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "h03",
+   "text": "At a hundred twenty-six hours, he came on the loop and started reading. Line by line, waiting for the crew to copy each one down by hand.",
+   "shots": [
+    {
+     "k": "doc",
+     "head": [
+      "AIR-TO-GROUND · 126:16:11 GET",
+      "CAPCOM Ken Mattingly"
+     ],
+     "lines": [
+      "“I'll go line at a time and wait for",
+      "your verification before I go on to the",
+      "next one. I have panel 8, Floodlights, Fixed.”"
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "line": 0,
+       "at": 0.3,
+       "d": 0.1
+      }
+     ],
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.35
+      ],
+      [
+       1.2,
+       0.5,
+       0.4
+      ]
+     ],
+     "credit": "Transcript · Apollo Flight Journal",
+     "bid": "h03"
+    },
+    {
+     "k": "clip",
+     "v": "v_houston",
+     "ss": 377,
+     "w": 1,
+     "credit": "NASA film “Houston, We've Got a Problem” (1970) · National Archives",
+     "rate": 0.7,
+     "bid": "h03"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "h04",
+   "text": "First, power. Aquarius fed some of its own battery power back into the command module to recharge the reentry batteries. Aquarius itself was running low. By the time it was let go, its descent batteries had given up about nine-tenths of their charge.",
+   "shots": [
+    {
+     "k": "gauge",
+     "head": "Aquarius · batteries",
+     "sub": "Remaining at undocking, 141:30 GET",
+     "items": [
+      {
+       "label": "Descent batteries",
+       "v0": 1600,
+       "v1": 165,
+       "unit": " Ah",
+       "min": 0,
+       "max": 1600,
+       "danger": 200,
+       "below": true
+      },
+      {
+       "label": "Ascent batteries",
+       "v0": 592,
+       "v1": 392,
+       "unit": " Ah",
+       "min": 0,
+       "max": 600,
+       "danger": 100,
+       "below": true
+      }
+     ],
+     "w": 1,
+     "src": "Apollo 13 Mission Report MSC-02680",
+     "bid": "h04"
+    },
+    {
+     "k": "clip",
+     "v": "v_houston",
+     "ss": 647,
+     "w": 1,
+     "credit": "NASA film “Houston, We've Got a Problem” (1970) · National Archives",
+     "bid": "h04"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "h05",
+   "text": "Odyssey would stay asleep as long as possible. The lunar module would fly the final hours. At a hundred thirty-seven hours, its thrusters made the last course correction. Twenty-one seconds. Three feet per second.",
+   "shots": [
+    {
+     "k": "decision",
+     "n": "Decision point 5",
+     "time": "137 GET",
+     "q": "Odyssey has only its reentry batteries. Who flies the last hours?",
+     "opts": [
+      "Wake Odyssey early · fly on its batteries",
+      "Aquarius flies · Odyssey sleeps until the end"
+     ],
+     "pick": 1,
+     "at": 0.62,
+     "note": "MCC-7 on LM thrusters · 137:39 GET",
+     "w": 1.3,
+     "sfx": [
+      {
+       "src": "tick",
+       "vol": 0.3
+      },
+      {
+       "src": "hit",
+       "vol": 0.25,
+       "at": 0.1
+      }
+     ],
+     "bid": "h05"
+    },
+    {
+     "k": "clip",
+     "v": "v_houston",
+     "ss": 765,
+     "w": 1,
+     "credit": "NASA film “Houston, We've Got a Problem” (1970) · National Archives",
+     "bid": "h05"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "h06",
+   "text": "At a hundred thirty-eight hours, they let the service module go. As it drifted away, the crew finally saw what had happened to their ship.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "p_sm_8458",
+     "kb": [
+      [
+       1.5,
+       0.5,
+       0.5
+      ],
+      [
+       2.2,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "credit": "NASA · the service module drifting away, AS13-58-8458",
+     "bid": "h06"
+    },
+    {
+     "k": "clip",
+     "v": "v_houston",
+     "ss": 1367,
+     "w": 1,
+     "credit": "NASA film “Houston, We've Got a Problem” (1970) · National Archives",
+     "rate": 0.6,
+     "bid": "h06"
+    }
+   ]
+  },
+  {
+   "t": "hold",
+   "id": "h10",
+   "dur": 5.5,
+   "shots": [
+    {
+     "k": "quote",
+     "text": "And there's one whole side of that spacecraft missing.",
+     "who": "Jim Lovell · 138:04:46 GET",
+     "w": 1,
+     "sfx": [
+      {
+       "src": "tick",
+       "vol": 0.2
+      }
+     ],
+     "bid": "h10"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "h07",
+   "text": "The outer panel over bay four was gone. The crew photographed the damage, bay four open to space, before it tumbled away.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "p_sm_8500",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.7,
+       0.45,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "credit": "NASA · AS13-59-8500",
+     "bid": "h07"
+    },
+    {
+     "k": "clip",
+     "v": "v_houston",
+     "ss": 1382,
+     "w": 1,
+     "credit": "NASA film “Houston, We've Got a Problem” (1970) · National Archives",
+     "bid": "h07"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "h08",
+   "text": "At a hundred forty hours, ten minutes, the crew started powering Odyssey back up. The cold, damp panels came back on. The checklist worked.",
+   "shots": [
+    {
+     "k": "clip",
+     "v": "v_houston",
+     "ss": 1232,
+     "w": 1,
+     "credit": "NASA film “Houston, We've Got a Problem” (1970) · National Archives · inside the spacecraft",
+     "bid": "h08"
+    },
+    {
+     "k": "photo",
+     "img": "p_crew_lm",
+     "kb": [
+      [
+       1.3,
+       0.55,
+       0.45
+      ],
+      [
+       1.5,
+       0.6,
+       0.42
+      ]
+     ],
+     "w": 1,
+     "credit": "NASA",
+     "bid": "h08"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "h09",
+   "text": "At a hundred forty-one hours, thirty minutes, they let Aquarius go. From Houston, Kerwin signed off for the whole ground.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "p_lm_8566",
+     "kb": [
+      [
+       1.2,
+       0.5,
+       0.5
+      ],
+      [
+       1.7,
+       0.52,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "credit": "NASA · Aquarius after undocking, AS13-59-8566",
+     "bid": "h09"
+    }
+   ]
+  },
+  {
+   "t": "hold",
+   "id": "h11",
+   "dur": 5.5,
+   "shots": [
+    {
+     "k": "quote",
+     "text": "Farewell, Aquarius, and we thank you.",
+     "who": "Joe Kerwin, CAPCOM · 141:30:05 GET",
+     "w": 1,
+     "sfx": [
+      {
+       "src": "tick",
+       "vol": 0.2
+      }
+     ],
+     "bid": "h11"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "h10",
+   "text": "Aquarius had kept three men alive for about three and a half days, on a lander built for two.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "p_lm_8562",
+     "kb": [
+      [
+       1.3,
+       0.5,
+       0.5
+      ],
+      [
+       2.0,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "credit": "NASA · AS13-59-8562",
+     "bid": "h10"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "h11",
+   "text": "At a hundred forty-two hours, forty minutes, Odyssey hit the top of the atmosphere. The heat of reentry cut off radio contact, as it always did. Blackout was expected to end three minutes and thirty-eight seconds after entry.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "142:40:46 GET · ENTRY INTERFACE",
+      "EXPECTED END OF BLACKOUT · ENTRY + 3:38"
+     ],
+     "w": 1,
+     "sfx": [
+      {
+       "src": "static",
+       "vol": 0.15
+      }
+     ],
+     "bid": "h11"
+    },
+    {
+     "k": "clip",
+     "v": "v_sp_mocr",
+     "ss": 2,
+     "w": 1,
+     "credit": "NASA · splashdown and recovery TV, April 17, 1970 · Mission Control",
+     "label": "NASA TV",
+     "bid": "h11"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "h12",
+   "text": "In Mission Control, they waited. Three minutes, thirty-eight came and went. Then four minutes. Then five. A tracking aircraft reported a signal. Kerwin called.",
+   "shots": [
+    {
+     "k": "clip",
+     "v": "v_sp_mocr",
+     "ss": 30,
+     "w": 1,
+     "credit": "NASA · splashdown and recovery TV, April 17, 1970",
+     "bid": "h12"
+    },
+    {
+     "k": "clip",
+     "v": "v_houston",
+     "ss": 1442,
+     "w": 1,
+     "credit": "NASA film “Houston, We've Got a Problem” (1970) · National Archives",
+     "bid": "h12"
+    }
+   ],
+   "tail": 0.4
+  },
+  {
+   "t": "hold",
+   "id": "h12",
+   "dur": 5.0,
+   "shots": [
+    {
+     "k": "quote",
+     "text": "Odyssey, Houston standing by. Over.",
+     "who": "Joe Kerwin · 142:46:03 GET",
+     "w": 1,
+     "sfx": [
+      {
+       "src": "static",
+       "vol": 0.12
+      }
+     ],
+     "bid": "h12"
+    }
+   ]
+  },
+  {
+   "t": "hold",
+   "id": "h13",
+   "dur": 4.0,
+   "shots": [
+    {
+     "k": "quote",
+     "text": "Okay, Joe.",
+     "who": "Jack Swigert · 142:46:08 GET",
+     "w": 1,
+     "sfx": [
+      {
+       "src": "tick",
+       "vol": 0.2
+      }
+     ],
+     "bid": "h13"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "h13",
+   "text": "Why the blackout ran long was never settled. One suggestion is the shallow entry angle. The official reports don't take it up.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "p_mcc_splash",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.3,
+       0.6,
+       0.35
+      ]
+     ],
+     "w": 1,
+     "credit": "NASA / Johnson Space Center · Mission Control at splashdown (S70-35471)",
+     "bid": "h13"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "h14",
+   "text": "Three main parachutes. At a hundred forty-two hours, fifty-four minutes, forty-one seconds, Odyssey splashed down in the South Pacific, within sight of the recovery ship, U.S.S. Iwo Jima.",
+   "shots": [
+    {
+     "k": "clip",
+     "v": "v_sp_chutes",
+     "ss": 20,
+     "w": 1,
+     "credit": "NASA · splashdown and recovery TV, April 17, 1970",
+     "bid": "h14"
+    },
+    {
+     "k": "photo",
+     "img": "p_splash_35644",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.25,
+       0.5,
+       0.55
+      ]
+     ],
+     "w": 1,
+     "credit": "NASA · (S70-35644)",
+     "bid": "h14"
+    },
+    {
+     "k": "clip",
+     "v": "v_sp_cm",
+     "ss": 15,
+     "w": 1,
+     "credit": "NASA · splashdown and recovery TV, April 17, 1970",
+     "bid": "h14"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "h15",
+   "text": "The crew were aboard the ship within forty-five minutes. Haise had a urinary tract infection. All three were exhausted.",
+   "shots": [
+    {
+     "k": "clip",
+     "v": "v_sp_heli",
+     "ss": 10,
+     "w": 1,
+     "credit": "NASA · splashdown and recovery TV, April 17, 1970",
+     "bid": "h15"
+    },
+    {
+     "k": "photo",
+     "img": "p_iwojima",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.45
+      ],
+      [
+       1.2,
+       0.5,
+       0.4
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "NASA · aboard U.S.S. Iwo Jima (GPN-2002-000054)",
+     "bid": "h15"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "h16",
+   "text": "In Houston, the room let go.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "p_celebrate",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.45,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "NASA / Johnson Space Center · Mission Control celebrates (GPN-2000-001313)",
+     "bid": "h16"
+    },
+    {
+     "k": "clip",
+     "v": "v_houston",
+     "ss": 1562,
+     "w": 1,
+     "credit": "NASA film “Houston, We've Got a Problem” (1970) · National Archives",
+     "bid": "h16"
+    }
+   ],
+   "tail": 1.0
+  },
+  {
+   "t": "vo",
+   "id": "i01",
+   "text": "Two months later, the Cortright board delivered its report. The accident, it said, was not a chance malfunction. It resulted from an unusual combination of mistakes, coupled with a somewhat deficient and unforgiving design.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "d_rb@174",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.6,
+       0.48,
+       0.64
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.3,
+        0.63,
+        0.85,
+        0.647
+       ],
+       "at": 0.35,
+       "d": 0.1
+      },
+      {
+       "r": [
+        0.14,
+        0.646,
+        0.45,
+        0.663
+       ],
+       "at": 0.55,
+       "d": 0.1
+      }
+     ],
+     "w": 1.4,
+     "sfx": "page",
+     "credit": "NASA · Report of Apollo 13 Review Board, 1970, page 5-1",
+     "bid": "i01"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "i02",
+   "text": "A switch rated for the wrong voltage. A shelf dropped two inches. A tank that wouldn't empty, and a fix that cooked its wiring. Each one looked small at the time. The board judged the result nearly catastrophic.",
+   "shots": [
+    {
+     "k": "timeline",
+     "items": [
+      [
+       "1965",
+       "Heater spec raised to 65 V · switches unchanged"
+      ],
+      [
+       "OCT 1968",
+       "Shelf dropped ~2 inches"
+      ],
+      [
+       "MAR 1970",
+       "Tank won't empty · 8 h on heaters"
+      ],
+      [
+       "APR 13, 1970",
+       "Fans on · tank 2 fails"
+      ]
+     ],
+     "focus": 3,
+     "w": 1,
+     "sfx": "tick",
+     "bid": "i02"
+    },
+    {
+     "k": "doc",
+     "img": "d_rb@176",
+     "kb": [
+      [
+       1.2,
+       0.48,
+       0.58
+      ],
+      [
+       1.5,
+       0.46,
+       0.59
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.19,
+        0.573,
+        0.725,
+        0.598
+       ],
+       "at": 0.3,
+       "d": 0.1
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "NASA · Report of Apollo 13 Review Board, 1970, page 5-3",
+     "bid": "i02"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "i03",
+   "text": "The oxygen tanks were redesigned before the next flight. Ken Mattingly flew to the Moon two years later, on Apollo 16.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "p_tank14",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.3,
+       0.5,
+       0.4
+      ]
+     ],
+     "w": 1,
+     "credit": "NASA · the redesigned tank for Apollo 14 (S71-16745)",
+     "bid": "i03"
+    },
+    {
+     "k": "photo",
+     "img": "p_debrief",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "NASA · postflight debrief (S70-35747)",
+     "bid": "i03"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "i04",
+   "text": "Apollo 13 never reached the surface of the Moon. What it is remembered for is the trip home. Eighty-seven hours, worked out minute by minute, by people on the ground and three men in a lander built for something else.",
+   "shots": [
+    {
+     "k": "clip",
+     "v": "v_houston",
+     "ss": 467,
+     "w": 1,
+     "credit": "NASA film “Houston, We've Got a Problem” (1970) · National Archives · Earth from Apollo 13",
+     "rate": 0.7,
+     "bid": "i04"
+    }
+   ],
+   "tail": 2.5
+  },
+  {
+   "t": "hold",
+   "id": "end",
+   "dur": 9.0,
+   "shots": [
+    {
+     "k": "end",
+     "lines": [
+      "THE LIFEBOAT · APOLLO 13",
+      "Records quoted: Report of Apollo 13 Review Board (1970) · Apollo 13 Mission Report MSC-02680 · Apollo 13 Flight Journal (NASA History)",
+      "Film, photos and audio: NASA (public domain), via National Archives, NASA Image Library and Wikimedia Commons",
+      "Music: Kevin MacLeod (incompetech.com), CC BY 3.0 · Sources for every fact are listed in the description"
+     ],
+     "bid": "end"
+    }
+   ]
+  },
+  {
+   "t": "hold",
+   "id": "brand",
+   "dur": 6.0,
+   "shots": [
+    {
+     "k": "brand",
+     "sub": "Secret cases. Hidden truths.",
+     "sfx": [
+      {
+       "src": "boom1_far",
+       "vol": 0.35,
+       "at": 0.3
+      }
+     ],
+     "bid": "brand"
+    }
+   ]
+  }
+ ],
+ "music": [
+  {
+   "at": "open",
+   "until": "c03",
+   "src": "mu_drone_d",
+   "vol": 0.42,
+   "fin": 30
+  },
+  {
+   "at": "c04",
+   "until": "ident",
+   "src": "mu_gathering_darkness",
+   "vol": 0.26,
+   "fin": 20
+  },
+  {
+   "at": "title",
+   "until": "ch1",
+   "src": "mu_lightless_dawn",
+   "vol": 0.5,
+   "fin": 10
+  },
+  {
+   "at": "b01",
+   "until": "b07",
+   "src": "mu_echoes_of_time",
+   "vol": 0.22
+  },
+  {
+   "at": "b07",
+   "until": "b12",
+   "src": "mu_interloper",
+   "vol": 0.22
+  },
+  {
+   "at": "b12",
+   "until": "ch2",
+   "src": "mu_spacial_winds",
+   "vol": 0.24
+  },
+  {
+   "at": "e01",
+   "until": "e07",
+   "src": "mu_static_motion",
+   "vol": 0.24
+  },
+  {
+   "at": "e08",
+   "until": "ch3",
+   "src": "mu_darkness_speaks",
+   "vol": 0.22
+  },
+  {
+   "at": "f01",
+   "until": "f09",
+   "src": "mu_dark_walk",
+   "vol": 0.22
+  },
+  {
+   "at": "f09",
+   "until": "ch4",
+   "src": "mu_phantom_from_space",
+   "vol": 0.24
+  },
+  {
+   "at": "g01",
+   "until": "g07",
+   "src": "mu_ossuary_turn",
+   "vol": 0.22
+  },
+  {
+   "at": "g07",
+   "until": "ch5",
+   "src": "mu_long_note_two",
+   "vol": 0.22
+  },
+  {
+   "at": "h01",
+   "until": "h11",
+   "src": "mu_satiate_strings",
+   "vol": 0.22
+  },
+  {
+   "at": "h11",
+   "until": "h14",
+   "src": "mu_drone_d",
+   "vol": 0.3
+  },
+  {
+   "at": "h14",
+   "until": "i01",
+   "src": "mu_lightless_dawn",
+   "vol": 0.3
+  },
+  {
+   "at": "i01",
+   "until": "brand",
+   "src": "mu_heartbreaking",
+   "vol": 0.28,
+   "uoff": 5
+  }
+ ],
+ "sfx": [
+  {
+   "at": "e04",
+   "src": "pulse",
+   "vol": 0.22
+  },
+  {
+   "at": "f09",
+   "src": "wind",
+   "vol": 0.15
+  },
+  {
+   "at": "g08",
+   "src": "subhum",
+   "vol": 0.2
+  },
+  {
+   "at": "h12",
+   "src": "static",
+   "vol": 0.12
+  }
+ ],
+ "credits": {},
+ "cd": {
+  "fmt": "hms",
+  "label": "",
+  "clock": [
+   [
+    "open",
+    201160,
+    {
+     "fmt": "get",
+     "label": "Ground elapsed time",
+     "hold": true
+    }
+   ],
+   [
+    "c01",
+    201178,
+    {}
+   ],
+   [
+    "c02",
+    201200,
+    {}
+   ],
+   [
+    "c03",
+    201293,
+    {
+     "hold": true
+    }
+   ],
+   [
+    "s01",
+    201319,
+    {}
+   ],
+   [
+    "c04",
+    201350,
+    {}
+   ],
+   [
+    "c06",
+    201420,
+    {
+     "hold": true
+    }
+   ],
+   [
+    "ident",
+    null,
+    {}
+   ],
+   [
+    "b12",
+    0,
+    {
+     "fmt": "get",
+     "label": "Ground elapsed time",
+     "hold": true
+    }
+   ],
+   [
+    "b13",
+    300,
+    {}
+   ],
+   [
+    "b14",
+    9300,
+    {
+     "hold": true
+    }
+   ],
+   [
+    "b15",
+    200400,
+    {}
+   ],
+   [
+    "ch2",
+    null,
+    {}
+   ],
+   [
+    "e01",
+    201180,
+    {
+     "fmt": "get",
+     "label": "Ground elapsed time"
+    }
+   ],
+   [
+    "e03",
+    201300,
+    {}
+   ],
+   [
+    "e06",
+    201600,
+    {}
+   ],
+   [
+    "s02",
+    202137,
+    {}
+   ],
+   [
+    "e08",
+    202160,
+    {}
+   ],
+   [
+    "e09",
+    205200,
+    {}
+   ],
+   [
+    "e10",
+    207780,
+    {}
+   ],
+   [
+    "e11",
+    211200,
+    {
+     "hold": true
+    }
+   ],
+   [
+    "ch3",
+    null,
+    {}
+   ],
+   [
+    "f01",
+    210600,
+    {
+     "fmt": "get",
+     "label": "Ground elapsed time"
+    }
+   ],
+   [
+    "f03",
+    219600,
+    {}
+   ],
+   [
+    "f05",
+    222000,
+    {}
+   ],
+   [
+    "f07",
+    252000,
+    {}
+   ],
+   [
+    "f09",
+    277680,
+    {}
+   ],
+   [
+    "f11",
+    280600,
+    {}
+   ],
+   [
+    "f12",
+    286059,
+    {}
+   ],
+   [
+    "f13",
+    286800,
+    {
+     "hold": true
+    }
+   ],
+   [
+    "ch4",
+    null,
+    {}
+   ],
+   [
+    "g01",
+    288000,
+    {
+     "fmt": "get",
+     "label": "Ground elapsed time"
+    }
+   ],
+   [
+    "g03",
+    289853,
+    {}
+   ],
+   [
+    "g04",
+    307320,
+    {}
+   ],
+   [
+    "g05",
+    324557,
+    {}
+   ],
+   [
+    "g06",
+    327000,
+    {}
+   ],
+   [
+    "g07",
+    328226,
+    {}
+   ],
+   [
+    "g08",
+    331200,
+    {}
+   ],
+   [
+    "g10",
+    350036,
+    {}
+   ],
+   [
+    "g11",
+    374400,
+    {}
+   ],
+   [
+    "g12",
+    379108,
+    {}
+   ],
+   [
+    "g13",
+    379800,
+    {
+     "hold": true
+    }
+   ],
+   [
+    "ch5",
+    null,
+    {}
+   ],
+   [
+    "h01",
+    432000,
+    {
+     "fmt": "get",
+     "label": "Ground elapsed time"
+    }
+   ],
+   [
+    "h03",
+    454483,
+    {}
+   ],
+   [
+    "h04",
+    460800,
+    {}
+   ],
+   [
+    "h05",
+    495591,
+    {}
+   ],
+   [
+    "h06",
+    496926,
+    {}
+   ],
+   [
+    "h08",
+    504600,
+    {}
+   ],
+   [
+    "h09",
+    509402,
+    {}
+   ],
+   [
+    "h10",
+    509520,
+    {}
+   ],
+   [
+    "h11",
+    513646,
+    {}
+   ],
+   [
+    "h13",
+    513990,
+    {}
+   ],
+   [
+    "h14",
+    514320,
+    {}
+   ],
+   [
+    "h15",
+    514481,
+    {
+     "hold": true
+    }
+   ],
+   [
+    "i01",
+    null,
+    {}
+   ]
+  ],
+  "tl": {
+   "a": 201000,
+   "b": 514800,
+   "l0": "55:50 GET",
+   "l1": "143:00 GET",
+   "marks": [
+    [
+     201293,
+     "Tank 2 fails",
+     true
+    ],
+    [
+     207780,
+     "Into Aquarius"
+    ],
+    [
+     221383,
+     "Free return"
+    ],
+    [
+     286059,
+     "PC+2"
+    ],
+    [
+     328226,
+     "Mailbox"
+    ],
+    [
+     379108,
+     "Manual burn"
+    ],
+    [
+     504600,
+     "Odyssey power-up"
+    ],
+    [
+     514481,
+     "Splashdown",
+     true
+    ]
+   ]
+  }
+ }
+}

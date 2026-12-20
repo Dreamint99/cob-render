@@ -1,0 +1,3702 @@
+{
+ "id": "unabomber",
+ "title": "FC",
+ "voice": {
+  "ref": "fd176117735446968cca7911ee4da42b",
+  "speed": 1.0,
+  "name": "DEEP STORY (fish.audio library voice)"
+ },
+ "seq": [
+  {
+   "t": "hold",
+   "dur": 4.0,
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "APRIL 3, 1996",
+      "NEAR LINCOLN, MONTANA"
+     ],
+     "w": 1,
+     "sfx": [
+      {
+       "src": "wind",
+       "vol": 0.3
+      }
+     ]
+    }
+   ],
+   "id": "open",
+   "chapter": "Cold open"
+  },
+  {
+   "t": "sync",
+   "id": "s00",
+   "v": "unabomber_a_podcast",
+   "a": 4.4,
+   "b": 15.4,
+   "shots": [
+    {
+     "k": "tape",
+     "head": "AUDIO · INSIDE THE FBI PODCAST",
+     "sub": "FBI Office of Public Affairs · April 2021",
+     "who": "Steve Lewis, Inside the FBI",
+     "caps": [
+      [
+       0,
+       5.6,
+       "April 3, 1996. Two FBI agents and a U.S. Forest Service"
+      ],
+      [
+       5.6,
+       11.0,
+       "police officer knock on the door of a 10-by-12-foot cabin secluded in the Montana mountains."
+      ]
+     ],
+     "w": 1,
+     "sfx": [
+      {
+       "src": "tapehiss",
+       "vol": 0.14
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o01",
+   "text": "The cabin has one room. No electricity. No running water. The man who lives here gets around on an old bicycle, and keeps mostly to himself.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "unabomber_cabin_out",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.22,
+       0.55,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "credit": "FBI evidence photo · 1996",
+     "loc": "Near Lincoln, Montana"
+    },
+    {
+     "k": "photo",
+     "img": "unabomber_bicycle",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.18,
+       0.45,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "credit": "FBI evidence photo · 1996"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o02",
+   "text": "The agents don't have an arrest warrant. They have a search warrant, and a theory. A theory that rests, to a remarkable degree, on the way this man writes.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "unabomber_mailbox",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.25,
+       0.62,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "credit": "FBI evidence photo · 1996"
+    },
+    {
+     "k": "photo",
+     "img": "unabomber_typewriter",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.3,
+       0.48,
+       0.6
+      ]
+     ],
+     "w": 1,
+     "credit": "FBI evidence photo · 1996"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o03",
+   "text": "If they're right, this is the man the FBI has been hunting for seventeen years. Someone who builds bombs out of scrap wood and wire, and sends them to people he has never met. Sixteen bombs. Three people dead. Nearly two dozen injured.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "unabomber_shrapnel",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.15,
+       0.45,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "fit": "print",
+     "credit": "FBI · fragments of the 1987 Salt Lake City bomb"
+    },
+    {
+     "k": "map",
+     "cam": [
+      [
+       -97,
+       39,
+       30
+      ],
+      [
+       -97,
+       39,
+       34
+      ]
+     ],
+     "w": 1.3,
+     "geo": "usa",
+     "relief": false,
+     "kx": 0.8,
+     "pins": [
+      {
+       "ll": [
+        -87.65,
+        41.87
+       ],
+       "name": "Chicago",
+       "at": 0.05,
+       "red": false,
+       "pulse": false,
+       "side": "l"
+      },
+      {
+       "ll": [
+        -87.68,
+        42.05
+       ],
+       "name": "",
+       "at": 0.09,
+       "red": false,
+       "pulse": false,
+       "side": "l"
+      },
+      {
+       "ll": [
+        -87.84,
+        42.26
+       ],
+       "name": "",
+       "at": 0.13,
+       "red": false,
+       "pulse": false
+      },
+      {
+       "ll": [
+        -111.89,
+        40.76
+       ],
+       "name": "Salt Lake City",
+       "at": 0.16999999999999998,
+       "red": false,
+       "pulse": false
+      },
+      {
+       "ll": [
+        -86.8,
+        36.14
+       ],
+       "name": "Nashville",
+       "at": 0.21000000000000002,
+       "red": false,
+       "pulse": false
+      },
+      {
+       "ll": [
+        -122.26,
+        37.87
+       ],
+       "name": "Berkeley",
+       "at": 0.25,
+       "red": false,
+       "pulse": false
+      },
+      {
+       "ll": [
+        -122.23,
+        47.31
+       ],
+       "name": "Auburn",
+       "at": 0.29,
+       "red": false,
+       "pulse": false
+      },
+      {
+       "ll": [
+        -83.74,
+        42.28
+       ],
+       "name": "Ann Arbor",
+       "at": 0.33,
+       "red": false,
+       "pulse": false
+      },
+      {
+       "ll": [
+        -121.49,
+        38.58
+       ],
+       "name": "Sacramento",
+       "at": 0.37,
+       "red": true,
+       "pulse": false,
+       "side": "l"
+      },
+      {
+       "ll": [
+        -122.46,
+        37.87
+       ],
+       "name": "",
+       "at": 0.41,
+       "red": false,
+       "pulse": false,
+       "side": "l"
+      },
+      {
+       "ll": [
+        -72.92,
+        41.31
+       ],
+       "name": "New Haven",
+       "at": 0.45,
+       "red": false,
+       "pulse": false
+      },
+      {
+       "ll": [
+        -74.26,
+        40.86
+       ],
+       "name": "North Caldwell",
+       "at": 0.49,
+       "red": true,
+       "pulse": false,
+       "side": "l"
+      }
+     ],
+     "sfx": "whoosh"
+    },
+    {
+     "k": "stat",
+     "sub": "bombs · 1978–1995",
+     "w": 1,
+     "n": 16,
+     "srcl": "FBI"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o04",
+   "text": "He has left no fingerprints. No useful hair or fibre. For most of those years, the only picture anyone has of him is a sketch. A man in a hooded sweatshirt and aviator sunglasses.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "unabomber_sketch",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.45
+      ],
+      [
+       1.35,
+       0.5,
+       0.36
+      ]
+     ],
+     "w": 1,
+     "fit": "print",
+     "grade": "archive",
+     "credit": "FBI composite sketch · February 1987"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o05",
+   "text": "The man inside the cabin is a former mathematics professor. In the FBI's files, he is suspect number two thousand, four hundred and sixteen.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "unabomber_berkeley68",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.4
+      ],
+      [
+       1.3,
+       0.52,
+       0.35
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "George Bergman · CC BY-SA 4.0",
+     "loc": "UC Berkeley, 1968"
+    },
+    {
+     "k": "type",
+     "lines": [
+      "SUSPECT No. 2,416"
+     ],
+     "w": 1,
+     "sfx": "stamp"
+    }
+   ],
+   "tail": 0.6
+  },
+  {
+   "t": "vo",
+   "id": "o06",
+   "text": "This is the story of how the FBI found him. Not with a fingerprint, or a satellite, or a lucky traffic stop. But with an essay. And a brother.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "unabomber_manifesto_wp",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "fit": "print",
+     "credit": "FBI · the typed manuscript sent to The Washington Post"
+    },
+    {
+     "k": "black"
+    }
+   ],
+   "tail": 0.8
+  },
+  {
+   "t": "hold",
+   "dur": 7.5,
+   "shots": [
+    {
+     "k": "title",
+     "title": "FC",
+     "sub": "The seventeen-year hunt for the Unabomber",
+     "sfx": [
+      {
+       "src": "boom_hit",
+       "vol": 0.6,
+       "at": 0.3
+      },
+      {
+       "src": "riser",
+       "vol": 0.25,
+       "at": 0
+      }
+     ]
+    }
+   ],
+   "id": "title"
+  },
+  {
+   "t": "hold",
+   "id": "ch1",
+   "dur": 5.5,
+   "chapter": "The Parking Lot",
+   "shots": [
+    {
+     "k": "card",
+     "kicker": "Chapter One",
+     "title": "The Parking Lot",
+     "sfx": [
+      {
+       "src": "boom_hit",
+       "vol": 0.5,
+       "at": 0.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c01",
+   "text": "It starts on May twenty-fifth, 1978, in a parking lot at the University of Illinois campus in Chicago. Someone finds a package on the ground. It's addressed. It's stamped. The return address is a professor at Northwestern University, so it's sent back to him.",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       -88,
+       42,
+       160
+      ],
+      [
+       -87.7,
+       41.95,
+       420
+      ]
+     ],
+     "w": 1.2,
+     "geo": "usa",
+     "relief": false,
+     "kx": 0.8,
+     "pins": [
+      {
+       "ll": [
+        -87.65,
+        41.87
+       ],
+       "name": "Chicago",
+       "sub": "May 25, 1978",
+       "at": 0.15,
+       "red": true
+      },
+      {
+       "ll": [
+        -87.68,
+        42.05
+       ],
+       "name": "Evanston",
+       "sub": "Northwestern University",
+       "at": 0.45,
+       "side": "l"
+      }
+     ],
+     "routes": [
+      {
+       "pts": [
+        [
+         -87.65,
+         41.87
+        ],
+        [
+         -87.68,
+         42.05
+        ]
+       ],
+       "at": 0.5,
+       "d": 0.3
+      }
+     ],
+     "sfx": "whoosh"
+    },
+    {
+     "k": "clip",
+     "v": "unabomber_v_typing",
+     "ss": 6.0,
+     "w": 1,
+     "grade": "bw",
+     "label": "Representative footage",
+     "credit": "Sounds of Changes · CC BY 3.0"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c02",
+   "text": "The professor has never seen it before. He calls campus security. A security officer opens it, and it explodes in his hands. He survives, with minor injuries.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "unabomber_package",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "fit": "print",
+     "credit": "FBI laboratory photo · a UNABOM package",
+     "label": "FBI LAB PHOTO · NOT THE 1978 DEVICE"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c03",
+   "text": "Years later, investigators would puzzle over that first package. It carried ten dollars in stamps, but nobody had mailed it. It had been left beside a car. Why?",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "unabomber_package",
+     "kb": [
+      [
+       1.6,
+       0.5,
+       0.3
+      ],
+      [
+       1.9,
+       0.5,
+       0.28
+      ]
+     ],
+     "w": 1,
+     "fit": "print",
+     "credit": "FBI laboratory photo"
+    },
+    {
+     "k": "type",
+     "lines": [
+      "$10 IN STAMPS",
+      "NEVER MAILED"
+     ],
+     "w": 1,
+     "sfx": "tick"
+    }
+   ],
+   "tail": 0.8
+  },
+  {
+   "t": "vo",
+   "id": "c04",
+   "text": "A year later, a graduate student at Northwestern opens a box left in a room students share. It looks like a present. He's hurt too. Then, in November 1979, the bomber does something that brings in the FBI.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "unabomber_hist_books",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.18,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "credit": "FBI evidence photo · 1996",
+     "grade": "cool"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c05",
+   "text": "American Airlines Flight 444 takes off from Chicago for Washington. In the luggage compartment is a bomb. In the air, it goes off, and the cabin fills with smoke.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "unabomber_727",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.55,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "archive",
+     "label": "Representative footage",
+     "credit": "American Airlines Boeing 727 · Eduard Marmet, CC BY-SA 3.0"
+    },
+    {
+     "k": "map",
+     "cam": [
+      [
+       -82,
+       40.5,
+       70
+      ],
+      [
+       -82,
+       40.5,
+       85
+      ]
+     ],
+     "w": 1,
+     "geo": "usa",
+     "relief": false,
+     "kx": 0.8,
+     "pins": [
+      {
+       "ll": [
+        -87.65,
+        41.87
+       ],
+       "name": "Chicago",
+       "at": 0.05
+      },
+      {
+       "ll": [
+        -77.04,
+        38.9
+       ],
+       "name": "Washington",
+       "at": 0.3
+      }
+     ],
+     "routes": [
+      {
+       "pts": [
+        [
+         -87.65,
+         41.87
+        ],
+        [
+         -83,
+         41.4
+        ],
+        [
+         -77.04,
+         38.9
+        ]
+       ],
+       "at": 0.1,
+       "d": 0.55,
+       "red": true
+      }
+     ],
+     "sfx": "whoosh"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c06",
+   "text": "The plane lands safely. Several passengers suffer from smoke inhalation. It could have been much worse. The bomb just didn't work the way it was meant to.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "unabomber_727b",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.15,
+       0.45,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "archive",
+     "label": "Representative footage",
+     "credit": "American Airlines Boeing 727 · Kambui, CC BY 2.0"
+    }
+   ]
+  },
+  {
+   "t": "sync",
+   "id": "s01a",
+   "v": "unabomber_a_podcast",
+   "a": 302.3,
+   "b": 324.5,
+   "shots": [
+    {
+     "k": "tape",
+     "head": "AUDIO · INSIDE THE FBI PODCAST",
+     "sub": "FBI Office of Public Affairs · April 2021",
+     "who": "Terry Turchie, head of the UNABOM Task Force (retired)",
+     "caps": [
+      [
+       0,
+       3.4,
+       "The third bomb was interesting because it had been placed on an airplane."
+      ],
+      [
+       3.8,
+       11.0,
+       "Most people don't realize that almost immediately in the Unabomber's career, he could have brought down an airplane and killed many people."
+      ],
+      [
+       11.4,
+       22.2,
+       "But that third bomb, which was on that plane in 1979, flying from Chicago to Washington, D.C., simply malfunctioned and didn't work right."
+      ]
+     ],
+     "w": 1,
+     "sfx": [
+      {
+       "src": "tapehiss",
+       "vol": 0.14
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c07",
+   "text": "Now the FBI takes the case, with the A.T.F. and the Postal Inspection Service. Their targets so far are universities and an airline. So the Bureau gives the case a code name. UNABOM. UN for university, A for airline, BOM for bombing.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "unabomber_vault1@6",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.3
+      ],
+      [
+       1.5,
+       0.35,
+       0.18
+      ]
+     ],
+     "hl": [],
+     "w": 1,
+     "sfx": "page",
+     "credit": "FBI Records: The Vault · UNABOM Task Force daily summary"
+    },
+    {
+     "k": "type",
+     "lines": [
+      "UN · A · BOM",
+      "UNIVERSITY · AIRLINE · BOMBING"
+     ],
+     "w": 1,
+     "sfx": "tick"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c08",
+   "text": "Seven months later, the president of United Airlines, Percy Wood, opens a package at his home outside Chicago. Inside is a novel called Ice Brothers. The bomb is hidden in the book. He survives, badly hurt.",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       -87.8,
+       42.1,
+       300
+      ],
+      [
+       -87.84,
+       42.2,
+       520
+      ]
+     ],
+     "w": 1,
+     "geo": "usa",
+     "relief": false,
+     "kx": 0.8,
+     "pins": [
+      {
+       "ll": [
+        -87.84,
+        42.26
+       ],
+       "name": "Lake Forest",
+       "sub": "June 10, 1980",
+       "at": 0.2,
+       "red": true
+      }
+     ]
+    },
+    {
+     "k": "photo",
+     "img": "unabomber_sci_books",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.25,
+       0.55,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "credit": "FBI evidence photo · 1996",
+     "grade": "cool"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c09",
+   "text": "The bombs keep coming, and they keep moving. A hallway at the University of Utah, in 1981. Vanderbilt, in Nashville, the next spring, where a secretary opens a package meant for her boss. Cory Hall, the engineering building at Berkeley, twice. A Boeing plant near Seattle. A psychology professor in Michigan.",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       -97,
+       39,
+       30
+      ],
+      [
+       -100,
+       40,
+       32
+      ]
+     ],
+     "w": 1.3,
+     "geo": "usa",
+     "relief": false,
+     "kx": 0.8,
+     "pins": [
+      {
+       "ll": [
+        -87.65,
+        41.87
+       ],
+       "name": "Chicago",
+       "at": 0.05,
+       "red": false,
+       "pulse": false,
+       "side": "l"
+      },
+      {
+       "ll": [
+        -87.68,
+        42.05
+       ],
+       "name": "",
+       "at": 0.09,
+       "red": false,
+       "pulse": false,
+       "side": "l"
+      },
+      {
+       "ll": [
+        -87.84,
+        42.26
+       ],
+       "name": "",
+       "at": 0.13,
+       "red": false,
+       "pulse": false
+      },
+      {
+       "ll": [
+        -111.89,
+        40.76
+       ],
+       "name": "Salt Lake City",
+       "at": 0.16999999999999998,
+       "red": false,
+       "pulse": false
+      },
+      {
+       "ll": [
+        -86.8,
+        36.14
+       ],
+       "name": "Nashville",
+       "at": 0.21000000000000002,
+       "red": false,
+       "pulse": false
+      },
+      {
+       "ll": [
+        -122.26,
+        37.87
+       ],
+       "name": "Berkeley",
+       "at": 0.25,
+       "red": false,
+       "pulse": false
+      },
+      {
+       "ll": [
+        -122.23,
+        47.31
+       ],
+       "name": "Auburn",
+       "at": 0.29,
+       "red": false,
+       "pulse": false
+      },
+      {
+       "ll": [
+        -83.74,
+        42.28
+       ],
+       "name": "Ann Arbor",
+       "at": 0.33,
+       "red": false,
+       "pulse": false
+      }
+     ],
+     "sfx": "whoosh"
+    },
+    {
+     "k": "photo",
+     "img": "unabomber_cory",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "credit": "Cory Hall, UC Berkeley · Wikimedia Commons, CC BY-SA 4.0",
+     "loc": "Cory Hall, Berkeley"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c10",
+   "text": "The FBI's lab takes every fragment apart. It doesn't help. The bomber builds his devices from scrap. Scraps of wood. Ordinary wire. Pieces of pipe. Parts you could find almost anywhere.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "unabomber_pipes",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.25,
+       0.5,
+       0.55
+      ]
+     ],
+     "w": 1,
+     "credit": "FBI evidence photo · 1996"
+    },
+    {
+     "k": "photo",
+     "img": "unabomber_parts",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.45,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "credit": "FBI evidence photo · 1996"
+    }
+   ]
+  },
+  {
+   "t": "sync",
+   "id": "s02",
+   "v": "unabomber_a_podcast",
+   "a": 569.1,
+   "b": 580.4,
+   "shots": [
+    {
+     "k": "tape",
+     "head": "AUDIO · INSIDE THE FBI PODCAST",
+     "sub": "FBI Office of Public Affairs · April 2021",
+     "who": "Kathleen Puckett, FBI special agent and profiler (retired)",
+     "caps": [
+      [
+       0,
+       5.8,
+       "This guy left practically no way to trace back any evidence that was left at the scene,"
+      ],
+      [
+       5.8,
+       9.9,
+       "parts of the bombs, components, anything else."
+      ],
+      [
+       9.9,
+       11.3,
+       "He was a real cipher."
+      ]
+     ],
+     "w": 1,
+     "sfx": [
+      {
+       "src": "tapehiss",
+       "vol": 0.14
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "sync",
+   "id": "s03",
+   "v": "unabomber_a_podcast",
+   "a": 592.9,
+   "b": 616.3,
+   "shots": [
+    {
+     "k": "tape",
+     "head": "AUDIO · INSIDE THE FBI PODCAST",
+     "sub": "FBI Office of Public Affairs · April 2021",
+     "who": "Kathleen Puckett, FBI special agent and profiler (retired)",
+     "caps": [
+      [
+       0,
+       7.0,
+       "In this case, they had no latent fingerprints, no hair and fibers that led anywhere."
+      ],
+      [
+       7.0,
+       13.4,
+       "Even in some of these devices along the way, the batteries were even stripped."
+      ],
+      [
+       13.4,
+       16.8,
+       "You couldn't even trace the batteries back to where they were purchased or acquired,"
+      ],
+      [
+       16.8,
+       23.3,
+       "and a lot of the wood and different things looked just like junk that was picked up by the side of the road."
+      ]
+     ],
+     "w": 1,
+     "sfx": [
+      {
+       "src": "tapehiss",
+       "vol": 0.14
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c11",
+   "text": "Then, in December 1985, in Sacramento, California, a man named Hugh Scrutton steps out of his computer store, and picks up what looks like a piece of lumber in the parking lot.",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       -121.6,
+       38.6,
+       300
+      ],
+      [
+       -121.49,
+       38.58,
+       700
+      ]
+     ],
+     "w": 1,
+     "geo": "usa",
+     "relief": false,
+     "kx": 0.8,
+     "pins": [
+      {
+       "ll": [
+        -121.49,
+        38.58
+       ],
+       "name": "Sacramento",
+       "sub": "December 11, 1985",
+       "at": 0.2,
+       "red": true
+      }
+     ],
+     "sfx": "whoosh"
+    },
+    {
+     "k": "photo",
+     "img": "unabomber_shelf",
+     "kb": [
+      [
+       1.1,
+       0.5,
+       0.5
+      ],
+      [
+       1.25,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "cool",
+     "credit": "FBI evidence photo · 1996"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c12",
+   "text": "He was thirty-eight. He was the first person the bomber killed.",
+   "shots": [
+    {
+     "k": "stat",
+     "big": "HUGH SCRUTTON",
+     "size": 96,
+     "sub": "Sacramento, California · December 11, 1985"
+    }
+   ],
+   "tail": 2.0
+  },
+  {
+   "t": "hold",
+   "id": "ch2",
+   "dur": 5.5,
+   "chapter": "The Witness",
+   "shots": [
+    {
+     "k": "card",
+     "kicker": "Chapter Two",
+     "title": "The Witness",
+     "sfx": [
+      {
+       "src": "boom_hit",
+       "vol": 0.5,
+       "at": 0.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c13",
+   "text": "February twentieth, 1987. Salt Lake City. Behind the window of a computer store called CAAMS, an employee notices a man in the parking lot. He bends down near the wheel of a car, leaves something on the ground, and walks away.",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       -111.5,
+       40.8,
+       200
+      ],
+      [
+       -111.89,
+       40.76,
+       600
+      ]
+     ],
+     "w": 1,
+     "geo": "usa",
+     "relief": false,
+     "kx": 0.8,
+     "pins": [
+      {
+       "ll": [
+        -111.89,
+        40.76
+       ],
+       "name": "Salt Lake City",
+       "sub": "February 20, 1987",
+       "at": 0.2,
+       "red": true
+      }
+     ],
+     "sfx": "whoosh"
+    },
+    {
+     "k": "photo",
+     "img": "unabomber_hoodie",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.4
+      ]
+     ],
+     "w": 1,
+     "fit": "print",
+     "credit": "FBI evidence photo · 1996"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c14",
+   "text": "Minutes later, the owner's son pulls in, and picks up what looks like boards with nails sticking out. It explodes. He survives, with severe injuries. But this time, someone has seen the bomber.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "unabomber_shrapnel",
+     "kb": [
+      [
+       1.1,
+       0.5,
+       0.5
+      ],
+      [
+       1.35,
+       0.4,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "fit": "print",
+     "credit": "FBI · fragments of the Salt Lake City bomb"
+    }
+   ]
+  },
+  {
+   "t": "sync",
+   "id": "s04",
+   "v": "unabomber_a_podcast",
+   "a": 946.9,
+   "b": 960.8,
+   "shots": [
+    {
+     "k": "tape",
+     "head": "AUDIO · INSIDE THE FBI PODCAST",
+     "sub": "FBI Office of Public Affairs · April 2021",
+     "who": "Terry Turchie, head of the UNABOM Task Force (retired)",
+     "caps": [
+      [
+       0,
+       3.8,
+       "Cory Hall, UC Berkeley. That's a big factor in this."
+      ],
+      [
+       4.4,
+       7.6,
+       "Think of all that, and now look at this composite."
+      ],
+      [
+       8.2,
+       13.9,
+       "Look at this man in 1987 with the gray hooded sweatshirt and the aviator sunglasses."
+      ]
+     ],
+     "w": 1,
+     "sfx": [
+      {
+       "src": "tapehiss",
+       "vol": 0.14
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c15",
+   "text": "The witness's description becomes the sketch. The hood. The glasses. A mustache. It goes all over the country. And then the bomber does the one thing the investigators fear most. He stops.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "unabomber_sketch",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.5,
+       0.5,
+       0.4
+      ]
+     ],
+     "w": 1,
+     "fit": "print",
+     "grade": "archive",
+     "credit": "FBI composite sketch · 1987"
+    },
+    {
+     "k": "black"
+    }
+   ],
+   "tail": 1.0
+  },
+  {
+   "t": "vo",
+   "id": "c16",
+   "text": "One year without a bomb. Then two. Then six. Some people on the case start to wonder if he's dead, or has simply decided to stop.",
+   "shots": [
+    {
+     "k": "timeline",
+     "items": [
+      [
+       "1987",
+       "Salt Lake City"
+      ],
+      [
+       "1988",
+       "—"
+      ],
+      [
+       "1989",
+       "—"
+      ],
+      [
+       "1990",
+       "—"
+      ],
+      [
+       "1991",
+       "—"
+      ],
+      [
+       "1992",
+       "—"
+      ]
+     ],
+     "focus": 5,
+     "w": 1.2,
+     "sfx": "tick"
+    },
+    {
+     "k": "photo",
+     "img": "unabomber_cabin_loftwin",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.15,
+       0.5,
+       0.4
+      ]
+     ],
+     "w": 1,
+     "grade": "cool",
+     "credit": "FBI evidence photo · 1996"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c17",
+   "text": "Theories pile up. He's an aircraft mechanic. He's a scientist. Investigators even look at several women, because nobody can be sure the bomber is a man. The FBI's suspect list keeps growing.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "AIRCRAFT MECHANIC?",
+      "SCIENTIST?",
+      "A MAN? — NOT CERTAIN"
+     ],
+     "w": 1,
+     "left": true,
+     "sfx": "tick"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c18",
+   "text": "Then, on June twenty-second, 1993, a geneticist in Tiburon, California, opens a package in his kitchen. Two days later, a computer scientist at Yale, David Gelernter, opens another. Both men are badly injured. The bomber is back. And he is getting more dangerous.",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       -97,
+       39,
+       30
+      ],
+      [
+       -100,
+       40,
+       32
+      ]
+     ],
+     "w": 1,
+     "geo": "usa",
+     "relief": false,
+     "kx": 0.8,
+     "pins": [
+      {
+       "ll": [
+        -122.46,
+        37.87
+       ],
+       "name": "Tiburon",
+       "sub": "June 22, 1993",
+       "at": 0.1,
+       "red": true,
+       "side": "l"
+      },
+      {
+       "ll": [
+        -72.92,
+        41.31
+       ],
+       "name": "New Haven",
+       "sub": "June 24, 1993",
+       "at": 0.4,
+       "red": true
+      }
+     ],
+     "sfx": "whoosh"
+    },
+    {
+     "k": "stat",
+     "sub": "years of silence, then two bombs in three days",
+     "w": 1,
+     "big": "6",
+     "srcl": "FBI"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c19",
+   "text": "And for the first time, he starts to talk. He sends a letter to The New York Times.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "unabomber_clippings",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "credit": "FBI evidence photo · 1996"
+    }
+   ],
+   "tail": 0.4
+  },
+  {
+   "t": "sync",
+   "id": "s05",
+   "v": "unabomber_a_podcast",
+   "a": 714.1,
+   "b": 733.8,
+   "shots": [
+    {
+     "k": "tape",
+     "head": "AUDIO · INSIDE THE FBI PODCAST",
+     "sub": "FBI Office of Public Affairs · April 2021",
+     "who": "Kathleen Puckett, FBI special agent and profiler (retired)",
+     "caps": [
+      [
+       0,
+       7.7,
+       "The letter said, essentially: we are an anarchist group. We are the anarchist group FC."
+      ],
+      [
+       9.0,
+       15.0,
+       "And, you know, by the time you receive this, something significant will have occurred."
+      ],
+      [
+       15.7,
+       19.7,
+       "And then what fascinated me was the statement, \"if nothing goes wrong.\""
+      ]
+     ],
+     "w": 1,
+     "sfx": [
+      {
+       "src": "tapehiss",
+       "vol": 0.14
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c20",
+   "text": "F.C. The investigators didn't believe the part about a group. Nobody, they reasoned, could keep a group that quiet for fifteen years. This was one man. Careful. Patient. And now, writing.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "\"FC\""
+     ],
+     "w": 1,
+     "sfx": "stamp"
+    },
+    {
+     "k": "photo",
+     "img": "unabomber_triptych",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.12,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "cool",
+     "credit": "FBI evidence photo · 1996"
+    }
+   ]
+  },
+  {
+   "t": "hold",
+   "id": "ch3",
+   "dur": 5.5,
+   "chapter": "The Task Force",
+   "shots": [
+    {
+     "k": "card",
+     "kicker": "Chapter Three",
+     "title": "The Task Force",
+     "sfx": [
+      {
+       "src": "boom_hit",
+       "vol": 0.5,
+       "at": 0.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c21",
+   "text": "By 1993, the FBI, the A.T.F. and the postal inspectors had been pulled together into a single UNABOM Task Force, in San Francisco. Early in 1994, an agent named Terry Turchie, in the FBI's Palo Alto office, got a call from headquarters.",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       -122.3,
+       37.6,
+       600
+      ],
+      [
+       -122.42,
+       37.77,
+       1000
+      ]
+     ],
+     "w": 1,
+     "geo": "usa",
+     "relief": false,
+     "kx": 0.8,
+     "pins": [
+      {
+       "ll": [
+        -122.42,
+        37.77
+       ],
+       "name": "San Francisco",
+       "sub": "UNABOM Task Force",
+       "at": 0.15,
+       "red": true
+      },
+      {
+       "ll": [
+        -122.14,
+        37.44
+       ],
+       "name": "Palo Alto",
+       "at": 0.4,
+       "side": "l"
+      }
+     ],
+     "sfx": "whoosh"
+    },
+    {
+     "k": "doc",
+     "img": "unabomber_vault1@10",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.3
+      ],
+      [
+       1.5,
+       0.4,
+       0.2
+      ]
+     ],
+     "hl": [],
+     "w": 1,
+     "sfx": "page",
+     "credit": "FBI Records: The Vault · UNABOM Task Force fax cover"
+    }
+   ]
+  },
+  {
+   "t": "sync",
+   "id": "s06",
+   "v": "unabomber_a_podcast",
+   "a": 194.0,
+   "b": 211.4,
+   "shots": [
+    {
+     "k": "tape",
+     "head": "AUDIO · INSIDE THE FBI PODCAST",
+     "sub": "FBI Office of Public Affairs · April 2021",
+     "who": "Terry Turchie, head of the UNABOM Task Force (retired)",
+     "caps": [
+      [
+       0,
+       6.6,
+       "He said, \"When do you think you can be here? How quickly can you get up to San Francisco from Palo Alto?\""
+      ],
+      [
+       7.2,
+       13.5,
+       "So I said, \"Well, Ed, I have a number of things to wrap up, of course. So how about a couple of weeks?\""
+      ],
+      [
+       14.0,
+       17.4,
+       "And he said, \"How about this afternoon at about two or three o'clock?\""
+      ]
+     ],
+     "w": 1,
+     "sfx": [
+      {
+       "src": "tapehiss",
+       "vol": 0.14
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c22",
+   "text": "Turchie took over a team that was tired. Some of the bombings were fifteen years old. So they started again, from the beginning. Every bombing re-investigated. Every theory written into a single document, and argued over, week after week. Every person on the team, agent or not, in the room.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "unabomber_vault1@1",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.3
+      ],
+      [
+       1.6,
+       0.5,
+       0.62
+      ]
+     ],
+     "hl": [],
+     "w": 1,
+     "sfx": "page",
+     "credit": "FBI Records: The Vault · FBI Laboratory report, UNABOM Major Case 75"
+    },
+    {
+     "k": "type",
+     "lines": [
+      "UNABOM",
+      "KNOWN FACTS, FICTION, AND THEORY"
+     ],
+     "w": 1,
+     "sfx": "tick"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c23",
+   "text": "Turchie also asked for a new profile of the bomber. He gave the job to Special Agent Kathleen Puckett, who was working toward a doctorate in clinical psychology. She started with the victims. What did they have in common?",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "unabomber_vault1@6",
+     "kb": [
+      [
+       1.2,
+       0.5,
+       0.5
+      ],
+      [
+       1.5,
+       0.5,
+       0.6
+      ]
+     ],
+     "hl": [],
+     "w": 1,
+     "sfx": "page",
+     "credit": "FBI Records: The Vault · UNABOM Task Force daily summary"
+    }
+   ]
+  },
+  {
+   "t": "sync",
+   "id": "s07",
+   "v": "unabomber_a_podcast",
+   "a": 800.0,
+   "b": 815.8,
+   "shots": [
+    {
+     "k": "tape",
+     "head": "AUDIO · INSIDE THE FBI PODCAST",
+     "sub": "FBI Office of Public Affairs · April 2021",
+     "who": "Kathleen Puckett, FBI special agent and profiler (retired)",
+     "caps": [
+      [
+       0,
+       2.9,
+       "None of the victims knew each other."
+      ],
+      [
+       2.9,
+       9.0,
+       "None of them had anything in common. None of them had been to school together, or had a fraternity membership…"
+      ],
+      [
+       9.8,
+       15.8,
+       "And we thought, you know, he's picking these people up out of things he's reading."
+      ]
+     ],
+     "w": 1,
+     "sfx": [
+      {
+       "src": "tapehiss",
+       "vol": 0.14
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c24",
+   "text": "So the team looked hard at what the bomber himself had left behind. That first package in Chicago, the one that was never mailed. Turchie suggested a simple reason. Maybe it didn't fit in the mailbox.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "unabomber_package",
+     "kb": [
+      [
+       1.1,
+       0.5,
+       0.5
+      ],
+      [
+       1.4,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "fit": "print",
+     "grade": "cool",
+     "credit": "FBI laboratory photo"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c25",
+   "text": "They rebuilt the package to size, and pulled the postal records for the mailbox that stood nearby in 1978. It wouldn't have fit. Which meant the bomber had probably carried it there himself, from somewhere close. He knew Chicago.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "TOO BIG FOR THE MAILBOX",
+      "LEFT BY HAND · HE KNEW CHICAGO"
+     ],
+     "w": 1,
+     "sfx": "tick"
+    },
+    {
+     "k": "map",
+     "cam": [
+      [
+       -90,
+       42,
+       60
+      ],
+      [
+       -87.65,
+       41.87,
+       220
+      ]
+     ],
+     "w": 1,
+     "geo": "usa",
+     "relief": false,
+     "kx": 0.8,
+     "pins": [
+      {
+       "ll": [
+        -87.65,
+        41.87
+       ],
+       "name": "Chicago",
+       "sub": "1978 – 1980",
+       "at": 0.3,
+       "red": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c26",
+   "text": "Put the bombings in order, and a life starts to appear. Chicago, from 1978 to 1980. Salt Lake City, in the early eighties. Then the San Francisco Bay Area. The task force began telling the public exactly that. And it put up a reward. One million dollars.",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       -97,
+       39,
+       30
+      ],
+      [
+       -102,
+       41,
+       30
+      ]
+     ],
+     "w": 1.3,
+     "geo": "usa",
+     "relief": false,
+     "kx": 0.8,
+     "pins": [
+      {
+       "ll": [
+        -87.65,
+        41.87
+       ],
+       "name": "Chicago",
+       "sub": "1978–80",
+       "at": 0.08
+      },
+      {
+       "ll": [
+        -111.89,
+        40.76
+       ],
+       "name": "Salt Lake City",
+       "sub": "1981–87",
+       "at": 0.3
+      },
+      {
+       "ll": [
+        -122.42,
+        37.77
+       ],
+       "name": "Bay Area",
+       "sub": "1985 →",
+       "at": 0.52,
+       "side": "l"
+      }
+     ],
+     "routes": [
+      {
+       "pts": [
+        [
+         -87.65,
+         41.87
+        ],
+        [
+         -111.89,
+         40.76
+        ],
+        [
+         -122.42,
+         37.77
+        ]
+       ],
+       "at": 0.1,
+       "d": 0.55,
+       "red": true
+      }
+     ],
+     "sfx": "whoosh"
+    },
+    {
+     "k": "photo",
+     "img": "unabomber_reward",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.3
+      ],
+      [
+       1.25,
+       0.5,
+       0.18
+      ]
+     ],
+     "w": 1,
+     "fit": "print",
+     "credit": "FBI · UNABOM reward poster"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c27",
+   "text": "It didn't stop him. On December tenth, 1994, an advertising executive named Thomas Mosser opened a package at his home in North Caldwell, New Jersey. His wife and their toddler had just left the house. He was killed.",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       -74.5,
+       40.8,
+       300
+      ],
+      [
+       -74.26,
+       40.86,
+       800
+      ]
+     ],
+     "w": 1,
+     "geo": "usa",
+     "relief": false,
+     "kx": 0.8,
+     "pins": [
+      {
+       "ll": [
+        -74.26,
+        40.86
+       ],
+       "name": "North Caldwell, N.J.",
+       "sub": "December 10, 1994",
+       "at": 0.2,
+       "red": true
+      }
+     ],
+     "sfx": "whoosh"
+    },
+    {
+     "k": "doc",
+     "img": "unabomber_vault1@1",
+     "kb": [
+      [
+       1.3,
+       0.5,
+       0.72
+      ],
+      [
+       1.5,
+       0.5,
+       0.72
+      ]
+     ],
+     "hl": [],
+     "w": 1,
+     "sfx": "page",
+     "credit": "FBI Records: The Vault · FBI Laboratory report, December 1994"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c28",
+   "text": "Four months later, in Sacramento, a package arrived at the office of the California Forestry Association, addressed to its former president. The man who opened it, the current president, Gilbert Murray, was killed.",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       -121.6,
+       38.6,
+       300
+      ],
+      [
+       -121.49,
+       38.58,
+       700
+      ]
+     ],
+     "w": 1,
+     "geo": "usa",
+     "relief": false,
+     "kx": 0.8,
+     "pins": [
+      {
+       "ll": [
+        -121.49,
+        38.58
+       ],
+       "name": "Sacramento",
+       "sub": "April 24, 1995",
+       "at": 0.2,
+       "red": true
+      }
+     ]
+    },
+    {
+     "k": "stat",
+     "big": "GILBERT MURRAY",
+     "size": 96,
+     "sub": "Sacramento, California · April 24, 1995"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c29",
+   "text": "Two deaths in four months. And the bomber was about to make his boldest move yet.",
+   "shots": [
+    {
+     "k": "black"
+    }
+   ],
+   "tail": 1.4
+  },
+  {
+   "t": "hold",
+   "id": "ch4",
+   "dur": 5.5,
+   "chapter": "The Essay",
+   "shots": [
+    {
+     "k": "card",
+     "kicker": "Chapter Four",
+     "title": "The Essay",
+     "sfx": [
+      {
+       "src": "boom_hit",
+       "vol": 0.5,
+       "at": 0.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c30",
+   "text": "In the summer of 1995, the bomber sent an offer to The New York Times, The Washington Post, and others. He had written an essay. About thirty-five thousand words. If a major paper printed it in full, he wrote, he would desist from terrorism.",
+   "shots": [
+    {
+     "k": "clip",
+     "v": "unabomber_v_typing",
+     "ss": 14.0,
+     "w": 1,
+     "grade": "bw",
+     "label": "Representative footage",
+     "credit": "Sounds of Changes · CC BY 3.0"
+    },
+    {
+     "k": "photo",
+     "img": "unabomber_auc02",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.3,
+       0.4,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "credit": "U.S. Marshals Service · manuscript from the cabin, 2011 auction"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c31",
+   "text": "The title was Industrial Society and Its Future. Its first line reads: The Industrial Revolution and its consequences have been a disaster for the human race.",
+   "shots": [
+    {
+     "k": "doc",
+     "head": [
+      "INDUSTRIAL SOCIETY AND ITS FUTURE",
+      "by FC · 1995"
+     ],
+     "lines": [
+      "INTRODUCTION",
+      "1. The Industrial Revolution and its consequences",
+      "have been a disaster for the human race."
+     ],
+     "w": 1,
+     "hl": [
+      {
+       "line": 1,
+       "at": 0.35,
+       "d": 0.2
+      },
+      {
+       "line": 2,
+       "at": 0.6,
+       "d": 0.15
+      }
+     ],
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.4
+      ],
+      [
+       1.3,
+       0.5,
+       0.42
+      ]
+     ],
+     "sfx": "page"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c32",
+   "text": "The first answer, inside the FBI, was no. You don't hand a killer a newspaper. But inside the task force, the argument changed.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "unabomber_manifesto_wp",
+     "kb": [
+      [
+       1.1,
+       0.5,
+       0.5
+      ],
+      [
+       1.4,
+       0.4,
+       0.4
+      ]
+     ],
+     "w": 1,
+     "fit": "print",
+     "grade": "cool",
+     "credit": "FBI · the typed manuscript"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c33",
+   "text": "Kathleen Puckett was all but certain the promise to stop was hollow. And the essay itself was full of very particular ideas, and very particular habits. The British spelling, analyse. Words in capitals instead of italics. Somebody, they reasoned, would have read this voice before.",
+   "shots": [
+    {
+     "k": "doc",
+     "head": [
+      "INDUSTRIAL SOCIETY AND ITS FUTURE",
+      "features flagged by the task force"
+     ],
+     "lines": [
+      "\"ANALYSE\"  — British spelling",
+      "WORDS IN CAPITALS FOR EMPHASIS",
+      "THE AUTHOR WRITES AS \"WE\""
+     ],
+     "w": 1,
+     "hl": [
+      {
+       "line": 0,
+       "at": 0.2,
+       "d": 0.12
+      },
+      {
+       "line": 1,
+       "at": 0.5,
+       "d": 0.12
+      }
+     ],
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.4
+      ],
+      [
+       1.2,
+       0.5,
+       0.45
+      ]
+     ],
+     "sfx": "page"
+    }
+   ]
+  },
+  {
+   "t": "sync",
+   "id": "s08",
+   "v": "unabomber_a_podcast",
+   "a": 973.7,
+   "b": 993.9,
+   "shots": [
+    {
+     "k": "tape",
+     "head": "AUDIO · INSIDE THE FBI PODCAST",
+     "sub": "FBI Office of Public Affairs · April 2021",
+     "who": "Terry Turchie, head of the UNABOM Task Force (retired)",
+     "caps": [
+      [
+       0,
+       5.8,
+       "Somebody would recognize this, because, first of all, the writings were very passionate, and it was obvious…"
+      ],
+      [
+       5.8,
+       16.5,
+       "that there's no question this man really believes in what he's writing here."
+      ],
+      [
+       16.5,
+       20.2,
+       "So he probably held these beliefs his entire life."
+      ]
+     ],
+     "w": 1,
+     "sfx": [
+      {
+       "src": "tapehiss",
+       "vol": 0.14
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c34",
+   "text": "The recommendation went up to the Director of the FBI, Louis Freeh, and the Attorney General, Janet Reno. They approved it. Publish it, and hope that a reader recognizes the author.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "RECOMMENDATION: PUBLISH",
+      "APPROVED · FBI DIRECTOR LOUIS FREEH · ATTORNEY GENERAL JANET RENO"
+     ],
+     "w": 1,
+     "sfx": "stamp"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c35",
+   "text": "On September nineteenth, 1995, after a joint decision with The New York Times, The Washington Post printed the whole thing, as a special section.",
+   "shots": [
+    {
+     "k": "stat",
+     "big": "SEPT. 19, 1995",
+     "size": 120,
+     "sub": "The Washington Post prints the essay in full"
+    }
+   ],
+   "tail": 0.8
+  },
+  {
+   "t": "vo",
+   "id": "c36",
+   "text": "The phones lit up. By February, well over fifty thousand people had called the UNABOM tip line. Thousands of names. Only one of them would matter.",
+   "shots": [
+    {
+     "k": "stat",
+     "sub": "calls to the UNABOM tip line, Sept. 1995 – Feb. 1996",
+     "w": 1,
+     "n": 50000,
+     "pre": ">",
+     "srcl": "FBI"
+    },
+    {
+     "k": "photo",
+     "img": "unabomber_auc03",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.25,
+       0.55,
+       0.4
+      ]
+     ],
+     "w": 1,
+     "credit": "U.S. Marshals Service · handwritten drafts, 2011 auction"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c37",
+   "text": "Somewhere among the readers was a woman named Linda Patrik. She had been worried about her husband's older brother for some time. She asked her husband to read it.",
+   "shots": [
+    {
+     "k": "black"
+    }
+   ],
+   "tail": 0.6
+  },
+  {
+   "t": "hold",
+   "id": "ch5",
+   "dur": 5.5,
+   "chapter": "The Brother",
+   "shots": [
+    {
+     "k": "card",
+     "kicker": "Chapter Five",
+     "title": "The Brother",
+     "sfx": [
+      {
+       "src": "boom_hit",
+       "vol": 0.5,
+       "at": 0.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c38",
+   "text": "Her husband was David Kaczynski. His older brother, Ted, had been the brilliant one. Born in Chicago in 1942. Harvard at sixteen. A doctorate in mathematics from the University of Michigan.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "unabomber_brothers",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "archive",
+     "credit": "U.S. Marshals Service · family photo from the cabin, 2011 auction"
+    },
+    {
+     "k": "photo",
+     "img": "unabomber_yearbook",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.45
+      ],
+      [
+       1.15,
+       0.5,
+       0.4
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "fit": "print",
+     "credit": "Evergreen Park High School yearbook"
+    },
+    {
+     "k": "photo",
+     "img": "unabomber_auc50",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.3,
+       0.5,
+       0.35
+      ]
+     ],
+     "w": 1,
+     "credit": "U.S. Marshals Service · diplomas, 2011 auction"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c39",
+   "text": "In 1967, at twenty-five, he became an assistant professor at Berkeley, reportedly the youngest in the university's history. Two years later, he quit. In 1971, he moved to a plot of land near Lincoln, Montana, into a cabin with no power and no running water.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "unabomber_berkeley68",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.42
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "George Bergman · CC BY-SA 4.0",
+     "loc": "UC Berkeley, 1968"
+    },
+    {
+     "k": "map",
+     "cam": [
+      [
+       -112,
+       46,
+       90
+      ],
+      [
+       -112.68,
+       46.95,
+       400
+      ]
+     ],
+     "w": 1,
+     "geo": "usa",
+     "relief": false,
+     "kx": 0.8,
+     "pins": [
+      {
+       "ll": [
+        -112.68,
+        46.95
+       ],
+       "name": "Lincoln, Montana",
+       "at": 0.25,
+       "red": true
+      }
+     ],
+     "sfx": "whoosh"
+    },
+    {
+     "k": "photo",
+     "img": "unabomber_lincoln",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.18,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "credit": "Lincoln, Montana · Montanabw, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c40",
+   "text": "Chicago. Berkeley, where two of the bombs went off. Salt Lake City, where Ted had lived for a while. David read the essay about a week after it came out. Then he went looking through old family papers, and found letters his brother had written in the nineteen-seventies.",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       -97,
+       39,
+       30
+      ],
+      [
+       -104,
+       42,
+       30
+      ]
+     ],
+     "w": 1,
+     "geo": "usa",
+     "relief": false,
+     "kx": 0.8,
+     "pins": [
+      {
+       "ll": [
+        -87.65,
+        41.87
+       ],
+       "name": "Chicago",
+       "at": 0.05
+      },
+      {
+       "ll": [
+        -111.89,
+        40.76
+       ],
+       "name": "Salt Lake City",
+       "at": 0.2
+      },
+      {
+       "ll": [
+        -122.26,
+        37.87
+       ],
+       "name": "Berkeley",
+       "at": 0.35,
+       "side": "l"
+      },
+      {
+       "ll": [
+        -112.68,
+        46.95
+       ],
+       "name": "Lincoln",
+       "at": 0.5,
+       "red": true
+      }
+     ],
+     "sfx": "whoosh"
+    },
+    {
+     "k": "photo",
+     "img": "unabomber_auc27",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.25,
+       0.4,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "credit": "U.S. Marshals Service · letters, 2011 auction"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c41",
+   "text": "The ideas were the same. Some of the phrasing was the same. But the family was afraid. Afraid of being wrong about Ted. And afraid of being right, and of what an armed raid on a remote cabin might end like.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "unabomber_cabin",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.55,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "cool",
+     "credit": "FBI evidence photo · 1996"
+    }
+   ],
+   "tail": 0.6
+  },
+  {
+   "t": "vo",
+   "id": "c42",
+   "text": "They went slowly. They hired a private investigator, and then a Washington lawyer named Tony Bisceglie. A former FBI profiler compared Ted's letters with the essay, and put the odds of the same author at better than sixty percent.",
+   "shots": [
+    {
+     "k": "stat",
+     "sub": "first outside estimate: same author",
+     "w": 1,
+     "n": 60,
+     "pre": ">",
+     "suf": "%",
+     "srcl": "Clinton Van Zandt, early 1996"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c43",
+   "text": "In February 1996, Bisceglie called the FBI. He handed over a twenty-three-page essay that Ted had written in 1971. The copy went to the task force in San Francisco.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "unabomber_auc31",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.3,
+       0.5,
+       0.4
+      ]
+     ],
+     "w": 1,
+     "credit": "U.S. Marshals Service · typed papers, 2011 auction"
+    },
+    {
+     "k": "type",
+     "lines": [
+      "SUSPECT No. 2,416",
+      "THEODORE JOHN KACZYNSKI"
+     ],
+     "w": 1,
+     "sfx": "stamp"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c44",
+   "text": "Terry Turchie read it. One phrase stopped him: the sphere of human freedom. He went back to the manifesto, and found it there.",
+   "shots": [
+    {
+     "k": "doc",
+     "head": [
+      "INDUSTRIAL SOCIETY AND ITS FUTURE",
+      "the line Turchie found"
+     ],
+     "lines": [
+      "\"…industrial-technological society cannot be reformed",
+      "in such a way as to prevent it from progressively",
+      "narrowing the sphere of human freedom.\""
+     ],
+     "w": 1.2,
+     "hl": [
+      {
+       "line": 2,
+       "at": 0.4,
+       "d": 0.25
+      }
+     ],
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.4
+      ],
+      [
+       1.35,
+       0.5,
+       0.55
+      ]
+     ],
+     "sfx": "page"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c45",
+   "text": "The FBI's linguistic analysts compared the writing line by line, and concluded that the author of the family's papers and the author of the manifesto were almost certainly the same man. Not everyone agreed. But combined with everything else the task force knew, it was enough for a judge.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "unabomber_auc04",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.3,
+       0.5,
+       0.4
+      ]
+     ],
+     "w": 1,
+     "credit": "U.S. Marshals Service · handwritten journals, 2011 auction"
+    },
+    {
+     "k": "type",
+     "lines": [
+      "SEARCH WARRANT",
+      "U.S. DISTRICT COURT · DISTRICT OF MONTANA"
+     ],
+     "w": 1,
+     "sfx": "stamp"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c46",
+   "text": "And then the clock started running. In early April, CBS News learned David's name. Louis Freeh asked the network for twenty-four hours. The warrant had to be signed, now.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "unabomber_lincoln2",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.55
+      ],
+      [
+       1.2,
+       0.55,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "cool",
+     "stamp": "LINCOLN, MONTANA",
+     "credit": "Lincoln, Montana, 2015 · Montanabw · CC BY-SA 4.0"
+    }
+   ],
+   "tail": 0.8
+  },
+  {
+   "t": "hold",
+   "id": "ch6",
+   "dur": 5.5,
+   "chapter": "The Cabin",
+   "shots": [
+    {
+     "k": "card",
+     "kicker": "Chapter Six",
+     "title": "The Cabin",
+     "sfx": [
+      {
+       "src": "boom_hit",
+       "vol": 0.5,
+       "at": 0.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c47",
+   "text": "April third, 1996. The knock on the cabin door. Theodore Kaczynski is fifty-three years old. The agents get their first look inside, and what they see on the shelves tells them almost immediately.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "unabomber_arrest",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.18,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "credit": "FBI · April 3, 1996 · agent's face redacted by the FBI",
+     "stamp": "APRIL 3, 1996 · LINCOLN, MONTANA"
+    },
+    {
+     "k": "photo",
+     "img": "unabomber_shelves",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.25,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "credit": "FBI evidence photo · 1996"
+    }
+   ]
+  },
+  {
+   "t": "sync",
+   "id": "s09",
+   "v": "unabomber_a_podcast",
+   "a": 1129.0,
+   "b": 1159.0,
+   "shots": [
+    {
+     "k": "tape",
+     "head": "AUDIO · INSIDE THE FBI PODCAST",
+     "sub": "FBI Office of Public Affairs · April 2021",
+     "who": "Terry Turchie, head of the UNABOM Task Force (retired)",
+     "caps": [
+      [
+       0,
+       9.3,
+       "On the shelves across the back of the cabin… there were these containers, and they were labeled."
+      ],
+      [
+       9.9,
+       19.9,
+       "And one was labeled with the chemical compound for potassium chlorate. And there was sodium chloride…"
+      ],
+      [
+       20.8,
+       30.0,
+       "There was sugar and zinc and aluminum and lead and silver oxide. All of these compounds had shown up in various UNABOM devices."
+      ]
+     ],
+     "w": 1,
+     "sfx": [
+      {
+       "src": "tapehiss",
+       "vol": 0.14
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c48",
+   "text": "There were bomb parts in oatmeal cans. Batteries. Wire. Lengths of pipe. Kaczynski was arrested for possessing explosive materials. The search went on for days.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "unabomber_multimeter",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "credit": "FBI evidence photo · 1996"
+    },
+    {
+     "k": "photo",
+     "img": "unabomber_boxes",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "credit": "FBI evidence photo · 1996"
+    }
+   ]
+  },
+  {
+   "t": "sync",
+   "id": "s10",
+   "v": "unabomber_a_podcast",
+   "a": 1193.9,
+   "b": 1214.7,
+   "shots": [
+    {
+     "k": "tape",
+     "head": "AUDIO · INSIDE THE FBI PODCAST",
+     "sub": "FBI Office of Public Affairs · April 2021",
+     "who": "Terry Turchie, head of the UNABOM Task Force (retired)",
+     "caps": [
+      [
+       0,
+       3.3,
+       "By the time we were finished the first 24 hours,"
+      ],
+      [
+       3.8,
+       13.2,
+       "we had to stop the search because there was a live bomb under his bed, wrapped and essentially ready to mail,"
+      ],
+      [
+       13.5,
+       20.8,
+       "except it did not have any address or indicator of where the victim might be or who the victim could be."
+      ]
+     ],
+     "w": 1,
+     "sfx": [
+      {
+       "src": "tapehiss",
+       "vol": 0.14
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c49",
+   "text": "Puckett had been right. He hadn't planned to stop.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "unabomber_livebomb",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.3,
+       0.48,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "credit": "FBI evidence photo · 1996 · the unmailed bomb"
+    }
+   ],
+   "tail": 1.2
+  },
+  {
+   "t": "vo",
+   "id": "c50",
+   "text": "There was a typewriter. What appeared to be the original typed manuscript of the manifesto. And journals. About forty thousand handwritten pages, describing bomb experiments, and the bombings themselves.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "unabomber_typewriter",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "credit": "FBI evidence photo · 1996"
+    },
+    {
+     "k": "photo",
+     "img": "unabomber_auc05",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.25,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "credit": "U.S. Marshals Service · notebooks, 2011 auction"
+    },
+    {
+     "k": "stat",
+     "sub": "handwritten journal pages",
+     "w": 1,
+     "n": 40000,
+     "srcl": "FBI"
+    }
+   ]
+  },
+  {
+   "t": "sync",
+   "id": "s11",
+   "v": "unabomber_a_podcast",
+   "a": 1224.3,
+   "b": 1257.9,
+   "shots": [
+    {
+     "k": "tape",
+     "head": "AUDIO · INSIDE THE FBI PODCAST",
+     "sub": "FBI Office of Public Affairs · April 2021",
+     "who": "Terry Turchie, head of the UNABOM Task Force (retired)",
+     "caps": [
+      [
+       0,
+       3.0,
+       "There was a small manila envelope."
+      ],
+      [
+       4.0,
+       14.2,
+       "And in that envelope, there were admissions and confessions to all 16 UNABOM crimes in detail."
+      ],
+      [
+       14.5,
+       18.3,
+       "And in some selected notes, he said:"
+      ],
+      [
+       18.3,
+       25.8,
+       "I finally was ready to begin my bombing campaign in May of 1978. I had everything ready…"
+      ],
+      [
+       25.8,
+       33.6,
+       "\"I get on the bus. I go to Illinois. Nobody knows I'm there. I get out there and my bomb doesn't fit in the mailbox.\""
+      ]
+     ],
+     "w": 1,
+     "sfx": [
+      {
+       "src": "tapehiss",
+       "vol": 0.14
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c51",
+   "text": "The mailbox. The detail the task force had worked out on its own was right there, in the bomber's own words.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "unabomber_mailbox",
+     "kb": [
+      [
+       1.1,
+       0.5,
+       0.5
+      ],
+      [
+       1.4,
+       0.62,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "cool",
+     "credit": "FBI evidence photo · 1996"
+    }
+   ],
+   "tail": 1.2
+  },
+  {
+   "t": "hold",
+   "id": "ch7",
+   "dur": 5.5,
+   "chapter": "Unsealed",
+   "shots": [
+    {
+     "k": "card",
+     "kicker": "Chapter Seven",
+     "title": "Unsealed",
+     "sfx": [
+      {
+       "src": "boom_hit",
+       "vol": 0.5,
+       "at": 0.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c52",
+   "text": "Kaczynski was indicted on ten counts. Prosecutors sought the death penalty. His own lawyers wanted to argue that he was mentally ill. He refused to let them.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "unabomber_mug_full",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.4
+      ],
+      [
+       1.2,
+       0.5,
+       0.3
+      ]
+     ],
+     "w": 1,
+     "fit": "print",
+     "grade": "archive",
+     "credit": "FBI booking photo · 1996"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c53",
+   "text": "On January twenty-second, 1998, in federal court in California, he pleaded guilty to every charge, in exchange for a life sentence without parole. That May, the judge gave him four life sentences, plus thirty years.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "unabomber_mug",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.4
+      ],
+      [
+       1.15,
+       0.5,
+       0.36
+      ]
+     ],
+     "w": 1,
+     "fit": "print",
+     "grade": "archive",
+     "credit": "FBI · 1996"
+    },
+    {
+     "k": "type",
+     "lines": [
+      "GUILTY · ALL COUNTS",
+      "4 LIFE SENTENCES + 30 YEARS · NO PAROLE"
+     ],
+     "w": 1,
+     "sfx": "stamp"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c54",
+   "text": "He spent the next twenty-three years at the supermax prison in Florence, Colorado. In June 2023, he died by suicide in a federal prison medical center in North Carolina. He was eighty-one.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "unabomber_adx",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.18,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "cool",
+     "credit": "Federal Bureau of Prisons · ADX Florence"
+    },
+    {
+     "k": "photo",
+     "img": "unabomber_prison",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.4
+      ],
+      [
+       1.12,
+       0.5,
+       0.35
+      ]
+     ],
+     "w": 1,
+     "fit": "print",
+     "grade": "bw",
+     "credit": "FBI · 1999"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c55",
+   "text": "David Kaczynski had been promised his name would stay secret. It didn't. His brother never spoke to him again. The FBI paid him the one million dollar reward. He gave most of it to the families of the people his brother had killed and injured.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "unabomber_brothers",
+     "kb": [
+      [
+       1.05,
+       0.6,
+       0.5
+      ],
+      [
+       1.18,
+       0.65,
+       0.48
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "U.S. Marshals Service · family photo, 2011 auction"
+    },
+    {
+     "k": "photo",
+     "img": "unabomber_reward",
+     "kb": [
+      [
+       1.3,
+       0.5,
+       0.15
+      ],
+      [
+       1.5,
+       0.5,
+       0.12
+      ]
+     ],
+     "w": 1,
+     "fit": "print",
+     "grade": "cool",
+     "credit": "FBI"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c56",
+   "text": "The cabin was hauled away as evidence. Today it stands, rebuilt plank by plank, inside FBI Headquarters in Washington.",
+   "shots": [
+    {
+     "k": "clip",
+     "v": "unabomber_v_cabin",
+     "ss": 7.0,
+     "w": 1,
+     "crop": "1386:780:267:0",
+     "credit": "FBI · reconstruction at FBI Headquarters, 2020"
+    },
+    {
+     "k": "clip",
+     "v": "unabomber_v_cabin",
+     "ss": 33.0,
+     "w": 1,
+     "crop": "1386:780:267:0",
+     "credit": "FBI · reconstruction at FBI Headquarters, 2020"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c57",
+   "text": "For seventeen years, the most careful bomber the FBI had ever seen left them almost nothing. No prints. No useful fibres. No witnesses, except one. In the end, what gave him away was the one thing he couldn't stop himself from leaving. His own words. And a family willing to read them.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "unabomber_sketch",
+     "kb": [
+      [
+       1.2,
+       0.5,
+       0.4
+      ],
+      [
+       1.35,
+       0.5,
+       0.38
+      ]
+     ],
+     "w": 1,
+     "fit": "print",
+     "grade": "archive",
+     "credit": "FBI composite sketch · 1987"
+    },
+    {
+     "k": "photo",
+     "img": "unabomber_booking",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.4
+      ],
+      [
+       1.25,
+       0.5,
+       0.36
+      ]
+     ],
+     "w": 1,
+     "fit": "print",
+     "grade": "archive",
+     "credit": "FBI booking photo · 1996"
+    },
+    {
+     "k": "photo",
+     "img": "unabomber_auc04",
+     "kb": [
+      [
+       1.2,
+       0.5,
+       0.5
+      ],
+      [
+       1.4,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "cool",
+     "credit": "U.S. Marshals Service"
+    }
+   ]
+  },
+  {
+   "t": "sync",
+   "id": "s12",
+   "v": "unabomber_a_podcast",
+   "a": 1283.9,
+   "b": 1290.5,
+   "shots": [
+    {
+     "k": "tape",
+     "head": "AUDIO · INSIDE THE FBI PODCAST",
+     "sub": "FBI Office of Public Affairs · April 2021",
+     "who": "Terry Turchie, head of the UNABOM Task Force (retired)",
+     "caps": [
+      [
+       0,
+       6.6,
+       "And that is the lesson, really, that came out of UNABOM: the way we organized, and the fact that we never gave up."
+      ]
+     ],
+     "w": 1,
+     "sfx": [
+      {
+       "src": "tapehiss",
+       "vol": 0.14
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c58",
+   "text": "Three people were killed. Twenty-three others were injured. The three who died were Hugh Scrutton, Thomas Mosser, and Gilbert Murray.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "HUGH SCRUTTON · 1985",
+      "THOMAS J. MOSSER · 1994",
+      "GILBERT B. MURRAY · 1995"
+     ],
+     "w": 1
+    }
+   ],
+   "tail": 2.5
+  },
+  {
+   "t": "vo",
+   "id": "c59",
+   "text": "A one-room cabin near Lincoln, Montana. And the man inside, who signed himself F.C.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "unabomber_cabin_out",
+     "kb": [
+      [
+       1.15,
+       0.5,
+       0.5
+      ],
+      [
+       1.3,
+       0.5,
+       0.48
+      ]
+     ],
+     "w": 1,
+     "grade": "cool",
+     "credit": "FBI evidence photo · 1996"
+    }
+   ],
+   "tail": 2.5
+  },
+  {
+   "t": "hold",
+   "dur": 9.0,
+   "shots": [
+    {
+     "k": "end",
+     "lines": [
+      "FC",
+      "Sources: FBI history and records, the FBI Vault, Inside the FBI podcast (2021)",
+      "Archive audio and evidence photos: FBI and U.S. Marshals Service (public domain)",
+      "Music: Kevin MacLeod (incompetech.com), CC BY 3.0",
+      "Every source is listed in the description"
+     ]
+    }
+   ],
+   "id": "end"
+  },
+  {
+   "t": "hold",
+   "dur": 6.0,
+   "shots": [
+    {
+     "k": "brand",
+     "sub": "Secret cases. Hidden truths.",
+     "sfx": [
+      {
+       "src": "boom1_far",
+       "vol": 0.35,
+       "at": 0.3
+      }
+     ]
+    }
+   ],
+   "id": "brand"
+  }
+ ],
+ "music": [
+  {
+   "at": "open",
+   "until": "o03",
+   "src": "mu_drone_d",
+   "vol": 0.45,
+   "fin": 30
+  },
+  {
+   "at": "o03",
+   "until": "title",
+   "src": "mu_gathering_darkness",
+   "vol": 0.28,
+   "fin": 20
+  },
+  {
+   "at": "title",
+   "until": "ch1",
+   "src": "mu_lightless_dawn",
+   "vol": 0.5,
+   "fin": 10
+  },
+  {
+   "at": "c01",
+   "until": "s01a",
+   "src": "mu_long_note_two",
+   "vol": 0.26
+  },
+  {
+   "at": "c07",
+   "until": "s02",
+   "src": "mu_interloper",
+   "vol": 0.24
+  },
+  {
+   "at": "c11",
+   "until": "ch2",
+   "src": "mu_ossuary_air",
+   "vol": 0.26
+  },
+  {
+   "at": "c13",
+   "until": "s04",
+   "src": "mu_dark_walk",
+   "vol": 0.24
+  },
+  {
+   "at": "c15",
+   "until": "s05",
+   "src": "mu_long_note_three",
+   "vol": 0.26
+  },
+  {
+   "at": "c20",
+   "until": "ch3",
+   "src": "mu_drone_d",
+   "vol": 0.4
+  },
+  {
+   "at": "c21",
+   "until": "s06",
+   "src": "mu_echoes_of_time",
+   "vol": 0.24
+  },
+  {
+   "at": "c22",
+   "until": "s07",
+   "src": "mu_long_note_two",
+   "vol": 0.22
+  },
+  {
+   "at": "c24",
+   "until": "c27",
+   "src": "mu_interloper",
+   "vol": 0.24
+  },
+  {
+   "at": "c27",
+   "until": "ch4",
+   "src": "mu_darkest_child",
+   "vol": 0.24
+  },
+  {
+   "at": "c30",
+   "until": "s08",
+   "src": "mu_echoes_of_time",
+   "vol": 0.24
+  },
+  {
+   "at": "c34",
+   "until": "ch5",
+   "src": "mu_long_note_three",
+   "vol": 0.26
+  },
+  {
+   "at": "c38",
+   "until": "c41",
+   "src": "mu_heartbreaking",
+   "vol": 0.22
+  },
+  {
+   "at": "c41",
+   "until": "c46",
+   "src": "mu_ossuary_air",
+   "vol": 0.24
+  },
+  {
+   "at": "c46",
+   "until": "ch6",
+   "src": "mu_darkest_child",
+   "vol": 0.26
+  },
+  {
+   "at": "c47",
+   "until": "s09",
+   "src": "mu_ossuary_turn",
+   "vol": 0.24
+  },
+  {
+   "at": "c48",
+   "until": "s11",
+   "src": "mu_gathering_darkness",
+   "vol": 0.22
+  },
+  {
+   "at": "c51",
+   "until": "ch7",
+   "src": "mu_drone_d",
+   "vol": 0.4
+  },
+  {
+   "at": "c52",
+   "until": "c56",
+   "src": "mu_dark_walk",
+   "vol": 0.22
+  },
+  {
+   "at": "c56",
+   "until": "brand",
+   "src": "mu_heartbreaking",
+   "vol": 0.3,
+   "uoff": 5
+  }
+ ],
+ "sfx": [
+  {
+   "at": "c12",
+   "src": "subhum",
+   "vol": 0.25
+  },
+  {
+   "at": "c49",
+   "src": "subhum",
+   "vol": 0.25
+  },
+  {
+   "at": "o01",
+   "src": "wind",
+   "vol": 0.18
+  }
+ ],
+ "credits": {}
+}

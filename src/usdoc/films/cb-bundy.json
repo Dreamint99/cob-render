@@ -1,0 +1,9912 @@
+{
+ "id": "cb-bundy",
+ "title": "CAUGHT",
+ "seq": [
+  {
+   "t": "hold",
+   "dur": 3.4,
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "FEBRUARY 15, 1978 · 1:00 A.M.",
+      "PENSACOLA, FLORIDA"
+     ],
+     "w": 1
+    }
+   ],
+   "id": "open",
+   "chapter": "Cold open"
+  },
+  {
+   "t": "vo",
+   "id": "o01",
+   "text": "One o'clock in the morning, near the Alabama state line. A Pensacola police officer named David Lee is on patrol, when he notices a Volkswagen Beetle. He calls in the plate. The car is stolen.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "bundy_pensacola",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.55
+      ],
+      [
+       1.25,
+       0.55,
+       0.6
+      ]
+     ],
+     "w": 1,
+     "grade": "night",
+     "credit": "Pensacola, Florida · National Archives, public domain (archive aerial)",
+     "loc": "Pensacola, Florida"
+    },
+    {
+     "k": "photo",
+     "img": "bundy_vw2",
+     "kb": [
+      [
+       1.1,
+       0.45,
+       0.55
+      ],
+      [
+       1.3,
+       0.42,
+       0.58
+      ]
+     ],
+     "w": 1,
+     "grade": "night",
+     "credit": "Bundy's 1968 VW Beetle, on museum display · DCTWINKIE5500, CC BY-SA 2.0",
+     "label": "Representative footage"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o02",
+   "text": "Lee turns on his lights. The driver pulls over. Then he kicks the officer's legs out from under him, and runs. Lee fires warning shots, catches him, and the two men fight over the officer's gun at the side of the road.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "bundy_vw3",
+     "kb": [
+      [
+       1.2,
+       0.5,
+       0.6
+      ],
+      [
+       1.45,
+       0.5,
+       0.66
+      ]
+     ],
+     "w": 1,
+     "grade": "night",
+     "credit": "Bundy's VW Beetle, on museum display · greyloch, CC BY-SA 2.0",
+     "label": "Representative footage"
+    }
+   ],
+   "tail": 0.6
+  },
+  {
+   "t": "vo",
+   "id": "o03",
+   "text": "In the car, Lee finds the identity cards of three women students at Florida State University, and twenty-one stolen credit cards. The man refuses to give his name. According to Lee, at one point he said: I wish you had killed me.",
+   "shots": [
+    {
+     "k": "evbag",
+     "title": "Inside the stolen Volkswagen",
+     "ev": {
+      "item": "1 OF 3",
+      "case": "PENSACOLA PD",
+      "date": "02/15/1978",
+      "desc": "3 FSU student IDs · 21 credit cards"
+     },
+     "sub": "What Officer David Lee found in the car",
+     "head": "EXHIBIT · REPRESENTATIVE PHOTO",
+     "w": 1,
+     "sfx": [
+      {
+       "src": "bag",
+       "vol": 0.3
+      }
+     ],
+     "src": "img/bundy_vw1.jpg",
+     "iw": 2000,
+     "ih": 1286
+    },
+    {
+     "k": "quote",
+     "text": "I wish you had killed me.",
+     "who": "The arrested man, as reported by Officer David Lee",
+     "w": 1
+    }
+   ],
+   "tail": 1.0
+  },
+  {
+   "t": "vo",
+   "id": "o04",
+   "text": "Lee has no idea who he has caught. Five days earlier, the F.B.I. had put this man on its list of the Ten Most Wanted Fugitives in America.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "bundy_fbi360",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.4
+      ],
+      [
+       1.12,
+       0.5,
+       0.36
+      ]
+     ],
+     "w": 1,
+     "fit": "print",
+     "credit": "FBI · public domain",
+     "stamp": "FBI TEN MOST WANTED · #360"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o05",
+   "text": "His name was Theodore Robert Bundy. Detectives in three other states had been hunting him for years. He had been arrested before. He had been convicted before. And he had escaped from custody. Twice.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "bundy_pensamug",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.4
+      ],
+      [
+       1.1,
+       0.5,
+       0.36
+      ]
+     ],
+     "w": 1,
+     "fit": "print",
+     "grade": "bw",
+     "credit": "Pensacola Police Department · public domain",
+     "lt": [
+      "Theodore Robert Bundy",
+      "Booked in Pensacola, February 1978"
+     ]
+    },
+    {
+     "k": "map",
+     "cam": [
+      [
+       -98,
+       38.5,
+       30
+      ],
+      [
+       -98,
+       38.5,
+       33
+      ]
+     ],
+     "w": 1,
+     "geo": "usa",
+     "relief": false,
+     "hl": [
+      "Washington",
+      "Utah",
+      "Colorado",
+      "Florida"
+     ],
+     "pins": [
+      {
+       "ll": [
+        -122.06,
+        47.56
+       ],
+       "name": "Washington",
+       "at": 0.1
+      },
+      {
+       "ll": [
+        -111.89,
+        40.76
+       ],
+       "name": "Utah",
+       "at": 0.25
+      },
+      {
+       "ll": [
+        -106.82,
+        39.19
+       ],
+       "name": "Colorado",
+       "at": 0.4
+      },
+      {
+       "ll": [
+        -87.22,
+        30.42
+       ],
+       "name": "Florida",
+       "at": 0.55,
+       "red": true
+      }
+     ],
+     "sfx": "whoosh"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o06",
+   "text": "So how does one of the most wanted men in the country slip through the hands of investigators in Washington, Utah and Colorado, and end up caught by one patrolman, on a plate check, in the Florida panhandle?",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "bundy_leoncourt",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.4
+      ],
+      [
+       1.2,
+       0.5,
+       0.35
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "Public domain (per Wikimedia Commons)"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o07",
+   "text": "The answer begins four years earlier, on a crowded beach, with a stranger who told people his first name.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "bundy_lake1",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.18,
+       0.45,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "credit": "Lake Sammamish State Park · Mggkitsap, CC BY 3.0"
+    }
+   ],
+   "tail": 1.2
+  },
+  {
+   "t": "hold",
+   "id": "ccb",
+   "dur": 6.0,
+   "shots": [
+    {
+     "k": "ccb",
+     "file": "CASE FILE 01 · WASHINGTON · UTAH · COLORADO · FLORIDA · 1974–1978",
+     "sub": "The name was in the file from the start",
+     "sfx": [
+      {
+       "src": "pin",
+       "vol": 0.5,
+       "at": 0.3
+      },
+      {
+       "src": "string",
+       "vol": 0.35,
+       "at": 0.9
+      },
+      {
+       "src": "boom_hit",
+       "vol": 0.4,
+       "at": 0.25
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "hold",
+   "dur": 7.5,
+   "shots": [
+    {
+     "k": "title",
+     "title": "CAUGHT",
+     "sub": "How they finally stopped Ted Bundy",
+     "sfx": {
+      "src": "boom_hit",
+      "vol": 0.6,
+      "at": 0.3
+     }
+    }
+   ],
+   "id": "title"
+  },
+  {
+   "t": "hold",
+   "id": "ch1",
+   "dur": 5.5,
+   "chapter": "A Man Named Ted",
+   "shots": [
+    {
+     "k": "card",
+     "kicker": "Chapter One",
+     "title": "A Man Named Ted",
+     "sfx": [
+      {
+       "src": "boom_hit",
+       "vol": 0.5,
+       "at": 0.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a01",
+   "text": "In the first half of 1974, young women were disappearing from college towns in Washington and Oregon. One from her basement room. Others on their way across campus at night. Police had no body, no witness, and no name.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "bundy_lake2",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.55,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "cool",
+     "credit": "Lake Sammamish State Park · Narasimhan Govindarajan, CC0"
+    },
+    {
+     "k": "map",
+     "cam": [
+      [
+       -121,
+       45.8,
+       150
+      ],
+      [
+       -121.6,
+       46.2,
+       190
+      ]
+     ],
+     "w": 1,
+     "geo": "usa",
+     "relief": false,
+     "hl": [
+      "Washington",
+      "Oregon"
+     ],
+     "pins": [
+      {
+       "ll": [
+        -122.33,
+        47.61
+       ],
+       "name": "Seattle",
+       "at": 0.3
+      },
+      {
+       "ll": [
+        -123.26,
+        44.56
+       ],
+       "name": "Corvallis",
+       "at": 0.5,
+       "side": "l"
+      }
+     ],
+     "sfx": "whoosh"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a02",
+   "text": "Then, on Sunday, July fourteenth, the case moved into broad daylight. Lake Sammamish State Park, east of Seattle. A hot summer afternoon. Thousands of people on the beach.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "SUNDAY, JULY 14, 1974",
+      "LAKE SAMMAMISH STATE PARK"
+     ],
+     "w": 1
+    },
+    {
+     "k": "photo",
+     "img": "bundy_lakeaerial",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.45,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "credit": "Lake Sammamish State Park · Spicypepper999, CC0",
+     "loc": "Issaquah, Washington"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a03",
+   "text": "Two young women vanished from that beach, hours apart. Janice Ott, who was twenty-three. And Denise Naslund, who was nineteen.",
+   "shots": [
+    {
+     "k": "board",
+     "items": [
+      {
+       "id": "c_wa",
+       "k": "card",
+       "x": 470,
+       "y": 330,
+       "w": 560,
+       "title": "WASHINGTON 1974",
+       "lines": [
+        "JANICE OTT, 23",
+        "DENISE NASLUND, 19",
+        "Lake Sammamish",
+        "July 14, 1974"
+       ],
+       "rot": -2.1,
+       "at": 0.35
+      }
+     ],
+     "strings": [],
+     "cam": [
+      [
+       1067,
+       600,
+       0.9
+      ],
+      [
+       768,
+       432,
+       1.25
+      ]
+     ],
+     "w": 1,
+     "sfx": [
+      {
+       "src": "pin",
+       "vol": 0.45,
+       "at": 0.6
+      }
+     ]
+    }
+   ],
+   "tail": 1.0
+  },
+  {
+   "t": "vo",
+   "id": "a04",
+   "text": "But this time, people had seen him. Witnesses described a good-looking young man in white tennis clothes, his left arm in a sling. He asked women to help him unload a sailboat from his car. He told them his name was Ted.",
+   "shots": [
+    {
+     "k": "board",
+     "items": [
+      {
+       "id": "c_wa",
+       "k": "card",
+       "x": 470,
+       "y": 330,
+       "w": 560,
+       "title": "WASHINGTON 1974",
+       "lines": [
+        "JANICE OTT, 23",
+        "DENISE NASLUND, 19",
+        "Lake Sammamish",
+        "July 14, 1974"
+       ],
+       "rot": -2.1,
+       "at": null
+      },
+      {
+       "id": "p_ted",
+       "k": "polaroid",
+       "x": 430,
+       "y": 900,
+       "w": 340,
+       "img": null,
+       "cap": "\"TED\"",
+       "rot": -2.1,
+       "at": 0.35
+      },
+      {
+       "id": "n_wit",
+       "k": "note",
+       "x": 820,
+       "y": 860,
+       "w": 290,
+       "lines": [
+        "ARM IN A SLING. SAILBOAT?"
+       ],
+       "pin": "none",
+       "size": 0.13,
+       "rot": 1.4,
+       "at": 0.9
+      }
+     ],
+     "strings": [
+      {
+       "a": "c_wa",
+       "b": "p_ted",
+       "at": 1.45
+      }
+     ],
+     "cam": [
+      [
+       1011,
+       700,
+       0.95
+      ],
+      [
+       800,
+       860,
+       1.2
+      ]
+     ],
+     "w": 1,
+     "sfx": [
+      {
+       "src": "pin",
+       "vol": 0.45,
+       "at": 0.6
+      },
+      {
+       "src": "pin",
+       "vol": 0.45,
+       "at": 1.15
+      },
+      {
+       "src": "string",
+       "vol": 0.3,
+       "at": 1.45
+      },
+      {
+       "src": "tick",
+       "vol": 0.4,
+       "at": 2.15
+      }
+     ],
+     "clue": {
+      "n": 1,
+      "of": 8,
+      "at": 2.15,
+      "label": "The name: Ted"
+     }
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a05",
+   "text": "Three women said no. One walked with him to the car, saw there was no sailboat, and left. The car, they said, was a Volkswagen Beetle. Tan, or bronze.",
+   "shots": [
+    {
+     "k": "board",
+     "items": [
+      {
+       "id": "c_wa",
+       "k": "card",
+       "x": 470,
+       "y": 330,
+       "w": 560,
+       "title": "WASHINGTON 1974",
+       "lines": [
+        "JANICE OTT, 23",
+        "DENISE NASLUND, 19",
+        "Lake Sammamish",
+        "July 14, 1974"
+       ],
+       "rot": -2.1,
+       "at": null
+      },
+      {
+       "id": "p_ted",
+       "k": "polaroid",
+       "x": 430,
+       "y": 900,
+       "w": 340,
+       "img": null,
+       "cap": "\"TED\"",
+       "rot": -2.1,
+       "at": null
+      },
+      {
+       "id": "n_wit",
+       "k": "note",
+       "x": 820,
+       "y": 860,
+       "w": 290,
+       "lines": [
+        "ARM IN A SLING. SAILBOAT?"
+       ],
+       "pin": "none",
+       "size": 0.13,
+       "rot": 1.4,
+       "at": null
+      },
+      {
+       "id": "p_vw",
+       "k": "photo",
+       "x": 480,
+       "y": 1420,
+       "w": 470,
+       "cap": "TAN VW BEETLE",
+       "rot": 1.4,
+       "at": 0.35,
+       "src": "img/bundy_vw1.jpg",
+       "iw": 2000,
+       "ih": 1286
+      }
+     ],
+     "strings": [
+      {
+       "a": "c_wa",
+       "b": "p_ted",
+       "at": null
+      },
+      {
+       "a": "p_ted",
+       "b": "p_vw",
+       "at": 0.9
+      }
+     ],
+     "cam": [
+      [
+       960,
+       1100,
+       1.0
+      ],
+      [
+       711,
+       1380,
+       1.35
+      ]
+     ],
+     "w": 1,
+     "sfx": [
+      {
+       "src": "pin",
+       "vol": 0.45,
+       "at": 0.6
+      },
+      {
+       "src": "string",
+       "vol": 0.3,
+       "at": 0.9
+      },
+      {
+       "src": "tick",
+       "vol": 0.4,
+       "at": 1.6
+      }
+     ],
+     "clue": {
+      "n": 2,
+      "of": 8,
+      "at": 1.6,
+      "label": "Tan VW Beetle"
+     }
+    },
+    {
+     "k": "photo",
+     "img": "bundy_vw2",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.55
+      ],
+      [
+       1.2,
+       0.5,
+       0.6
+      ]
+     ],
+     "w": 1,
+     "credit": "Bundy's 1968 VW Beetle, on museum display · DCTWINKIE5500, CC BY-SA 2.0",
+     "label": "HIS VW · TODAY, ON MUSEUM DISPLAY"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a06",
+   "text": "Police published a sketch and the description in the newspapers and on television. In September, the remains of both women were found in the hills near Issaquah, a few miles from the lake.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "bundy_lake1",
+     "kb": [
+      [
+       1.15,
+       0.6,
+       0.5
+      ],
+      [
+       1.3,
+       0.65,
+       0.48
+      ]
+     ],
+     "w": 1,
+     "grade": "cool",
+     "credit": "Lake Sammamish State Park · Mggkitsap, CC BY 3.0"
+    },
+    {
+     "k": "type",
+     "lines": [
+      "SEPTEMBER 6, 1974",
+      "REMAINS FOUND NEAR ISSAQUAH"
+     ],
+     "w": 1
+    }
+   ],
+   "tail": 0.8
+  },
+  {
+   "t": "vo",
+   "id": "a06b",
+   "text": "The case landed with the King County police. One of the detectives on it was a young homicide investigator named Robert Keppel. He would spend the next fifteen years of his life on Ted Bundy, right up to the last night.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "bundy_lake2",
+     "kb": [
+      [
+       1.2,
+       0.4,
+       0.5
+      ],
+      [
+       1.35,
+       0.35,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "cool",
+     "credit": "Lake Sammamish State Park · Narasimhan Govindarajan, CC0"
+    }
+   ],
+   "tail": 0.6
+  },
+  {
+   "t": "vo",
+   "id": "a07",
+   "text": "Now the King County detectives had a first name, a car and a face, and the public started calling. At the peak, up to two hundred tips came in a day. Among them, at least four people gave the same name.",
+   "shots": [
+    {
+     "k": "stat",
+     "sub": "tips a day, at the peak of the 1974 search",
+     "w": 1,
+     "n": 200,
+     "srcl": "King County investigation, as reported"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a08",
+   "text": "Ted Bundy. A twenty-seven-year-old with a psychology degree from the University of Washington. One call came from his girlfriend. One from a professor. One from a colleague at a state office. And one from a woman named Ann Rule, a former police officer who had worked beside him at a crisis hotline.",
+   "shots": [
+    {
+     "k": "board",
+     "items": [
+      {
+       "id": "c_wa",
+       "k": "card",
+       "x": 470,
+       "y": 330,
+       "w": 560,
+       "title": "WASHINGTON 1974",
+       "lines": [
+        "JANICE OTT, 23",
+        "DENISE NASLUND, 19",
+        "Lake Sammamish",
+        "July 14, 1974"
+       ],
+       "rot": -2.1,
+       "at": null
+      },
+      {
+       "id": "p_ted",
+       "k": "polaroid",
+       "x": 430,
+       "y": 900,
+       "w": 340,
+       "img": null,
+       "cap": "\"TED\"",
+       "rot": -2.1,
+       "at": null
+      },
+      {
+       "id": "n_wit",
+       "k": "note",
+       "x": 820,
+       "y": 860,
+       "w": 290,
+       "lines": [
+        "ARM IN A SLING. SAILBOAT?"
+       ],
+       "pin": "none",
+       "size": 0.13,
+       "rot": 1.4,
+       "at": null
+      },
+      {
+       "id": "p_vw",
+       "k": "photo",
+       "x": 480,
+       "y": 1420,
+       "w": 470,
+       "cap": "TAN VW BEETLE",
+       "rot": 1.4,
+       "at": null,
+       "src": "img/bundy_vw1.jpg",
+       "iw": 2000,
+       "ih": 1286
+      },
+      {
+       "id": "n_tips",
+       "k": "note",
+       "x": 900,
+       "y": 1360,
+       "w": 300,
+       "lines": [
+        "4 TIPS: TED BUNDY"
+       ],
+       "pin": "none",
+       "size": 0.14,
+       "rot": -2.1,
+       "at": 0.35
+      }
+     ],
+     "strings": [
+      {
+       "a": "c_wa",
+       "b": "p_ted",
+       "at": null
+      },
+      {
+       "a": "p_ted",
+       "b": "p_vw",
+       "at": null
+      },
+      {
+       "a": "p_ted",
+       "b": "n_tips",
+       "at": 0.9
+      }
+     ],
+     "cam": [
+      [
+       1067,
+       1150,
+       0.9
+      ],
+      [
+       880,
+       1330,
+       1.35
+      ]
+     ],
+     "w": 1,
+     "sfx": [
+      {
+       "src": "pin",
+       "vol": 0.45,
+       "at": 0.6
+      },
+      {
+       "src": "string",
+       "vol": 0.3,
+       "at": 0.9
+      },
+      {
+       "src": "tick",
+       "vol": 0.4,
+       "at": 1.6
+      }
+     ],
+     "clue": {
+      "n": 3,
+      "of": 8,
+      "at": 1.6,
+      "label": "Four tips named him"
+     }
+    },
+    {
+     "k": "photo",
+     "img": "bundy_yearbook",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.4
+      ],
+      [
+       1.1,
+       0.5,
+       0.38
+      ]
+     ],
+     "w": 1,
+     "fit": "print",
+     "grade": "bw",
+     "credit": "Woodrow Wilson High School yearbook · public domain",
+     "lt": [
+      "Ted Bundy",
+      "High school yearbook, Tacoma"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a09",
+   "text": "The name went into the pile. A clean-cut law student, active in politics, with a girlfriend and a bright future. To the detectives sorting thousands of tips, he did not look like a killer.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "bundy_headshot78",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.35
+      ],
+      [
+       1.15,
+       0.5,
+       0.32
+      ]
+     ],
+     "w": 1,
+     "fit": "contain",
+     "grade": "bw",
+     "credit": "Public domain (per Wikimedia Commons)"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a09b",
+   "text": "And every tip was paper. A card, a name, a phone number, checked by hand. There was no shared computer linking police in different states. A name on a card in Seattle meant nothing in Salt Lake City, or in Colorado.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "KING COUNTY · 1974",
+      "TIPS CHECKED BY HAND · NO SHARED DATABASE"
+     ],
+     "w": 1,
+     "left": true,
+     "sfx": "typewriter"
+    },
+    {
+     "k": "board",
+     "items": [
+      {
+       "id": "c_wa",
+       "k": "card",
+       "x": 470,
+       "y": 330,
+       "w": 560,
+       "title": "WASHINGTON 1974",
+       "lines": [
+        "JANICE OTT, 23",
+        "DENISE NASLUND, 19",
+        "Lake Sammamish",
+        "July 14, 1974"
+       ],
+       "rot": -2.1,
+       "at": null
+      },
+      {
+       "id": "p_ted",
+       "k": "polaroid",
+       "x": 430,
+       "y": 900,
+       "w": 340,
+       "img": null,
+       "cap": "\"TED\"",
+       "rot": -2.1,
+       "at": null
+      },
+      {
+       "id": "n_wit",
+       "k": "note",
+       "x": 820,
+       "y": 860,
+       "w": 290,
+       "lines": [
+        "ARM IN A SLING. SAILBOAT?"
+       ],
+       "pin": "none",
+       "size": 0.13,
+       "rot": 1.4,
+       "at": null
+      },
+      {
+       "id": "p_vw",
+       "k": "photo",
+       "x": 480,
+       "y": 1420,
+       "w": 470,
+       "cap": "TAN VW BEETLE",
+       "rot": 1.4,
+       "at": null,
+       "src": "img/bundy_vw1.jpg",
+       "iw": 2000,
+       "ih": 1286
+      },
+      {
+       "id": "n_tips",
+       "k": "note",
+       "x": 900,
+       "y": 1360,
+       "w": 300,
+       "lines": [
+        "4 TIPS: TED BUNDY"
+       ],
+       "pin": "none",
+       "size": 0.14,
+       "rot": -2.1,
+       "at": null
+      }
+     ],
+     "strings": [
+      {
+       "a": "c_wa",
+       "b": "p_ted",
+       "at": null
+      },
+      {
+       "a": "p_ted",
+       "b": "p_vw",
+       "at": null
+      },
+      {
+       "a": "p_ted",
+       "b": "n_tips",
+       "at": null
+      }
+     ],
+     "cam": [
+      [
+       873,
+       1200,
+       1.1
+      ],
+      [
+       900,
+       1360,
+       1.5
+      ]
+     ],
+     "w": 1,
+     "sfx": [],
+     "clue": {
+      "n": 3,
+      "of": 8,
+      "at": null,
+      "label": null
+     },
+     "focus": [
+      "n_tips"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a10",
+   "text": "His girlfriend called the police again in November. By then, Ted Bundy was no longer in Washington. In September he had moved more than eight hundred miles away, to start law school in Salt Lake City.",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       -117,
+       44,
+       75
+      ],
+      [
+       -115,
+       43.5,
+       85
+      ]
+     ],
+     "w": 1,
+     "geo": "usa",
+     "relief": false,
+     "hl": [
+      "Washington",
+      "Utah"
+     ],
+     "pins": [
+      {
+       "ll": [
+        -122.33,
+        47.61
+       ],
+       "name": "Seattle",
+       "at": 0.1
+      },
+      {
+       "ll": [
+        -111.89,
+        40.76
+       ],
+       "name": "Salt Lake City",
+       "sub": "September 1974",
+       "at": 0.55,
+       "red": true
+      }
+     ],
+     "routes": [
+      {
+       "pts": [
+        [
+         -122.33,
+         47.61
+        ],
+        [
+         -118.5,
+         45.7
+        ],
+        [
+         -113.5,
+         42.5
+        ],
+        [
+         -111.89,
+         40.76
+        ]
+       ],
+       "at": 0.25,
+       "d": 0.45,
+       "red": true
+      }
+     ],
+     "sfx": "whoosh"
+    },
+    {
+     "k": "photo",
+     "img": "bundy_slchouse",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.18,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "credit": "565 First Avenue, Salt Lake City · Vidor, CC0",
+     "loc": "Salt Lake City · his rooming house"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a11",
+   "text": "The name that would end the case was already in a King County file. It would take a highway patrolman in another state to pull it back out.",
+   "shots": [
+    {
+     "k": "board",
+     "items": [
+      {
+       "id": "c_wa",
+       "k": "card",
+       "x": 470,
+       "y": 330,
+       "w": 560,
+       "title": "WASHINGTON 1974",
+       "lines": [
+        "JANICE OTT, 23",
+        "DENISE NASLUND, 19",
+        "Lake Sammamish",
+        "July 14, 1974"
+       ],
+       "rot": -2.1,
+       "at": null
+      },
+      {
+       "id": "p_ted",
+       "k": "polaroid",
+       "x": 430,
+       "y": 900,
+       "w": 340,
+       "img": null,
+       "cap": "\"TED\"",
+       "rot": -2.1,
+       "at": null
+      },
+      {
+       "id": "n_wit",
+       "k": "note",
+       "x": 820,
+       "y": 860,
+       "w": 290,
+       "lines": [
+        "ARM IN A SLING. SAILBOAT?"
+       ],
+       "pin": "none",
+       "size": 0.13,
+       "rot": 1.4,
+       "at": null
+      },
+      {
+       "id": "p_vw",
+       "k": "photo",
+       "x": 480,
+       "y": 1420,
+       "w": 470,
+       "cap": "TAN VW BEETLE",
+       "rot": 1.4,
+       "at": null,
+       "src": "img/bundy_vw1.jpg",
+       "iw": 2000,
+       "ih": 1286
+      },
+      {
+       "id": "n_tips",
+       "k": "note",
+       "x": 900,
+       "y": 1360,
+       "w": 300,
+       "lines": [
+        "4 TIPS: TED BUNDY"
+       ],
+       "pin": "none",
+       "size": 0.14,
+       "rot": -2.1,
+       "at": null
+      }
+     ],
+     "strings": [
+      {
+       "a": "c_wa",
+       "b": "p_ted",
+       "at": null
+      },
+      {
+       "a": "p_ted",
+       "b": "p_vw",
+       "at": null
+      },
+      {
+       "a": "p_ted",
+       "b": "n_tips",
+       "at": null
+      }
+     ],
+     "cam": [
+      [
+       1548,
+       900,
+       0.62
+      ],
+      [
+       960,
+       1300,
+       1.0
+      ]
+     ],
+     "w": 1,
+     "sfx": [],
+     "clue": {
+      "n": 3,
+      "of": 8,
+      "at": null,
+      "label": null
+     },
+     "focus": [
+      "n_tips",
+      "p_ted"
+     ]
+    }
+   ],
+   "tail": 1.2
+  },
+  {
+   "t": "hold",
+   "id": "ch2",
+   "dur": 5.5,
+   "chapter": "The Volkswagen",
+   "shots": [
+    {
+     "k": "card",
+     "kicker": "Chapter Two",
+     "title": "The Volkswagen",
+     "sfx": [
+      {
+       "src": "boom_hit",
+       "vol": 0.5,
+       "at": 0.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "b01",
+   "text": "November eighth, 1974. A shopping mall in Murray, just south of Salt Lake City. A man in a sport coat walks up to an eighteen-year-old named Carol DaRonch. He says he is a police officer. Officer Roseland. Someone has tried to break into her car, he tells her, and she needs to come with him.",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       -111.6,
+       39.6,
+       120
+      ],
+      [
+       -111.8,
+       40.2,
+       150
+      ]
+     ],
+     "w": 1,
+     "geo": "usa",
+     "relief": false,
+     "hl": [
+      "Utah"
+     ],
+     "pins": [
+      {
+       "ll": [
+        -111.89,
+        40.65
+       ],
+       "name": "Murray",
+       "sub": "Nov. 8, 1974 · Fashion Place Mall",
+       "at": 0.25,
+       "red": true
+      }
+     ],
+     "sfx": "whoosh"
+    },
+    {
+     "k": "type",
+     "lines": [
+      "FRIDAY, NOVEMBER 8, 1974",
+      "\"OFFICER ROSELAND\""
+     ],
+     "w": 1
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "b02",
+   "text": "She gets into his car. It's a Volkswagen Beetle. He tries to handcuff her, but snaps both cuffs onto the same wrist. She gets the door open and gets away.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "bundy_vw3",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.25,
+       0.5,
+       0.42
+      ]
+     ],
+     "w": 1,
+     "grade": "cool",
+     "credit": "Bundy's VW Beetle, on museum display · greyloch, CC BY-SA 2.0",
+     "label": "HIS VW · TODAY, ON MUSEUM DISPLAY"
+    }
+   ],
+   "tail": 0.6
+  },
+  {
+   "t": "vo",
+   "id": "b03",
+   "text": "That same evening, about twenty miles north, a seventeen-year-old named Debra Kent left a school play in Bountiful to pick up her brother. She was never seen again.",
+   "shots": [
+    {
+     "k": "board",
+     "items": [
+      {
+       "id": "c_wa",
+       "k": "card",
+       "x": 470,
+       "y": 330,
+       "w": 560,
+       "title": "WASHINGTON 1974",
+       "lines": [
+        "JANICE OTT, 23",
+        "DENISE NASLUND, 19",
+        "Lake Sammamish",
+        "July 14, 1974"
+       ],
+       "rot": -2.1,
+       "at": null
+      },
+      {
+       "id": "p_ted",
+       "k": "polaroid",
+       "x": 430,
+       "y": 900,
+       "w": 340,
+       "img": null,
+       "cap": "\"TED\"",
+       "rot": -2.1,
+       "at": null
+      },
+      {
+       "id": "n_wit",
+       "k": "note",
+       "x": 820,
+       "y": 860,
+       "w": 290,
+       "lines": [
+        "ARM IN A SLING. SAILBOAT?"
+       ],
+       "pin": "none",
+       "size": 0.13,
+       "rot": 1.4,
+       "at": null
+      },
+      {
+       "id": "p_vw",
+       "k": "photo",
+       "x": 480,
+       "y": 1420,
+       "w": 470,
+       "cap": "TAN VW BEETLE",
+       "rot": 1.4,
+       "at": null,
+       "src": "img/bundy_vw1.jpg",
+       "iw": 2000,
+       "ih": 1286
+      },
+      {
+       "id": "n_tips",
+       "k": "note",
+       "x": 900,
+       "y": 1360,
+       "w": 300,
+       "lines": [
+        "4 TIPS: TED BUNDY"
+       ],
+       "pin": "none",
+       "size": 0.14,
+       "rot": -2.1,
+       "at": null
+      },
+      {
+       "id": "c_ut",
+       "k": "card",
+       "x": 1170,
+       "y": 330,
+       "w": 560,
+       "title": "UTAH 1974",
+       "lines": [
+        "CAROL DaRONCH, 18",
+        "  escaped, Nov. 8",
+        "DEBRA KENT, 17",
+        "  Bountiful, Nov. 8"
+       ],
+       "rot": 2.1,
+       "at": 0.35
+      }
+     ],
+     "strings": [
+      {
+       "a": "c_wa",
+       "b": "p_ted",
+       "at": null
+      },
+      {
+       "a": "p_ted",
+       "b": "p_vw",
+       "at": null
+      },
+      {
+       "a": "p_ted",
+       "b": "n_tips",
+       "at": null
+      },
+      {
+       "a": "c_ut",
+       "b": "p_vw",
+       "at": 0.9
+      }
+     ],
+     "cam": [
+      [
+       1129,
+       635,
+       0.85
+      ],
+      [
+       1170,
+       432,
+       1.25
+      ]
+     ],
+     "w": 1,
+     "sfx": [
+      {
+       "src": "pin",
+       "vol": 0.45,
+       "at": 0.6
+      },
+      {
+       "src": "string",
+       "vol": 0.3,
+       "at": 0.9
+      }
+     ],
+     "clue": {
+      "n": 3,
+      "of": 8,
+      "at": null,
+      "label": null
+     }
+    }
+   ],
+   "tail": 0.8
+  },
+  {
+   "t": "vo",
+   "id": "b03b",
+   "text": "Outside the school auditorium, investigators later found a small key. It unlocked the handcuffs that had been taken off Carol DaRonch's wrist. The two cases were linked. But to what, or to whom, nobody yet knew.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "VIEWMONT HIGH SCHOOL · BOUNTIFUL",
+      "A HANDCUFF KEY IN THE LOT"
+     ],
+     "w": 1,
+     "sfx": "tick"
+    },
+    {
+     "k": "board",
+     "items": [
+      {
+       "id": "c_wa",
+       "k": "card",
+       "x": 470,
+       "y": 330,
+       "w": 560,
+       "title": "WASHINGTON 1974",
+       "lines": [
+        "JANICE OTT, 23",
+        "DENISE NASLUND, 19",
+        "Lake Sammamish",
+        "July 14, 1974"
+       ],
+       "rot": -2.1,
+       "at": null
+      },
+      {
+       "id": "p_ted",
+       "k": "polaroid",
+       "x": 430,
+       "y": 900,
+       "w": 340,
+       "img": null,
+       "cap": "\"TED\"",
+       "rot": -2.1,
+       "at": null
+      },
+      {
+       "id": "n_wit",
+       "k": "note",
+       "x": 820,
+       "y": 860,
+       "w": 290,
+       "lines": [
+        "ARM IN A SLING. SAILBOAT?"
+       ],
+       "pin": "none",
+       "size": 0.13,
+       "rot": 1.4,
+       "at": null
+      },
+      {
+       "id": "p_vw",
+       "k": "photo",
+       "x": 480,
+       "y": 1420,
+       "w": 470,
+       "cap": "TAN VW BEETLE",
+       "rot": 1.4,
+       "at": null,
+       "src": "img/bundy_vw1.jpg",
+       "iw": 2000,
+       "ih": 1286
+      },
+      {
+       "id": "n_tips",
+       "k": "note",
+       "x": 900,
+       "y": 1360,
+       "w": 300,
+       "lines": [
+        "4 TIPS: TED BUNDY"
+       ],
+       "pin": "none",
+       "size": 0.14,
+       "rot": -2.1,
+       "at": null
+      },
+      {
+       "id": "c_ut",
+       "k": "card",
+       "x": 1170,
+       "y": 330,
+       "w": 560,
+       "title": "UTAH 1974",
+       "lines": [
+        "CAROL DaRONCH, 18",
+        "  escaped, Nov. 8",
+        "DEBRA KENT, 17",
+        "  Bountiful, Nov. 8"
+       ],
+       "rot": 2.1,
+       "at": null
+      }
+     ],
+     "strings": [
+      {
+       "a": "c_wa",
+       "b": "p_ted",
+       "at": null
+      },
+      {
+       "a": "p_ted",
+       "b": "p_vw",
+       "at": null
+      },
+      {
+       "a": "p_ted",
+       "b": "n_tips",
+       "at": null
+      },
+      {
+       "a": "c_ut",
+       "b": "p_vw",
+       "at": null
+      }
+     ],
+     "cam": [
+      [
+       1170,
+       450,
+       1.2
+      ],
+      [
+       1170,
+       372,
+       1.45
+      ]
+     ],
+     "w": 1,
+     "sfx": [],
+     "clue": {
+      "n": 3,
+      "of": 8,
+      "at": null,
+      "label": null
+     },
+     "focus": [
+      "c_ut"
+     ]
+    }
+   ],
+   "tail": 0.6
+  },
+  {
+   "t": "vo",
+   "id": "b04",
+   "text": "In January, it happened in Colorado. Caryn Campbell, a twenty-three-year-old nurse, walked down a hallway of the Wildwood Inn at Snowmass, near Aspen, and did not come back.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "bundy_wildwood",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.55
+      ]
+     ],
+     "w": 1,
+     "grade": "cool",
+     "credit": "Wildwood Inn walkway, Snowmass · Vidor, public domain",
+     "loc": "Wildwood Inn · Snowmass Village, Colorado"
+    },
+    {
+     "k": "board",
+     "items": [
+      {
+       "id": "c_wa",
+       "k": "card",
+       "x": 470,
+       "y": 330,
+       "w": 560,
+       "title": "WASHINGTON 1974",
+       "lines": [
+        "JANICE OTT, 23",
+        "DENISE NASLUND, 19",
+        "Lake Sammamish",
+        "July 14, 1974"
+       ],
+       "rot": -2.1,
+       "at": null
+      },
+      {
+       "id": "p_ted",
+       "k": "polaroid",
+       "x": 430,
+       "y": 900,
+       "w": 340,
+       "img": null,
+       "cap": "\"TED\"",
+       "rot": -2.1,
+       "at": null
+      },
+      {
+       "id": "n_wit",
+       "k": "note",
+       "x": 820,
+       "y": 860,
+       "w": 290,
+       "lines": [
+        "ARM IN A SLING. SAILBOAT?"
+       ],
+       "pin": "none",
+       "size": 0.13,
+       "rot": 1.4,
+       "at": null
+      },
+      {
+       "id": "p_vw",
+       "k": "photo",
+       "x": 480,
+       "y": 1420,
+       "w": 470,
+       "cap": "TAN VW BEETLE",
+       "rot": 1.4,
+       "at": null,
+       "src": "img/bundy_vw1.jpg",
+       "iw": 2000,
+       "ih": 1286
+      },
+      {
+       "id": "n_tips",
+       "k": "note",
+       "x": 900,
+       "y": 1360,
+       "w": 300,
+       "lines": [
+        "4 TIPS: TED BUNDY"
+       ],
+       "pin": "none",
+       "size": 0.14,
+       "rot": -2.1,
+       "at": null
+      },
+      {
+       "id": "c_ut",
+       "k": "card",
+       "x": 1170,
+       "y": 330,
+       "w": 560,
+       "title": "UTAH 1974",
+       "lines": [
+        "CAROL DaRONCH, 18",
+        "  escaped, Nov. 8",
+        "DEBRA KENT, 17",
+        "  Bountiful, Nov. 8"
+       ],
+       "rot": 2.1,
+       "at": null
+      },
+      {
+       "id": "c_co",
+       "k": "card",
+       "x": 1880,
+       "y": 330,
+       "w": 560,
+       "title": "COLORADO 1975",
+       "lines": [
+        "CARYN CAMPBELL, 23",
+        "Wildwood Inn,",
+        "Snowmass",
+        "Jan. 12, 1975"
+       ],
+       "rot": 1.4,
+       "at": 0.35
+      }
+     ],
+     "strings": [
+      {
+       "a": "c_wa",
+       "b": "p_ted",
+       "at": null
+      },
+      {
+       "a": "p_ted",
+       "b": "p_vw",
+       "at": null
+      },
+      {
+       "a": "p_ted",
+       "b": "n_tips",
+       "at": null
+      },
+      {
+       "a": "c_ut",
+       "b": "p_vw",
+       "at": null
+      }
+     ],
+     "cam": [
+      [
+       1500,
+       635,
+       0.85
+      ],
+      [
+       1880,
+       432,
+       1.25
+      ]
+     ],
+     "w": 1,
+     "sfx": [
+      {
+       "src": "pin",
+       "vol": 0.45,
+       "at": 0.6
+      }
+     ],
+     "clue": {
+      "n": 3,
+      "of": 8,
+      "at": null,
+      "label": null
+     }
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "b05",
+   "text": "Three states now. Separate police forces, separate files. Nobody was looking at all of it together. And then, at three o'clock in the morning on August sixteenth, 1975, a highway patrol sergeant was sitting in his car outside his own house, in a Salt Lake suburb.",
+   "shots": [
+    {
+     "k": "board",
+     "items": [
+      {
+       "id": "c_wa",
+       "k": "card",
+       "x": 470,
+       "y": 330,
+       "w": 560,
+       "title": "WASHINGTON 1974",
+       "lines": [
+        "JANICE OTT, 23",
+        "DENISE NASLUND, 19",
+        "Lake Sammamish",
+        "July 14, 1974"
+       ],
+       "rot": -2.1,
+       "at": null
+      },
+      {
+       "id": "p_ted",
+       "k": "polaroid",
+       "x": 430,
+       "y": 900,
+       "w": 340,
+       "img": null,
+       "cap": "\"TED\"",
+       "rot": -2.1,
+       "at": null
+      },
+      {
+       "id": "n_wit",
+       "k": "note",
+       "x": 820,
+       "y": 860,
+       "w": 290,
+       "lines": [
+        "ARM IN A SLING. SAILBOAT?"
+       ],
+       "pin": "none",
+       "size": 0.13,
+       "rot": 1.4,
+       "at": null
+      },
+      {
+       "id": "p_vw",
+       "k": "photo",
+       "x": 480,
+       "y": 1420,
+       "w": 470,
+       "cap": "TAN VW BEETLE",
+       "rot": 1.4,
+       "at": null,
+       "src": "img/bundy_vw1.jpg",
+       "iw": 2000,
+       "ih": 1286
+      },
+      {
+       "id": "n_tips",
+       "k": "note",
+       "x": 900,
+       "y": 1360,
+       "w": 300,
+       "lines": [
+        "4 TIPS: TED BUNDY"
+       ],
+       "pin": "none",
+       "size": 0.14,
+       "rot": -2.1,
+       "at": null
+      },
+      {
+       "id": "c_ut",
+       "k": "card",
+       "x": 1170,
+       "y": 330,
+       "w": 560,
+       "title": "UTAH 1974",
+       "lines": [
+        "CAROL DaRONCH, 18",
+        "  escaped, Nov. 8",
+        "DEBRA KENT, 17",
+        "  Bountiful, Nov. 8"
+       ],
+       "rot": 2.1,
+       "at": null
+      },
+      {
+       "id": "c_co",
+       "k": "card",
+       "x": 1880,
+       "y": 330,
+       "w": 560,
+       "title": "COLORADO 1975",
+       "lines": [
+        "CARYN CAMPBELL, 23",
+        "Wildwood Inn,",
+        "Snowmass",
+        "Jan. 12, 1975"
+       ],
+       "rot": 1.4,
+       "at": null
+      }
+     ],
+     "strings": [
+      {
+       "a": "c_wa",
+       "b": "p_ted",
+       "at": null
+      },
+      {
+       "a": "p_ted",
+       "b": "p_vw",
+       "at": null
+      },
+      {
+       "a": "p_ted",
+       "b": "n_tips",
+       "at": null
+      },
+      {
+       "a": "c_ut",
+       "b": "p_vw",
+       "at": null
+      }
+     ],
+     "cam": [
+      [
+       1548,
+       871,
+       0.62
+      ],
+      [
+       1412,
+       794,
+       0.68
+      ]
+     ],
+     "w": 1,
+     "sfx": [],
+     "clue": {
+      "n": 3,
+      "of": 8,
+      "at": null,
+      "label": null
+     },
+     "focus": [
+      "c_wa",
+      "c_ut",
+      "c_co"
+     ]
+    },
+    {
+     "k": "type",
+     "lines": [
+      "SATURDAY, AUGUST 16, 1975 · 3:00 A.M.",
+      "GRANGER, UTAH"
+     ],
+     "w": 1
+    }
+   ],
+   "tail": 0.6
+  },
+  {
+   "t": "vo",
+   "id": "b06",
+   "text": "His name was Bob Hayward, of the Utah Highway Patrol. He was finishing his shift log when a tan Volkswagen drove past. Minutes later, a radio call sent him out. Leaving the neighborhood, he took a wrong turn, and found the same Volkswagen parked in front of a neighbor's house. He knew the parents were away, and their teenage daughters were home alone.",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       -111.5,
+       39.7,
+       120
+      ],
+      [
+       -111.8,
+       40.2,
+       150
+      ]
+     ],
+     "w": 1,
+     "geo": "usa",
+     "relief": false,
+     "hl": [
+      "Utah"
+     ],
+     "pins": [
+      {
+       "ll": [
+        -111.99,
+        40.69
+       ],
+       "name": "Granger",
+       "sub": "Aug. 16, 1975 · 3 a.m.",
+       "at": 0.3,
+       "red": true
+      }
+     ],
+     "sfx": "whoosh"
+    },
+    {
+     "k": "photo",
+     "img": "bundy_vw1",
+     "kb": [
+      [
+       1.1,
+       0.5,
+       0.55
+      ],
+      [
+       1.3,
+       0.45,
+       0.6
+      ]
+     ],
+     "w": 1,
+     "grade": "night",
+     "credit": "Bundy's 1968 VW Beetle, on museum display · DCTWINKIE5500, CC BY-SA 2.0",
+     "label": "HIS VW · TODAY, ON MUSEUM DISPLAY"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "b07",
+   "text": "When his headlights hit it, the Beetle took off. Hayward followed it to an abandoned gas station, his gun drawn. The driver put his hands up and said he was lost. He'd been at the drive-in, he said, watching a movie. Hayward knew that movie wasn't playing there. And he noticed that the front passenger seat had been taken out, and was lying in the back.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "bundy_vw2",
+     "kb": [
+      [
+       1.3,
+       0.55,
+       0.55
+      ],
+      [
+       1.55,
+       0.6,
+       0.55
+      ]
+     ],
+     "w": 1,
+     "grade": "night",
+     "credit": "Bundy's 1968 VW Beetle, on museum display · DCTWINKIE5500, CC BY-SA 2.0",
+     "label": "HIS VW · TODAY, ON MUSEUM DISPLAY"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "b08",
+   "text": "So he looked inside. A ski mask. A second mask, made from pantyhose. A crowbar. Handcuffs. Trash bags. A coil of rope. An ice pick.",
+   "shots": [
+    {
+     "k": "evbag",
+     "title": "The bag in the Volkswagen",
+     "ev": {
+      "item": "UHP-75",
+      "case": "GRANGER, UTAH",
+      "date": "08/16/1975",
+      "desc": "masks · crowbar · handcuffs · rope"
+     },
+     "sub": "Found by Sgt. Bob Hayward, Utah Highway Patrol. Pictured: Bundy's own 1968 Beetle, now on museum display",
+     "head": "EXHIBIT",
+     "w": 1,
+     "sfx": [
+      {
+       "src": "bag",
+       "vol": 0.3
+      }
+     ],
+     "src": "img/bundy_vw3.jpg",
+     "iw": 1800,
+     "ih": 2400
+    },
+    {
+     "k": "type",
+     "lines": [
+      "SKI MASK · PANTYHOSE MASK",
+      "CROWBAR · HANDCUFFS",
+      "TRASH BAGS · ROPE · ICE PICK"
+     ],
+     "w": 1,
+     "left": true,
+     "sfx": "tick"
+    }
+   ],
+   "tail": 0.6
+  },
+  {
+   "t": "vo",
+   "id": "b09",
+   "text": "The ski mask, the driver said, was for skiing. The handcuffs he had found in a dumpster. Hayward arrested him for evading an officer, and for possession of burglary tools.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "bundy_arrest78",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.3
+      ],
+      [
+       1.1,
+       0.5,
+       0.25
+      ]
+     ],
+     "w": 1,
+     "fit": "print",
+     "grade": "bw",
+     "credit": "Public domain (per Wikimedia Commons)"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "b09b",
+   "text": "Years later, Hayward still thought about that wrong turn. Without that stop, he said, he didn't know how many more Bundy would have killed. I often wonder back, he said, if the Lord sent me in that direction.",
+   "shots": [
+    {
+     "k": "quote",
+     "text": "I often wonder back if the Lord sent me in that direction.",
+     "who": "Sgt. Bob Hayward, Utah Highway Patrol · Deseret News, 2000",
+     "w": 1
+    }
+   ],
+   "tail": 1.0
+  },
+  {
+   "t": "vo",
+   "id": "b10",
+   "text": "The driver's name was Theodore Robert Bundy. Hayward's brother Pete ran the detectives at the Salt Lake County Sheriff's office. And one of those detectives, Jerry Thompson, recognized the name.",
+   "shots": [
+    {
+     "k": "board",
+     "items": [
+      {
+       "id": "c_wa",
+       "k": "card",
+       "x": 470,
+       "y": 330,
+       "w": 560,
+       "title": "WASHINGTON 1974",
+       "lines": [
+        "JANICE OTT, 23",
+        "DENISE NASLUND, 19",
+        "Lake Sammamish",
+        "July 14, 1974"
+       ],
+       "rot": -2.1,
+       "at": null
+      },
+      {
+       "id": "p_ted",
+       "k": "polaroid",
+       "x": 430,
+       "y": 900,
+       "w": 340,
+       "img": null,
+       "cap": "\"TED\"",
+       "rot": -2.1,
+       "at": null
+      },
+      {
+       "id": "n_wit",
+       "k": "note",
+       "x": 820,
+       "y": 860,
+       "w": 290,
+       "lines": [
+        "ARM IN A SLING. SAILBOAT?"
+       ],
+       "pin": "none",
+       "size": 0.13,
+       "rot": 1.4,
+       "at": null
+      },
+      {
+       "id": "p_vw",
+       "k": "photo",
+       "x": 480,
+       "y": 1420,
+       "w": 470,
+       "cap": "TAN VW BEETLE",
+       "rot": 1.4,
+       "at": null,
+       "src": "img/bundy_vw1.jpg",
+       "iw": 2000,
+       "ih": 1286
+      },
+      {
+       "id": "n_tips",
+       "k": "note",
+       "x": 900,
+       "y": 1360,
+       "w": 300,
+       "lines": [
+        "4 TIPS: TED BUNDY"
+       ],
+       "pin": "none",
+       "size": 0.14,
+       "rot": -2.1,
+       "at": null
+      },
+      {
+       "id": "c_ut",
+       "k": "card",
+       "x": 1170,
+       "y": 330,
+       "w": 560,
+       "title": "UTAH 1974",
+       "lines": [
+        "CAROL DaRONCH, 18",
+        "  escaped, Nov. 8",
+        "DEBRA KENT, 17",
+        "  Bountiful, Nov. 8"
+       ],
+       "rot": 2.1,
+       "at": null
+      },
+      {
+       "id": "c_co",
+       "k": "card",
+       "x": 1880,
+       "y": 330,
+       "w": 560,
+       "title": "COLORADO 1975",
+       "lines": [
+        "CARYN CAMPBELL, 23",
+        "Wildwood Inn,",
+        "Snowmass",
+        "Jan. 12, 1975"
+       ],
+       "rot": 1.4,
+       "at": null
+      },
+      {
+       "id": "ev_kit",
+       "k": "card",
+       "x": 2640,
+       "y": 840,
+       "w": 560,
+       "title": "VW · AUG. 16, 1975",
+       "lines": [
+        "ski mask, crowbar",
+        "handcuffs, rope",
+        "pantyhose mask",
+        "ice pick, bags"
+       ],
+       "rot": 0.7,
+       "at": 0.35
+      },
+      {
+       "id": "p_bundy",
+       "k": "polaroid",
+       "x": 1800,
+       "y": 1000,
+       "w": 420,
+       "cap": "THEODORE R. BUNDY",
+       "rot": -1.4,
+       "at": 0.9,
+       "src": "img/bundy_fbi360.jpg",
+       "iw": 576,
+       "ih": 636
+      }
+     ],
+     "strings": [
+      {
+       "a": "c_wa",
+       "b": "p_ted",
+       "at": null
+      },
+      {
+       "a": "p_ted",
+       "b": "p_vw",
+       "at": null
+      },
+      {
+       "a": "p_ted",
+       "b": "n_tips",
+       "at": null
+      },
+      {
+       "a": "c_ut",
+       "b": "p_vw",
+       "at": null
+      },
+      {
+       "a": "p_bundy",
+       "b": "ev_kit",
+       "at": 1.45
+      },
+      {
+       "a": "p_bundy",
+       "b": "p_vw",
+       "at": 1.95
+      }
+     ],
+     "cam": [
+      [
+       2300,
+       900,
+       0.75
+      ],
+      [
+       1800,
+       960,
+       1.15
+      ]
+     ],
+     "w": 1,
+     "sfx": [
+      {
+       "src": "pin",
+       "vol": 0.45,
+       "at": 0.6
+      },
+      {
+       "src": "pin",
+       "vol": 0.45,
+       "at": 1.15
+      },
+      {
+       "src": "string",
+       "vol": 0.3,
+       "at": 1.45
+      },
+      {
+       "src": "string",
+       "vol": 0.3,
+       "at": 1.95
+      },
+      {
+       "src": "tick",
+       "vol": 0.4,
+       "at": 2.65
+      }
+     ],
+     "clue": {
+      "n": 4,
+      "of": 8,
+      "at": 2.65,
+      "label": "The kit in the car"
+     }
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "b11",
+   "text": "It was on a report from Seattle, the tip from Bundy's girlfriend. And the man in the Volkswagen looked a lot like the Officer Roseland who had tried to handcuff Carol DaRonch.",
+   "shots": [
+    {
+     "k": "board",
+     "items": [
+      {
+       "id": "c_wa",
+       "k": "card",
+       "x": 470,
+       "y": 330,
+       "w": 560,
+       "title": "WASHINGTON 1974",
+       "lines": [
+        "JANICE OTT, 23",
+        "DENISE NASLUND, 19",
+        "Lake Sammamish",
+        "July 14, 1974"
+       ],
+       "rot": -2.1,
+       "at": null
+      },
+      {
+       "id": "p_ted",
+       "k": "polaroid",
+       "x": 430,
+       "y": 900,
+       "w": 340,
+       "img": null,
+       "cap": "\"TED\"",
+       "rot": -2.1,
+       "at": null
+      },
+      {
+       "id": "n_wit",
+       "k": "note",
+       "x": 820,
+       "y": 860,
+       "w": 290,
+       "lines": [
+        "ARM IN A SLING. SAILBOAT?"
+       ],
+       "pin": "none",
+       "size": 0.13,
+       "rot": 1.4,
+       "at": null
+      },
+      {
+       "id": "p_vw",
+       "k": "photo",
+       "x": 480,
+       "y": 1420,
+       "w": 470,
+       "cap": "TAN VW BEETLE",
+       "rot": 1.4,
+       "at": null,
+       "src": "img/bundy_vw1.jpg",
+       "iw": 2000,
+       "ih": 1286
+      },
+      {
+       "id": "n_tips",
+       "k": "note",
+       "x": 900,
+       "y": 1360,
+       "w": 300,
+       "lines": [
+        "4 TIPS: TED BUNDY"
+       ],
+       "pin": "none",
+       "size": 0.14,
+       "rot": -2.1,
+       "at": null
+      },
+      {
+       "id": "c_ut",
+       "k": "card",
+       "x": 1170,
+       "y": 330,
+       "w": 560,
+       "title": "UTAH 1974",
+       "lines": [
+        "CAROL DaRONCH, 18",
+        "  escaped, Nov. 8",
+        "DEBRA KENT, 17",
+        "  Bountiful, Nov. 8"
+       ],
+       "rot": 2.1,
+       "at": null
+      },
+      {
+       "id": "c_co",
+       "k": "card",
+       "x": 1880,
+       "y": 330,
+       "w": 560,
+       "title": "COLORADO 1975",
+       "lines": [
+        "CARYN CAMPBELL, 23",
+        "Wildwood Inn,",
+        "Snowmass",
+        "Jan. 12, 1975"
+       ],
+       "rot": 1.4,
+       "at": null
+      },
+      {
+       "id": "ev_kit",
+       "k": "card",
+       "x": 2640,
+       "y": 840,
+       "w": 560,
+       "title": "VW · AUG. 16, 1975",
+       "lines": [
+        "ski mask, crowbar",
+        "handcuffs, rope",
+        "pantyhose mask",
+        "ice pick, bags"
+       ],
+       "rot": 0.7,
+       "at": null
+      },
+      {
+       "id": "p_bundy",
+       "k": "polaroid",
+       "x": 1800,
+       "y": 1000,
+       "w": 420,
+       "cap": "THEODORE R. BUNDY",
+       "rot": -1.4,
+       "at": null,
+       "src": "img/bundy_fbi360.jpg",
+       "iw": 576,
+       "ih": 636
+      }
+     ],
+     "strings": [
+      {
+       "a": "c_wa",
+       "b": "p_ted",
+       "at": null
+      },
+      {
+       "a": "p_ted",
+       "b": "p_vw",
+       "at": null
+      },
+      {
+       "a": "p_ted",
+       "b": "n_tips",
+       "at": null
+      },
+      {
+       "a": "c_ut",
+       "b": "p_vw",
+       "at": null
+      },
+      {
+       "a": "p_bundy",
+       "b": "ev_kit",
+       "at": null
+      },
+      {
+       "a": "p_bundy",
+       "b": "p_vw",
+       "at": null
+      }
+     ],
+     "cam": [
+      [
+       1477,
+       900,
+       0.65
+      ],
+      [
+       1333,
+       800,
+       0.72
+      ]
+     ],
+     "w": 1,
+     "sfx": [],
+     "clue": {
+      "n": 4,
+      "of": 8,
+      "at": null,
+      "label": null
+     },
+     "focus": [
+      "p_bundy",
+      "c_ut",
+      "n_tips",
+      "p_ted",
+      "p_vw"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "b12",
+   "text": "Thompson searched his apartment. He found a guide to Colorado ski resorts, with a check mark next to the Wildwood Inn, where Caryn Campbell had disappeared. And a brochure for the play at the school in Bountiful.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "bundy_slchouse",
+     "kb": [
+      [
+       1.2,
+       0.5,
+       0.55
+      ],
+      [
+       1.38,
+       0.5,
+       0.6
+      ]
+     ],
+     "w": 1,
+     "credit": "565 First Avenue, Salt Lake City · Vidor, CC0"
+    },
+    {
+     "k": "type",
+     "lines": [
+      "SEARCH · HIS APARTMENT",
+      "SKI GUIDE · CHECK MARK BY THE WILDWOOD INN",
+      "BROCHURE · VIEWMONT HIGH SCHOOL PLAY"
+     ],
+     "w": 1,
+     "left": true,
+     "sfx": "tick"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "b12b",
+   "text": "Salt Lake City police put Bundy under twenty-four-hour surveillance. Thompson flew to Seattle with two other detectives to interview Bundy's girlfriend. And in September, Bundy sold his Volkswagen to a teenager in Midvale.",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       -117,
+       44,
+       75
+      ],
+      [
+       -115.5,
+       44,
+       80
+      ]
+     ],
+     "w": 1,
+     "geo": "usa",
+     "relief": false,
+     "hl": [
+      "Washington",
+      "Utah"
+     ],
+     "pins": [
+      {
+       "ll": [
+        -111.89,
+        40.76
+       ],
+       "name": "Salt Lake City",
+       "at": 0.1,
+       "red": true
+      },
+      {
+       "ll": [
+        -122.33,
+        47.61
+       ],
+       "name": "Seattle",
+       "sub": "interview, 1975",
+       "at": 0.45
+      }
+     ],
+     "routes": [
+      {
+       "pts": [
+        [
+         -111.89,
+         40.76
+        ],
+        [
+         -115.5,
+         44.5
+        ],
+        [
+         -122.33,
+         47.61
+        ]
+       ],
+       "at": 0.2,
+       "d": 0.45
+      }
+     ],
+     "sfx": "whoosh"
+    },
+    {
+     "k": "photo",
+     "img": "bundy_vw3",
+     "kb": [
+      [
+       1.15,
+       0.5,
+       0.45
+      ],
+      [
+       1.3,
+       0.5,
+       0.4
+      ]
+     ],
+     "w": 1,
+     "credit": "Bundy's VW Beetle, on museum display · greyloch, CC BY-SA 2.0",
+     "label": "HIS VW · TODAY, ON MUSEUM DISPLAY"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "b13",
+   "text": "On October second, 1975, Carol DaRonch looked at a police lineup. She picked out Ted Bundy as the man who had called himself Officer Roseland.",
+   "shots": [
+    {
+     "k": "board",
+     "items": [
+      {
+       "id": "c_wa",
+       "k": "card",
+       "x": 470,
+       "y": 330,
+       "w": 560,
+       "title": "WASHINGTON 1974",
+       "lines": [
+        "JANICE OTT, 23",
+        "DENISE NASLUND, 19",
+        "Lake Sammamish",
+        "July 14, 1974"
+       ],
+       "rot": -2.1,
+       "at": null
+      },
+      {
+       "id": "p_ted",
+       "k": "polaroid",
+       "x": 430,
+       "y": 900,
+       "w": 340,
+       "img": null,
+       "cap": "\"TED\"",
+       "rot": -2.1,
+       "at": null
+      },
+      {
+       "id": "n_wit",
+       "k": "note",
+       "x": 820,
+       "y": 860,
+       "w": 290,
+       "lines": [
+        "ARM IN A SLING. SAILBOAT?"
+       ],
+       "pin": "none",
+       "size": 0.13,
+       "rot": 1.4,
+       "at": null
+      },
+      {
+       "id": "p_vw",
+       "k": "photo",
+       "x": 480,
+       "y": 1420,
+       "w": 470,
+       "cap": "TAN VW BEETLE",
+       "rot": 1.4,
+       "at": null,
+       "src": "img/bundy_vw1.jpg",
+       "iw": 2000,
+       "ih": 1286
+      },
+      {
+       "id": "n_tips",
+       "k": "note",
+       "x": 900,
+       "y": 1360,
+       "w": 300,
+       "lines": [
+        "4 TIPS: TED BUNDY"
+       ],
+       "pin": "none",
+       "size": 0.14,
+       "rot": -2.1,
+       "at": null
+      },
+      {
+       "id": "c_ut",
+       "k": "card",
+       "x": 1170,
+       "y": 330,
+       "w": 560,
+       "title": "UTAH 1974",
+       "lines": [
+        "CAROL DaRONCH, 18",
+        "  escaped, Nov. 8",
+        "DEBRA KENT, 17",
+        "  Bountiful, Nov. 8"
+       ],
+       "rot": 2.1,
+       "at": null
+      },
+      {
+       "id": "c_co",
+       "k": "card",
+       "x": 1880,
+       "y": 330,
+       "w": 560,
+       "title": "COLORADO 1975",
+       "lines": [
+        "CARYN CAMPBELL, 23",
+        "Wildwood Inn,",
+        "Snowmass",
+        "Jan. 12, 1975"
+       ],
+       "rot": 1.4,
+       "at": null
+      },
+      {
+       "id": "ev_kit",
+       "k": "card",
+       "x": 2640,
+       "y": 840,
+       "w": 560,
+       "title": "VW · AUG. 16, 1975",
+       "lines": [
+        "ski mask, crowbar",
+        "handcuffs, rope",
+        "pantyhose mask",
+        "ice pick, bags"
+       ],
+       "rot": 0.7,
+       "at": null
+      },
+      {
+       "id": "p_bundy",
+       "k": "polaroid",
+       "x": 1800,
+       "y": 1000,
+       "w": 420,
+       "cap": "THEODORE R. BUNDY",
+       "rot": -1.4,
+       "at": null,
+       "src": "img/bundy_fbi360.jpg",
+       "iw": 576,
+       "ih": 636
+      },
+      {
+       "id": "ev_line",
+       "k": "card",
+       "x": 3290,
+       "y": 840,
+       "w": 500,
+       "title": "LINEUP · OCT. 2, '75",
+       "lines": [
+        "Carol DaRonch",
+        "picks out",
+        "'Officer Roseland'"
+       ],
+       "rot": -1.4,
+       "stamp": {
+        "t": "MATCH",
+        "at": 1.9,
+        "col": null
+       },
+       "at": 0.35
+      }
+     ],
+     "strings": [
+      {
+       "a": "c_wa",
+       "b": "p_ted",
+       "at": null
+      },
+      {
+       "a": "p_ted",
+       "b": "p_vw",
+       "at": null
+      },
+      {
+       "a": "p_ted",
+       "b": "n_tips",
+       "at": null
+      },
+      {
+       "a": "c_ut",
+       "b": "p_vw",
+       "at": null
+      },
+      {
+       "a": "p_bundy",
+       "b": "ev_kit",
+       "at": null
+      },
+      {
+       "a": "p_bundy",
+       "b": "p_vw",
+       "at": null
+      },
+      {
+       "a": "ev_line",
+       "b": "p_bundy",
+       "at": 0.9
+      },
+      {
+       "a": "ev_line",
+       "b": "c_ut",
+       "at": 1.4
+      }
+     ],
+     "cam": [
+      [
+       2471,
+       900,
+       0.85
+      ],
+      [
+       2832,
+       860,
+       1.25
+      ]
+     ],
+     "w": 1,
+     "sfx": [
+      {
+       "src": "pin",
+       "vol": 0.45,
+       "at": 0.6
+      },
+      {
+       "src": "string",
+       "vol": 0.3,
+       "at": 0.9
+      },
+      {
+       "src": "string",
+       "vol": 0.3,
+       "at": 1.4
+      },
+      {
+       "src": "stampslam",
+       "vol": 0.4,
+       "at": 2.0
+      },
+      {
+       "src": "tick",
+       "vol": 0.4,
+       "at": 2.8
+      }
+     ],
+     "clue": {
+      "n": 5,
+      "of": 8,
+      "at": 2.8,
+      "label": "DaRonch picks him out"
+     }
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "b14",
+   "text": "For the first time, someone could place him in a car with one of his victims. He was charged with kidnapping. He posted bail, and walked out.",
+   "shots": [
+    {
+     "k": "board",
+     "items": [
+      {
+       "id": "c_wa",
+       "k": "card",
+       "x": 470,
+       "y": 330,
+       "w": 560,
+       "title": "WASHINGTON 1974",
+       "lines": [
+        "JANICE OTT, 23",
+        "DENISE NASLUND, 19",
+        "Lake Sammamish",
+        "July 14, 1974"
+       ],
+       "rot": -2.1,
+       "at": null
+      },
+      {
+       "id": "p_ted",
+       "k": "polaroid",
+       "x": 430,
+       "y": 900,
+       "w": 340,
+       "img": null,
+       "cap": "\"TED\"",
+       "rot": -2.1,
+       "at": null
+      },
+      {
+       "id": "n_wit",
+       "k": "note",
+       "x": 820,
+       "y": 860,
+       "w": 290,
+       "lines": [
+        "ARM IN A SLING. SAILBOAT?"
+       ],
+       "pin": "none",
+       "size": 0.13,
+       "rot": 1.4,
+       "at": null
+      },
+      {
+       "id": "p_vw",
+       "k": "photo",
+       "x": 480,
+       "y": 1420,
+       "w": 470,
+       "cap": "TAN VW BEETLE",
+       "rot": 1.4,
+       "at": null,
+       "src": "img/bundy_vw1.jpg",
+       "iw": 2000,
+       "ih": 1286
+      },
+      {
+       "id": "n_tips",
+       "k": "note",
+       "x": 900,
+       "y": 1360,
+       "w": 300,
+       "lines": [
+        "4 TIPS: TED BUNDY"
+       ],
+       "pin": "none",
+       "size": 0.14,
+       "rot": -2.1,
+       "at": null
+      },
+      {
+       "id": "c_ut",
+       "k": "card",
+       "x": 1170,
+       "y": 330,
+       "w": 560,
+       "title": "UTAH 1974",
+       "lines": [
+        "CAROL DaRONCH, 18",
+        "  escaped, Nov. 8",
+        "DEBRA KENT, 17",
+        "  Bountiful, Nov. 8"
+       ],
+       "rot": 2.1,
+       "at": null
+      },
+      {
+       "id": "c_co",
+       "k": "card",
+       "x": 1880,
+       "y": 330,
+       "w": 560,
+       "title": "COLORADO 1975",
+       "lines": [
+        "CARYN CAMPBELL, 23",
+        "Wildwood Inn,",
+        "Snowmass",
+        "Jan. 12, 1975"
+       ],
+       "rot": 1.4,
+       "at": null
+      },
+      {
+       "id": "ev_kit",
+       "k": "card",
+       "x": 2640,
+       "y": 840,
+       "w": 560,
+       "title": "VW · AUG. 16, 1975",
+       "lines": [
+        "ski mask, crowbar",
+        "handcuffs, rope",
+        "pantyhose mask",
+        "ice pick, bags"
+       ],
+       "rot": 0.7,
+       "at": null
+      },
+      {
+       "id": "p_bundy",
+       "k": "polaroid",
+       "x": 1800,
+       "y": 1000,
+       "w": 420,
+       "cap": "THEODORE R. BUNDY",
+       "rot": -1.4,
+       "at": null,
+       "src": "img/bundy_fbi360.jpg",
+       "iw": 576,
+       "ih": 636
+      },
+      {
+       "id": "ev_line",
+       "k": "card",
+       "x": 3290,
+       "y": 840,
+       "w": 500,
+       "title": "LINEUP · OCT. 2, '75",
+       "lines": [
+        "Carol DaRonch",
+        "picks out",
+        "'Officer Roseland'"
+       ],
+       "rot": -1.4,
+       "stamp": {
+        "t": "MATCH",
+        "at": null,
+        "col": null
+       },
+       "at": null
+      }
+     ],
+     "strings": [
+      {
+       "a": "c_wa",
+       "b": "p_ted",
+       "at": null
+      },
+      {
+       "a": "p_ted",
+       "b": "p_vw",
+       "at": null
+      },
+      {
+       "a": "p_ted",
+       "b": "n_tips",
+       "at": null
+      },
+      {
+       "a": "c_ut",
+       "b": "p_vw",
+       "at": null
+      },
+      {
+       "a": "p_bundy",
+       "b": "ev_kit",
+       "at": null
+      },
+      {
+       "a": "p_bundy",
+       "b": "p_vw",
+       "at": null
+      },
+      {
+       "a": "ev_line",
+       "b": "p_bundy",
+       "at": null
+      },
+      {
+       "a": "ev_line",
+       "b": "c_ut",
+       "at": null
+      }
+     ],
+     "cam": [
+      [
+       1800,
+       900,
+       0.62
+      ],
+      [
+       1800,
+       1000,
+       0.95
+      ]
+     ],
+     "w": 1,
+     "sfx": [],
+     "clue": {
+      "n": 5,
+      "of": 8,
+      "at": null,
+      "label": null
+     }
+    }
+   ],
+   "tail": 1.2
+  },
+  {
+   "t": "hold",
+   "id": "ch3",
+   "dur": 5.5,
+   "chapter": "The Wall",
+   "shots": [
+    {
+     "k": "card",
+     "kicker": "Chapter Three",
+     "title": "The Wall",
+     "sfx": [
+      {
+       "src": "boom_hit",
+       "vol": 0.5,
+       "at": 0.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c01",
+   "text": "In November 1975, the detectives finally sat down together. Jerry Thompson from Utah, Robert Keppel from King County, and Michael Fisher from Colorado gathered in Aspen with about thirty detectives and prosecutors from five states.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "bundy_pitkin2",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "credit": "Pitkin County Courthouse · Daniel Case, CC BY-SA 3.0",
+     "loc": "Aspen, Colorado"
+    },
+    {
+     "k": "map",
+     "cam": [
+      [
+       -110,
+       42,
+       60
+      ],
+      [
+       -108,
+       41.5,
+       68
+      ]
+     ],
+     "w": 1,
+     "geo": "usa",
+     "relief": false,
+     "hl": [
+      "Washington",
+      "Utah",
+      "Colorado",
+      "Oregon",
+      "Idaho"
+     ],
+     "pins": [
+      {
+       "ll": [
+        -106.82,
+        39.19
+       ],
+       "name": "Aspen",
+       "sub": "November 1975",
+       "at": 0.3,
+       "red": true
+      },
+      {
+       "ll": [
+        -122.33,
+        47.61
+       ],
+       "name": "King County",
+       "at": 0.1
+      },
+      {
+       "ll": [
+        -111.89,
+        40.76
+       ],
+       "name": "Salt Lake",
+       "at": 0.2
+      }
+     ],
+     "sfx": "whoosh"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c02",
+   "text": "For the first time, the files were in one room. Everyone had a piece. Nobody had enough on their own.",
+   "shots": [
+    {
+     "k": "board",
+     "items": [
+      {
+       "id": "c_wa",
+       "k": "card",
+       "x": 470,
+       "y": 330,
+       "w": 560,
+       "title": "WASHINGTON 1974",
+       "lines": [
+        "JANICE OTT, 23",
+        "DENISE NASLUND, 19",
+        "Lake Sammamish",
+        "July 14, 1974"
+       ],
+       "rot": -2.1,
+       "at": null
+      },
+      {
+       "id": "p_ted",
+       "k": "polaroid",
+       "x": 430,
+       "y": 900,
+       "w": 340,
+       "img": null,
+       "cap": "\"TED\"",
+       "rot": -2.1,
+       "at": null
+      },
+      {
+       "id": "n_wit",
+       "k": "note",
+       "x": 820,
+       "y": 860,
+       "w": 290,
+       "lines": [
+        "ARM IN A SLING. SAILBOAT?"
+       ],
+       "pin": "none",
+       "size": 0.13,
+       "rot": 1.4,
+       "at": null
+      },
+      {
+       "id": "p_vw",
+       "k": "photo",
+       "x": 480,
+       "y": 1420,
+       "w": 470,
+       "cap": "TAN VW BEETLE",
+       "rot": 1.4,
+       "at": null,
+       "src": "img/bundy_vw1.jpg",
+       "iw": 2000,
+       "ih": 1286
+      },
+      {
+       "id": "n_tips",
+       "k": "note",
+       "x": 900,
+       "y": 1360,
+       "w": 300,
+       "lines": [
+        "4 TIPS: TED BUNDY"
+       ],
+       "pin": "none",
+       "size": 0.14,
+       "rot": -2.1,
+       "at": null
+      },
+      {
+       "id": "c_ut",
+       "k": "card",
+       "x": 1170,
+       "y": 330,
+       "w": 560,
+       "title": "UTAH 1974",
+       "lines": [
+        "CAROL DaRONCH, 18",
+        "  escaped, Nov. 8",
+        "DEBRA KENT, 17",
+        "  Bountiful, Nov. 8"
+       ],
+       "rot": 2.1,
+       "at": null
+      },
+      {
+       "id": "c_co",
+       "k": "card",
+       "x": 1880,
+       "y": 330,
+       "w": 560,
+       "title": "COLORADO 1975",
+       "lines": [
+        "CARYN CAMPBELL, 23",
+        "Wildwood Inn,",
+        "Snowmass",
+        "Jan. 12, 1975"
+       ],
+       "rot": 1.4,
+       "at": null
+      },
+      {
+       "id": "ev_kit",
+       "k": "card",
+       "x": 2640,
+       "y": 840,
+       "w": 560,
+       "title": "VW · AUG. 16, 1975",
+       "lines": [
+        "ski mask, crowbar",
+        "handcuffs, rope",
+        "pantyhose mask",
+        "ice pick, bags"
+       ],
+       "rot": 0.7,
+       "at": null
+      },
+      {
+       "id": "p_bundy",
+       "k": "polaroid",
+       "x": 1800,
+       "y": 1000,
+       "w": 420,
+       "cap": "THEODORE R. BUNDY",
+       "rot": -1.4,
+       "at": null,
+       "src": "img/bundy_fbi360.jpg",
+       "iw": 576,
+       "ih": 636
+      },
+      {
+       "id": "ev_line",
+       "k": "card",
+       "x": 3290,
+       "y": 840,
+       "w": 500,
+       "title": "LINEUP · OCT. 2, '75",
+       "lines": [
+        "Carol DaRonch",
+        "picks out",
+        "'Officer Roseland'"
+       ],
+       "rot": -1.4,
+       "stamp": {
+        "t": "MATCH",
+        "at": null,
+        "col": null
+       },
+       "at": null
+      }
+     ],
+     "strings": [
+      {
+       "a": "c_wa",
+       "b": "p_ted",
+       "at": null
+      },
+      {
+       "a": "p_ted",
+       "b": "p_vw",
+       "at": null
+      },
+      {
+       "a": "p_ted",
+       "b": "n_tips",
+       "at": null
+      },
+      {
+       "a": "c_ut",
+       "b": "p_vw",
+       "at": null
+      },
+      {
+       "a": "p_bundy",
+       "b": "ev_kit",
+       "at": null
+      },
+      {
+       "a": "p_bundy",
+       "b": "p_vw",
+       "at": null
+      },
+      {
+       "a": "ev_line",
+       "b": "p_bundy",
+       "at": null
+      },
+      {
+       "a": "ev_line",
+       "b": "c_ut",
+       "at": null
+      }
+     ],
+     "cam": [
+      [
+       1800,
+       1000,
+       0.53
+      ],
+      [
+       1800,
+       1000,
+       0.56
+      ]
+     ],
+     "w": 1,
+     "sfx": [],
+     "clue": {
+      "n": 5,
+      "of": 8,
+      "at": null,
+      "label": null
+     }
+    }
+   ],
+   "tail": 0.6
+  },
+  {
+   "t": "vo",
+   "id": "c03",
+   "text": "Bundy's own gas receipts put him in Colorado in 1975. One placed him in Grand Junction on the very day a young woman disappeared from that town.",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       -106.0,
+       39.0,
+       150
+      ],
+      [
+       -106.8,
+       39.1,
+       185
+      ]
+     ],
+     "w": 1,
+     "geo": "usa",
+     "relief": false,
+     "hl": [
+      "Colorado"
+     ],
+     "pins": [
+      {
+       "ll": [
+        -108.55,
+        39.06
+       ],
+       "name": "Grand Junction",
+       "at": 0.3,
+       "red": true,
+       "side": "l"
+      },
+      {
+       "ll": [
+        -106.82,
+        39.19
+       ],
+       "name": "Aspen",
+       "at": 0.6
+      }
+     ],
+     "sfx": "whoosh"
+    },
+    {
+     "k": "board",
+     "items": [
+      {
+       "id": "c_wa",
+       "k": "card",
+       "x": 470,
+       "y": 330,
+       "w": 560,
+       "title": "WASHINGTON 1974",
+       "lines": [
+        "JANICE OTT, 23",
+        "DENISE NASLUND, 19",
+        "Lake Sammamish",
+        "July 14, 1974"
+       ],
+       "rot": -2.1,
+       "at": null
+      },
+      {
+       "id": "p_ted",
+       "k": "polaroid",
+       "x": 430,
+       "y": 900,
+       "w": 340,
+       "img": null,
+       "cap": "\"TED\"",
+       "rot": -2.1,
+       "at": null
+      },
+      {
+       "id": "n_wit",
+       "k": "note",
+       "x": 820,
+       "y": 860,
+       "w": 290,
+       "lines": [
+        "ARM IN A SLING. SAILBOAT?"
+       ],
+       "pin": "none",
+       "size": 0.13,
+       "rot": 1.4,
+       "at": null
+      },
+      {
+       "id": "p_vw",
+       "k": "photo",
+       "x": 480,
+       "y": 1420,
+       "w": 470,
+       "cap": "TAN VW BEETLE",
+       "rot": 1.4,
+       "at": null,
+       "src": "img/bundy_vw1.jpg",
+       "iw": 2000,
+       "ih": 1286
+      },
+      {
+       "id": "n_tips",
+       "k": "note",
+       "x": 900,
+       "y": 1360,
+       "w": 300,
+       "lines": [
+        "4 TIPS: TED BUNDY"
+       ],
+       "pin": "none",
+       "size": 0.14,
+       "rot": -2.1,
+       "at": null
+      },
+      {
+       "id": "c_ut",
+       "k": "card",
+       "x": 1170,
+       "y": 330,
+       "w": 560,
+       "title": "UTAH 1974",
+       "lines": [
+        "CAROL DaRONCH, 18",
+        "  escaped, Nov. 8",
+        "DEBRA KENT, 17",
+        "  Bountiful, Nov. 8"
+       ],
+       "rot": 2.1,
+       "at": null
+      },
+      {
+       "id": "c_co",
+       "k": "card",
+       "x": 1880,
+       "y": 330,
+       "w": 560,
+       "title": "COLORADO 1975",
+       "lines": [
+        "CARYN CAMPBELL, 23",
+        "Wildwood Inn,",
+        "Snowmass",
+        "Jan. 12, 1975"
+       ],
+       "rot": 1.4,
+       "at": null
+      },
+      {
+       "id": "ev_kit",
+       "k": "card",
+       "x": 2640,
+       "y": 840,
+       "w": 560,
+       "title": "VW · AUG. 16, 1975",
+       "lines": [
+        "ski mask, crowbar",
+        "handcuffs, rope",
+        "pantyhose mask",
+        "ice pick, bags"
+       ],
+       "rot": 0.7,
+       "at": null
+      },
+      {
+       "id": "p_bundy",
+       "k": "polaroid",
+       "x": 1800,
+       "y": 1000,
+       "w": 420,
+       "cap": "THEODORE R. BUNDY",
+       "rot": -1.4,
+       "at": null,
+       "src": "img/bundy_fbi360.jpg",
+       "iw": 576,
+       "ih": 636
+      },
+      {
+       "id": "ev_line",
+       "k": "card",
+       "x": 3290,
+       "y": 840,
+       "w": 500,
+       "title": "LINEUP · OCT. 2, '75",
+       "lines": [
+        "Carol DaRonch",
+        "picks out",
+        "'Officer Roseland'"
+       ],
+       "rot": -1.4,
+       "stamp": {
+        "t": "MATCH",
+        "at": null,
+        "col": null
+       },
+       "at": null
+      },
+      {
+       "id": "ev_gas",
+       "k": "card",
+       "x": 2640,
+       "y": 1250,
+       "w": 560,
+       "title": "GAS RECEIPTS",
+       "lines": [
+        "Colorado, 1975",
+        "Grand Junction:",
+        "same day a woman",
+        "went missing"
+       ],
+       "rot": -0.7,
+       "at": 0.35
+      }
+     ],
+     "strings": [
+      {
+       "a": "c_wa",
+       "b": "p_ted",
+       "at": null
+      },
+      {
+       "a": "p_ted",
+       "b": "p_vw",
+       "at": null
+      },
+      {
+       "a": "p_ted",
+       "b": "n_tips",
+       "at": null
+      },
+      {
+       "a": "c_ut",
+       "b": "p_vw",
+       "at": null
+      },
+      {
+       "a": "p_bundy",
+       "b": "ev_kit",
+       "at": null
+      },
+      {
+       "a": "p_bundy",
+       "b": "p_vw",
+       "at": null
+      },
+      {
+       "a": "ev_line",
+       "b": "p_bundy",
+       "at": null
+      },
+      {
+       "a": "ev_line",
+       "b": "c_ut",
+       "at": null
+      },
+      {
+       "a": "ev_gas",
+       "b": "p_bundy",
+       "at": 0.9
+      },
+      {
+       "a": "ev_gas",
+       "b": "c_co",
+       "at": 1.4
+      }
+     ],
+     "cam": [
+      [
+       2400,
+       1150,
+       0.85
+      ],
+      [
+       2700,
+       1250,
+       1.3
+      ]
+     ],
+     "w": 1,
+     "sfx": [
+      {
+       "src": "pin",
+       "vol": 0.45,
+       "at": 0.6
+      },
+      {
+       "src": "string",
+       "vol": 0.3,
+       "at": 0.9
+      },
+      {
+       "src": "string",
+       "vol": 0.3,
+       "at": 1.4
+      },
+      {
+       "src": "tick",
+       "vol": 0.4,
+       "at": 2.1
+      }
+     ],
+     "clue": {
+      "n": 6,
+      "of": 8,
+      "at": 2.1,
+      "label": "Receipts in Colorado"
+     }
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c04",
+   "text": "Robert Keppel, back in Seattle, tried something new. He fed the names from the investigation's lists into a county payroll computer. Thousands of names, checked against each other.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "KING COUNTY · 1975",
+      "LISTS CROSS-CHECKED BY COMPUTER"
+     ],
+     "w": 1,
+     "left": true,
+     "sfx": "tick"
+    },
+    {
+     "k": "board",
+     "items": [
+      {
+       "id": "c_wa",
+       "k": "card",
+       "x": 470,
+       "y": 330,
+       "w": 560,
+       "title": "WASHINGTON 1974",
+       "lines": [
+        "JANICE OTT, 23",
+        "DENISE NASLUND, 19",
+        "Lake Sammamish",
+        "July 14, 1974"
+       ],
+       "rot": -2.1,
+       "at": null
+      },
+      {
+       "id": "p_ted",
+       "k": "polaroid",
+       "x": 430,
+       "y": 900,
+       "w": 340,
+       "img": null,
+       "cap": "\"TED\"",
+       "rot": -2.1,
+       "at": null
+      },
+      {
+       "id": "n_wit",
+       "k": "note",
+       "x": 820,
+       "y": 860,
+       "w": 290,
+       "lines": [
+        "ARM IN A SLING. SAILBOAT?"
+       ],
+       "pin": "none",
+       "size": 0.13,
+       "rot": 1.4,
+       "at": null
+      },
+      {
+       "id": "p_vw",
+       "k": "photo",
+       "x": 480,
+       "y": 1420,
+       "w": 470,
+       "cap": "TAN VW BEETLE",
+       "rot": 1.4,
+       "at": null,
+       "src": "img/bundy_vw1.jpg",
+       "iw": 2000,
+       "ih": 1286
+      },
+      {
+       "id": "n_tips",
+       "k": "note",
+       "x": 900,
+       "y": 1360,
+       "w": 300,
+       "lines": [
+        "4 TIPS: TED BUNDY"
+       ],
+       "pin": "none",
+       "size": 0.14,
+       "rot": -2.1,
+       "at": null
+      },
+      {
+       "id": "c_ut",
+       "k": "card",
+       "x": 1170,
+       "y": 330,
+       "w": 560,
+       "title": "UTAH 1974",
+       "lines": [
+        "CAROL DaRONCH, 18",
+        "  escaped, Nov. 8",
+        "DEBRA KENT, 17",
+        "  Bountiful, Nov. 8"
+       ],
+       "rot": 2.1,
+       "at": null
+      },
+      {
+       "id": "c_co",
+       "k": "card",
+       "x": 1880,
+       "y": 330,
+       "w": 560,
+       "title": "COLORADO 1975",
+       "lines": [
+        "CARYN CAMPBELL, 23",
+        "Wildwood Inn,",
+        "Snowmass",
+        "Jan. 12, 1975"
+       ],
+       "rot": 1.4,
+       "at": null
+      },
+      {
+       "id": "ev_kit",
+       "k": "card",
+       "x": 2640,
+       "y": 840,
+       "w": 560,
+       "title": "VW · AUG. 16, 1975",
+       "lines": [
+        "ski mask, crowbar",
+        "handcuffs, rope",
+        "pantyhose mask",
+        "ice pick, bags"
+       ],
+       "rot": 0.7,
+       "at": null
+      },
+      {
+       "id": "p_bundy",
+       "k": "polaroid",
+       "x": 1800,
+       "y": 1000,
+       "w": 420,
+       "cap": "THEODORE R. BUNDY",
+       "rot": -1.4,
+       "at": null,
+       "src": "img/bundy_fbi360.jpg",
+       "iw": 576,
+       "ih": 636
+      },
+      {
+       "id": "ev_line",
+       "k": "card",
+       "x": 3290,
+       "y": 840,
+       "w": 500,
+       "title": "LINEUP · OCT. 2, '75",
+       "lines": [
+        "Carol DaRonch",
+        "picks out",
+        "'Officer Roseland'"
+       ],
+       "rot": -1.4,
+       "stamp": {
+        "t": "MATCH",
+        "at": null,
+        "col": null
+       },
+       "at": null
+      },
+      {
+       "id": "ev_gas",
+       "k": "card",
+       "x": 2640,
+       "y": 1250,
+       "w": 560,
+       "title": "GAS RECEIPTS",
+       "lines": [
+        "Colorado, 1975",
+        "Grand Junction:",
+        "same day a woman",
+        "went missing"
+       ],
+       "rot": -0.7,
+       "at": null
+      }
+     ],
+     "strings": [
+      {
+       "a": "c_wa",
+       "b": "p_ted",
+       "at": null
+      },
+      {
+       "a": "p_ted",
+       "b": "p_vw",
+       "at": null
+      },
+      {
+       "a": "p_ted",
+       "b": "n_tips",
+       "at": null
+      },
+      {
+       "a": "c_ut",
+       "b": "p_vw",
+       "at": null
+      },
+      {
+       "a": "p_bundy",
+       "b": "ev_kit",
+       "at": null
+      },
+      {
+       "a": "p_bundy",
+       "b": "p_vw",
+       "at": null
+      },
+      {
+       "a": "ev_line",
+       "b": "p_bundy",
+       "at": null
+      },
+      {
+       "a": "ev_line",
+       "b": "c_ut",
+       "at": null
+      },
+      {
+       "a": "ev_gas",
+       "b": "p_bundy",
+       "at": null
+      },
+      {
+       "a": "ev_gas",
+       "b": "c_co",
+       "at": null
+      }
+     ],
+     "cam": [
+      [
+       1067,
+       1300,
+       0.9
+      ],
+      [
+       900,
+       1360,
+       1.3
+      ]
+     ],
+     "w": 1,
+     "sfx": [],
+     "clue": {
+      "n": 6,
+      "of": 8,
+      "at": null,
+      "label": null
+     },
+     "focus": [
+      "n_tips",
+      "p_bundy"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c05",
+   "text": "Of all those thousands, just twenty-six names turned up on four lists or more. Ted Bundy was one of the twenty-six.",
+   "shots": [
+    {
+     "k": "stat",
+     "sub": "names that appeared on four of Keppel's lists — Bundy's was one",
+     "w": 1,
+     "n": 26,
+     "srcl": "King County investigation"
+    }
+   ],
+   "tail": 0.8
+  },
+  {
+   "t": "vo",
+   "id": "c06",
+   "text": "Utah police impounded the Volkswagen right away, and F.B.I. technicians took it apart. In it, the F.B.I. laboratory found hairs consistent with three young women. Caryn Campbell. Melissa Smith, a seventeen-year-old who had vanished in Utah in October 1974. And Carol DaRonch.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "bundy_vw1",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.25,
+       0.6,
+       0.55
+      ]
+     ],
+     "w": 1,
+     "credit": "Bundy's 1968 VW Beetle, on museum display · DCTWINKIE5500, CC BY-SA 2.0"
+    },
+    {
+     "k": "board",
+     "items": [
+      {
+       "id": "c_wa",
+       "k": "card",
+       "x": 470,
+       "y": 330,
+       "w": 560,
+       "title": "WASHINGTON 1974",
+       "lines": [
+        "JANICE OTT, 23",
+        "DENISE NASLUND, 19",
+        "Lake Sammamish",
+        "July 14, 1974"
+       ],
+       "rot": -2.1,
+       "at": null
+      },
+      {
+       "id": "p_ted",
+       "k": "polaroid",
+       "x": 430,
+       "y": 900,
+       "w": 340,
+       "img": null,
+       "cap": "\"TED\"",
+       "rot": -2.1,
+       "at": null
+      },
+      {
+       "id": "n_wit",
+       "k": "note",
+       "x": 820,
+       "y": 860,
+       "w": 290,
+       "lines": [
+        "ARM IN A SLING. SAILBOAT?"
+       ],
+       "pin": "none",
+       "size": 0.13,
+       "rot": 1.4,
+       "at": null
+      },
+      {
+       "id": "p_vw",
+       "k": "photo",
+       "x": 480,
+       "y": 1420,
+       "w": 470,
+       "cap": "TAN VW BEETLE",
+       "rot": 1.4,
+       "at": null,
+       "src": "img/bundy_vw1.jpg",
+       "iw": 2000,
+       "ih": 1286
+      },
+      {
+       "id": "n_tips",
+       "k": "note",
+       "x": 900,
+       "y": 1360,
+       "w": 300,
+       "lines": [
+        "4 TIPS: TED BUNDY"
+       ],
+       "pin": "none",
+       "size": 0.14,
+       "rot": -2.1,
+       "at": null
+      },
+      {
+       "id": "c_ut",
+       "k": "card",
+       "x": 1170,
+       "y": 330,
+       "w": 560,
+       "title": "UTAH 1974",
+       "lines": [
+        "CAROL DaRONCH, 18",
+        "  escaped, Nov. 8",
+        "DEBRA KENT, 17",
+        "  Bountiful, Nov. 8"
+       ],
+       "rot": 2.1,
+       "at": null
+      },
+      {
+       "id": "c_co",
+       "k": "card",
+       "x": 1880,
+       "y": 330,
+       "w": 560,
+       "title": "COLORADO 1975",
+       "lines": [
+        "CARYN CAMPBELL, 23",
+        "Wildwood Inn,",
+        "Snowmass",
+        "Jan. 12, 1975"
+       ],
+       "rot": 1.4,
+       "at": null
+      },
+      {
+       "id": "ev_kit",
+       "k": "card",
+       "x": 2640,
+       "y": 840,
+       "w": 560,
+       "title": "VW · AUG. 16, 1975",
+       "lines": [
+        "ski mask, crowbar",
+        "handcuffs, rope",
+        "pantyhose mask",
+        "ice pick, bags"
+       ],
+       "rot": 0.7,
+       "at": null
+      },
+      {
+       "id": "p_bundy",
+       "k": "polaroid",
+       "x": 1800,
+       "y": 1000,
+       "w": 420,
+       "cap": "THEODORE R. BUNDY",
+       "rot": -1.4,
+       "at": null,
+       "src": "img/bundy_fbi360.jpg",
+       "iw": 576,
+       "ih": 636
+      },
+      {
+       "id": "ev_line",
+       "k": "card",
+       "x": 3290,
+       "y": 840,
+       "w": 500,
+       "title": "LINEUP · OCT. 2, '75",
+       "lines": [
+        "Carol DaRonch",
+        "picks out",
+        "'Officer Roseland'"
+       ],
+       "rot": -1.4,
+       "stamp": {
+        "t": "MATCH",
+        "at": null,
+        "col": null
+       },
+       "at": null
+      },
+      {
+       "id": "ev_gas",
+       "k": "card",
+       "x": 2640,
+       "y": 1250,
+       "w": 560,
+       "title": "GAS RECEIPTS",
+       "lines": [
+        "Colorado, 1975",
+        "Grand Junction:",
+        "same day a woman",
+        "went missing"
+       ],
+       "rot": -0.7,
+       "at": null
+      },
+      {
+       "id": "ev_hair",
+       "k": "card",
+       "x": 3290,
+       "y": 1250,
+       "w": 500,
+       "title": "FBI LAB · HAIRS",
+       "lines": [
+        "from the VW:",
+        "Caryn Campbell",
+        "Melissa Smith",
+        "Carol DaRonch"
+       ],
+       "rot": 0.7,
+       "stamp": {
+        "t": "MATCH",
+        "at": 1.4,
+        "col": null
+       },
+       "at": 0.35
+      }
+     ],
+     "strings": [
+      {
+       "a": "c_wa",
+       "b": "p_ted",
+       "at": null
+      },
+      {
+       "a": "p_ted",
+       "b": "p_vw",
+       "at": null
+      },
+      {
+       "a": "p_ted",
+       "b": "n_tips",
+       "at": null
+      },
+      {
+       "a": "c_ut",
+       "b": "p_vw",
+       "at": null
+      },
+      {
+       "a": "p_bundy",
+       "b": "ev_kit",
+       "at": null
+      },
+      {
+       "a": "p_bundy",
+       "b": "p_vw",
+       "at": null
+      },
+      {
+       "a": "ev_line",
+       "b": "p_bundy",
+       "at": null
+      },
+      {
+       "a": "ev_line",
+       "b": "c_ut",
+       "at": null
+      },
+      {
+       "a": "ev_gas",
+       "b": "p_bundy",
+       "at": null
+      },
+      {
+       "a": "ev_gas",
+       "b": "c_co",
+       "at": null
+      },
+      {
+       "a": "ev_hair",
+       "b": "p_bundy",
+       "at": 0.9
+      }
+     ],
+     "cam": [
+      [
+       2471,
+       1100,
+       0.85
+      ],
+      [
+       2862,
+       1250,
+       1.3
+      ]
+     ],
+     "w": 1,
+     "sfx": [
+      {
+       "src": "pin",
+       "vol": 0.45,
+       "at": 0.6
+      },
+      {
+       "src": "string",
+       "vol": 0.3,
+       "at": 0.9
+      },
+      {
+       "src": "stampslam",
+       "vol": 0.4,
+       "at": 1.5
+      },
+      {
+       "src": "tick",
+       "vol": 0.4,
+       "at": 2.3
+      }
+     ],
+     "clue": {
+      "n": 7,
+      "of": 8,
+      "at": 2.3,
+      "label": "Hairs in the VW"
+     }
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c07",
+   "text": "An F.B.I. specialist later described it as a coincidence of mind-boggling rarity.",
+   "shots": [
+    {
+     "k": "quote",
+     "text": "...a coincidence of mind-boggling rarity.",
+     "who": "FBI hair and fiber specialist Robert Neill, as quoted",
+     "w": 1
+    }
+   ],
+   "tail": 1.0
+  },
+  {
+   "t": "vo",
+   "id": "c07b",
+   "text": "Hair comparison under a microscope is not a fingerprint. It can say consistent with, not certain. But three women, one Volkswagen, and a man who had been in Utah and Colorado at the right times. The detectives were sure they had the right man.",
+   "shots": [
+    {
+     "k": "board",
+     "items": [
+      {
+       "id": "c_wa",
+       "k": "card",
+       "x": 470,
+       "y": 330,
+       "w": 560,
+       "title": "WASHINGTON 1974",
+       "lines": [
+        "JANICE OTT, 23",
+        "DENISE NASLUND, 19",
+        "Lake Sammamish",
+        "July 14, 1974"
+       ],
+       "rot": -2.1,
+       "at": null
+      },
+      {
+       "id": "p_ted",
+       "k": "polaroid",
+       "x": 430,
+       "y": 900,
+       "w": 340,
+       "img": null,
+       "cap": "\"TED\"",
+       "rot": -2.1,
+       "at": null
+      },
+      {
+       "id": "n_wit",
+       "k": "note",
+       "x": 820,
+       "y": 860,
+       "w": 290,
+       "lines": [
+        "ARM IN A SLING. SAILBOAT?"
+       ],
+       "pin": "none",
+       "size": 0.13,
+       "rot": 1.4,
+       "at": null
+      },
+      {
+       "id": "p_vw",
+       "k": "photo",
+       "x": 480,
+       "y": 1420,
+       "w": 470,
+       "cap": "TAN VW BEETLE",
+       "rot": 1.4,
+       "at": null,
+       "src": "img/bundy_vw1.jpg",
+       "iw": 2000,
+       "ih": 1286
+      },
+      {
+       "id": "n_tips",
+       "k": "note",
+       "x": 900,
+       "y": 1360,
+       "w": 300,
+       "lines": [
+        "4 TIPS: TED BUNDY"
+       ],
+       "pin": "none",
+       "size": 0.14,
+       "rot": -2.1,
+       "at": null
+      },
+      {
+       "id": "c_ut",
+       "k": "card",
+       "x": 1170,
+       "y": 330,
+       "w": 560,
+       "title": "UTAH 1974",
+       "lines": [
+        "CAROL DaRONCH, 18",
+        "  escaped, Nov. 8",
+        "DEBRA KENT, 17",
+        "  Bountiful, Nov. 8"
+       ],
+       "rot": 2.1,
+       "at": null
+      },
+      {
+       "id": "c_co",
+       "k": "card",
+       "x": 1880,
+       "y": 330,
+       "w": 560,
+       "title": "COLORADO 1975",
+       "lines": [
+        "CARYN CAMPBELL, 23",
+        "Wildwood Inn,",
+        "Snowmass",
+        "Jan. 12, 1975"
+       ],
+       "rot": 1.4,
+       "at": null
+      },
+      {
+       "id": "ev_kit",
+       "k": "card",
+       "x": 2640,
+       "y": 840,
+       "w": 560,
+       "title": "VW · AUG. 16, 1975",
+       "lines": [
+        "ski mask, crowbar",
+        "handcuffs, rope",
+        "pantyhose mask",
+        "ice pick, bags"
+       ],
+       "rot": 0.7,
+       "at": null
+      },
+      {
+       "id": "p_bundy",
+       "k": "polaroid",
+       "x": 1800,
+       "y": 1000,
+       "w": 420,
+       "cap": "THEODORE R. BUNDY",
+       "rot": -1.4,
+       "at": null,
+       "src": "img/bundy_fbi360.jpg",
+       "iw": 576,
+       "ih": 636
+      },
+      {
+       "id": "ev_line",
+       "k": "card",
+       "x": 3290,
+       "y": 840,
+       "w": 500,
+       "title": "LINEUP · OCT. 2, '75",
+       "lines": [
+        "Carol DaRonch",
+        "picks out",
+        "'Officer Roseland'"
+       ],
+       "rot": -1.4,
+       "stamp": {
+        "t": "MATCH",
+        "at": null,
+        "col": null
+       },
+       "at": null
+      },
+      {
+       "id": "ev_gas",
+       "k": "card",
+       "x": 2640,
+       "y": 1250,
+       "w": 560,
+       "title": "GAS RECEIPTS",
+       "lines": [
+        "Colorado, 1975",
+        "Grand Junction:",
+        "same day a woman",
+        "went missing"
+       ],
+       "rot": -0.7,
+       "at": null
+      },
+      {
+       "id": "ev_hair",
+       "k": "card",
+       "x": 3290,
+       "y": 1250,
+       "w": 500,
+       "title": "FBI LAB · HAIRS",
+       "lines": [
+        "from the VW:",
+        "Caryn Campbell",
+        "Melissa Smith",
+        "Carol DaRonch"
+       ],
+       "rot": 0.7,
+       "stamp": {
+        "t": "MATCH",
+        "at": null,
+        "col": null
+       },
+       "at": null
+      }
+     ],
+     "strings": [
+      {
+       "a": "c_wa",
+       "b": "p_ted",
+       "at": null
+      },
+      {
+       "a": "p_ted",
+       "b": "p_vw",
+       "at": null
+      },
+      {
+       "a": "p_ted",
+       "b": "n_tips",
+       "at": null
+      },
+      {
+       "a": "c_ut",
+       "b": "p_vw",
+       "at": null
+      },
+      {
+       "a": "p_bundy",
+       "b": "ev_kit",
+       "at": null
+      },
+      {
+       "a": "p_bundy",
+       "b": "p_vw",
+       "at": null
+      },
+      {
+       "a": "ev_line",
+       "b": "p_bundy",
+       "at": null
+      },
+      {
+       "a": "ev_line",
+       "b": "c_ut",
+       "at": null
+      },
+      {
+       "a": "ev_gas",
+       "b": "p_bundy",
+       "at": null
+      },
+      {
+       "a": "ev_gas",
+       "b": "c_co",
+       "at": null
+      },
+      {
+       "a": "ev_hair",
+       "b": "p_bundy",
+       "at": null
+      }
+     ],
+     "cam": [
+      [
+       2800,
+       1250,
+       1.2
+      ],
+      [
+       2229,
+       1100,
+       0.7
+      ]
+     ],
+     "w": 1,
+     "sfx": [],
+     "clue": {
+      "n": 7,
+      "of": 8,
+      "at": null,
+      "label": null
+     },
+     "focus": [
+      "ev_hair",
+      "ev_gas",
+      "ev_kit",
+      "p_bundy"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c08",
+   "text": "On the wall, all the strings now ran to one man. But a pattern isn't proof of murder. What the detectives could prove, in court, was the kidnapping in Murray.",
+   "shots": [
+    {
+     "k": "board",
+     "items": [
+      {
+       "id": "c_wa",
+       "k": "card",
+       "x": 470,
+       "y": 330,
+       "w": 560,
+       "title": "WASHINGTON 1974",
+       "lines": [
+        "JANICE OTT, 23",
+        "DENISE NASLUND, 19",
+        "Lake Sammamish",
+        "July 14, 1974"
+       ],
+       "rot": -2.1,
+       "at": null
+      },
+      {
+       "id": "p_ted",
+       "k": "polaroid",
+       "x": 430,
+       "y": 900,
+       "w": 340,
+       "img": null,
+       "cap": "\"TED\"",
+       "rot": -2.1,
+       "at": null
+      },
+      {
+       "id": "n_wit",
+       "k": "note",
+       "x": 820,
+       "y": 860,
+       "w": 290,
+       "lines": [
+        "ARM IN A SLING. SAILBOAT?"
+       ],
+       "pin": "none",
+       "size": 0.13,
+       "rot": 1.4,
+       "at": null
+      },
+      {
+       "id": "p_vw",
+       "k": "photo",
+       "x": 480,
+       "y": 1420,
+       "w": 470,
+       "cap": "TAN VW BEETLE",
+       "rot": 1.4,
+       "at": null,
+       "src": "img/bundy_vw1.jpg",
+       "iw": 2000,
+       "ih": 1286
+      },
+      {
+       "id": "n_tips",
+       "k": "note",
+       "x": 900,
+       "y": 1360,
+       "w": 300,
+       "lines": [
+        "4 TIPS: TED BUNDY"
+       ],
+       "pin": "none",
+       "size": 0.14,
+       "rot": -2.1,
+       "at": null
+      },
+      {
+       "id": "c_ut",
+       "k": "card",
+       "x": 1170,
+       "y": 330,
+       "w": 560,
+       "title": "UTAH 1974",
+       "lines": [
+        "CAROL DaRONCH, 18",
+        "  escaped, Nov. 8",
+        "DEBRA KENT, 17",
+        "  Bountiful, Nov. 8"
+       ],
+       "rot": 2.1,
+       "at": null
+      },
+      {
+       "id": "c_co",
+       "k": "card",
+       "x": 1880,
+       "y": 330,
+       "w": 560,
+       "title": "COLORADO 1975",
+       "lines": [
+        "CARYN CAMPBELL, 23",
+        "Wildwood Inn,",
+        "Snowmass",
+        "Jan. 12, 1975"
+       ],
+       "rot": 1.4,
+       "at": null
+      },
+      {
+       "id": "ev_kit",
+       "k": "card",
+       "x": 2640,
+       "y": 840,
+       "w": 560,
+       "title": "VW · AUG. 16, 1975",
+       "lines": [
+        "ski mask, crowbar",
+        "handcuffs, rope",
+        "pantyhose mask",
+        "ice pick, bags"
+       ],
+       "rot": 0.7,
+       "at": null
+      },
+      {
+       "id": "p_bundy",
+       "k": "polaroid",
+       "x": 1800,
+       "y": 1000,
+       "w": 420,
+       "cap": "THEODORE R. BUNDY",
+       "rot": -1.4,
+       "stamp": {
+        "t": "PRIME SUSPECT",
+        "at": 0.35,
+        "col": null
+       },
+       "at": null,
+       "src": "img/bundy_fbi360.jpg",
+       "iw": 576,
+       "ih": 636
+      },
+      {
+       "id": "ev_line",
+       "k": "card",
+       "x": 3290,
+       "y": 840,
+       "w": 500,
+       "title": "LINEUP · OCT. 2, '75",
+       "lines": [
+        "Carol DaRonch",
+        "picks out",
+        "'Officer Roseland'"
+       ],
+       "rot": -1.4,
+       "stamp": {
+        "t": "MATCH",
+        "at": null,
+        "col": null
+       },
+       "at": null
+      },
+      {
+       "id": "ev_gas",
+       "k": "card",
+       "x": 2640,
+       "y": 1250,
+       "w": 560,
+       "title": "GAS RECEIPTS",
+       "lines": [
+        "Colorado, 1975",
+        "Grand Junction:",
+        "same day a woman",
+        "went missing"
+       ],
+       "rot": -0.7,
+       "at": null
+      },
+      {
+       "id": "ev_hair",
+       "k": "card",
+       "x": 3290,
+       "y": 1250,
+       "w": 500,
+       "title": "FBI LAB · HAIRS",
+       "lines": [
+        "from the VW:",
+        "Caryn Campbell",
+        "Melissa Smith",
+        "Carol DaRonch"
+       ],
+       "rot": 0.7,
+       "stamp": {
+        "t": "MATCH",
+        "at": null,
+        "col": null
+       },
+       "at": null
+      }
+     ],
+     "strings": [
+      {
+       "a": "c_wa",
+       "b": "p_ted",
+       "at": null
+      },
+      {
+       "a": "p_ted",
+       "b": "p_vw",
+       "at": null
+      },
+      {
+       "a": "p_ted",
+       "b": "n_tips",
+       "at": null
+      },
+      {
+       "a": "c_ut",
+       "b": "p_vw",
+       "at": null
+      },
+      {
+       "a": "p_bundy",
+       "b": "ev_kit",
+       "at": null
+      },
+      {
+       "a": "p_bundy",
+       "b": "p_vw",
+       "at": null
+      },
+      {
+       "a": "ev_line",
+       "b": "p_bundy",
+       "at": null
+      },
+      {
+       "a": "ev_line",
+       "b": "c_ut",
+       "at": null
+      },
+      {
+       "a": "ev_gas",
+       "b": "p_bundy",
+       "at": null
+      },
+      {
+       "a": "ev_gas",
+       "b": "c_co",
+       "at": null
+      },
+      {
+       "a": "ev_hair",
+       "b": "p_bundy",
+       "at": null
+      }
+     ],
+     "cam": [
+      [
+       1800,
+       1000,
+       0.55
+      ],
+      [
+       1800,
+       1000,
+       1.0
+      ]
+     ],
+     "w": 1,
+     "sfx": [
+      {
+       "src": "stampslam",
+       "vol": 0.4,
+       "at": 0.45
+      }
+     ],
+     "clue": {
+      "n": 7,
+      "of": 8,
+      "at": null,
+      "label": null
+     }
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c09",
+   "text": "In February 1976, Bundy was tried before a judge in Salt Lake City, without a jury. He was found guilty of kidnapping Carol DaRonch, and in June he was sentenced to one to fifteen years in the Utah State Prison.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "FEBRUARY 1976 · SALT LAKE CITY",
+      "GUILTY · KIDNAPPING",
+      "JUNE 1976 · 1 TO 15 YEARS"
+     ],
+     "w": 1,
+     "left": true
+    },
+    {
+     "k": "photo",
+     "img": "bundy_court",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.4
+      ],
+      [
+       1.15,
+       0.45,
+       0.35
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "Donn Dughi · State Archives of Florida, public domain",
+     "label": "LATER PHOTO · FLORIDA, 1979"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c09b",
+   "text": "It was the first conviction. It proved he had tried to abduct one young woman. It proved nothing about Janice Ott, or Denise Naslund, or Caryn Campbell. For that, investigators needed a murder trial, and the best case was in Colorado.",
+   "shots": [
+    {
+     "k": "board",
+     "items": [
+      {
+       "id": "c_wa",
+       "k": "card",
+       "x": 470,
+       "y": 330,
+       "w": 560,
+       "title": "WASHINGTON 1974",
+       "lines": [
+        "JANICE OTT, 23",
+        "DENISE NASLUND, 19",
+        "Lake Sammamish",
+        "July 14, 1974"
+       ],
+       "rot": -2.1,
+       "at": null
+      },
+      {
+       "id": "p_ted",
+       "k": "polaroid",
+       "x": 430,
+       "y": 900,
+       "w": 340,
+       "img": null,
+       "cap": "\"TED\"",
+       "rot": -2.1,
+       "at": null
+      },
+      {
+       "id": "n_wit",
+       "k": "note",
+       "x": 820,
+       "y": 860,
+       "w": 290,
+       "lines": [
+        "ARM IN A SLING. SAILBOAT?"
+       ],
+       "pin": "none",
+       "size": 0.13,
+       "rot": 1.4,
+       "at": null
+      },
+      {
+       "id": "p_vw",
+       "k": "photo",
+       "x": 480,
+       "y": 1420,
+       "w": 470,
+       "cap": "TAN VW BEETLE",
+       "rot": 1.4,
+       "at": null,
+       "src": "img/bundy_vw1.jpg",
+       "iw": 2000,
+       "ih": 1286
+      },
+      {
+       "id": "n_tips",
+       "k": "note",
+       "x": 900,
+       "y": 1360,
+       "w": 300,
+       "lines": [
+        "4 TIPS: TED BUNDY"
+       ],
+       "pin": "none",
+       "size": 0.14,
+       "rot": -2.1,
+       "at": null
+      },
+      {
+       "id": "c_ut",
+       "k": "card",
+       "x": 1170,
+       "y": 330,
+       "w": 560,
+       "title": "UTAH 1974",
+       "lines": [
+        "CAROL DaRONCH, 18",
+        "  escaped, Nov. 8",
+        "DEBRA KENT, 17",
+        "  Bountiful, Nov. 8"
+       ],
+       "rot": 2.1,
+       "at": null
+      },
+      {
+       "id": "c_co",
+       "k": "card",
+       "x": 1880,
+       "y": 330,
+       "w": 560,
+       "title": "COLORADO 1975",
+       "lines": [
+        "CARYN CAMPBELL, 23",
+        "Wildwood Inn,",
+        "Snowmass",
+        "Jan. 12, 1975"
+       ],
+       "rot": 1.4,
+       "at": null
+      },
+      {
+       "id": "ev_kit",
+       "k": "card",
+       "x": 2640,
+       "y": 840,
+       "w": 560,
+       "title": "VW · AUG. 16, 1975",
+       "lines": [
+        "ski mask, crowbar",
+        "handcuffs, rope",
+        "pantyhose mask",
+        "ice pick, bags"
+       ],
+       "rot": 0.7,
+       "at": null
+      },
+      {
+       "id": "p_bundy",
+       "k": "polaroid",
+       "x": 1800,
+       "y": 1000,
+       "w": 420,
+       "cap": "THEODORE R. BUNDY",
+       "rot": -1.4,
+       "stamp": {
+        "t": "PRIME SUSPECT",
+        "at": null,
+        "col": null
+       },
+       "at": null,
+       "src": "img/bundy_fbi360.jpg",
+       "iw": 576,
+       "ih": 636
+      },
+      {
+       "id": "ev_line",
+       "k": "card",
+       "x": 3290,
+       "y": 840,
+       "w": 500,
+       "title": "LINEUP · OCT. 2, '75",
+       "lines": [
+        "Carol DaRonch",
+        "picks out",
+        "'Officer Roseland'"
+       ],
+       "rot": -1.4,
+       "stamp": {
+        "t": "MATCH",
+        "at": null,
+        "col": null
+       },
+       "at": null
+      },
+      {
+       "id": "ev_gas",
+       "k": "card",
+       "x": 2640,
+       "y": 1250,
+       "w": 560,
+       "title": "GAS RECEIPTS",
+       "lines": [
+        "Colorado, 1975",
+        "Grand Junction:",
+        "same day a woman",
+        "went missing"
+       ],
+       "rot": -0.7,
+       "at": null
+      },
+      {
+       "id": "ev_hair",
+       "k": "card",
+       "x": 3290,
+       "y": 1250,
+       "w": 500,
+       "title": "FBI LAB · HAIRS",
+       "lines": [
+        "from the VW:",
+        "Caryn Campbell",
+        "Melissa Smith",
+        "Carol DaRonch"
+       ],
+       "rot": 0.7,
+       "stamp": {
+        "t": "MATCH",
+        "at": null,
+        "col": null
+       },
+       "at": null
+      }
+     ],
+     "strings": [
+      {
+       "a": "c_wa",
+       "b": "p_ted",
+       "at": null
+      },
+      {
+       "a": "p_ted",
+       "b": "p_vw",
+       "at": null
+      },
+      {
+       "a": "p_ted",
+       "b": "n_tips",
+       "at": null
+      },
+      {
+       "a": "c_ut",
+       "b": "p_vw",
+       "at": null
+      },
+      {
+       "a": "p_bundy",
+       "b": "ev_kit",
+       "at": null
+      },
+      {
+       "a": "p_bundy",
+       "b": "p_vw",
+       "at": null
+      },
+      {
+       "a": "ev_line",
+       "b": "p_bundy",
+       "at": null
+      },
+      {
+       "a": "ev_line",
+       "b": "c_ut",
+       "at": null
+      },
+      {
+       "a": "ev_gas",
+       "b": "p_bundy",
+       "at": null
+      },
+      {
+       "a": "ev_gas",
+       "b": "c_co",
+       "at": null
+      },
+      {
+       "a": "ev_hair",
+       "b": "p_bundy",
+       "at": null
+      }
+     ],
+     "cam": [
+      [
+       1280,
+       720,
+       0.75
+      ],
+      [
+       1880,
+       450,
+       1.2
+      ]
+     ],
+     "w": 1,
+     "sfx": [],
+     "clue": {
+      "n": 7,
+      "of": 8,
+      "at": null,
+      "label": null
+     },
+     "focus": [
+      "c_wa",
+      "c_co",
+      "p_bundy"
+     ]
+    }
+   ],
+   "tail": 0.6
+  },
+  {
+   "t": "vo",
+   "id": "c10",
+   "text": "That October, Colorado charged him with the murder of Caryn Campbell. In January 1977 he was driven to Aspen to stand trial. It was the strongest case anyone had against him.",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       -109,
+       40,
+       130
+      ],
+      [
+       -108,
+       39.6,
+       170
+      ]
+     ],
+     "w": 1,
+     "geo": "usa",
+     "relief": false,
+     "hl": [
+      "Colorado",
+      "Utah"
+     ],
+     "pins": [
+      {
+       "ll": [
+        -111.89,
+        40.76
+       ],
+       "name": "Utah State Prison",
+       "at": 0.15
+      },
+      {
+       "ll": [
+        -106.82,
+        39.19
+       ],
+       "name": "Aspen",
+       "sub": "January 1977",
+       "at": 0.5,
+       "red": true
+      }
+     ],
+     "routes": [
+      {
+       "pts": [
+        [
+         -111.89,
+         40.76
+        ],
+        [
+         -109.5,
+         39.6
+        ],
+        [
+         -106.82,
+         39.19
+        ]
+       ],
+       "at": 0.2,
+       "d": 0.5,
+       "red": true
+      }
+     ],
+     "sfx": "whoosh"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c11",
+   "text": "And he had decided to be his own lawyer. That meant fewer chains. It meant books. And it meant a room called the law library.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "bundy_pitkin",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.25,
+       0.5,
+       0.4
+      ]
+     ],
+     "w": 1,
+     "credit": "Pitkin County Courthouse, Aspen · Vidor, public domain"
+    }
+   ],
+   "tail": 1.2
+  },
+  {
+   "t": "hold",
+   "id": "ch4",
+   "dur": 5.5,
+   "chapter": "Out the Window",
+   "shots": [
+    {
+     "k": "card",
+     "kicker": "Chapter Four",
+     "title": "Out the Window",
+     "sfx": [
+      {
+       "src": "boom_hit",
+       "vol": 0.5,
+       "at": 0.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "d01",
+   "text": "June seventh, 1977. The Pitkin County Courthouse in Aspen. During a break in a preliminary hearing, Bundy was allowed into the law library on the second floor. Out of his guards' sight, behind a bookcase, he opened a window, and jumped.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "TUESDAY, JUNE 7, 1977",
+      "PITKIN COUNTY COURTHOUSE · ASPEN"
+     ],
+     "w": 1
+    },
+    {
+     "k": "photo",
+     "img": "bundy_pitkin",
+     "kb": [
+      [
+       1.1,
+       0.5,
+       0.4
+      ],
+      [
+       1.5,
+       0.48,
+       0.32
+      ]
+     ],
+     "w": 1,
+     "credit": "Pitkin County Courthouse, Aspen · Vidor, public domain",
+     "loc": "Pitkin County Courthouse · Aspen"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "d02",
+   "text": "He hurt his ankle in the fall, got up, and walked away into the town. By the time anyone noticed, he was gone.",
+   "shots": [
+    {
+     "k": "board",
+     "items": [
+      {
+       "id": "c_wa",
+       "k": "card",
+       "x": 470,
+       "y": 330,
+       "w": 560,
+       "title": "WASHINGTON 1974",
+       "lines": [
+        "JANICE OTT, 23",
+        "DENISE NASLUND, 19",
+        "Lake Sammamish",
+        "July 14, 1974"
+       ],
+       "rot": -2.1,
+       "at": null
+      },
+      {
+       "id": "p_ted",
+       "k": "polaroid",
+       "x": 430,
+       "y": 900,
+       "w": 340,
+       "img": null,
+       "cap": "\"TED\"",
+       "rot": -2.1,
+       "at": null
+      },
+      {
+       "id": "n_wit",
+       "k": "note",
+       "x": 820,
+       "y": 860,
+       "w": 290,
+       "lines": [
+        "ARM IN A SLING. SAILBOAT?"
+       ],
+       "pin": "none",
+       "size": 0.13,
+       "rot": 1.4,
+       "at": null
+      },
+      {
+       "id": "p_vw",
+       "k": "photo",
+       "x": 480,
+       "y": 1420,
+       "w": 470,
+       "cap": "TAN VW BEETLE",
+       "rot": 1.4,
+       "at": null,
+       "src": "img/bundy_vw1.jpg",
+       "iw": 2000,
+       "ih": 1286
+      },
+      {
+       "id": "n_tips",
+       "k": "note",
+       "x": 900,
+       "y": 1360,
+       "w": 300,
+       "lines": [
+        "4 TIPS: TED BUNDY"
+       ],
+       "pin": "none",
+       "size": 0.14,
+       "rot": -2.1,
+       "at": null
+      },
+      {
+       "id": "c_ut",
+       "k": "card",
+       "x": 1170,
+       "y": 330,
+       "w": 560,
+       "title": "UTAH 1974",
+       "lines": [
+        "CAROL DaRONCH, 18",
+        "  escaped, Nov. 8",
+        "DEBRA KENT, 17",
+        "  Bountiful, Nov. 8"
+       ],
+       "rot": 2.1,
+       "at": null
+      },
+      {
+       "id": "c_co",
+       "k": "card",
+       "x": 1880,
+       "y": 330,
+       "w": 560,
+       "title": "COLORADO 1975",
+       "lines": [
+        "CARYN CAMPBELL, 23",
+        "Wildwood Inn,",
+        "Snowmass",
+        "Jan. 12, 1975"
+       ],
+       "rot": 1.4,
+       "at": null
+      },
+      {
+       "id": "ev_kit",
+       "k": "card",
+       "x": 2640,
+       "y": 840,
+       "w": 560,
+       "title": "VW · AUG. 16, 1975",
+       "lines": [
+        "ski mask, crowbar",
+        "handcuffs, rope",
+        "pantyhose mask",
+        "ice pick, bags"
+       ],
+       "rot": 0.7,
+       "at": null
+      },
+      {
+       "id": "p_bundy",
+       "k": "polaroid",
+       "x": 1800,
+       "y": 1000,
+       "w": 420,
+       "cap": "THEODORE R. BUNDY",
+       "rot": -1.4,
+       "stamp": {
+        "t": "ESCAPED",
+        "at": 1.4,
+        "col": null
+       },
+       "at": null,
+       "src": "img/bundy_fbi360.jpg",
+       "iw": 576,
+       "ih": 636
+      },
+      {
+       "id": "ev_line",
+       "k": "card",
+       "x": 3290,
+       "y": 840,
+       "w": 500,
+       "title": "LINEUP · OCT. 2, '75",
+       "lines": [
+        "Carol DaRonch",
+        "picks out",
+        "'Officer Roseland'"
+       ],
+       "rot": -1.4,
+       "stamp": {
+        "t": "MATCH",
+        "at": null,
+        "col": null
+       },
+       "at": null
+      },
+      {
+       "id": "ev_gas",
+       "k": "card",
+       "x": 2640,
+       "y": 1250,
+       "w": 560,
+       "title": "GAS RECEIPTS",
+       "lines": [
+        "Colorado, 1975",
+        "Grand Junction:",
+        "same day a woman",
+        "went missing"
+       ],
+       "rot": -0.7,
+       "at": null
+      },
+      {
+       "id": "ev_hair",
+       "k": "card",
+       "x": 3290,
+       "y": 1250,
+       "w": 500,
+       "title": "FBI LAB · HAIRS",
+       "lines": [
+        "from the VW:",
+        "Caryn Campbell",
+        "Melissa Smith",
+        "Carol DaRonch"
+       ],
+       "rot": 0.7,
+       "stamp": {
+        "t": "MATCH",
+        "at": null,
+        "col": null
+       },
+       "at": null
+      },
+      {
+       "id": "p_pitk",
+       "k": "photo",
+       "x": 1200,
+       "y": 920,
+       "w": 440,
+       "cap": "JUNE 7, 1977: WINDOW",
+       "rot": 2.1,
+       "at": 0.35,
+       "src": "img/bundy_pitkin.jpg",
+       "iw": 3072,
+       "ih": 2304
+      }
+     ],
+     "strings": [
+      {
+       "a": "c_wa",
+       "b": "p_ted",
+       "at": null
+      },
+      {
+       "a": "p_ted",
+       "b": "p_vw",
+       "at": null
+      },
+      {
+       "a": "p_ted",
+       "b": "n_tips",
+       "at": null
+      },
+      {
+       "a": "c_ut",
+       "b": "p_vw",
+       "at": null
+      },
+      {
+       "a": "p_bundy",
+       "b": "ev_kit",
+       "at": null
+      },
+      {
+       "a": "p_bundy",
+       "b": "p_vw",
+       "at": null
+      },
+      {
+       "a": "ev_line",
+       "b": "p_bundy",
+       "at": null
+      },
+      {
+       "a": "ev_line",
+       "b": "c_ut",
+       "at": null
+      },
+      {
+       "a": "ev_gas",
+       "b": "p_bundy",
+       "at": null
+      },
+      {
+       "a": "ev_gas",
+       "b": "c_co",
+       "at": null
+      },
+      {
+       "a": "ev_hair",
+       "b": "p_bundy",
+       "at": null
+      },
+      {
+       "a": "p_pitk",
+       "b": "c_co",
+       "at": 0.9
+      }
+     ],
+     "cam": [
+      [
+       1500,
+       700,
+       0.85
+      ],
+      [
+       1250,
+       900,
+       1.25
+      ]
+     ],
+     "w": 1,
+     "sfx": [
+      {
+       "src": "pin",
+       "vol": 0.45,
+       "at": 0.6
+      },
+      {
+       "src": "string",
+       "vol": 0.3,
+       "at": 0.9
+      },
+      {
+       "src": "stampslam",
+       "vol": 0.4,
+       "at": 1.5
+      }
+     ],
+     "clue": {
+      "n": 7,
+      "of": 8,
+      "at": null,
+      "label": null
+     }
+    }
+   ],
+   "tail": 0.6
+  },
+  {
+   "t": "vo",
+   "id": "d02b",
+   "text": "Now it was a manhunt. Roadblocks went up on the roads out of Aspen. Searchers went into the mountains. And for the first time, the F.B.I. had its own reason to look for Ted Bundy: a fugitive, running from a murder charge.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "bundy_pitkin",
+     "kb": [
+      [
+       1.3,
+       0.3,
+       0.55
+      ],
+      [
+       1.45,
+       0.3,
+       0.6
+      ]
+     ],
+     "w": 1,
+     "grade": "cool",
+     "credit": "Pitkin County Courthouse, Aspen · Vidor, public domain"
+    },
+    {
+     "k": "type",
+     "lines": [
+      "JUNE 1977",
+      "FBI FUGITIVE INVESTIGATION OPENS"
+     ],
+     "w": 1,
+     "sfx": "tick"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "d03",
+   "text": "He climbed up onto Aspen Mountain, broke into a hunting cabin, and took food, clothes and a rifle. Then he got lost. For days he wandered in the mountains while roadblocks went up around the town.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "bundy_glenwood",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.18,
+       0.4,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "cool",
+     "credit": "Colorado mountains · Margalob, CC BY-SA 4.0",
+     "label": "Representative footage"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "d04",
+   "text": "Six days after the escape, he stole a car. Two Aspen police officers saw it weaving across the lanes, and pulled it over. Bundy was back in custody. In the car were maps of the area, the same ones prosecutors had been using in his case.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "bundy_pitkin2",
+     "kb": [
+      [
+       1.15,
+       0.5,
+       0.45
+      ],
+      [
+       1.3,
+       0.5,
+       0.4
+      ]
+     ],
+     "w": 1,
+     "grade": "night",
+     "credit": "Pitkin County Courthouse · Daniel Case, CC BY-SA 3.0"
+    }
+   ],
+   "tail": 0.6
+  },
+  {
+   "t": "vo",
+   "id": "d05",
+   "text": "He was moved to the county jail in Glenwood Springs, about forty miles away. And he started again, more carefully this time.",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       -106.2,
+       39.1,
+       170
+      ],
+      [
+       -106.6,
+       39.2,
+       230
+      ]
+     ],
+     "w": 1,
+     "geo": "usa",
+     "relief": false,
+     "hl": [
+      "Colorado"
+     ],
+     "pins": [
+      {
+       "ll": [
+        -106.82,
+        39.19
+       ],
+       "name": "Aspen",
+       "at": 0.1
+      },
+      {
+       "ll": [
+        -107.32,
+        39.55
+       ],
+       "name": "Glenwood Springs",
+       "sub": "Garfield County jail",
+       "at": 0.4,
+       "red": true,
+       "side": "l"
+      }
+     ],
+     "routes": [
+      {
+       "pts": [
+        [
+         -106.82,
+         39.19
+        ],
+        [
+         -107.05,
+         39.4
+        ],
+        [
+         -107.32,
+         39.55
+        ]
+       ],
+       "at": 0.2,
+       "d": 0.4
+      }
+     ],
+     "sfx": "whoosh"
+    },
+    {
+     "k": "photo",
+     "img": "bundy_glenwood",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.6
+      ],
+      [
+       1.2,
+       0.5,
+       0.65
+      ]
+     ],
+     "w": 1,
+     "credit": "Glenwood Springs, Colorado · Margalob, CC BY-SA 4.0",
+     "loc": "Glenwood Springs, Colorado"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "d06",
+   "text": "From other inmates he got a floor plan of the jail, and a hacksaw blade. He lost about thirty-five pounds. And he cut a hole in the ceiling of his cell, about one foot square, just big enough for his body.",
+   "shots": [
+    {
+     "k": "stat",
+     "sub": "pounds he lost to fit through the hole",
+     "w": 1,
+     "n": 35,
+     "srcl": "as reported"
+    },
+    {
+     "k": "type",
+     "lines": [
+      "HOLE IN THE CEILING",
+      "ABOUT 12 × 12 INCHES"
+     ],
+     "w": 1,
+     "sfx": "tick"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "d07",
+   "text": "On the night of December thirtieth, 1977, he piled books under his blanket to look like a sleeping body, climbed into the crawl space, and dropped down into the apartment of the chief jailer. He changed into street clothes, and walked out the front door.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "FRIDAY, DECEMBER 30, 1977",
+      "GLENWOOD SPRINGS, COLORADO"
+     ],
+     "w": 1
+    },
+    {
+     "k": "board",
+     "items": [
+      {
+       "id": "c_wa",
+       "k": "card",
+       "x": 470,
+       "y": 330,
+       "w": 560,
+       "title": "WASHINGTON 1974",
+       "lines": [
+        "JANICE OTT, 23",
+        "DENISE NASLUND, 19",
+        "Lake Sammamish",
+        "July 14, 1974"
+       ],
+       "rot": -2.1,
+       "at": null
+      },
+      {
+       "id": "p_ted",
+       "k": "polaroid",
+       "x": 430,
+       "y": 900,
+       "w": 340,
+       "img": null,
+       "cap": "\"TED\"",
+       "rot": -2.1,
+       "at": null
+      },
+      {
+       "id": "n_wit",
+       "k": "note",
+       "x": 820,
+       "y": 860,
+       "w": 290,
+       "lines": [
+        "ARM IN A SLING. SAILBOAT?"
+       ],
+       "pin": "none",
+       "size": 0.13,
+       "rot": 1.4,
+       "at": null
+      },
+      {
+       "id": "p_vw",
+       "k": "photo",
+       "x": 480,
+       "y": 1420,
+       "w": 470,
+       "cap": "TAN VW BEETLE",
+       "rot": 1.4,
+       "at": null,
+       "src": "img/bundy_vw1.jpg",
+       "iw": 2000,
+       "ih": 1286
+      },
+      {
+       "id": "n_tips",
+       "k": "note",
+       "x": 900,
+       "y": 1360,
+       "w": 300,
+       "lines": [
+        "4 TIPS: TED BUNDY"
+       ],
+       "pin": "none",
+       "size": 0.14,
+       "rot": -2.1,
+       "at": null
+      },
+      {
+       "id": "c_ut",
+       "k": "card",
+       "x": 1170,
+       "y": 330,
+       "w": 560,
+       "title": "UTAH 1974",
+       "lines": [
+        "CAROL DaRONCH, 18",
+        "  escaped, Nov. 8",
+        "DEBRA KENT, 17",
+        "  Bountiful, Nov. 8"
+       ],
+       "rot": 2.1,
+       "at": null
+      },
+      {
+       "id": "c_co",
+       "k": "card",
+       "x": 1880,
+       "y": 330,
+       "w": 560,
+       "title": "COLORADO 1975",
+       "lines": [
+        "CARYN CAMPBELL, 23",
+        "Wildwood Inn,",
+        "Snowmass",
+        "Jan. 12, 1975"
+       ],
+       "rot": 1.4,
+       "at": null
+      },
+      {
+       "id": "ev_kit",
+       "k": "card",
+       "x": 2640,
+       "y": 840,
+       "w": 560,
+       "title": "VW · AUG. 16, 1975",
+       "lines": [
+        "ski mask, crowbar",
+        "handcuffs, rope",
+        "pantyhose mask",
+        "ice pick, bags"
+       ],
+       "rot": 0.7,
+       "at": null
+      },
+      {
+       "id": "p_bundy",
+       "k": "polaroid",
+       "x": 1800,
+       "y": 1000,
+       "w": 420,
+       "cap": "THEODORE R. BUNDY",
+       "rot": -1.4,
+       "stamp": {
+        "t": "ESCAPED",
+        "at": null,
+        "col": null
+       },
+       "at": null,
+       "src": "img/bundy_fbi360.jpg",
+       "iw": 576,
+       "ih": 636
+      },
+      {
+       "id": "ev_line",
+       "k": "card",
+       "x": 3290,
+       "y": 840,
+       "w": 500,
+       "title": "LINEUP · OCT. 2, '75",
+       "lines": [
+        "Carol DaRonch",
+        "picks out",
+        "'Officer Roseland'"
+       ],
+       "rot": -1.4,
+       "stamp": {
+        "t": "MATCH",
+        "at": null,
+        "col": null
+       },
+       "at": null
+      },
+      {
+       "id": "ev_gas",
+       "k": "card",
+       "x": 2640,
+       "y": 1250,
+       "w": 560,
+       "title": "GAS RECEIPTS",
+       "lines": [
+        "Colorado, 1975",
+        "Grand Junction:",
+        "same day a woman",
+        "went missing"
+       ],
+       "rot": -0.7,
+       "at": null
+      },
+      {
+       "id": "ev_hair",
+       "k": "card",
+       "x": 3290,
+       "y": 1250,
+       "w": 500,
+       "title": "FBI LAB · HAIRS",
+       "lines": [
+        "from the VW:",
+        "Caryn Campbell",
+        "Melissa Smith",
+        "Carol DaRonch"
+       ],
+       "rot": 0.7,
+       "stamp": {
+        "t": "MATCH",
+        "at": null,
+        "col": null
+       },
+       "at": null
+      },
+      {
+       "id": "p_pitk",
+       "k": "photo",
+       "x": 1200,
+       "y": 920,
+       "w": 440,
+       "cap": "JUNE 7, 1977: WINDOW",
+       "rot": 2.1,
+       "at": null,
+       "src": "img/bundy_pitkin.jpg",
+       "iw": 3072,
+       "ih": 2304
+      },
+      {
+       "id": "n_ceil",
+       "k": "note",
+       "x": 1200,
+       "y": 1420,
+       "w": 300,
+       "lines": [
+        "DEC. 30, 1977: THE CEILING"
+       ],
+       "pin": "none",
+       "size": 0.12,
+       "rot": -1.4,
+       "at": 0.35
+      }
+     ],
+     "strings": [
+      {
+       "a": "c_wa",
+       "b": "p_ted",
+       "at": null
+      },
+      {
+       "a": "p_ted",
+       "b": "p_vw",
+       "at": null
+      },
+      {
+       "a": "p_ted",
+       "b": "n_tips",
+       "at": null
+      },
+      {
+       "a": "c_ut",
+       "b": "p_vw",
+       "at": null
+      },
+      {
+       "a": "p_bundy",
+       "b": "ev_kit",
+       "at": null
+      },
+      {
+       "a": "p_bundy",
+       "b": "p_vw",
+       "at": null
+      },
+      {
+       "a": "ev_line",
+       "b": "p_bundy",
+       "at": null
+      },
+      {
+       "a": "ev_line",
+       "b": "c_ut",
+       "at": null
+      },
+      {
+       "a": "ev_gas",
+       "b": "p_bundy",
+       "at": null
+      },
+      {
+       "a": "ev_gas",
+       "b": "c_co",
+       "at": null
+      },
+      {
+       "a": "ev_hair",
+       "b": "p_bundy",
+       "at": null
+      },
+      {
+       "a": "p_pitk",
+       "b": "c_co",
+       "at": null
+      },
+      {
+       "a": "n_ceil",
+       "b": "p_pitk",
+       "at": 0.9
+      }
+     ],
+     "cam": [
+      [
+       1300,
+       1150,
+       0.9
+      ],
+      [
+       1200,
+       1400,
+       1.35
+      ]
+     ],
+     "w": 1,
+     "sfx": [
+      {
+       "src": "pin",
+       "vol": 0.45,
+       "at": 0.6
+      },
+      {
+       "src": "string",
+       "vol": 0.3,
+       "at": 0.9
+      }
+     ],
+     "clue": {
+      "n": 7,
+      "of": 8,
+      "at": null,
+      "label": null
+     }
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "d08",
+   "text": "The jail did not discover he was missing until noon the next day. More than seventeen hours. By then Ted Bundy was in Chicago.",
+   "shots": [
+    {
+     "k": "stat",
+     "sub": "hours before the jail noticed",
+     "w": 1,
+     "big": "17+",
+     "srcl": "as reported"
+    }
+   ],
+   "tail": 1.0
+  },
+  {
+   "t": "vo",
+   "id": "d08b",
+   "text": "Seventeen hours. In 1977 that was more than enough. There was no camera at the airport checking faces, no alert flashing at every police station. To anyone at the Denver airport, he was one more traveler on New Year's Eve.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "bundy_glenwood",
+     "kb": [
+      [
+       1.3,
+       0.6,
+       0.6
+      ],
+      [
+       1.45,
+       0.6,
+       0.65
+      ]
+     ],
+     "w": 1,
+     "grade": "night",
+     "credit": "Glenwood Springs, Colorado · Margalob, CC BY-SA 4.0"
+    }
+   ],
+   "tail": 0.6
+  },
+  {
+   "t": "vo",
+   "id": "d09",
+   "text": "He had stolen a car, which broke down on the interstate. A driver gave him a ride to Vail. He took a bus to Denver, and a morning flight to Chicago. Then a train to Ann Arbor, Michigan. Then a stolen car to Atlanta. Then a bus.",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       -96,
+       37,
+       34
+      ],
+      [
+       -92,
+       36,
+       38
+      ]
+     ],
+     "w": 1.4,
+     "geo": "usa",
+     "relief": false,
+     "pins": [
+      {
+       "ll": [
+        -107.32,
+        39.55
+       ],
+       "name": "Glenwood Springs",
+       "sub": "Dec. 30",
+       "at": 0.02,
+       "red": true,
+       "side": "l"
+      },
+      {
+       "ll": [
+        -104.99,
+        39.74
+       ],
+       "name": "Denver",
+       "at": 0.15
+      },
+      {
+       "ll": [
+        -87.63,
+        41.88
+       ],
+       "name": "Chicago",
+       "sub": "Dec. 31",
+       "at": 0.35,
+       "side": "l"
+      },
+      {
+       "ll": [
+        -83.74,
+        42.28
+       ],
+       "name": "Ann Arbor",
+       "sub": "Jan. 2",
+       "at": 0.5
+      },
+      {
+       "ll": [
+        -84.39,
+        33.75
+       ],
+       "name": "Atlanta",
+       "at": 0.65
+      },
+      {
+       "ll": [
+        -84.28,
+        30.44
+       ],
+       "name": "Tallahassee",
+       "sub": "Jan. 8, 1978",
+       "at": 0.85,
+       "red": true,
+       "side": "l"
+      }
+     ],
+     "routes": [
+      {
+       "pts": [
+        [
+         -107.32,
+         39.55
+        ],
+        [
+         -106.37,
+         39.64
+        ],
+        [
+         -104.99,
+         39.74
+        ]
+       ],
+       "at": 0.05,
+       "d": 0.1
+      },
+      {
+       "pts": [
+        [
+         -104.99,
+         39.74
+        ],
+        [
+         -87.63,
+         41.88
+        ]
+       ],
+       "at": 0.17,
+       "d": 0.18
+      },
+      {
+       "pts": [
+        [
+         -87.63,
+         41.88
+        ],
+        [
+         -83.74,
+         42.28
+        ]
+       ],
+       "at": 0.37,
+       "d": 0.1
+      },
+      {
+       "pts": [
+        [
+         -83.74,
+         42.28
+        ],
+        [
+         -84.39,
+         33.75
+        ]
+       ],
+       "at": 0.5,
+       "d": 0.15
+      },
+      {
+       "pts": [
+        [
+         -84.39,
+         33.75
+        ],
+        [
+         -84.28,
+         30.44
+        ]
+       ],
+       "at": 0.68,
+       "d": 0.15,
+       "red": true
+      }
+     ],
+     "sfx": "whoosh"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "d10",
+   "text": "On January eighth, 1978, he got off in Tallahassee, Florida, a city where no one knew his face. He rented a room near the campus of Florida State University, under a false name. Chris Hagen.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "bundy_westcott",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.55
+      ],
+      [
+       1.2,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "credit": "Florida State University · Ernie Stephens, CC0",
+     "loc": "Florida State University · Tallahassee"
+    },
+    {
+     "k": "type",
+     "lines": [
+      "JANUARY 8, 1978",
+      "\"CHRIS HAGEN\""
+     ],
+     "w": 1
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "d10b",
+   "text": "He lived on stolen credit cards, and drove stolen cars. He was thirty-one, living among college students, under a name that wasn't his. Nobody in Florida was looking for Ted Bundy. Not yet.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "bundy_tlhaerial",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "night",
+     "credit": "Tallahassee · Karl E. Holland, State Archives of Florida, public domain",
+     "label": "ARCHIVE AERIAL · TALLAHASSEE"
+    }
+   ],
+   "tail": 0.6
+  },
+  {
+   "t": "vo",
+   "id": "d11",
+   "text": "After Lake Sammamish, it had taken more than a year, and a sleepless patrolman, to stop him the first time. After Aspen, six days. Now he was on the other side of the country, and the trail was cold.",
+   "shots": [
+    {
+     "k": "board",
+     "items": [
+      {
+       "id": "c_wa",
+       "k": "card",
+       "x": 470,
+       "y": 330,
+       "w": 560,
+       "title": "WASHINGTON 1974",
+       "lines": [
+        "JANICE OTT, 23",
+        "DENISE NASLUND, 19",
+        "Lake Sammamish",
+        "July 14, 1974"
+       ],
+       "rot": -2.1,
+       "at": null
+      },
+      {
+       "id": "p_ted",
+       "k": "polaroid",
+       "x": 430,
+       "y": 900,
+       "w": 340,
+       "img": null,
+       "cap": "\"TED\"",
+       "rot": -2.1,
+       "at": null
+      },
+      {
+       "id": "n_wit",
+       "k": "note",
+       "x": 820,
+       "y": 860,
+       "w": 290,
+       "lines": [
+        "ARM IN A SLING. SAILBOAT?"
+       ],
+       "pin": "none",
+       "size": 0.13,
+       "rot": 1.4,
+       "at": null
+      },
+      {
+       "id": "p_vw",
+       "k": "photo",
+       "x": 480,
+       "y": 1420,
+       "w": 470,
+       "cap": "TAN VW BEETLE",
+       "rot": 1.4,
+       "at": null,
+       "src": "img/bundy_vw1.jpg",
+       "iw": 2000,
+       "ih": 1286
+      },
+      {
+       "id": "n_tips",
+       "k": "note",
+       "x": 900,
+       "y": 1360,
+       "w": 300,
+       "lines": [
+        "4 TIPS: TED BUNDY"
+       ],
+       "pin": "none",
+       "size": 0.14,
+       "rot": -2.1,
+       "at": null
+      },
+      {
+       "id": "c_ut",
+       "k": "card",
+       "x": 1170,
+       "y": 330,
+       "w": 560,
+       "title": "UTAH 1974",
+       "lines": [
+        "CAROL DaRONCH, 18",
+        "  escaped, Nov. 8",
+        "DEBRA KENT, 17",
+        "  Bountiful, Nov. 8"
+       ],
+       "rot": 2.1,
+       "at": null
+      },
+      {
+       "id": "c_co",
+       "k": "card",
+       "x": 1880,
+       "y": 330,
+       "w": 560,
+       "title": "COLORADO 1975",
+       "lines": [
+        "CARYN CAMPBELL, 23",
+        "Wildwood Inn,",
+        "Snowmass",
+        "Jan. 12, 1975"
+       ],
+       "rot": 1.4,
+       "at": null
+      },
+      {
+       "id": "ev_kit",
+       "k": "card",
+       "x": 2640,
+       "y": 840,
+       "w": 560,
+       "title": "VW · AUG. 16, 1975",
+       "lines": [
+        "ski mask, crowbar",
+        "handcuffs, rope",
+        "pantyhose mask",
+        "ice pick, bags"
+       ],
+       "rot": 0.7,
+       "at": null
+      },
+      {
+       "id": "p_bundy",
+       "k": "polaroid",
+       "x": 1800,
+       "y": 1000,
+       "w": 420,
+       "cap": "THEODORE R. BUNDY",
+       "rot": -1.4,
+       "stamp": {
+        "t": "ESCAPED",
+        "at": null,
+        "col": null
+       },
+       "at": null,
+       "src": "img/bundy_fbi360.jpg",
+       "iw": 576,
+       "ih": 636
+      },
+      {
+       "id": "ev_line",
+       "k": "card",
+       "x": 3290,
+       "y": 840,
+       "w": 500,
+       "title": "LINEUP · OCT. 2, '75",
+       "lines": [
+        "Carol DaRonch",
+        "picks out",
+        "'Officer Roseland'"
+       ],
+       "rot": -1.4,
+       "stamp": {
+        "t": "MATCH",
+        "at": null,
+        "col": null
+       },
+       "at": null
+      },
+      {
+       "id": "ev_gas",
+       "k": "card",
+       "x": 2640,
+       "y": 1250,
+       "w": 560,
+       "title": "GAS RECEIPTS",
+       "lines": [
+        "Colorado, 1975",
+        "Grand Junction:",
+        "same day a woman",
+        "went missing"
+       ],
+       "rot": -0.7,
+       "at": null
+      },
+      {
+       "id": "ev_hair",
+       "k": "card",
+       "x": 3290,
+       "y": 1250,
+       "w": 500,
+       "title": "FBI LAB · HAIRS",
+       "lines": [
+        "from the VW:",
+        "Caryn Campbell",
+        "Melissa Smith",
+        "Carol DaRonch"
+       ],
+       "rot": 0.7,
+       "stamp": {
+        "t": "MATCH",
+        "at": null,
+        "col": null
+       },
+       "at": null
+      },
+      {
+       "id": "p_pitk",
+       "k": "photo",
+       "x": 1200,
+       "y": 920,
+       "w": 440,
+       "cap": "JUNE 7, 1977: WINDOW",
+       "rot": 2.1,
+       "at": null,
+       "src": "img/bundy_pitkin.jpg",
+       "iw": 3072,
+       "ih": 2304
+      },
+      {
+       "id": "n_ceil",
+       "k": "note",
+       "x": 1200,
+       "y": 1420,
+       "w": 300,
+       "lines": [
+        "DEC. 30, 1977: THE CEILING"
+       ],
+       "pin": "none",
+       "size": 0.12,
+       "rot": -1.4,
+       "at": null
+      },
+      {
+       "id": "ch_days",
+       "k": "chart",
+       "x": 2000,
+       "y": 1530,
+       "w": 660,
+       "title": "DAYS UNTIL CAUGHT",
+       "bars": [
+        [
+         "Utah, 1975",
+         398
+        ],
+        [
+         "Aspen escape",
+         6
+        ],
+        [
+         "Glenwood escape",
+         47,
+         true
+        ]
+       ],
+       "unit": " d",
+       "rot": -0.6,
+       "at": 0.35
+      }
+     ],
+     "strings": [
+      {
+       "a": "c_wa",
+       "b": "p_ted",
+       "at": null
+      },
+      {
+       "a": "p_ted",
+       "b": "p_vw",
+       "at": null
+      },
+      {
+       "a": "p_ted",
+       "b": "n_tips",
+       "at": null
+      },
+      {
+       "a": "c_ut",
+       "b": "p_vw",
+       "at": null
+      },
+      {
+       "a": "p_bundy",
+       "b": "ev_kit",
+       "at": null
+      },
+      {
+       "a": "p_bundy",
+       "b": "p_vw",
+       "at": null
+      },
+      {
+       "a": "ev_line",
+       "b": "p_bundy",
+       "at": null
+      },
+      {
+       "a": "ev_line",
+       "b": "c_ut",
+       "at": null
+      },
+      {
+       "a": "ev_gas",
+       "b": "p_bundy",
+       "at": null
+      },
+      {
+       "a": "ev_gas",
+       "b": "c_co",
+       "at": null
+      },
+      {
+       "a": "ev_hair",
+       "b": "p_bundy",
+       "at": null
+      },
+      {
+       "a": "p_pitk",
+       "b": "c_co",
+       "at": null
+      },
+      {
+       "a": "n_ceil",
+       "b": "p_pitk",
+       "at": null
+      }
+     ],
+     "cam": [
+      [
+       1800,
+       1300,
+       0.85
+      ],
+      [
+       2000,
+       1500,
+       1.25
+      ]
+     ],
+     "w": 1,
+     "sfx": [
+      {
+       "src": "pin",
+       "vol": 0.45,
+       "at": 0.6
+      }
+     ],
+     "clue": {
+      "n": 7,
+      "of": 8,
+      "at": null,
+      "label": null
+     }
+    }
+   ],
+   "tail": 1.2
+  },
+  {
+   "t": "hold",
+   "id": "ch5",
+   "dur": 5.5,
+   "chapter": "Pensacola",
+   "shots": [
+    {
+     "k": "card",
+     "kicker": "Chapter Five",
+     "title": "Pensacola",
+     "sfx": [
+      {
+       "src": "boom_hit",
+       "vol": 0.5,
+       "at": 0.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e01",
+   "text": "A week after he arrived, at about a quarter to three in the morning on January fifteenth, a man entered the Chi Omega sorority house on the Florida State campus.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "SUNDAY, JANUARY 15, 1978 · 2:45 A.M.",
+      "CHI OMEGA HOUSE · TALLAHASSEE"
+     ],
+     "w": 1
+    },
+    {
+     "k": "photo",
+     "img": "bundy_westcott",
+     "kb": [
+      [
+       1.25,
+       0.4,
+       0.5
+      ],
+      [
+       1.4,
+       0.4,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "night",
+     "credit": "Florida State University · Ernie Stephens, CC0",
+     "loc": "Florida State University campus"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e02",
+   "text": "Two students, Margaret Bowman and Lisa Levy, were killed. Two other women were badly hurt and survived. That same night, eight blocks away, another student was attacked in her apartment. She survived too. A sorority member had seen a man leaving the house.",
+   "shots": [
+    {
+     "k": "board",
+     "items": [
+      {
+       "id": "c_wa",
+       "k": "card",
+       "x": 470,
+       "y": 330,
+       "w": 560,
+       "title": "WASHINGTON 1974",
+       "lines": [
+        "JANICE OTT, 23",
+        "DENISE NASLUND, 19",
+        "Lake Sammamish",
+        "July 14, 1974"
+       ],
+       "rot": -2.1,
+       "at": null
+      },
+      {
+       "id": "p_ted",
+       "k": "polaroid",
+       "x": 430,
+       "y": 900,
+       "w": 340,
+       "img": null,
+       "cap": "\"TED\"",
+       "rot": -2.1,
+       "at": null
+      },
+      {
+       "id": "n_wit",
+       "k": "note",
+       "x": 820,
+       "y": 860,
+       "w": 290,
+       "lines": [
+        "ARM IN A SLING. SAILBOAT?"
+       ],
+       "pin": "none",
+       "size": 0.13,
+       "rot": 1.4,
+       "at": null
+      },
+      {
+       "id": "p_vw",
+       "k": "photo",
+       "x": 480,
+       "y": 1420,
+       "w": 470,
+       "cap": "TAN VW BEETLE",
+       "rot": 1.4,
+       "at": null,
+       "src": "img/bundy_vw1.jpg",
+       "iw": 2000,
+       "ih": 1286
+      },
+      {
+       "id": "n_tips",
+       "k": "note",
+       "x": 900,
+       "y": 1360,
+       "w": 300,
+       "lines": [
+        "4 TIPS: TED BUNDY"
+       ],
+       "pin": "none",
+       "size": 0.14,
+       "rot": -2.1,
+       "at": null
+      },
+      {
+       "id": "c_ut",
+       "k": "card",
+       "x": 1170,
+       "y": 330,
+       "w": 560,
+       "title": "UTAH 1974",
+       "lines": [
+        "CAROL DaRONCH, 18",
+        "  escaped, Nov. 8",
+        "DEBRA KENT, 17",
+        "  Bountiful, Nov. 8"
+       ],
+       "rot": 2.1,
+       "at": null
+      },
+      {
+       "id": "c_co",
+       "k": "card",
+       "x": 1880,
+       "y": 330,
+       "w": 560,
+       "title": "COLORADO 1975",
+       "lines": [
+        "CARYN CAMPBELL, 23",
+        "Wildwood Inn,",
+        "Snowmass",
+        "Jan. 12, 1975"
+       ],
+       "rot": 1.4,
+       "at": null
+      },
+      {
+       "id": "ev_kit",
+       "k": "card",
+       "x": 2640,
+       "y": 840,
+       "w": 560,
+       "title": "VW · AUG. 16, 1975",
+       "lines": [
+        "ski mask, crowbar",
+        "handcuffs, rope",
+        "pantyhose mask",
+        "ice pick, bags"
+       ],
+       "rot": 0.7,
+       "at": null
+      },
+      {
+       "id": "p_bundy",
+       "k": "polaroid",
+       "x": 1800,
+       "y": 1000,
+       "w": 420,
+       "cap": "THEODORE R. BUNDY",
+       "rot": -1.4,
+       "stamp": {
+        "t": "ESCAPED",
+        "at": null,
+        "col": null
+       },
+       "at": null,
+       "src": "img/bundy_fbi360.jpg",
+       "iw": 576,
+       "ih": 636
+      },
+      {
+       "id": "ev_line",
+       "k": "card",
+       "x": 3290,
+       "y": 840,
+       "w": 500,
+       "title": "LINEUP · OCT. 2, '75",
+       "lines": [
+        "Carol DaRonch",
+        "picks out",
+        "'Officer Roseland'"
+       ],
+       "rot": -1.4,
+       "stamp": {
+        "t": "MATCH",
+        "at": null,
+        "col": null
+       },
+       "at": null
+      },
+      {
+       "id": "ev_gas",
+       "k": "card",
+       "x": 2640,
+       "y": 1250,
+       "w": 560,
+       "title": "GAS RECEIPTS",
+       "lines": [
+        "Colorado, 1975",
+        "Grand Junction:",
+        "same day a woman",
+        "went missing"
+       ],
+       "rot": -0.7,
+       "at": null
+      },
+      {
+       "id": "ev_hair",
+       "k": "card",
+       "x": 3290,
+       "y": 1250,
+       "w": 500,
+       "title": "FBI LAB · HAIRS",
+       "lines": [
+        "from the VW:",
+        "Caryn Campbell",
+        "Melissa Smith",
+        "Carol DaRonch"
+       ],
+       "rot": 0.7,
+       "stamp": {
+        "t": "MATCH",
+        "at": null,
+        "col": null
+       },
+       "at": null
+      },
+      {
+       "id": "p_pitk",
+       "k": "photo",
+       "x": 1200,
+       "y": 920,
+       "w": 440,
+       "cap": "JUNE 7, 1977: WINDOW",
+       "rot": 2.1,
+       "at": null,
+       "src": "img/bundy_pitkin.jpg",
+       "iw": 3072,
+       "ih": 2304
+      },
+      {
+       "id": "n_ceil",
+       "k": "note",
+       "x": 1200,
+       "y": 1420,
+       "w": 300,
+       "lines": [
+        "DEC. 30, 1977: THE CEILING"
+       ],
+       "pin": "none",
+       "size": 0.12,
+       "rot": -1.4,
+       "at": null
+      },
+      {
+       "id": "ch_days",
+       "k": "chart",
+       "x": 2000,
+       "y": 1530,
+       "w": 660,
+       "title": "DAYS UNTIL CAUGHT",
+       "bars": [
+        [
+         "Utah, 1975",
+         398
+        ],
+        [
+         "Aspen escape",
+         6
+        ],
+        [
+         "Glenwood escape",
+         47,
+         true
+        ]
+       ],
+       "unit": " d",
+       "rot": -0.6,
+       "at": null
+      },
+      {
+       "id": "c_fl",
+       "k": "card",
+       "x": 2700,
+       "y": 330,
+       "w": 580,
+       "title": "FLORIDA 1978",
+       "lines": [
+        "MARGARET BOWMAN, 21",
+        "LISA LEVY, 20",
+        "KIMBERLY LEACH, 12",
+        "Jan.-Feb. 1978"
+       ],
+       "rot": -1.4,
+       "at": 0.35
+      }
+     ],
+     "strings": [
+      {
+       "a": "c_wa",
+       "b": "p_ted",
+       "at": null
+      },
+      {
+       "a": "p_ted",
+       "b": "p_vw",
+       "at": null
+      },
+      {
+       "a": "p_ted",
+       "b": "n_tips",
+       "at": null
+      },
+      {
+       "a": "c_ut",
+       "b": "p_vw",
+       "at": null
+      },
+      {
+       "a": "p_bundy",
+       "b": "ev_kit",
+       "at": null
+      },
+      {
+       "a": "p_bundy",
+       "b": "p_vw",
+       "at": null
+      },
+      {
+       "a": "ev_line",
+       "b": "p_bundy",
+       "at": null
+      },
+      {
+       "a": "ev_line",
+       "b": "c_ut",
+       "at": null
+      },
+      {
+       "a": "ev_gas",
+       "b": "p_bundy",
+       "at": null
+      },
+      {
+       "a": "ev_gas",
+       "b": "c_co",
+       "at": null
+      },
+      {
+       "a": "ev_hair",
+       "b": "p_bundy",
+       "at": null
+      },
+      {
+       "a": "p_pitk",
+       "b": "c_co",
+       "at": null
+      },
+      {
+       "a": "n_ceil",
+       "b": "p_pitk",
+       "at": null
+      },
+      {
+       "a": "c_fl",
+       "b": "p_bundy",
+       "at": 0.9
+      }
+     ],
+     "cam": [
+      [
+       2400,
+       635,
+       0.85
+      ],
+      [
+       2700,
+       432,
+       1.25
+      ]
+     ],
+     "w": 1,
+     "sfx": [
+      {
+       "src": "pin",
+       "vol": 0.45,
+       "at": 0.6
+      },
+      {
+       "src": "string",
+       "vol": 0.3,
+       "at": 0.9
+      }
+     ],
+     "clue": {
+      "n": 7,
+      "of": 8,
+      "at": null,
+      "label": null
+     }
+    }
+   ],
+   "tail": 1.0
+  },
+  {
+   "t": "vo",
+   "id": "e03",
+   "text": "Three and a half weeks later, on February ninth, a twelve-year-old girl named Kimberly Leach was led away from her junior high school in Lake City, a hundred miles east. Her remains were found about seven weeks later.",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       -83.8,
+       28.6,
+       170
+      ],
+      [
+       -83.6,
+       29.4,
+       220
+      ]
+     ],
+     "w": 1,
+     "geo": "usa",
+     "relief": false,
+     "hl": [
+      "Florida"
+     ],
+     "pins": [
+      {
+       "ll": [
+        -84.28,
+        30.44
+       ],
+       "name": "Tallahassee",
+       "at": 0.1
+      },
+      {
+       "ll": [
+        -82.64,
+        30.19
+       ],
+       "name": "Lake City",
+       "sub": "Feb. 9, 1978",
+       "at": 0.45,
+       "red": true
+      }
+     ],
+     "sfx": "whoosh"
+    },
+    {
+     "k": "photo",
+     "img": "bundy_lakecity",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.15,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "cool",
+     "credit": "Lake City, Florida · Quintin Soloviev, CC BY 4.0",
+     "loc": "Lake City, Florida"
+    }
+   ],
+   "tail": 0.8
+  },
+  {
+   "t": "vo",
+   "id": "e04",
+   "text": "On February tenth, the F.B.I. added Theodore Robert Bundy to its Ten Most Wanted list. Number three hundred and sixty. Two days later, he stole another car, and drove west, out of Tallahassee.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "bundy_fbi360",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.4
+      ],
+      [
+       1.15,
+       0.5,
+       0.35
+      ]
+     ],
+     "w": 1,
+     "fit": "print",
+     "grade": "bw",
+     "credit": "FBI · public domain"
+    },
+    {
+     "k": "type",
+     "lines": [
+      "FEBRUARY 10, 1978",
+      "FBI TEN MOST WANTED · #360"
+     ],
+     "w": 1,
+     "sfx": "tick"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e05",
+   "text": "Which brings us back to one in the morning on February fifteenth, outside Pensacola, and Officer David Lee, and a Volkswagen that didn't belong to the man driving it.",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       -84.5,
+       29.6,
+       170
+      ],
+      [
+       -86.0,
+       30.3,
+       240
+      ]
+     ],
+     "w": 1,
+     "geo": "usa",
+     "relief": false,
+     "hl": [
+      "Florida",
+      "Alabama"
+     ],
+     "pins": [
+      {
+       "ll": [
+        -84.28,
+        30.44
+       ],
+       "name": "Tallahassee",
+       "at": 0.1
+      },
+      {
+       "ll": [
+        -87.22,
+        30.42
+       ],
+       "name": "Pensacola",
+       "sub": "Feb. 15, 1978 · 1 a.m.",
+       "at": 0.45,
+       "red": true
+      }
+     ],
+     "routes": [
+      {
+       "pts": [
+        [
+         -84.28,
+         30.44
+        ],
+        [
+         -85.6,
+         30.6
+        ],
+        [
+         -87.22,
+         30.42
+        ]
+       ],
+       "at": 0.15,
+       "d": 0.4,
+       "red": true
+      }
+     ],
+     "sfx": "whoosh"
+    },
+    {
+     "k": "photo",
+     "img": "bundy_vw2",
+     "kb": [
+      [
+       1.25,
+       0.4,
+       0.55
+      ],
+      [
+       1.45,
+       0.38,
+       0.58
+      ]
+     ],
+     "w": 1,
+     "grade": "night",
+     "credit": "Bundy's 1968 VW Beetle, on museum display · DCTWINKIE5500, CC BY-SA 2.0",
+     "label": "Representative footage"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e06",
+   "text": "Lee didn't stop him because of a profile, or a sketch, or a tip. He stopped him because the plate came back stolen. Even after the fight on the roadside, the prisoner wouldn't give his real name.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "bundy_pensamug",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.4
+      ],
+      [
+       1.12,
+       0.5,
+       0.38
+      ]
+     ],
+     "w": 1,
+     "fit": "print",
+     "grade": "bw",
+     "credit": "Pensacola Police Department · public domain"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e07",
+   "text": "When they found out who he was, the case went national. The man who had escaped twice in Colorado was in a cell in Florida. This time, the detectives in Tallahassee needed proof.",
+   "shots": [
+    {
+     "k": "board",
+     "items": [
+      {
+       "id": "c_wa",
+       "k": "card",
+       "x": 470,
+       "y": 330,
+       "w": 560,
+       "title": "WASHINGTON 1974",
+       "lines": [
+        "JANICE OTT, 23",
+        "DENISE NASLUND, 19",
+        "Lake Sammamish",
+        "July 14, 1974"
+       ],
+       "rot": -2.1,
+       "at": null
+      },
+      {
+       "id": "p_ted",
+       "k": "polaroid",
+       "x": 430,
+       "y": 900,
+       "w": 340,
+       "img": null,
+       "cap": "\"TED\"",
+       "rot": -2.1,
+       "at": null
+      },
+      {
+       "id": "n_wit",
+       "k": "note",
+       "x": 820,
+       "y": 860,
+       "w": 290,
+       "lines": [
+        "ARM IN A SLING. SAILBOAT?"
+       ],
+       "pin": "none",
+       "size": 0.13,
+       "rot": 1.4,
+       "at": null
+      },
+      {
+       "id": "p_vw",
+       "k": "photo",
+       "x": 480,
+       "y": 1420,
+       "w": 470,
+       "cap": "TAN VW BEETLE",
+       "rot": 1.4,
+       "at": null,
+       "src": "img/bundy_vw1.jpg",
+       "iw": 2000,
+       "ih": 1286
+      },
+      {
+       "id": "n_tips",
+       "k": "note",
+       "x": 900,
+       "y": 1360,
+       "w": 300,
+       "lines": [
+        "4 TIPS: TED BUNDY"
+       ],
+       "pin": "none",
+       "size": 0.14,
+       "rot": -2.1,
+       "at": null
+      },
+      {
+       "id": "c_ut",
+       "k": "card",
+       "x": 1170,
+       "y": 330,
+       "w": 560,
+       "title": "UTAH 1974",
+       "lines": [
+        "CAROL DaRONCH, 18",
+        "  escaped, Nov. 8",
+        "DEBRA KENT, 17",
+        "  Bountiful, Nov. 8"
+       ],
+       "rot": 2.1,
+       "at": null
+      },
+      {
+       "id": "c_co",
+       "k": "card",
+       "x": 1880,
+       "y": 330,
+       "w": 560,
+       "title": "COLORADO 1975",
+       "lines": [
+        "CARYN CAMPBELL, 23",
+        "Wildwood Inn,",
+        "Snowmass",
+        "Jan. 12, 1975"
+       ],
+       "rot": 1.4,
+       "at": null
+      },
+      {
+       "id": "ev_kit",
+       "k": "card",
+       "x": 2640,
+       "y": 840,
+       "w": 560,
+       "title": "VW · AUG. 16, 1975",
+       "lines": [
+        "ski mask, crowbar",
+        "handcuffs, rope",
+        "pantyhose mask",
+        "ice pick, bags"
+       ],
+       "rot": 0.7,
+       "at": null
+      },
+      {
+       "id": "p_bundy",
+       "k": "polaroid",
+       "x": 1800,
+       "y": 1000,
+       "w": 420,
+       "cap": "THEODORE R. BUNDY",
+       "rot": -1.4,
+       "stamp": {
+        "t": "CAUGHT",
+        "at": 1.4,
+        "col": null
+       },
+       "at": null,
+       "src": "img/bundy_fbi360.jpg",
+       "iw": 576,
+       "ih": 636
+      },
+      {
+       "id": "ev_line",
+       "k": "card",
+       "x": 3290,
+       "y": 840,
+       "w": 500,
+       "title": "LINEUP · OCT. 2, '75",
+       "lines": [
+        "Carol DaRonch",
+        "picks out",
+        "'Officer Roseland'"
+       ],
+       "rot": -1.4,
+       "stamp": {
+        "t": "MATCH",
+        "at": null,
+        "col": null
+       },
+       "at": null
+      },
+      {
+       "id": "ev_gas",
+       "k": "card",
+       "x": 2640,
+       "y": 1250,
+       "w": 560,
+       "title": "GAS RECEIPTS",
+       "lines": [
+        "Colorado, 1975",
+        "Grand Junction:",
+        "same day a woman",
+        "went missing"
+       ],
+       "rot": -0.7,
+       "at": null
+      },
+      {
+       "id": "ev_hair",
+       "k": "card",
+       "x": 3290,
+       "y": 1250,
+       "w": 500,
+       "title": "FBI LAB · HAIRS",
+       "lines": [
+        "from the VW:",
+        "Caryn Campbell",
+        "Melissa Smith",
+        "Carol DaRonch"
+       ],
+       "rot": 0.7,
+       "stamp": {
+        "t": "MATCH",
+        "at": null,
+        "col": null
+       },
+       "at": null
+      },
+      {
+       "id": "p_pitk",
+       "k": "photo",
+       "x": 1200,
+       "y": 920,
+       "w": 440,
+       "cap": "JUNE 7, 1977: WINDOW",
+       "rot": 2.1,
+       "at": null,
+       "src": "img/bundy_pitkin.jpg",
+       "iw": 3072,
+       "ih": 2304
+      },
+      {
+       "id": "n_ceil",
+       "k": "note",
+       "x": 1200,
+       "y": 1420,
+       "w": 300,
+       "lines": [
+        "DEC. 30, 1977: THE CEILING"
+       ],
+       "pin": "none",
+       "size": 0.12,
+       "rot": -1.4,
+       "at": null
+      },
+      {
+       "id": "ch_days",
+       "k": "chart",
+       "x": 2000,
+       "y": 1530,
+       "w": 660,
+       "title": "DAYS UNTIL CAUGHT",
+       "bars": [
+        [
+         "Utah, 1975",
+         398
+        ],
+        [
+         "Aspen escape",
+         6
+        ],
+        [
+         "Glenwood escape",
+         47,
+         true
+        ]
+       ],
+       "unit": " d",
+       "rot": -0.6,
+       "at": null
+      },
+      {
+       "id": "c_fl",
+       "k": "card",
+       "x": 2700,
+       "y": 330,
+       "w": 580,
+       "title": "FLORIDA 1978",
+       "lines": [
+        "MARGARET BOWMAN, 21",
+        "LISA LEVY, 20",
+        "KIMBERLY LEACH, 12",
+        "Jan.-Feb. 1978"
+       ],
+       "rot": -1.4,
+       "at": null
+      },
+      {
+       "id": "p_pens",
+       "k": "polaroid",
+       "x": 3320,
+       "y": 360,
+       "w": 300,
+       "cap": "PENSACOLA, FEB. 15",
+       "rot": -0.7,
+       "at": 0.35,
+       "src": "img/bundy_pensamug.jpg",
+       "iw": 200,
+       "ih": 252
+      }
+     ],
+     "strings": [
+      {
+       "a": "c_wa",
+       "b": "p_ted",
+       "at": null
+      },
+      {
+       "a": "p_ted",
+       "b": "p_vw",
+       "at": null
+      },
+      {
+       "a": "p_ted",
+       "b": "n_tips",
+       "at": null
+      },
+      {
+       "a": "c_ut",
+       "b": "p_vw",
+       "at": null
+      },
+      {
+       "a": "p_bundy",
+       "b": "ev_kit",
+       "at": null
+      },
+      {
+       "a": "p_bundy",
+       "b": "p_vw",
+       "at": null
+      },
+      {
+       "a": "ev_line",
+       "b": "p_bundy",
+       "at": null
+      },
+      {
+       "a": "ev_line",
+       "b": "c_ut",
+       "at": null
+      },
+      {
+       "a": "ev_gas",
+       "b": "p_bundy",
+       "at": null
+      },
+      {
+       "a": "ev_gas",
+       "b": "c_co",
+       "at": null
+      },
+      {
+       "a": "ev_hair",
+       "b": "p_bundy",
+       "at": null
+      },
+      {
+       "a": "p_pitk",
+       "b": "c_co",
+       "at": null
+      },
+      {
+       "a": "n_ceil",
+       "b": "p_pitk",
+       "at": null
+      },
+      {
+       "a": "c_fl",
+       "b": "p_bundy",
+       "at": null
+      },
+      {
+       "a": "p_pens",
+       "b": "c_fl",
+       "at": 0.9
+      }
+     ],
+     "cam": [
+      [
+       2533,
+       600,
+       0.9
+      ],
+      [
+       1800,
+       1000,
+       0.62
+      ]
+     ],
+     "w": 1,
+     "sfx": [
+      {
+       "src": "pin",
+       "vol": 0.45,
+       "at": 0.6
+      },
+      {
+       "src": "string",
+       "vol": 0.3,
+       "at": 0.9
+      },
+      {
+       "src": "stampslam",
+       "vol": 0.4,
+       "at": 1.5
+      }
+     ],
+     "clue": {
+      "n": 7,
+      "of": 8,
+      "at": null,
+      "label": null
+     }
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e08",
+   "text": "They had the eyewitness from the sorority house. And they had something the killer had left behind on Lisa Levy. A bite mark.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "bundy_dental",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.4
+      ],
+      [
+       1.12,
+       0.5,
+       0.35
+      ]
+     ],
+     "w": 1,
+     "fit": "print",
+     "grade": "bw",
+     "credit": "Dr. Richard Souviron at trial · Mark T. Foley / AP, public domain (per Commons)"
+    }
+   ],
+   "tail": 0.6
+  },
+  {
+   "t": "vo",
+   "id": "e09",
+   "text": "Investigators took casts of Bundy's teeth. Two forensic dentists, Richard Souviron and Lowell Levine, compared them with photographs of the wound. Their conclusion was a match.",
+   "shots": [
+    {
+     "k": "board",
+     "items": [
+      {
+       "id": "c_wa",
+       "k": "card",
+       "x": 470,
+       "y": 330,
+       "w": 560,
+       "title": "WASHINGTON 1974",
+       "lines": [
+        "JANICE OTT, 23",
+        "DENISE NASLUND, 19",
+        "Lake Sammamish",
+        "July 14, 1974"
+       ],
+       "rot": -2.1,
+       "at": null
+      },
+      {
+       "id": "p_ted",
+       "k": "polaroid",
+       "x": 430,
+       "y": 900,
+       "w": 340,
+       "img": null,
+       "cap": "\"TED\"",
+       "rot": -2.1,
+       "at": null
+      },
+      {
+       "id": "n_wit",
+       "k": "note",
+       "x": 820,
+       "y": 860,
+       "w": 290,
+       "lines": [
+        "ARM IN A SLING. SAILBOAT?"
+       ],
+       "pin": "none",
+       "size": 0.13,
+       "rot": 1.4,
+       "at": null
+      },
+      {
+       "id": "p_vw",
+       "k": "photo",
+       "x": 480,
+       "y": 1420,
+       "w": 470,
+       "cap": "TAN VW BEETLE",
+       "rot": 1.4,
+       "at": null,
+       "src": "img/bundy_vw1.jpg",
+       "iw": 2000,
+       "ih": 1286
+      },
+      {
+       "id": "n_tips",
+       "k": "note",
+       "x": 900,
+       "y": 1360,
+       "w": 300,
+       "lines": [
+        "4 TIPS: TED BUNDY"
+       ],
+       "pin": "none",
+       "size": 0.14,
+       "rot": -2.1,
+       "at": null
+      },
+      {
+       "id": "c_ut",
+       "k": "card",
+       "x": 1170,
+       "y": 330,
+       "w": 560,
+       "title": "UTAH 1974",
+       "lines": [
+        "CAROL DaRONCH, 18",
+        "  escaped, Nov. 8",
+        "DEBRA KENT, 17",
+        "  Bountiful, Nov. 8"
+       ],
+       "rot": 2.1,
+       "at": null
+      },
+      {
+       "id": "c_co",
+       "k": "card",
+       "x": 1880,
+       "y": 330,
+       "w": 560,
+       "title": "COLORADO 1975",
+       "lines": [
+        "CARYN CAMPBELL, 23",
+        "Wildwood Inn,",
+        "Snowmass",
+        "Jan. 12, 1975"
+       ],
+       "rot": 1.4,
+       "at": null
+      },
+      {
+       "id": "ev_kit",
+       "k": "card",
+       "x": 2640,
+       "y": 840,
+       "w": 560,
+       "title": "VW · AUG. 16, 1975",
+       "lines": [
+        "ski mask, crowbar",
+        "handcuffs, rope",
+        "pantyhose mask",
+        "ice pick, bags"
+       ],
+       "rot": 0.7,
+       "at": null
+      },
+      {
+       "id": "p_bundy",
+       "k": "polaroid",
+       "x": 1800,
+       "y": 1000,
+       "w": 420,
+       "cap": "THEODORE R. BUNDY",
+       "rot": -1.4,
+       "stamp": {
+        "t": "CAUGHT",
+        "at": null,
+        "col": null
+       },
+       "at": null,
+       "src": "img/bundy_fbi360.jpg",
+       "iw": 576,
+       "ih": 636
+      },
+      {
+       "id": "ev_line",
+       "k": "card",
+       "x": 3290,
+       "y": 840,
+       "w": 500,
+       "title": "LINEUP · OCT. 2, '75",
+       "lines": [
+        "Carol DaRonch",
+        "picks out",
+        "'Officer Roseland'"
+       ],
+       "rot": -1.4,
+       "stamp": {
+        "t": "MATCH",
+        "at": null,
+        "col": null
+       },
+       "at": null
+      },
+      {
+       "id": "ev_gas",
+       "k": "card",
+       "x": 2640,
+       "y": 1250,
+       "w": 560,
+       "title": "GAS RECEIPTS",
+       "lines": [
+        "Colorado, 1975",
+        "Grand Junction:",
+        "same day a woman",
+        "went missing"
+       ],
+       "rot": -0.7,
+       "at": null
+      },
+      {
+       "id": "ev_hair",
+       "k": "card",
+       "x": 3290,
+       "y": 1250,
+       "w": 500,
+       "title": "FBI LAB · HAIRS",
+       "lines": [
+        "from the VW:",
+        "Caryn Campbell",
+        "Melissa Smith",
+        "Carol DaRonch"
+       ],
+       "rot": 0.7,
+       "stamp": {
+        "t": "MATCH",
+        "at": null,
+        "col": null
+       },
+       "at": null
+      },
+      {
+       "id": "p_pitk",
+       "k": "photo",
+       "x": 1200,
+       "y": 920,
+       "w": 440,
+       "cap": "JUNE 7, 1977: WINDOW",
+       "rot": 2.1,
+       "at": null,
+       "src": "img/bundy_pitkin.jpg",
+       "iw": 3072,
+       "ih": 2304
+      },
+      {
+       "id": "n_ceil",
+       "k": "note",
+       "x": 1200,
+       "y": 1420,
+       "w": 300,
+       "lines": [
+        "DEC. 30, 1977: THE CEILING"
+       ],
+       "pin": "none",
+       "size": 0.12,
+       "rot": -1.4,
+       "at": null
+      },
+      {
+       "id": "ch_days",
+       "k": "chart",
+       "x": 2000,
+       "y": 1530,
+       "w": 660,
+       "title": "DAYS UNTIL CAUGHT",
+       "bars": [
+        [
+         "Utah, 1975",
+         398
+        ],
+        [
+         "Aspen escape",
+         6
+        ],
+        [
+         "Glenwood escape",
+         47,
+         true
+        ]
+       ],
+       "unit": " d",
+       "rot": -0.6,
+       "at": null
+      },
+      {
+       "id": "c_fl",
+       "k": "card",
+       "x": 2700,
+       "y": 330,
+       "w": 580,
+       "title": "FLORIDA 1978",
+       "lines": [
+        "MARGARET BOWMAN, 21",
+        "LISA LEVY, 20",
+        "KIMBERLY LEACH, 12",
+        "Jan.-Feb. 1978"
+       ],
+       "rot": -1.4,
+       "at": null
+      },
+      {
+       "id": "p_pens",
+       "k": "polaroid",
+       "x": 3320,
+       "y": 360,
+       "w": 300,
+       "cap": "PENSACOLA, FEB. 15",
+       "rot": -0.7,
+       "at": null,
+       "src": "img/bundy_pensamug.jpg",
+       "iw": 200,
+       "ih": 252
+      },
+      {
+       "id": "ev_bite",
+       "k": "card",
+       "x": 3290,
+       "y": 1640,
+       "w": 500,
+       "title": "BITE MARK",
+       "lines": [
+        "Chi Omega, Jan. 15",
+        "matched to casts",
+        "of Bundy's teeth"
+       ],
+       "rot": 2.1,
+       "stamp": {
+        "t": "MATCH",
+        "at": 1.9,
+        "col": null
+       },
+       "at": 0.35
+      }
+     ],
+     "strings": [
+      {
+       "a": "c_wa",
+       "b": "p_ted",
+       "at": null
+      },
+      {
+       "a": "p_ted",
+       "b": "p_vw",
+       "at": null
+      },
+      {
+       "a": "p_ted",
+       "b": "n_tips",
+       "at": null
+      },
+      {
+       "a": "c_ut",
+       "b": "p_vw",
+       "at": null
+      },
+      {
+       "a": "p_bundy",
+       "b": "ev_kit",
+       "at": null
+      },
+      {
+       "a": "p_bundy",
+       "b": "p_vw",
+       "at": null
+      },
+      {
+       "a": "ev_line",
+       "b": "p_bundy",
+       "at": null
+      },
+      {
+       "a": "ev_line",
+       "b": "c_ut",
+       "at": null
+      },
+      {
+       "a": "ev_gas",
+       "b": "p_bundy",
+       "at": null
+      },
+      {
+       "a": "ev_gas",
+       "b": "c_co",
+       "at": null
+      },
+      {
+       "a": "ev_hair",
+       "b": "p_bundy",
+       "at": null
+      },
+      {
+       "a": "p_pitk",
+       "b": "c_co",
+       "at": null
+      },
+      {
+       "a": "n_ceil",
+       "b": "p_pitk",
+       "at": null
+      },
+      {
+       "a": "c_fl",
+       "b": "p_bundy",
+       "at": null
+      },
+      {
+       "a": "p_pens",
+       "b": "c_fl",
+       "at": null
+      },
+      {
+       "a": "ev_bite",
+       "b": "p_bundy",
+       "at": 0.9
+      },
+      {
+       "a": "ev_bite",
+       "b": "c_fl",
+       "at": 1.4
+      }
+     ],
+     "cam": [
+      [
+       2471,
+       1365,
+       0.85
+      ],
+      [
+       2862,
+       1585,
+       1.3
+      ]
+     ],
+     "w": 1,
+     "sfx": [
+      {
+       "src": "pin",
+       "vol": 0.45,
+       "at": 0.6
+      },
+      {
+       "src": "string",
+       "vol": 0.3,
+       "at": 0.9
+      },
+      {
+       "src": "string",
+       "vol": 0.3,
+       "at": 1.4
+      },
+      {
+       "src": "stampslam",
+       "vol": 0.4,
+       "at": 2.0
+      },
+      {
+       "src": "tick",
+       "vol": 0.4,
+       "at": 2.8
+      }
+     ],
+     "clue": {
+      "n": 8,
+      "of": 8,
+      "at": 2.8,
+      "label": "The bite mark"
+     }
+    },
+    {
+     "k": "clues",
+     "list": [
+      "The name: Ted",
+      "Tan VW Beetle",
+      "Four tips named him",
+      "The kit in the car",
+      "DaRonch picks him out",
+      "Receipts in Colorado",
+      "Hairs in the VW",
+      "The bite mark"
+     ],
+     "of": 8,
+     "sub": "The evidence that closed the case",
+     "w": 1,
+     "sfx": [
+      {
+       "src": "typewriter",
+       "vol": 0.35,
+       "at": 0.9
+      },
+      {
+       "src": "stampslam",
+       "vol": 0.25,
+       "at": 1.7
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e09b",
+   "text": "Before the trial, Bundy was given a chance to plead guilty, a deal that would have spared him the death penalty. He turned it down. He wanted the trial. And he would get one the whole country could watch.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "bundy_leoncourt",
+     "kb": [
+      [
+       1.15,
+       0.5,
+       0.35
+      ],
+      [
+       1.3,
+       0.5,
+       0.3
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "Public domain (per Wikimedia Commons)",
+     "loc": "Leaving court · Leon County, Florida"
+    }
+   ],
+   "tail": 0.8
+  },
+  {
+   "t": "vo",
+   "id": "e10",
+   "text": "The trial opened in Miami in June 1979. It was the first criminal trial in America to be televised across the country. On July twenty-fourth, the jury deliberated for less than seven hours.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "bundy_dade",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.4
+      ],
+      [
+       1.2,
+       0.5,
+       0.35
+      ]
+     ],
+     "w": 1,
+     "credit": "Dade County Courthouse, Miami · Tamanoeconomico, CC BY-SA 4.0",
+     "loc": "Miami, Florida"
+    },
+    {
+     "k": "photo",
+     "img": "bundy_court",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.45
+      ],
+      [
+       1.2,
+       0.48,
+       0.4
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "Donn Dughi · State Archives of Florida, public domain"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e11",
+   "text": "Guilty of the murders of Margaret Bowman and Lisa Levy, and of attempted murder. Judge Edward Cowart sentenced him to death. Then, in remarks that were widely reported, he told him to take care of himself.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "bundy_sentdoc",
+     "kb": [
+      [
+       1.3,
+       0.5,
+       0.25
+      ],
+      [
+       1.5,
+       0.5,
+       0.3
+      ]
+     ],
+     "w": 1,
+     "credit": "Bench docket, State of Florida v. Bundy · dbking, CC BY 2.0"
+    },
+    {
+     "k": "quote",
+     "text": "Take care of yourself, young man.",
+     "who": "Judge Edward Cowart, July 1979 · as widely reported",
+     "w": 1
+    }
+   ],
+   "tail": 0.8
+  },
+  {
+   "t": "vo",
+   "id": "e12",
+   "text": "Bite-mark evidence like this is now heavily disputed by forensic scientists. But it was not the only evidence. In 1980, a second jury in Orlando convicted him of the murder of Kimberly Leach, on fibers from a stolen van that matched his jacket, and an eyewitness at the school.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "ORLANDO · FEBRUARY 1980",
+      "GUILTY · KIMBERLY LEACH",
+      "THIRD DEATH SENTENCE"
+     ],
+     "w": 1,
+     "left": true
+    },
+    {
+     "k": "photo",
+     "img": "bundy_mug80",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.35
+      ],
+      [
+       1.1,
+       0.5,
+       0.32
+      ]
+     ],
+     "w": 1,
+     "fit": "print",
+     "grade": "bw",
+     "credit": "Florida Department of Corrections · public domain"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e12b",
+   "text": "On death row, Bundy kept talking to the detectives. In 1984 he wrote to the task force hunting a new serial killer in Washington, the Green River killer, offering his help. Robert Keppel went to Florida to interview him. He later wrote a book about those conversations.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "bundy_doc80color",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.35
+      ],
+      [
+       1.08,
+       0.5,
+       0.32
+      ]
+     ],
+     "w": 1,
+     "fit": "print",
+     "credit": "Florida Department of Corrections · public domain"
+    },
+    {
+     "k": "type",
+     "lines": [
+      "1984 · FLORIDA STATE PRISON",
+      "KEPPEL INTERVIEWS BUNDY"
+     ],
+     "w": 1,
+     "left": true
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e13",
+   "text": "Then came nearly nine years of appeals, and stays of execution. And at the end, the confessions. In his last days, he talked to Robert Keppel, the detective from King County, and to an F.B.I. agent named Bill Hagmaier. He confessed to thirty murders. The true number is unknown.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "bundy_mug88",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.35
+      ],
+      [
+       1.1,
+       0.5,
+       0.3
+      ]
+     ],
+     "w": 1,
+     "fit": "print",
+     "grade": "bw",
+     "credit": "Florida Department of Corrections · public domain"
+    },
+    {
+     "k": "stat",
+     "sub": "murders he confessed to before his execution · the true number is unknown",
+     "w": 1,
+     "n": 30,
+     "srcl": "as reported, January 1989"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e14",
+   "text": "Ted Bundy was executed at Florida State Prison on January twenty-fourth, 1989. He died a few minutes after seven in the morning. He was forty-two.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "bundy_deathcert",
+     "kb": [
+      [
+       1.1,
+       0.5,
+       0.5
+      ],
+      [
+       1.3,
+       0.35,
+       0.4
+      ]
+     ],
+     "w": 1,
+     "credit": "State of Florida · public domain"
+    }
+   ],
+   "tail": 1.0
+  },
+  {
+   "t": "vo",
+   "id": "e14b",
+   "text": "Behind every card on this wall is a young woman, or a girl, whose family waited years for answers. For some of them, the answer never came. Bundy took the rest of what he knew with him.",
+   "shots": [
+    {
+     "k": "board",
+     "items": [
+      {
+       "id": "c_wa",
+       "k": "card",
+       "x": 470,
+       "y": 330,
+       "w": 560,
+       "title": "WASHINGTON 1974",
+       "lines": [
+        "JANICE OTT, 23",
+        "DENISE NASLUND, 19",
+        "Lake Sammamish",
+        "July 14, 1974"
+       ],
+       "rot": -2.1,
+       "at": null
+      },
+      {
+       "id": "p_ted",
+       "k": "polaroid",
+       "x": 430,
+       "y": 900,
+       "w": 340,
+       "img": null,
+       "cap": "\"TED\"",
+       "rot": -2.1,
+       "at": null
+      },
+      {
+       "id": "n_wit",
+       "k": "note",
+       "x": 820,
+       "y": 860,
+       "w": 290,
+       "lines": [
+        "ARM IN A SLING. SAILBOAT?"
+       ],
+       "pin": "none",
+       "size": 0.13,
+       "rot": 1.4,
+       "at": null
+      },
+      {
+       "id": "p_vw",
+       "k": "photo",
+       "x": 480,
+       "y": 1420,
+       "w": 470,
+       "cap": "TAN VW BEETLE",
+       "rot": 1.4,
+       "at": null,
+       "src": "img/bundy_vw1.jpg",
+       "iw": 2000,
+       "ih": 1286
+      },
+      {
+       "id": "n_tips",
+       "k": "note",
+       "x": 900,
+       "y": 1360,
+       "w": 300,
+       "lines": [
+        "4 TIPS: TED BUNDY"
+       ],
+       "pin": "none",
+       "size": 0.14,
+       "rot": -2.1,
+       "at": null
+      },
+      {
+       "id": "c_ut",
+       "k": "card",
+       "x": 1170,
+       "y": 330,
+       "w": 560,
+       "title": "UTAH 1974",
+       "lines": [
+        "CAROL DaRONCH, 18",
+        "  escaped, Nov. 8",
+        "DEBRA KENT, 17",
+        "  Bountiful, Nov. 8"
+       ],
+       "rot": 2.1,
+       "at": null
+      },
+      {
+       "id": "c_co",
+       "k": "card",
+       "x": 1880,
+       "y": 330,
+       "w": 560,
+       "title": "COLORADO 1975",
+       "lines": [
+        "CARYN CAMPBELL, 23",
+        "Wildwood Inn,",
+        "Snowmass",
+        "Jan. 12, 1975"
+       ],
+       "rot": 1.4,
+       "at": null
+      },
+      {
+       "id": "ev_kit",
+       "k": "card",
+       "x": 2640,
+       "y": 840,
+       "w": 560,
+       "title": "VW · AUG. 16, 1975",
+       "lines": [
+        "ski mask, crowbar",
+        "handcuffs, rope",
+        "pantyhose mask",
+        "ice pick, bags"
+       ],
+       "rot": 0.7,
+       "at": null
+      },
+      {
+       "id": "p_bundy",
+       "k": "polaroid",
+       "x": 1800,
+       "y": 1000,
+       "w": 420,
+       "cap": "THEODORE R. BUNDY",
+       "rot": -1.4,
+       "stamp": {
+        "t": "CAUGHT",
+        "at": null,
+        "col": null
+       },
+       "at": null,
+       "src": "img/bundy_fbi360.jpg",
+       "iw": 576,
+       "ih": 636
+      },
+      {
+       "id": "ev_line",
+       "k": "card",
+       "x": 3290,
+       "y": 840,
+       "w": 500,
+       "title": "LINEUP · OCT. 2, '75",
+       "lines": [
+        "Carol DaRonch",
+        "picks out",
+        "'Officer Roseland'"
+       ],
+       "rot": -1.4,
+       "stamp": {
+        "t": "MATCH",
+        "at": null,
+        "col": null
+       },
+       "at": null
+      },
+      {
+       "id": "ev_gas",
+       "k": "card",
+       "x": 2640,
+       "y": 1250,
+       "w": 560,
+       "title": "GAS RECEIPTS",
+       "lines": [
+        "Colorado, 1975",
+        "Grand Junction:",
+        "same day a woman",
+        "went missing"
+       ],
+       "rot": -0.7,
+       "at": null
+      },
+      {
+       "id": "ev_hair",
+       "k": "card",
+       "x": 3290,
+       "y": 1250,
+       "w": 500,
+       "title": "FBI LAB · HAIRS",
+       "lines": [
+        "from the VW:",
+        "Caryn Campbell",
+        "Melissa Smith",
+        "Carol DaRonch"
+       ],
+       "rot": 0.7,
+       "stamp": {
+        "t": "MATCH",
+        "at": null,
+        "col": null
+       },
+       "at": null
+      },
+      {
+       "id": "p_pitk",
+       "k": "photo",
+       "x": 1200,
+       "y": 920,
+       "w": 440,
+       "cap": "JUNE 7, 1977: WINDOW",
+       "rot": 2.1,
+       "at": null,
+       "src": "img/bundy_pitkin.jpg",
+       "iw": 3072,
+       "ih": 2304
+      },
+      {
+       "id": "n_ceil",
+       "k": "note",
+       "x": 1200,
+       "y": 1420,
+       "w": 300,
+       "lines": [
+        "DEC. 30, 1977: THE CEILING"
+       ],
+       "pin": "none",
+       "size": 0.12,
+       "rot": -1.4,
+       "at": null
+      },
+      {
+       "id": "ch_days",
+       "k": "chart",
+       "x": 2000,
+       "y": 1530,
+       "w": 660,
+       "title": "DAYS UNTIL CAUGHT",
+       "bars": [
+        [
+         "Utah, 1975",
+         398
+        ],
+        [
+         "Aspen escape",
+         6
+        ],
+        [
+         "Glenwood escape",
+         47,
+         true
+        ]
+       ],
+       "unit": " d",
+       "rot": -0.6,
+       "at": null
+      },
+      {
+       "id": "c_fl",
+       "k": "card",
+       "x": 2700,
+       "y": 330,
+       "w": 580,
+       "title": "FLORIDA 1978",
+       "lines": [
+        "MARGARET BOWMAN, 21",
+        "LISA LEVY, 20",
+        "KIMBERLY LEACH, 12",
+        "Jan.-Feb. 1978"
+       ],
+       "rot": -1.4,
+       "at": null
+      },
+      {
+       "id": "p_pens",
+       "k": "polaroid",
+       "x": 3320,
+       "y": 360,
+       "w": 300,
+       "cap": "PENSACOLA, FEB. 15",
+       "rot": -0.7,
+       "at": null,
+       "src": "img/bundy_pensamug.jpg",
+       "iw": 200,
+       "ih": 252
+      },
+      {
+       "id": "ev_bite",
+       "k": "card",
+       "x": 3290,
+       "y": 1640,
+       "w": 500,
+       "title": "BITE MARK",
+       "lines": [
+        "Chi Omega, Jan. 15",
+        "matched to casts",
+        "of Bundy's teeth"
+       ],
+       "rot": 2.1,
+       "stamp": {
+        "t": "MATCH",
+        "at": null,
+        "col": null
+       },
+       "at": null
+      }
+     ],
+     "strings": [
+      {
+       "a": "c_wa",
+       "b": "p_ted",
+       "at": null
+      },
+      {
+       "a": "p_ted",
+       "b": "p_vw",
+       "at": null
+      },
+      {
+       "a": "p_ted",
+       "b": "n_tips",
+       "at": null
+      },
+      {
+       "a": "c_ut",
+       "b": "p_vw",
+       "at": null
+      },
+      {
+       "a": "p_bundy",
+       "b": "ev_kit",
+       "at": null
+      },
+      {
+       "a": "p_bundy",
+       "b": "p_vw",
+       "at": null
+      },
+      {
+       "a": "ev_line",
+       "b": "p_bundy",
+       "at": null
+      },
+      {
+       "a": "ev_line",
+       "b": "c_ut",
+       "at": null
+      },
+      {
+       "a": "ev_gas",
+       "b": "p_bundy",
+       "at": null
+      },
+      {
+       "a": "ev_gas",
+       "b": "c_co",
+       "at": null
+      },
+      {
+       "a": "ev_hair",
+       "b": "p_bundy",
+       "at": null
+      },
+      {
+       "a": "p_pitk",
+       "b": "c_co",
+       "at": null
+      },
+      {
+       "a": "n_ceil",
+       "b": "p_pitk",
+       "at": null
+      },
+      {
+       "a": "c_fl",
+       "b": "p_bundy",
+       "at": null
+      },
+      {
+       "a": "p_pens",
+       "b": "c_fl",
+       "at": null
+      },
+      {
+       "a": "ev_bite",
+       "b": "p_bundy",
+       "at": null
+      },
+      {
+       "a": "ev_bite",
+       "b": "c_fl",
+       "at": null
+      }
+     ],
+     "cam": [
+      [
+       1800,
+       720,
+       0.75
+      ],
+      [
+       1800,
+       635,
+       0.85
+      ]
+     ],
+     "w": 1,
+     "sfx": [],
+     "clue": {
+      "n": 8,
+      "of": 8,
+      "at": null,
+      "label": null
+     },
+     "focus": [
+      "c_wa",
+      "c_ut",
+      "c_co",
+      "c_fl"
+     ]
+    }
+   ],
+   "tail": 1.5
+  },
+  {
+   "t": "vo",
+   "id": "e15",
+   "text": "On the wall, it looks inevitable. A name in the first pile of tips. A Volkswagen described on a beach. Strings running from four states into one man.",
+   "shots": [
+    {
+     "k": "board",
+     "items": [
+      {
+       "id": "c_wa",
+       "k": "card",
+       "x": 470,
+       "y": 330,
+       "w": 560,
+       "title": "WASHINGTON 1974",
+       "lines": [
+        "JANICE OTT, 23",
+        "DENISE NASLUND, 19",
+        "Lake Sammamish",
+        "July 14, 1974"
+       ],
+       "rot": -2.1,
+       "at": null
+      },
+      {
+       "id": "p_ted",
+       "k": "polaroid",
+       "x": 430,
+       "y": 900,
+       "w": 340,
+       "img": null,
+       "cap": "\"TED\"",
+       "rot": -2.1,
+       "at": null
+      },
+      {
+       "id": "n_wit",
+       "k": "note",
+       "x": 820,
+       "y": 860,
+       "w": 290,
+       "lines": [
+        "ARM IN A SLING. SAILBOAT?"
+       ],
+       "pin": "none",
+       "size": 0.13,
+       "rot": 1.4,
+       "at": null
+      },
+      {
+       "id": "p_vw",
+       "k": "photo",
+       "x": 480,
+       "y": 1420,
+       "w": 470,
+       "cap": "TAN VW BEETLE",
+       "rot": 1.4,
+       "at": null,
+       "src": "img/bundy_vw1.jpg",
+       "iw": 2000,
+       "ih": 1286
+      },
+      {
+       "id": "n_tips",
+       "k": "note",
+       "x": 900,
+       "y": 1360,
+       "w": 300,
+       "lines": [
+        "4 TIPS: TED BUNDY"
+       ],
+       "pin": "none",
+       "size": 0.14,
+       "rot": -2.1,
+       "at": null
+      },
+      {
+       "id": "c_ut",
+       "k": "card",
+       "x": 1170,
+       "y": 330,
+       "w": 560,
+       "title": "UTAH 1974",
+       "lines": [
+        "CAROL DaRONCH, 18",
+        "  escaped, Nov. 8",
+        "DEBRA KENT, 17",
+        "  Bountiful, Nov. 8"
+       ],
+       "rot": 2.1,
+       "at": null
+      },
+      {
+       "id": "c_co",
+       "k": "card",
+       "x": 1880,
+       "y": 330,
+       "w": 560,
+       "title": "COLORADO 1975",
+       "lines": [
+        "CARYN CAMPBELL, 23",
+        "Wildwood Inn,",
+        "Snowmass",
+        "Jan. 12, 1975"
+       ],
+       "rot": 1.4,
+       "at": null
+      },
+      {
+       "id": "ev_kit",
+       "k": "card",
+       "x": 2640,
+       "y": 840,
+       "w": 560,
+       "title": "VW · AUG. 16, 1975",
+       "lines": [
+        "ski mask, crowbar",
+        "handcuffs, rope",
+        "pantyhose mask",
+        "ice pick, bags"
+       ],
+       "rot": 0.7,
+       "at": null
+      },
+      {
+       "id": "p_bundy",
+       "k": "polaroid",
+       "x": 1800,
+       "y": 1000,
+       "w": 420,
+       "cap": "THEODORE R. BUNDY",
+       "rot": -1.4,
+       "stamp": {
+        "t": "CAUGHT",
+        "at": null,
+        "col": null
+       },
+       "at": null,
+       "src": "img/bundy_fbi360.jpg",
+       "iw": 576,
+       "ih": 636
+      },
+      {
+       "id": "ev_line",
+       "k": "card",
+       "x": 3290,
+       "y": 840,
+       "w": 500,
+       "title": "LINEUP · OCT. 2, '75",
+       "lines": [
+        "Carol DaRonch",
+        "picks out",
+        "'Officer Roseland'"
+       ],
+       "rot": -1.4,
+       "stamp": {
+        "t": "MATCH",
+        "at": null,
+        "col": null
+       },
+       "at": null
+      },
+      {
+       "id": "ev_gas",
+       "k": "card",
+       "x": 2640,
+       "y": 1250,
+       "w": 560,
+       "title": "GAS RECEIPTS",
+       "lines": [
+        "Colorado, 1975",
+        "Grand Junction:",
+        "same day a woman",
+        "went missing"
+       ],
+       "rot": -0.7,
+       "at": null
+      },
+      {
+       "id": "ev_hair",
+       "k": "card",
+       "x": 3290,
+       "y": 1250,
+       "w": 500,
+       "title": "FBI LAB · HAIRS",
+       "lines": [
+        "from the VW:",
+        "Caryn Campbell",
+        "Melissa Smith",
+        "Carol DaRonch"
+       ],
+       "rot": 0.7,
+       "stamp": {
+        "t": "MATCH",
+        "at": null,
+        "col": null
+       },
+       "at": null
+      },
+      {
+       "id": "p_pitk",
+       "k": "photo",
+       "x": 1200,
+       "y": 920,
+       "w": 440,
+       "cap": "JUNE 7, 1977: WINDOW",
+       "rot": 2.1,
+       "at": null,
+       "src": "img/bundy_pitkin.jpg",
+       "iw": 3072,
+       "ih": 2304
+      },
+      {
+       "id": "n_ceil",
+       "k": "note",
+       "x": 1200,
+       "y": 1420,
+       "w": 300,
+       "lines": [
+        "DEC. 30, 1977: THE CEILING"
+       ],
+       "pin": "none",
+       "size": 0.12,
+       "rot": -1.4,
+       "at": null
+      },
+      {
+       "id": "ch_days",
+       "k": "chart",
+       "x": 2000,
+       "y": 1530,
+       "w": 660,
+       "title": "DAYS UNTIL CAUGHT",
+       "bars": [
+        [
+         "Utah, 1975",
+         398
+        ],
+        [
+         "Aspen escape",
+         6
+        ],
+        [
+         "Glenwood escape",
+         47,
+         true
+        ]
+       ],
+       "unit": " d",
+       "rot": -0.6,
+       "at": null
+      },
+      {
+       "id": "c_fl",
+       "k": "card",
+       "x": 2700,
+       "y": 330,
+       "w": 580,
+       "title": "FLORIDA 1978",
+       "lines": [
+        "MARGARET BOWMAN, 21",
+        "LISA LEVY, 20",
+        "KIMBERLY LEACH, 12",
+        "Jan.-Feb. 1978"
+       ],
+       "rot": -1.4,
+       "at": null
+      },
+      {
+       "id": "p_pens",
+       "k": "polaroid",
+       "x": 3320,
+       "y": 360,
+       "w": 300,
+       "cap": "PENSACOLA, FEB. 15",
+       "rot": -0.7,
+       "at": null,
+       "src": "img/bundy_pensamug.jpg",
+       "iw": 200,
+       "ih": 252
+      },
+      {
+       "id": "ev_bite",
+       "k": "card",
+       "x": 3290,
+       "y": 1640,
+       "w": 500,
+       "title": "BITE MARK",
+       "lines": [
+        "Chi Omega, Jan. 15",
+        "matched to casts",
+        "of Bundy's teeth"
+       ],
+       "rot": 2.1,
+       "stamp": {
+        "t": "MATCH",
+        "at": null,
+        "col": null
+       },
+       "at": null
+      },
+      {
+       "id": "tl",
+       "k": "strip",
+       "x": 1800,
+       "y": 1880,
+       "w": 3200,
+       "marks": [
+        [
+         "JUL 1974",
+         "Sammamish"
+        ],
+        [
+         "NOV 1974",
+         "DaRonch"
+        ],
+        [
+         "AUG 1975",
+         "Hayward"
+        ],
+        [
+         "JUN 1977",
+         "Window"
+        ],
+        [
+         "DEC 1977",
+         "Ceiling"
+        ],
+        [
+         "JAN 1978",
+         "Chi Omega"
+        ],
+        [
+         "FEB 1978",
+         "Pensacola"
+        ]
+       ],
+       "focus": 6,
+       "rot": 0,
+       "pin": "white",
+       "at": 0.35
+      }
+     ],
+     "strings": [
+      {
+       "a": "c_wa",
+       "b": "p_ted",
+       "at": null
+      },
+      {
+       "a": "p_ted",
+       "b": "p_vw",
+       "at": null
+      },
+      {
+       "a": "p_ted",
+       "b": "n_tips",
+       "at": null
+      },
+      {
+       "a": "c_ut",
+       "b": "p_vw",
+       "at": null
+      },
+      {
+       "a": "p_bundy",
+       "b": "ev_kit",
+       "at": null
+      },
+      {
+       "a": "p_bundy",
+       "b": "p_vw",
+       "at": null
+      },
+      {
+       "a": "ev_line",
+       "b": "p_bundy",
+       "at": null
+      },
+      {
+       "a": "ev_line",
+       "b": "c_ut",
+       "at": null
+      },
+      {
+       "a": "ev_gas",
+       "b": "p_bundy",
+       "at": null
+      },
+      {
+       "a": "ev_gas",
+       "b": "c_co",
+       "at": null
+      },
+      {
+       "a": "ev_hair",
+       "b": "p_bundy",
+       "at": null
+      },
+      {
+       "a": "p_pitk",
+       "b": "c_co",
+       "at": null
+      },
+      {
+       "a": "n_ceil",
+       "b": "p_pitk",
+       "at": null
+      },
+      {
+       "a": "c_fl",
+       "b": "p_bundy",
+       "at": null
+      },
+      {
+       "a": "p_pens",
+       "b": "c_fl",
+       "at": null
+      },
+      {
+       "a": "ev_bite",
+       "b": "p_bundy",
+       "at": null
+      },
+      {
+       "a": "ev_bite",
+       "b": "c_fl",
+       "at": null
+      }
+     ],
+     "cam": [
+      [
+       1800,
+       1280,
+       0.75
+      ],
+      [
+       1800,
+       1000,
+       0.53
+      ]
+     ],
+     "w": 1,
+     "sfx": [
+      {
+       "src": "pin",
+       "vol": 0.45,
+       "at": 0.6
+      }
+     ],
+     "clue": {
+      "n": 8,
+      "of": 8,
+      "at": null,
+      "label": null
+     }
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e15b",
+   "text": "In 1974, the name Ted Bundy was a card in a box in Seattle. The detectives in Utah had their own box, and so did Colorado. It took a patrolman's hunch, a lineup, a computer cross-check and a meeting in Aspen to put the boxes together.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "bundy_lake1",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.12,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "cool",
+     "credit": "Lake Sammamish State Park · Mggkitsap, CC BY 3.0"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e16",
+   "text": "It wasn't. The name sat in a file for a year. Two jails couldn't hold him. What stopped Ted Bundy, both times, wasn't the wall. It was a patrolman, at night, who thought a Volkswagen didn't look right.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "bundy_vw1",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.3,
+       0.5,
+       0.55
+      ]
+     ],
+     "w": 1,
+     "grade": "night",
+     "credit": "Bundy's 1968 VW Beetle, on museum display · DCTWINKIE5500, CC BY-SA 2.0"
+    }
+   ],
+   "tail": 2.5
+  },
+  {
+   "t": "hold",
+   "dur": 9.0,
+   "shots": [
+    {
+     "k": "end",
+     "lines": [
+      "CAUGHT · CASE FILE 01",
+      "Sources: court and police records as reported; FBI Ten Most Wanted #360; Salt Lake Tribune; Deseret News; Wikipedia and its cited sources",
+      "Photographs: Florida Department of Corrections, FBI, Pensacola Police, State Archives of Florida (public domain) and Wikimedia Commons contributors",
+      "Music: Kevin MacLeod (incompetech.com), CC BY 3.0 · Every fact is sourced in the description"
+     ]
+    }
+   ],
+   "id": "end"
+  },
+  {
+   "t": "hold",
+   "dur": 6.0,
+   "shots": [
+    {
+     "k": "brand",
+     "sub": "Secret cases. Hidden truths.",
+     "sfx": [
+      {
+       "src": "boom1_far",
+       "vol": 0.35,
+       "at": 0.3
+      }
+     ]
+    }
+   ],
+   "id": "brand"
+  }
+ ],
+ "music": [
+  {
+   "at": "open",
+   "until": "o05",
+   "src": "mu_drone_d",
+   "vol": 0.45,
+   "fin": 20
+  },
+  {
+   "at": "o05",
+   "until": "ccb",
+   "src": "mu_gathering_darkness",
+   "vol": 0.28,
+   "fin": 20
+  },
+  {
+   "at": "ccb",
+   "until": "ch1",
+   "src": "mu_lightless_dawn",
+   "vol": 0.5,
+   "fin": 10
+  },
+  {
+   "at": "a01",
+   "until": "a07",
+   "src": "mu_interloper",
+   "vol": 0.25
+  },
+  {
+   "at": "a07",
+   "until": "ch2",
+   "src": "mu_echoes_of_time",
+   "vol": 0.24
+  },
+  {
+   "at": "b01",
+   "until": "b08",
+   "src": "mu_dark_walk",
+   "vol": 0.24
+  },
+  {
+   "at": "b09",
+   "until": "ch3",
+   "src": "mu_long_note_two",
+   "vol": 0.25
+  },
+  {
+   "at": "c01",
+   "until": "c07",
+   "src": "mu_ossuary_air",
+   "vol": 0.24
+  },
+  {
+   "at": "c08",
+   "until": "ch4",
+   "src": "mu_long_note_three",
+   "vol": 0.25
+  },
+  {
+   "at": "d01",
+   "until": "d08",
+   "src": "mu_phantom_from_space",
+   "vol": 0.24
+  },
+  {
+   "at": "d08",
+   "until": "ch5",
+   "src": "mu_static_motion",
+   "vol": 0.24
+  },
+  {
+   "at": "e01",
+   "until": "e06",
+   "src": "mu_unseen_horrors",
+   "vol": 0.22
+  },
+  {
+   "at": "e07",
+   "until": "e13",
+   "src": "mu_dark_fog",
+   "vol": 0.22
+  },
+  {
+   "at": "e13",
+   "until": "brand",
+   "src": "mu_heartbreaking",
+   "vol": 0.3,
+   "uoff": 5
+  }
+ ],
+ "sfx": [
+  {
+   "at": "o02",
+   "src": "subhum",
+   "vol": 0.22
+  },
+  {
+   "at": "b06",
+   "src": "night",
+   "vol": 0.25
+  },
+  {
+   "at": "d07",
+   "src": "subhum",
+   "vol": 0.22
+  },
+  {
+   "at": "e05",
+   "src": "night",
+   "vol": 0.22
+  }
+ ],
+ "voice": {
+  "ref": "fd176117735446968cca7911ee4da42b",
+  "speed": 1.0,
+  "name": "DEEP STORY (fish.audio library voice)"
+ },
+ "credits": {}
+}

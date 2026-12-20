@@ -1,0 +1,4299 @@
+{
+ "id": "hanssen",
+ "title": "THE MOLE",
+ "voice": {
+  "ref": "fd176117735446968cca7911ee4da42b",
+  "speed": 1.0,
+  "name": "DEEP STORY (fish.audio library voice)"
+ },
+ "seq": [
+  {
+   "t": "hold",
+   "dur": 3.4,
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "SUNDAY, FEBRUARY 18, 2001",
+      "VIENNA, VIRGINIA"
+     ],
+     "w": 1
+    }
+   ],
+   "id": "open",
+   "chapter": "Cold open"
+  },
+  {
+   "t": "vo",
+   "id": "h01",
+   "text": "A Sunday evening in February, in the suburbs west of Washington. A man in a dark coat parks his car on a quiet residential street, and walks into a small park.",
+   "shots": [
+    {
+     "k": "clip",
+     "v": "hanssen_v_winter",
+     "ss": 4.0,
+     "w": 1,
+     "label": "Representative footage",
+     "grade": "night",
+     "rate": 0.8,
+     "credit": "Bureau of Land Management"
+    },
+    {
+     "k": "photo",
+     "img": "hanssen_foxsign",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.45,
+       0.48
+      ]
+     ],
+     "w": 1,
+     "grade": "night",
+     "credit": "FBI · Foxstone Park sign",
+     "loc": "Foxstone Park · Vienna, Virginia"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "h02",
+   "text": "He's fifty-six years old. He knows this path well. It leads down through the trees to a little wooden footbridge over a creek.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "hanssen_ellis",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.18,
+       0.45,
+       0.55
+      ]
+     ],
+     "w": 1,
+     "grade": "night",
+     "credit": "FBI"
+    },
+    {
+     "k": "map",
+     "cam": [
+      [
+       -77.2,
+       38.9,
+       5200
+      ],
+      [
+       -77.2462,
+       38.9155,
+       8000
+      ]
+     ],
+     "w": 1,
+     "geo": "nova",
+     "relief": false,
+     "kx": 0.78,
+     "pins": [
+      {
+       "ll": [
+        -77.2462,
+        38.9155
+       ],
+       "name": "Foxstone Park",
+       "at": 0.2,
+       "red": true
+      },
+      {
+       "ll": [
+        -77.2653,
+        38.9012
+       ],
+       "name": "Vienna",
+       "at": 0.4,
+       "side": "l"
+      }
+     ],
+     "sfx": "whoosh",
+     "water": "nova_water"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "h03",
+   "text": "Under the bridge, in the dark, he leaves a package. A plastic trash bag, taped shut, inside a second trash bag. Inside are secrets of the United States government.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "hanssen_package",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.25,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "fit": "print",
+     "credit": "FBI · the package, February 18, 2001"
+    },
+    {
+     "k": "photo",
+     "img": "hanssen_ellis",
+     "kb": [
+      [
+       1.5,
+       0.45,
+       0.62
+      ],
+      [
+       1.75,
+       0.45,
+       0.65
+      ]
+     ],
+     "w": 1,
+     "grade": "night",
+     "credit": "FBI"
+    }
+   ],
+   "tail": 0.8
+  },
+  {
+   "t": "vo",
+   "id": "h04",
+   "text": "Then he walks back up the path, toward his car.",
+   "shots": [
+    {
+     "k": "clip",
+     "v": "hanssen_v_winter",
+     "ss": 2.0,
+     "w": 1,
+     "label": "Representative footage",
+     "grade": "night",
+     "rate": 0.7,
+     "credit": "Bureau of Land Management"
+    }
+   ],
+   "tail": 1.2
+  },
+  {
+   "t": "hold",
+   "dur": 2.2,
+   "shots": [
+    {
+     "k": "black",
+     "sfx": {
+      "src": "boom1_far",
+      "vol": 0.5
+     }
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "h05",
+   "text": "The man is Robert Philip Hanssen. For twenty-five years he has been a special agent of the F.B.I. For most of them, he worked in counterintelligence. His job, on paper, was to catch Soviet spies.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "hanssen_portrait",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.35
+      ],
+      [
+       1.12,
+       0.5,
+       0.3
+      ]
+     ],
+     "w": 1,
+     "fit": "print",
+     "credit": "FBI",
+     "lt": [
+      "Robert Philip Hanssen",
+      "FBI Special Agent, 1976–2001"
+     ]
+    },
+    {
+     "k": "photo",
+     "img": "hanssen_hq1",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.18,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "cool",
+     "credit": "FBI Headquarters · ajay_suresh, CC BY 2.0"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "h06",
+   "text": "For more than twenty years, on and off, he had been one. He sold Moscow the names of men who were spying for America. At least three of them were executed.",
+   "shots": [
+    {
+     "k": "stat",
+     "sub": "human sources executed after he betrayed them",
+     "w": 1,
+     "big": "3",
+     "srcl": "DOJ Inspector General, 2003",
+     "red": true
+    },
+    {
+     "k": "photo",
+     "img": "hanssen_moscow",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.48,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "cool",
+     "credit": "Lubyanka, Moscow · Perituss, CC0"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "h07",
+   "text": "In all that time, the Russians never learned his name. They never saw his face. They knew him only by a letter of the alphabet. And a fake name he signed at the bottom of his letters.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "hanssen_affpdf@1",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.35
+      ],
+      [
+       1.6,
+       0.3,
+       0.3
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.115,
+        0.263,
+        0.37,
+        0.286
+       ],
+       "at": 0.25,
+       "d": 0.3
+      },
+      {
+       "r": [
+        0.255,
+        0.295,
+        0.405,
+        0.318
+       ],
+       "at": 0.55,
+       "d": 0.3
+      }
+     ],
+     "w": 1,
+     "credit": "FBI affidavit · U.S. v. Hanssen, Feb. 2001",
+     "sfx": "page"
+    },
+    {
+     "k": "type",
+     "lines": [
+      "\"B\"",
+      "a.k.a. RAMON GARCIA"
+     ],
+     "w": 1
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "h08",
+   "text": "Tonight, for the first time, someone is waiting for him.",
+   "shots": [
+    {
+     "k": "black"
+    },
+    {
+     "k": "clip",
+     "v": "hanssen_v_winter",
+     "ss": 5.0,
+     "w": 1,
+     "label": "Representative footage",
+     "grade": "night",
+     "rate": 0.6,
+     "credit": "Bureau of Land Management"
+    }
+   ],
+   "tail": 1.0
+  },
+  {
+   "t": "hold",
+   "dur": 7.5,
+   "shots": [
+    {
+     "k": "title",
+     "title": "THE MOLE",
+     "sub": "22 years spying from inside the FBI",
+     "sfx": {
+      "src": "boom_hit",
+      "vol": 0.6,
+      "at": 0.3
+     }
+    }
+   ],
+   "id": "title"
+  },
+  {
+   "t": "hold",
+   "id": "ch1",
+   "dur": 5.5,
+   "chapter": "The Volunteer",
+   "shots": [
+    {
+     "k": "card",
+     "kicker": "Chapter One",
+     "title": "The Volunteer",
+     "sfx": [
+      {
+       "src": "boom_hit",
+       "vol": 0.5,
+       "at": 0.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "h09",
+   "text": "October 4th, 1985. Alexandria, Virginia. A Soviet diplomat named Viktor Degtyar opens his mail at home. Degtyar is really an officer of the K.G.B.",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       -77.1,
+       38.85,
+       5200
+      ],
+      [
+       -77.05,
+       38.81,
+       9000
+      ]
+     ],
+     "w": 1,
+     "geo": "nova",
+     "relief": false,
+     "kx": 0.78,
+     "pins": [
+      {
+       "ll": [
+        -77.0469,
+        38.8048
+       ],
+       "name": "Alexandria",
+       "sub": "October 4, 1985",
+       "at": 0.3,
+       "red": true
+      },
+      {
+       "ll": [
+        -77.0249,
+        38.8947
+       ],
+       "name": "Washington",
+       "at": 0.1
+      }
+     ],
+     "sfx": "whoosh",
+     "water": "nova_water"
+    },
+    {
+     "k": "photo",
+     "img": "hanssen_embassy",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "credit": "1125 16th Street NW · AgnosticPreachersKid, CC BY-SA 3.0",
+     "loc": "Soviet Embassy, Washington (1985)"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "h10",
+   "text": "Inside one envelope is a second envelope. On it, typed in capitals: Do not open. Take this envelope unopened to Victor I. Cherkashin. Cherkashin ran counterintelligence for the K.G.B. in Washington.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "hanssen_affpdf@23",
+     "kb": [
+      [
+       1.2,
+       0.45,
+       0.7
+      ],
+      [
+       1.6,
+       0.42,
+       0.76
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.341,
+        0.763,
+        0.95,
+        0.782
+       ],
+       "at": 0.3,
+       "d": 0.3
+      }
+     ],
+     "w": 1,
+     "credit": "FBI affidavit · U.S. v. Hanssen, Feb. 2001",
+     "sfx": "page"
+    },
+    {
+     "k": "doc",
+     "head": [
+      "[inner envelope]"
+     ],
+     "lines": [
+      "DO NOT OPEN.",
+      "TAKE THIS ENVELOPE UNOPENED",
+      "TO VICTOR I. CHERKASHIN."
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "line": 2,
+       "at": 0.3,
+       "d": 0.3
+      }
+     ],
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.4
+      ],
+      [
+       1.2,
+       0.5,
+       0.4
+      ]
+     ],
+     "credit": "Text as quoted in the FBI affidavit · U.S. v. Hanssen, Feb. 2001"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "h11",
+   "text": "The letter inside isn't signed. It says: Soon, I will send a box of documents. They are from certain of the most sensitive and highly compartmented projects of the U.S. intelligence community. I believe they are sufficient to justify a one hundred thousand dollar payment to me.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "hanssen_affpdf@24",
+     "kb": [
+      [
+       1.4,
+       0.45,
+       0.18
+      ],
+      [
+       1.7,
+       0.45,
+       0.22
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.235,
+        0.169,
+        0.88,
+        0.188
+       ],
+       "at": 0.05,
+       "d": 0.3
+      }
+     ],
+     "w": 1,
+     "credit": "FBI affidavit · U.S. v. Hanssen, Feb. 2001",
+     "sfx": "page"
+    },
+    {
+     "k": "doc",
+     "img": "hanssen_affpdf@24",
+     "kb": [
+      [
+       1.7,
+       0.5,
+       0.31
+      ],
+      [
+       1.9,
+       0.5,
+       0.32
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.12,
+        0.313,
+        0.659,
+        0.332
+       ],
+       "at": 0.15,
+       "d": 0.4
+      }
+     ],
+     "w": 1,
+     "credit": "FBI affidavit · U.S. v. Hanssen, Feb. 2001",
+     "sfx": "page"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "h12",
+   "text": "Then the writer gives away three names. Boris Yuzhin. Sergey Motorin. Valeriy Martynov. Three K.G.B. officers, he says, who had been secretly recruited by the Americans.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "hanssen_affpdf@24",
+     "kb": [
+      [
+       1.6,
+       0.55,
+       0.38
+      ],
+      [
+       1.9,
+       0.6,
+       0.39
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.612,
+        0.378,
+        0.88,
+        0.397
+       ],
+       "at": 0.1,
+       "d": 0.35
+      },
+      {
+       "r": [
+        0.12,
+        0.397,
+        0.88,
+        0.416
+       ],
+       "at": 0.4,
+       "d": 0.4
+      }
+     ],
+     "w": 1,
+     "credit": "FBI affidavit · U.S. v. Hanssen, Feb. 2001",
+     "sfx": "page"
+    },
+    {
+     "k": "type",
+     "lines": [
+      "BORIS YUZHIN",
+      "SERGEY MOTORIN",
+      "VALERIY MARTYNOV"
+     ],
+     "w": 1,
+     "left": true,
+     "sfx": "tick"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "h13",
+   "text": "It was true. All three were working for the F.B.I. or the C.I.A. And the letter writer knew, because it was his job to know.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "hanssen_hq2",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "cool",
+     "credit": "J. Edgar Hoover Building · Aude, CC BY-SA 3.0"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "h14",
+   "text": "Martynov was ordered home to Moscow that November and arrested on arrival. Motorin was arrested soon after. Both were tried and executed. Yuzhin was sentenced to fifteen years.",
+   "shots": [
+    {
+     "k": "clip",
+     "v": "hanssen_v_redsq",
+     "ss": 30.0,
+     "w": 1,
+     "label": "Representative footage",
+     "credit": "Reagan Library, CC BY 3.0 · Moscow, 1988",
+     "grade": "archive"
+    },
+    {
+     "k": "timeline",
+     "items": [
+      [
+       "1985",
+       "Martynov · arrested in Moscow"
+      ],
+      [
+       "1986",
+       "Yuzhin · 15 years"
+      ],
+      [
+       "1987",
+       "Motorin · executed"
+      ]
+     ],
+     "focus": 2
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "h15",
+   "text": "He wasn't the first to betray them. A C.I.A. officer named Aldrich Ames had already sold the same three names that June. But this man gave them up anyway. The F.B.I. later concluded he did it, quote, in order to enhance his own security.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "hanssen_ames",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.35
+      ],
+      [
+       1.1,
+       0.5,
+       0.3
+      ]
+     ],
+     "w": 1,
+     "fit": "print",
+     "credit": "FBI",
+     "lt": [
+      "Aldrich Ames",
+      "CIA officer · spied for Moscow from 1985"
+     ]
+    },
+    {
+     "k": "doc",
+     "img": "hanssen_affpdf@6",
+     "kb": [
+      [
+       1.5,
+       0.5,
+       0.66
+      ],
+      [
+       1.75,
+       0.5,
+       0.7
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.5,
+        0.697,
+        0.8,
+        0.752
+       ],
+       "at": 0.3,
+       "d": 0.4
+      }
+     ],
+     "w": 1,
+     "credit": "FBI affidavit · U.S. v. Hanssen, Feb. 2001",
+     "sfx": "page"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "h16",
+   "text": "He ended with a detail that would make every message harder to trace. I will add six, you subtract six, from stated months, days and times. Every date he wrote would be wrong on purpose.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "hanssen_affpdf@24",
+     "kb": [
+      [
+       1.6,
+       0.5,
+       0.68
+      ],
+      [
+       1.9,
+       0.55,
+       0.69
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.565,
+        0.683,
+        0.88,
+        0.702
+       ],
+       "at": 0.1,
+       "d": 0.35
+      },
+      {
+       "r": [
+        0.12,
+        0.702,
+        0.7,
+        0.721
+       ],
+       "at": 0.4,
+       "d": 0.3
+      }
+     ],
+     "w": 1,
+     "credit": "FBI affidavit · U.S. v. Hanssen, Feb. 2001",
+     "sfx": "page"
+    },
+    {
+     "k": "type",
+     "lines": [
+      "OCTOBER 1  →  APRIL 7",
+      "+6 MONTHS · +6 DAYS"
+     ],
+     "w": 1,
+     "sfx": "tick"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "h17",
+   "text": "My identity and actual position in the community, he wrote, must be left unstated. The K.G.B. never found out who he was. They gave him a code name of a single letter. B.",
+   "shots": [
+    {
+     "k": "doc",
+     "head": [
+      "LETTER FROM \"B\" · POSTMARKED OCTOBER 1, 1985"
+     ],
+     "lines": [
+      "MY IDENTITY AND ACTUAL POSITION IN THE COMMUNITY MUST BE LEFT UNSTATED TO ENSURE MY SECURITY.",
+      "I AM OPEN TO COMMO SUGGESTIONS BUT WANT NO SPECIALIZED TRADECRAFT."
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "line": 0,
+       "at": 0.15,
+       "d": 0.4
+      }
+     ],
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.3
+      ],
+      [
+       1.25,
+       0.5,
+       0.3
+      ]
+     ],
+     "credit": "Text as quoted in the FBI affidavit · U.S. v. Hanssen, Feb. 2001"
+    },
+    {
+     "k": "type",
+     "lines": [
+      "\"B\""
+     ],
+     "w": 1
+    }
+   ],
+   "tail": 1.0
+  },
+  {
+   "t": "vo",
+   "id": "h18",
+   "text": "So who was B? To answer that, the story has to go back to Chicago.",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       -82,
+       40.5,
+       95
+      ],
+      [
+       -87.6,
+       41.9,
+       260
+      ]
+     ],
+     "w": 1,
+     "geo": "usa",
+     "relief": false,
+     "kx": 0.8,
+     "pins": [
+      {
+       "ll": [
+        -87.63,
+        41.88
+       ],
+       "name": "Chicago",
+       "at": 0.5,
+       "red": true
+      }
+     ],
+     "sfx": "whoosh"
+    }
+   ],
+   "tail": 0.6
+  },
+  {
+   "t": "vo",
+   "id": "h19",
+   "text": "Robert Hanssen was born there in 1944, an only child. His father was a lieutenant in the Chicago police. According to the Justice Department's later review, he emotionally abused his son throughout his life.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "hanssen_yearbook",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.45
+      ],
+      [
+       1.12,
+       0.5,
+       0.4
+      ]
+     ],
+     "w": 1,
+     "fit": "print",
+     "grade": "bw",
+     "credit": "William Howard Taft High School yearbook, 1962",
+     "loc": "Chicago · 1962"
+    },
+    {
+     "k": "doc",
+     "img": "hanssen_oigpdf@12",
+     "kb": [
+      [
+       1.4,
+       0.5,
+       0.3
+      ],
+      [
+       1.6,
+       0.5,
+       0.32
+      ]
+     ],
+     "hl": [],
+     "w": 1,
+     "credit": "DOJ Inspector General review · Aug. 2003",
+     "sfx": "page"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "h20",
+   "text": "He was clever. A chemistry degree. Two years of dental school. An M.B.A. He studied Russian in college. As a boy he loved James Bond, and as an adult he collected the trappings of the trade: a Walther pistol, a Leica camera.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "B.A. CHEMISTRY · 1966",
+      "DENTAL SCHOOL · 1966–68",
+      "M.B.A. · 1971 · RUSSIAN IN COLLEGE"
+     ],
+     "w": 1,
+     "left": true
+    },
+    {
+     "k": "doc",
+     "img": "hanssen_affpdf@10",
+     "kb": [
+      [
+       1.5,
+       0.5,
+       0.35
+      ],
+      [
+       1.7,
+       0.5,
+       0.38
+      ]
+     ],
+     "hl": [],
+     "w": 1,
+     "credit": "FBI affidavit · U.S. v. Hanssen, Feb. 2001",
+     "sfx": "page"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "h21",
+   "text": "On January twelfth, 1976, he swore an oath to support and defend the Constitution of the United States, against all enemies, foreign and domestic. He was a special agent of the F.B.I.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "hanssen_affpdf@18",
+     "kb": [
+      [
+       1.5,
+       0.45,
+       0.4
+      ],
+      [
+       1.75,
+       0.45,
+       0.42
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.318,
+        0.41,
+        0.88,
+        0.429
+       ],
+       "at": 0.15,
+       "d": 0.4
+      }
+     ],
+     "w": 1,
+     "credit": "FBI affidavit · U.S. v. Hanssen, Feb. 2001",
+     "sfx": "page"
+    },
+    {
+     "k": "photo",
+     "img": "hanssen_hq1",
+     "kb": [
+      [
+       1.2,
+       0.5,
+       0.4
+      ],
+      [
+       1.35,
+       0.5,
+       0.35
+      ]
+     ],
+     "w": 1,
+     "grade": "cool",
+     "credit": "ajay_suresh, CC BY 2.0"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "h22",
+   "text": "Three years later, in New York, he was moved onto a counterintelligence squad. Eight months after that, in November 1979, he walked a package over to an officer of Soviet military intelligence, the G.R.U., at a Soviet trade office. He said he was an F.B.I. agent.",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       -80,
+       40.5,
+       120
+      ],
+      [
+       -74.0,
+       40.7,
+       380
+      ]
+     ],
+     "w": 1,
+     "geo": "usa",
+     "relief": false,
+     "kx": 0.8,
+     "pins": [
+      {
+       "ll": [
+        -74.0,
+        40.71
+       ],
+       "name": "New York",
+       "sub": "November 1979",
+       "at": 0.4,
+       "red": true
+      }
+     ],
+     "sfx": "whoosh"
+    },
+    {
+     "k": "clip",
+     "v": "hanssen_v_fbi_b",
+     "ss": 0.0,
+     "w": 1,
+     "label": "Representative footage",
+     "credit": "FBI Day 1983 · National Archives",
+     "grade": "archive"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "h23",
+   "text": "Over the next year and a half the G.R.U. paid him at least twenty-one thousand dollars. The most important thing he gave them, the Inspector General found, was the identity of a long-time F.B.I. source inside the G.R.U. itself.",
+   "shots": [
+    {
+     "k": "stat",
+     "sub": "paid by Soviet military intelligence, 1979–81",
+     "w": 1,
+     "n": 21000,
+     "pre": "$",
+     "srcl": "DOJ Inspector General, 2003"
+    },
+    {
+     "k": "doc",
+     "img": "hanssen_oigpdf@12",
+     "kb": [
+      [
+       1.3,
+       0.5,
+       0.2
+      ],
+      [
+       1.5,
+       0.5,
+       0.22
+      ]
+     ],
+     "hl": [],
+     "w": 1,
+     "credit": "DOJ Inspector General review · Aug. 2003",
+     "sfx": "page"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "h24",
+   "text": "In the spring of 1981, his wife Bonnie walked into the basement and found him reading a G.R.U. message. He told her only part of it. He later said he confessed to a priest, who told him to give the money away. He gave it, in thousand-dollar donations, to Mother Teresa's order.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "hanssen_oigpdf@12",
+     "kb": [
+      [
+       1.6,
+       0.4,
+       0.13
+      ],
+      [
+       1.8,
+       0.4,
+       0.16
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.199,
+        0.112,
+        0.84,
+        0.131
+       ],
+       "at": 0.05,
+       "d": 0.3
+      }
+     ],
+     "w": 1,
+     "credit": "DOJ Inspector General review · Aug. 2003",
+     "sfx": "page"
+    },
+    {
+     "k": "quote",
+     "text": "...his wife Bonnie inadvertently discovered him reviewing a GRU communication in the basement of their home.",
+     "who": "DOJ Inspector General, 2003",
+     "w": 1,
+     "size": 54
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "h25",
+   "text": "And for four years, he stopped. Then, in the autumn of 1985, newly posted back to New York as a squad supervisor, he wrote to the K.G.B.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "1981 · STOPS",
+      "1985 · WRITES TO THE KGB"
+     ],
+     "w": 1,
+     "left": true
+    }
+   ],
+   "tail": 1.0
+  },
+  {
+   "t": "hold",
+   "id": "ch2",
+   "dur": 5.5,
+   "chapter": "Ramon Garcia",
+   "shots": [
+    {
+     "k": "card",
+     "kicker": "Chapter Two",
+     "title": "Ramon Garcia",
+     "sfx": [
+      {
+       "src": "boom_hit",
+       "vol": 0.5,
+       "at": 0.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "h26",
+   "text": "From the very beginning, B set the rules. He chose the place: a park in Vienna, Virginia. Under the corner of a wooden footbridge, he told them. Use a green or brown plastic trash bag, and trash to cover a waterproofed package.",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       -77.16,
+       38.88,
+       5200
+      ],
+      [
+       -77.2697,
+       38.892,
+       8000
+      ]
+     ],
+     "w": 1.3,
+     "geo": "nova",
+     "relief": false,
+     "kx": 0.78,
+     "pins": [
+      {
+       "ll": [
+        -77.2697,
+        38.8839
+       ],
+       "name": "Nottoway Park",
+       "sub": "drop site \"PARK\"",
+       "at": 0.45,
+       "red": true
+      },
+      {
+       "ll": [
+        -77.0249,
+        38.8947
+       ],
+       "name": "FBI HQ",
+       "at": 0.05
+      },
+      {
+       "ll": [
+        -77.2653,
+        38.9012
+       ],
+       "name": "Vienna",
+       "at": 0.3,
+       "side": "l"
+      }
+     ],
+     "sfx": "whoosh",
+     "water": "nova_water"
+    },
+    {
+     "k": "doc",
+     "head": [
+      "DROP LOCATION"
+     ],
+     "lines": [
+      "Please leave your package for me under the corner (nearest the street) of the wooden foot bridge located just west of the entrance to Nottoway Park.",
+      "PACKAGE PREPARATION",
+      "Use a green or brown plastic trash bag and trash to cover a waterproofed package."
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "line": 0,
+       "at": 0.1,
+       "d": 0.3
+      },
+      {
+       "line": 2,
+       "at": 0.55,
+       "d": 0.3
+      }
+     ],
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.35
+      ],
+      [
+       1.2,
+       0.5,
+       0.38
+      ]
+     ],
+     "credit": "Text as quoted in the FBI affidavit · U.S. v. Hanssen, Feb. 2001"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "h27",
+   "text": "The signals were strips of white adhesive tape on a pedestrian-crossing sign. A vertical strip meant he was ready. A horizontal strip meant the drop was filled.",
+   "shots": [
+    {
+     "k": "doc",
+     "head": [
+      "SIGNALS"
+     ],
+     "lines": [
+      "My signal to you: One vertical mark of white adhesive tape meaning I am ready to receive your package.",
+      "Your signal to me: One horizontal mark of white adhesive tape meaning drop filled.",
+      "(Remove old tape before leaving signal.)"
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "line": 0,
+       "at": 0.1,
+       "d": 0.3
+      },
+      {
+       "line": 1,
+       "at": 0.5,
+       "d": 0.3
+      }
+     ],
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.3
+      ],
+      [
+       1.2,
+       0.5,
+       0.32
+      ]
+     ],
+     "credit": "Text as quoted in the FBI affidavit · U.S. v. Hanssen, Feb. 2001"
+    },
+    {
+     "k": "photo",
+     "img": "hanssen_lewispole",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "credit": "FBI · a signal site used later in the case"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "h28",
+   "text": "On November second, 1985, the K.G.B. left fifty thousand dollars under the bridge. B wrote back. As far as the funds are concerned, he said, I have little need or utility for more than the hundred thousand. Perhaps some diamonds, as security to my children. And then: Eventually, I would appreciate an escape plan. Nothing lasts forever.",
+   "shots": [
+    {
+     "k": "stat",
+     "sub": "left under the bridge, November 2, 1985",
+     "w": 1,
+     "n": 50000,
+     "pre": "$",
+     "srcl": "FBI affidavit"
+    },
+    {
+     "k": "doc",
+     "img": "hanssen_affpdf@29",
+     "kb": [
+      [
+       1.6,
+       0.45,
+       0.72
+      ],
+      [
+       1.85,
+       0.5,
+       0.75
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.12,
+        0.7,
+        0.88,
+        0.76
+       ],
+       "at": 0.15,
+       "d": 0.4
+      },
+      {
+       "r": [
+        0.341,
+        0.779,
+        0.765,
+        0.798
+       ],
+       "at": 0.7,
+       "d": 0.25
+      }
+     ],
+     "w": 1.5,
+     "credit": "FBI affidavit · U.S. v. Hanssen, Feb. 2001",
+     "sfx": "page"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "h29",
+   "text": "He signed himself Ramon. On the envelopes, the return address read: Ramon Garcia.",
+   "shots": [
+    {
+     "k": "doc",
+     "head": [
+      "[return address on envelope]"
+     ],
+     "lines": [
+      "Ramon Garcia",
+      "125 Main St",
+      "Falls Church VA"
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "line": 0,
+       "at": 0.2,
+       "d": 0.3
+      }
+     ],
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.3
+      ],
+      [
+       1.3,
+       0.5,
+       0.25
+      ]
+     ],
+     "credit": "As quoted in the FBI affidavit · U.S. v. Hanssen, Feb. 2001"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "h30",
+   "text": "In the summer of 1986, wanting to talk, he asked the K.G.B. to run a classified ad in The Washington Times. For sale: Dodge Diplomat, 1971, needs engine work, one thousand dollars. It ran for five days in July.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "DODGE - '71, DIPLOMAT,",
+      "NEEDS ENGINE WORK, $1000."
+     ],
+     "w": 1,
+     "sfx": "tick"
+    },
+    {
+     "k": "doc",
+     "img": "hanssen_affpdf@31",
+     "kb": [
+      [
+       1.6,
+       0.4,
+       0.28
+      ],
+      [
+       1.85,
+       0.4,
+       0.3
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.188,
+        0.281,
+        0.88,
+        0.3
+       ],
+       "at": 0.2,
+       "d": 0.3
+      }
+     ],
+     "w": 1,
+     "credit": "FBI affidavit · U.S. v. Hanssen, Feb. 2001",
+     "sfx": "page"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "h31",
+   "text": "On August eighteenth, 1986, he called a pay phone in Fairfax County, where a K.G.B. officer named Aleksandr Fefelov was waiting. Part of the call was recorded. The K.G.B. had left his package under the wrong corner of the bridge. Fefelov apologized in code.",
+   "shots": [
+    {
+     "k": "doc",
+     "head": [
+      "RECORDED TELEPHONE CALL · AUGUST 18, 1986",
+      "as transcribed in the FBI affidavit"
+     ],
+     "lines": [
+      "FEFELOV: ...I prepared all the papers and I left them on the same table. You didn't find them because I put them in another corner of the table.",
+      "\"B\": I see.",
+      "FEFELOV: You shouldn't worry, everything is okay. The papers are with me now.",
+      "\"B\": Good."
+     ],
+     "w": 1.4,
+     "sfx": "page",
+     "hl": [
+      {
+       "line": 0,
+       "at": 0.35,
+       "d": 0.35
+      }
+     ],
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.35
+      ],
+      [
+       1.25,
+       0.5,
+       0.35
+      ]
+     ],
+     "credit": "Text as quoted in the FBI affidavit · U.S. v. Hanssen, Feb. 2001"
+    },
+    {
+     "k": "photo",
+     "img": "hanssen_cards",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.25,
+       0.45,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "credit": "FBI · Hanssen's business cards, chalk and thumbtacks"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "h32",
+   "text": "When Fefelov gave him a date, the line went quiet. On the tape, B can be heard whispering to himself. Six. Six. Doing his own arithmetic.",
+   "shots": [
+    {
+     "k": "doc",
+     "head": [
+      "RECORDED TELEPHONE CALL · AUGUST 18, 1986"
+     ],
+     "lines": [
+      "FEFELOV: Thirteenth. One p.m.",
+      "\"B\": Let me see if I can do that. Hold on.",
+      "[pause]",
+      "\"B\": [whispering] Six .... Six ....",
+      "\"B\": That should be fine."
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "line": 3,
+       "at": 0.45,
+       "d": 0.3
+      }
+     ],
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.45
+      ],
+      [
+       1.3,
+       0.5,
+       0.5
+      ]
+     ],
+     "credit": "Text as quoted in the FBI affidavit · U.S. v. Hanssen, Feb. 2001"
+    }
+   ],
+   "tail": 0.8
+  },
+  {
+   "t": "vo",
+   "id": "h33",
+   "text": "He hung up with two words of Russian. Do svidaniya. Goodbye. Nobody at the F.B.I. would hear that tape until the year 2000.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "hanssen_affpdf@34",
+     "kb": [
+      [
+       1.8,
+       0.4,
+       0.32
+      ],
+      [
+       2.1,
+       0.38,
+       0.33
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.294,
+        0.33,
+        0.435,
+        0.348
+       ],
+       "at": 0.2,
+       "d": 0.25
+      }
+     ],
+     "w": 1,
+     "credit": "FBI affidavit · U.S. v. Hanssen, Feb. 2001",
+     "sfx": "page"
+    }
+   ],
+   "tail": 1.2
+  },
+  {
+   "t": "vo",
+   "id": "h34",
+   "text": "Over the next five years, the bridge in Nottoway Park was used seventeen times. Then came others, each with a code name. AN. BOB. CHARLIE. DORIS. ELLIS. Some of them were a short walk from his own front door.",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       -77.2,
+       38.88,
+       9000
+      ],
+      [
+       -77.2,
+       38.89,
+       11000
+      ]
+     ],
+     "w": 1.3,
+     "geo": "nova",
+     "relief": false,
+     "kx": 0.78,
+     "pins": [
+      {
+       "ll": [
+        -77.2697,
+        38.8839
+       ],
+       "name": "PARK",
+       "sub": "17 times",
+       "at": 0.1,
+       "red": true
+      },
+      {
+       "ll": [
+        -77.2462,
+        38.9155
+       ],
+       "name": "ELLIS",
+       "at": 0.35,
+       "red": true
+      },
+      {
+       "ll": [
+        -77.2653,
+        38.9012
+       ],
+       "name": "Vienna",
+       "at": 0.2,
+       "side": "l"
+      }
+     ],
+     "water": "nova_water"
+    },
+    {
+     "k": "type",
+     "lines": [
+      "PARK · AN · BOB · CHARLIE",
+      "DORIS · ELLIS · FLO · GRACE"
+     ],
+     "w": 1,
+     "sfx": "tick"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "h35",
+   "text": "What he passed was staggering. A single package in July 1988 held more than five hundred and thirty pages. He sent computer diskettes. A C.I.A. study of how the K.G.B. recruited C.I.A. officers. The F.B.I.'s double agent program. Intelligence budgets and plans. A program the affidavit describes only as of enormous value, expense and importance.",
+   "shots": [
+    {
+     "k": "clip",
+     "v": "hanssen_v_floppy",
+     "ss": 6.0,
+     "w": 1,
+     "label": "Representative footage",
+     "credit": "Maximilian Schönherr, CC BY-SA 4.0",
+     "grade": "cool"
+    },
+    {
+     "k": "stat",
+     "sub": "pages in one package · July 18, 1988",
+     "w": 1,
+     "n": 530,
+     "post": "+",
+     "srcl": "FBI affidavit"
+    },
+    {
+     "k": "doc",
+     "img": "hanssen_affpdf@7",
+     "kb": [
+      [
+       1.6,
+       0.5,
+       0.68
+      ],
+      [
+       1.8,
+       0.5,
+       0.7
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.25,
+        0.665,
+        0.88,
+        0.752
+       ],
+       "at": 0.2,
+       "d": 0.4
+      }
+     ],
+     "w": 1,
+     "credit": "FBI affidavit · U.S. v. Hanssen, Feb. 2001",
+     "sfx": "page"
+    }
+   ],
+   "w": 1
+  },
+  {
+   "t": "vo",
+   "id": "h36",
+   "text": "In 1989 he warned the K.G.B. that the F.B.I. was investigating a State Department officer named Felix Bloch. A month later, Bloch got a phone call. The caller said a friend was sick. A contagious disease is suspected. The F.B.I. couldn't take the case any further.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "hanssen_affpdf@52",
+     "kb": [
+      [
+       1.5,
+       0.5,
+       0.85
+      ],
+      [
+       1.75,
+       0.55,
+       0.87
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.529,
+        0.86,
+        0.88,
+        0.878
+       ],
+       "at": 0.2,
+       "d": 0.3
+      }
+     ],
+     "w": 1,
+     "credit": "FBI affidavit · U.S. v. Hanssen, Feb. 2001",
+     "sfx": "page"
+    },
+    {
+     "k": "quote",
+     "text": "...a contagious disease is suspected.",
+     "who": "Recorded call to Felix Bloch · June 22, 1989, as quoted by the FBI",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "h37",
+   "text": "In Moscow, the K.G.B. handed out medals to the officers running B, including the Order of the Red Banner. They still had no idea who he was.",
+   "shots": [
+    {
+     "k": "clip",
+     "v": "hanssen_v_redsq",
+     "ss": 60.0,
+     "w": 1,
+     "label": "Representative footage",
+     "credit": "Reagan Library, CC BY 3.0 · Moscow, 1988",
+     "grade": "archive"
+    },
+    {
+     "k": "doc",
+     "img": "hanssen_affpdf@51",
+     "kb": [
+      [
+       1.6,
+       0.6,
+       0.44
+      ],
+      [
+       1.85,
+       0.6,
+       0.46
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.12,
+        0.442,
+        0.88,
+        0.48
+       ],
+       "at": 0.2,
+       "d": 0.35
+      }
+     ],
+     "w": 1,
+     "credit": "FBI affidavit · U.S. v. Hanssen, Feb. 2001",
+     "sfx": "page"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "h38",
+   "text": "He wanted it that way. I am much safer if you know little about me, he wrote. Over time, I can cut your losses rather than become one.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "hanssen_affpdf@44",
+     "kb": [
+      [
+       1.6,
+       0.4,
+       0.38
+      ],
+      [
+       1.85,
+       0.42,
+       0.4
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.212,
+        0.378,
+        0.553,
+        0.397
+       ],
+       "at": 0.1,
+       "d": 0.3
+      },
+      {
+       "r": [
+        0.12,
+        0.4,
+        0.88,
+        0.42
+       ],
+       "at": 0.55,
+       "d": 0.3
+      }
+     ],
+     "w": 1,
+     "credit": "FBI affidavit · U.S. v. Hanssen, Feb. 2001",
+     "sfx": "page"
+    },
+    {
+     "k": "quote",
+     "text": "I can cut your losses rather than become one.",
+     "who": "\"B\" to the KGB, 1988 · FBI affidavit",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "h39",
+   "text": "The money added up. Cash, and diamonds. More than six hundred thousand dollars, and an account in Moscow the Russians said was worth eight hundred thousand more.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "hanssen_cash",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.25,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "credit": "FBI · cash left by the SVR, 2001"
+    },
+    {
+     "k": "stat",
+     "sub": "in cash, bank funds and diamonds",
+     "w": 1,
+     "big": "$1.4 million",
+     "size": 140,
+     "srcl": "FBI"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "h40",
+   "text": "He kept as much as a hundred thousand dollars at a time in a gym bag in his bedroom closet. He put some straight into a savings account in his own name, at a bank a block from F.B.I. headquarters.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "hanssen_oigpdf@13",
+     "kb": [
+      [
+       1.6,
+       0.4,
+       0.7
+      ],
+      [
+       1.85,
+       0.4,
+       0.72
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.118,
+        0.701,
+        0.6,
+        0.721
+       ],
+       "at": 0.15,
+       "d": 0.3
+      }
+     ],
+     "w": 1,
+     "credit": "DOJ Inspector General review · Aug. 2003",
+     "sfx": "page"
+    },
+    {
+     "k": "photo",
+     "img": "hanssen_hq2",
+     "kb": [
+      [
+       1.2,
+       0.5,
+       0.6
+      ],
+      [
+       1.35,
+       0.5,
+       0.6
+      ]
+     ],
+     "w": 1,
+     "grade": "cool",
+     "credit": "Aude, CC BY-SA 3.0"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "h41",
+   "text": "To his colleagues, none of this fit. He went to Mass every day. He had six children. He was openly anti-communist. In August 1990, his brother-in-law, also an F.B.I. agent, told a supervisor that Bonnie had found five thousand dollars in cash in a dresser drawer. The supervisor didn't follow up.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "hanssen_oigpdf@14",
+     "kb": [
+      [
+       1.6,
+       0.6,
+       0.13
+      ],
+      [
+       1.85,
+       0.6,
+       0.15
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.661,
+        0.112,
+        0.842,
+        0.131
+       ],
+       "at": 0.55,
+       "d": 0.25
+      }
+     ],
+     "w": 1,
+     "credit": "DOJ Inspector General review · Aug. 2003",
+     "sfx": "page"
+    },
+    {
+     "k": "quote",
+     "text": "...his personal life appeared completely inconsistent with that of a spy... a devout Catholic who attended mass every day...",
+     "who": "DOJ Inspector General, 2003",
+     "w": 1,
+     "size": 52
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "h42",
+   "text": "Then the country he was spying for began to fall apart.",
+   "shots": [
+    {
+     "k": "clip",
+     "v": "hanssen_v_border89",
+     "ss": 10.0,
+     "w": 1,
+     "label": "Representative footage",
+     "credit": "Manfred Krellenberg, CC BY 3.0 · November 1989"
+    },
+    {
+     "k": "clip",
+     "v": "hanssen_v_moscow91",
+     "ss": 20.0,
+     "w": 1,
+     "label": "Representative footage",
+     "credit": "George H.W. Bush Library · Moscow, July 1991"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "h43",
+   "text": "In December 1991, B picked up twelve thousand dollars from a drop site. Days later, the Soviet Union was gone. And B went silent.",
+   "shots": [
+    {
+     "k": "stat",
+     "sub": "his last payment from the KGB · December 1991",
+     "w": 1,
+     "n": 12000,
+     "pre": "$",
+     "srcl": "FBI affidavit"
+    },
+    {
+     "k": "type",
+     "lines": [
+      "DECEMBER 25, 1991",
+      "THE SOVIET UNION DISSOLVES"
+     ],
+     "w": 1
+    }
+   ],
+   "tail": 1.2
+  },
+  {
+   "t": "hold",
+   "id": "ch3",
+   "dur": 5.5,
+   "chapter": "In Plain Sight",
+   "shots": [
+    {
+     "k": "card",
+     "kicker": "Chapter Three",
+     "title": "In Plain Sight",
+     "sfx": [
+      {
+       "src": "boom_hit",
+       "vol": 0.5,
+       "at": 0.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "h44",
+   "text": "In the years that followed, Hanssen did things that should have ended his career, and nothing happened. He hacked into the computers of colleagues and supervisors to read sensitive Soviet files. Then he reported himself. Nothing went in his file.",
+   "shots": [
+    {
+     "k": "clip",
+     "v": "hanssen_v_fbi_c",
+     "ss": 0.0,
+     "w": 1,
+     "label": "Representative footage",
+     "credit": "FBI Day 1983 · National Archives",
+     "grade": "archive"
+    },
+    {
+     "k": "doc",
+     "img": "hanssen_oigpdf@9",
+     "kb": [
+      [
+       1.5,
+       0.5,
+       0.45
+      ],
+      [
+       1.7,
+       0.5,
+       0.48
+      ]
+     ],
+     "hl": [],
+     "w": 1,
+     "credit": "DOJ Inspector General review · Aug. 2003",
+     "sfx": "page"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "h45",
+   "text": "In July 1993, the day after his father died, he walked into the parking garage of a Russian military intelligence officer's apartment building. He told the officer he was an F.B.I. agent, that he had worked for the K.G.B. as Ramon Garcia, and tried to hand him a package.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "hanssen_oigpdf@14",
+     "kb": [
+      [
+       1.6,
+       0.6,
+       0.66
+      ],
+      [
+       1.85,
+       0.6,
+       0.68
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.642,
+        0.655,
+        0.828,
+        0.675
+       ],
+       "at": 0.2,
+       "d": 0.3
+      }
+     ],
+     "w": 1,
+     "credit": "DOJ Inspector General review · Aug. 2003",
+     "sfx": "page"
+    },
+    {
+     "k": "type",
+     "lines": [
+      "JULY 1993",
+      "\"I WORKED FOR THE KGB AS RAMON GARCIA\""
+     ],
+     "w": 1,
+     "left": true
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "h46",
+   "text": "The officer refused it. The Russians lodged a formal protest. The F.B.I. opened an investigation. Hanssen followed it on the Bureau's own computers. It went nowhere.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "hanssen_hq1",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.12,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "cool",
+     "credit": "ajay_suresh, CC BY 2.0"
+    }
+   ],
+   "tail": 0.8
+  },
+  {
+   "t": "vo",
+   "id": "h47",
+   "text": "In twenty-five years, he was never asked to take a polygraph. He never filled out a financial disclosure form. He was re-investigated once.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "hanssen_oigpdf@5",
+     "kb": [
+      [
+       1.6,
+       0.55,
+       0.82
+      ],
+      [
+       1.85,
+       0.55,
+       0.83
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.368,
+        0.813,
+        0.88,
+        0.832
+       ],
+       "at": 0.15,
+       "d": 0.35
+      }
+     ],
+     "w": 1,
+     "credit": "DOJ Inspector General review · Aug. 2003",
+     "sfx": "page"
+    },
+    {
+     "k": "type",
+     "lines": [
+      "POLYGRAPHS · 0",
+      "FINANCIAL DISCLOSURES · 0",
+      "BACKGROUND REINVESTIGATIONS · 1"
+     ],
+     "w": 1,
+     "left": true,
+     "sfx": "tick"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "h48",
+   "text": "In 1995 he was sent to the State Department, as the F.B.I.'s senior representative to its Office of Foreign Missions. His supervisors saw it as an out-of-the-mainstream job. He had a door that closed, and a computer that reached into the F.B.I.'s case files.",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       -77.1,
+       38.88,
+       5200
+      ],
+      [
+       -77.04,
+       38.898,
+       8000
+      ]
+     ],
+     "w": 1,
+     "geo": "nova",
+     "relief": false,
+     "kx": 0.78,
+     "pins": [
+      {
+       "ll": [
+        -77.0485,
+        38.8945
+       ],
+       "name": "State Department",
+       "at": 0.2,
+       "red": true,
+       "side": "l"
+      },
+      {
+       "ll": [
+        -77.0249,
+        38.8947
+       ],
+       "name": "FBI HQ",
+       "at": 0.4
+      }
+     ],
+     "water": "nova_water"
+    },
+    {
+     "k": "clip",
+     "v": "hanssen_v_type",
+     "ss": 20.0,
+     "w": 1,
+     "label": "Representative footage",
+     "credit": "IIVQ, CC BY-SA 4.0",
+     "grade": "cool"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "h49",
+   "text": "Meanwhile, the spy hunters had a problem. Aldrich Ames had been caught in 1994. But the losses didn't add up. Someone else had to be out there. The F.B.I. and the C.I.A. went looking for a second mole.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "hanssen_ames",
+     "kb": [
+      [
+       1.2,
+       0.5,
+       0.3
+      ],
+      [
+       1.35,
+       0.5,
+       0.28
+      ]
+     ],
+     "w": 1,
+     "fit": "print",
+     "grade": "bw",
+     "credit": "FBI · Aldrich Ames, 1994"
+    },
+    {
+     "k": "clip",
+     "v": "hanssen_v_cia78",
+     "ss": 30.0,
+     "w": 1,
+     "label": "Representative footage",
+     "credit": "CIA · 1978",
+     "grade": "archive"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "h50",
+   "text": "They became convinced the mole worked at the C.I.A. They settled on a veteran C.I.A. officer, and investigated him for nearly two years. He was innocent. As the Inspector General put it, they were focused on the wrong suspect, at the wrong agency.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "hanssen_oigpdf@4",
+     "kb": [
+      [
+       1.6,
+       0.55,
+       0.85
+      ],
+      [
+       1.85,
+       0.55,
+       0.86
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.408,
+        0.851,
+        0.73,
+        0.871
+       ],
+       "at": 0.45,
+       "d": 0.3
+      }
+     ],
+     "w": 1,
+     "credit": "DOJ Inspector General review · Aug. 2003",
+     "sfx": "page"
+    },
+    {
+     "k": "quote",
+     "text": "...focused on the wrong suspect at the wrong agency.",
+     "who": "DOJ Inspector General, 2003",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "h51",
+   "text": "In the spring of 1999, Hanssen found the investigation in the F.B.I.'s computer system. Within a day, he had the suspect's name. And he decided, as he later put it, to save him. By warning the Russians.",
+   "shots": [
+    {
+     "k": "clip",
+     "v": "hanssen_v_type",
+     "ss": 40.0,
+     "w": 1,
+     "label": "Representative footage",
+     "credit": "IIVQ, CC BY-SA 4.0",
+     "grade": "cool"
+    },
+    {
+     "k": "doc",
+     "img": "hanssen_oigpdf@15",
+     "kb": [
+      [
+       1.5,
+       0.5,
+       0.3
+      ],
+      [
+       1.7,
+       0.5,
+       0.32
+      ]
+     ],
+     "hl": [],
+     "w": 1,
+     "credit": "DOJ Inspector General review · Aug. 2003",
+     "sfx": "page"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "h52",
+   "text": "He was also broke. School fees, car loans, credit cards. In 1997 his mother had told him she was running out of money to give him. That summer of 1999, Ramon Garcia came back. The Russians paid him fifty thousand dollars.",
+   "shots": [
+    {
+     "k": "stat",
+     "sub": "paid in August 1999, when he came back",
+     "w": 1,
+     "n": 50000,
+     "pre": "$",
+     "srcl": "DOJ Inspector General"
+    },
+    {
+     "k": "photo",
+     "img": "hanssen_moscow",
+     "kb": [
+      [
+       1.25,
+       0.5,
+       0.5
+      ],
+      [
+       1.4,
+       0.5,
+       0.48
+      ]
+     ],
+     "w": 1,
+     "grade": "cool",
+     "credit": "Perituss, CC0"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "h53",
+   "text": "And all the while, he was checking whether anyone was onto him. The F.B.I.'s own audit logs later showed what he typed into its case system, over and over.",
+   "shots": [
+    {
+     "k": "ledger",
+     "rows": [
+      "JULY 25, 1997      HANSSEN",
+      "MARCH 30, 1998     DEAD DROP AND KGB",
+      "MAY 18, 1998       DEAD DROP AND RUSSIA",
+      "JULY 6, 1998       FISA AND CELL PHONE HANSSEN",
+      "JULY 30, 1998      9414 TALISMAN · DEAD DROP AND WASHINGTON",
+      "SEPT. 3, 1998      ROBERT P. HANSSEN",
+      "SEPT. 21, 1998     'DEAD DROP' AND RUSSIA",
+      "OCT. 27, 1998      'DEAD DROP' WASHINGTON",
+      "DEC. 14, 1998      DEAD DROP AND WASHINGTON",
+      "APRIL 7, 1999      DROP SITE AND RUSSIA",
+      "APRIL 12, 1999     ROBERT HANSSEN · TALISMAN DRIVE",
+      "AUG. 11, 1999      CCTV AND VIRGINIA · FOXSTONE",
+      "SEPT. 2, 1999      'DEAD DROP' AND SVR",
+      "OCT. 26, 1999      VIENNA AND VIRGINIA AND FCI",
+      "NOV. 3, 1999       FOXSTONE AND VIENNA · VIENNA AND DROP",
+      "NOV. 15, 1999      DEAD DROP AND VIRGINIA · FOXSTONE",
+      "JAN. 18, 2000      SVR AND DEAD DROP NOT GRU",
+      "MARCH 14, 2000     DEAD DROP AND SVR",
+      "MAY 22, 2000       TALISMAN DRIVE",
+      "SEPT. 28, 2000     DEAD DROP AND WASHINGTON",
+      "DEC. 21, 2000      DEAD DROP · ESPIONAGE",
+      "JAN. 3, 2001       ROBERT HANSSEN",
+      "JAN. 16, 2001      DEAD DROP · ESPIONAGE",
+      "JAN. 22, 2001      DEAD DROP · FOXSTONE"
+     ],
+     "n": 24,
+     "sub": "searches quoted in the affidavit",
+     "speed": 1.3,
+     "hi": 11,
+     "hiAt": 0.35,
+     "w": 1.6
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "h54",
+   "text": "Dead drop. Dead drop and Russia. Foxstone. His own name. His own street.",
+   "shots": [
+    {
+     "k": "ledger",
+     "rows": [
+      "DEC. 14, 1998      DEAD DROP AND WASHINGTON",
+      "APRIL 7, 1999      DROP SITE AND RUSSIA",
+      "APRIL 12, 1999     ROBERT HANSSEN · TALISMAN DRIVE",
+      "AUG. 11, 1999      CCTV AND VIRGINIA · FOXSTONE",
+      "SEPT. 2, 1999      'DEAD DROP' AND SVR",
+      "OCT. 26, 1999      VIENNA AND VIRGINIA AND FCI",
+      "NOV. 3, 1999       FOXSTONE AND VIENNA · VIENNA AND DROP",
+      "NOV. 15, 1999      DEAD DROP AND VIRGINIA · FOXSTONE",
+      "JAN. 18, 2000      SVR AND DEAD DROP NOT GRU",
+      "MARCH 14, 2000     DEAD DROP AND SVR",
+      "MAY 22, 2000       TALISMAN DRIVE",
+      "SEPT. 28, 2000     DEAD DROP AND WASHINGTON",
+      "DEC. 21, 2000      DEAD DROP · ESPIONAGE",
+      "JAN. 3, 2001       ROBERT HANSSEN",
+      "JAN. 16, 2001      DEAD DROP · ESPIONAGE",
+      "JAN. 22, 2001      DEAD DROP · FOXSTONE",
+      "JULY 25, 1997      HANSSEN",
+      "MARCH 30, 1998     DEAD DROP AND KGB",
+      "MAY 18, 1998       DEAD DROP AND RUSSIA",
+      "JULY 6, 1998       FISA AND CELL PHONE HANSSEN",
+      "JULY 30, 1998      9414 TALISMAN · DEAD DROP AND WASHINGTON",
+      "SEPT. 3, 1998      ROBERT P. HANSSEN",
+      "SEPT. 21, 1998     'DEAD DROP' AND RUSSIA",
+      "OCT. 27, 1998      'DEAD DROP' WASHINGTON"
+     ],
+     "n": 24,
+     "sub": "searches quoted in the affidavit",
+     "speed": 1.6,
+     "hi": 7,
+     "hiAt": 0.1
+    }
+   ],
+   "tail": 0.8
+  },
+  {
+   "t": "vo",
+   "id": "h55",
+   "text": "In early 2000, he wrote the Russians a strange letter. One might propose, he wrote, that I am either insanely brave or quite insane. I'd answer neither. I'd say, insanely loyal.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "hanssen_affpdf@72",
+     "kb": [
+      [
+       1.7,
+       0.4,
+       0.75
+      ],
+      [
+       1.95,
+       0.4,
+       0.78
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.12,
+        0.76,
+        0.88,
+        0.779
+       ],
+       "at": 0.1,
+       "d": 0.35
+      },
+      {
+       "r": [
+        0.176,
+        0.779,
+        0.341,
+        0.798
+       ],
+       "at": 0.6,
+       "d": 0.25
+      }
+     ],
+     "w": 1,
+     "credit": "FBI affidavit · U.S. v. Hanssen, Feb. 2001",
+     "sfx": "page"
+    },
+    {
+     "k": "quote",
+     "text": "I'd say, insanely loyal.",
+     "who": "\"Ramon Garcia\" to the SVR, 2000 · FBI affidavit",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "h56",
+   "text": "I decided on this course when I was fourteen years old, he went on. I'd read Philby's book. Kim Philby was the British intelligence officer who spied for Moscow for decades.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "hanssen_affpdf@73",
+     "kb": [
+      [
+       1.8,
+       0.4,
+       0.16
+      ],
+      [
+       2.05,
+       0.4,
+       0.17
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.12,
+        0.153,
+        0.306,
+        0.172
+       ],
+       "at": 0.1,
+       "d": 0.4
+      }
+     ],
+     "w": 1,
+     "credit": "FBI affidavit · U.S. v. Hanssen, Feb. 2001",
+     "sfx": "page"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "h57",
+   "text": "He ended: Please, at least say goodbye. It's been a long time my dear friends, a long and lonely time.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "hanssen_affpdf@73",
+     "kb": [
+      [
+       1.7,
+       0.5,
+       0.26
+      ],
+      [
+       1.95,
+       0.55,
+       0.27
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.12,
+        0.247,
+        0.88,
+        0.265
+       ],
+       "at": 0.1,
+       "d": 0.3
+      },
+      {
+       "r": [
+        0.12,
+        0.265,
+        0.776,
+        0.284
+       ],
+       "at": 0.5,
+       "d": 0.35
+      }
+     ],
+     "w": 1,
+     "credit": "FBI affidavit · U.S. v. Hanssen, Feb. 2001",
+     "sfx": "page"
+    },
+    {
+     "k": "quote",
+     "text": "It's been a long time my dear friends, a long and lonely time.",
+     "who": "\"Ramon Garcia\" · 2000",
+     "w": 1
+    }
+   ],
+   "tail": 1.5
+  },
+  {
+   "t": "hold",
+   "id": "ch4",
+   "dur": 5.5,
+   "chapter": "The File",
+   "shots": [
+    {
+     "k": "card",
+     "kicker": "Chapter Four",
+     "title": "The File",
+     "sfx": [
+      {
+       "src": "boom_hit",
+       "vol": 0.5,
+       "at": 0.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "h58",
+   "text": "Then, in 2000, the F.B.I. and the C.I.A. got hold of something extraordinary: original Russian documents about their American source.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "hanssen_moscow",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.15,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "cool",
+     "credit": "Lubyanka, Moscow · Perituss, CC0",
+     "loc": "Moscow"
+    },
+    {
+     "k": "map",
+     "cam": [
+      [
+       -20,
+       50,
+       13
+      ],
+      [
+       -20,
+       50,
+       15
+      ]
+     ],
+     "w": 1,
+     "geo": "world",
+     "relief": false,
+     "kx": 0.8,
+     "pins": [
+      {
+       "ll": [
+        37.62,
+        55.75
+       ],
+       "name": "Moscow",
+       "at": 0.1
+      },
+      {
+       "ll": [
+        -77.04,
+        38.9
+       ],
+       "name": "Washington",
+       "at": 0.4
+      }
+     ],
+     "routes": [
+      {
+       "pts": [
+        [
+         37.62,
+         55.75
+        ],
+        [
+         10,
+         58
+        ],
+        [
+         -40,
+         52
+        ],
+        [
+         -77.04,
+         38.9
+        ]
+       ],
+       "at": 0.3,
+       "d": 0.5,
+       "red": true
+      }
+     ],
+     "sfx": "whoosh"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "h59",
+   "text": "The F.B.I. has never said exactly how. According to later reporting, it paid a former Russian intelligence officer about seven million dollars for it.",
+   "shots": [
+    {
+     "k": "stat",
+     "sub": "reported price of the file",
+     "w": 1,
+     "big": "≈ $7 million",
+     "size": 140,
+     "srcl": "as later reported · not confirmed by the FBI"
+    }
+   ],
+   "tail": 0.6
+  },
+  {
+   "t": "vo",
+   "id": "h60",
+   "text": "Inside was the case of B. Letters. Details of the drops. And two pieces of physical evidence the Russians had kept for fourteen years.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "hanssen_cards",
+     "kb": [
+      [
+       1.2,
+       0.4,
+       0.5
+      ],
+      [
+       1.4,
+       0.38,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "credit": "FBI"
+    },
+    {
+     "k": "doc",
+     "img": "hanssen_affpdf@9",
+     "kb": [
+      [
+       1.6,
+       0.5,
+       0.45
+      ],
+      [
+       1.8,
+       0.5,
+       0.5
+      ]
+     ],
+     "hl": [],
+     "w": 1,
+     "credit": "FBI affidavit · U.S. v. Hanssen, Feb. 2001",
+     "sfx": "page"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "h61",
+   "text": "The first was the tape of that 1986 phone call. Two F.B.I. analysts who had worked with Hanssen for years listened to it. Both concluded, without reservation, that the voice was his.",
+   "shots": [
+    {
+     "k": "doc",
+     "head": [
+      "RECORDED TELEPHONE CALL · AUGUST 18, 1986"
+     ],
+     "lines": [
+      "\"B\": [whispering] Six .... Six ....",
+      "\"B\": That should be fine.",
+      "\"B\": Do svidaniya."
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "line": 0,
+       "at": 0.2,
+       "d": 0.3
+      }
+     ],
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.35
+      ],
+      [
+       1.2,
+       0.5,
+       0.35
+      ]
+     ],
+     "credit": "Text as quoted in the FBI affidavit · U.S. v. Hanssen, Feb. 2001"
+    },
+    {
+     "k": "doc",
+     "img": "hanssen_affpdf@85",
+     "kb": [
+      [
+       1.7,
+       0.6,
+       0.28
+      ],
+      [
+       1.95,
+       0.65,
+       0.29
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.659,
+        0.281,
+        0.882,
+        0.3
+       ],
+       "at": 0.3,
+       "d": 0.3
+      }
+     ],
+     "w": 1,
+     "credit": "FBI affidavit · U.S. v. Hanssen, Feb. 2001",
+     "sfx": "page"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "h62",
+   "text": "The second was a plastic trash bag, the inner wrapping from one of B's packages. On it, an F.B.I. examiner found two fingerprints. Both belonged to Robert Hanssen.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "hanssen_affpdf@83",
+     "kb": [
+      [
+       1.8,
+       0.35,
+       0.1
+      ],
+      [
+       2.05,
+       0.35,
+       0.11
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.118,
+        0.089,
+        0.388,
+        0.108
+       ],
+       "at": 0.2,
+       "d": 0.3
+      }
+     ],
+     "w": 1,
+     "credit": "FBI affidavit · U.S. v. Hanssen, Feb. 2001",
+     "sfx": "page"
+    }
+   ],
+   "tail": 1.0
+  },
+  {
+   "t": "vo",
+   "id": "h63",
+   "text": "Then came the small things. B had quoted a remark by General Patton about the Japanese. B had said he was being promoted, and would travel for a year, in the same months Hanssen was promoted and sent on the road. B had said he was five years from retirement. So was Hanssen.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "hanssen_affpdf@88",
+     "kb": [
+      [
+       1.5,
+       0.5,
+       0.2
+      ],
+      [
+       1.7,
+       0.5,
+       0.23
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.118,
+        0.183,
+        0.88,
+        0.27
+       ],
+       "at": 0.25,
+       "d": 0.4
+      }
+     ],
+     "w": 1,
+     "credit": "FBI affidavit · U.S. v. Hanssen, Feb. 2001",
+     "sfx": "page"
+    }
+   ],
+   "tail": 0.6
+  },
+  {
+   "t": "vo",
+   "id": "h64",
+   "text": "Hanssen was close to retirement. If he left the F.B.I., he would be much harder to watch. So the Bureau invented a reason for him to stay: a promotion into the senior executive ranks, and a new job at headquarters, on a computer security project.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "hanssen_hq1",
+     "kb": [
+      [
+       1.1,
+       0.5,
+       0.5
+      ],
+      [
+       1.3,
+       0.45,
+       0.4
+      ]
+     ],
+     "w": 1,
+     "grade": "cool",
+     "credit": "ajay_suresh, CC BY 2.0"
+    },
+    {
+     "k": "doc",
+     "img": "hanssen_oigpdf@17",
+     "kb": [
+      [
+       1.4,
+       0.5,
+       0.3
+      ],
+      [
+       1.6,
+       0.5,
+       0.32
+      ]
+     ],
+     "hl": [],
+     "w": 1,
+     "credit": "DOJ Inspector General review · Aug. 2003",
+     "sfx": "page"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "h65",
+   "text": "On January thirteenth, 2001, he moved into Room 9930 of the J. Edgar Hoover Building. The office had been fitted with hidden cameras and microphones. His new assistant, a young F.B.I. employee named Eric O'Neill, was there to report on him.",
+   "shots": [
+    {
+     "k": "clip",
+     "v": "hanssen_v_fbi_a",
+     "ss": 0.0,
+     "w": 1,
+     "label": "Representative footage",
+     "credit": "FBI Day 1983 · National Archives",
+     "grade": "archive"
+    },
+    {
+     "k": "type",
+     "lines": [
+      "ROOM 9930",
+      "FBI HEADQUARTERS · JANUARY 2001"
+     ],
+     "w": 1,
+     "left": true
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "h66",
+   "text": "By February, about three hundred people were working the case. Agents followed him from the moment he left home in the morning to the moment he got back at night.",
+   "shots": [
+    {
+     "k": "stat",
+     "sub": "FBI personnel on the Hanssen investigation, February 2001",
+     "w": 1,
+     "big": "≈ 300",
+     "srcl": "FBI"
+    },
+    {
+     "k": "map",
+     "cam": [
+      [
+       -77.16,
+       38.88,
+       5200
+      ],
+      [
+       -77.12,
+       38.89,
+       6000
+      ]
+     ],
+     "w": 1,
+     "geo": "nova",
+     "relief": false,
+     "kx": 0.78,
+     "pins": [
+      {
+       "ll": [
+        -77.2653,
+        38.9012
+       ],
+       "name": "Vienna",
+       "at": 0.1,
+       "side": "l"
+      },
+      {
+       "ll": [
+        -77.0249,
+        38.8947
+       ],
+       "name": "FBI HQ",
+       "at": 0.2
+      }
+     ],
+     "routes": [
+      {
+       "pts": [
+        [
+         -77.2653,
+         38.9012
+        ],
+        [
+         -77.17,
+         38.89
+        ],
+        [
+         -77.08,
+         38.89
+        ],
+        [
+         -77.0249,
+         38.8947
+        ]
+       ],
+       "at": 0.3,
+       "d": 0.5
+      }
+     ],
+     "water": "nova_water"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "h67",
+   "text": "On December twenty-sixth, at seven minutes to nine at night, they watched him park near Foxstone Park, walk to the park's sign, and sweep a flashlight over the wooden posts beside it, as if looking for a mark. There wasn't one.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "hanssen_foxsign",
+     "kb": [
+      [
+       1.1,
+       0.5,
+       0.55
+      ],
+      [
+       1.35,
+       0.5,
+       0.6
+      ]
+     ],
+     "w": 1,
+     "grade": "night",
+     "credit": "FBI · the Foxstone Park signal site",
+     "stamp": "DEC. 26, 2000 · 8:53 PM"
+    },
+    {
+     "k": "doc",
+     "img": "hanssen_affpdf@81",
+     "kb": [
+      [
+       1.6,
+       0.45,
+       0.2
+      ],
+      [
+       1.85,
+       0.45,
+       0.22
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.12,
+        0.2,
+        0.88,
+        0.217
+       ],
+       "at": 0.3,
+       "d": 0.3
+      },
+      {
+       "r": [
+        0.2,
+        0.217,
+        0.424,
+        0.236
+       ],
+       "at": 0.65,
+       "d": 0.2
+      }
+     ],
+     "w": 1,
+     "credit": "FBI affidavit · U.S. v. Hanssen, Feb. 2001",
+     "sfx": "page"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "h68",
+   "text": "He turned and walked away, shrugging his shoulders and raising his arms, the affidavit says, in a gesture of apparent disgust or exasperation.",
+   "shots": [
+    {
+     "k": "quote",
+     "text": "...a gesture of apparent disgust or exasperation.",
+     "who": "FBI surveillance, December 26, 2000 · affidavit",
+     "w": 1
+    }
+   ],
+   "tail": 0.8
+  },
+  {
+   "t": "vo",
+   "id": "h69",
+   "text": "In January, agents secretly searched his car. In the glove compartment: a roll of white medical tape, and a box of colored chalk. In the trunk: classified documents printed from the F.B.I.'s computers, and dark trash bags.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "hanssen_affpdf@83",
+     "kb": [
+      [
+       1.6,
+       0.6,
+       0.83
+      ],
+      [
+       1.85,
+       0.6,
+       0.85
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.12,
+        0.81,
+        0.88,
+        0.827
+       ],
+       "at": 0.1,
+       "d": 0.3
+      },
+      {
+       "r": [
+        0.12,
+        0.827,
+        0.776,
+        0.846
+       ],
+       "at": 0.4,
+       "d": 0.3
+      }
+     ],
+     "w": 1,
+     "credit": "FBI affidavit · U.S. v. Hanssen, Feb. 2001",
+     "sfx": "page"
+    },
+    {
+     "k": "photo",
+     "img": "hanssen_cards",
+     "kb": [
+      [
+       1.4,
+       0.6,
+       0.5
+      ],
+      [
+       1.6,
+       0.62,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "credit": "FBI · chalk and thumbtacks"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "h70",
+   "text": "In his briefcase was a memory card. On it, letters from the B operation. And in his hand-held organizer, a Palm III, an entry: ELLIS. February eighteenth. Eight o'clock.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "hanssen_palm",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.25,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "credit": "A Palm III · MrLion626, CC BY-SA 4.0",
+     "label": "Representative footage"
+    },
+    {
+     "k": "type",
+     "lines": [
+      "ELLIS",
+      "FEBRUARY 18 · 8:00"
+     ],
+     "w": 1,
+     "sfx": "tick"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "h71",
+   "text": "ELLIS was the K.G.B.'s name for a drop site under a footbridge in Foxstone Park. About a mile's walk from Hanssen's house.",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       -77.2,
+       38.9,
+       5200
+      ],
+      [
+       -77.2462,
+       38.9155,
+       8000
+      ]
+     ],
+     "w": 1,
+     "geo": "nova",
+     "relief": false,
+     "kx": 0.78,
+     "pins": [
+      {
+       "ll": [
+        -77.2462,
+        38.9155
+       ],
+       "name": "ELLIS",
+       "sub": "footbridge · Foxstone Park",
+       "at": 0.3,
+       "red": true
+      },
+      {
+       "ll": [
+        -77.2653,
+        38.9012
+       ],
+       "name": "Vienna",
+       "at": 0.4,
+       "side": "l"
+      }
+     ],
+     "sfx": "whoosh",
+     "water": "nova_water"
+    },
+    {
+     "k": "photo",
+     "img": "hanssen_ellis",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.15,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "credit": "FBI · the ELLIS drop site"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "h72",
+   "text": "On February twelfth, agents checked another site the Russians used, a wooden podium at a nature center in Arlington. Hidden there was a package. Fifty thousand dollars in used hundred-dollar bills, and a note. The F.B.I. took it to its laboratory, opened it, copied everything, sealed it up again, and put it back.",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       -77.15,
+       38.88,
+       5200
+      ],
+      [
+       -77.1063,
+       38.8604,
+       8000
+      ]
+     ],
+     "w": 1,
+     "geo": "nova",
+     "relief": false,
+     "kx": 0.78,
+     "pins": [
+      {
+       "ll": [
+        -77.1063,
+        38.8604
+       ],
+       "name": "LEWIS",
+       "sub": "Long Branch Nature Center",
+       "at": 0.3,
+       "red": true
+      },
+      {
+       "ll": [
+        -77.0249,
+        38.8947
+       ],
+       "name": "FBI HQ",
+       "at": 0.5
+      }
+     ],
+     "water": "nova_water"
+    },
+    {
+     "k": "photo",
+     "img": "hanssen_cash",
+     "kb": [
+      [
+       1.1,
+       0.5,
+       0.5
+      ],
+      [
+       1.3,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "credit": "FBI · the LEWIS package, February 12, 2001"
+    },
+    {
+     "k": "doc",
+     "img": "hanssen_affpdf@82",
+     "kb": [
+      [
+       1.6,
+       0.6,
+       0.35
+      ],
+      [
+       1.85,
+       0.65,
+       0.37
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.624,
+        0.346,
+        0.88,
+        0.364
+       ],
+       "at": 0.2,
+       "d": 0.3
+      }
+     ],
+     "w": 1,
+     "credit": "FBI affidavit · U.S. v. Hanssen, Feb. 2001",
+     "sfx": "page"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "h73",
+   "text": "Now all they had to do was wait for Sunday.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "SUNDAY, FEBRUARY 18, 2001"
+     ],
+     "w": 1
+    }
+   ],
+   "tail": 1.5
+  },
+  {
+   "t": "hold",
+   "id": "ch5",
+   "dur": 5.5,
+   "chapter": "Foxstone Park",
+   "shots": [
+    {
+     "k": "card",
+     "kicker": "Chapter Five",
+     "title": "Foxstone Park",
+     "sfx": [
+      {
+       "src": "boom_hit",
+       "vol": 0.5,
+       "at": 0.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "h74",
+   "text": "That Sunday evening, Hanssen drove to Foxstone Park.",
+   "shots": [
+    {
+     "k": "clip",
+     "v": "hanssen_v_winter",
+     "ss": 0.5,
+     "w": 1,
+     "label": "Representative footage",
+     "grade": "night",
+     "rate": 0.8,
+     "credit": "Bureau of Land Management"
+    },
+    {
+     "k": "map",
+     "cam": [
+      [
+       -77.2,
+       38.92,
+       5200
+      ],
+      [
+       -77.2462,
+       38.9155,
+       8000
+      ]
+     ],
+     "w": 1,
+     "geo": "nova",
+     "relief": false,
+     "kx": 0.78,
+     "pins": [
+      {
+       "ll": [
+        -77.2462,
+        38.9155
+       ],
+       "name": "Foxstone Park",
+       "at": 0.5,
+       "red": true
+      },
+      {
+       "ll": [
+        -77.2653,
+        38.9012
+       ],
+       "name": "Vienna",
+       "at": 0.6,
+       "side": "l"
+      }
+     ],
+     "sfx": "whoosh",
+     "water": "nova_water"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "h75",
+   "text": "He parked on a residential street. He walked down the wooded path to the footbridge, carrying classified material wrapped in a plastic bag. He left it under the bridge.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "hanssen_ellis",
+     "kb": [
+      [
+       1.2,
+       0.5,
+       0.55
+      ],
+      [
+       1.5,
+       0.45,
+       0.6
+      ]
+     ],
+     "w": 1,
+     "grade": "night",
+     "credit": "FBI"
+    },
+    {
+     "k": "photo",
+     "img": "hanssen_foxpark",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "night",
+     "credit": "Danteb, CC BY-SA 3.0 · Foxstone Park"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "h76",
+   "text": "As he walked back toward his car, the arrest team rushed him.",
+   "shots": [
+    {
+     "k": "clip",
+     "v": "hanssen_v_winter",
+     "ss": 3.0,
+     "w": 1,
+     "label": "Representative footage",
+     "grade": "night",
+     "rate": 0.6,
+     "credit": "Bureau of Land Management"
+    }
+   ],
+   "tail": 0.4
+  },
+  {
+   "t": "hold",
+   "dur": 2.0,
+   "shots": [
+    {
+     "k": "black",
+     "sfx": {
+      "src": "hit",
+      "vol": 0.45
+     }
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "h77",
+   "text": "According to several later accounts, he had one question for the agents. What took you so long?",
+   "shots": [
+    {
+     "k": "quote",
+     "text": "What took you so long?",
+     "who": "Robert Hanssen at his arrest · as later reported",
+     "w": 1
+    }
+   ],
+   "tail": 1.5
+  },
+  {
+   "t": "vo",
+   "id": "h78",
+   "text": "Inside the package under the bridge were classified documents. Two days later the Director of the F.B.I., Louis Freeh, told the country one of his own agents had been arrested for espionage.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "hanssen_package",
+     "kb": [
+      [
+       1.3,
+       0.5,
+       0.4
+      ],
+      [
+       1.5,
+       0.5,
+       0.38
+      ]
+     ],
+     "w": 1,
+     "fit": "print",
+     "credit": "FBI"
+    },
+    {
+     "k": "doc",
+     "head": [
+      "STATEMENT OF FBI DIRECTOR LOUIS J. FREEH",
+      "February 20, 2001"
+     ],
+     "lines": [
+      "The full extent of the damage done is yet unknown because no accurate damage assessment could be conducted without jeopardizing the investigation.",
+      "We believe it was exceptionally grave."
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "line": 1,
+       "at": 0.55,
+       "d": 0.3
+      }
+     ],
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.35
+      ],
+      [
+       1.25,
+       0.5,
+       0.4
+      ]
+     ],
+     "credit": "FBI"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "h79",
+   "text": "Espionage of this kind can carry the death penalty. On July sixth, 2001, Hanssen pleaded guilty to fifteen counts of espionage, and agreed to tell investigators everything he had done.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "hanssen_court",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "credit": "Albert V. Bryan U.S. Courthouse, Alexandria · dctim1, CC BY-SA 2.0"
+    },
+    {
+     "k": "type",
+     "lines": [
+      "JULY 6, 2001",
+      "GUILTY · 15 COUNTS"
+     ],
+     "w": 1,
+     "left": true
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "h80",
+   "text": "On May tenth, 2002, he was sentenced to life in prison without the possibility of parole.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "hanssen_mug",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.35
+      ],
+      [
+       1.12,
+       0.5,
+       0.3
+      ]
+     ],
+     "w": 1,
+     "fit": "print",
+     "credit": "FBI"
+    }
+   ],
+   "tail": 1.2
+  },
+  {
+   "t": "vo",
+   "id": "h81",
+   "text": "He was held at the federal supermax prison in Florence, Colorado. He died in prison on June fifth, 2023. He was seventy-nine.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "hanssen_adx",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.1,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "credit": "Federal Bureau of Prisons · ADX Florence",
+     "loc": "Florence, Colorado"
+    },
+    {
+     "k": "photo",
+     "img": "hanssen_prison",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.45
+      ],
+      [
+       1.15,
+       0.5,
+       0.4
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "FBI"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "h82",
+   "text": "In 2003 the Justice Department's Inspector General published its review. It called Hanssen the most damaging spy in F.B.I. history. But its sharpest conclusion was about the F.B.I. itself.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "hanssen_oigpdf@1",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.4
+      ],
+      [
+       1.2,
+       0.5,
+       0.35
+      ]
+     ],
+     "hl": [],
+     "w": 1,
+     "credit": "DOJ Inspector General review · Aug. 2003",
+     "sfx": "page"
+    },
+    {
+     "k": "doc",
+     "img": "hanssen_oigpdf@10",
+     "kb": [
+      [
+       1.6,
+       0.5,
+       0.73
+      ],
+      [
+       1.85,
+       0.5,
+       0.74
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.364,
+        0.734,
+        0.676,
+        0.754
+       ],
+       "at": 0.3,
+       "d": 0.3
+      }
+     ],
+     "w": 1,
+     "credit": "DOJ Inspector General review · Aug. 2003",
+     "sfx": "page"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "h83",
+   "text": "Hanssen, it said, escaped detection not because he was extraordinarily clever and crafty, but because of longstanding systemic problems in the F.B.I.'s counterintelligence program, and a deeply flawed internal security program.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "hanssen_oigpdf@17",
+     "kb": [
+      [
+       1.6,
+       0.6,
+       0.41
+      ],
+      [
+       1.85,
+       0.6,
+       0.42
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.657,
+        0.398,
+        0.839,
+        0.417
+       ],
+       "at": 0.05,
+       "d": 0.25
+      },
+      {
+       "r": [
+        0.118,
+        0.417,
+        0.88,
+        0.436
+       ],
+       "at": 0.3,
+       "d": 0.35
+      }
+     ],
+     "w": 1.4,
+     "credit": "DOJ Inspector General review · Aug. 2003",
+     "sfx": "page"
+    },
+    {
+     "k": "quote",
+     "text": "...not because he was extraordinarily clever and crafty...",
+     "who": "DOJ Inspector General, 2003",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "h84",
+   "text": "He set up an F.B.I. camera on one of his own drop sites. He used an F.B.I. phone line to talk to the K.G.B. He put Russian cash into a bank account in his own name. He typed his own address into the F.B.I.'s computers, again and again. And for twenty-two years, nobody looked.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "FBI CAMERA ON HIS OWN DROP SITE",
+      "FBI PHONE LINE TO THE KGB",
+      "KGB CASH IN HIS OWN BANK ACCOUNT",
+      "HIS OWN NAME IN THE FBI'S COMPUTERS"
+     ],
+     "w": 1.4,
+     "left": true,
+     "sfx": "tick"
+    },
+    {
+     "k": "ledger",
+     "rows": [
+      "MAY 22, 2000       TALISMAN DRIVE",
+      "SEPT. 28, 2000     DEAD DROP AND WASHINGTON",
+      "DEC. 21, 2000      DEAD DROP · ESPIONAGE",
+      "JAN. 3, 2001       ROBERT HANSSEN",
+      "JAN. 16, 2001      DEAD DROP · ESPIONAGE",
+      "JAN. 22, 2001      DEAD DROP · FOXSTONE",
+      "JULY 25, 1997      HANSSEN",
+      "MARCH 30, 1998     DEAD DROP AND KGB",
+      "MAY 18, 1998       DEAD DROP AND RUSSIA",
+      "JULY 6, 1998       FISA AND CELL PHONE HANSSEN",
+      "JULY 30, 1998      9414 TALISMAN · DEAD DROP AND WASHINGTON",
+      "SEPT. 3, 1998      ROBERT P. HANSSEN",
+      "SEPT. 21, 1998     'DEAD DROP' AND RUSSIA",
+      "OCT. 27, 1998      'DEAD DROP' WASHINGTON",
+      "DEC. 14, 1998      DEAD DROP AND WASHINGTON",
+      "APRIL 7, 1999      DROP SITE AND RUSSIA",
+      "APRIL 12, 1999     ROBERT HANSSEN · TALISMAN DRIVE",
+      "AUG. 11, 1999      CCTV AND VIRGINIA · FOXSTONE",
+      "SEPT. 2, 1999      'DEAD DROP' AND SVR",
+      "OCT. 26, 1999      VIENNA AND VIRGINIA AND FCI",
+      "NOV. 3, 1999       FOXSTONE AND VIENNA · VIENNA AND DROP",
+      "NOV. 15, 1999      DEAD DROP AND VIRGINIA · FOXSTONE",
+      "JAN. 18, 2000      SVR AND DEAD DROP NOT GRU",
+      "MARCH 14, 2000     DEAD DROP AND SVR"
+     ],
+     "n": 24,
+     "sub": "searches quoted in the affidavit",
+     "speed": 1.0,
+     "hi": 3,
+     "hiAt": 0.2
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "h85",
+   "text": "After his arrest, the F.B.I. started a counterintelligence polygraph program, began asking for financial disclosures, and created a Security Division. The veteran C.I.A. officer it had wrongly suspected was never charged.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "hanssen_hq2",
+     "kb": [
+      [
+       1.1,
+       0.5,
+       0.5
+      ],
+      [
+       1.25,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "cool",
+     "credit": "Aude, CC BY-SA 3.0"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "h86",
+   "text": "Why he did it, Hanssen never fully explained. Money, at times. The thrill. The feeling of being cleverer than everyone around him. The Inspector General found no single answer.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "hanssen_portrait",
+     "kb": [
+      [
+       1.25,
+       0.5,
+       0.3
+      ],
+      [
+       1.45,
+       0.5,
+       0.28
+      ]
+     ],
+     "w": 1,
+     "fit": "contain",
+     "grade": "bw",
+     "credit": "FBI"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "h87",
+   "text": "What's left is a small wooden footbridge in a park in Virginia, where a man who swore to defend the country spent twenty-two years selling it, and came back, again and again, to see if anyone had noticed.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "hanssen_ellis",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.3,
+       0.5,
+       0.55
+      ]
+     ],
+     "w": 1,
+     "credit": "FBI · the ELLIS drop site, Foxstone Park"
+    }
+   ],
+   "tail": 2.5
+  },
+  {
+   "t": "hold",
+   "dur": 9.0,
+   "shots": [
+    {
+     "k": "end",
+     "lines": [
+      "THE MOLE",
+      "Documents quoted: FBI affidavit, U.S. v. Hanssen (Feb. 2001) · DOJ Inspector General review (Aug. 2003)",
+      "Photographs: FBI (public domain) and Wikimedia Commons contributors · Archive film: National Archives, presidential libraries",
+      "Music: Kevin MacLeod (incompetech.com), CC BY 3.0 · Sources for every fact are listed in the description"
+     ]
+    }
+   ],
+   "id": "end"
+  },
+  {
+   "t": "hold",
+   "dur": 6.0,
+   "shots": [
+    {
+     "k": "brand",
+     "sub": "Secret cases. Hidden truths.",
+     "sfx": [
+      {
+       "src": "boom1_far",
+       "vol": 0.35,
+       "at": 0.3
+      }
+     ]
+    }
+   ],
+   "id": "brand"
+  }
+ ],
+ "music": [
+  {
+   "at": "open",
+   "until": "h05",
+   "src": "mu_drone_d",
+   "vol": 0.5,
+   "fin": 30
+  },
+  {
+   "at": "h05",
+   "until": "title",
+   "src": "mu_gathering_darkness",
+   "vol": 0.28,
+   "fin": 20
+  },
+  {
+   "at": "title",
+   "until": "ch1",
+   "src": "mu_lightless_dawn",
+   "vol": 0.5,
+   "fin": 10
+  },
+  {
+   "at": "h09",
+   "until": "h18",
+   "src": "mu_interloper",
+   "vol": 0.26
+  },
+  {
+   "at": "h18",
+   "until": "ch2",
+   "src": "mu_echoes_of_time",
+   "vol": 0.24
+  },
+  {
+   "at": "h26",
+   "until": "h34",
+   "src": "mu_dark_walk",
+   "vol": 0.24
+  },
+  {
+   "at": "h34",
+   "until": "h42",
+   "src": "mu_long_note_two",
+   "vol": 0.26
+  },
+  {
+   "at": "h42",
+   "until": "ch3",
+   "src": "mu_darkest_child",
+   "vol": 0.24
+  },
+  {
+   "at": "h44",
+   "until": "h53",
+   "src": "mu_ossuary_air",
+   "vol": 0.24
+  },
+  {
+   "at": "h53",
+   "until": "ch4",
+   "src": "mu_long_note_three",
+   "vol": 0.26
+  },
+  {
+   "at": "h58",
+   "until": "h66",
+   "src": "mu_phantom_from_space",
+   "vol": 0.24
+  },
+  {
+   "at": "h66",
+   "until": "ch5",
+   "src": "mu_ossuary_turn",
+   "vol": 0.24
+  },
+  {
+   "at": "h74",
+   "until": "h77",
+   "src": "mu_drone_d",
+   "vol": 0.42
+  },
+  {
+   "at": "h78",
+   "until": "h86",
+   "src": "mu_dark_fog",
+   "vol": 0.22
+  },
+  {
+   "at": "h86",
+   "until": "brand",
+   "src": "mu_heartbreaking",
+   "vol": 0.3,
+   "uoff": 5
+  }
+ ],
+ "sfx": [
+  {
+   "at": "h04",
+   "src": "subhum",
+   "vol": 0.22
+  },
+  {
+   "at": "h76",
+   "src": "subhum",
+   "vol": 0.25
+  }
+ ],
+ "credits": {}
+}

@@ -1,0 +1,4877 @@
+{
+ "id": "dc-eichmann",
+ "title": "THE CLEMENS FILE",
+ "voice": {
+  "ref": "fd176117735446968cca7911ee4da42b",
+  "speed": 1.0,
+  "name": "DEEP STORY (fish.audio library voice)"
+ },
+ "seq": [
+  {
+   "t": "hold",
+   "dur": 3.6,
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "MAY 11, 1960 · 8:05 P.M.",
+      "SAN FERNANDO, BUENOS AIRES"
+     ],
+     "w": 1
+    }
+   ],
+   "id": "open",
+   "chapter": "Cold open: Garibaldi Street, May 11, 1960"
+  },
+  {
+   "t": "vo",
+   "id": "e01",
+   "text": "May eleventh, 1960. Just after eight in the evening, on the northern edge of Buenos Aires.",
+   "shots": [
+    {
+     "k": "dc_recon",
+     "w": 1,
+     "sfx": "shutter",
+     "dimg": "ei_landsat",
+     "kb": [
+      [
+       1.0,
+       0.52,
+       0.5
+      ],
+      [
+       2.6,
+       0.45,
+       0.34
+      ]
+     ],
+     "coords": "34°27′S 58°34′W",
+     "sensor": "LANDSAT 8 · 2014 IMAGE",
+     "date": "11 MAY 1960 · 20:05",
+     "boxes": [
+      {
+       "r": [
+        0.4,
+        0.28,
+        0.49,
+        0.37
+       ],
+       "at": 0.55,
+       "label": "SAN FERNANDO"
+      }
+     ],
+     "label": "RECONSTRUCTION",
+     "credit": "NASA / USGS Landsat 8 (present-day image)"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e02",
+   "text": "A bus stops on the main road. A thin, balding man of fifty-four, in glasses, gets off and starts walking home, toward a small brick house on a street called Garibaldi.",
+   "shots": [
+    {
+     "k": "clip",
+     "v": "ei_v_trial",
+     "ss": 52.0,
+     "w": 1,
+     "label": "Representative footage",
+     "grade": "night",
+     "rate": 0.6,
+     "credit": "Universal-International News, 1961"
+    },
+    {
+     "k": "dc_print",
+     "dimg": "ei_idcard",
+     "cap": "KLEMENT, RICARDO · MERCEDES-BENZ ARGENTINA",
+     "w": 1,
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.35,
+       0.3,
+       0.55
+      ]
+     ],
+     "tab": "EXHIBIT 1",
+     "rot": -2
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e03",
+   "text": "He works at the Mercedes-Benz plant outside the city. On his papers, and to his neighbours, he is Ricardo Klement.",
+   "shots": [
+    {
+     "k": "dc_print",
+     "dimg": "ei_idcard",
+     "cap": "Works pass · Mercedes-Benz Argentina",
+     "w": 1,
+     "kb": [
+      [
+       1.4,
+       0.35,
+       0.4
+      ],
+      [
+       1.8,
+       0.3,
+       0.42
+      ]
+     ],
+     "rot": 1,
+     "stamps": [
+      {
+       "text": "IDENTITY?",
+       "at": 0.5,
+       "x": 0.75,
+       "y": 0.7,
+       "rot": -9
+      }
+     ],
+     "sfx": [
+      {
+       "src": "stamp",
+       "at": 0.5,
+       "vol": 0.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e04",
+   "text": "Tonight he's late. He usually takes an earlier bus. Two cars are parked on his street. The hood of one of them is up, as if it has broken down.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "7:40 P.M. · NOT ON THE BUS",
+      "8:05 P.M. · NEXT BUS"
+     ],
+     "w": 1,
+     "left": true,
+     "sfx": "tick"
+    },
+    {
+     "k": "dc_recon",
+     "w": 1,
+     "sfx": "shutter",
+     "dimg": "ei_landsat",
+     "kb": [
+      [
+       2.6,
+       0.45,
+       0.34
+      ],
+      [
+       4.2,
+       0.44,
+       0.325
+      ]
+     ],
+     "coords": "34°27′S 58°34′W",
+     "sensor": "LANDSAT 8 · 2014 IMAGE",
+     "date": "11 MAY 1960 · 20:06",
+     "label": "RECONSTRUCTION",
+     "credit": "NASA / USGS Landsat 8"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e05",
+   "text": "Seven men have been waiting for him. One of them steps out into the road, and says, in Spanish: Un momentito, señor. One moment, sir.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "\"UN MOMENTITO, SEÑOR.\""
+     ],
+     "w": 1
+    }
+   ],
+   "tail": 0.8
+  },
+  {
+   "t": "hold",
+   "dur": 2.0,
+   "shots": [
+    {
+     "k": "black",
+     "sfx": {
+      "src": "hit",
+      "vol": 0.5
+     }
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e06",
+   "text": "Within a minute he is on the floor of a car, under a blanket, being driven away. The men in the car believe they know who he really is. Now they have to prove it. If they're wrong, they have just kidnapped a factory worker in a foreign country.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "ei_1960",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.35
+      ],
+      [
+       1.15,
+       0.5,
+       0.3
+      ]
+     ],
+     "w": 1,
+     "fit": "print",
+     "grade": "bw",
+     "credit": "Israel GPO · 1960"
+    },
+    {
+     "k": "dc_print",
+     "dimg": "ei_redcross",
+     "cap": "Identity photo · 1950",
+     "w": 1,
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.12,
+       0.5,
+       0.45
+      ]
+     ],
+     "rot": -3,
+     "tab": "EXHIBIT 2"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e07",
+   "text": "And there's a second question. Two years earlier, in a secret dispatch from Munich, the C.I.A. had been told which country this man was hiding in, and a version of his false name. So why did it take until 1960?",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "ei_cia58@3",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.4
+      ],
+      [
+       1.9,
+       0.56,
+       0.32
+      ]
+     ],
+     "w": 1.4,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.548,
+        0.302,
+        0.785,
+        0.319
+       ],
+       "at": 0.45,
+       "d": 0.2
+      },
+      {
+       "r": [
+        0.337,
+        0.312,
+        0.632,
+        0.33
+       ],
+       "at": 0.62,
+       "d": 0.2
+      }
+     ],
+     "tab": "CIA · MUNICH",
+     "ref": "Dispatch, Chief of Base Munich · 19 March 1958 · Vol. 1, doc. 41",
+     "cnt": "001",
+     "credit": "CIA name file 'Eichmann, Adolf' · NARA RG 263 · released 2000–2006",
+     "stamps": [
+      {
+       "text": "SECRET",
+       "at": 0.1,
+       "x": 0.75,
+       "y": 0.08,
+       "rot": -6
+      }
+     ]
+    }
+   ],
+   "tail": 1.0
+  },
+  {
+   "t": "hold",
+   "id": "declass",
+   "dur": 5.8,
+   "shots": [
+    {
+     "k": "dc_open",
+     "sub": "CIA · BND · MOSSAD · 1952–1962",
+     "ref": "Released under the Nazi War Crimes Disclosure Act",
+     "sfx": [
+      {
+       "src": "stamp",
+       "vol": 0.6,
+       "at": 0.9
+      },
+      {
+       "src": "stamp",
+       "vol": 0.75,
+       "at": 2.1
+      },
+      {
+       "src": "type",
+       "vol": 0.3,
+       "at": 2.8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "hold",
+   "id": "title",
+   "dur": 6.0,
+   "chapter": null,
+   "shots": [
+    {
+     "k": "dc_title",
+     "title": "THE CLEMENS FILE",
+     "sub": "How Adolf Eichmann was found in Argentina, and who knew first",
+     "sfx": [
+      {
+       "src": "boom1_far",
+       "vol": 0.4,
+       "at": 0.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "hold",
+   "id": "ch1",
+   "dur": 5.5,
+   "chapter": "Department IV B 4",
+   "shots": [
+    {
+     "k": "dc_chapter",
+     "n": "FILE 01",
+     "title": "Department IV B 4",
+     "sfx": [
+      {
+       "src": "drawer",
+       "vol": 0.4,
+       "at": 0.05
+      },
+      {
+       "src": "boom_hit",
+       "vol": 0.45,
+       "at": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e08",
+   "text": "The man's real name was Adolf Eichmann. He was born on March nineteenth, 1906, in Solingen, in western Germany, and grew up in Linz, in Austria. In his twenties he sold oil, travelling from town to town for the Vacuum Oil Company.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "ei_cia60may24@1",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.35
+      ],
+      [
+       1.6,
+       0.45,
+       0.3
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.245,
+        0.262,
+        0.62,
+        0.287
+       ],
+       "at": 0.3,
+       "d": 0.25
+      }
+     ],
+     "tab": "CIA · 24 MAY 1960",
+     "ref": "'Eichmann, Adolf · SS Colonel' · Vol. 1, doc. 45",
+     "cnt": "002",
+     "credit": "CIA name file 'Eichmann, Adolf' · NARA RG 263 · released 2000–2006"
+    },
+    {
+     "k": "map",
+     "cam": [
+      [
+       10,
+       50,
+       60
+      ],
+      [
+       12,
+       49.5,
+       90
+      ]
+     ],
+     "w": 1,
+     "geo": "world",
+     "relief": false,
+     "kx": 0.8,
+     "pins": [
+      {
+       "ll": [
+        7.08,
+        51.17
+       ],
+       "name": "Solingen",
+       "sub": "born 1906",
+       "at": 0.15,
+       "red": true
+      },
+      {
+       "ll": [
+        14.29,
+        48.31
+       ],
+       "name": "Linz",
+       "at": 0.5
+      }
+     ],
+     "sfx": "whoosh"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e09",
+   "text": "In 1932 he joined the Austrian Nazi Party, and the S.S. Two years later he was working for the S.S. intelligence service, the S.D., in its office on Jewish affairs.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "ei_ss37@1",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.4
+      ],
+      [
+       1.3,
+       0.45,
+       0.3
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "tab": "SS PERSONNEL RECORD",
+     "ref": "Captured German record in the CIA file · Vol. 2, doc. 1",
+     "cnt": "003",
+     "credit": "CIA name file 'Eichmann, Adolf' · NARA RG 263 · released 2000–2006"
+    },
+    {
+     "k": "dc_print",
+     "dimg": "ei_1942c",
+     "cap": "Adolf Eichmann · c. 1942",
+     "w": 1,
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.45
+      ],
+      [
+       1.15,
+       0.5,
+       0.35
+      ]
+     ],
+     "rot": 2,
+     "grade": "bw"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e10",
+   "text": "After Germany annexed Austria in 1938, he ran the Central Office for Jewish Emigration in Vienna. Its own estimates credited it with forcing out about a hundred and ten thousand Austrian Jews in less than a year.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "ei_vienna39",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.4
+      ],
+      [
+       1.3,
+       0.5,
+       0.75
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "tab": "VIENNA · 1939",
+     "ref": "Central Office for Jewish Emigration · signed 'Eichmann'",
+     "cnt": "004",
+     "credit": "Public domain · Wikimedia Commons"
+    },
+    {
+     "k": "stat",
+     "sub": "Austrian Jews pushed out by his Vienna office, Aug. 1938 – June 1939 (internal estimate)",
+     "w": 1,
+     "n": 110000,
+     "srcl": "U.S. Holocaust Memorial Museum"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e11",
+   "text": "From 1941 he ran a small section of the Reich Main Security Office in Berlin, called {four B four|IV B 4}. Jewish affairs. His work was organisation. Lists. Timetables. Trains.",
+   "shots": [
+    {
+     "k": "dc_files",
+     "tabs": [
+      "IV A",
+      "IV B 1",
+      "IV B 2",
+      "IV B 3",
+      "IV B 4",
+      "IV C"
+     ],
+     "pick": 4,
+     "title": "REICH MAIN SECURITY OFFICE · GESTAPO · 1941",
+     "w": 1,
+     "sfx": "drawer"
+    },
+    {
+     "k": "type",
+     "lines": [
+      "DEPARTMENT IV B 4",
+      "JEWISH AFFAIRS · BERLIN"
+     ],
+     "w": 1,
+     "left": true
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e12",
+   "text": "On January twentieth, 1942, he sat at a meeting in a villa by the Wannsee lake, outside Berlin. Fifteen senior officials. The subject, in the words of the minutes, was the final solution of the Jewish question.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "ei_wannsee@1",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.4
+      ],
+      [
+       1.5,
+       0.45,
+       0.32
+      ]
+     ],
+     "w": 1.3,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.42,
+        0.22,
+        0.73,
+        0.25
+       ],
+       "at": 0.25,
+       "d": 0.25
+      },
+      {
+       "r": [
+        0.12,
+        0.33,
+        0.62,
+        0.365
+       ],
+       "at": 0.6,
+       "d": 0.25
+      }
+     ],
+     "tab": "EXHIBIT · WANNSEE",
+     "ref": "Besprechungsprotokoll · 20.1.1942 · Political Archive, German Foreign Office",
+     "cnt": "005",
+     "credit": "Reich Main Security Office · public domain"
+    },
+    {
+     "k": "map",
+     "cam": [
+      [
+       13.2,
+       52.5,
+       900
+      ],
+      [
+       13.15,
+       52.43,
+       1400
+      ]
+     ],
+     "w": 1,
+     "geo": "world",
+     "relief": false,
+     "kx": 0.8,
+     "pins": [
+      {
+       "ll": [
+        13.165,
+        52.433
+       ],
+       "name": "Am Großen Wannsee 56–58",
+       "sub": "20 January 1942",
+       "at": 0.3,
+       "red": true
+      },
+      {
+       "ll": [
+        13.4,
+        52.52
+       ],
+       "name": "Berlin",
+       "at": 0.1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e13",
+   "text": "Eichmann is on the list of those present. S.S. lieutenant colonel Eichmann, of the Reich Main Security Office. By his own account at his trial, he prepared the minutes.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "ei_wannsee@2",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.35
+      ],
+      [
+       1.6,
+       0.35,
+       0.26
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.09,
+        0.225,
+        0.56,
+        0.265
+       ],
+       "at": 0.3,
+       "d": 0.3
+      }
+     ],
+     "tab": "EXHIBIT · WANNSEE",
+     "ref": "Protocol, page 2 · list of participants",
+     "cnt": "006",
+     "credit": "Reich Main Security Office · public domain"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e14",
+   "text": "One page counts the Jews of Europe, country by country, including countries Germany did not control. At the bottom there is a total. Eleven million.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "ei_wannsee@6",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.45
+      ],
+      [
+       1.7,
+       0.7,
+       0.82
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.52,
+        0.85,
+        0.93,
+        0.885
+       ],
+       "at": 0.55,
+       "d": 0.25
+      }
+     ],
+     "tab": "EXHIBIT · WANNSEE",
+     "ref": "Protocol, page 6",
+     "cnt": "007",
+     "credit": "Reich Main Security Office · public domain"
+    },
+    {
+     "k": "stat",
+     "sub": "Jews counted in the Wannsee minutes, January 1942",
+     "w": 1,
+     "big": "11,000,000",
+     "size": 120,
+     "srcl": "Wannsee protocol, page 6"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e15",
+   "text": "Thirty copies were typed. One survived. Copy number sixteen, found after the war in the files of the German Foreign Office.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "ei_wannsee@1",
+     "kb": [
+      [
+       1.3,
+       0.62,
+       0.15
+      ],
+      [
+       1.9,
+       0.68,
+       0.13
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.58,
+        0.11,
+        0.81,
+        0.155
+       ],
+       "at": 0.3,
+       "d": 0.3
+      }
+     ],
+     "tab": "EXHIBIT · WANNSEE",
+     "ref": "'30 Ausfertigungen · 16. Ausfertigung'",
+     "cnt": "008",
+     "credit": "Reich Main Security Office · public domain",
+     "stamps": [
+      {
+       "text": "GEHEIME REICHSSACHE",
+       "at": 0.05,
+       "x": 0.3,
+       "y": 0.06,
+       "rot": -4
+      }
+     ]
+    }
+   ],
+   "tail": 0.8
+  },
+  {
+   "t": "vo",
+   "id": "e16",
+   "text": "Historians at the United States Holocaust Memorial Museum put it plainly. He played a central role in deporting more than one and a half million Jews from across Europe to killing centres and killing sites.",
+   "shots": [
+    {
+     "k": "stat",
+     "sub": "Jews deported under his office's coordination",
+     "w": 1,
+     "big": "1.5 million +",
+     "size": 130,
+     "srcl": "U.S. Holocaust Memorial Museum"
+    },
+    {
+     "k": "clip",
+     "v": "ei_v_trial",
+     "ss": 36.0,
+     "w": 1,
+     "credit": "Universal-International News, 1961",
+     "grade": "archive"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e17",
+   "text": "In the spring of 1944 he went to Hungary himself. Between late April and early July, he and his staff deported about four hundred and forty thousand Hungarian Jews, most of them to Auschwitz.",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       17,
+       48,
+       60
+      ],
+      [
+       19.04,
+       47.5,
+       110
+      ]
+     ],
+     "w": 1,
+     "geo": "world",
+     "relief": false,
+     "kx": 0.8,
+     "pins": [
+      {
+       "ll": [
+        19.04,
+        47.5
+       ],
+       "name": "Budapest",
+       "sub": "spring 1944",
+       "at": 0.2,
+       "red": true
+      },
+      {
+       "ll": [
+        16.37,
+        48.21
+       ],
+       "name": "Vienna",
+       "at": 0.4
+      }
+     ],
+     "sfx": "whoosh"
+    },
+    {
+     "k": "stat",
+     "sub": "Hungarian Jews deported, late April – early July 1944",
+     "w": 1,
+     "n": 440000,
+     "pre": "≈ ",
+     "srcl": "U.S. Holocaust Memorial Museum",
+     "red": true
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e18",
+   "text": "That June, his name reached American intelligence. A wartime index card, now in his C.I.A. file, calls him the head of an S.D. office in Budapest, who proposed that various war materials be traded for Jews in Hungary. It was the first card in a file that would grow for the next sixty years.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "ei_cia44@1",
+     "kb": [
+      [
+       1.0,
+       0.4,
+       0.4
+      ],
+      [
+       1.6,
+       0.32,
+       0.4
+      ]
+     ],
+     "w": 1.3,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.035,
+        0.293,
+        0.21,
+        0.338
+       ],
+       "at": 0.15,
+       "d": 0.2
+      },
+      {
+       "r": [
+        0.04,
+        0.405,
+        0.63,
+        0.472
+       ],
+       "at": 0.45,
+       "d": 0.35
+      }
+     ],
+     "tab": "CIA · INDEX CARD",
+     "ref": "'Eichmann, Adolph /Lt. Col./' · 30 June 1944 · Vol. 1, doc. 4",
+     "cnt": "009",
+     "credit": "CIA name file 'Eichmann, Adolf' · NARA RG 263 · released 2000–2006"
+    },
+    {
+     "k": "dc_files",
+     "tabs": [
+      "1944",
+      "1946",
+      "1953",
+      "1958",
+      "1960",
+      "1961"
+     ],
+     "pick": 3,
+     "title": "CIA NAME FILE · EICHMANN, ADOLF · 201-047132",
+     "w": 1,
+     "sfx": "drawer"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e20",
+   "text": "In 1945 he was picked up by American troops. He gave a false name, Otto Eckmann, and was not recognised. In 1946, afraid that his identity was about to come out, he slipped away.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "1945 · U.S. CUSTODY · \"OTTO ECKMANN\"",
+      "1946 · ESCAPES"
+     ],
+     "w": 1,
+     "left": true
+    },
+    {
+     "k": "map",
+     "cam": [
+      [
+       10,
+       51,
+       70
+      ],
+      [
+       10.2,
+       52.5,
+       120
+      ]
+     ],
+     "w": 1,
+     "geo": "world",
+     "relief": false,
+     "kx": 0.8,
+     "pins": [
+      {
+       "ll": [
+        10.1,
+        52.9
+       ],
+       "name": "Lüneburg Heath",
+       "sub": "1946–1950 · \"Otto Heninger\"",
+       "at": 0.3,
+       "red": true
+      },
+      {
+       "ll": [
+        13.4,
+        52.52
+       ],
+       "name": "Berlin",
+       "at": 0.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e21",
+   "text": "For four years he lived in northern Germany as Otto Heninger, working in the forests of the {Loo-neh-burg|Lüneburg} Heath, and then on a small piece of rented land.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "ei_genoa",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.4
+      ],
+      [
+       1.2,
+       0.5,
+       0.35
+      ]
+     ],
+     "w": 1,
+     "credit": "Via Balbi 9, Genoa · Al*from*Lig, CC BY-SA 4.0",
+     "loc": "Genoa · Pensione San Carlo, 1950"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e22",
+   "text": "In 1950 he crossed into Italy. In Genoa, the International Committee of the Red Cross issued a travel document to a stateless man named Ricardo Klement, born in Bolzano. The photograph was Eichmann's.",
+   "shots": [
+    {
+     "k": "dc_print",
+     "dimg": "ei_passport",
+     "cap": "ICRC travel document · \"Riccardo Klement\" · 1950",
+     "w": 1,
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.6,
+       0.6,
+       0.78
+      ]
+     ],
+     "tab": "EXHIBIT 3",
+     "rot": -2
+    },
+    {
+     "k": "dc_print",
+     "dimg": "ei_redcross",
+     "cap": "The photograph in the document",
+     "w": 1,
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.12,
+       0.5,
+       0.45
+      ]
+     ],
+     "rot": 3
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e23",
+   "text": "On June seventeenth, 1950, he sailed from Genoa. On July fourteenth he landed in Buenos Aires. Two years later his wife Vera and their three sons followed him.",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       -25,
+       5,
+       9
+      ],
+      [
+       -35,
+       -10,
+       11
+      ]
+     ],
+     "w": 1.4,
+     "geo": "world",
+     "relief": false,
+     "kx": 0.8,
+     "pins": [
+      {
+       "ll": [
+        8.93,
+        44.41
+       ],
+       "name": "Genoa",
+       "sub": "June 17, 1950",
+       "at": 0.05
+      },
+      {
+       "ll": [
+        -58.38,
+        -34.6
+       ],
+       "name": "Buenos Aires",
+       "sub": "July 14, 1950",
+       "at": 0.6,
+       "red": true
+      }
+     ],
+     "routes": [
+      {
+       "pts": [
+        [
+         8.93,
+         44.41
+        ],
+        [
+         -6,
+         36
+        ],
+        [
+         -25,
+         10
+        ],
+        [
+         -40,
+         -20
+        ],
+        [
+         -58.38,
+         -34.6
+        ]
+       ],
+       "at": 0.15,
+       "d": 0.55,
+       "red": true
+      }
+     ],
+     "sfx": "whoosh"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e24",
+   "text": "He worked for a contractor in the province of Tucumán, drifted through low-paid jobs, and by the end of the decade had a job at Mercedes-Benz.",
+   "shots": [
+    {
+     "k": "dc_print",
+     "dimg": "ei_idcard",
+     "cap": "\"Klement, Ricardo\" · Mercedes-Benz Argentina",
+     "w": 1,
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.25,
+       0.55,
+       0.5
+      ]
+     ],
+     "rot": -1
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e25",
+   "text": "He wasn't invisible. Among the German émigrés of Buenos Aires, some knew exactly who he was. From late 1956 he sat for months of taped interviews with a Dutch former S.S. war correspondent, Willem Sassen, talking about his past.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "ei_ba_retiro",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "Plaza Fray Mocho, Buenos Aires · Sameer Makarius · public domain",
+     "loc": "Buenos Aires · 1950s"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e26",
+   "text": "He was hiding, but not very well. The question is who was looking.",
+   "shots": [
+    {
+     "k": "black"
+    }
+   ],
+   "tail": 1.2
+  },
+  {
+   "t": "hold",
+   "id": "ch2",
+   "dur": 5.5,
+   "chapter": "The Clemens File",
+   "shots": [
+    {
+     "k": "dc_chapter",
+     "n": "FILE 02",
+     "title": "The Clemens File",
+     "sfx": [
+      {
+       "src": "drawer",
+       "vol": 0.4,
+       "at": 0.05
+      },
+      {
+       "src": "boom_hit",
+       "vol": 0.45,
+       "at": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e27",
+   "text": "The first sign that West German intelligence knew came early. A card dated 1952, released only in 2011 after the newspaper Bild went to court for it, reads: S.S. colonel Eichmann is not to be found in Egypt, but is residing in Argentina, under the fake name Clement.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "head": [
+      "INTELLIGENCE CARD · WEST GERMANY · 1952",
+      "released 2011"
+     ],
+     "lines": [
+      "SS colonel Eichmann is not to be found in Egypt but is residing in Argentina under the fake name Clement.",
+      "Eichmann's address is known to the editor of the German newspaper Der Weg in Argentina."
+     ],
+     "kb": [
+      [
+       1.1,
+       0.5,
+       0.3
+      ],
+      [
+       1.28,
+       0.5,
+       0.33
+      ]
+     ],
+     "w": 1.4,
+     "sfx": "type",
+     "hl": [
+      {
+       "line": 0,
+       "at": 0.45,
+       "d": 0.35
+      }
+     ],
+     "tab": "BND ARCHIVE",
+     "cnt": "010",
+     "credit": "Text as quoted (in English) by UPI, Jan. 10, 2011, from files obtained by Bild"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e28",
+   "text": "His address, the card adds, is known to the editor of {Dare Vayg|Der Weg}, a German-language Nazi magazine in Buenos Aires. Nothing in what has been released shows anyone acting on it.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "head": [
+      "INTELLIGENCE CARD · WEST GERMANY · 1952"
+     ],
+     "lines": [
+      "SS colonel Eichmann is not to be found in Egypt but is residing in Argentina under the fake name Clement.",
+      "Eichmann's address is known to the editor of the German newspaper Der Weg in Argentina."
+     ],
+     "kb": [
+      [
+       1.1,
+       0.5,
+       0.3
+      ],
+      [
+       1.28,
+       0.5,
+       0.33
+      ]
+     ],
+     "w": 1,
+     "sfx": [
+      {
+       "src": "stamp",
+       "at": 0.7,
+       "vol": 0.5
+      }
+     ],
+     "hl": [
+      {
+       "line": 1,
+       "at": 0.2,
+       "d": 0.4
+      }
+     ],
+     "tab": "BND ARCHIVE",
+     "cnt": "011",
+     "slide": "none",
+     "credit": "Text as quoted (in English) by UPI, Jan. 10, 2011",
+     "stamps": [
+      {
+       "text": "NO ACTION",
+       "at": 0.7,
+       "x": 0.7,
+       "y": 0.8,
+       "rot": -8
+      }
+     ]
+    }
+   ],
+   "tail": 0.8
+  },
+  {
+   "t": "vo",
+   "id": "e29",
+   "text": "The man who finally did something was not a spy. He was a German Jew in Argentina named Lothar Hermann, and he was nearly blind.",
+   "shots": [
+    {
+     "k": "dc_print",
+     "dimg": "ei_hermann",
+     "cap": "Lothar Hermann · 1935",
+     "w": 1,
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.12,
+       0.5,
+       0.45
+      ]
+     ],
+     "rot": -2,
+     "tab": "WITNESS",
+     "credit": "LiHermann, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e30",
+   "text": "Hermann had been held at Dachau in the 1930s, and left Germany in 1938. In Buenos Aires his teenage daughter, Silvia, began seeing a young man named Klaus Eichmann, who, according to Isser Harel's account, spoke about his father's war service, and said the Germans should have finished the job.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "ei_hermann_plaque",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.4
+      ],
+      [
+       1.2,
+       0.5,
+       0.35
+      ]
+     ],
+     "w": 1,
+     "credit": "Plaque for Lothar Hermann, Coronel Suárez · Mariano oyarzabal, CC0",
+     "loc": "Coronel Suárez, Argentina"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e31",
+   "text": "Hermann put it together. In 1957 he wrote to the one German official he believed would act. Fritz Bauer, attorney general of the state of Hesse.",
+   "shots": [
+    {
+     "k": "dc_print",
+     "dimg": "ei_bauer",
+     "cap": "Fritz Bauer · Attorney General of Hesse",
+     "w": 1,
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.12,
+       0.5,
+       0.45
+      ]
+     ],
+     "rot": 2,
+     "tab": "WITNESS",
+     "credit": "Fritz Bauer Institut / A. Mergen"
+    },
+    {
+     "k": "map",
+     "cam": [
+      [
+       -25,
+       10,
+       9
+      ],
+      [
+       0,
+       20,
+       11
+      ]
+     ],
+     "w": 1,
+     "geo": "world",
+     "relief": false,
+     "kx": 0.8,
+     "pins": [
+      {
+       "ll": [
+        -58.38,
+        -34.6
+       ],
+       "name": "Buenos Aires",
+       "sub": "Lothar Hermann",
+       "at": 0.1
+      },
+      {
+       "ll": [
+        8.68,
+        50.11
+       ],
+       "name": "Frankfurt",
+       "sub": "Fritz Bauer",
+       "at": 0.5,
+       "red": true
+      }
+     ],
+     "routes": [
+      {
+       "pts": [
+        [
+         -58.38,
+         -34.6
+        ],
+        [
+         -30,
+         0
+        ],
+        [
+         -10,
+         35
+        ],
+        [
+         8.68,
+         50.11
+        ]
+       ],
+       "at": 0.2,
+       "d": 0.5
+      }
+     ],
+     "sfx": "whoosh"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e32",
+   "text": "Bauer was Jewish, and had been held in a concentration camp by the Nazis in 1933. He feared that if he went through official channels in West Germany, Eichmann would be warned. So he went around them, and gave the tip to Israel.",
+   "shots": [
+    {
+     "k": "dc_org",
+     "title": "WHO KNEW · 1952–1958",
+     "nodes": [
+      {
+       "id": "eich",
+       "name": "\"Ricardo Klement\"",
+       "role": "Buenos Aires · since 1950",
+       "x": 0.5,
+       "y": 0.5,
+       "at": 0.0,
+       "red": true,
+       "dimg": "ei_redcross"
+      },
+      {
+       "id": "herm",
+       "name": "Lothar Hermann",
+       "role": "Buenos Aires · the tip",
+       "x": 0.18,
+       "y": 0.28,
+       "at": 0.12,
+       "dimg": "ei_hermann"
+      },
+      {
+       "id": "bauer",
+       "name": "Fritz Bauer",
+       "role": "Attorney General, Hesse",
+       "x": 0.18,
+       "y": 0.72,
+       "at": 0.28,
+       "dimg": "ei_bauer"
+      },
+      {
+       "id": "isr",
+       "name": "Israel · Mossad",
+       "role": "Isser Harel",
+       "x": 0.5,
+       "y": 0.82,
+       "at": 0.45,
+       "dimg": "ei_harel"
+      },
+      {
+       "id": "bnd",
+       "name": "BND",
+       "role": "West German foreign intelligence",
+       "x": 0.82,
+       "y": 0.28,
+       "at": 0.6
+      },
+      {
+       "id": "cia",
+       "name": "CIA",
+       "role": "Munich base → headquarters",
+       "x": 0.82,
+       "y": 0.72,
+       "at": 0.75
+      }
+     ],
+     "edges": [
+      [
+       "herm",
+       "eich"
+      ],
+      [
+       "herm",
+       "bauer"
+      ],
+      [
+       "bauer",
+       "isr"
+      ],
+      [
+       "bnd",
+       "eich",
+       {
+        "dash": true
+       }
+      ],
+      [
+       "bnd",
+       "cia",
+       {
+        "dash": true
+       }
+      ]
+     ],
+     "w": 1.6,
+     "focus": "eich",
+     "focusAt": 0.85
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e33",
+   "text": "In Israel the message reached Isser Harel, head of the Mossad, who also oversaw the country's internal security service, the Shin Bet.",
+   "shots": [
+    {
+     "k": "dc_print",
+     "dimg": "ei_harel",
+     "cap": "Isser Harel · head of the Mossad, 1952–1963",
+     "w": 1,
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.12,
+       0.5,
+       0.45
+      ]
+     ],
+     "rot": -2,
+     "tab": "ISRAEL",
+     "credit": "Israel GPO"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e34",
+   "text": "His agents checked the address Hermann had given: a house at four two six one Chacabuco Street, in Olivos. A poor street. A modest house. It did not look like the home of a man who had organised trains across Europe.",
+   "shots": [
+    {
+     "k": "dc_print",
+     "dimg": "ei_idcard",
+     "cap": "Domicilio: Chacabuco 4261",
+     "w": 1,
+     "kb": [
+      [
+       1.6,
+       0.25,
+       0.85
+      ],
+      [
+       2.0,
+       0.25,
+       0.86
+      ]
+     ],
+     "rot": 1
+    },
+    {
+     "k": "map",
+     "cam": [
+      [
+       -58.5,
+       -34.55,
+       2200
+      ],
+      [
+       -58.49,
+       -34.51,
+       3600
+      ]
+     ],
+     "w": 1,
+     "geo": "world",
+     "relief": false,
+     "kx": 0.8,
+     "pins": [
+      {
+       "ll": [
+        -58.49,
+        -34.51
+       ],
+       "name": "Olivos",
+       "sub": "Chacabuco 4261",
+       "at": 0.2,
+       "red": true
+      },
+      {
+       "ll": [
+        -58.38,
+        -34.6
+       ],
+       "name": "Buenos Aires",
+       "at": 0.4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e35",
+   "text": "The lead stalled. And in early 1958, the family moved out of Chacabuco Street. The Israelis lost the trail.",
+   "shots": [
+    {
+     "k": "black"
+    }
+   ],
+   "tail": 1.0
+  },
+  {
+   "t": "vo",
+   "id": "e36",
+   "text": "That same March, in Munich, an American officer was writing to headquarters.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "ei_cia58@1",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.45
+      ],
+      [
+       1.25,
+       0.5,
+       0.4
+      ]
+     ],
+     "w": 1,
+     "sfx": [
+      {
+       "src": "page"
+      },
+      {
+       "src": "stamp",
+       "at": 0.4,
+       "vol": 0.5
+      }
+     ],
+     "tab": "CIA · ROUTING SHEET",
+     "ref": "Dispatch, Chief of Base Munich · 19 March 1958 · Vol. 1, doc. 41",
+     "cnt": "012",
+     "credit": "CIA name file 'Eichmann, Adolf' · NARA RG 263 · released 2000–2006",
+     "stamps": [
+      {
+       "text": "DECLASSIFIED",
+       "at": 0.4,
+       "x": 0.65,
+       "y": 0.55,
+       "rot": -8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e37",
+   "text": "Dispatch, the nineteenth of March, 1958. From the C.I.A. base in Munich. Subject: Near Eastern connections. It passes on what the West German foreign intelligence service, the B.N.D., had told the Americans about former Nazis in the Middle East.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "ei_cia58@2",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.35
+      ],
+      [
+       1.7,
+       0.5,
+       0.24
+      ]
+     ],
+     "w": 1.3,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.6,
+        0.21,
+        0.75,
+        0.233
+       ],
+       "at": 0.1,
+       "d": 0.2
+      },
+      {
+       "r": [
+        0.24,
+        0.232,
+        0.66,
+        0.25
+       ],
+       "at": 0.3,
+       "d": 0.2
+      },
+      {
+       "r": [
+        0.37,
+        0.267,
+        0.555,
+        0.289
+       ],
+       "at": 0.5,
+       "d": 0.2
+      }
+     ],
+     "tab": "CIA · MUNICH",
+     "ref": "Dispatch, Chief of Base Munich · 19 March 1958 · Vol. 1, doc. 41",
+     "cnt": "013",
+     "credit": "CIA name file 'Eichmann, Adolf' · NARA RG 263 · released 2000–2006"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e38",
+   "text": "On the second page, paragraph c.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "ei_cia58@3",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.45
+      ],
+      [
+       1.5,
+       0.55,
+       0.33
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "tab": "CIA · MUNICH",
+     "ref": "Dispatch, Chief of Base Munich · 19 March 1958 · Vol. 1, doc. 41 · page 2",
+     "cnt": "014",
+     "credit": "CIA name file 'Eichmann, Adolf' · NARA RG 263 · released 2000–2006",
+     "slide": "left"
+    }
+   ],
+   "tail": 0.5
+  },
+  {
+   "t": "vo",
+   "id": "e39",
+   "text": "Adolf Eichmann, the paragraph begins, became an S.S. lieutenant colonel. He is reported to have lived in Argentina under the alias Clemens since 1952.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "ei_cia58@3",
+     "kb": [
+      [
+       1.6,
+       0.55,
+       0.32
+      ],
+      [
+       2.3,
+       0.56,
+       0.315
+      ]
+     ],
+     "w": 1.4,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.33,
+        0.292,
+        0.548,
+        0.31
+       ],
+       "at": 0.05,
+       "d": 0.2
+      },
+      {
+       "r": [
+        0.548,
+        0.302,
+        0.785,
+        0.319
+       ],
+       "at": 0.4,
+       "d": 0.25
+      },
+      {
+       "r": [
+        0.337,
+        0.312,
+        0.632,
+        0.33
+       ],
+       "at": 0.62,
+       "d": 0.25
+      }
+     ],
+     "tab": "CIA · MUNICH",
+     "ref": "Dispatch, Chief of Base Munich · 19 March 1958 · Vol. 1, doc. 41 · page 2",
+     "cnt": "015",
+     "credit": "CIA name file 'Eichmann, Adolf' · NARA RG 263 · released 2000–2006",
+     "slide": "none"
+    }
+   ],
+   "tail": 0.8
+  },
+  {
+   "t": "vo",
+   "id": "e40",
+   "text": "Clemens. His real alias was Klement. Close enough, the historian Timothy Naftali later wrote, to have been used to find him.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "ei_naftali@5",
+     "kb": [
+      [
+       1.3,
+       0.5,
+       0.45
+      ],
+      [
+       1.6,
+       0.5,
+       0.46
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.245,
+        0.398,
+        0.83,
+        0.423
+       ],
+       "at": 0.1,
+       "d": 0.25
+      },
+      {
+       "r": [
+        0.245,
+        0.433,
+        0.84,
+        0.493
+       ],
+       "at": 0.4,
+       "d": 0.35
+      }
+     ],
+     "tab": "IWG REPORT · 2006",
+     "ref": "Naftali, 'New Information … on the Adolf Eichmann Case', p. 5",
+     "cnt": "016",
+     "credit": "T. Naftali, report for the Nazi War Crimes IWG · National Archives, June 2006"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e41",
+   "text": "The rest of the paragraph is wrong. It says he was born in Israel. He wasn't. And it ends with a rumour: that despite being responsible for the mass extermination of Jews, he now lives in Jerusalem.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "ei_cia58@3",
+     "kb": [
+      [
+       1.9,
+       0.57,
+       0.32
+      ],
+      [
+       2.3,
+       0.55,
+       0.335
+      ]
+     ],
+     "w": 1.4,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.598,
+        0.292,
+        0.765,
+        0.31
+       ],
+       "at": 0.1,
+       "d": 0.2
+      },
+      {
+       "r": [
+        0.405,
+        0.321,
+        0.78,
+        0.34
+       ],
+       "at": 0.45,
+       "d": 0.2
+      },
+      {
+       "r": [
+        0.337,
+        0.335,
+        0.6,
+        0.357
+       ],
+       "at": 0.7,
+       "d": 0.2
+      }
+     ],
+     "tab": "CIA · MUNICH",
+     "ref": "Dispatch, Chief of Base Munich · 19 March 1958 · Vol. 1, doc. 41 · page 2",
+     "cnt": "017",
+     "credit": "CIA name file 'Eichmann, Adolf' · NARA RG 263 · released 2000–2006",
+     "slide": "none"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e42",
+   "text": "The dispatch asks headquarters for full traces on the people listed. In the released file there is no sign that anyone acted on the Eichmann line, or told Israel.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "ei_cia58@4",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.35
+      ],
+      [
+       1.5,
+       0.5,
+       0.3
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.26,
+        0.272,
+        0.8,
+        0.316
+       ],
+       "at": 0.25,
+       "d": 0.35
+      }
+     ],
+     "tab": "CIA · MUNICH",
+     "ref": "Dispatch, Chief of Base Munich · 19 March 1958 · Vol. 1, doc. 41 · page 3",
+     "cnt": "018",
+     "credit": "CIA name file 'Eichmann, Adolf' · NARA RG 263 · released 2000–2006"
+    },
+    {
+     "k": "dc_doc",
+     "dimg": "ei_cia58x@1",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.4
+      ],
+      [
+       1.4,
+       0.4,
+       0.3
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "tab": "CIA · EXTRACT",
+     "ref": "Extract filed in the Eichmann name file · Vol. 1, doc. 42",
+     "cnt": "019",
+     "credit": "CIA name file 'Eichmann, Adolf' · NARA RG 263 · released 2000–2006",
+     "stamps": [
+      {
+       "text": "FILED",
+       "at": 0.5,
+       "x": 0.72,
+       "y": 0.7,
+       "rot": -6,
+       "col": "blue"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e43",
+   "text": "When the file was released in 2006, Naftali's report for the government's Nazi War Crimes working group put it bluntly. As it was not then U.S. policy to pursue Nazi war criminals, the C.I.A. did not act on the report.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "ei_naftali@5",
+     "kb": [
+      [
+       1.4,
+       0.5,
+       0.5
+      ],
+      [
+       1.75,
+       0.5,
+       0.52
+      ]
+     ],
+     "w": 1.3,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.62,
+        0.469,
+        0.83,
+        0.492
+       ],
+       "at": 0.35,
+       "d": 0.2
+      },
+      {
+       "r": [
+        0.244,
+        0.503,
+        0.8,
+        0.528
+       ],
+       "at": 0.55,
+       "d": 0.3
+      }
+     ],
+     "tab": "IWG REPORT · 2006",
+     "ref": "Naftali, p. 5",
+     "cnt": "020",
+     "credit": "T. Naftali, report for the Nazi War Crimes IWG · National Archives, June 2006"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e44",
+   "text": "Not everyone read it that way. Robert Wolfe, for decades the National Archives' senior expert on captured German records, argued that the report was partly wrong, that Israel had heard the same rumour years before, and that the C.I.A. preferred to leave the matter to the West Germans.",
+   "shots": [
+    {
+     "k": "quote",
+     "text": "...partly erroneous...",
+     "who": "Robert Wolfe, National Archives, on the March 1958 report",
+     "w": 1,
+     "size": 60
+    },
+    {
+     "k": "type",
+     "lines": [
+      "TWO READINGS OF ONE PAGE",
+      "NAFTALI · \"DID NOT ACT\"",
+      "WOLFE · \"PARTLY ERRONEOUS\""
+     ],
+     "w": 1,
+     "left": true
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e45",
+   "text": "Naftali's report raised a darker possibility. That West German intelligence could have caught Eichmann in the 1950s, but feared what he might say about Hans Globke, a senior aide to Chancellor Konrad Adenauer, who in the 1930s had assisted in the writing of the Nuremberg race laws.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "ei_naftali@4",
+     "kb": [
+      [
+       1.3,
+       0.5,
+       0.85
+      ],
+      [
+       1.6,
+       0.5,
+       0.88
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "tab": "IWG REPORT · 2006",
+     "ref": "Naftali, p. 4",
+     "cnt": "021",
+     "credit": "T. Naftali, report for the Nazi War Crimes IWG · National Archives, June 2006"
+    },
+    {
+     "k": "dc_doc",
+     "dimg": "ei_naftali@5",
+     "kb": [
+      [
+       1.3,
+       0.5,
+       0.15
+      ],
+      [
+       1.6,
+       0.5,
+       0.16
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.19,
+        0.083,
+        0.845,
+        0.141
+       ],
+       "at": 0.1,
+       "d": 0.3
+      },
+      {
+       "r": [
+        0.19,
+        0.153,
+        0.865,
+        0.211
+       ],
+       "at": 0.5,
+       "d": 0.3
+      }
+     ],
+     "tab": "IWG REPORT · 2006",
+     "ref": "Naftali, p. 5",
+     "cnt": "022",
+     "credit": "T. Naftali, report for the Nazi War Crimes IWG · National Archives, June 2006",
+     "slide": "none"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e46",
+   "text": "And Naftali pointed to the timing. At the very moment the C.I.A. and the B.N.D. had the Clemens report, the Israelis were giving up their search in Argentina, because they could not work out his alias.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "ei_naftali@5",
+     "kb": [
+      [
+       1.4,
+       0.5,
+       0.68
+      ],
+      [
+       1.7,
+       0.5,
+       0.7
+      ]
+     ],
+     "w": 1.3,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.244,
+        0.608,
+        0.835,
+        0.703
+       ],
+       "at": 0.2,
+       "d": 0.4
+      },
+      {
+       "r": [
+        0.243,
+        0.783,
+        0.855,
+        0.843
+       ],
+       "at": 0.7,
+       "d": 0.25
+      }
+     ],
+     "tab": "IWG REPORT · 2006",
+     "ref": "Naftali, p. 5",
+     "cnt": "023",
+     "credit": "T. Naftali, report for the Nazi War Crimes IWG · National Archives, June 2006"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e47",
+   "text": "For more than a year, nothing happened. Then, at the end of 1959, Fritz Bauer went back to the Israelis. This time he had a name.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "LATE 1959",
+      "\"RICARDO KLEMENT\""
+     ],
+     "w": 1,
+     "sfx": "tick"
+    }
+   ],
+   "tail": 1.2
+  },
+  {
+   "t": "hold",
+   "id": "ch3",
+   "dur": 5.5,
+   "chapter": "Ricardo Klement",
+   "shots": [
+    {
+     "k": "dc_chapter",
+     "n": "FILE 03",
+     "title": "Ricardo Klement",
+     "sfx": [
+      {
+       "src": "drawer",
+       "vol": 0.4,
+       "at": 0.05
+      },
+      {
+       "src": "boom_hit",
+       "vol": 0.45,
+       "at": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e48",
+   "text": "According to Harel's account, Bauer now had a second source, who knew the name Eichmann was living under: Ricardo Klement. Bauer never said who it was. In 2021, the {Sood-doytcheh Tsytung|Süddeutsche Zeitung} reported that it was a German geologist, Gerhard Klammer, who had worked alongside Eichmann in Argentina.",
+   "shots": [
+    {
+     "k": "dc_print",
+     "dimg": "ei_bauer",
+     "cap": "Fritz Bauer",
+     "w": 1,
+     "kb": [
+      [
+       1.1,
+       0.5,
+       0.4
+      ],
+      [
+       1.3,
+       0.5,
+       0.35
+      ]
+     ],
+     "rot": -1,
+     "credit": "Fritz Bauer Institut / A. Mergen"
+    },
+    {
+     "k": "type",
+     "lines": [
+      "SOURCE 2",
+      "GERHARD KLAMMER · GEOLOGIST",
+      "as reported by Süddeutsche Zeitung, 2021"
+     ],
+     "w": 1,
+     "left": true
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e49",
+   "text": "Harel decided to send a specialist. Zvi Aharoni, a German-born interrogator from the Shin Bet. He landed in Buenos Aires on the last day of February 1960.",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       -20,
+       0,
+       9
+      ],
+      [
+       -50,
+       -25,
+       14
+      ]
+     ],
+     "w": 1,
+     "geo": "world",
+     "relief": false,
+     "kx": 0.8,
+     "pins": [
+      {
+       "ll": [
+        34.89,
+        32.0
+       ],
+       "name": "Israel",
+       "at": 0.05
+      },
+      {
+       "ll": [
+        -58.38,
+        -34.6
+       ],
+       "name": "Buenos Aires",
+       "sub": "Feb. 29, 1960 · Zvi Aharoni",
+       "at": 0.55,
+       "red": true
+      }
+     ],
+     "routes": [
+      {
+       "pts": [
+        [
+         34.89,
+         32.0
+        ],
+        [
+         10,
+         30
+        ],
+        [
+         -17,
+         14
+        ],
+        [
+         -40,
+         -15
+        ],
+        [
+         -58.38,
+         -34.6
+        ]
+       ],
+       "at": 0.1,
+       "d": 0.6
+      }
+     ],
+     "sfx": "whoosh"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e50",
+   "text": "The Klements had left the old house. According to Harel's account, the team used a simple trick: a young man turned up there with a present for one of the sons, and asked where the family had gone. The answer led north, to San Fernando.",
+   "shots": [
+    {
+     "k": "dc_recon",
+     "w": 1,
+     "sfx": "shutter",
+     "dimg": "ei_landsat",
+     "kb": [
+      [
+       1.0,
+       0.55,
+       0.5
+      ],
+      [
+       2.0,
+       0.5,
+       0.4
+      ]
+     ],
+     "coords": "34°30′S 58°30′W",
+     "sensor": "LANDSAT 8 · 2014 IMAGE",
+     "date": "MARCH 1960",
+     "boxes": [
+      {
+       "r": [
+        0.47,
+        0.36,
+        0.54,
+        0.43
+       ],
+       "at": 0.2,
+       "label": "OLIVOS"
+      },
+      {
+       "r": [
+        0.4,
+        0.28,
+        0.49,
+        0.37
+       ],
+       "at": 0.6,
+       "label": "SAN FERNANDO"
+      }
+     ],
+     "label": "RECONSTRUCTION",
+     "credit": "NASA / USGS Landsat 8 (present-day image)"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e51",
+   "text": "There, on Garibaldi Street, stood a small brick house the family was building. The land was registered to a Veronika Liebl de Fichmann. His wife's name, with one letter changed.",
+   "shots": [
+    {
+     "k": "dc_recon",
+     "w": 1,
+     "sfx": "shutter",
+     "dimg": "ei_landsat",
+     "kb": [
+      [
+       2.4,
+       0.45,
+       0.34
+      ],
+      [
+       4.6,
+       0.44,
+       0.325
+      ]
+     ],
+     "coords": "34°27′S 58°34′W",
+     "sensor": "LANDSAT 8 · 2014 IMAGE",
+     "date": "MARCH 1960",
+     "boxes": [
+      {
+       "r": [
+        0.425,
+        0.31,
+        0.455,
+        0.34
+       ],
+       "at": 0.45,
+       "label": "GARIBALDI ST. (APPROX.)"
+      }
+     ],
+     "label": "RECONSTRUCTION",
+     "credit": "NASA / USGS Landsat 8"
+    },
+    {
+     "k": "type",
+     "lines": [
+      "VERONIKA LIEBL DE FICHMANN",
+      "E → F"
+     ],
+     "w": 1,
+     "sfx": "tick"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e52",
+   "text": "On March nineteenth, Aharoni saw the man for the first time. Balding, in his fifties, walking home from the bus. Two days later, on March twenty-first, the team watched what looked like a family celebration at the house. In Israel, Harel's people checked the file. On March twenty-first, 1935, Adolf Eichmann had married Vera Liebl. It was their silver wedding anniversary.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "ei_1960",
+     "kb": [
+      [
+       1.2,
+       0.5,
+       0.3
+      ],
+      [
+       1.4,
+       0.5,
+       0.28
+      ]
+     ],
+     "w": 1,
+     "fit": "print",
+     "grade": "bw",
+     "credit": "Israel GPO · 1960"
+    },
+    {
+     "k": "type",
+     "lines": [
+      "MARCH 21, 1935 · MARRIAGE",
+      "MARCH 21, 1960 · 25 YEARS"
+     ],
+     "w": 1,
+     "left": true,
+     "sfx": "tick"
+    },
+    {
+     "k": "dc_doc",
+     "dimg": "ei_ss37@2",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.4
+      ],
+      [
+       1.3,
+       0.5,
+       0.35
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "tab": "SS PERSONNEL RECORD",
+     "ref": "Captured German record in the CIA file · Vol. 2, doc. 1",
+     "cnt": "024",
+     "credit": "CIA name file 'Eichmann, Adolf' · NARA RG 263 · released 2000–2006"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e54",
+   "text": "Aharoni needed pictures. Using people who didn't know what the mission was, he had Klement drawn into conversation near his home, and photographed him with a Leica hidden in a leather briefcase.",
+   "shots": [
+    {
+     "k": "dc_print",
+     "dimg": "ei_redcross",
+     "cap": "PHOTO · 1950 (ICRC document)",
+     "rot": -3,
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.4
+      ],
+      [
+       1.2,
+       0.48,
+       0.38
+      ]
+     ],
+     "sfx": "shutter"
+    },
+    {
+     "k": "type",
+     "lines": [
+      "LEICA · HIDDEN IN A BRIEFCASE",
+      "APRIL 1960"
+     ],
+     "w": 1,
+     "left": true,
+     "sfx": "shutter"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e55",
+   "text": "In Israel, the new photographs were laid next to pictures from Eichmann's S.S. file, taken at least fifteen years earlier. Experts compared one detail above all others. The shape of the left ear. It matched.",
+   "shots": [
+    {
+     "k": "dc_print",
+     "dimg": "ei_1942c",
+     "cap": "SS FILE · c. 1942",
+     "w": 1,
+     "kb": [
+      [
+       1.2,
+       0.62,
+       0.45
+      ],
+      [
+       1.9,
+       0.72,
+       0.42
+      ]
+     ],
+     "rot": -2,
+     "grade": "bw"
+    },
+    {
+     "k": "dc_print",
+     "dimg": "ei_1960",
+     "cap": "1960",
+     "w": 1,
+     "kb": [
+      [
+       1.2,
+       0.35,
+       0.4
+      ],
+      [
+       1.9,
+       0.25,
+       0.38
+      ]
+     ],
+     "rot": 2,
+     "stamps": [
+      {
+       "text": "MATCH",
+       "at": 0.6,
+       "x": 0.7,
+       "y": 0.75,
+       "rot": -8
+      }
+     ],
+     "sfx": [
+      {
+       "src": "stamp",
+       "at": 0.6,
+       "vol": 0.55
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e56",
+   "text": "Ben-Gurion approved the operation. Eichmann was to be taken alive, flown to Israel, and tried there. Israel had no extradition treaty with Argentina. Argentina would not be asked.",
+   "shots": [
+    {
+     "k": "dc_print",
+     "dimg": "ei_bg1960",
+     "cap": "David Ben-Gurion · Prime Minister · 1960",
+     "w": 1,
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.12,
+       0.5,
+       0.45
+      ]
+     ],
+     "rot": 1,
+     "tab": "ISRAEL",
+     "credit": "Israel GPO"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e57",
+   "text": "Harel assembled about thirty people. Twelve of them were directly involved in the capture and the transfer.",
+   "shots": [
+    {
+     "k": "dc_org",
+     "title": "OPERATION · BUENOS AIRES · MAY 1960",
+     "nodes": [
+      {
+       "id": "bg",
+       "name": "David Ben-Gurion",
+       "role": "Prime Minister · approves",
+       "x": 0.5,
+       "y": 0.15,
+       "at": 0.0,
+       "dimg": "ei_bg1960"
+      },
+      {
+       "id": "harel",
+       "name": "Isser Harel",
+       "role": "Head of Mossad · in Buenos Aires",
+       "x": 0.5,
+       "y": 0.38,
+       "at": 0.12,
+       "dimg": "ei_harel"
+      },
+      {
+       "id": "eitan",
+       "name": "Rafi Eitan",
+       "role": "commander on the ground",
+       "x": 0.5,
+       "y": 0.6,
+       "at": 0.25
+      },
+      {
+       "id": "malkin",
+       "name": "Peter Malkin",
+       "role": "the grab",
+       "x": 0.18,
+       "y": 0.82,
+       "at": 0.4,
+       "dimg": "ei_malkin"
+      },
+      {
+       "id": "shalom",
+       "name": "Avraham Shalom",
+       "role": "deputy",
+       "x": 0.38,
+       "y": 0.82,
+       "at": 0.48
+      },
+      {
+       "id": "aharoni",
+       "name": "Zvi Aharoni",
+       "role": "driver · interrogator",
+       "x": 0.62,
+       "y": 0.82,
+       "at": 0.56
+      },
+      {
+       "id": "elian",
+       "name": "Yonah Elian",
+       "role": "anaesthetist",
+       "x": 0.82,
+       "y": 0.82,
+       "at": 0.64
+      },
+      {
+       "id": "bauer",
+       "name": "Fritz Bauer",
+       "role": "the tip",
+       "x": 0.15,
+       "y": 0.38,
+       "at": 0.75,
+       "dimg": "ei_bauer"
+      },
+      {
+       "id": "tgt",
+       "name": "\"Ricardo Klement\"",
+       "role": "Garibaldi Street",
+       "x": 0.85,
+       "y": 0.38,
+       "at": 0.82,
+       "red": true,
+       "dimg": "ei_1960"
+      }
+     ],
+     "edges": [
+      [
+       "bg",
+       "harel"
+      ],
+      [
+       "harel",
+       "eitan"
+      ],
+      [
+       "eitan",
+       "malkin"
+      ],
+      [
+       "eitan",
+       "shalom"
+      ],
+      [
+       "eitan",
+       "aharoni"
+      ],
+      [
+       "eitan",
+       "elian"
+      ],
+      [
+       "bauer",
+       "harel",
+       {
+        "dash": true
+       }
+      ],
+      [
+       "harel",
+       "tgt",
+       {
+        "dash": true
+       }
+      ]
+     ],
+     "w": 2.0,
+     "focus": "tgt",
+     "focusAt": 0.85
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e58",
+   "text": "Rafi Eitan commanded on the ground. Peter Malkin would make the grab. Aharoni would drive the car, and run the interrogation. Yonah Elian, an anaesthetist, would keep the prisoner sedated when the time came.",
+   "shots": [
+    {
+     "k": "dc_print",
+     "dimg": "ei_malkin",
+     "cap": "Peter Malkin · April 1960",
+     "w": 1,
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.12,
+       0.5,
+       0.45
+      ]
+     ],
+     "rot": -2,
+     "tab": "TEAM"
+    },
+    {
+     "k": "dc_print",
+     "dimg": "ei_team",
+     "cap": "Ben-Gurion with members of the team, later",
+     "w": 1,
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.15,
+       0.5,
+       0.45
+      ]
+     ],
+     "rot": 2
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e59",
+   "text": "Harel flew to Buenos Aires himself at the end of April. Equipment arrived in ordinary-looking parcels, sent by three airlines. Handcuffs. Licence plates. A small forgery workshop. The team rented seven properties around the city.",
+   "shots": [
+    {
+     "k": "dc_print",
+     "dimg": "ei_harel_elal",
+     "cap": "El Al crew card issued to Isser Harel for the operation",
+     "w": 1,
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.4,
+       0.7,
+       0.4
+      ]
+     ],
+     "tab": "EXHIBIT 4",
+     "rot": -1
+    },
+    {
+     "k": "type",
+     "lines": [
+      "HANDCUFFS · LICENCE PLATES · FORGERY KIT",
+      "7 PROPERTIES · 2 CARS"
+     ],
+     "w": 1,
+     "left": true,
+     "sfx": "tick"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e60",
+   "text": "They watched his routine. Every evening he took the same bus home, and walked the last stretch to Garibaldi Street. The capture was set for May tenth. It was moved, by one day, to the eleventh.",
+   "shots": [
+    {
+     "k": "timeline",
+     "items": [
+      [
+       "APR 26",
+       "surveillance begins"
+      ],
+      [
+       "APR 29",
+       "Harel flies to Argentina"
+      ],
+      [
+       "MAY 10",
+       "planned date"
+      ],
+      [
+       "MAY 11",
+       "moved one day"
+      ]
+     ],
+     "w": 1,
+     "focus": 3
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e61",
+   "text": "There was one more problem: the way out. The only way to get a prisoner home was a plane Israel controlled. And one was already on the calendar. In May 1960 Argentina was celebrating a hundred and fifty years since its revolution, and Israel was sending an official delegation, on a special El Al flight.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "ei_britannia",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.15,
+       0.55,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "credit": "El Al Bristol Britannia · Fritz Cohen, Israel GPO"
+    },
+    {
+     "k": "type",
+     "lines": [
+      "MAY 25, 1960",
+      "ARGENTINA · 150 YEARS"
+     ],
+     "w": 1
+    }
+   ],
+   "tail": 1.0
+  },
+  {
+   "t": "hold",
+   "id": "ch4",
+   "dur": 5.5,
+   "chapter": "Nine Days",
+   "shots": [
+    {
+     "k": "dc_chapter",
+     "n": "FILE 04",
+     "title": "Nine Days",
+     "sfx": [
+      {
+       "src": "drawer",
+       "vol": 0.4,
+       "at": 0.05
+      },
+      {
+       "src": "boom_hit",
+       "vol": 0.45,
+       "at": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e62",
+   "text": "May eleventh. Two cars on Garibaldi Street. Aharoni at the wheel of one, with Eitan, Malkin and Shalom. The second car parked a little further along.",
+   "shots": [
+    {
+     "k": "dc_recon",
+     "w": 1,
+     "sfx": "shutter",
+     "dimg": "ei_landsat",
+     "kb": [
+      [
+       3.6,
+       0.44,
+       0.325
+      ],
+      [
+       5.2,
+       0.44,
+       0.325
+      ]
+     ],
+     "coords": "34°27′S 58°34′W",
+     "sensor": "LANDSAT 8 · 2014 IMAGE",
+     "date": "11 MAY 1960 · 19:30",
+     "boxes": [
+      {
+       "r": [
+        0.43,
+        0.318,
+        0.445,
+        0.332
+       ],
+       "at": 0.3,
+       "label": "CAR 1"
+      },
+      {
+       "r": [
+        0.445,
+        0.314,
+        0.46,
+        0.328
+       ],
+       "at": 0.55,
+       "label": "CAR 2"
+      }
+     ],
+     "label": "RECONSTRUCTION",
+     "credit": "NASA / USGS Landsat 8"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e63",
+   "text": "The usual bus came at twenty to eight. He wasn't on it. They waited. At about five past eight, another bus stopped, and a man got off and started walking toward them.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "19:40 · NO",
+      "20:05 · YES"
+     ],
+     "w": 1,
+     "left": true,
+     "sfx": "tick"
+    },
+    {
+     "k": "clip",
+     "v": "ei_v_trial",
+     "ss": 56.0,
+     "w": 1,
+     "label": "Representative footage",
+     "grade": "night",
+     "rate": 0.5,
+     "credit": "Universal-International News, 1961"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e64",
+   "text": "Malkin stepped out. Un momentito, señor. The man stepped back. Malkin seized him, Shalom took his legs, and they bundled him into the back of the car. By Malkin's own estimate, it took a little over twenty seconds. According to Aharoni, he told the prisoner, in German: one sound, and you're dead. The man lay still.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "ei_gloves",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.25,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "credit": "Bronze cast of the gloves Peter Malkin wore · Biosketch, CC0"
+    },
+    {
+     "k": "stat",
+     "sub": "by Peter Malkin's own estimate",
+     "w": 1,
+     "big": "≈ 20 seconds",
+     "size": 140,
+     "srcl": "Malkin, Eichmann in My Hands (1990)"
+    },
+    {
+     "k": "black",
+     "sfx": {
+      "src": "subhum",
+      "vol": 0.3
+     }
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e66",
+   "text": "As they drove, Eitan ran his hands over the man's body, looking for the scars described in Eichmann's file. I blindfolded him, Eitan said later, and checked his scars. When he found them, he said in Hebrew: It's him.",
+   "shots": [
+    {
+     "k": "quote",
+     "text": "I blindfolded him and checked his scars.",
+     "who": "Rafi Eitan, as quoted by AFP / Times of Israel",
+     "w": 1
+    },
+    {
+     "k": "type",
+     "lines": [
+      "\"IT'S HIM.\""
+     ],
+     "w": 1
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e67",
+   "text": "At the safe house, Aharoni began the questioning. In his account, the prisoner first gave his name as Ricardo Klement. Then as Otto Heninger. Asked for his S.S. number, he gave it straight away. Four five three two six. And then he said: I am Adolf Eichmann.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "SS NO. 45326",
+      "NSDAP NO. 889895"
+     ],
+     "w": 1,
+     "left": true,
+     "sfx": "type"
+    },
+    {
+     "k": "dc_doc",
+     "dimg": "ei_ss37@1",
+     "kb": [
+      [
+       1.4,
+       0.4,
+       0.2
+      ],
+      [
+       1.8,
+       0.45,
+       0.18
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "tab": "SS PERSONNEL RECORD",
+     "ref": "Captured German record in the CIA file",
+     "cnt": "025",
+     "credit": "CIA name file 'Eichmann, Adolf' · NARA RG 263 · released 2000–2006"
+    }
+   ],
+   "tail": 0.8
+  },
+  {
+   "t": "vo",
+   "id": "e68",
+   "text": "The C.I.A. heard its own version. A dispatch of June sixth, 1960, reports what an Israeli contact told an American official. There had been all sorts of checks made to insure that the prisoner was Eichmann. He was known to have certain identifying marks on his body, and these were present.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "ei_cia60jun6@1",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.35
+      ],
+      [
+       1.25,
+       0.45,
+       0.28
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.2,
+        0.262,
+        0.5,
+        0.293
+       ],
+       "at": 0.15,
+       "d": 0.2
+      }
+     ],
+     "tab": "CIA · AIR POUCH",
+     "ref": "'Capture of Adolf Eichmann' · 6 June 1960 · Vol. 1, doc. 62",
+     "cnt": "026",
+     "credit": "CIA name file 'Eichmann, Adolf' · NARA RG 263 · released 2000–2006"
+    },
+    {
+     "k": "dc_doc",
+     "dimg": "ei_cia60jun6@1",
+     "kb": [
+      [
+       1.7,
+       0.45,
+       0.83
+      ],
+      [
+       2.0,
+       0.45,
+       0.84
+      ]
+     ],
+     "w": 1.4,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.09,
+        0.806,
+        0.82,
+        0.845
+       ],
+       "at": 0.1,
+       "d": 0.35
+      },
+      {
+       "r": [
+        0.09,
+        0.835,
+        0.755,
+        0.858
+       ],
+       "at": 0.55,
+       "d": 0.3
+      }
+     ],
+     "tab": "CIA · AIR POUCH",
+     "ref": "6 June 1960 · page 1",
+     "cnt": "027",
+     "credit": "CIA name file 'Eichmann, Adolf' · NARA RG 263 · released 2000–2006",
+     "slide": "none"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e69",
+   "text": "His S.S. tattoo was there, the dispatch says. Israeli accounts describe a scar where he had tried to remove it. His handwriting was compared, and found identical.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "ei_cia60jun6@1",
+     "kb": [
+      [
+       2.0,
+       0.5,
+       0.86
+      ],
+      [
+       2.2,
+       0.52,
+       0.865
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.2,
+        0.85,
+        0.47,
+        0.875
+       ],
+       "at": 0.1,
+       "d": 0.25
+      },
+      {
+       "r": [
+        0.49,
+        0.85,
+        0.9,
+        0.875
+       ],
+       "at": 0.55,
+       "d": 0.25
+      }
+     ],
+     "tab": "CIA · AIR POUCH",
+     "ref": "6 June 1960 · page 1",
+     "cnt": "028",
+     "credit": "CIA name file 'Eichmann, Adolf' · NARA RG 263 · released 2000–2006",
+     "slide": "none"
+    },
+    {
+     "k": "dc_doc",
+     "dimg": "ei_cia60jun6@2",
+     "kb": [
+      [
+       1.8,
+       0.3,
+       0.23
+      ],
+      [
+       2.0,
+       0.3,
+       0.24
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.09,
+        0.218,
+        0.32,
+        0.252
+       ],
+       "at": 0.2,
+       "d": 0.3
+      }
+     ],
+     "tab": "CIA · AIR POUCH",
+     "ref": "6 June 1960 · page 2",
+     "cnt": "029",
+     "credit": "CIA name file 'Eichmann, Adolf' · NARA RG 263 · released 2000–2006",
+     "slide": "none"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e70",
+   "text": "To be certain, the contact said, a man was brought in from a kibbutz who had worked with Eichmann before the war. He went over their old meetings, making a number of small mistakes. Eichmann corrected every mistake.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "ei_cia60jun6@2",
+     "kb": [
+      [
+       1.6,
+       0.45,
+       0.26
+      ],
+      [
+       1.9,
+       0.5,
+       0.28
+      ]
+     ],
+     "w": 1.5,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.09,
+        0.235,
+        0.8,
+        0.262
+       ],
+       "at": 0.15,
+       "d": 0.3
+      },
+      {
+       "r": [
+        0.09,
+        0.262,
+        0.4,
+        0.306
+       ],
+       "at": 0.45,
+       "d": 0.2
+      },
+      {
+       "r": [
+        0.42,
+        0.275,
+        0.8,
+        0.306
+       ],
+       "at": 0.75,
+       "d": 0.2
+      }
+     ],
+     "tab": "CIA · AIR POUCH",
+     "ref": "6 June 1960 · page 2",
+     "cnt": "030",
+     "credit": "CIA name file 'Eichmann, Adolf' · NARA RG 263 · released 2000–2006"
+    }
+   ],
+   "tail": 1.0
+  },
+  {
+   "t": "vo",
+   "id": "e71",
+   "text": "He was kept in a back room, chained to a bed, blindfolded, watched around the clock. The guards were ordered not to talk to him. In those days he signed a short statement agreeing to go to Israel and stand trial there. It is dated Buenos Aires, May 1960, and says he was promised nothing and threatened with nothing. Harel called it voluntary. It was signed by a man chained to a bed.",
+   "shots": [
+    {
+     "k": "black"
+    },
+    {
+     "k": "dc_doc",
+     "head": [
+      "DECLARATION · BUENOS AIRES, MAY 1960",
+      "summary of contents as published"
+     ],
+     "lines": [
+      "Agrees to be taken to Israel",
+      "and to stand trial before a competent court there.",
+      "No promises were made to him.",
+      "No threats were made against him."
+     ],
+     "kb": [
+      [
+       1.1,
+       0.5,
+       0.3
+      ],
+      [
+       1.28,
+       0.5,
+       0.33
+      ]
+     ],
+     "w": 1.3,
+     "sfx": "type",
+     "hl": [
+      {
+       "line": 1,
+       "at": 0.2,
+       "d": 0.3
+      },
+      {
+       "line": 3,
+       "at": 0.6,
+       "d": 0.3
+      }
+     ],
+     "tab": "EXHIBIT 5",
+     "cnt": "031",
+     "credit": "Summary, not the full text · as described in Isser Harel's account and later histories"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e73",
+   "text": "Now everything depended on a calendar.",
+   "shots": [
+    {
+     "k": "timeline",
+     "items": [
+      [
+       "MAY 11",
+       "capture, Garibaldi Street"
+      ],
+      [
+       "MAY 13",
+       "Israeli government informed"
+      ],
+      [
+       "MAY 15",
+       "Harel at the safe house"
+      ],
+      [
+       "MAY 19",
+       "El Al Britannia lands"
+      ],
+      [
+       "MAY 20",
+       "sedated · El Al uniform"
+      ],
+      [
+       "MAY 21",
+       "refuel at Dakar"
+      ],
+      [
+       "MAY 22",
+       "lands in Israel"
+      ]
+     ],
+     "w": 1.6,
+     "focus": 4
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e74",
+   "text": "The El Al Bristol Britannia landed in Buenos Aires on May nineteenth, carrying Israel's official delegation to the anniversary celebrations.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "ei_britannia_lod",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.55
+      ],
+      [
+       1.15,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "credit": "El Al Britannia 4X-AGA · Edgar Hirshbein · public domain"
+    },
+    {
+     "k": "photo",
+     "img": "ei_ezeiza",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "Ezeiza airport, 1960 · public domain",
+     "loc": "Ezeiza airport, Buenos Aires · 1960"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e75",
+   "text": "On the evening of the twentieth, the doctor sedated Eichmann. He was dressed in an El Al crew uniform and given papers in a false name. The cover story, according to Harel's account, was a crewman who had been hurt in a car accident and was being flown home.",
+   "shots": [
+    {
+     "k": "dc_print",
+     "dimg": "ei_harel_elal",
+     "cap": "El Al crew identity card · as issued for the operation",
+     "w": 1,
+     "kb": [
+      [
+       1.3,
+       0.6,
+       0.4
+      ],
+      [
+       1.6,
+       0.75,
+       0.35
+      ]
+     ],
+     "rot": 2
+    },
+    {
+     "k": "type",
+     "lines": [
+      "\"INJURED CREWMAN\"",
+      "EL AL UNIFORM · FALSE PAPERS"
+     ],
+     "w": 1,
+     "left": true
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e76",
+   "text": "Just after midnight, the Britannia took off. It flew north across the Atlantic, and landed once, to refuel, at Dakar, in Senegal.",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       -40,
+       -20,
+       11
+      ],
+      [
+       -10,
+       8,
+       9.5
+      ]
+     ],
+     "w": 1.4,
+     "geo": "world",
+     "relief": false,
+     "kx": 0.8,
+     "pins": [
+      {
+       "ll": [
+        -58.38,
+        -34.6
+       ],
+       "name": "Buenos Aires",
+       "sub": "May 20–21",
+       "at": 0.05
+      },
+      {
+       "ll": [
+        -17.45,
+        14.69
+       ],
+       "name": "Dakar",
+       "sub": "refuel",
+       "at": 0.45
+      },
+      {
+       "ll": [
+        34.89,
+        32.0
+       ],
+       "name": "Lod",
+       "sub": "May 22",
+       "at": 0.85,
+       "red": true
+      }
+     ],
+     "routes": [
+      {
+       "pts": [
+        [
+         -58.38,
+         -34.6
+        ],
+        [
+         -40,
+         -15
+        ],
+        [
+         -25,
+         0
+        ],
+        [
+         -17.45,
+         14.69
+        ]
+       ],
+       "at": 0.1,
+       "d": 0.4,
+       "red": true
+      },
+      {
+       "pts": [
+        [
+         -17.45,
+         14.69
+        ],
+        [
+         -5,
+         25
+        ],
+        [
+         10,
+         34
+        ],
+        [
+         34.89,
+         32.0
+        ]
+       ],
+       "at": 0.5,
+       "d": 0.4,
+       "red": true
+      }
+     ],
+     "sfx": "whoosh"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e77",
+   "text": "On May twenty-second, 1960, it landed in Israel. Eleven days after the capture. Fourteen years after he had walked away from American custody.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "ei_britannia_tlv",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.15,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "credit": "El Al Britannia over Tel Aviv · Fritz Cohen, Israel GPO"
+    }
+   ],
+   "tail": 1.5
+  },
+  {
+   "t": "hold",
+   "id": "ch5",
+   "dur": 5.5,
+   "chapter": "Jerusalem",
+   "shots": [
+    {
+     "k": "dc_chapter",
+     "n": "FILE 05",
+     "title": "Jerusalem",
+     "sfx": [
+      {
+       "src": "drawer",
+       "vol": 0.4,
+       "at": 0.05
+      },
+      {
+       "src": "boom_hit",
+       "vol": 0.45,
+       "at": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e78",
+   "text": "The next afternoon, Monday, May twenty-third, David Ben-Gurion rose in the Knesset.",
+   "shots": [
+    {
+     "k": "dc_print",
+     "dimg": "ei_bg1960",
+     "cap": "David Ben-Gurion · 1960",
+     "w": 1,
+     "kb": [
+      [
+       1.1,
+       0.5,
+       0.4
+      ],
+      [
+       1.3,
+       0.5,
+       0.35
+      ]
+     ],
+     "rot": -1,
+     "credit": "Israel GPO"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e79",
+   "text": "A short time ago, one of the greatest of Nazi war criminals, Adolf Eichmann, who was responsible, together with the Nazi leaders, for what they called the final solution of the Jewish question, that is, the extermination of six million Jews of Europe, was found by the Israel security services. Adolf Eichmann is already under arrest in Israel, and will shortly be placed on trial.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "head": [
+      "STATEMENT TO THE KNESSET · MAY 23, 1960",
+      "Prime Minister David Ben-Gurion"
+     ],
+     "lines": [
+      "A short time ago, one of the greatest of Nazi war criminals, Adolf Eichmann,",
+      "who was responsible, together with the Nazi leaders, for what they called the 'final solution of the Jewish question'",
+      "–that is, the extermination of 6,000,000 Jews of Europe–was found by the Israel security services.",
+      "Adolf Eichmann is already under arrest in Israel, and will shortly be placed on trial in Israel..."
+     ],
+     "kb": [
+      [
+       1.1,
+       0.5,
+       0.3
+      ],
+      [
+       1.28,
+       0.5,
+       0.33
+      ]
+     ],
+     "w": 1.6,
+     "sfx": "type",
+     "hl": [
+      {
+       "line": 0,
+       "at": 0.05,
+       "d": 0.2
+      },
+      {
+       "line": 2,
+       "at": 0.45,
+       "d": 0.25
+      },
+      {
+       "line": 3,
+       "at": 0.75,
+       "d": 0.2
+      }
+     ],
+     "tab": "KNESSET",
+     "cnt": "032",
+     "credit": "Text as reported by the Jewish Telegraphic Agency, May 24, 1960"
+    },
+    {
+     "k": "dc_doc",
+     "dimg": "ei_imprison",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.4
+      ],
+      [
+       1.3,
+       0.5,
+       0.35
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "tab": "TEL AVIV MAGISTRATES' COURT",
+     "ref": "First detention order · 23 May 1960",
+     "cnt": "033",
+     "credit": "Magistrates' Court, Tel Aviv · public domain"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e80",
+   "text": "The chamber heard it in silence, the Jewish Telegraphic Agency reported. Then it broke into applause.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "ei_kiosk",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.15,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "Willem van de Poll · Nationaal Archief, CC0",
+     "loc": "Tel Aviv · newspaper kiosk, Eichmann case"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e81",
+   "text": "In Washington, the C.I.A. reached for its file. On May twenty-fourth, headquarters cabled Germany. Request B.D.C. check soonest on Adolf Eichmann, S.S. colonel. The Berlin Document Center held the captured S.S. records.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "ei_cia60cap@1",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.45
+      ],
+      [
+       1.5,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1.4,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.21,
+        0.448,
+        0.79,
+        0.468
+       ],
+       "at": 0.3,
+       "d": 0.25
+      },
+      {
+       "r": [
+        0.11,
+        0.51,
+        0.82,
+        0.597
+       ],
+       "at": 0.6,
+       "d": 0.3
+      }
+     ],
+     "tab": "CIA · CABLE",
+     "ref": "Director to Berlin / Frankfurt · 24 May 1960 · Vol. 1, doc. 48",
+     "cnt": "034",
+     "credit": "CIA name file 'Eichmann, Adolf' · NARA RG 263 · released 2000–2006",
+     "stamps": [
+      {
+       "text": "IMMEDIATE",
+       "at": 0.1,
+       "x": 0.75,
+       "y": 0.12,
+       "rot": -6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e82",
+   "text": "Argentina was furious. Israel first said a group of volunteers had found him. Argentina took its complaint to the United Nations Security Council.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "ei_ezeiza",
+     "kb": [
+      [
+       1.2,
+       0.4,
+       0.45
+      ],
+      [
+       1.35,
+       0.4,
+       0.42
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "President Arturo Frondizi, Ezeiza, 1960 · public domain"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e83",
+   "text": "On June twenty-third, 1960, the Council declared that acts like this, which affect the sovereignty of a member state, may, if repeated, endanger international peace and security. It asked Israel to make appropriate reparation. It also said that Eichmann should be brought to appropriate justice.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "head": [
+      "UNITED NATIONS SECURITY COUNCIL",
+      "RESOLUTION 138 (1960) · 23 June 1960"
+     ],
+     "lines": [
+      "Mindful ... of the concern of people in all countries that Eichmann should be brought to appropriate justice for the crimes of which he is accused,",
+      "1. Declares that acts such as that under consideration, which affect the sovereignty of a Member State and therefore cause international friction, may, if repeated, endanger international peace and security;",
+      "2. Requests the Government of Israel to make appropriate reparation in accordance with the Charter of the United Nations and the rules of international law;"
+     ],
+     "kb": [
+      [
+       1.1,
+       0.5,
+       0.3
+      ],
+      [
+       1.28,
+       0.5,
+       0.33
+      ]
+     ],
+     "w": 1.6,
+     "sfx": "type",
+     "hl": [
+      {
+       "line": 1,
+       "at": 0.1,
+       "d": 0.35
+      },
+      {
+       "line": 2,
+       "at": 0.5,
+       "d": 0.25
+      },
+      {
+       "line": 0,
+       "at": 0.8,
+       "d": 0.2
+      }
+     ],
+     "tab": "UNITED NATIONS",
+     "cnt": "035",
+     "credit": "UN Security Council Resolution 138 (1960)"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e84",
+   "text": "Israel did not send him back. In August the two governments declared the dispute closed. Only in 2005 did Israel officially confirm that the men on Garibaldi Street had been Mossad agents, not volunteers.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "AUGUST 1960 · DISPUTE CLOSED",
+      "2005 · ISRAEL CONFIRMS: MOSSAD"
+     ],
+     "w": 1,
+     "left": true
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e85",
+   "text": "Meanwhile his family had sold the memoir he had worked on in Argentina, to pay for his defence. Life magazine bought it. The C.I.A. read it first.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "ei_naftali@6",
+     "kb": [
+      [
+       1.3,
+       0.5,
+       0.15
+      ],
+      [
+       1.6,
+       0.5,
+       0.17
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.247,
+        0.085,
+        0.865,
+        0.214
+       ],
+       "at": 0.2,
+       "d": 0.5
+      }
+     ],
+     "tab": "IWG REPORT · 2006",
+     "ref": "Naftali, p. 6",
+     "cnt": "036",
+     "credit": "T. Naftali, report for the Nazi War Crimes IWG · National Archives, June 2006"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e86",
+   "text": "On September twentieth, 1960, the Director of Central Intelligence, Allen Dulles, cabled the head of West German intelligence, Reinhard Gehlen. Entire material has been read. One obscure mention of Globke, which Life omitting at our request.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "ei_naftali@16",
+     "kb": [
+      [
+       1.0,
+       0.55,
+       0.35
+      ],
+      [
+       1.25,
+       0.55,
+       0.3
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.37,
+        0.232,
+        0.53,
+        0.252
+       ],
+       "at": 0.15,
+       "d": 0.2
+      }
+     ],
+     "tab": "CIA · CABLE",
+     "ref": "Director to Munich · 20 Sept. 1960 · attached to Naftali's report",
+     "cnt": "037",
+     "credit": "CIA name file 'Eichmann, Adolf' · NARA RG 263 · released 2000–2006"
+    },
+    {
+     "k": "dc_doc",
+     "dimg": "ei_naftali@16",
+     "kb": [
+      [
+       1.8,
+       0.62,
+       0.51
+      ],
+      [
+       2.1,
+       0.62,
+       0.515
+      ]
+     ],
+     "w": 1.4,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.33,
+        0.495,
+        0.92,
+        0.515
+       ],
+       "at": 0.1,
+       "d": 0.3
+      },
+      {
+       "r": [
+        0.33,
+        0.517,
+        0.62,
+        0.537
+       ],
+       "at": 0.5,
+       "d": 0.2
+      }
+     ],
+     "tab": "CIA · CABLE",
+     "ref": "20 Sept. 1960",
+     "cnt": "038",
+     "credit": "CIA name file 'Eichmann, Adolf' · NARA RG 263 · released 2000–2006",
+     "slide": "none"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e87",
+   "text": "Naftali's report says the request came from the West German government. Life ran the excerpts that winter, without the name.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "ei_naftali@6",
+     "kb": [
+      [
+       1.4,
+       0.5,
+       0.42
+      ],
+      [
+       1.7,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.247,
+        0.33,
+        0.86,
+        0.46
+       ],
+       "at": 0.1,
+       "d": 0.4
+      },
+      {
+       "r": [
+        0.246,
+        0.47,
+        0.81,
+        0.528
+       ],
+       "at": 0.65,
+       "d": 0.25
+      }
+     ],
+     "tab": "IWG REPORT · 2006",
+     "ref": "Naftali, p. 6",
+     "cnt": "039",
+     "credit": "T. Naftali, report for the Nazi War Crimes IWG · National Archives, June 2006"
+    }
+   ],
+   "tail": 1.0
+  },
+  {
+   "t": "vo",
+   "id": "e88",
+   "text": "The trial opened on April eleventh, 1961, in Jerusalem, in a theatre hall called {Bate Ha-ahm|Beit Ha'am}, rebuilt as a courtroom. Three judges: Moshe Landau, Benjamin Halevi and Yitzhak Raveh. The defendant sat in a glass booth, built to protect him.",
+   "shots": [
+    {
+     "k": "clip",
+     "v": "ei_v_trial",
+     "ss": 7.0,
+     "w": 1,
+     "credit": "Universal-International News, 1961",
+     "grade": "archive"
+    },
+    {
+     "k": "photo",
+     "img": "ei_courtroom",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.45
+      ],
+      [
+       1.15,
+       0.5,
+       0.4
+      ]
+     ],
+     "w": 1,
+     "credit": "Israel GPO · Jerusalem, 1961"
+    },
+    {
+     "k": "photo",
+     "img": "ei_judges",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.12,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "credit": "Israel GPO",
+     "lt": [
+      "Halevi · Landau · Raveh",
+      "the judges"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e89",
+   "text": "Gideon Hausner, the attorney general, prosecuted. Fifteen counts. Crimes against the Jewish people. Crimes against humanity. War crimes. Membership in criminal organisations. His opening speech was later published under the title, Six Million Accusers.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "ei_hausner",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.35
+      ],
+      [
+       1.12,
+       0.5,
+       0.3
+      ]
+     ],
+     "w": 1,
+     "fit": "print",
+     "credit": "Israel GPO",
+     "lt": [
+      "Gideon Hausner",
+      "Attorney General of Israel"
+     ]
+    },
+    {
+     "k": "type",
+     "lines": [
+      "15 COUNTS",
+      "CRIMES AGAINST THE JEWISH PEOPLE · CRIMES AGAINST HUMANITY",
+      "WAR CRIMES · CRIMINAL ORGANISATIONS"
+     ],
+     "w": 1,
+     "left": true,
+     "sfx": "type"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e90",
+   "text": "More than a hundred witnesses testified, most of them survivors. For many people, in Israel and abroad, it was the first time they had heard what had happened told in full, under oath.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "ei_hausner_q",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.15,
+       0.55,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "credit": "Israel GPO · via USHMM"
+    },
+    {
+     "k": "clip",
+     "v": "ei_v_newsreel",
+     "ss": 20.0,
+     "w": 1,
+     "credit": "Universal-International News, Dec. 1961",
+     "grade": "archive"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e91",
+   "text": "His defence was that he had only followed orders. He called himself merely a little cog in the machinery.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "ei_trial",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.3
+      ],
+      [
+       1.15,
+       0.5,
+       0.26
+      ]
+     ],
+     "w": 1,
+     "fit": "print",
+     "credit": "Israel GPO · 1961"
+    },
+    {
+     "k": "clip",
+     "v": "ei_v_newsreel",
+     "ss": 44.0,
+     "w": 1,
+     "credit": "Universal-International News, Dec. 1961",
+     "grade": "archive"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e92",
+   "text": "The court rejected it. On December eleventh and twelfth, 1961, it found him guilty on all fifteen counts. On December fifteenth, it sentenced him to death.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "ei_sentenced",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.3,
+       0.4
+      ]
+     ],
+     "w": 1,
+     "credit": "Israel GPO · December 15, 1961"
+    },
+    {
+     "k": "type",
+     "lines": [
+      "DECEMBER 15, 1961",
+      "SENTENCE: DEATH"
+     ],
+     "w": 1,
+     "left": true
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e93",
+   "text": "On May twenty-ninth, 1962, the Supreme Court rejected his appeal. That day he wrote by hand to the president of Israel, Yitzhak Ben-Zvi, asking for a pardon. Ben-Zvi refused.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "ei_ramla",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.4
+      ],
+      [
+       1.15,
+       0.5,
+       0.35
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "Israel GPO · Ramla prison, 1961"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e94",
+   "text": "Around midnight, between the thirty-first of May and the first of June, 1962, Adolf Eichmann was hanged at Ramla prison. It is the only death sentence the State of Israel has carried out.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "ei_ramla_yard",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "Israel GPO"
+    }
+   ],
+   "tail": 1.2
+  },
+  {
+   "t": "vo",
+   "id": "e95",
+   "text": "His body was cremated. Before dawn, a police boat left Jaffa port, and his ashes were scattered at sea, beyond Israel's territorial waters.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "ei_ashes",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.35
+      ],
+      [
+       1.4,
+       0.5,
+       0.3
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "tab": "ISRAEL POLICE · JAFFA PORT",
+     "ref": "Police log, Jaffa port · 1 June 1962, 04:00",
+     "cnt": "040",
+     "credit": "Israel Police log · public domain"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e96",
+   "text": "Lothar Hermann, the man who started it, wasn't paid the reward he'd been promised until 1972. Fritz Bauer died in 1968, before his part in the case was widely known.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "ei_hermann_plaque",
+     "kb": [
+      [
+       1.1,
+       0.5,
+       0.4
+      ],
+      [
+       1.3,
+       0.5,
+       0.38
+      ]
+     ],
+     "w": 1,
+     "credit": "Mariano oyarzabal, CC0"
+    },
+    {
+     "k": "dc_print",
+     "dimg": "ei_bauer",
+     "cap": "Fritz Bauer · 1903–1968",
+     "w": 1,
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.12,
+       0.5,
+       0.45
+      ]
+     ],
+     "rot": -2,
+     "credit": "Fritz Bauer Institut / A. Mergen"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e97",
+   "text": "And the C.I.A.'s page from Munich went into the archive. When it was released, in 2006, it still said what it had said in 1958.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "ei_cia58@3",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.45
+      ],
+      [
+       1.6,
+       0.56,
+       0.33
+      ]
+     ],
+     "w": 1,
+     "sfx": [
+      {
+       "src": "page"
+      },
+      {
+       "src": "stamp",
+       "at": 0.4,
+       "vol": 0.5
+      }
+     ],
+     "tab": "CIA · MUNICH",
+     "ref": "Dispatch, Chief of Base Munich · 19 March 1958 · Vol. 1, doc. 41",
+     "cnt": "041",
+     "credit": "CIA name file 'Eichmann, Adolf' · NARA RG 263 · released 2000–2006",
+     "stamps": [
+      {
+       "text": "DECLASSIFIED",
+       "at": 0.4,
+       "x": 0.7,
+       "y": 0.62,
+       "rot": -8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e98",
+   "text": "Argentina. The alias Clemens. Since 1952. And a rumour, passed along and never checked, that the man responsible for the mass extermination of the Jews now lived in Jerusalem.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "ei_cia58@3",
+     "kb": [
+      [
+       1.9,
+       0.56,
+       0.32
+      ],
+      [
+       2.3,
+       0.5,
+       0.345
+      ]
+     ],
+     "w": 1.4,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.337,
+        0.312,
+        0.632,
+        0.33
+       ],
+       "at": 0.1,
+       "d": 0.25
+      },
+      {
+       "r": [
+        0.405,
+        0.321,
+        0.78,
+        0.34
+       ],
+       "at": 0.4,
+       "d": 0.25
+      },
+      {
+       "r": [
+        0.337,
+        0.335,
+        0.6,
+        0.357
+       ],
+       "at": 0.7,
+       "d": 0.25
+      }
+     ],
+     "tab": "CIA · MUNICH",
+     "ref": "Dispatch, Chief of Base Munich · 19 March 1958 · Vol. 1, doc. 41 · page 2",
+     "cnt": "042",
+     "credit": "CIA name file 'Eichmann, Adolf' · NARA RG 263 · released 2000–2006",
+     "slide": "none"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e99",
+   "text": "Three years later, he was in Jerusalem. In a glass booth.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "ei_cia58@3",
+     "kb": [
+      [
+       2.3,
+       0.5,
+       0.345
+      ],
+      [
+       2.6,
+       0.47,
+       0.347
+      ]
+     ],
+     "w": 1,
+     "sfx": null,
+     "tab": "CIA · MUNICH",
+     "ref": "Dispatch, Chief of Base Munich · 19 March 1958 · Vol. 1, doc. 41",
+     "credit": "CIA name file 'Eichmann, Adolf' · NARA RG 263 · released 2000–2006",
+     "slide": "none"
+    }
+   ],
+   "tail": 2.5
+  },
+  {
+   "t": "hold",
+   "id": "end",
+   "dur": 9.0,
+   "shots": [
+    {
+     "k": "end",
+     "lines": [
+      "THE CLEMENS FILE",
+      "Documents: CIA name file 'Eichmann, Adolf' (NARA RG 263, Nazi War Crimes Disclosure Act) · T. Naftali, IWG report (2006) · Wannsee protocol (1942) · UN SC Res. 138 (1960)",
+      "Photographs: Israel Government Press Office (public domain), USHMM, NASA/USGS Landsat, Nationaal Archief, Wikimedia Commons contributors · Film: Universal-International News",
+      "Music: Kevin MacLeod (incompetech.com), CC BY 3.0 · Sources for every fact are listed in the description"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "hold",
+   "id": "brand",
+   "dur": 6.0,
+   "shots": [
+    {
+     "k": "brand",
+     "sub": "Secret cases. Hidden truths.",
+     "sfx": [
+      {
+       "src": "boom1_far",
+       "vol": 0.35,
+       "at": 0.3
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "music": [
+  {
+   "at": "open",
+   "until": "e06",
+   "src": "mu_drone_d",
+   "vol": 0.5,
+   "fin": 30
+  },
+  {
+   "at": "e06",
+   "until": "declass",
+   "src": "mu_gathering_darkness",
+   "vol": 0.28,
+   "fin": 20
+  },
+  {
+   "at": "title",
+   "until": "ch1",
+   "src": "mu_lightless_dawn",
+   "vol": 0.5,
+   "fin": 10
+  },
+  {
+   "at": "e08",
+   "until": "e16",
+   "src": "mu_echoes_of_time",
+   "vol": 0.24
+  },
+  {
+   "at": "e16",
+   "until": "e20",
+   "src": "mu_long_note_two",
+   "vol": 0.24
+  },
+  {
+   "at": "e20",
+   "until": "ch2",
+   "src": "mu_dark_walk",
+   "vol": 0.24
+  },
+  {
+   "at": "e27",
+   "until": "e36",
+   "src": "mu_interloper",
+   "vol": 0.25
+  },
+  {
+   "at": "e36",
+   "until": "e44",
+   "src": "mu_long_note_three",
+   "vol": 0.26
+  },
+  {
+   "at": "e44",
+   "until": "ch3",
+   "src": "mu_ossuary_air",
+   "vol": 0.24
+  },
+  {
+   "at": "e48",
+   "until": "e57",
+   "src": "mu_phantom_from_space",
+   "vol": 0.24
+  },
+  {
+   "at": "e57",
+   "until": "ch4",
+   "src": "mu_ossuary_turn",
+   "vol": 0.24
+  },
+  {
+   "at": "e62",
+   "until": "e66",
+   "src": "mu_drone_d",
+   "vol": 0.42
+  },
+  {
+   "at": "e66",
+   "until": "e73",
+   "src": "mu_darkest_child",
+   "vol": 0.24
+  },
+  {
+   "at": "e73",
+   "until": "ch5",
+   "src": "mu_dark_walk",
+   "vol": 0.24
+  },
+  {
+   "at": "e78",
+   "until": "e88",
+   "src": "mu_dark_fog",
+   "vol": 0.22
+  },
+  {
+   "at": "e88",
+   "until": "e96",
+   "src": "mu_long_note_two",
+   "vol": 0.22
+  },
+  {
+   "at": "e96",
+   "until": "brand",
+   "src": "mu_heartbreaking",
+   "vol": 0.3,
+   "uoff": 5
+  }
+ ],
+ "sfx": [
+  {
+   "at": "e05",
+   "src": "subhum",
+   "vol": 0.22
+  },
+  {
+   "at": "e64",
+   "src": "subhum",
+   "vol": 0.25
+  }
+ ],
+ "credits": {},
+ "docs_total": 42,
+ "case": "EICHMANN, ADOLF · 201-047132",
+ "style": "declassified"
+}

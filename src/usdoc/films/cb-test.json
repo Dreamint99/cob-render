@@ -1,0 +1,567 @@
+{
+ "id": "cb-test",
+ "title": "TEST",
+ "seq": [
+  {
+   "t": "hold",
+   "id": "ccb",
+   "dur": 6.0,
+   "shots": [
+    {
+     "k": "ccb",
+     "file": "CASE FILE 00 · VIENNA, VIRGINIA · 2001",
+     "sub": "Test board",
+     "sfx": [
+      {
+       "src": "pin",
+       "vol": 0.5,
+       "at": 0.3
+      },
+      {
+       "src": "string",
+       "vol": 0.35,
+       "at": 0.9
+      },
+      {
+       "src": "boom_hit",
+       "vol": 0.4,
+       "at": 0.25
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "t1",
+   "text": "one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen",
+   "shots": [
+    {
+     "k": "board",
+     "items": [
+      {
+       "id": "p1",
+       "k": "photo",
+       "x": 700,
+       "y": 700,
+       "w": 460,
+       "cap": "R. HANSSEN",
+       "rot": -0.7,
+       "at": 0.35,
+       "src": "img/hanssen_portrait.jpg",
+       "iw": 3091,
+       "ih": 3840
+      },
+      {
+       "id": "c1",
+       "k": "card",
+       "x": 1500,
+       "y": 520,
+       "w": 620,
+       "title": "FEB 18, 2001",
+       "lines": [
+        "Foxstone Park, Vienna VA",
+        "Package under footbridge",
+        "Code name: B"
+       ],
+       "rot": 2.1,
+       "at": 0.9
+      },
+      {
+       "id": "n1",
+       "k": "note",
+       "x": 1500,
+       "y": 1150,
+       "w": 320,
+       "lines": [
+        "WHO",
+        "IS B?"
+       ],
+       "pin": "none",
+       "rot": 1.4,
+       "at": 1.45
+      }
+     ],
+     "strings": [],
+     "cam": [
+      [
+       1100,
+       800,
+       0.8
+      ],
+      [
+       1150,
+       820,
+       0.9
+      ]
+     ],
+     "w": 1,
+     "sfx": [
+      {
+       "src": "pin",
+       "vol": 0.45,
+       "at": 0.6
+      },
+      {
+       "src": "pin",
+       "vol": 0.45,
+       "at": 1.15
+      },
+      {
+       "src": "pin",
+       "vol": 0.45,
+       "at": 1.7
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "t2",
+   "text": "one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen",
+   "shots": [
+    {
+     "k": "board",
+     "items": [
+      {
+       "id": "p1",
+       "k": "photo",
+       "x": 700,
+       "y": 700,
+       "w": 460,
+       "cap": "R. HANSSEN",
+       "rot": -0.7,
+       "at": null,
+       "src": "img/hanssen_portrait.jpg",
+       "iw": 3091,
+       "ih": 3840
+      },
+      {
+       "id": "c1",
+       "k": "card",
+       "x": 1500,
+       "y": 520,
+       "w": 620,
+       "title": "FEB 18, 2001",
+       "lines": [
+        "Foxstone Park, Vienna VA",
+        "Package under footbridge",
+        "Code name: B"
+       ],
+       "rot": 2.1,
+       "at": null
+      },
+      {
+       "id": "n1",
+       "k": "note",
+       "x": 1500,
+       "y": 1150,
+       "w": 320,
+       "lines": [
+        "WHO",
+        "IS B?"
+       ],
+       "pin": "none",
+       "rot": 1.4,
+       "at": null
+      },
+      {
+       "id": "p2",
+       "k": "photo",
+       "x": 2500,
+       "y": 800,
+       "w": 520,
+       "cap": "ELLIS drop site",
+       "rot": 2.1,
+       "at": 0.35,
+       "src": "img/hanssen_ellis.jpg",
+       "iw": 3840,
+       "ih": 2867
+      },
+      {
+       "id": "ch",
+       "k": "chart",
+       "x": 2600,
+       "y": 1500,
+       "w": 820,
+       "title": "DAYS BETWEEN DROPS",
+       "bars": [
+        [
+         "1985",
+         40
+        ],
+        [
+         "1986",
+         75
+        ],
+        [
+         "1999",
+         22,
+         true
+        ]
+       ],
+       "unit": "d",
+       "rot": -0.6,
+       "at": 0.9
+      }
+     ],
+     "strings": [
+      {
+       "a": "p1",
+       "b": "c1",
+       "at": 1.45
+      },
+      {
+       "a": "c1",
+       "b": "p2",
+       "at": 1.95
+      }
+     ],
+     "cam": [
+      [
+       1700,
+       900,
+       0.62
+      ],
+      [
+       1800,
+       950,
+       0.66
+      ]
+     ],
+     "w": 1,
+     "sfx": [
+      {
+       "src": "pin",
+       "vol": 0.45,
+       "at": 0.6
+      },
+      {
+       "src": "pin",
+       "vol": 0.45,
+       "at": 1.15
+      },
+      {
+       "src": "string",
+       "vol": 0.3,
+       "at": 1.45
+      },
+      {
+       "src": "string",
+       "vol": 0.3,
+       "at": 1.95
+      },
+      {
+       "src": "tick",
+       "vol": 0.4,
+       "at": 2.65
+      }
+     ],
+     "clue": {
+      "n": 1,
+      "of": 8,
+      "at": 2.65,
+      "label": "Drop site found"
+     }
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "t3",
+   "text": "one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen",
+   "shots": [
+    {
+     "k": "board",
+     "items": [
+      {
+       "id": "p1",
+       "k": "photo",
+       "x": 700,
+       "y": 700,
+       "w": 460,
+       "cap": "R. HANSSEN",
+       "rot": -0.7,
+       "stamp": {
+        "t": "PRIME SUSPECT",
+        "at": 0.9,
+        "col": null
+       },
+       "at": null,
+       "src": "img/hanssen_portrait.jpg",
+       "iw": 3091,
+       "ih": 3840
+      },
+      {
+       "id": "c1",
+       "k": "card",
+       "x": 1500,
+       "y": 520,
+       "w": 620,
+       "title": "FEB 18, 2001",
+       "lines": [
+        "Foxstone Park, Vienna VA",
+        "Package under footbridge",
+        "Code name: B"
+       ],
+       "rot": 2.1,
+       "at": null
+      },
+      {
+       "id": "n1",
+       "k": "note",
+       "x": 1500,
+       "y": 1150,
+       "w": 320,
+       "lines": [
+        "WHO",
+        "IS B?"
+       ],
+       "pin": "none",
+       "rot": 1.4,
+       "at": null
+      },
+      {
+       "id": "p2",
+       "k": "photo",
+       "x": 2500,
+       "y": 800,
+       "w": 520,
+       "cap": "ELLIS drop site",
+       "rot": 2.1,
+       "at": null,
+       "src": "img/hanssen_ellis.jpg",
+       "iw": 3840,
+       "ih": 2867
+      },
+      {
+       "id": "ch",
+       "k": "chart",
+       "x": 2600,
+       "y": 1500,
+       "w": 820,
+       "title": "DAYS BETWEEN DROPS",
+       "bars": [
+        [
+         "1985",
+         40
+        ],
+        [
+         "1986",
+         75
+        ],
+        [
+         "1999",
+         22,
+         true
+        ]
+       ],
+       "unit": "d",
+       "rot": -0.6,
+       "at": null
+      },
+      {
+       "id": "tl",
+       "k": "strip",
+       "x": 1800,
+       "y": 1820,
+       "w": 3000,
+       "marks": [
+        [
+         "1979",
+         "GRU"
+        ],
+        [
+         "1985",
+         "KGB letter"
+        ],
+        [
+         "2001",
+         "Arrest"
+        ]
+       ],
+       "focus": 2,
+       "rot": 0,
+       "pin": "white",
+       "at": 0.35
+      }
+     ],
+     "strings": [
+      {
+       "a": "p1",
+       "b": "c1",
+       "at": null
+      },
+      {
+       "a": "c1",
+       "b": "p2",
+       "at": null
+      }
+     ],
+     "cam": [
+      [
+       700,
+       760,
+       1.1
+      ],
+      [
+       1800,
+       1500,
+       0.6
+      ]
+     ],
+     "w": 1,
+     "sfx": [
+      {
+       "src": "pin",
+       "vol": 0.45,
+       "at": 0.6
+      },
+      {
+       "src": "stampslam",
+       "vol": 0.4,
+       "at": 1.0
+      },
+      {
+       "src": "tick",
+       "vol": 0.4,
+       "at": 1.8
+      }
+     ],
+     "clue": {
+      "n": 2,
+      "of": 8,
+      "at": 1.8,
+      "label": "Timeline"
+     }
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "t4",
+   "text": "one two three four five six seven eight nine ten eleven twelve",
+   "shots": [
+    {
+     "k": "evbag",
+     "title": "The package",
+     "ev": {
+      "item": "Q-1",
+      "case": "65A-1234",
+      "date": "02/18/2001",
+      "desc": "trash bag, taped"
+     },
+     "sub": "Found under the bridge",
+     "head": "EXHIBIT",
+     "w": 1,
+     "sfx": [
+      {
+       "src": "bag",
+       "vol": 0.3
+      }
+     ],
+     "src": "img/hanssen_package.jpg",
+     "iw": 3840,
+     "ih": 2852
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "t5",
+   "text": "one two three four five six seven eight nine ten eleven twelve",
+   "shots": [
+    {
+     "k": "suspect",
+     "name": "ROBERT P. HANSSEN",
+     "rows": [
+      [
+       "AGE",
+       "56"
+      ],
+      [
+       "JOB",
+       "FBI special agent"
+      ],
+      [
+       "LINK",
+       "Access to the files"
+      ]
+     ],
+     "kicker": "PERSON OF INTEREST",
+     "file": "SUSPECT FILE",
+     "w": 1,
+     "stamp2": "CHARGED",
+     "stampAt": 0.62,
+     "stampCol": null,
+     "_stamp_sfx": 0.62,
+     "sfx": [
+      {
+       "src": "folder",
+       "vol": 0.35
+      }
+     ],
+     "src": "img/hanssen_portrait.jpg",
+     "iw": 3091,
+     "ih": 3840
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "t6",
+   "text": "one two three four five six seven eight nine ten",
+   "shots": [
+    {
+     "k": "clues",
+     "list": [
+      "Drop site",
+      "Timeline",
+      "Fingerprints on bag"
+     ],
+     "of": 8,
+     "sub": "Fingerprint match",
+     "w": 1,
+     "sfx": [
+      {
+       "src": "typewriter",
+       "vol": 0.35,
+       "at": 0.9
+      },
+      {
+       "src": "stampslam",
+       "vol": 0.25,
+       "at": 1.7
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "hold",
+   "dur": 7.5,
+   "shots": [
+    {
+     "k": "title",
+     "title": "TEST",
+     "sub": "board engine",
+     "sfx": {
+      "src": "boom_hit",
+      "vol": 0.6,
+      "at": 0.3
+     }
+    }
+   ],
+   "id": "title"
+  }
+ ],
+ "music": [],
+ "sfx": [],
+ "voice": {
+  "ref": "fd176117735446968cca7911ee4da42b",
+  "speed": 1.0,
+  "name": "DEEP STORY (fish.audio library voice)"
+ },
+ "credits": {}
+}

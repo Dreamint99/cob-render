@@ -1,0 +1,6782 @@
+{
+ "id": "cd-deepwater",
+ "title": "MACONDO",
+ "voice": {
+  "ref": "fd176117735446968cca7911ee4da42b",
+  "speed": 1.0,
+  "name": "DEEP STORY (fish.audio library voice)"
+ },
+ "seq": [
+  {
+   "t": "vo",
+   "id": "o01",
+   "text": "Twenty minutes to ten at night, in the Gulf of Mexico. On the supply ship tied up alongside the rig, the captain hears something hit the deck. Mud. Falling out of the dark, all over the back of his boat.",
+   "shots": [
+    {
+     "k": "clip",
+     "v": "dw_firev",
+     "ss": 2.0,
+     "w": 1.0,
+     "grade": "night",
+     "credit": "U.S. Coast Guard helicopter video, April 21, 2010",
+     "rate": 0.6,
+     "label": "Representative footage · the rig burning, next morning",
+     "bid": "o01"
+    },
+    {
+     "k": "quote",
+     "text": "Mud falling on the back half of my boat, kind of like a black rain.",
+     "who": "Captain of the supply vessel Damon B. Bankston · as quoted by the National Commission",
+     "w": 1.1,
+     "size": 58,
+     "bid": "o01"
+    }
+   ],
+   "lead": 0.6
+  },
+  {
+   "t": "vo",
+   "id": "o02",
+   "text": "Up on the rig's bridge, the visitors feel a vibration. Below them, gas alarms start to go off, one after another. Engines rev higher, and higher.",
+   "shots": [
+    {
+     "k": "board",
+     "head": "Deepwater Horizon · engine room and bridge",
+     "sub": "9:45 to 9:49 p.m.",
+     "rows": [
+      [
+       "GAS DETECTORS",
+       "NORMAL",
+       "ALARM",
+       0.2,
+       true
+      ],
+      [
+       "MAIN ENGINES",
+       "RUNNING",
+       "OVERSPEED",
+       0.45,
+       true
+      ],
+      [
+       "MAIN POWER",
+       "ON",
+       "LOST",
+       0.75,
+       true
+      ],
+      [
+       "DATA TO SHORE",
+       "LIVE",
+       "LOST",
+       0.85,
+       true
+      ]
+     ],
+     "w": 1,
+     "src": "Witness accounts, National Commission report, ch. 1 · CSB Vol. 2",
+     "bid": "o02"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o03",
+   "text": "Five thousand feet below, a well that had passed its final test less than two hours earlier is blowing out. Gas is racing up the pipe, toward a rig with a hundred and twenty-six people on board.",
+   "shots": [
+    {
+     "k": "profile",
+     "view": [
+      -9000,
+      -19400,
+      9000,
+      1200
+     ],
+     "w": 1,
+     "cam": [
+      [
+       0,
+       -9000,
+       1
+      ],
+      [
+       0,
+       -2000,
+       1.6
+      ]
+     ],
+     "bg": "sea",
+     "tag": "Reconstruction · not to scale",
+     "polys": [
+      {
+       "pts": [
+        [
+         -9000,
+         0
+        ],
+        [
+         9000,
+         0
+        ],
+        [
+         9000,
+         -4992
+        ],
+        [
+         -9000,
+         -4992
+        ]
+       ],
+       "fill": "water",
+       "op": 0.75
+      },
+      {
+       "pts": [
+        [
+         -9000,
+         -4992
+        ],
+        [
+         9000,
+         -4992
+        ],
+        [
+         9000,
+         -19400
+        ],
+        [
+         -9000,
+         -19400
+        ]
+       ],
+       "fill": "rock"
+      },
+      {
+       "pts": [
+        [
+         -5200,
+         -17900
+        ],
+        [
+         5200,
+         -17900
+        ],
+        [
+         6000,
+         -18700
+        ],
+        [
+         -6000,
+         -18700
+        ]
+       ],
+       "fill": "hot",
+       "op": 0.55,
+       "at": 0.05
+      },
+      {
+       "pts": [
+        [
+         -900,
+         -120
+        ],
+        [
+         900,
+         -120
+        ],
+        [
+         900,
+         120
+        ],
+        [
+         -900,
+         120
+        ]
+       ],
+       "fill": "metal",
+       "stroke": "dim"
+      },
+      {
+       "pts": [
+        [
+         -750,
+         120
+        ],
+        [
+         750,
+         120
+        ],
+        [
+         750,
+         260
+        ],
+        [
+         -750,
+         260
+        ]
+       ],
+       "fill": "metal",
+       "stroke": "dim"
+      },
+      {
+       "pts": [
+        [
+         -160,
+         260
+        ],
+        [
+         160,
+         260
+        ],
+        [
+         40,
+         900
+        ],
+        [
+         -40,
+         900
+        ]
+       ],
+       "fill": "#3a3f45",
+       "stroke": "dim"
+      },
+      {
+       "pts": [
+        [
+         -260,
+         -4992
+        ],
+        [
+         260,
+         -4992
+        ],
+        [
+         260,
+         -4560
+        ],
+        [
+         -260,
+         -4560
+        ]
+       ],
+       "fill": "metal",
+       "stroke": "amber"
+      }
+     ],
+     "paths": [
+      {
+       "pts": [
+        [
+         0,
+         -120
+        ],
+        [
+         0,
+         -4560
+        ]
+       ],
+       "col": "white",
+       "w": 3,
+       "at": 0.0,
+       "d": 0.01
+      },
+      {
+       "pts": [
+        [
+         0,
+         -4992
+        ],
+        [
+         0,
+         -18360
+        ]
+       ],
+       "col": "dim",
+       "w": 5,
+       "at": 0.0,
+       "d": 0.01
+      },
+      {
+       "pts": [
+        [
+         0,
+         -18300
+        ],
+        [
+         0,
+         -9000
+        ],
+        [
+         0,
+         -4992
+        ],
+        [
+         0,
+         -2500
+        ],
+        [
+         0,
+         900
+        ]
+       ],
+       "col": "red",
+       "w": 6,
+       "at": 0.25,
+       "d": 0.6,
+       "glow": true,
+       "head": true
+      }
+     ],
+     "pins": [
+      {
+       "p": [
+        900,
+        120
+       ],
+       "name": "Deepwater Horizon",
+       "sub": "126 people aboard",
+       "at": 0.1
+      },
+      {
+       "p": [
+        260,
+        -4776
+       ],
+       "name": "Blowout preventer",
+       "sub": "on the seafloor",
+       "at": 0.25
+      },
+      {
+       "p": [
+        600,
+        -18300
+       ],
+       "name": "Macondo reservoir",
+       "sub": "oil and gas, over 200 °F",
+       "at": 0.4,
+       "col": "red"
+      }
+     ],
+     "bands": [
+      {
+       "y": 0,
+       "label": "SEA LEVEL"
+      },
+      {
+       "y": -4992,
+       "label": "SEAFLOOR · 4,992 FT"
+      },
+      {
+       "y": -18360,
+       "label": "TOTAL DEPTH · 18,360 FT BELOW SEA LEVEL"
+      }
+     ],
+     "marker": {
+      "path": 2,
+      "at": 0.25,
+      "d": 0.6,
+      "label": "GAS",
+      "col": "red"
+     },
+     "head": "Macondo well · Mississippi Canyon 252",
+     "bid": "o03"
+    }
+   ]
+  },
+  {
+   "t": "hold",
+   "id": "h1",
+   "dur": 2.5,
+   "shots": [
+    {
+     "k": "clip",
+     "v": "dw_csb",
+     "ss": 121.0,
+     "w": 1,
+     "grade": "none",
+     "credit": "U.S. Chemical Safety Board animation, 2014",
+     "label": "Reconstruction",
+     "rate": 0.7,
+     "sfx": [
+      {
+       "src": "boom_hit",
+       "vol": 0.55,
+       "at": 0.35
+      }
+     ],
+     "bid": "h1"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o04",
+   "text": "At nine forty-nine, it found something to burn.",
+   "shots": [
+    {
+     "k": "clip",
+     "v": "dw_firev",
+     "ss": 20.0,
+     "w": 1,
+     "grade": "archive",
+     "credit": "U.S. Coast Guard helicopter video, April 21, 2010",
+     "rate": 0.8,
+     "bid": "o04"
+    }
+   ],
+   "tail": 1.0
+  },
+  {
+   "t": "vo",
+   "id": "o05",
+   "text": "Eleven men would not come home. And the well would keep pouring oil into the Gulf for eighty-seven days. The question is not only what went wrong that night. It's why the warning signs were there for hours, and why nobody could stop it for three months.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "dw_fire1",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.18,
+       0.48,
+       0.42
+      ]
+     ],
+     "w": 1,
+     "grade": "cool",
+     "credit": "U.S. Coast Guard · April 21, 2010",
+     "bid": "o05"
+    },
+    {
+     "k": "gauge",
+     "head": "The leak, as it was finally measured",
+     "sub": null,
+     "items": [
+      {
+       "label": "Days the well flowed",
+       "v0": 1,
+       "v1": 87,
+       "unit": "days",
+       "min": 0,
+       "max": 90,
+       "style": "tank"
+      },
+      {
+       "label": "Barrels of oil per day",
+       "v0": 0,
+       "v1": 62000,
+       "unit": "bbl/d",
+       "min": 0,
+       "max": 70000,
+       "danger": 50000
+      },
+      {
+       "label": "Workers killed",
+       "v0": 0,
+       "v1": 11,
+       "unit": "",
+       "min": 0,
+       "max": 126,
+       "red": true,
+       "style": "tank"
+      }
+     ],
+     "w": 1,
+     "src": "DOI / Flow Rate Technical Group, Aug 2, 2010 · National Commission",
+     "bid": "o05"
+    }
+   ],
+   "tail": 1.0
+  },
+  {
+   "t": "hold",
+   "id": "open",
+   "dur": 3.2,
+   "shots": [
+    {
+     "k": "cdopen",
+     "n": 5,
+     "sub": null,
+     "sfx": [
+      {
+       "src": "tick",
+       "vol": 0.3
+      },
+      {
+       "src": "tick",
+       "vol": 0.3,
+       "at": 0.27
+      },
+      {
+       "src": "tick",
+       "vol": 0.3,
+       "at": 0.54
+      },
+      {
+       "src": "tick",
+       "vol": 0.3,
+       "at": 0.81
+      },
+      {
+       "src": "tick",
+       "vol": 0.3,
+       "at": 1.08
+      },
+      {
+       "src": "boom_hit",
+       "vol": 0.5,
+       "at": 1.4
+      }
+     ],
+     "bid": "open"
+    }
+   ]
+  },
+  {
+   "t": "hold",
+   "id": "title",
+   "dur": 7.0,
+   "shots": [
+    {
+     "k": "title",
+     "title": "MACONDO",
+     "sub": "Deepwater Horizon and the 87 days to stop the well",
+     "sfx": [
+      {
+       "src": "boom_hit",
+       "vol": 0.6,
+       "at": 0.3
+      },
+      {
+       "src": "riser",
+       "vol": 0.25,
+       "at": 0
+      }
+     ],
+     "bid": "title"
+    }
+   ]
+  },
+  {
+   "t": "hold",
+   "id": "ch1",
+   "dur": 5.5,
+   "shots": [
+    {
+     "k": "card",
+     "kicker": "Chapter One",
+     "title": "The Test",
+     "sfx": [
+      {
+       "src": "boom_hit",
+       "vol": 0.5,
+       "at": 0.2
+      }
+     ],
+     "bid": "ch1"
+    }
+   ],
+   "chapter": "The Test"
+  },
+  {
+   "t": "vo",
+   "id": "a01",
+   "text": "Deepwater Horizon was a floating drilling rig, owned by Transocean and leased to the oil company B.P. It cost five hundred and sixty million dollars. It didn't stand on the seabed. Six thrusters held it in place, over a well, forty-nine miles off the coast of Louisiana.",
+   "shots": [
+    {
+     "k": "map",
+     "geo": "gulf",
+     "cam": [
+      [
+       -90.5,
+       27.2,
+       95
+      ],
+      [
+       -89.0,
+       28.9,
+       330
+      ]
+     ],
+     "w": 1.3,
+     "relief": false,
+     "kx": 0.84,
+     "pins": [
+      {
+       "ll": [
+        -88.366,
+        28.738
+       ],
+       "name": "Macondo well",
+       "sub": "Mississippi Canyon 252",
+       "at": 0.35,
+       "red": true
+      },
+      {
+       "ll": [
+        -90.07,
+        29.95
+       ],
+       "name": "New Orleans",
+       "at": 0.15,
+       "side": "l"
+      },
+      {
+       "ll": [
+        -95.37,
+        29.76
+       ],
+       "name": "Houston",
+       "sub": "BP's Gulf headquarters",
+       "at": 0.1,
+       "side": "l"
+      }
+     ],
+     "routes": [
+      {
+       "pts": [
+        [
+         -88.366,
+         28.738
+        ],
+        [
+         -89.14,
+         28.99
+        ]
+       ],
+       "at": 0.6,
+       "d": 0.2
+      }
+     ],
+     "dist": {
+      "a": [
+       -88.366,
+       28.738
+      ],
+      "b": [
+       -89.14,
+       28.99
+      ],
+      "at": 0.7,
+      "text": "49 MI",
+      "dy": -40
+     },
+     "sfx": "whoosh",
+     "bid": "a01"
+    },
+    {
+     "k": "clip",
+     "v": "dw_csb",
+     "ss": 238.0,
+     "w": 1,
+     "grade": "none",
+     "credit": "U.S. Chemical Safety Board animation, 2014",
+     "label": "Reconstruction",
+     "rate": 0.6,
+     "bid": "a01"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a02",
+   "text": "The well was called Macondo. The rig sat in four thousand nine hundred and ninety-two feet of water. From the seafloor, the well went down another two and a half miles, to a reservoir of oil and gas, hotter than two hundred degrees. In all, more than eighteen thousand feet below the sea.",
+   "shots": [
+    {
+     "k": "profile",
+     "view": [
+      -9000,
+      -19400,
+      9000,
+      1200
+     ],
+     "w": 1.5,
+     "cam": [
+      [
+       0,
+       -9000,
+       1
+      ],
+      [
+       0,
+       -15000,
+       1.4
+      ]
+     ],
+     "bg": "sea",
+     "tag": "Reconstruction · not to scale",
+     "polys": [
+      {
+       "pts": [
+        [
+         -9000,
+         0
+        ],
+        [
+         9000,
+         0
+        ],
+        [
+         9000,
+         -4992
+        ],
+        [
+         -9000,
+         -4992
+        ]
+       ],
+       "fill": "water",
+       "op": 0.75
+      },
+      {
+       "pts": [
+        [
+         -9000,
+         -4992
+        ],
+        [
+         9000,
+         -4992
+        ],
+        [
+         9000,
+         -19400
+        ],
+        [
+         -9000,
+         -19400
+        ]
+       ],
+       "fill": "rock"
+      },
+      {
+       "pts": [
+        [
+         -5200,
+         -17900
+        ],
+        [
+         5200,
+         -17900
+        ],
+        [
+         6000,
+         -18700
+        ],
+        [
+         -6000,
+         -18700
+        ]
+       ],
+       "fill": "hot",
+       "op": 0.55,
+       "at": 0.05
+      },
+      {
+       "pts": [
+        [
+         -900,
+         -120
+        ],
+        [
+         900,
+         -120
+        ],
+        [
+         900,
+         120
+        ],
+        [
+         -900,
+         120
+        ]
+       ],
+       "fill": "metal",
+       "stroke": "dim"
+      },
+      {
+       "pts": [
+        [
+         -750,
+         120
+        ],
+        [
+         750,
+         120
+        ],
+        [
+         750,
+         260
+        ],
+        [
+         -750,
+         260
+        ]
+       ],
+       "fill": "metal",
+       "stroke": "dim"
+      },
+      {
+       "pts": [
+        [
+         -160,
+         260
+        ],
+        [
+         160,
+         260
+        ],
+        [
+         40,
+         900
+        ],
+        [
+         -40,
+         900
+        ]
+       ],
+       "fill": "#3a3f45",
+       "stroke": "dim"
+      },
+      {
+       "pts": [
+        [
+         -260,
+         -4992
+        ],
+        [
+         260,
+         -4992
+        ],
+        [
+         260,
+         -4560
+        ],
+        [
+         -260,
+         -4560
+        ]
+       ],
+       "fill": "metal",
+       "stroke": "amber"
+      }
+     ],
+     "paths": [
+      {
+       "pts": [
+        [
+         0,
+         -120
+        ],
+        [
+         0,
+         -4560
+        ]
+       ],
+       "col": "white",
+       "w": 3,
+       "at": 0.0,
+       "d": 0.01
+      },
+      {
+       "pts": [
+        [
+         0,
+         -4992
+        ],
+        [
+         0,
+         -18360
+        ]
+       ],
+       "col": "dim",
+       "w": 5,
+       "at": 0.0,
+       "d": 0.01
+      }
+     ],
+     "pins": [
+      {
+       "p": [
+        900,
+        120
+       ],
+       "name": "Deepwater Horizon",
+       "sub": "126 people aboard",
+       "at": 0.1
+      },
+      {
+       "p": [
+        260,
+        -4776
+       ],
+       "name": "Blowout preventer",
+       "sub": "on the seafloor",
+       "at": 0.25
+      },
+      {
+       "p": [
+        600,
+        -18300
+       ],
+       "name": "Macondo reservoir",
+       "sub": "oil and gas, over 200 °F",
+       "at": 0.4,
+       "col": "red"
+      }
+     ],
+     "bands": [
+      {
+       "y": 0,
+       "label": "SEA LEVEL"
+      },
+      {
+       "y": -4992,
+       "label": "SEAFLOOR · 4,992 FT"
+      },
+      {
+       "y": -18360,
+       "label": "TOTAL DEPTH · 18,360 FT BELOW SEA LEVEL"
+      }
+     ],
+     "marker": null,
+     "head": "The Macondo well · April 2010",
+     "bid": "a02"
+    },
+    {
+     "k": "clip",
+     "v": "dw_csb",
+     "ss": 88.0,
+     "w": 1,
+     "grade": "none",
+     "credit": "U.S. Chemical Safety Board animation, 2014",
+     "label": "Reconstruction",
+     "rate": 0.8,
+     "bid": "a02"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a03",
+   "text": "By April the twentieth, the drilling was done. The crew was getting ready to seal the well and move on. There were about a hundred and twenty-six people aboard. Transocean's crew, a few B.P. men, cooks, cleaners, and specialists from contractors like Halliburton.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "dw_fire5",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.12,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 0.8,
+     "grade": "cool",
+     "credit": "U.S. Coast Guard",
+     "label": "The rig on April 21, 2010",
+     "bid": "a03",
+     "stamp": "APRIL 20, 2010 · MORNING"
+    },
+    {
+     "k": "clip",
+     "v": "dw_csb",
+     "ss": 278.0,
+     "w": 1.0,
+     "grade": "none",
+     "credit": "U.S. Chemical Safety Board animation, 2014",
+     "label": "Reconstruction",
+     "rate": 0.6,
+     "bid": "a03"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a04",
+   "text": "At seven thirty that morning, on the daily call with Houston, the news was good. The cement at the bottom of the well had gone in fine. A team from the service company Schlumberger was on the rig, ready to test that cement. Under B.P.'s plan, if the job went smoothly, that test could be skipped. At eleven, they flew home. It saved time, and a hundred and twenty-eight thousand dollars.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "dw_commission@20",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.3
+      ],
+      [
+       1.35,
+       0.5,
+       0.25
+      ]
+     ],
+     "hl": [],
+     "w": 1,
+     "sfx": "page",
+     "credit": "National Commission on the BP Deepwater Horizon Oil Spill, 2011 · p. 4",
+     "bid": "a04"
+    },
+    {
+     "k": "stat",
+     "sub": "the fee saved by sending the cement testers home",
+     "w": 0.8,
+     "big": "$128,000",
+     "srcl": "National Commission report",
+     "bid": "a04"
+    },
+    {
+     "k": "clip",
+     "v": "dw_csb",
+     "ss": 138.0,
+     "w": 0.9,
+     "grade": "none",
+     "credit": "U.S. Chemical Safety Board animation, 2014",
+     "label": "Reconstruction",
+     "rate": 0.8,
+     "bid": "a04"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a05",
+   "text": "In the afternoon, four executives from Houston landed for a tour. They had come, in part, to learn why the rig performed so well. It had gone seven years without a lost-time accident.",
+   "shots": [
+    {
+     "k": "stat",
+     "sub": "years without a “lost-time incident”",
+     "w": 1,
+     "n": 7,
+     "srcl": "National Commission report",
+     "bid": "a05"
+    },
+    {
+     "k": "photo",
+     "img": "dw_medevac",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.16,
+       0.55,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "archive",
+     "credit": "U.S. Coast Guard · a Coast Guard helicopter, April 2010",
+     "label": "Representative footage",
+     "bid": "a05"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a06",
+   "text": "Before the rig could leave, there was one more check. The negative pressure test. The crew would lower the pressure inside the well, and watch. If the cement and steel were sound, nothing would happen. If oil or gas was leaking in, the pressure would climb back up.",
+   "shots": [
+    {
+     "k": "profile",
+     "view": [
+      20,
+      -4,
+      80,
+      66
+     ],
+     "w": 1,
+     "bg": "dark",
+     "tag": "Reconstruction · schematic, after CSB Vol. 2",
+     "polys": [
+      {
+       "pts": [
+        [
+         38,
+         2
+        ],
+        [
+         62,
+         2
+        ],
+        [
+         62,
+         58
+        ],
+        [
+         38,
+         58
+        ]
+       ],
+       "fill": "metal",
+       "stroke": "dim"
+      },
+      {
+       "pts": [
+        [
+         38,
+         48
+        ],
+        [
+         62,
+         48
+        ],
+        [
+         62,
+         54
+        ],
+        [
+         38,
+         54
+        ]
+       ],
+       "fill": "#6a5a3a",
+       "stroke": "amber",
+       "at": 0.05
+      },
+      {
+       "pts": [
+        [
+         38,
+         18
+        ],
+        [
+         62,
+         18
+        ],
+        [
+         62,
+         22
+        ],
+        [
+         38,
+         22
+        ]
+       ],
+       "fill": "#4a5560",
+       "stroke": "white",
+       "at": 0.1
+      },
+      {
+       "pts": [
+        [
+         38,
+         31
+        ],
+        [
+         62,
+         31
+        ],
+        [
+         62,
+         35
+        ],
+        [
+         38,
+         35
+        ]
+       ],
+       "fill": "#4a5560",
+       "stroke": "red",
+       "at": 0.15
+      }
+     ],
+     "paths": [
+      {
+       "pts": [
+        [
+         50,
+         64
+        ],
+        [
+         50,
+         -2
+        ]
+       ],
+       "col": "white",
+       "w": 5,
+       "at": 0.02,
+       "d": 0.01
+      }
+     ],
+     "pins": [
+      {
+       "p": [
+        62,
+        51
+       ],
+       "name": "Annular preventer",
+       "sub": "rubber seal",
+       "at": 0.15
+      },
+      {
+       "p": [
+        62,
+        33
+       ],
+       "name": "Blind shear ram",
+       "sub": "meant to cut the pipe and seal",
+       "at": 0.3,
+       "col": "amber"
+      },
+      {
+       "p": [
+        62,
+        20
+       ],
+       "name": "Pipe rams",
+       "sub": "close around the pipe",
+       "at": 0.45
+      }
+     ],
+     "head": "The negative pressure test",
+     "sub": "Bleed the pressure off. Close the pipe. Watch.",
+     "bid": "a06"
+    },
+    {
+     "k": "gauge",
+     "head": "If the well is sealed",
+     "sub": "the pressure stays at zero",
+     "items": [
+      {
+       "label": "Drill pipe pressure",
+       "v0": 0,
+       "v1": 0,
+       "unit": "psi",
+       "min": 0,
+       "max": 2000,
+       "danger": 100
+      },
+      {
+       "label": "Flow from the well",
+       "v0": 0,
+       "v1": 0,
+       "unit": "bbl",
+       "min": 0,
+       "max": 50,
+       "style": "tank",
+       "danger": 1
+      }
+     ],
+     "w": 1,
+     "src": "National Commission report, ch. 1 and 4",
+     "bid": "a06"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a07",
+   "text": "At five p.m., they started. They bled the pressure in the drill pipe off. They couldn't get it below two hundred and sixty-six. When they closed the pipe, it jumped back up, to twelve hundred and sixty-two.",
+   "shots": [
+    {
+     "k": "gauge",
+     "head": "Negative test · first try",
+     "sub": "5 p.m. onward",
+     "items": [
+      {
+       "label": "Drill pipe pressure",
+       "v0": 266,
+       "v1": 1262,
+       "unit": "psi",
+       "min": 0,
+       "max": 2000,
+       "danger": 100,
+       "at": 0.35,
+       "d": 0.4
+      }
+     ],
+     "w": 1,
+     "src": "National Commission report, p. 107",
+     "bid": "a07",
+     "stamp": "5:00 PM · NEGATIVE PRESSURE TEST"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a08",
+   "text": "They tried again. They got it to zero. It came back to seven hundred and seventy-three. A third time. Zero. Then it climbed to fourteen hundred. Each time they let the pressure off, the well pushed it back.",
+   "shots": [
+    {
+     "k": "chart",
+     "head": "Drill pipe pressure during the negative test",
+     "sub": "Sequence of readings from the Commission report · times approximate",
+     "x": [
+      0,
+      180
+     ],
+     "y": [
+      0,
+      1700
+     ],
+     "series": [
+      {
+       "pts": [
+        [
+         2,
+         266
+        ],
+        [
+         14,
+         1262
+        ],
+        [
+         40,
+         1262
+        ],
+        [
+         48,
+         0
+        ],
+        [
+         60,
+         773
+        ],
+        [
+         80,
+         773
+        ],
+        [
+         88,
+         0
+        ],
+        [
+         104,
+         1400
+        ],
+        [
+         178,
+         1400
+        ]
+       ],
+       "col": "red",
+       "unit": " psi",
+       "label": "drill pipe",
+       "at": 0.05,
+       "d": 0.7,
+       "lin": true
+      }
+     ],
+     "w": 1.3,
+     "xt": [
+      [
+       0,
+       "5 PM"
+      ],
+      [
+       60,
+       "6 PM"
+      ],
+      [
+       120,
+       "7 PM"
+      ],
+      [
+       180,
+       "8 PM"
+      ]
+     ],
+     "yt": [
+      [
+       0,
+       "0"
+      ],
+      [
+       773,
+       "773"
+      ],
+      [
+       1262,
+       "1,262"
+      ],
+      [
+       1400,
+       "1,400"
+      ]
+     ],
+     "lines": [
+      {
+       "y": 0,
+       "label": "a sealed well stays here",
+       "col": "green",
+       "at": 0.1
+      }
+     ],
+     "src": "National Commission report, p. 107",
+     "bid": "a08"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a09",
+   "text": "The shift was changing. The drill shack was crowded. And according to the B.P. supervisors' later statements, one of the toolpushers offered an explanation. Heavy mud in the pipe above, he said, was pressing on a rubber seal, and making the gauge read high. He called it the bladder effect.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "dw_commission@22",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.45
+      ],
+      [
+       1.5,
+       0.45,
+       0.5
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.143,
+        0.466,
+        0.89,
+        0.482
+       ],
+       "at": 0.3,
+       "d": 0.1
+      },
+      {
+       "r": [
+        0.143,
+        0.484,
+        0.89,
+        0.5
+       ],
+       "at": 0.42,
+       "d": 0.1
+      },
+      {
+       "r": [
+        0.143,
+        0.502,
+        0.893,
+        0.518
+       ],
+       "at": 0.54,
+       "d": 0.1
+      },
+      {
+       "r": [
+        0.143,
+        0.52,
+        0.6,
+        0.536
+       ],
+       "at": 0.6599999999999999,
+       "d": 0.1
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "National Commission on the BP Deepwater Horizon Oil Spill, 2011 · p. 6",
+     "bid": "a09"
+    },
+    {
+     "k": "clip",
+     "v": "dw_csb",
+     "ss": 108.0,
+     "w": 1,
+     "grade": "none",
+     "credit": "U.S. Chemical Safety Board animation, 2014",
+     "label": "Reconstruction",
+     "rate": 0.7,
+     "bid": "a09"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a10",
+   "text": "What was actually said in that room is disputed. The men who could settle it died that night. But the Commission found no evidence that any such effect existed.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "THE “BLADDER EFFECT”",
+      "AN EXPLANATION OFFERED ON THE RIG FLOOR · CONTENT OF THE CONVERSATION DISPUTED"
+     ],
+     "w": 1,
+     "sfx": "tick",
+     "bid": "a10"
+    }
+   ],
+   "tail": 0.6
+  },
+  {
+   "t": "vo",
+   "id": "a11",
+   "text": "A B.P. supervisor insisted they run the test again, this time on a different line, the kill line, which ran down to the same place. This time, it worked. Zero pressure. No flow, for thirty minutes. But the drill pipe, beside it, still read fourteen hundred.",
+   "shots": [
+    {
+     "k": "gauge",
+     "head": "Negative test · second method",
+     "sub": "Two pipes to the same place. Two different answers.",
+     "items": [
+      {
+       "label": "Kill line",
+       "v0": 0,
+       "v1": 0,
+       "unit": "psi",
+       "min": 0,
+       "max": 2000,
+       "danger": 100,
+       "note": "no flow for 30 minutes"
+      },
+      {
+       "label": "Drill pipe",
+       "v0": 1400,
+       "v1": 1400,
+       "unit": "psi",
+       "min": 0,
+       "max": 2000,
+       "danger": 100,
+       "red": true,
+       "note": "should match the kill line"
+      }
+     ],
+     "w": 1.2,
+     "src": "National Commission report, p. 107–108",
+     "bid": "a11"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a12",
+   "text": "Both lines went to the same place. They should have read the same. The Commission put it plainly. That fourteen hundred could only have been caused by a leak into the well.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "dw_commission@124",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.75
+      ],
+      [
+       1.5,
+       0.5,
+       0.95
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.106,
+        0.947,
+        0.89,
+        0.962
+       ],
+       "at": 0.4,
+       "d": 0.1
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "National Commission on the BP Deepwater Horizon Oil Spill, 2011 · p. 108",
+     "bid": "a12"
+    },
+    {
+     "k": "doc",
+     "img": "dw_commission@125",
+     "kb": [
+      [
+       1.4,
+       0.45,
+       0.12
+      ],
+      [
+       1.6,
+       0.45,
+       0.14
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.106,
+        0.123,
+        0.477,
+        0.138
+       ],
+       "at": 0.15,
+       "d": 0.1
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "National Commission on the BP Deepwater Horizon Oil Spill, 2011 · p. 109",
+     "bid": "a12"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a13",
+   "text": "Around eight o'clock, the supervisors and the crew talked it over, and called the test a success.",
+   "shots": [
+    {
+     "k": "decision",
+     "n": "Decision point 1",
+     "time": "≈ 7:55 PM",
+     "q": "Kill line: zero. Drill pipe: 1,400 psi. Is the well sealed?",
+     "opts": [
+      "Find out why the drill pipe reads 1,400",
+      "Shut in and test again",
+      "Accept the test and carry on"
+     ],
+     "pick": 2,
+     "at": 0.55,
+     "note": "Accepted. The Commission: “a key error.”",
+     "w": 1.4,
+     "sfx": [
+      {
+       "src": "tick",
+       "vol": 0.3
+      },
+      {
+       "src": "hit",
+       "vol": 0.25,
+       "at": 0.1
+      }
+     ],
+     "bid": "a13"
+    },
+    {
+     "k": "doc",
+     "img": "dw_commission@125",
+     "kb": [
+      [
+       1.1,
+       0.5,
+       0.15
+      ],
+      [
+       1.5,
+       0.5,
+       0.15
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.107,
+        0.141,
+        0.808,
+        0.157
+       ],
+       "at": 0.2,
+       "d": 0.1
+      },
+      {
+       "r": [
+        0.107,
+        0.159,
+        0.49,
+        0.175
+       ],
+       "at": 0.35,
+       "d": 0.1
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "National Commission on the BP Deepwater Horizon Oil Spill, 2011 · p. 109",
+     "bid": "a13"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a14",
+   "text": "The Commission called it a key error. At two minutes past eight, they opened the well and started pumping seawater in, to push the heavy drilling mud out of the riser. That mud was one of the things holding the well down.",
+   "shots": [
+    {
+     "k": "clip",
+     "v": "dw_csb",
+     "ss": 128.0,
+     "w": 1,
+     "grade": "none",
+     "credit": "U.S. Chemical Safety Board animation, 2014",
+     "label": "Reconstruction",
+     "rate": 0.7,
+     "bid": "a14",
+     "stamp": "8:02 PM · DISPLACEMENT BEGINS"
+    }
+   ],
+   "tail": 1.0
+  },
+  {
+   "t": "hold",
+   "id": "ch2",
+   "dur": 5.5,
+   "shots": [
+    {
+     "k": "card",
+     "kicker": "Chapter Two",
+     "title": "One Hour Forty-Seven",
+     "sfx": [
+      {
+       "src": "boom_hit",
+       "vol": 0.5,
+       "at": 0.2
+      }
+     ],
+     "bid": "ch2"
+    }
+   ],
+   "chapter": "One Hour Forty-Seven"
+  },
+  {
+   "t": "vo",
+   "id": "b01",
+   "text": "Think of a well like a column of mud, holding back a reservoir. Take the mud out, and if the cement at the bottom has failed, oil and gas start coming in. Drillers call that a kick. And gas, rising, expands. A barrel of gas at the bottom of the riser, the Commission says, could swell more than a hundred times on its way up.",
+   "shots": [
+    {
+     "k": "profile",
+     "view": [
+      -9000,
+      -19400,
+      9000,
+      1200
+     ],
+     "w": 1.3,
+     "cam": [
+      [
+       0,
+       -12000,
+       1.0
+      ],
+      [
+       0,
+       -5000,
+       1.8
+      ]
+     ],
+     "bg": "sea",
+     "tag": "Reconstruction · not to scale",
+     "polys": [
+      {
+       "pts": [
+        [
+         -9000,
+         0
+        ],
+        [
+         9000,
+         0
+        ],
+        [
+         9000,
+         -4992
+        ],
+        [
+         -9000,
+         -4992
+        ]
+       ],
+       "fill": "water",
+       "op": 0.75
+      },
+      {
+       "pts": [
+        [
+         -9000,
+         -4992
+        ],
+        [
+         9000,
+         -4992
+        ],
+        [
+         9000,
+         -19400
+        ],
+        [
+         -9000,
+         -19400
+        ]
+       ],
+       "fill": "rock"
+      },
+      {
+       "pts": [
+        [
+         -5200,
+         -17900
+        ],
+        [
+         5200,
+         -17900
+        ],
+        [
+         6000,
+         -18700
+        ],
+        [
+         -6000,
+         -18700
+        ]
+       ],
+       "fill": "hot",
+       "op": 0.55,
+       "at": 0.05
+      },
+      {
+       "pts": [
+        [
+         -900,
+         -120
+        ],
+        [
+         900,
+         -120
+        ],
+        [
+         900,
+         120
+        ],
+        [
+         -900,
+         120
+        ]
+       ],
+       "fill": "metal",
+       "stroke": "dim"
+      },
+      {
+       "pts": [
+        [
+         -750,
+         120
+        ],
+        [
+         750,
+         120
+        ],
+        [
+         750,
+         260
+        ],
+        [
+         -750,
+         260
+        ]
+       ],
+       "fill": "metal",
+       "stroke": "dim"
+      },
+      {
+       "pts": [
+        [
+         -160,
+         260
+        ],
+        [
+         160,
+         260
+        ],
+        [
+         40,
+         900
+        ],
+        [
+         -40,
+         900
+        ]
+       ],
+       "fill": "#3a3f45",
+       "stroke": "dim"
+      },
+      {
+       "pts": [
+        [
+         -260,
+         -4992
+        ],
+        [
+         260,
+         -4992
+        ],
+        [
+         260,
+         -4560
+        ],
+        [
+         -260,
+         -4560
+        ]
+       ],
+       "fill": "metal",
+       "stroke": "amber"
+      }
+     ],
+     "paths": [
+      {
+       "pts": [
+        [
+         0,
+         -120
+        ],
+        [
+         0,
+         -4560
+        ]
+       ],
+       "col": "white",
+       "w": 3,
+       "at": 0.0,
+       "d": 0.01
+      },
+      {
+       "pts": [
+        [
+         0,
+         -4992
+        ],
+        [
+         0,
+         -18360
+        ]
+       ],
+       "col": "dim",
+       "w": 5,
+       "at": 0.0,
+       "d": 0.01
+      },
+      {
+       "pts": [
+        [
+         0,
+         -18300
+        ],
+        [
+         0,
+         -9000
+        ],
+        [
+         0,
+         -4992
+        ],
+        [
+         0,
+         -2500
+        ],
+        [
+         0,
+         900
+        ]
+       ],
+       "col": "red",
+       "w": 6,
+       "at": 0.25,
+       "d": 0.6,
+       "glow": true,
+       "head": true
+      }
+     ],
+     "pins": [
+      {
+       "p": [
+        900,
+        120
+       ],
+       "name": "Deepwater Horizon",
+       "sub": "126 people aboard",
+       "at": 0.1
+      },
+      {
+       "p": [
+        260,
+        -4776
+       ],
+       "name": "Blowout preventer",
+       "sub": "on the seafloor",
+       "at": 0.25
+      },
+      {
+       "p": [
+        600,
+        -18300
+       ],
+       "name": "Macondo reservoir",
+       "sub": "oil and gas, over 200 °F",
+       "at": 0.4,
+       "col": "red"
+      }
+     ],
+     "bands": [
+      {
+       "y": 0,
+       "label": "SEA LEVEL"
+      },
+      {
+       "y": -4992,
+       "label": "SEAFLOOR · 4,992 FT"
+      },
+      {
+       "y": -18360,
+       "label": "TOTAL DEPTH · 18,360 FT BELOW SEA LEVEL"
+      }
+     ],
+     "marker": {
+      "path": 2,
+      "at": 0.25,
+      "d": 0.6,
+      "label": "GAS",
+      "col": "red"
+     },
+     "head": "A kick",
+     "sub": "Gas expands as it rises",
+     "bid": "b01"
+    },
+    {
+     "k": "stat",
+     "sub": "times a barrel of gas could expand, rising 5,000 feet",
+     "w": 0.7,
+     "n": 100,
+     "pre": "> ",
+     "srcl": "National Commission report",
+     "bid": "b01"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "b02",
+   "text": "Catching a kick early is everything. The crew watched for it on screens. Mud in, mud out. Pit volumes. Pressure. But for the next hour, mud was being moved from tank to tank, and some of it was sent overboard. It was hard to see what was coming back from the well.",
+   "shots": [
+    {
+     "k": "clip",
+     "v": "dw_csb",
+     "ss": 98.0,
+     "w": 1,
+     "grade": "none",
+     "credit": "U.S. Chemical Safety Board animation, 2014",
+     "label": "Reconstruction",
+     "rate": 0.8,
+     "bid": "b02"
+    },
+    {
+     "k": "board",
+     "head": "What the driller watches",
+     "sub": "8:02 to 9:00 p.m.",
+     "rows": [
+      [
+       "MUD PUMPED IN",
+       "STEADY",
+       "STEADY",
+       null,
+       false
+      ],
+      [
+       "MUD COMING BACK",
+       "TRACKED",
+       "HARD TO TRACK",
+       0.5,
+       true
+      ],
+      [
+       "ACTIVE PIT VOLUME",
+       "TRACKED",
+       "MUD MOVED BETWEEN PITS",
+       0.6,
+       true
+      ],
+      [
+       "DRILL PIPE PRESSURE",
+       "FALLING",
+       "FALLING",
+       null,
+       false,
+       "g"
+      ]
+     ],
+     "w": 1,
+     "src": "National Commission report, p. 110",
+     "bid": "b02"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "b03",
+   "text": "Then, at about nine o'clock, a sign. With the pumps running at a steady rate, the pressure in the drill pipe stopped falling, and began to rise. Over seven minutes, from twelve fifty to thirteen fifty.",
+   "shots": [
+    {
+     "k": "chart",
+     "head": "Drill pipe pressure · 9:00 to 9:15 p.m.",
+     "sub": "Rising, with the pumps steady — then rising with the pumps off",
+     "x": [
+      0,
+      15
+     ],
+     "y": [
+      1000,
+      1700
+     ],
+     "series": [
+      {
+       "pts": [
+        [
+         0,
+         1260
+        ],
+        [
+         1,
+         1250
+        ],
+        [
+         8,
+         1350
+        ],
+        [
+         14,
+         1600
+        ]
+       ],
+       "col": "red",
+       "unit": " psi",
+       "at": 0.05,
+       "d": 0.75,
+       "lin": true
+      }
+     ],
+     "w": 1.2,
+     "xt": [
+      [
+       0,
+       "9:00"
+      ],
+      [
+       8,
+       "9:08"
+      ],
+      [
+       14,
+       "9:14"
+      ]
+     ],
+     "yt": [
+      [
+       1250,
+       "1,250"
+      ],
+      [
+       1350,
+       "1,350"
+      ],
+      [
+       1600,
+       "≈1,600"
+      ]
+     ],
+     "marks": [
+      {
+       "x": 8,
+       "label": "pumps stopped",
+       "at": 0.5
+      },
+      {
+       "x": 14,
+       "label": "pumps restarted",
+       "at": 0.8,
+       "dy": 30
+      }
+     ],
+     "src": "National Commission report, p. 110–112",
+     "bid": "b03",
+     "stamp": "9:01 PM"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "b04",
+   "text": "At nine-oh-eight, they shut the pumps off to check the returning fluid before dumping it in the sea. For six minutes, nothing was going into the well. The pressure should have held, or fallen. It rose by about two hundred and fifty. Nobody, the Commission found, appears to have noticed.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "dw_commission@128",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.35
+      ],
+      [
+       1.4,
+       0.5,
+       0.45
+      ]
+     ],
+     "hl": [],
+     "w": 1,
+     "sfx": "page",
+     "credit": "National Commission on the BP Deepwater Horizon Oil Spill, 2011 · p. 112",
+     "bid": "b04"
+    },
+    {
+     "k": "gauge",
+     "head": "Pumps off · 9:08 to 9:14 p.m.",
+     "sub": "With nothing pumped in, it should not rise",
+     "items": [
+      {
+       "label": "Drill pipe pressure change",
+       "v0": 0,
+       "v1": 250,
+       "unit": "psi",
+       "min": 0,
+       "max": 600,
+       "danger": 1
+      }
+     ],
+     "w": 1,
+     "src": "National Commission report, p. 112",
+     "bid": "b04"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "b05",
+   "text": "We can't know exactly what the men were looking at. The rig's own data system sank with it. What survives is a copy that was streaming to shore. But in that copy, the signal is there.",
+   "shots": [
+    {
+     "k": "clip",
+     "v": "dw_csb",
+     "ss": 228.0,
+     "w": 1,
+     "grade": "none",
+     "credit": "U.S. Chemical Safety Board animation, 2014",
+     "label": "Reconstruction",
+     "rate": 0.6,
+     "bid": "b05"
+    }
+   ],
+   "tail": 0.6
+  },
+  {
+   "t": "vo",
+   "id": "b06",
+   "text": "At nine-fourteen, the pumps went back on. A few minutes later, a relief valve on one of the pumps blew. A small group went down to the pump room to fix it. They were still there, an hour later.",
+   "shots": [
+    {
+     "k": "board",
+     "head": "9:14 to 9:20 p.m.",
+     "sub": null,
+     "rows": [
+      [
+       "MUD PUMPS",
+       "OFF",
+       "ON",
+       0.15,
+       false
+      ],
+      [
+       "PUMP RELIEF VALVE",
+       "OK",
+       "BLOWN",
+       0.4,
+       true
+      ],
+      [
+       "REPAIR CREW",
+       "—",
+       "TO PUMP ROOM",
+       0.6,
+       false
+      ]
+     ],
+     "w": 1,
+     "src": "National Commission report, p. 112",
+     "bid": "b06",
+     "stamp": "9:18 PM"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "b07",
+   "text": "At about nine twenty, the senior toolpusher called the rig floor from his cabin, and asked how the test had gone. It went good, he was told. And the work? It's going fine. He asked if they needed help. No, he was told. Go to bed. I've got it.",
+   "shots": [
+    {
+     "k": "quote",
+     "text": "It went good... We bled it off. We watched it for 30 minutes and we had no flow.",
+     "who": "The rig floor to the senior toolpusher, ≈9:20 p.m. · his testimony, quoted by the National Commission",
+     "w": 1.2,
+     "size": 54,
+     "bid": "b07"
+    },
+    {
+     "k": "clip",
+     "v": "dw_csb",
+     "ss": 318.0,
+     "w": 0.8,
+     "grade": "night",
+     "credit": "U.S. Chemical Safety Board animation, 2014",
+     "label": "Reconstruction",
+     "rate": 0.5,
+     "bid": "b07"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "b08",
+   "text": "Just before nine thirty, the driller noticed something odd. The drill pipe and the kill line were reading differently again. They shut the pumps down to look. Over the next five and a half minutes, the drill pipe pressure climbed another five hundred and fifty.",
+   "shots": [
+    {
+     "k": "board",
+     "head": "The signals · 9:01 to 9:39 p.m.",
+     "sub": null,
+     "rows": [
+      [
+       "9:01",
+       "—",
+       "PRESSURE RISING, PUMPS STEADY",
+       0.08,
+       true
+      ],
+      [
+       "9:08–9:14",
+       "—",
+       "+250 PSI, PUMPS OFF",
+       0.22,
+       true
+      ],
+      [
+       "9:30",
+       "—",
+       "DRILL PIPE ≠ KILL LINE",
+       0.38,
+       true
+      ],
+      [
+       "9:30–9:36",
+       "—",
+       "+550 PSI IN 5½ MIN",
+       0.55,
+       true
+      ],
+      [
+       "9:39",
+       "—",
+       "PRESSURE TURNS DOWN",
+       0.75,
+       true
+      ]
+     ],
+     "w": 1.4,
+     "src": "National Commission report, p. 110–113",
+     "bid": "b08",
+     "stamp": "9:30 PM"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "b09",
+   "text": "At nine thirty-six, a floorhand bled the drill pipe off. The pressure dropped, then climbed again. At nine thirty-nine, it started to fall. In hindsight, the Commission says, that was a very bad sign. It meant light gas was now pushing the heavy mud up and out of the way.",
+   "shots": [
+    {
+     "k": "profile",
+     "view": [
+      -9000,
+      -19400,
+      9000,
+      1200
+     ],
+     "w": 1.3,
+     "cam": [
+      [
+       0,
+       -6500,
+       1.5
+      ],
+      [
+       0,
+       -3000,
+       2.4
+      ]
+     ],
+     "bg": "sea",
+     "tag": "Reconstruction · not to scale",
+     "polys": [
+      {
+       "pts": [
+        [
+         -9000,
+         0
+        ],
+        [
+         9000,
+         0
+        ],
+        [
+         9000,
+         -4992
+        ],
+        [
+         -9000,
+         -4992
+        ]
+       ],
+       "fill": "water",
+       "op": 0.75
+      },
+      {
+       "pts": [
+        [
+         -9000,
+         -4992
+        ],
+        [
+         9000,
+         -4992
+        ],
+        [
+         9000,
+         -19400
+        ],
+        [
+         -9000,
+         -19400
+        ]
+       ],
+       "fill": "rock"
+      },
+      {
+       "pts": [
+        [
+         -5200,
+         -17900
+        ],
+        [
+         5200,
+         -17900
+        ],
+        [
+         6000,
+         -18700
+        ],
+        [
+         -6000,
+         -18700
+        ]
+       ],
+       "fill": "hot",
+       "op": 0.55,
+       "at": 0.05
+      },
+      {
+       "pts": [
+        [
+         -900,
+         -120
+        ],
+        [
+         900,
+         -120
+        ],
+        [
+         900,
+         120
+        ],
+        [
+         -900,
+         120
+        ]
+       ],
+       "fill": "metal",
+       "stroke": "dim"
+      },
+      {
+       "pts": [
+        [
+         -750,
+         120
+        ],
+        [
+         750,
+         120
+        ],
+        [
+         750,
+         260
+        ],
+        [
+         -750,
+         260
+        ]
+       ],
+       "fill": "metal",
+       "stroke": "dim"
+      },
+      {
+       "pts": [
+        [
+         -160,
+         260
+        ],
+        [
+         160,
+         260
+        ],
+        [
+         40,
+         900
+        ],
+        [
+         -40,
+         900
+        ]
+       ],
+       "fill": "#3a3f45",
+       "stroke": "dim"
+      },
+      {
+       "pts": [
+        [
+         -260,
+         -4992
+        ],
+        [
+         260,
+         -4992
+        ],
+        [
+         260,
+         -4560
+        ],
+        [
+         -260,
+         -4560
+        ]
+       ],
+       "fill": "metal",
+       "stroke": "amber"
+      }
+     ],
+     "paths": [
+      {
+       "pts": [
+        [
+         0,
+         -120
+        ],
+        [
+         0,
+         -4560
+        ]
+       ],
+       "col": "white",
+       "w": 3,
+       "at": 0.0,
+       "d": 0.01
+      },
+      {
+       "pts": [
+        [
+         0,
+         -4992
+        ],
+        [
+         0,
+         -18360
+        ]
+       ],
+       "col": "dim",
+       "w": 5,
+       "at": 0.0,
+       "d": 0.01
+      },
+      {
+       "pts": [
+        [
+         0,
+         -18300
+        ],
+        [
+         0,
+         -9000
+        ],
+        [
+         0,
+         -4992
+        ],
+        [
+         0,
+         -2500
+        ],
+        [
+         0,
+         900
+        ]
+       ],
+       "col": "red",
+       "w": 6,
+       "at": 0.25,
+       "d": 0.6,
+       "glow": true,
+       "head": true
+      }
+     ],
+     "pins": [
+      {
+       "p": [
+        900,
+        120
+       ],
+       "name": "Deepwater Horizon",
+       "sub": "126 people aboard",
+       "at": 0.1
+      },
+      {
+       "p": [
+        260,
+        -4776
+       ],
+       "name": "Blowout preventer",
+       "sub": "on the seafloor",
+       "at": 0.25
+      },
+      {
+       "p": [
+        600,
+        -18300
+       ],
+       "name": "Macondo reservoir",
+       "sub": "oil and gas, over 200 °F",
+       "at": 0.4,
+       "col": "red"
+      }
+     ],
+     "bands": [
+      {
+       "y": 0,
+       "label": "SEA LEVEL"
+      },
+      {
+       "y": -4992,
+       "label": "SEAFLOOR · 4,992 FT"
+      },
+      {
+       "y": -18360,
+       "label": "TOTAL DEPTH · 18,360 FT BELOW SEA LEVEL"
+      }
+     ],
+     "marker": {
+      "path": 2,
+      "at": 0.25,
+      "d": 0.6,
+      "label": "GAS",
+      "col": "red"
+     },
+     "head": "9:39 p.m.",
+     "sub": "Gas is above the blowout preventer",
+     "bid": "b09"
+    },
+    {
+     "k": "clip",
+     "v": "dw_csb",
+     "ss": 296.0,
+     "w": 1,
+     "grade": "none",
+     "credit": "U.S. Chemical Safety Board animation, 2014",
+     "label": "Reconstruction",
+     "rate": 0.6,
+     "bid": "b09"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "b10",
+   "text": "Somewhere between nine forty and nine forty-three, mud came shooting up out of the floor of the rig. Up the derrick. Into the night.",
+   "shots": [
+    {
+     "k": "clip",
+     "v": "dw_csb",
+     "ss": 528.0,
+     "w": 1,
+     "grade": "none",
+     "credit": "U.S. Chemical Safety Board animation, 2014",
+     "label": "Reconstruction",
+     "rate": 0.5,
+     "bid": "b10",
+     "stamp": "9:40 PM"
+    }
+   ],
+   "tail": 0.8
+  },
+  {
+   "t": "vo",
+   "id": "b11",
+   "text": "The crew acted fast. They closed a rubber seal in the blowout preventer, on the seafloor. They sent the flow coming up the riser to a small tank built to separate gas from mud, instead of over the side. At nine forty-five, an assistant driller called the senior toolpusher. We have a situation, he said. We have mud going to the crown.",
+   "shots": [
+    {
+     "k": "profile",
+     "view": [
+      20,
+      -4,
+      80,
+      66
+     ],
+     "w": 1.1,
+     "bg": "dark",
+     "tag": "Reconstruction · schematic, after CSB Vol. 2",
+     "polys": [
+      {
+       "pts": [
+        [
+         38,
+         2
+        ],
+        [
+         62,
+         2
+        ],
+        [
+         62,
+         58
+        ],
+        [
+         38,
+         58
+        ]
+       ],
+       "fill": "metal",
+       "stroke": "dim"
+      },
+      {
+       "pts": [
+        [
+         38,
+         48
+        ],
+        [
+         62,
+         48
+        ],
+        [
+         62,
+         54
+        ],
+        [
+         38,
+         54
+        ]
+       ],
+       "fill": "#6a5a3a",
+       "stroke": "amber",
+       "at": 0.05
+      },
+      {
+       "pts": [
+        [
+         38,
+         18
+        ],
+        [
+         62,
+         18
+        ],
+        [
+         62,
+         22
+        ],
+        [
+         38,
+         22
+        ]
+       ],
+       "fill": "#4a5560",
+       "stroke": "white",
+       "at": 0.1
+      },
+      {
+       "pts": [
+        [
+         38,
+         31
+        ],
+        [
+         62,
+         31
+        ],
+        [
+         62,
+         35
+        ],
+        [
+         38,
+         35
+        ]
+       ],
+       "fill": "#4a5560",
+       "stroke": "red",
+       "at": 0.15
+      }
+     ],
+     "paths": [
+      {
+       "pts": [
+        [
+         50,
+         64
+        ],
+        [
+         50,
+         -2
+        ]
+       ],
+       "col": "white",
+       "w": 5,
+       "at": 0.02,
+       "d": 0.01
+      }
+     ],
+     "pins": [
+      {
+       "p": [
+        62,
+        51
+       ],
+       "name": "Annular preventer",
+       "sub": "closed ~9:41 pm · did not seal",
+       "at": 0.15
+      },
+      {
+       "p": [
+        62,
+        33
+       ],
+       "name": "Blind shear ram",
+       "sub": "meant to cut the pipe and seal",
+       "at": 0.3,
+       "col": "amber"
+      },
+      {
+       "p": [
+        62,
+        20
+       ],
+       "name": "Pipe rams",
+       "sub": "closed ~9:47 pm · sealed, per the CSB",
+       "at": 0.45
+      }
+     ],
+     "head": "9:41 to 9:47 p.m.",
+     "sub": "The crew shuts the well in",
+     "bid": "b11"
+    },
+    {
+     "k": "quote",
+     "text": "We have a situation. ...The well is blown out. ... We have mud going to the crown.",
+     "who": "Assistant driller, ≈9:45 p.m. · as recalled by the senior toolpusher, National Commission",
+     "w": 1,
+     "size": 52,
+     "bid": "b11"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "b12",
+   "text": "But the gas was already above the preventer, racing up five thousand feet of riser. The separator was overwhelmed. Gas poured out across the decks, toward the engine room.",
+   "shots": [
+    {
+     "k": "split",
+     "panels": [
+      {
+       "img": "dw_csb_rig",
+       "loc": "The bridge",
+       "time": "9:47 PM",
+       "label": "A vibration. A hissing. The supply ship is covered in mud.",
+       "kb": null
+      },
+      {
+       "img": "dw_csb_floor",
+       "loc": "The drill floor",
+       "time": "9:47 PM",
+       "label": "Mud and gas coming out of the rotary. The pipe rams close.",
+       "kb": null
+      }
+     ],
+     "head": "9:47 P.M. · MEANWHILE",
+     "w": 1,
+     "sfx": "whoosh_b",
+     "bid": "b12"
+    },
+    {
+     "k": "clip",
+     "v": "dw_csb",
+     "ss": 188.0,
+     "w": 1,
+     "grade": "none",
+     "credit": "U.S. Chemical Safety Board animation, 2014",
+     "label": "Reconstruction",
+     "rate": 0.6,
+     "bid": "b12"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "b13",
+   "text": "On the bridge, the captain told everyone to stay inside. In the engine control room, the chief mechanic heard gas alarms, then the engines revving, higher and higher. He waited for them to trip. They didn't. The lights went out.",
+   "shots": [
+    {
+     "k": "board",
+     "head": "Engine room · 9:47 to 9:49 p.m.",
+     "sub": null,
+     "rows": [
+      [
+       "GAS ALARMS",
+       "1",
+       "MANY",
+       0.15,
+       true
+      ],
+      [
+       "ENGINE SPEED",
+       "NORMAL",
+       "RACING",
+       0.35,
+       true
+      ],
+      [
+       "ENGINE TRIPS",
+       "ARMED",
+       "DID NOT TRIP",
+       0.55,
+       true
+      ],
+      [
+       "POWER",
+       "ON",
+       "BLACKOUT",
+       0.8,
+       true
+      ]
+     ],
+     "w": 1,
+     "src": "Witness accounts, National Commission report, ch. 1",
+     "bid": "b13",
+     "stamp": "9:48 PM"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "b14",
+   "text": "At nine forty-nine, the gas found a spark.",
+   "shots": [
+    {
+     "k": "clip",
+     "v": "dw_csb",
+     "ss": 324.0,
+     "w": 1,
+     "grade": "none",
+     "credit": "U.S. Chemical Safety Board animation, 2014",
+     "label": "Reconstruction",
+     "rate": 0.6,
+     "sfx": [
+      {
+       "src": "boom_hit",
+       "vol": 0.6,
+       "at": 0.05
+      }
+     ],
+     "bid": "b14",
+     "stamp": "9:49 PM"
+    }
+   ],
+   "tail": 0.4
+  },
+  {
+   "t": "hold",
+   "id": "h6",
+   "dur": 4.0,
+   "shots": [
+    {
+     "k": "photo",
+     "img": "dw_fire2",
+     "kb": [
+      [
+       1.1,
+       0.5,
+       0.45
+      ],
+      [
+       1.3,
+       0.5,
+       0.4
+      ]
+     ],
+     "w": 1,
+     "grade": "night",
+     "credit": "U.S. Coast Guard · April 21, 2010",
+     "sfx": [
+      {
+       "src": "subhum",
+       "vol": 0.3
+      }
+     ],
+     "bid": "h6"
+    }
+   ]
+  },
+  {
+   "t": "hold",
+   "id": "ch3",
+   "dur": 5.5,
+   "shots": [
+    {
+     "k": "card",
+     "kicker": "Chapter Three",
+     "title": "Abandon Ship",
+     "sfx": [
+      {
+       "src": "boom_hit",
+       "vol": 0.5,
+       "at": 0.2
+      }
+     ],
+     "bid": "ch3"
+    }
+   ],
+   "chapter": "Abandon Ship"
+  },
+  {
+   "t": "vo",
+   "id": "c01",
+   "text": "The first explosion tore through the rig. A second one followed. On the drill floor, men were killed instantly. In his cabin, the senior toolpusher was thrown twenty feet into a wall. The chief engineer felt the whole rig shake, then heard over the speakers: fire, fire, fire.",
+   "shots": [
+    {
+     "k": "clip",
+     "v": "dw_csb",
+     "ss": 338.0,
+     "w": 1,
+     "grade": "none",
+     "credit": "U.S. Chemical Safety Board animation, 2014",
+     "label": "Reconstruction",
+     "rate": 0.5,
+     "bid": "c01"
+    },
+    {
+     "k": "photo",
+     "img": "dw_fire3",
+     "kb": [
+      [
+       1.15,
+       0.5,
+       0.4
+      ],
+      [
+       1.35,
+       0.5,
+       0.35
+      ]
+     ],
+     "w": 1,
+     "grade": "night",
+     "credit": "U.S. Coast Guard · April 21, 2010",
+     "bid": "c01"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c02",
+   "text": "On the bridge, there was no power. No engines. No thrusters. A dead ship, still connected to the well. An officer hit the general alarm, and sent the Mayday.",
+   "shots": [
+    {
+     "k": "board",
+     "head": "Bridge · 9:50 p.m.",
+     "sub": null,
+     "rows": [
+      [
+       "ENGINES",
+       "—",
+       "NONE",
+       0.1,
+       true
+      ],
+      [
+       "THRUSTERS",
+       "—",
+       "NONE",
+       0.25,
+       true
+      ],
+      [
+       "EMERGENCY GENERATOR",
+       "—",
+       "WILL NOT START",
+       0.4,
+       true
+      ],
+      [
+       "GENERAL ALARM",
+       "OFF",
+       "SOUNDING",
+       0.6,
+       true
+      ],
+      [
+       "MAYDAY",
+       "—",
+       "SENT",
+       0.8,
+       true
+      ]
+     ],
+     "w": 1,
+     "src": "National Commission report, ch. 1",
+     "bid": "c02"
+    }
+   ]
+  },
+  {
+   "t": "hold",
+   "id": "h8",
+   "dur": 6.5,
+   "shots": [
+    {
+     "k": "quote",
+     "text": "Mayday, Mayday, Mayday, this is the Deepwater Horizon. We are on fire.",
+     "who": "Heard by the fishing boat Ramblin' Wreck · National Commission report",
+     "w": 1,
+     "size": 60,
+     "sfx": [
+      {
+       "src": "static",
+       "vol": 0.25
+      }
+     ],
+     "bid": "h8"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c03",
+   "text": "There was one more way to cut the rig loose. The emergency disconnect. It should fire the blind shear ram on the seafloor, cut the drill pipe, seal the well, and let the rig drift free. But on the bridge, someone said it couldn't be pressed without the installation manager's approval.",
+   "shots": [
+    {
+     "k": "decision",
+     "n": "Decision point 2",
+     "time": "≈ 9:52 PM",
+     "q": "The rig is on fire and still connected to the well. Disconnect?",
+     "opts": [
+      "Wait for the installation manager",
+      "Press the emergency disconnect now"
+     ],
+     "pick": 1,
+     "at": 0.7,
+     "note": "Pressed between 9:52 and 9:56 p.m. (CSB). The rig never disconnected.",
+     "w": 1.3,
+     "sfx": [
+      {
+       "src": "tick",
+       "vol": 0.3
+      },
+      {
+       "src": "hit",
+       "vol": 0.25,
+       "at": 0.1
+      }
+     ],
+     "bid": "c03"
+    },
+    {
+     "k": "doc",
+     "img": "dw_commission@29",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.75
+      ],
+      [
+       1.4,
+       0.5,
+       0.85
+      ]
+     ],
+     "hl": [],
+     "w": 1,
+     "sfx": "page",
+     "credit": "National Commission on the BP Deepwater Horizon Oil Spill, 2011 · p. 13",
+     "bid": "c03"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c04",
+   "text": "He gave it. The button was pressed. The lights on the panel lit up. Nothing happened. The rig stayed connected. The fire kept burning.",
+   "shots": [
+    {
+     "k": "clip",
+     "v": "dw_csb",
+     "ss": 158.0,
+     "w": 1,
+     "grade": "none",
+     "credit": "U.S. Chemical Safety Board animation, 2014",
+     "label": "Reconstruction",
+     "rate": 0.7,
+     "bid": "c04"
+    }
+   ],
+   "tail": 0.6
+  },
+  {
+   "t": "vo",
+   "id": "c05",
+   "text": "The blowout preventer had one last line of defence, an automatic deadman switch, meant to close the shear ram if the rig lost power and contact. Years later, the Chemical Safety Board took the preventer apart. One of its two control pods had a drained battery. The other had a miswired valve.",
+   "shots": [
+    {
+     "k": "clip",
+     "v": "dw_csb",
+     "ss": 368.0,
+     "w": 1,
+     "grade": "none",
+     "credit": "U.S. Chemical Safety Board animation, 2014",
+     "label": "Reconstruction · CSB",
+     "rate": 0.8,
+     "bid": "c05"
+    },
+    {
+     "k": "board",
+     "head": "Blowout preventer · night of April 20",
+     "sub": null,
+     "rows": [
+      [
+       "ANNULAR PREVENTER",
+       "OPEN",
+       "CLOSED · DID NOT SEAL",
+       0.1,
+       true
+      ],
+      [
+       "PIPE RAMS",
+       "OPEN",
+       "CLOSED · SEALED",
+       0.25,
+       false,
+       "g"
+      ],
+      [
+       "EMERGENCY DISCONNECT",
+       "ARMED",
+       "PRESSED · NO DISCONNECT",
+       0.4,
+       true
+      ],
+      [
+       "DEADMAN · BLUE POD",
+       "READY",
+       "BATTERY DRAINED",
+       0.55,
+       true
+      ],
+      [
+       "DEADMAN · YELLOW POD",
+       "READY",
+       "MISWIRED · FIRED ANYWAY",
+       0.7,
+       true
+      ],
+      [
+       "BLIND SHEAR RAM",
+       "OPEN",
+       "PARTIAL · PIPE PUNCTURED",
+       0.85,
+       true
+      ]
+     ],
+     "w": 1.3,
+     "src": "CSB Macondo Investigation Report, Vol. 2 (2014)",
+     "bid": "c05"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c06",
+   "text": "By a fluke, the board found, the deadman most likely fired anyway. The shear ram closed. But the drill pipe inside it had buckled, pushed off-centre by the pressure in the well. The blades caught it at the edge. They punctured it, but couldn't cut it. The ram never sealed. And the pipe rams, which had sealed the well minutes earlier, were bypassed through the hole.",
+   "shots": [
+    {
+     "k": "profile",
+     "view": [
+      20,
+      -4,
+      80,
+      66
+     ],
+     "w": 1.3,
+     "bg": "dark",
+     "tag": "Reconstruction · schematic, after CSB Vol. 2",
+     "polys": [
+      {
+       "pts": [
+        [
+         38,
+         2
+        ],
+        [
+         62,
+         2
+        ],
+        [
+         62,
+         58
+        ],
+        [
+         38,
+         58
+        ]
+       ],
+       "fill": "metal",
+       "stroke": "dim"
+      },
+      {
+       "pts": [
+        [
+         38,
+         48
+        ],
+        [
+         62,
+         48
+        ],
+        [
+         62,
+         54
+        ],
+        [
+         38,
+         54
+        ]
+       ],
+       "fill": "#6a5a3a",
+       "stroke": "amber",
+       "at": 0.05
+      },
+      {
+       "pts": [
+        [
+         38,
+         18
+        ],
+        [
+         62,
+         18
+        ],
+        [
+         62,
+         22
+        ],
+        [
+         38,
+         22
+        ]
+       ],
+       "fill": "#4a5560",
+       "stroke": "white",
+       "at": 0.1
+      },
+      {
+       "pts": [
+        [
+         38,
+         31
+        ],
+        [
+         62,
+         31
+        ],
+        [
+         62,
+         35
+        ],
+        [
+         38,
+         35
+        ]
+       ],
+       "fill": "#4a5560",
+       "stroke": "red",
+       "at": 0.15
+      }
+     ],
+     "paths": [
+      {
+       "pts": [
+        [
+         50,
+         64
+        ],
+        [
+         50,
+         50
+        ],
+        [
+         52.5,
+         42
+        ],
+        [
+         56.5,
+         33
+        ],
+        [
+         54,
+         24
+        ],
+        [
+         50.5,
+         14
+        ],
+        [
+         50,
+         -2
+        ]
+       ],
+       "col": "amber",
+       "w": 5,
+       "at": 0.02,
+       "d": 0.3
+      }
+     ],
+     "pins": [
+      {
+       "p": [
+        62,
+        51
+       ],
+       "name": "Annular preventer",
+       "sub": "closed ~9:41 pm · did not seal",
+       "at": 0.15
+      },
+      {
+       "p": [
+        62,
+        33
+       ],
+       "name": "Blind shear ram",
+       "sub": "closed on off-centre pipe · punctured it",
+       "at": 0.3,
+       "col": "red"
+      },
+      {
+       "p": [
+        62,
+        20
+       ],
+       "name": "Pipe rams",
+       "sub": "closed ~9:47 pm · sealed, per the CSB",
+       "at": 0.45
+      },
+      {
+       "p": [
+        56.5,
+        33
+       ],
+       "name": "Drill pipe",
+       "sub": "buckled off-centre",
+       "at": 0.55,
+       "side": "l",
+       "col": "red"
+      }
+     ],
+     "head": "Inside the blowout preventer",
+     "sub": "The pipe was off-centre when the shear ram closed",
+     "bid": "c06"
+    },
+    {
+     "k": "clip",
+     "v": "dw_csb",
+     "ss": 508.0,
+     "w": 1,
+     "grade": "none",
+     "credit": "U.S. Chemical Safety Board animation, 2014",
+     "label": "Reconstruction · CSB",
+     "rate": 0.6,
+     "bid": "c06"
+    },
+    {
+     "k": "doc",
+     "img": "dw_csbv2@41",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.3
+      ],
+      [
+       1.5,
+       0.5,
+       0.35
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.118,
+        0.302,
+        0.88,
+        0.32
+       ],
+       "at": 0.2,
+       "d": 0.1
+      },
+      {
+       "r": [
+        0.118,
+        0.338,
+        0.858,
+        0.357
+       ],
+       "at": 0.35,
+       "d": 0.1
+      },
+      {
+       "r": [
+        0.118,
+        0.357,
+        0.309,
+        0.375
+       ],
+       "at": 0.5,
+       "d": 0.1
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "U.S. Chemical Safety Board · Vol. 2, p. 41",
+     "bid": "c06"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c07",
+   "text": "Up on deck, the crew crowded toward the lifeboats. People were half dressed, bleeding, some carrying the injured on stretchers through the dark. Some couldn't wait. They jumped, from the deck into the Gulf.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "dw_fire4",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.55,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "night",
+     "credit": "U.S. Coast Guard · April 21, 2010",
+     "bid": "c07"
+    },
+    {
+     "k": "clip",
+     "v": "dw_csb",
+     "ss": 518.0,
+     "w": 1,
+     "grade": "none",
+     "credit": "U.S. Chemical Safety Board animation, 2014",
+     "label": "Reconstruction",
+     "rate": 0.5,
+     "bid": "c07"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c08",
+   "text": "The Bankston had backed away, and lowered its fast rescue boat. Its crew circled the burning rig, pulling people out of the water. The two lifeboats dropped more than a hundred feet to the sea. A life raft got stuck, still tied to the rig, until someone found a knife.",
+   "shots": [
+    {
+     "k": "map",
+     "geo": "gulf",
+     "cam": [
+      [
+       -88.366,
+       28.738,
+       9000
+      ],
+      [
+       -88.366,
+       28.738,
+       14000
+      ]
+     ],
+     "w": 0.8,
+     "relief": false,
+     "kx": 0.84,
+     "pins": [
+      {
+       "ll": [
+        -88.366,
+        28.738
+       ],
+       "name": "Deepwater Horizon",
+       "sub": "burning",
+       "at": 0.05,
+       "red": true
+      },
+      {
+       "ll": [
+        -88.355,
+        28.7395
+       ],
+       "name": "Damon B. Bankston",
+       "sub": "500 m off · rescue boat out",
+       "at": 0.3
+      }
+     ],
+     "sfx": "whoosh",
+     "bid": "c08"
+    },
+    {
+     "k": "photo",
+     "img": "dw_fire5",
+     "kb": [
+      [
+       1.1,
+       0.5,
+       0.5
+      ],
+      [
+       1.25,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "night",
+     "credit": "U.S. Coast Guard",
+     "bid": "c08"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c09",
+   "text": "The first Coast Guard helicopter arrived at eleven twenty-two. By about eleven thirty, the survivors on the Bankston had taken a final count. A hundred and fifteen had made it off. Sixteen of them were badly hurt. Eleven men were missing.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "dw_medevac",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.18,
+       0.45,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "archive",
+     "credit": "U.S. Coast Guard · injured survivors flown to New Orleans",
+     "bid": "c09",
+     "stamp": "11:30 PM"
+    },
+    {
+     "k": "stat",
+     "sub": "people on the rig · 115 survived",
+     "w": 0.7,
+     "n": 126,
+     "srcl": "National Commission report",
+     "bid": "c09"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c10",
+   "text": "Jason Anderson. Dale Burkeen. Donald Clark. Stephen Curtis. Gordon Jones. Roy Wyatt Kemp. Karl Kleppinger. Blair Manuel. Dewey Revette. Shane Roshto. Adam Weise.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "dw_commission@33",
+     "kb": [
+      [
+       1.2,
+       0.45,
+       0.7
+      ],
+      [
+       1.45,
+       0.45,
+       0.7
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.107,
+        0.683,
+        0.89,
+        0.698
+       ],
+       "at": 0.1,
+       "d": 0.1
+      },
+      {
+       "r": [
+        0.107,
+        0.701,
+        0.89,
+        0.716
+       ],
+       "at": 0.35,
+       "d": 0.1
+      },
+      {
+       "r": [
+        0.107,
+        0.719,
+        0.431,
+        0.734
+       ],
+       "at": 0.6,
+       "d": 0.1
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "National Commission on the BP Deepwater Horizon Oil Spill, 2011 · p. 17",
+     "bid": "c10"
+    }
+   ],
+   "tail": 2.0
+  },
+  {
+   "t": "hold",
+   "id": "h9",
+   "dur": 4.0,
+   "shots": [
+    {
+     "k": "clip",
+     "v": "dw_firev",
+     "ss": 60.0,
+     "w": 1,
+     "grade": "night",
+     "credit": "U.S. Coast Guard helicopter video, April 21, 2010",
+     "rate": 0.6,
+     "bid": "h9"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c11",
+   "text": "The survivors were made to stay and watch. The Bankston was ordered to hold its position during the search. All night, the rig burned, listing, drifting off the well, spinning. One of them later said it was like watching your own family die.",
+   "shots": [
+    {
+     "k": "clip",
+     "v": "dw_firev",
+     "ss": 75.0,
+     "w": 1,
+     "grade": "archive",
+     "credit": "U.S. Coast Guard helicopter video, April 21, 2010",
+     "rate": 0.7,
+     "bid": "c11"
+    },
+    {
+     "k": "photo",
+     "img": "dw_fire1",
+     "kb": [
+      [
+       1.2,
+       0.5,
+       0.45
+      ],
+      [
+       1.4,
+       0.5,
+       0.4
+      ]
+     ],
+     "w": 1,
+     "grade": "cool",
+     "credit": "U.S. Coast Guard · April 21, 2010",
+     "bid": "c11"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c12",
+   "text": "They reached port at Fourchon, Louisiana, after one in the morning, on April the twenty-second. That morning, about thirty-six hours after the first explosion, the Deepwater Horizon sank. It was Earth Day.",
+   "shots": [
+    {
+     "k": "map",
+     "geo": "gulf",
+     "cam": [
+      [
+       -89.2,
+       28.95,
+       330
+      ],
+      [
+       -89.3,
+       29.0,
+       330
+      ]
+     ],
+     "w": 1,
+     "relief": false,
+     "kx": 0.84,
+     "routes": [
+      {
+       "pts": [
+        [
+         -88.366,
+         28.738
+        ],
+        [
+         -89.4,
+         28.75
+        ],
+        [
+         -90.195,
+         29.105
+        ]
+       ],
+       "at": 0.1,
+       "d": 0.5
+      }
+     ],
+     "pins": [
+      {
+       "ll": [
+        -88.366,
+        28.738
+       ],
+       "name": "Deepwater Horizon",
+       "at": 0.05,
+       "red": true
+      },
+      {
+       "ll": [
+        -90.195,
+        29.105
+       ],
+       "name": "Port Fourchon",
+       "sub": "April 22 · 1:27 a.m.",
+       "at": 0.55,
+       "side": "l"
+      }
+     ],
+     "sfx": "whoosh",
+     "bid": "c12"
+    },
+    {
+     "k": "photo",
+     "img": "dw_fire3",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.15,
+       0.5,
+       0.6
+      ]
+     ],
+     "w": 1,
+     "grade": "cool",
+     "credit": "U.S. Coast Guard",
+     "bid": "c12"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c13",
+   "text": "The next day, the Coast Guard suspended its search for the eleven. They had never made it off the rig. On the seafloor, robot submarines found something else. The riser, the long pipe from the rig to the well, had broken as the rig went down. And oil was coming out of it.",
+   "shots": [
+    {
+     "k": "clip",
+     "v": "dw_csb",
+     "ss": 168.0,
+     "w": 1,
+     "grade": "none",
+     "credit": "U.S. Chemical Safety Board animation, 2014",
+     "label": "Reconstruction",
+     "rate": 0.6,
+     "bid": "c13"
+    },
+    {
+     "k": "type",
+     "lines": [
+      "APRIL 23 · SEARCH SUSPENDED",
+      "5,200 SQUARE MILES SEARCHED IN THREE DAYS"
+     ],
+     "w": 1,
+     "sfx": "tick",
+     "bid": "c13"
+    }
+   ],
+   "tail": 1.0
+  },
+  {
+   "t": "hold",
+   "id": "ch4",
+   "dur": 5.5,
+   "shots": [
+    {
+     "k": "card",
+     "kicker": "Chapter Four",
+     "title": "One Thousand Barrels a Day",
+     "sfx": [
+      {
+       "src": "boom_hit",
+       "vol": 0.5,
+       "at": 0.2
+      }
+     ],
+     "bid": "ch4"
+    }
+   ],
+   "chapter": "One Thousand Barrels a Day"
+  },
+  {
+   "t": "vo",
+   "id": "d01",
+   "text": "On April the twenty-fourth, the official word was a thousand barrels a day. That number, the Commission found, appears to have come from B.P. How it was worked out has never been clear.",
+   "shots": [
+    {
+     "k": "gauge",
+     "head": "Official estimate · April 24",
+     "sub": "Day 5",
+     "items": [
+      {
+       "label": "Oil leaking",
+       "v0": 0,
+       "v1": 1000,
+       "unit": "bbl/d",
+       "min": 0,
+       "max": 70000
+      }
+     ],
+     "w": 1,
+     "src": "Unified Command, as reported by the National Commission",
+     "bid": "d01"
+    },
+    {
+     "k": "photo",
+     "img": "dw_sat0425",
+     "kb": [
+      [
+       1.1,
+       0.5,
+       0.5
+      ],
+      [
+       1.3,
+       0.55,
+       0.55
+      ]
+     ],
+     "w": 1,
+     "grade": "none",
+     "credit": "NASA / MODIS Rapid Response · April 25, 2010",
+     "bid": "d01"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "d02",
+   "text": "Then the slick began to outgrow it. Two days later, a NOAA scientist looked at the size of the slick and the speed of the oil leaving the pipe, and wrote a one-page estimate. Five thousand barrels a day. He told a colleague it could be ten.",
+   "shots": [
+    {
+     "k": "map",
+     "geo": "gulf",
+     "cam": [
+      [
+       -88.8,
+       28.9,
+       330
+      ],
+      [
+       -88.8,
+       29.0,
+       360
+      ]
+     ],
+     "w": 1,
+     "relief": false,
+     "kx": 0.84,
+     "areas": [
+      {
+       "ll": [
+        -88.5,
+        28.85
+       ],
+       "r": 0.3,
+       "at": 0.1
+      },
+      {
+       "ll": [
+        -88.7,
+        29.0
+       ],
+       "r": 0.45,
+       "at": 0.5
+      }
+     ],
+     "pins": [
+      {
+       "ll": [
+        -88.366,
+        28.738
+       ],
+       "name": "Macondo",
+       "at": 0.02,
+       "red": true
+      },
+      {
+       "ll": [
+        -89.354,
+        29.277
+       ],
+       "name": "Venice",
+       "at": 0.2,
+       "side": "l"
+      }
+     ],
+     "labels": [
+      {
+       "ll": [
+        -88.3,
+        29.35
+       ],
+       "text": "slick · approx.",
+       "at": 0.6,
+       "size": 18
+      }
+     ],
+     "sfx": "whoosh",
+     "bid": "d02"
+    },
+    {
+     "k": "gauge",
+     "head": "Official estimate · April 28",
+     "sub": "Day 9",
+     "items": [
+      {
+       "label": "Oil leaking",
+       "v0": 1000,
+       "v1": 5000,
+       "unit": "bbl/d",
+       "min": 0,
+       "max": 70000
+      }
+     ],
+     "w": 1,
+     "src": "National Commission report, p. 133",
+     "bid": "d02"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "d03",
+   "text": "Five thousand became the government's official number. It would stay that way for four weeks. And it mattered. Every plan to stop the well, and every plan to clean it up, was sized against it.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "dw_sat0429",
+     "kb": [
+      [
+       1.1,
+       0.5,
+       0.5
+      ],
+      [
+       1.3,
+       0.45,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "none",
+     "credit": "NASA / MODIS Rapid Response · April 29, 2010",
+     "bid": "d03"
+    },
+    {
+     "k": "photo",
+     "img": "dw_noaamap",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.18,
+       0.55,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "none",
+     "credit": "NOAA · approximate oil locations, April 27 to May 1",
+     "bid": "d03"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "d04",
+   "text": "There was only one sure way to kill a blowout this deep. Drill a second well, a relief well, down beside the first, hit it near the bottom, and fill it with mud and cement. It would take three months. B.P. started on May the second.",
+   "shots": [
+    {
+     "k": "profile",
+     "view": [
+      -9000,
+      -19400,
+      9000,
+      1200
+     ],
+     "w": 1,
+     "cam": [
+      [
+       0,
+       -9000,
+       1
+      ],
+      [
+       800,
+       -15500,
+       1.6
+      ]
+     ],
+     "bg": "sea",
+     "tag": "Reconstruction · not to scale",
+     "polys": [
+      {
+       "pts": [
+        [
+         -9000,
+         0
+        ],
+        [
+         9000,
+         0
+        ],
+        [
+         9000,
+         -4992
+        ],
+        [
+         -9000,
+         -4992
+        ]
+       ],
+       "fill": "water",
+       "op": 0.75
+      },
+      {
+       "pts": [
+        [
+         -9000,
+         -4992
+        ],
+        [
+         9000,
+         -4992
+        ],
+        [
+         9000,
+         -19400
+        ],
+        [
+         -9000,
+         -19400
+        ]
+       ],
+       "fill": "rock"
+      },
+      {
+       "pts": [
+        [
+         -5200,
+         -17900
+        ],
+        [
+         5200,
+         -17900
+        ],
+        [
+         6000,
+         -18700
+        ],
+        [
+         -6000,
+         -18700
+        ]
+       ],
+       "fill": "hot",
+       "op": 0.55,
+       "at": 0.05
+      },
+      {
+       "pts": [
+        [
+         -260,
+         -4992
+        ],
+        [
+         260,
+         -4992
+        ],
+        [
+         260,
+         -4560
+        ],
+        [
+         -260,
+         -4560
+        ]
+       ],
+       "fill": "metal",
+       "stroke": "amber"
+      }
+     ],
+     "paths": [
+      {
+       "pts": [
+        [
+         0,
+         -4992
+        ],
+        [
+         0,
+         -18360
+        ]
+       ],
+       "col": "dim",
+       "w": 5,
+       "at": 0.0,
+       "d": 0.01
+      },
+      {
+       "pts": [
+        [
+         5200,
+         0
+        ],
+        [
+         5200,
+         -9000
+        ],
+        [
+         4200,
+         -14000
+        ],
+        [
+         1800,
+         -16800
+        ],
+        [
+         150,
+         -17900
+        ]
+       ],
+       "col": "amber",
+       "w": 4,
+       "at": 0.15,
+       "d": 0.65,
+       "head": true
+      }
+     ],
+     "pins": [
+      {
+       "p": [
+        5200,
+        0
+       ],
+       "name": "Relief well",
+       "sub": "begun May 2",
+       "at": 0.1
+      },
+      {
+       "p": [
+        150,
+        -17900
+       ],
+       "name": "Intercept",
+       "sub": "near the bottom",
+       "at": 0.75,
+       "col": "red",
+       "side": "l"
+      }
+     ],
+     "bands": [
+      {
+       "y": 0,
+       "label": "SEA LEVEL"
+      },
+      {
+       "y": -4992,
+       "label": "SEAFLOOR · 4,992 FT"
+      },
+      {
+       "y": -18360,
+       "label": "TOTAL DEPTH · 18,360 FT BELOW SEA LEVEL"
+      }
+     ],
+     "marker": {
+      "path": 1,
+      "at": 0.15,
+      "d": 0.65,
+      "label": "DRILL BIT"
+     },
+     "head": "The relief well",
+     "bid": "d04"
+    },
+    {
+     "k": "photo",
+     "img": "dw_dd3",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.18,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "archive",
+     "credit": "U.S. Coast Guard · Development Driller III at the site, May 18, 2010",
+     "bid": "d04"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "d05",
+   "text": "Everything else was an experiment, a mile underwater. First, a steel box. A containment dome, four storeys tall, lowered over the leak on May the seventh. Before it could even be set down, it filled with icy crystals of gas and water. Hydrates. The dome tried to float. They gave up.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "dw_julycontain",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.45,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "none",
+     "credit": "U.S. Department of Energy · containment diagram",
+     "bid": "d05"
+    },
+    {
+     "k": "gauge",
+     "head": "Cofferdam · May 7–8",
+     "sub": "Day 18",
+     "items": [
+      {
+       "label": "Oil collected",
+       "v0": 0,
+       "v1": 0,
+       "unit": "bbl/d",
+       "min": 0,
+       "max": 20000,
+       "red": true,
+       "note": "clogged by hydrates"
+      }
+     ],
+     "w": 1,
+     "src": "National Commission report, p. 161–162",
+     "bid": "d05"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "d06",
+   "text": "On May the twelfth, B.P. released thirty seconds of video from the broken pipe. Within a day, independent scientists had used it to estimate the flow. Their numbers ran from twenty thousand to a hundred thousand barrels a day, of oil and gas together.",
+   "shots": [
+    {
+     "k": "clip",
+     "v": "dw_csb",
+     "ss": 348.0,
+     "w": 1,
+     "grade": "none",
+     "credit": "U.S. Chemical Safety Board animation, 2014",
+     "label": "Reconstruction · CSB",
+     "rate": 0.7,
+     "bid": "d06"
+    },
+    {
+     "k": "stat",
+     "sub": "barrels a day, oil and gas · independent estimates, May 13",
+     "w": 1,
+     "big": "20,000–100,000",
+     "size": 110,
+     "srcl": "National Commission report, p. 147",
+     "bid": "d06"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "d07",
+   "text": "A week later, the government set up its own team, the Flow Rate Technical Group, led by the director of the U.S. Geological Survey. Its first answer, on May the twenty-seventh, was twelve to nineteen thousand barrels a day. Three times the official number. Still, as it turned out, far too low.",
+   "shots": [
+    {
+     "k": "chart",
+     "head": "Official estimates of the flow, and what it really was",
+     "sub": "Barrels of oil per day",
+     "x": [
+      0,
+      90
+     ],
+     "y": [
+      0,
+      70000
+     ],
+     "series": [
+      {
+       "pts": [
+        [
+         5,
+         1000
+        ],
+        [
+         9,
+         1000
+        ],
+        [
+         9,
+         5000
+        ],
+        [
+         38,
+         5000
+        ],
+        [
+         38,
+         19000
+        ],
+        [
+         57,
+         19000
+        ]
+       ],
+       "col": "amber",
+       "unit": " bbl/d",
+       "label": "official estimate · upper end",
+       "at": 0.05,
+       "d": 0.8,
+       "lin": true,
+       "ldy": -20
+      }
+     ],
+     "w": 1.4,
+     "xt": [
+      [
+       1,
+       "APR 20"
+      ],
+      [
+       12,
+       "MAY 1"
+      ],
+      [
+       43,
+       "JUN 1"
+      ],
+      [
+       73,
+       "JUL 1"
+      ],
+      [
+       87,
+       "JUL 15"
+      ]
+     ],
+     "yt": [
+      [
+       1000,
+       "1,000"
+      ],
+      [
+       5000,
+       "5,000"
+      ],
+      [
+       19000,
+       "19,000"
+      ],
+      [
+       35000,
+       "35,000"
+      ],
+      [
+       60000,
+       "60,000"
+      ]
+     ],
+     "src": "Unified Command · NOAA · Flow Rate Technical Group, as reported by the National Commission",
+     "bid": "d07"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "d08",
+   "text": "By then, B.P. was trying something bolder. The top kill. Pump heavy mud into the well from the top, faster than the oil could push it out. Along with it, a junk shot. Shredded tyres, golf balls, knotted rope, fired into the preventer to clog it.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "dw_chu",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.12,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "archive",
+     "credit": "U.S. Department of Energy · Secretary Chu with experts and BP officials on the top kill, Houston",
+     "bid": "d08"
+    },
+    {
+     "k": "clip",
+     "v": "dw_csb",
+     "ss": 218.0,
+     "w": 1,
+     "grade": "none",
+     "credit": "U.S. Chemical Safety Board animation, 2014",
+     "label": "Reconstruction · CSB",
+     "rate": 0.6,
+     "bid": "d08"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "d09",
+   "text": "For three days, from May the twenty-sixth, they pumped mud at more than a hundred thousand barrels a day. Each time, the pressure in the well dropped, then flattened. A B.P. engineer later said the plan was unlikely to work if more than fifteen thousand barrels a day were flowing. More than three times that was.",
+   "shots": [
+    {
+     "k": "split",
+     "panels": [
+      {
+       "img": "dw_chu",
+       "loc": "Houston · command centre",
+       "time": "MAY 27",
+       "label": "Engineers and federal scientists watch the pressure readings",
+       "kb": null
+      },
+      {
+       "img": "dw_q4k",
+       "loc": "The well site · Gulf of Mexico",
+       "time": "MAY 27",
+       "label": "The Q4000 pumps mud down to the blowout preventer",
+       "kb": null
+      }
+     ],
+     "head": "DAY 38 · MEANWHILE",
+     "w": 1.3,
+     "sfx": "whoosh_b",
+     "bid": "d09"
+    },
+    {
+     "k": "gauge",
+     "head": "Top kill · May 26 to 28",
+     "sub": null,
+     "items": [
+      {
+       "label": "Mud pumped",
+       "v0": 0,
+       "v1": 100000,
+       "unit": "bbl/d",
+       "min": 0,
+       "max": 120000,
+       "style": "tank"
+      },
+      {
+       "label": "Actual oil flow (later estimate)",
+       "v0": 0,
+       "v1": 58000,
+       "unit": "bbl/d",
+       "min": 0,
+       "max": 70000,
+       "danger": 15000,
+       "note": "plan unlikely above 15,000"
+      }
+     ],
+     "w": 1,
+     "src": "National Commission report, p. 148; DOI, Aug 2, 2010",
+     "bid": "d09"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "d10",
+   "text": "On May the twenty-ninth, they stopped. The top kill had failed. It was day forty, and there was no end in sight.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "dw_smoke",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.4
+      ]
+     ],
+     "w": 1,
+     "grade": "archive",
+     "credit": "U.S. Navy · controlled burn of oil, May 6, 2010",
+     "bid": "d10"
+    }
+   ],
+   "tail": 1.2
+  },
+  {
+   "t": "hold",
+   "id": "ch5",
+   "dur": 5.5,
+   "shots": [
+    {
+     "k": "card",
+     "kicker": "Chapter Five",
+     "title": "Eighty-Seven Days",
+     "sfx": [
+      {
+       "src": "boom_hit",
+       "vol": 0.5,
+       "at": 0.2
+      }
+     ],
+     "bid": "ch5"
+    }
+   ],
+   "chapter": "Eighty-Seven Days"
+  },
+  {
+   "t": "vo",
+   "id": "e01",
+   "text": "Out on the water, it was the biggest response to an oil spill America had ever mounted. At its peak, more than forty-five thousand people. Fishing boats towing boom. Skimmers. Oil set on fire on the open sea. Dispersant sprayed from the air, and, for the first time, injected at the wellhead, a mile down.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "dw_shrimp",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.18,
+       0.45,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "archive",
+     "credit": "U.S. Coast Guard · shrimp boats towing fire boom, May 3, 2010",
+     "bid": "e01"
+    },
+    {
+     "k": "photo",
+     "img": "dw_burn",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "archive",
+     "credit": "U.S. EPA · open-water oil burn, May 6, 2010",
+     "bid": "e01"
+    },
+    {
+     "k": "photo",
+     "img": "dw_skim",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.16,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "archive",
+     "credit": "U.S. Coast Guard · skimming near Venice, La., April 28, 2010",
+     "bid": "e01"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e02",
+   "text": "From space, the slick was a grey stain across the sea, reaching for the coast of Louisiana, then Mississippi, Alabama, Florida. On June the second, the government closed nearly thirty-seven percent of the Gulf's federal waters to fishing.",
+   "shots": [
+    {
+     "k": "map",
+     "geo": "gulf",
+     "cam": [
+      [
+       -88.8,
+       28.6,
+       150
+      ],
+      [
+       -88.4,
+       29.0,
+       190
+      ]
+     ],
+     "w": 1.3,
+     "relief": false,
+     "kx": 0.84,
+     "areas": [
+      {
+       "ll": [
+        -88.6,
+        28.9
+       ],
+       "r": 0.5,
+       "at": 0.05
+      },
+      {
+       "ll": [
+        -88.2,
+        29.2
+       ],
+       "r": 0.75,
+       "at": 0.25
+      },
+      {
+       "ll": [
+        -87.6,
+        29.5
+       ],
+       "r": 0.9,
+       "at": 0.45
+      },
+      {
+       "ll": [
+        -86.9,
+        29.8
+       ],
+       "r": 0.8,
+       "at": 0.65
+      }
+     ],
+     "pins": [
+      {
+       "ll": [
+        -88.366,
+        28.738
+       ],
+       "name": "Macondo",
+       "at": 0.02,
+       "red": true
+      },
+      {
+       "ll": [
+        -89.99,
+        29.24
+       ],
+       "name": "Grand Isle",
+       "at": 0.3,
+       "side": "l"
+      },
+      {
+       "ll": [
+        -88.04,
+        30.69
+       ],
+       "name": "Mobile",
+       "at": 0.5
+      },
+      {
+       "ll": [
+        -87.22,
+        30.42
+       ],
+       "name": "Pensacola",
+       "at": 0.7
+      },
+      {
+       "ll": [
+        -85.66,
+        30.16
+       ],
+       "name": "Panama City",
+       "at": 0.85
+      }
+     ],
+     "labels": [
+      {
+       "ll": [
+        -87.4,
+        28.6
+       ],
+       "text": "surface oil · approx., after NASA imagery",
+       "at": 0.5,
+       "size": 16
+      }
+     ],
+     "sfx": "whoosh",
+     "bid": "e02"
+    },
+    {
+     "k": "photo",
+     "img": "dw_sat0524",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "none",
+     "credit": "NASA / MODIS Rapid Response · May 24, 2010",
+     "bid": "e02"
+    },
+    {
+     "k": "photo",
+     "img": "dw_closure",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.15,
+       0.45,
+       0.4
+      ]
+     ],
+     "w": 1,
+     "grade": "none",
+     "credit": "NOAA Fisheries · closed area, June 2, 2010",
+     "bid": "e02"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e03",
+   "text": "On June the third, B.P. cut off the broken riser and lowered a collection cap over the top of the preventer. They called it the top hat. This time they pumped in methanol, to stop the hydrates. By June the eighth, it was catching nearly fifteen thousand barrels a day.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "dw_flaring",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.4
+      ]
+     ],
+     "w": 1,
+     "grade": "archive",
+     "credit": "U.S. Coast Guard / DVIDS · Discoverer Enterprise flaring gas from the well",
+     "bid": "e03"
+    },
+    {
+     "k": "gauge",
+     "head": "Top hat · June 8",
+     "sub": "Day 50",
+     "items": [
+      {
+       "label": "Oil collected",
+       "v0": 0,
+       "v1": 15000,
+       "unit": "bbl/d",
+       "min": 0,
+       "max": 70000,
+       "style": "tank"
+      },
+      {
+       "label": "Oil flowing (later estimate)",
+       "v0": 0,
+       "v1": 57000,
+       "unit": "bbl/d",
+       "min": 0,
+       "max": 70000,
+       "danger": 15000
+      }
+     ],
+     "w": 1,
+     "src": "National Commission report, p. 159; DOI, Aug 2, 2010",
+     "bid": "e03"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e04",
+   "text": "And the numbers kept getting worse. On June the fifteenth, the government's scientists raised their estimate again. Thirty-five to sixty thousand barrels a day.",
+   "shots": [
+    {
+     "k": "chart",
+     "head": "Official estimates of the flow, and what it really was",
+     "sub": "Barrels of oil per day",
+     "x": [
+      0,
+      90
+     ],
+     "y": [
+      0,
+      70000
+     ],
+     "series": [
+      {
+       "pts": [
+        [
+         5,
+         1000
+        ],
+        [
+         9,
+         1000
+        ],
+        [
+         9,
+         5000
+        ],
+        [
+         38,
+         5000
+        ],
+        [
+         38,
+         19000
+        ],
+        [
+         57,
+         19000
+        ],
+        [
+         57,
+         60000
+        ],
+        [
+         87,
+         60000
+        ]
+       ],
+       "col": "amber",
+       "unit": " bbl/d",
+       "label": "official estimate · upper end",
+       "at": 0.02,
+       "d": 0.5,
+       "lin": true,
+       "ldy": -20
+      },
+      {
+       "pts": [
+        [
+         1,
+         62000
+        ],
+        [
+         87,
+         53000
+        ]
+       ],
+       "col": "red",
+       "unit": " bbl/d",
+       "label": "final federal estimate, Aug 2",
+       "at": 0.6,
+       "d": 0.35,
+       "lin": true,
+       "ldy": 40
+      }
+     ],
+     "w": 1.6,
+     "xt": [
+      [
+       1,
+       "APR 20"
+      ],
+      [
+       12,
+       "MAY 1"
+      ],
+      [
+       43,
+       "JUN 1"
+      ],
+      [
+       73,
+       "JUL 1"
+      ],
+      [
+       87,
+       "JUL 15"
+      ]
+     ],
+     "yt": [
+      [
+       1000,
+       "1,000"
+      ],
+      [
+       5000,
+       "5,000"
+      ],
+      [
+       19000,
+       "19,000"
+      ],
+      [
+       35000,
+       "35,000"
+      ],
+      [
+       60000,
+       "60,000"
+      ]
+     ],
+     "marks": [
+      {
+       "x": 57,
+       "label": "June 15 · 35–60,000",
+       "at": 0.45
+      }
+     ],
+     "src": "DOI, June 15 and Aug 2, 2010 · National Commission",
+     "bid": "e04"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e05",
+   "text": "The real figure, worked out later, was worse than almost anyone had said in public. About sixty-two thousand barrels a day at the start. Fifty-three thousand at the end. For weeks, the official estimate had been less than a tenth of what was coming out.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "dw_sat0619",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.45
+      ],
+      [
+       1.2,
+       0.5,
+       0.4
+      ]
+     ],
+     "w": 1,
+     "grade": "none",
+     "credit": "NASA / MODIS Rapid Response · June 19, 2010",
+     "bid": "e05"
+    },
+    {
+     "k": "photo",
+     "img": "dw_egret",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.16,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "archive",
+     "credit": "U.S. Fish and Wildlife Service · Bay Jimmy, Louisiana, two months after the oil hit",
+     "bid": "e05"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e06",
+   "text": "By July, B.P. had built something new. A capping stack. A second, smaller blowout preventer, to bolt on top of the first. Robots unbolted the stub of the old riser, and slid it into place. By July the twelfth, it was on.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "dw_sealcap",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.35
+      ],
+      [
+       1.3,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "none",
+     "fit": "contain",
+     "credit": "U.S. Department of Energy · the sealing cap",
+     "bid": "e06"
+    },
+    {
+     "k": "photo",
+     "img": "dw_clearleader",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.18,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "archive",
+     "credit": "U.S. Coast Guard · Discoverer Clear Leader at the site, July 9, 2010",
+     "bid": "e06"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e07",
+   "text": "Now came the hardest call of the summer. Closing the cap would trap the full pressure of the reservoir in a damaged well. If the casing was broken somewhere below, oil could force its way out into the rock, and up through the seafloor in places no one could reach. Experts argued over it through the night.",
+   "shots": [
+    {
+     "k": "decision",
+     "n": "Decision point 3",
+     "time": "JULY 13 · DAY 85",
+     "q": "Shut the well in, and risk an underground blowout?",
+     "opts": [
+      "Leave it open · keep collecting · wait for the relief well",
+      "Close the capping stack · watch the pressure"
+     ],
+     "pick": 1,
+     "at": 0.65,
+     "note": "Admiral Allen delayed the test 24 hours for more analysis, then allowed it.",
+     "w": 1.3,
+     "sfx": [
+      {
+       "src": "tick",
+       "vol": 0.3
+      },
+      {
+       "src": "hit",
+       "vol": 0.25,
+       "at": 0.1
+      }
+     ],
+     "bid": "e07"
+    },
+    {
+     "k": "profile",
+     "view": [
+      -9000,
+      -19400,
+      9000,
+      1200
+     ],
+     "w": 0.9,
+     "cam": [
+      [
+       0,
+       -9000,
+       1
+      ],
+      [
+       0,
+       -6000,
+       1.5
+      ]
+     ],
+     "bg": "sea",
+     "tag": "Reconstruction · not to scale",
+     "polys": [
+      {
+       "pts": [
+        [
+         -9000,
+         0
+        ],
+        [
+         9000,
+         0
+        ],
+        [
+         9000,
+         -4992
+        ],
+        [
+         -9000,
+         -4992
+        ]
+       ],
+       "fill": "water",
+       "op": 0.75
+      },
+      {
+       "pts": [
+        [
+         -9000,
+         -4992
+        ],
+        [
+         9000,
+         -4992
+        ],
+        [
+         9000,
+         -19400
+        ],
+        [
+         -9000,
+         -19400
+        ]
+       ],
+       "fill": "rock"
+      },
+      {
+       "pts": [
+        [
+         -5200,
+         -17900
+        ],
+        [
+         5200,
+         -17900
+        ],
+        [
+         6000,
+         -18700
+        ],
+        [
+         -6000,
+         -18700
+        ]
+       ],
+       "fill": "hot",
+       "op": 0.55,
+       "at": 0.05
+      },
+      {
+       "pts": [
+        [
+         -900,
+         -120
+        ],
+        [
+         900,
+         -120
+        ],
+        [
+         900,
+         120
+        ],
+        [
+         -900,
+         120
+        ]
+       ],
+       "fill": "metal",
+       "stroke": "dim"
+      },
+      {
+       "pts": [
+        [
+         -750,
+         120
+        ],
+        [
+         750,
+         120
+        ],
+        [
+         750,
+         260
+        ],
+        [
+         -750,
+         260
+        ]
+       ],
+       "fill": "metal",
+       "stroke": "dim"
+      },
+      {
+       "pts": [
+        [
+         -160,
+         260
+        ],
+        [
+         160,
+         260
+        ],
+        [
+         40,
+         900
+        ],
+        [
+         -40,
+         900
+        ]
+       ],
+       "fill": "#3a3f45",
+       "stroke": "dim"
+      },
+      {
+       "pts": [
+        [
+         -260,
+         -4992
+        ],
+        [
+         260,
+         -4992
+        ],
+        [
+         260,
+         -4560
+        ],
+        [
+         -260,
+         -4560
+        ]
+       ],
+       "fill": "metal",
+       "stroke": "amber"
+      }
+     ],
+     "paths": [
+      {
+       "pts": [
+        [
+         0,
+         -120
+        ],
+        [
+         0,
+         -4560
+        ]
+       ],
+       "col": "white",
+       "w": 3,
+       "at": 0.0,
+       "d": 0.01
+      },
+      {
+       "pts": [
+        [
+         0,
+         -4992
+        ],
+        [
+         0,
+         -18360
+        ]
+       ],
+       "col": "dim",
+       "w": 5,
+       "at": 0.0,
+       "d": 0.01
+      }
+     ],
+     "pins": [
+      {
+       "p": [
+        900,
+        120
+       ],
+       "name": "Deepwater Horizon",
+       "sub": "126 people aboard",
+       "at": 0.1
+      },
+      {
+       "p": [
+        260,
+        -4776
+       ],
+       "name": "Blowout preventer",
+       "sub": "on the seafloor",
+       "at": 0.25
+      },
+      {
+       "p": [
+        600,
+        -18300
+       ],
+       "name": "Macondo reservoir",
+       "sub": "oil and gas, over 200 °F",
+       "at": 0.4,
+       "col": "red"
+      }
+     ],
+     "bands": [
+      {
+       "y": 0,
+       "label": "SEA LEVEL"
+      },
+      {
+       "y": -4992,
+       "label": "SEAFLOOR · 4,992 FT"
+      },
+      {
+       "y": -18360,
+       "label": "TOTAL DEPTH · 18,360 FT BELOW SEA LEVEL"
+      }
+     ],
+     "marker": null,
+     "head": "The risk",
+     "sub": "A leak below the seafloor could not be capped",
+     "bid": "e07"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e08",
+   "text": "The rule was simple. If the pressure stayed below six thousand pounds per square inch, the well was probably leaking underground, and the cap would have to come off within hours. Above seventy-five hundred, it was probably sound.",
+   "shots": [
+    {
+     "k": "gauge",
+     "head": "Shut-in pressure at the wellhead",
+     "sub": "Above 7,500 psi: the well is probably intact",
+     "items": [
+      {
+       "label": "Wellhead pressure",
+       "v0": 0,
+       "v1": 0,
+       "unit": "psi",
+       "min": 0,
+       "max": 9000,
+       "danger": 6000,
+       "below": true,
+       "note": "below 6,000: reopen within 6 hours"
+      }
+     ],
+     "w": 1,
+     "src": "National Commission report, p. 164–165",
+     "bid": "e08"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e09",
+   "text": "On July the fifteenth, at about two twenty-five in the afternoon, they closed the valves. For the first time in eighty-seven days, no oil flowed into the Gulf of Mexico.",
+   "shots": [
+    {
+     "k": "gauge",
+     "head": "Well integrity test · July 15, 2:25 p.m.",
+     "sub": "Day 87",
+     "items": [
+      {
+       "label": "Wellhead pressure",
+       "v0": 0,
+       "v1": 6600,
+       "unit": "psi",
+       "min": 0,
+       "max": 9000,
+       "danger": 6000,
+       "below": true,
+       "at": 0.2,
+       "d": 0.5
+      },
+      {
+       "label": "Oil flowing",
+       "v0": 53000,
+       "v1": 0,
+       "unit": "bbl/d",
+       "min": 0,
+       "max": 70000,
+       "at": 0.2,
+       "d": 0.5
+      }
+     ],
+     "w": 1.2,
+     "src": "National Commission report, p. 165",
+     "bid": "e09"
+    },
+    {
+     "k": "doc",
+     "img": "dw_commission@181",
+     "kb": [
+      [
+       1.2,
+       0.45,
+       0.66
+      ],
+      [
+       1.5,
+       0.45,
+       0.68
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.107,
+        0.664,
+        0.89,
+        0.679
+       ],
+       "at": 0.2,
+       "d": 0.1
+      },
+      {
+       "r": [
+        0.107,
+        0.682,
+        0.298,
+        0.697
+       ],
+       "at": 0.4,
+       "d": 0.1
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "National Commission on the BP Deepwater Horizon Oil Spill, 2011 · p. 165",
+     "bid": "e09"
+    }
+   ],
+   "tail": 1.5
+  },
+  {
+   "t": "hold",
+   "id": "h12",
+   "dur": 4.0,
+   "shots": [
+    {
+     "k": "photo",
+     "img": "dw_flares",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.14,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "night",
+     "credit": "U.S. Coast Guard · the well site at night, July 2010",
+     "sfx": [
+      {
+       "src": "subhum",
+       "vol": 0.25
+      }
+     ],
+     "bid": "h12"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e10",
+   "text": "The pressure read just over sixty-six hundred. Not good. Not bad. One official called it purgatory. But it kept rising, slowly. No leak showed up on the sonar, or on the cameras watching the seafloor. The cap stayed shut.",
+   "shots": [
+    {
+     "k": "gauge",
+     "head": "Wellhead pressure · after shut-in",
+     "sub": "“Purgatory” — but rising",
+     "items": [
+      {
+       "label": "Wellhead pressure",
+       "v0": 6600,
+       "v1": 6900,
+       "unit": "psi",
+       "min": 0,
+       "max": 9000,
+       "danger": 6000,
+       "below": true,
+       "at": 0.1,
+       "d": 0.8
+      }
+     ],
+     "w": 1,
+     "src": "National Commission report, p. 165–166",
+     "bid": "e10"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e11",
+   "text": "On August the third, they pumped heavy mud in from the top, slowly this time. The static kill. By eleven that night, it had worked. Cement followed. And in September, the relief well finally reached the bottom of Macondo, and sealed it from below.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "dw_decisive",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "archive",
+     "credit": "U.S. Coast Guard · relief well rigs and the static kill, July 31, 2010",
+     "bid": "e11"
+    },
+    {
+     "k": "profile",
+     "view": [
+      -9000,
+      -19400,
+      9000,
+      1200
+     ],
+     "w": 1,
+     "cam": [
+      [
+       800,
+       -15500,
+       1.6
+      ],
+      [
+       300,
+       -17800,
+       3.0
+      ]
+     ],
+     "bg": "sea",
+     "tag": "Reconstruction · not to scale",
+     "polys": [
+      {
+       "pts": [
+        [
+         -9000,
+         0
+        ],
+        [
+         9000,
+         0
+        ],
+        [
+         9000,
+         -4992
+        ],
+        [
+         -9000,
+         -4992
+        ]
+       ],
+       "fill": "water",
+       "op": 0.75
+      },
+      {
+       "pts": [
+        [
+         -9000,
+         -4992
+        ],
+        [
+         9000,
+         -4992
+        ],
+        [
+         9000,
+         -19400
+        ],
+        [
+         -9000,
+         -19400
+        ]
+       ],
+       "fill": "rock"
+      },
+      {
+       "pts": [
+        [
+         -5200,
+         -17900
+        ],
+        [
+         5200,
+         -17900
+        ],
+        [
+         6000,
+         -18700
+        ],
+        [
+         -6000,
+         -18700
+        ]
+       ],
+       "fill": "hot",
+       "op": 0.55,
+       "at": 0.05
+      },
+      {
+       "pts": [
+        [
+         -260,
+         -4992
+        ],
+        [
+         260,
+         -4992
+        ],
+        [
+         260,
+         -4560
+        ],
+        [
+         -260,
+         -4560
+        ]
+       ],
+       "fill": "metal",
+       "stroke": "amber"
+      }
+     ],
+     "paths": [
+      {
+       "pts": [
+        [
+         0,
+         -4992
+        ],
+        [
+         0,
+         -18360
+        ]
+       ],
+       "col": "dim",
+       "w": 5,
+       "at": 0.0,
+       "d": 0.01
+      },
+      {
+       "pts": [
+        [
+         5200,
+         0
+        ],
+        [
+         5200,
+         -9000
+        ],
+        [
+         4200,
+         -14000
+        ],
+        [
+         1800,
+         -16800
+        ],
+        [
+         150,
+         -17900
+        ]
+       ],
+       "col": "amber",
+       "w": 4,
+       "at": 0.0,
+       "d": 0.5,
+       "head": true
+      }
+     ],
+     "pins": [
+      {
+       "p": [
+        150,
+        -17900
+       ],
+       "name": "Intercept",
+       "sub": "mid-September 2010",
+       "at": 0.55,
+       "col": "red",
+       "side": "l"
+      }
+     ],
+     "bands": [
+      {
+       "y": 0,
+       "label": "SEA LEVEL"
+      },
+      {
+       "y": -4992,
+       "label": "SEAFLOOR · 4,992 FT"
+      },
+      {
+       "y": -18360,
+       "label": "TOTAL DEPTH · 18,360 FT BELOW SEA LEVEL"
+      }
+     ],
+     "marker": {
+      "path": 1,
+      "at": 0.0,
+      "d": 0.5,
+      "label": "RELIEF WELL"
+     },
+     "head": "September 2010",
+     "bid": "e11"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e12",
+   "text": "On September the nineteenth, a hundred and fifty-two days after the blowout, the man in charge of the federal response, Admiral Thad Allen, announced that the Macondo well was effectively dead.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "dw_allen",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.45
+      ],
+      [
+       1.16,
+       0.5,
+       0.4
+      ]
+     ],
+     "w": 1,
+     "grade": "archive",
+     "credit": "U.S. EPA · Admiral Thad Allen, National Incident Commander, May 2010",
+     "lt": [
+      "Admiral Thad Allen",
+      "U.S. Coast Guard · National Incident Commander"
+     ],
+     "bid": "e12"
+    },
+    {
+     "k": "doc",
+     "img": "dw_commission@185",
+     "kb": [
+      [
+       1.3,
+       0.4,
+       0.92
+      ],
+      [
+       1.5,
+       0.4,
+       0.94
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.107,
+        0.937,
+        0.408,
+        0.952
+       ],
+       "at": 0.3,
+       "d": 0.1
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "National Commission on the BP Deepwater Horizon Oil Spill, 2011 · p. 169",
+     "bid": "e12"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e13",
+   "text": "By then, about four point nine million barrels of oil had gone into the Gulf. Around eight hundred thousand had been caught at the well. It was the largest accidental spill in the history of marine oil drilling.",
+   "shots": [
+    {
+     "k": "stat",
+     "sub": "barrels of oil released, ±10% · about 800,000 captured at the well",
+     "w": 1,
+     "big": "4.9 million",
+     "size": 150,
+     "srcl": "U.S. Department of the Interior, Aug 2, 2010",
+     "red": true,
+     "bid": "e13"
+    },
+    {
+     "k": "photo",
+     "img": "dw_tarballs",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.6
+      ],
+      [
+       1.2,
+       0.5,
+       0.65
+      ]
+     ],
+     "w": 1,
+     "grade": "archive",
+     "credit": "Tar balls, Okaloosa Island, Florida, June 16, 2010 · Drew Buchanan, public domain",
+     "bid": "e13"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e14",
+   "text": "The National Commission didn't blame one man, or one mistake. It said the blowout could have been prevented. It traced it to a chain of identifiable mistakes by B.P., Halliburton, and Transocean. Failures, it said, so systematic they put the safety culture of the entire industry in doubt.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "dw_commission@9",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.35
+      ],
+      [
+       1.4,
+       0.5,
+       0.36
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.151,
+        0.322,
+        0.69,
+        0.337
+       ],
+       "at": 0.2,
+       "d": 0.1
+      },
+      {
+       "r": [
+        0.151,
+        0.376,
+        0.794,
+        0.391
+       ],
+       "at": 0.4,
+       "d": 0.1
+      },
+      {
+       "r": [
+        0.151,
+        0.394,
+        0.848,
+        0.409
+       ],
+       "at": 0.6000000000000001,
+       "d": 0.1
+      }
+     ],
+     "w": 1.3,
+     "sfx": "page",
+     "credit": "National Commission on the BP Deepwater Horizon Oil Spill, 2011 · Foreword",
+     "bid": "e14"
+    },
+    {
+     "k": "quote",
+     "text": "The explosive loss of the Macondo well could have been prevented.",
+     "who": "National Commission on the BP Deepwater Horizon Oil Spill, 2011",
+     "w": 1,
+     "size": 60,
+     "bid": "e14"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e15",
+   "text": "It found the cement at the bottom of the well had failed. The test meant to catch that was misread. The kick went unnoticed for most of an hour. And the last machine on the seafloor, the blowout preventer, couldn't close. Four barriers. Each one gave way.",
+   "shots": [
+    {
+     "k": "board",
+     "head": "Four barriers · April 20, 2010",
+     "sub": null,
+     "rows": [
+      [
+       "CEMENT AT THE BOTTOM",
+       "IN PLACE",
+       "FAILED",
+       0.12,
+       true
+      ],
+      [
+       "NEGATIVE PRESSURE TEST",
+       "RUN",
+       "MISREAD",
+       0.32,
+       true
+      ],
+      [
+       "KICK DETECTION",
+       "WATCHING",
+       "MISSED FOR ~40 MIN",
+       0.52,
+       true
+      ],
+      [
+       "BLOWOUT PREVENTER",
+       "ARMED",
+       "DID NOT SEAL",
+       0.72,
+       true
+      ]
+     ],
+     "w": 1.2,
+     "src": "National Commission report, ch. 4 · CSB Vol. 2",
+     "bid": "e15"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "e16",
+   "text": "And it said something else. We may never know what was going through the minds of the men on the drill floor in those last minutes. They were the ones closest to the well. They were the first to die.",
+   "shots": [
+    {
+     "k": "clip",
+     "v": "dw_csb",
+     "ss": 244.0,
+     "w": 1,
+     "grade": "night",
+     "credit": "U.S. Chemical Safety Board animation, 2014",
+     "label": "Reconstruction",
+     "rate": 0.5,
+     "bid": "e16"
+    }
+   ],
+   "tail": 1.0
+  },
+  {
+   "t": "vo",
+   "id": "e17",
+   "text": "On the night of April the twentieth, the well had been talking for almost two hours. In the pressure on a gauge. In two lines that should have matched. In a needle that rose when nothing was going in. By the time the mud came up through the floor, it was already too late to listen.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "dw_fire2",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.25,
+       0.5,
+       0.4
+      ]
+     ],
+     "w": 1,
+     "grade": "night",
+     "credit": "U.S. Coast Guard · April 21, 2010",
+     "bid": "e17"
+    }
+   ],
+   "tail": 1.5
+  },
+  {
+   "t": "vo",
+   "id": "e18",
+   "text": "Eighty-seven days. Four point nine million barrels. Eleven men.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "dw_fire1",
+     "kb": [
+      [
+       1.18,
+       0.48,
+       0.42
+      ],
+      [
+       1.35,
+       0.48,
+       0.4
+      ]
+     ],
+     "w": 1,
+     "grade": "cool",
+     "credit": "U.S. Coast Guard · April 21, 2010",
+     "bid": "e18"
+    }
+   ],
+   "tail": 3.0
+  },
+  {
+   "t": "hold",
+   "id": "end",
+   "dur": 10.0,
+   "shots": [
+    {
+     "k": "end",
+     "lines": [
+      "MACONDO",
+      "Records quoted: National Commission on the BP Deepwater Horizon Oil Spill (2011), U.S. Chemical Safety Board Macondo report (2014–16), U.S. Department of the Interior",
+      "Animation: U.S. Chemical Safety Board · Photos and video: U.S. Coast Guard, NASA, NOAA, U.S. EPA, DOE, USFWS, DVIDS (public domain) · Map data: Natural Earth",
+      "Music: Kevin MacLeod (incompetech.com), CC BY 3.0 · Sources for every fact are listed in the description",
+      "In memory of the eleven men who died on April 20, 2010"
+     ],
+     "bid": "end"
+    }
+   ]
+  },
+  {
+   "t": "hold",
+   "id": "brand",
+   "dur": 6.0,
+   "shots": [
+    {
+     "k": "brand",
+     "sub": "Secret cases. Hidden truths.",
+     "sfx": [
+      {
+       "src": "boom1_far",
+       "vol": 0.35,
+       "at": 0.3
+      }
+     ],
+     "bid": "brand"
+    }
+   ]
+  }
+ ],
+ "music": [
+  {
+   "at": "o01",
+   "until": "o04",
+   "src": "mu_drone_d",
+   "vol": 0.45,
+   "fin": 20
+  },
+  {
+   "at": "o04",
+   "until": "open",
+   "src": "mu_gathering_darkness",
+   "vol": 0.28,
+   "fin": 10
+  },
+  {
+   "at": "title",
+   "until": "ch1",
+   "src": "mu_lightless_dawn",
+   "vol": 0.5,
+   "fin": 10
+  },
+  {
+   "at": "a01",
+   "until": "a06",
+   "src": "mu_echoes_of_time",
+   "vol": 0.22
+  },
+  {
+   "at": "a06",
+   "until": "ch2",
+   "src": "mu_interloper",
+   "vol": 0.24
+  },
+  {
+   "at": "b01",
+   "until": "b08",
+   "src": "mu_dark_walk",
+   "vol": 0.22
+  },
+  {
+   "at": "b08",
+   "until": "b14",
+   "src": "mu_ossuary_turn",
+   "vol": 0.26
+  },
+  {
+   "at": "c01",
+   "until": "c09",
+   "src": "mu_phantom_from_space",
+   "vol": 0.26
+  },
+  {
+   "at": "c09",
+   "until": "ch4",
+   "src": "mu_heartbreaking",
+   "vol": 0.24
+  },
+  {
+   "at": "d01",
+   "until": "d07",
+   "src": "mu_long_note_two",
+   "vol": 0.24
+  },
+  {
+   "at": "d07",
+   "until": "ch5",
+   "src": "mu_static_motion",
+   "vol": 0.22
+  },
+  {
+   "at": "e01",
+   "until": "e06",
+   "src": "mu_long_note_three",
+   "vol": 0.24
+  },
+  {
+   "at": "e06",
+   "until": "e09",
+   "src": "mu_darkest_child",
+   "vol": 0.24
+  },
+  {
+   "at": "e10",
+   "until": "e15",
+   "src": "mu_satiate_strings",
+   "vol": 0.22
+  },
+  {
+   "at": "e15",
+   "until": "brand",
+   "src": "mu_heartbreaking",
+   "vol": 0.3,
+   "uoff": 5
+  }
+ ],
+ "sfx": [
+  {
+   "at": "o01",
+   "src": "wind",
+   "vol": 0.18
+  },
+  {
+   "at": "b10",
+   "src": "subhum",
+   "vol": 0.25
+  },
+  {
+   "at": "c02",
+   "src": "static",
+   "vol": 0.12
+  },
+  {
+   "at": "e18",
+   "src": "subhum",
+   "vol": 0.22
+  }
+ ],
+ "credits": {},
+ "cd": {
+  "fmt": "hms",
+  "label": "",
+  "clock": [
+   [
+    "o01",
+    78000,
+    {
+     "fmt": "hms",
+     "label": "Local time · Mississippi Canyon 252"
+    }
+   ],
+   [
+    "o04",
+    78540,
+    {}
+   ],
+   [
+    "o05",
+    78570,
+    {
+     "hold": true
+    }
+   ],
+   [
+    "open",
+    null,
+    {}
+   ],
+   [
+    "a03",
+    25200,
+    {
+     "hold": true
+    }
+   ],
+   [
+    "a04",
+    27000,
+    {
+     "hold": true
+    }
+   ],
+   [
+    "a05",
+    55800,
+    {
+     "hold": true
+    }
+   ],
+   [
+    "a07",
+    61200,
+    {}
+   ],
+   [
+    "a09",
+    64800,
+    {}
+   ],
+   [
+    "a11",
+    69000,
+    {}
+   ],
+   [
+    "a13",
+    71700,
+    {}
+   ],
+   [
+    "a14",
+    72120,
+    {}
+   ],
+   [
+    "ch2",
+    null,
+    {}
+   ],
+   [
+    "b02",
+    72120,
+    {}
+   ],
+   [
+    "b03",
+    75660,
+    {}
+   ],
+   [
+    "b04",
+    76080,
+    {}
+   ],
+   [
+    "b06",
+    76440,
+    {}
+   ],
+   [
+    "b07",
+    76800,
+    {}
+   ],
+   [
+    "b08",
+    77340,
+    {}
+   ],
+   [
+    "b09",
+    77760,
+    {}
+   ],
+   [
+    "b10",
+    78000,
+    {}
+   ],
+   [
+    "b11",
+    78060,
+    {}
+   ],
+   [
+    "b12",
+    78360,
+    {}
+   ],
+   [
+    "b13",
+    78450,
+    {}
+   ],
+   [
+    "b14",
+    78540,
+    {}
+   ],
+   [
+    "ch3",
+    null,
+    {}
+   ],
+   [
+    "c01",
+    78550,
+    {}
+   ],
+   [
+    "c03",
+    78720,
+    {}
+   ],
+   [
+    "c05",
+    78960,
+    {
+     "hold": true
+    }
+   ],
+   [
+    "c07",
+    79200,
+    {}
+   ],
+   [
+    "c09",
+    84120,
+    {}
+   ],
+   [
+    "c10",
+    84600,
+    {
+     "hold": true
+    }
+   ],
+   [
+    "c11",
+    91800,
+    {}
+   ],
+   [
+    "c12",
+    96600,
+    {
+     "hold": true
+    }
+   ],
+   [
+    "c13",
+    302400,
+    {
+     "fmt": "days",
+     "label": "Since the blowout · day 1 = April 20",
+     "hold": true
+    }
+   ],
+   [
+    "ch4",
+    null,
+    {}
+   ],
+   [
+    "d01",
+    388800,
+    {
+     "fmt": "days",
+     "label": "Since the blowout · day 1 = April 20",
+     "hold": true
+    }
+   ],
+   [
+    "d02",
+    734400,
+    {
+     "fmt": "days",
+     "label": "Since the blowout · day 1 = April 20",
+     "hold": true
+    }
+   ],
+   [
+    "d04",
+    1080000,
+    {
+     "fmt": "days",
+     "label": "Since the blowout · day 1 = April 20",
+     "hold": true
+    }
+   ],
+   [
+    "d05",
+    1512000,
+    {
+     "fmt": "days",
+     "label": "Since the blowout · day 1 = April 20",
+     "hold": true
+    }
+   ],
+   [
+    "d06",
+    1944000,
+    {
+     "fmt": "days",
+     "label": "Since the blowout · day 1 = April 20",
+     "hold": true
+    }
+   ],
+   [
+    "d07",
+    3240000,
+    {
+     "fmt": "days",
+     "label": "Since the blowout · day 1 = April 20",
+     "hold": true
+    }
+   ],
+   [
+    "d08",
+    3153600,
+    {
+     "fmt": "days",
+     "label": "Since the blowout · day 1 = April 20",
+     "hold": true
+    }
+   ],
+   [
+    "d10",
+    3412800,
+    {
+     "fmt": "days",
+     "label": "Since the blowout · day 1 = April 20",
+     "hold": true
+    }
+   ],
+   [
+    "ch5",
+    null,
+    {}
+   ],
+   [
+    "e01",
+    3499200,
+    {
+     "fmt": "days",
+     "label": "Since the blowout · day 1 = April 20",
+     "hold": true
+    }
+   ],
+   [
+    "e02",
+    3758400,
+    {
+     "fmt": "days",
+     "label": "Since the blowout · day 1 = April 20",
+     "hold": true
+    }
+   ],
+   [
+    "e03",
+    3844800,
+    {
+     "fmt": "days",
+     "label": "Since the blowout · day 1 = April 20",
+     "hold": true
+    }
+   ],
+   [
+    "e04",
+    4881600,
+    {
+     "fmt": "days",
+     "label": "Since the blowout · day 1 = April 20",
+     "hold": true
+    }
+   ],
+   [
+    "e05",
+    5140800,
+    {
+     "fmt": "days",
+     "label": "Since the blowout · day 1 = April 20",
+     "hold": true
+    }
+   ],
+   [
+    "e06",
+    7214400,
+    {
+     "fmt": "days",
+     "label": "Since the blowout · day 1 = April 20",
+     "hold": true
+    }
+   ],
+   [
+    "e07",
+    7300800,
+    {
+     "fmt": "days",
+     "label": "Since the blowout · day 1 = April 20",
+     "hold": true
+    }
+   ],
+   [
+    "e09",
+    7482300,
+    {
+     "fmt": "days",
+     "label": "Since the blowout · day 1 = April 20",
+     "hold": true
+    }
+   ],
+   [
+    "e11",
+    9115200,
+    {
+     "fmt": "days",
+     "label": "Since the blowout · day 1 = April 20",
+     "hold": true
+    }
+   ],
+   [
+    "e12",
+    13176000,
+    {
+     "fmt": "days",
+     "label": "Since the blowout · day 1 = April 20",
+     "hold": true
+    }
+   ],
+   [
+    "e13",
+    null,
+    {}
+   ]
+  ],
+  "tl": {
+   "a": 61200,
+   "b": 7495200,
+   "l0": "APR 20",
+   "l1": "JUL 15 · DAY 87",
+   "marks": [
+    [
+     71700,
+     "Test accepted"
+    ],
+    [
+     78540,
+     "Explosion",
+     true
+    ],
+    [
+     208800,
+     "Rig sinks"
+    ],
+    [
+     1598400,
+     "Dome fails"
+    ],
+    [
+     3412800,
+     "Top kill fails"
+    ],
+    [
+     3844800,
+     "Top hat"
+    ],
+    [
+     7482300,
+     "Well capped",
+     true
+    ]
+   ]
+  }
+ }
+}

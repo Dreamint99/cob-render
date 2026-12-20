@@ -1,0 +1,7179 @@
+{
+ "id": "cd-speedbird",
+ "title": "SPEEDBIRD 9",
+ "voice": {
+  "ref": "fd176117735446968cca7911ee4da42b",
+  "speed": 1.0,
+  "name": "DEEP STORY (fish.audio library voice)"
+ },
+ "seq": [
+  {
+   "t": "hold",
+   "id": "open",
+   "dur": 4.0,
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "24 JUNE 1982 · 20:43 LOCAL TIME",
+      "37,000 FEET · SOUTH OF JAVA · BRITISH AIRWAYS FLIGHT 9"
+     ],
+     "w": 1,
+     "sfx": [
+      {
+       "src": "subhum",
+       "vol": 0.35
+      }
+     ],
+     "bid": "open"
+    }
+   ],
+   "chapter": "Cold open"
+  },
+  {
+   "t": "vo",
+   "id": "c01",
+   "text": "Thirty-seven thousand feet above the Indian Ocean, at night. On the flight deck of a British Airways Boeing 747, the flight engineer is watching the engine gauges unwind.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "stelmo_ws",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.25,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "night",
+     "label": "Representative footage",
+     "credit": "St. Elmo's fire on a windshield · BabyNuke, CC BY-SA 4.0",
+     "bid": "c01"
+    },
+    {
+     "k": "photo",
+     "img": "ck_fe",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.3,
+       0.45,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "night",
+     "label": "Representative footage",
+     "credit": "Boeing 747-200 flight engineer's panel · Leftright, public domain",
+     "bid": "c01"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c02",
+   "text": "One engine has already stopped. Now the second one goes. Then the third. Then the fourth. Inside a minute, all four engines are dead.",
+   "shots": [
+    {
+     "k": "board",
+     "head": "Speedbird 9 · engine status",
+     "sub": "Inside about a minute",
+     "rows": [
+      [
+       "ENGINE 1 · RB211",
+       "RUNNING",
+       "FLAMEOUT",
+       0.42000000000000004,
+       true
+      ],
+      [
+       "ENGINE 2 · RB211",
+       "RUNNING",
+       "FLAMEOUT",
+       0.25,
+       true
+      ],
+      [
+       "ENGINE 3 · RB211",
+       "RUNNING",
+       "FLAMEOUT",
+       0.59,
+       true
+      ],
+      [
+       "ENGINE 4 · RB211",
+       "RUNNING",
+       "FLAMEOUT",
+       0.08,
+       true
+      ]
+     ],
+     "w": 1,
+     "bid": "c02"
+    }
+   ],
+   "tail": 0.9
+  },
+  {
+   "t": "vo",
+   "id": "c03",
+   "text": "Two hundred and sixty-three people are on board. Nothing shows on the weather radar. There is just a glow around the windows, and a smell like sulphur.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "stelmo_kc10",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.22,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "night",
+     "label": "Representative footage",
+     "credit": "St. Elmo's fire on a flight deck · U.S. Air Force, public domain",
+     "bid": "c03"
+    },
+    {
+     "k": "stat",
+     "sub": "people on board · 248 passengers, 15 crew",
+     "w": 1,
+     "n": 263,
+     "srcl": "British Airways Flight 9",
+     "bid": "c03"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c04",
+   "text": "A 747 with no engines is a glider. A very heavy one. The crew work out they have about twenty-three minutes before they reach the water. And between them and the nearest runway is a wall of mountains.",
+   "shots": [
+    {
+     "k": "gauge",
+     "head": "Speedbird 9 · 20:43",
+     "sub": null,
+     "items": [
+      {
+       "label": "Altitude",
+       "v0": 37000,
+       "v1": 36000,
+       "unit": "ft",
+       "min": 0,
+       "max": 40000,
+       "danger": 11500,
+       "below": true
+      },
+      {
+       "label": "Engines running",
+       "v0": 4,
+       "v1": 0,
+       "unit": "of 4",
+       "min": 0,
+       "max": 4,
+       "style": "tank",
+       "danger": 0.5,
+       "below": true,
+       "at": 0.05,
+       "d": 0.2
+      },
+      {
+       "label": "Time to the sea",
+       "v0": 23,
+       "v1": 23,
+       "unit": "min",
+       "min": 0,
+       "max": 30,
+       "note": "the crew's estimate · 91 nautical miles"
+      }
+     ],
+     "w": 1,
+     "src": "Times and figures: Wikipedia / Tootell (1985); ICAO Doc 9691",
+     "bid": "c04"
+    }
+   ],
+   "tail": 0.6
+  },
+  {
+   "t": "vo",
+   "id": "c05",
+   "text": "Nobody on that aircraft knows what has just happened to them. The answer was sitting a hundred miles away, in the dark.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "galung_lt",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.25,
+       0.5,
+       0.4
+      ]
+     ],
+     "w": 1,
+     "grade": "none",
+     "credit": "Galunggung, 1982 · R. Hadian, U.S. Geological Survey",
+     "bid": "c05"
+    }
+   ],
+   "tail": 1.4
+  },
+  {
+   "t": "hold",
+   "id": "ident",
+   "dur": 3.2,
+   "shots": [
+    {
+     "k": "cdopen",
+     "n": 5,
+     "sub": null,
+     "sfx": [
+      {
+       "src": "tick",
+       "vol": 0.3
+      },
+      {
+       "src": "tick",
+       "vol": 0.3,
+       "at": 0.27
+      },
+      {
+       "src": "tick",
+       "vol": 0.3,
+       "at": 0.54
+      },
+      {
+       "src": "tick",
+       "vol": 0.3,
+       "at": 0.81
+      },
+      {
+       "src": "tick",
+       "vol": 0.3,
+       "at": 1.08
+      },
+      {
+       "src": "boom_hit",
+       "vol": 0.5,
+       "at": 1.4
+      }
+     ],
+     "bid": "ident"
+    }
+   ]
+  },
+  {
+   "t": "hold",
+   "id": "title",
+   "dur": 7.5,
+   "shots": [
+    {
+     "k": "title",
+     "title": "SPEEDBIRD 9",
+     "sub": "The night all four engines stopped",
+     "sfx": [
+      {
+       "src": "boom_hit",
+       "vol": 0.6,
+       "at": 0.3
+      },
+      {
+       "src": "riser",
+       "vol": 0.25,
+       "at": 0
+      }
+     ],
+     "bid": "title"
+    }
+   ]
+  },
+  {
+   "t": "hold",
+   "id": "ch1",
+   "dur": 5.5,
+   "shots": [
+    {
+     "k": "card",
+     "kicker": "Chapter One",
+     "title": "City of Edinburgh",
+     "sfx": [
+      {
+       "src": "boom_hit",
+       "vol": 0.5,
+       "at": 0.2
+      }
+     ],
+     "bid": "ch1"
+    }
+   ],
+   "chapter": "City of Edinburgh"
+  },
+  {
+   "t": "vo",
+   "id": "b01",
+   "text": "British Airways Flight 9 was one of the longest routes in the world. London to Auckland, with stops on the way. Bombay. Kuala Lumpur. Perth. Melbourne. Its radio callsign was Speedbird 9.",
+   "shots": [
+    {
+     "k": "map",
+     "geo": "java",
+     "cam": [
+      [
+       110,
+       -10,
+       14
+      ],
+      [
+       108,
+       -12,
+       22
+      ]
+     ],
+     "w": 1.3,
+     "relief": false,
+     "kx": 0.84,
+     "pins": [
+      {
+       "ll": [
+        101.55,
+        3.13
+       ],
+       "name": "Kuala Lumpur",
+       "at": 0.15
+      },
+      {
+       "ll": [
+        106.85,
+        -6.2
+       ],
+       "name": "Jakarta",
+       "at": 0.35,
+       "side": "l"
+      },
+      {
+       "ll": [
+        115.97,
+        -31.94
+       ],
+       "name": "Perth",
+       "at": 0.7
+      }
+     ],
+     "routes": [
+      {
+       "pts": [
+        [
+         101.55,
+         3.13
+        ],
+        [
+         104.2,
+         -1.2
+        ],
+        [
+         106.6,
+         -6.1
+        ],
+        [
+         106.8,
+         -8.0
+        ],
+        [
+         109.5,
+         -16.0
+        ],
+        [
+         115.97,
+         -31.94
+        ]
+       ],
+       "at": 0.2,
+       "d": 0.6
+      }
+     ],
+     "labels": [
+      {
+       "ll": [
+        97.5,
+        -14
+       ],
+       "text": "Indian Ocean",
+       "at": 0.3,
+       "size": 22
+      }
+     ],
+     "sfx": "whoosh",
+     "bid": "b01"
+    },
+    {
+     "k": "photo",
+     "img": "bdxh_lhr",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.18,
+       0.55,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "archive",
+     "credit": "G-BDXH at Heathrow · G B_NZ, CC BY-SA 2.0",
+     "bid": "b01"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "b02",
+   "text": "On the twenty-fourth of June, 1982, the aircraft on the route was a Boeing 747-236B, registration Golf Bravo Delta X-ray Hotel, named City of Edinburgh. It was just three years old. It had four Rolls-Royce RB211 engines.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "bdxh_lhrc",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.3,
+       0.7,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "archive",
+     "credit": "G-BDXH at Heathrow · G B_NZ, CC BY-SA 2.0",
+     "bid": "b02"
+    },
+    {
+     "k": "doc",
+     "head": [
+      "AIRCRAFT · BRITISH AIRWAYS FLIGHT 9",
+      "24 JUNE 1982 · KUALA LUMPUR – PERTH"
+     ],
+     "lines": [
+      "TYPE:          BOEING 747-236B",
+      "REGISTRATION:  G-BDXH",
+      "NAME:          CITY OF EDINBURGH",
+      "DELIVERED:     MARCH 1979",
+      "ENGINES:       4 × ROLLS-ROYCE RB211",
+      "ON BOARD:      248 PASSENGERS · 15 CREW"
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "line": 1,
+       "at": 0.25,
+       "d": 0.08
+      },
+      {
+       "line": 4,
+       "at": 0.55,
+       "d": 0.08
+      }
+     ],
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.35
+      ],
+      [
+       1.2,
+       0.5,
+       0.4
+      ]
+     ],
+     "credit": "Summary card · sources in the description",
+     "bid": "b02"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "b03",
+   "text": "A fresh flight crew joined in Kuala Lumpur for the leg south to Perth. Captain Eric Moody, forty-one. Senior First Officer Roger Greaves, thirty-two. And the Senior Engineer Officer, Barry Townley-Freeman, forty. Three men, a flight engineer's panel full of dials, and about five hours of night ahead of them.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "ck_swiss1",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.18,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "label": "Representative footage",
+     "credit": "A 747 flight engineer at work, 1970s · Swissair / ETH-Bibliothek, CC BY-SA 4.0",
+     "bid": "b03"
+    },
+    {
+     "k": "type",
+     "lines": [
+      "CAPT. ERIC MOODY · S/F/O ROGER GREAVES · S/E/O BARRY TOWNLEY-FREEMAN",
+      "FLIGHT CREW, KUALA LUMPUR – PERTH"
+     ],
+     "w": 1,
+     "sfx": "tick",
+     "bid": "b03"
+    },
+    {
+     "k": "photo",
+     "img": "ck_speyer",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.55
+      ]
+     ],
+     "w": 1,
+     "grade": "night",
+     "label": "Representative footage",
+     "credit": "Boeing 747-200 flight deck · Snowdog, public domain",
+     "bid": "b03"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "b03b",
+   "text": "Moody had wanted to fly since he was seven, watching the last flying boats at Southampton. He had learned to glide as a cadet, before he was old enough to drive. By 1982 he was a senior 747 captain. Nothing in his training had prepared him for what was about to happen, because nobody had ever seen it before.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "bdxh_lhr",
+     "kb": [
+      [
+       1.2,
+       0.35,
+       0.5
+      ],
+      [
+       1.4,
+       0.3,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "archive",
+     "credit": "G-BDXH at Heathrow · G B_NZ, CC BY-SA 2.0",
+     "bid": "b03b"
+    },
+    {
+     "k": "type",
+     "lines": [
+      "CAPTAIN ERIC MOODY",
+      "BOAC / BRITISH AIRWAYS PILOT SINCE THE 1960s"
+     ],
+     "w": 1,
+     "sfx": "tick",
+     "bid": "b03b"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "b04",
+   "text": "Two hundred and forty-eight passengers were on board. About a hundred of them were New Zealanders, heading home. Many were asleep by the time the 747 levelled off at thirty-seven thousand feet and settled in for the crossing.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "bdxh_man",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.16,
+       0.45,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "archive",
+     "credit": "G-BDXH, 2003 · Ken Fielding, CC BY-SA 3.0",
+     "bid": "b04"
+    },
+    {
+     "k": "stat",
+     "sub": "New Zealanders on board, flying home",
+     "w": 1,
+     "n": 100,
+     "pre": "about ",
+     "srcl": "RNZ, 2022",
+     "size": 150,
+     "bid": "b04"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "b05",
+   "text": "The route took them south, across Java, and out over the Indian Ocean towards Australia. The weather that night was clear. The radar showed nothing.",
+   "shots": [
+    {
+     "k": "map",
+     "geo": "java",
+     "cam": [
+      [
+       106.5,
+       -6.5,
+       70
+      ],
+      [
+       106.7,
+       -7.6,
+       120
+      ]
+     ],
+     "w": 1.2,
+     "relief": false,
+     "kx": 0.84,
+     "pins": [
+      {
+       "ll": [
+        106.85,
+        -6.2
+       ],
+       "name": "Jakarta",
+       "at": 0.1,
+       "side": "l"
+      },
+      {
+       "ll": [
+        106.891,
+        -6.266
+       ],
+       "name": "Halim airport",
+       "at": 0.25
+      }
+     ],
+     "routes": [
+      {
+       "pts": [
+        [
+         104.2,
+         -1.2
+        ],
+        [
+         106.6,
+         -6.1
+        ],
+        [
+         106.8,
+         -8.0
+        ],
+        [
+         109.5,
+         -16.0
+        ]
+       ],
+       "at": 0.15,
+       "d": 0.7
+      }
+     ],
+     "labels": [
+      {
+       "ll": [
+        106.0,
+        -8.9
+       ],
+       "text": "Indian Ocean",
+       "at": 0.4,
+       "size": 22
+      },
+      {
+       "ll": [
+        107.6,
+        -7.0
+       ],
+       "text": "Java",
+       "at": 0.3,
+       "size": 24
+      }
+     ],
+     "sfx": "whoosh",
+     "bid": "b05"
+    },
+    {
+     "k": "photo",
+     "img": "java_lights",
+     "kb": [
+      [
+       1.1,
+       0.5,
+       0.5
+      ],
+      [
+       1.3,
+       0.55,
+       0.55
+      ]
+     ],
+     "w": 1,
+     "grade": "none",
+     "label": "Representative footage",
+     "credit": "Java at night, seen from the ISS · NASA, public domain",
+     "bid": "b05"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "b06",
+   "text": "What it couldn't show was something about a hundred miles to the east. In the mountains of West Java, a volcano called Galunggung had been erupting, on and off, since April.",
+   "shots": [
+    {
+     "k": "map",
+     "geo": "java",
+     "cam": [
+      [
+       107.2,
+       -7.0,
+       120
+      ],
+      [
+       107.8,
+       -7.2,
+       200
+      ]
+     ],
+     "w": 1,
+     "relief": false,
+     "kx": 0.84,
+     "pins": [
+      {
+       "ll": [
+        108.058,
+        -7.25
+       ],
+       "name": "Galunggung",
+       "sub": "erupting since 5 April 1982",
+       "at": 0.3,
+       "red": true
+      },
+      {
+       "ll": [
+        106.85,
+        -6.2
+       ],
+       "name": "Jakarta",
+       "at": 0.1,
+       "side": "l"
+      }
+     ],
+     "sfx": "whoosh",
+     "bid": "b06"
+    },
+    {
+     "k": "photo",
+     "img": "galung_usgs",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.18,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "archive",
+     "credit": "Galunggung, August 1982 · Jack Lockwood, USGS",
+     "bid": "b06"
+    }
+   ],
+   "tail": 1.0
+  },
+  {
+   "t": "vo",
+   "id": "n01",
+   "text": "At about twenty to nine, local time, the crew had just made contact with air traffic control in Jakarta. Then the windscreen began to glow.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "stelmo_ws",
+     "kb": [
+      [
+       1.2,
+       0.5,
+       0.5
+      ],
+      [
+       1.4,
+       0.5,
+       0.48
+      ]
+     ],
+     "w": 1,
+     "grade": "night",
+     "label": "Representative footage",
+     "credit": "St. Elmo's fire on a windshield · BabyNuke, CC BY-SA 4.0",
+     "bid": "n01"
+    }
+   ],
+   "tail": 0.6
+  },
+  {
+   "t": "vo",
+   "id": "n02",
+   "text": "It looked like St. Elmo's fire, the static discharge pilots sometimes see near thunderstorms. Little sparks danced over the glass. It crept along the front edges of the engine housings. And from inside the engines, through the fan blades, came a strange light, like a searchlight shining out.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "stelmo_kc10",
+     "kb": [
+      [
+       1.1,
+       0.5,
+       0.5
+      ],
+      [
+       1.3,
+       0.55,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "night",
+     "label": "Representative footage",
+     "credit": "St. Elmo's fire · U.S. Air Force, public domain",
+     "bid": "n02"
+    },
+    {
+     "k": "doc",
+     "img": "icao9691@2",
+     "kb": [
+      [
+       1.3,
+       0.5,
+       0.31
+      ],
+      [
+       1.55,
+       0.5,
+       0.34
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.118,
+        0.315,
+        0.882,
+        0.328
+       ],
+       "at": 0.25,
+       "d": 0.1
+      },
+      {
+       "r": [
+        0.118,
+        0.329,
+        0.882,
+        0.342
+       ],
+       "at": 0.4,
+       "d": 0.1
+      },
+      {
+       "r": [
+        0.118,
+        0.343,
+        0.882,
+        0.356
+       ],
+       "at": 0.55,
+       "d": 0.1
+      }
+     ],
+     "w": 1.2,
+     "sfx": "page",
+     "credit": "ICAO Doc 9691, Manual on Volcanic Ash · Foreword",
+     "bid": "n02"
+    },
+    {
+     "k": "photo",
+     "img": "ba_gbdxm",
+     "kb": [
+      [
+       1.1,
+       0.75,
+       0.6
+      ],
+      [
+       1.35,
+       0.78,
+       0.62
+      ]
+     ],
+     "w": 1,
+     "grade": "night",
+     "label": "Representative footage",
+     "credit": "A British Airways 747-200 · Aero Icarus, CC BY-SA 2.0",
+     "bid": "n02"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "n03",
+   "text": "But there were no storms on the radar. The crew switched on the engine anti-ice and the seat-belt signs, just in case.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "ck_phbuk",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "night",
+     "label": "Representative footage",
+     "credit": "747-200 flight deck, PH-BUK · Felix Stember, CC BY-SA 3.0",
+     "bid": "n03"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "n04",
+   "text": "Captain Moody had stepped out to the lavatory. Coming back, he saw smoke drifting into the cabin through the vents in the floor. Some passengers smelled something like sulphur. In the cockpit, the crew noticed an acrid, electrical smell, and what looked like very fine dust in the air.",
+   "shots": [
+    {
+     "k": "split",
+     "panels": [
+      {
+       "img": "ba_gbdxe",
+       "loc": "The cabin",
+       "time": "20:41",
+       "label": "Smoke from the floor vents; a smell like sulphur",
+       "kb": null,
+       "grade": "night",
+       "rep": "Representative footage"
+      },
+      {
+       "img": "ck_speyer",
+       "loc": "The flight deck",
+       "time": "20:41",
+       "label": "An acrid, electrical smell; a fine dust in the air",
+       "kb": null,
+       "grade": "night",
+       "rep": "Representative footage"
+      }
+     ],
+     "head": "SAME MOMENT",
+     "w": 1,
+     "sfx": "whoosh_b",
+     "bid": "n04"
+    }
+   ],
+   "tail": 0.5
+  },
+  {
+   "t": "vo",
+   "id": "n05",
+   "text": "At about twenty forty-two, engine number four surged, and flamed out.",
+   "shots": [
+    {
+     "k": "board",
+     "head": "Speedbird 9 · engine status",
+     "sub": "Number four · the outer engine on the right wing",
+     "rows": [
+      [
+       "ENGINE 1 · RB211",
+       "RUNNING",
+       "FLAMEOUT",
+       null,
+       true
+      ],
+      [
+       "ENGINE 2 · RB211",
+       "RUNNING",
+       "FLAMEOUT",
+       null,
+       true
+      ],
+      [
+       "ENGINE 3 · RB211",
+       "RUNNING",
+       "FLAMEOUT",
+       null,
+       true
+      ],
+      [
+       "ENGINE 4 · RB211",
+       "RUNNING",
+       "FLAMEOUT",
+       0.2,
+       true
+      ]
+     ],
+     "w": 1,
+     "bid": "n05"
+    }
+   ],
+   "tail": 0.8
+  },
+  {
+   "t": "vo",
+   "id": "n06",
+   "text": "The crew ran the drill and shut it down. It took them about thirty seconds. They had barely finished when engine number two surged too. Then number one. Then number three.",
+   "shots": [
+    {
+     "k": "board",
+     "head": "Speedbird 9 · engine status",
+     "sub": null,
+     "rows": [
+      [
+       "ENGINE 1 · RB211",
+       "RUNNING",
+       "FLAMEOUT",
+       0.45,
+       true
+      ],
+      [
+       "ENGINE 2 · RB211",
+       "RUNNING",
+       "FLAMEOUT",
+       0.25,
+       true
+      ],
+      [
+       "ENGINE 3 · RB211",
+       "RUNNING",
+       "FLAMEOUT",
+       0.6500000000000001,
+       true
+      ],
+      [
+       "ENGINE 4 · RB211",
+       "RUNNING",
+       "FLAMEOUT",
+       0.05,
+       true
+      ]
+     ],
+     "w": 1,
+     "bid": "n06"
+    }
+   ],
+   "tail": 0.6
+  },
+  {
+   "t": "vo",
+   "id": "n07",
+   "text": "By the crew's own account, the flight engineer turned to the others and said the words that became the title of the book written about that night. All four engines have failed.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "ck_fe",
+     "kb": [
+      [
+       1.2,
+       0.5,
+       0.5
+      ],
+      [
+       1.5,
+       0.45,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "night",
+     "label": "Representative footage",
+     "credit": "747-200 flight engineer's panel · Leftright, public domain",
+     "bid": "n07"
+    }
+   ],
+   "tail": 0.8
+  },
+  {
+   "t": "hold",
+   "id": "h_allfour",
+   "dur": 4.5,
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "20:43 LOCAL",
+      "“ALL FOUR ENGINES HAVE FAILED.”"
+     ],
+     "w": 1,
+     "sfx": [
+      {
+       "src": "hit",
+       "vol": 0.35,
+       "at": 0.1
+      }
+     ],
+     "bid": "h_allfour"
+    }
+   ]
+  },
+  {
+   "t": "hold",
+   "id": "ch2",
+   "dur": 5.5,
+   "shots": [
+    {
+     "k": "card",
+     "kicker": "Chapter Two",
+     "title": "Twenty-Three Minutes",
+     "sfx": [
+      {
+       "src": "boom_hit",
+       "vol": 0.5,
+       "at": 0.2
+      }
+     ],
+     "bid": "ch2"
+    }
+   ],
+   "chapter": "Twenty-Three Minutes"
+  },
+  {
+   "t": "vo",
+   "id": "g01",
+   "text": "A Boeing 747 doesn't fall out of the sky when its engines stop. It glides. From thirty-seven thousand feet, the crew worked out they had about twenty-three minutes in the air, and about ninety-one nautical miles of distance, before they ran out of height.",
+   "shots": [
+    {
+     "k": "chart",
+     "head": "Speedbird 9 · altitude, if nothing restarts",
+     "sub": null,
+     "x": [
+      0,
+      26
+     ],
+     "y": [
+      0,
+      40000
+     ],
+     "series": [
+      {
+       "pts": [
+        [
+         2,
+         37000
+        ],
+        [
+         25,
+         0
+        ]
+       ],
+       "col": "dim",
+       "unit": "",
+       "label": "the crew's estimate: 23 minutes",
+       "val": false,
+       "at": 0.15,
+       "d": 0.5,
+       "lin": true
+      }
+     ],
+     "w": 1.4,
+     "yt": [
+      [
+       0,
+       "0"
+      ],
+      [
+       10000,
+       "10,000 ft"
+      ],
+      [
+       20000,
+       "20,000"
+      ],
+      [
+       30000,
+       "30,000"
+      ],
+      [
+       37000,
+       "37,000"
+      ]
+     ],
+     "xt": [
+      [
+       0,
+       "20:40"
+      ],
+      [
+       2,
+       "20:42"
+      ],
+      [
+       10,
+       "20:50"
+      ],
+      [
+       20,
+       "21:00"
+      ],
+      [
+       25,
+       "21:05"
+      ]
+     ],
+     "lines": [
+      {
+       "y": 11500,
+       "label": "11,500 ft · mountains of Java",
+       "at": 0.55
+      }
+     ],
+     "src": "Reconstruction from the crew's estimate (Wikipedia / Tootell)",
+     "bid": "g01"
+    }
+   ],
+   "tail": 0.4
+  },
+  {
+   "t": "vo",
+   "id": "g02",
+   "text": "That sounds like a lot of time. It isn't. They were south of Java, over the Indian Ocean, heading away from land. The nearest big runway was at Halim, in Jakarta, back behind them. And to get there, they would have to cross the mountains along Java's south coast.",
+   "shots": [
+    {
+     "k": "map",
+     "geo": "java",
+     "cam": [
+      [
+       106.8,
+       -7.2,
+       150
+      ],
+      [
+       106.9,
+       -7.0,
+       190
+      ]
+     ],
+     "w": 1.2,
+     "relief": false,
+     "kx": 0.84,
+     "pins": [
+      {
+       "ll": [
+        106.891,
+        -6.266
+       ],
+       "name": "Halim · Jakarta",
+       "at": 0.2
+      },
+      {
+       "ll": [
+        106.8,
+        -7.95
+       ],
+       "name": "Speedbird 9",
+       "sub": "approximate position",
+       "at": 0.05,
+       "red": true,
+       "side": "l"
+      }
+     ],
+     "areas": [
+      {
+       "ll": [
+        107.2,
+        -7.0
+       ],
+       "r": 0.35,
+       "at": 0.5
+      }
+     ],
+     "labels": [
+      {
+       "ll": [
+        107.25,
+        -7.0
+       ],
+       "text": "mountains",
+       "at": 0.55,
+       "size": 18
+      },
+      {
+       "ll": [
+        106.6,
+        -8.6
+       ],
+       "text": "Indian Ocean",
+       "at": 0.3,
+       "size": 20
+      }
+     ],
+     "sfx": "whoosh",
+     "bid": "g02"
+    },
+    {
+     "k": "profile",
+     "view": [
+      -20,
+      -3,
+      265,
+      40
+     ],
+     "w": 1,
+     "head": "Java · south coast to Jakarta · cross-section",
+     "tag": "Reconstruction",
+     "vex": 3.2,
+     "bg": "sky",
+     "polys": [
+      {
+       "pts": [
+        [
+         -30,
+         0
+        ],
+        [
+         116.3,
+         0
+        ],
+        [
+         116.3,
+         -2.5
+        ],
+        [
+         -30,
+         -2.5
+        ]
+       ],
+       "fill": "water",
+       "op": 0.75
+      },
+      {
+       "pts": [
+        [
+         115.3,
+         0
+        ],
+        [
+         116.3,
+         0.0
+        ],
+        [
+         119.5,
+         0.07
+        ],
+        [
+         122.8,
+         0.09
+        ],
+        [
+         125.9,
+         0.42
+        ],
+        [
+         129.1,
+         0.7
+        ],
+        [
+         132.3,
+         0.56
+        ],
+        [
+         135.5,
+         0.81
+        ],
+        [
+         138.8,
+         0.61
+        ],
+        [
+         142.0,
+         0.85
+        ],
+        [
+         145.1,
+         1.73
+        ],
+        [
+         148.3,
+         1.9
+        ],
+        [
+         151.5,
+         2.22
+        ],
+        [
+         154.7,
+         2.51
+        ],
+        [
+         158.0,
+         2.85
+        ],
+        [
+         161.2,
+         3.36
+        ],
+        [
+         164.3,
+         2.55
+        ],
+        [
+         167.5,
+         2.01
+        ],
+        [
+         170.7,
+         1.7
+        ],
+        [
+         173.9,
+         1.91
+        ],
+        [
+         177.2,
+         2.35
+        ],
+        [
+         180.4,
+         2.99
+        ],
+        [
+         183.5,
+         3.81
+        ],
+        [
+         186.7,
+         4.57
+        ],
+        [
+         189.9,
+         7.72
+        ],
+        [
+         193.1,
+         8.54
+        ],
+        [
+         196.4,
+         4.71
+        ],
+        [
+         199.6,
+         3.43
+        ],
+        [
+         202.7,
+         2.94
+        ],
+        [
+         205.9,
+         3.56
+        ],
+        [
+         209.1,
+         3.17
+        ],
+        [
+         212.3,
+         1.45
+        ],
+        [
+         215.6,
+         0.95
+        ],
+        [
+         218.8,
+         0.7
+        ],
+        [
+         221.9,
+         0.68
+        ],
+        [
+         225.1,
+         0.55
+        ],
+        [
+         228.3,
+         0.31
+        ],
+        [
+         231.5,
+         0.2
+        ],
+        [
+         234.8,
+         0.24
+        ],
+        [
+         238.0,
+         0.15
+        ],
+        [
+         241.1,
+         0.15
+        ],
+        [
+         244.3,
+         0.12
+        ],
+        [
+         247.5,
+         0.09
+        ],
+        [
+         262,
+         0.03
+        ],
+        [
+         262,
+         -2.5
+        ],
+        [
+         115.3,
+         -2.5
+        ]
+       ],
+       "fill": "rock",
+       "stroke": "dim",
+       "sw": 1
+      }
+     ],
+     "bands": [
+      {
+       "y": 11.5,
+       "label": "11,500 FT · MINIMUM SAFE ALTITUDE OVER THE MOUNTAINS"
+      }
+     ],
+     "pins": [
+      {
+       "p": [
+        116.3,
+        0
+       ],
+       "name": "South coast of Java",
+       "at": 0.15
+      },
+      {
+       "p": [
+        193.4,
+        8.54
+       ],
+       "name": "Highest ground on this line",
+       "sub": "about 8,500 ft · Pangrango, nearby: 9,900 ft",
+       "at": 0.25,
+       "up": true
+      },
+      {
+       "p": [
+        247.5,
+        0
+       ],
+       "name": "Halim · Jakarta",
+       "at": 0.3,
+       "side": "l"
+      }
+     ],
+     "drift": 0.04,
+     "bid": "g02"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g03",
+   "text": "The lowest safe height for crossing those mountains was eleven and a half thousand feet. So the crew set themselves a limit. If they couldn't hold twelve thousand feet by the time they reached the coast, they would turn back out to sea, and try to put a 747 down on the water. At night. No 747 crew had ever done it.",
+   "shots": [
+    {
+     "k": "profile",
+     "view": [
+      -20,
+      -3,
+      265,
+      40
+     ],
+     "w": 1.3,
+     "head": "The limit",
+     "tag": "Reconstruction",
+     "vex": 3.2,
+     "bg": "sky",
+     "polys": [
+      {
+       "pts": [
+        [
+         -30,
+         0
+        ],
+        [
+         116.3,
+         0
+        ],
+        [
+         116.3,
+         -2.5
+        ],
+        [
+         -30,
+         -2.5
+        ]
+       ],
+       "fill": "water",
+       "op": 0.75
+      },
+      {
+       "pts": [
+        [
+         115.3,
+         0
+        ],
+        [
+         116.3,
+         0.0
+        ],
+        [
+         119.5,
+         0.07
+        ],
+        [
+         122.8,
+         0.09
+        ],
+        [
+         125.9,
+         0.42
+        ],
+        [
+         129.1,
+         0.7
+        ],
+        [
+         132.3,
+         0.56
+        ],
+        [
+         135.5,
+         0.81
+        ],
+        [
+         138.8,
+         0.61
+        ],
+        [
+         142.0,
+         0.85
+        ],
+        [
+         145.1,
+         1.73
+        ],
+        [
+         148.3,
+         1.9
+        ],
+        [
+         151.5,
+         2.22
+        ],
+        [
+         154.7,
+         2.51
+        ],
+        [
+         158.0,
+         2.85
+        ],
+        [
+         161.2,
+         3.36
+        ],
+        [
+         164.3,
+         2.55
+        ],
+        [
+         167.5,
+         2.01
+        ],
+        [
+         170.7,
+         1.7
+        ],
+        [
+         173.9,
+         1.91
+        ],
+        [
+         177.2,
+         2.35
+        ],
+        [
+         180.4,
+         2.99
+        ],
+        [
+         183.5,
+         3.81
+        ],
+        [
+         186.7,
+         4.57
+        ],
+        [
+         189.9,
+         7.72
+        ],
+        [
+         193.1,
+         8.54
+        ],
+        [
+         196.4,
+         4.71
+        ],
+        [
+         199.6,
+         3.43
+        ],
+        [
+         202.7,
+         2.94
+        ],
+        [
+         205.9,
+         3.56
+        ],
+        [
+         209.1,
+         3.17
+        ],
+        [
+         212.3,
+         1.45
+        ],
+        [
+         215.6,
+         0.95
+        ],
+        [
+         218.8,
+         0.7
+        ],
+        [
+         221.9,
+         0.68
+        ],
+        [
+         225.1,
+         0.55
+        ],
+        [
+         228.3,
+         0.31
+        ],
+        [
+         231.5,
+         0.2
+        ],
+        [
+         234.8,
+         0.24
+        ],
+        [
+         238.0,
+         0.15
+        ],
+        [
+         241.1,
+         0.15
+        ],
+        [
+         244.3,
+         0.12
+        ],
+        [
+         247.5,
+         0.09
+        ],
+        [
+         262,
+         0.03
+        ],
+        [
+         262,
+         -2.5
+        ],
+        [
+         115.3,
+         -2.5
+        ]
+       ],
+       "fill": "rock",
+       "stroke": "dim",
+       "sw": 1
+      }
+     ],
+     "bands": [
+      {
+       "y": 11.5,
+       "label": "11,500 FT · MINIMUM SAFE ALTITUDE OVER THE MOUNTAINS"
+      },
+      {
+       "y": 12,
+       "label": "12,000 FT · THE CREW'S TURN-BACK LINE"
+      }
+     ],
+     "pins": [
+      {
+       "p": [
+        116.3,
+        0
+       ],
+       "name": "South coast of Java",
+       "at": 0.15
+      },
+      {
+       "p": [
+        193.4,
+        8.54
+       ],
+       "name": "Highest ground on this line",
+       "sub": "about 8,500 ft · Pangrango, nearby: 9,900 ft",
+       "at": 0.25,
+       "up": true
+      },
+      {
+       "p": [
+        247.5,
+        0
+       ],
+       "name": "Halim · Jakarta",
+       "at": 0.3,
+       "side": "l"
+      }
+     ],
+     "cam": [
+      [
+       120,
+       18,
+       1.0
+      ],
+      [
+       150,
+       10,
+       1.6
+      ]
+     ],
+     "bid": "g03"
+    },
+    {
+     "k": "photo",
+     "img": "java_air124",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.6
+      ]
+     ],
+     "w": 1,
+     "grade": "night",
+     "label": "Representative footage",
+     "credit": "Java's south coast · Jeromi Mikhael, CC0",
+     "bid": "g03"
+    },
+    {
+     "k": "stat",
+     "sub": "747 ditchings attempted before that night",
+     "w": 1,
+     "n": 0,
+     "srcl": "Wikipedia / Tootell (1985)",
+     "size": 150,
+     "bid": "g03"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g04",
+   "text": "They turned back toward Java, and started trying to restart the engines.",
+   "shots": [
+    {
+     "k": "decision",
+     "n": "Decision point 1",
+     "time": "≈ 20:44",
+     "q": "Four engines out, south of Java, at night. Which way do they point the aircraft?",
+     "opts": [
+      "Hold the course, out over the open ocean",
+      "Turn back toward Jakarta, and the mountains"
+     ],
+     "pick": 1,
+     "at": 0.62,
+     "note": "They turned back toward land and began the restart drills.",
+     "w": 1,
+     "sfx": [
+      {
+       "src": "tick",
+       "vol": 0.3
+      },
+      {
+       "src": "hit",
+       "vol": 0.25,
+       "at": 0.1
+      }
+     ],
+     "bid": "g04"
+    }
+   ],
+   "tail": 0.4
+  },
+  {
+   "t": "vo",
+   "id": "g05",
+   "text": "At twenty forty-four, First Officer Greaves put out a mayday call. All four engines had failed.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "halim",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "night",
+     "credit": "Halim Perdanakusuma airport, Jakarta · Matobisar, CC BY-SA 4.0",
+     "label": "Representative footage",
+     "bid": "g05"
+    }
+   ],
+   "tail": 0.3
+  },
+  {
+   "t": "vo",
+   "id": "g06",
+   "text": "But that isn't what Jakarta heard. The radio was crackling with interference. The controller understood that Speedbird 9 had lost one engine, number four. It took the crew of a nearby Garuda Indonesia flight to relay the real message. The crew set their transponder to seven-seven-zero-zero, the code for an emergency. Even so, the controllers couldn't find them on radar.",
+   "shots": [
+    {
+     "k": "split",
+     "panels": [
+      {
+       "img": "ck_phbuk",
+       "loc": "Speedbird 9 · 37,000 ft",
+       "time": "20:44",
+       "label": "Mayday: all four engines failed",
+       "kb": null,
+       "grade": "night",
+       "rep": "Representative footage"
+      },
+      {
+       "img": "halim",
+       "loc": "Jakarta Area Control",
+       "time": "20:44",
+       "label": "What it heard: one engine out, number four",
+       "kb": null,
+       "grade": "night",
+       "rep": "Representative footage"
+      }
+     ],
+     "head": "MEANWHILE",
+     "w": 1,
+     "sfx": "whoosh_b",
+     "bid": "g06"
+    },
+    {
+     "k": "doc",
+     "head": [
+      "SPEEDBIRD 9 · TRANSPONDER"
+     ],
+     "lines": [
+      "SQUAWK:   7700  (EMERGENCY)",
+      "",
+      "JAKARTA RADAR:   NO CONTACT",
+      "MAYDAY RECEIVED AS:   ENGINE 4 FAILURE",
+      "RELAYED BY:   A GARUDA INDONESIA FLIGHT"
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "line": 0,
+       "at": 0.2,
+       "d": 0.08
+      },
+      {
+       "line": 2,
+       "at": 0.45,
+       "d": 0.08
+      },
+      {
+       "line": 3,
+       "at": 0.65,
+       "d": 0.08
+      }
+     ],
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.4
+      ],
+      [
+       1.2,
+       0.5,
+       0.45
+      ]
+     ],
+     "credit": "Summary card · Wikipedia / Tootell (1985)",
+     "bid": "g06"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g07",
+   "text": "So the 747 was gliding through the dark, with a single generator and the batteries keeping the instruments alive. Down below was the ocean. Somewhere ahead were the mountains. And on the ground, nobody quite understood what was happening.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "iss_java2",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.55
+      ]
+     ],
+     "w": 1,
+     "grade": "night",
+     "credit": "Java from orbit · NASA, public domain",
+     "label": "Representative footage",
+     "bid": "g07"
+    },
+    {
+     "k": "gauge",
+     "head": "Speedbird 9 · 20:45",
+     "sub": null,
+     "items": [
+      {
+       "label": "Altitude",
+       "v0": 36000,
+       "v1": 33000,
+       "unit": "ft",
+       "min": 0,
+       "max": 40000,
+       "danger": 11500,
+       "below": true,
+       "lin": true
+      },
+      {
+       "label": "Engines running",
+       "v0": 0,
+       "v1": 0,
+       "unit": "of 4",
+       "min": 0,
+       "max": 4,
+       "style": "tank",
+       "danger": 0.5,
+       "below": true
+      },
+      {
+       "label": "Electrical generators",
+       "v0": 1,
+       "v1": 1,
+       "unit": "of 4",
+       "min": 0,
+       "max": 4,
+       "style": "tank",
+       "note": "plus the batteries"
+      }
+     ],
+     "w": 1,
+     "src": "Wikipedia / Tootell (1985)",
+     "bid": "g07"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g08",
+   "text": "The restart drill for an RB211 said not to try it above twenty-eight thousand feet. The air is too thin. The crew tried anyway, again and again, all the way down. Each attempt took time. Each one failed.",
+   "shots": [
+    {
+     "k": "chart",
+     "head": "Altitude · restart attempts",
+     "sub": null,
+     "x": [
+      0,
+      26
+     ],
+     "y": [
+      0,
+      40000
+     ],
+     "series": [
+      {
+       "pts": [
+        [
+         2,
+         37000
+        ],
+        [
+         5,
+         33000
+        ],
+        [
+         7.5,
+         28000
+        ]
+       ],
+       "col": "amber",
+       "unit": " ft",
+       "at": 0.05,
+       "d": 0.6,
+       "lin": true
+      }
+     ],
+     "w": 1.2,
+     "yt": [
+      [
+       0,
+       "0"
+      ],
+      [
+       10000,
+       "10,000"
+      ],
+      [
+       20000,
+       "20,000"
+      ],
+      [
+       28000,
+       "28,000"
+      ],
+      [
+       37000,
+       "37,000"
+      ]
+     ],
+     "xt": [
+      [
+       0,
+       "20:40"
+      ],
+      [
+       2,
+       "20:42"
+      ],
+      [
+       6,
+       "20:46"
+      ],
+      [
+       10,
+       "20:50"
+      ],
+      [
+       20,
+       "21:00"
+      ]
+     ],
+     "lines": [
+      {
+       "y": 28000,
+       "label": "highest recommended restart altitude",
+       "col": "amber",
+       "at": 0.1
+      },
+      {
+       "y": 11500,
+       "label": "minimum safe altitude over Java",
+       "at": 0.2
+      }
+     ],
+     "src": "Reconstruction · times and heights approximate",
+     "bid": "g08"
+    },
+    {
+     "k": "board",
+     "head": "Speedbird 9 · engine status",
+     "sub": "Relight attempts · no response",
+     "rows": [
+      [
+       "ENGINE 1 · RB211",
+       "FLAMEOUT",
+       "FLAMEOUT",
+       null,
+       true
+      ],
+      [
+       "ENGINE 2 · RB211",
+       "FLAMEOUT",
+       "FLAMEOUT",
+       null,
+       true
+      ],
+      [
+       "ENGINE 3 · RB211",
+       "FLAMEOUT",
+       "FLAMEOUT",
+       null,
+       true
+      ],
+      [
+       "ENGINE 4 · RB211",
+       "FLAMEOUT",
+       "FLAMEOUT",
+       null,
+       true
+      ]
+     ],
+     "w": 1,
+     "bid": "g08"
+    }
+   ]
+  },
+  {
+   "t": "hold",
+   "id": "h_dark",
+   "dur": 3.0,
+   "shots": [
+    {
+     "k": "photo",
+     "img": "ba_gbdxo",
+     "kb": [
+      [
+       1.1,
+       0.5,
+       0.5
+      ],
+      [
+       1.25,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "night",
+     "label": "Representative footage",
+     "credit": "A British Airways 747-200 · Ken Fielding, CC BY-SA 3.0",
+     "sfx": [
+      {
+       "src": "wind",
+       "vol": 0.3
+      }
+     ],
+     "bid": "h_dark"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g09",
+   "text": "In the cabin, the engines had gone quiet. Through the windows, passengers could see the engines lit up, as if they were on fire. The smoke was getting thicker. Then, with nothing left to keep the cabin pressurised, the oxygen masks dropped out of the ceiling.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "ba_gbdxb",
+     "kb": [
+      [
+       1.1,
+       0.3,
+       0.5
+      ],
+      [
+       1.3,
+       0.25,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "night",
+     "label": "Representative footage",
+     "credit": "A British Airways 747-200 · FotoNoir, CC BY-SA 2.0",
+     "bid": "g09"
+    },
+    {
+     "k": "photo",
+     "img": "stelmo_ws",
+     "kb": [
+      [
+       1.3,
+       0.55,
+       0.5
+      ],
+      [
+       1.5,
+       0.55,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "night",
+     "label": "Representative footage",
+     "credit": "BabyNuke, CC BY-SA 4.0",
+     "bid": "g09"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g10",
+   "text": "And then the captain came on the public address. Eric Moody's announcement is still quoted in aviation, word for word.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "ck_swiss2",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "label": "Representative footage",
+     "credit": "Swissair / ETH-Bibliothek, CC BY-SA 4.0",
+     "bid": "g10"
+    }
+   ],
+   "tail": 0.5
+  },
+  {
+   "t": "hold",
+   "id": "h_pa",
+   "dur": 15.0,
+   "shots": [
+    {
+     "k": "quote",
+     "text": "Ladies and gentlemen, this is your captain speaking. We have a small problem. All four engines have stopped. We are doing our damnedest to get them going again. I trust you are not in too much distress.",
+     "who": "Captain Eric Moody · cabin announcement, 24 June 1982",
+     "w": 1,
+     "size": 54,
+     "bid": "h_pa"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g11",
+   "text": "A small problem. One passenger, Betty Tootell, later remembered the darkness, the masks, the smoke, and the aircraft shuddering now and then. When a flight attendant asked if she was all right, she said she was fine. She wasn't. Some passengers prayed. One man took a photograph of his wife in her oxygen mask.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "bdxh_bhx",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.18,
+       0.4,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "night",
+     "credit": "G-BDXH in 2002 · Simon Butler, CC BY 2.0",
+     "bid": "g11"
+    },
+    {
+     "k": "type",
+     "lines": [
+      "BETTY TOOTELL, PASSENGER",
+      "LATER WROTE THE BOOK “ALL FOUR ENGINES HAVE FAILED” (1985)"
+     ],
+     "w": 1,
+     "sfx": "tick",
+     "bid": "g11"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g11b",
+   "text": "Moody also asked for the senior cabin crew member to come up to the flight deck. Among crews, everyone knew what that meant. Get the cabin ready for an emergency landing. Or a landing on water. Down the aisles, the cabin crew began checking life jackets.",
+   "shots": [
+    {
+     "k": "split",
+     "panels": [
+      {
+       "img": "ck_phbuk",
+       "loc": "The flight deck",
+       "time": "20:47",
+       "label": "Restart drills · the ditching checklist",
+       "kb": null,
+       "grade": "night",
+       "rep": "Representative footage"
+      },
+      {
+       "img": "ba_gbdxb",
+       "loc": "The cabin",
+       "time": "20:47",
+       "label": "Masks down · life jackets checked",
+       "kb": null,
+       "grade": "night",
+       "rep": "Representative footage"
+      }
+     ],
+     "head": "SAME MOMENT",
+     "w": 1,
+     "sfx": "whoosh_b",
+     "bid": "g11b"
+    }
+   ],
+   "tail": 0.4
+  },
+  {
+   "t": "vo",
+   "id": "g12",
+   "text": "Up front, there was a new problem. When First Officer Greaves pulled his oxygen mask on, it came apart. It was broken. And at that height, without oxygen, a pilot has only a short time before he can't think straight.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "ck_phbuk",
+     "kb": [
+      [
+       1.3,
+       0.4,
+       0.55
+      ],
+      [
+       1.5,
+       0.38,
+       0.6
+      ]
+     ],
+     "w": 1,
+     "grade": "night",
+     "label": "Representative footage",
+     "credit": "Felix Stember, CC BY-SA 3.0",
+     "bid": "g12"
+    }
+   ],
+   "tail": 0.5
+  },
+  {
+   "t": "vo",
+   "id": "g13",
+   "text": "So Moody pushed the nose down. Hard. The 747 went down at almost six thousand feet a minute, trading away the height they needed, to get to air that Greaves could breathe.",
+   "shots": [
+    {
+     "k": "gauge",
+     "head": "Speedbird 9 · the oxygen dive",
+     "sub": "Height they couldn't get back",
+     "items": [
+      {
+       "label": "Rate of descent",
+       "v0": 1500,
+       "v1": 5900,
+       "unit": "ft/min",
+       "min": 0,
+       "max": 7000,
+       "danger": 4000,
+       "at": 0.1,
+       "d": 0.4
+      },
+      {
+       "label": "Altitude",
+       "v0": 30000,
+       "v1": 21000,
+       "unit": "ft",
+       "min": 0,
+       "max": 40000,
+       "danger": 11500,
+       "below": true,
+       "at": 0.1,
+       "d": 0.8,
+       "lin": true
+      }
+     ],
+     "w": 1,
+     "src": "Rate: Wikipedia / Tootell (1985) · altitudes approximate",
+     "bid": "g13"
+    },
+    {
+     "k": "chart",
+     "head": "Altitude",
+     "sub": null,
+     "x": [
+      0,
+      26
+     ],
+     "y": [
+      0,
+      40000
+     ],
+     "series": [
+      {
+       "pts": [
+        [
+         2,
+         37000
+        ],
+        [
+         5,
+         33000
+        ],
+        [
+         7,
+         30000
+        ],
+        [
+         9,
+         21000
+        ],
+        [
+         11,
+         19000
+        ]
+       ],
+       "col": "red",
+       "unit": " ft",
+       "at": 0.05,
+       "d": 0.8
+      }
+     ],
+     "w": 1,
+     "yt": [
+      [
+       0,
+       "0"
+      ],
+      [
+       10000,
+       "10,000"
+      ],
+      [
+       20000,
+       "20,000"
+      ],
+      [
+       30000,
+       "30,000"
+      ]
+     ],
+     "xt": [
+      [
+       0,
+       "20:40"
+      ],
+      [
+       5,
+       "20:45"
+      ],
+      [
+       10,
+       "20:50"
+      ],
+      [
+       15,
+       "20:55"
+      ]
+     ],
+     "lines": [
+      {
+       "y": 11500,
+       "label": "minimum safe altitude over Java",
+       "at": 0.1
+      }
+     ],
+     "src": "Reconstruction · times and heights approximate",
+     "bid": "g13"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g14",
+   "text": "Once the mask was fixed, he eased off again. But every thousand feet they lost was a thousand feet they would never get back. Without power, a glider only goes one way.",
+   "shots": [
+    {
+     "k": "profile",
+     "view": [
+      -20,
+      -3,
+      265,
+      40
+     ],
+     "w": 1,
+     "head": "Height is time",
+     "tag": "Reconstruction",
+     "vex": 3.2,
+     "bg": "sky",
+     "polys": [
+      {
+       "pts": [
+        [
+         -30,
+         0
+        ],
+        [
+         116.3,
+         0
+        ],
+        [
+         116.3,
+         -2.5
+        ],
+        [
+         -30,
+         -2.5
+        ]
+       ],
+       "fill": "water",
+       "op": 0.75
+      },
+      {
+       "pts": [
+        [
+         115.3,
+         0
+        ],
+        [
+         116.3,
+         0.0
+        ],
+        [
+         119.5,
+         0.07
+        ],
+        [
+         122.8,
+         0.09
+        ],
+        [
+         125.9,
+         0.42
+        ],
+        [
+         129.1,
+         0.7
+        ],
+        [
+         132.3,
+         0.56
+        ],
+        [
+         135.5,
+         0.81
+        ],
+        [
+         138.8,
+         0.61
+        ],
+        [
+         142.0,
+         0.85
+        ],
+        [
+         145.1,
+         1.73
+        ],
+        [
+         148.3,
+         1.9
+        ],
+        [
+         151.5,
+         2.22
+        ],
+        [
+         154.7,
+         2.51
+        ],
+        [
+         158.0,
+         2.85
+        ],
+        [
+         161.2,
+         3.36
+        ],
+        [
+         164.3,
+         2.55
+        ],
+        [
+         167.5,
+         2.01
+        ],
+        [
+         170.7,
+         1.7
+        ],
+        [
+         173.9,
+         1.91
+        ],
+        [
+         177.2,
+         2.35
+        ],
+        [
+         180.4,
+         2.99
+        ],
+        [
+         183.5,
+         3.81
+        ],
+        [
+         186.7,
+         4.57
+        ],
+        [
+         189.9,
+         7.72
+        ],
+        [
+         193.1,
+         8.54
+        ],
+        [
+         196.4,
+         4.71
+        ],
+        [
+         199.6,
+         3.43
+        ],
+        [
+         202.7,
+         2.94
+        ],
+        [
+         205.9,
+         3.56
+        ],
+        [
+         209.1,
+         3.17
+        ],
+        [
+         212.3,
+         1.45
+        ],
+        [
+         215.6,
+         0.95
+        ],
+        [
+         218.8,
+         0.7
+        ],
+        [
+         221.9,
+         0.68
+        ],
+        [
+         225.1,
+         0.55
+        ],
+        [
+         228.3,
+         0.31
+        ],
+        [
+         231.5,
+         0.2
+        ],
+        [
+         234.8,
+         0.24
+        ],
+        [
+         238.0,
+         0.15
+        ],
+        [
+         241.1,
+         0.15
+        ],
+        [
+         244.3,
+         0.12
+        ],
+        [
+         247.5,
+         0.09
+        ],
+        [
+         262,
+         0.03
+        ],
+        [
+         262,
+         -2.5
+        ],
+        [
+         115.3,
+         -2.5
+        ]
+       ],
+       "fill": "rock",
+       "stroke": "dim",
+       "sw": 1
+      }
+     ],
+     "bands": [
+      {
+       "y": 11.5,
+       "label": "11,500 FT · MINIMUM SAFE ALTITUDE OVER THE MOUNTAINS"
+      },
+      {
+       "y": 37,
+       "label": "37,000 FT"
+      },
+      {
+       "y": 28,
+       "label": "28,000 FT · HIGHEST RECOMMENDED RESTART ALTITUDE"
+      }
+     ],
+     "pins": [
+      {
+       "p": [
+        116.3,
+        0
+       ],
+       "name": "South coast of Java",
+       "at": 0.15
+      },
+      {
+       "p": [
+        247.5,
+        0
+       ],
+       "name": "Halim · Jakarta",
+       "at": 0.3,
+       "side": "l"
+      }
+     ],
+     "paths": [
+      {
+       "pts": [
+        [
+         -5,
+         37
+        ],
+        [
+         10,
+         36.6
+        ],
+        [
+         30,
+         33
+        ],
+        [
+         50,
+         25
+        ],
+        [
+         70,
+         19
+        ],
+        [
+         88,
+         15
+        ],
+        [
+         100,
+         13.2
+        ]
+       ],
+       "col": "amber",
+       "w": 3,
+       "at": 0.05,
+       "d": 0.85,
+       "head": true
+      }
+     ],
+     "marker": {
+      "path": 0,
+      "at": 0.05,
+      "d": 0.85,
+      "label": "SPEEDBIRD 9"
+     },
+     "bid": "g14"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g15",
+   "text": "The flight engineer worked through the relight procedure. Fuel. Ignition. Wait. Nothing. Again. Fuel. Ignition. Wait. Nothing. The altimeter kept unwinding. Twenty thousand. Eighteen. Sixteen.",
+   "shots": [
+    {
+     "k": "gauge",
+     "head": "Speedbird 9 · 20:52",
+     "sub": "Twelve thousand is the line",
+     "items": [
+      {
+       "label": "Altitude",
+       "v0": 19000,
+       "v1": 15500,
+       "unit": "ft",
+       "min": 0,
+       "max": 40000,
+       "danger": 12000,
+       "below": true,
+       "lin": true,
+       "d": 0.9
+      },
+      {
+       "label": "Engines running",
+       "v0": 0,
+       "v1": 0,
+       "unit": "of 4",
+       "min": 0,
+       "max": 4,
+       "style": "tank",
+       "danger": 0.5,
+       "below": true
+      }
+     ],
+     "w": 1,
+     "src": "Altitudes approximate",
+     "bid": "g15"
+    },
+    {
+     "k": "board",
+     "head": "Speedbird 9 · engine status",
+     "sub": "Relight attempt after relight attempt",
+     "rows": [
+      [
+       "ENGINE 1 · RB211",
+       "NO RELIGHT",
+       "NO RELIGHT",
+       null,
+       true
+      ],
+      [
+       "ENGINE 2 · RB211",
+       "NO RELIGHT",
+       "NO RELIGHT",
+       null,
+       true
+      ],
+      [
+       "ENGINE 3 · RB211",
+       "NO RELIGHT",
+       "NO RELIGHT",
+       null,
+       true
+      ],
+      [
+       "ENGINE 4 · RB211",
+       "NO RELIGHT",
+       "NO RELIGHT",
+       null,
+       true
+      ]
+     ],
+     "w": 1,
+     "bid": "g15"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g16",
+   "text": "In the cockpit, the crew began preparing for a landing on water. Fourteen thousand feet. The coast was close now. So was the line they had drawn for themselves.",
+   "shots": [
+    {
+     "k": "profile",
+     "view": [
+      -20,
+      -3,
+      265,
+      40
+     ],
+     "w": 1,
+     "head": "Fourteen thousand feet",
+     "tag": "Reconstruction",
+     "vex": 3.2,
+     "bg": "sky",
+     "polys": [
+      {
+       "pts": [
+        [
+         -30,
+         0
+        ],
+        [
+         116.3,
+         0
+        ],
+        [
+         116.3,
+         -2.5
+        ],
+        [
+         -30,
+         -2.5
+        ]
+       ],
+       "fill": "water",
+       "op": 0.75
+      },
+      {
+       "pts": [
+        [
+         115.3,
+         0
+        ],
+        [
+         116.3,
+         0.0
+        ],
+        [
+         119.5,
+         0.07
+        ],
+        [
+         122.8,
+         0.09
+        ],
+        [
+         125.9,
+         0.42
+        ],
+        [
+         129.1,
+         0.7
+        ],
+        [
+         132.3,
+         0.56
+        ],
+        [
+         135.5,
+         0.81
+        ],
+        [
+         138.8,
+         0.61
+        ],
+        [
+         142.0,
+         0.85
+        ],
+        [
+         145.1,
+         1.73
+        ],
+        [
+         148.3,
+         1.9
+        ],
+        [
+         151.5,
+         2.22
+        ],
+        [
+         154.7,
+         2.51
+        ],
+        [
+         158.0,
+         2.85
+        ],
+        [
+         161.2,
+         3.36
+        ],
+        [
+         164.3,
+         2.55
+        ],
+        [
+         167.5,
+         2.01
+        ],
+        [
+         170.7,
+         1.7
+        ],
+        [
+         173.9,
+         1.91
+        ],
+        [
+         177.2,
+         2.35
+        ],
+        [
+         180.4,
+         2.99
+        ],
+        [
+         183.5,
+         3.81
+        ],
+        [
+         186.7,
+         4.57
+        ],
+        [
+         189.9,
+         7.72
+        ],
+        [
+         193.1,
+         8.54
+        ],
+        [
+         196.4,
+         4.71
+        ],
+        [
+         199.6,
+         3.43
+        ],
+        [
+         202.7,
+         2.94
+        ],
+        [
+         205.9,
+         3.56
+        ],
+        [
+         209.1,
+         3.17
+        ],
+        [
+         212.3,
+         1.45
+        ],
+        [
+         215.6,
+         0.95
+        ],
+        [
+         218.8,
+         0.7
+        ],
+        [
+         221.9,
+         0.68
+        ],
+        [
+         225.1,
+         0.55
+        ],
+        [
+         228.3,
+         0.31
+        ],
+        [
+         231.5,
+         0.2
+        ],
+        [
+         234.8,
+         0.24
+        ],
+        [
+         238.0,
+         0.15
+        ],
+        [
+         241.1,
+         0.15
+        ],
+        [
+         244.3,
+         0.12
+        ],
+        [
+         247.5,
+         0.09
+        ],
+        [
+         262,
+         0.03
+        ],
+        [
+         262,
+         -2.5
+        ],
+        [
+         115.3,
+         -2.5
+        ]
+       ],
+       "fill": "rock",
+       "stroke": "dim",
+       "sw": 1
+      }
+     ],
+     "bands": [
+      {
+       "y": 11.5,
+       "label": "11,500 FT · MINIMUM SAFE ALTITUDE OVER THE MOUNTAINS"
+      },
+      {
+       "y": 12,
+       "label": "12,000 FT · TURN BACK FOR THE SEA"
+      }
+     ],
+     "pins": [
+      {
+       "p": [
+        116.3,
+        0
+       ],
+       "name": "South coast of Java",
+       "at": 0.15
+      }
+     ],
+     "paths": [
+      {
+       "pts": [
+        [
+         -5,
+         37
+        ],
+        [
+         10,
+         36.6
+        ],
+        [
+         30,
+         33
+        ],
+        [
+         50,
+         25
+        ],
+        [
+         70,
+         19
+        ],
+        [
+         88,
+         15
+        ],
+        [
+         100,
+         13.2
+        ]
+       ],
+       "col": "amber",
+       "w": 3,
+       "at": 0.0,
+       "d": 0.6
+      }
+     ],
+     "marker": {
+      "path": 0,
+      "at": 0.0,
+      "d": 0.95,
+      "label": "14,000 FT",
+      "lin": true
+     },
+     "cam": [
+      [
+       60,
+       18,
+       1.4
+      ],
+      [
+       100,
+       13,
+       2.4
+      ]
+     ],
+     "bid": "g16"
+    },
+    {
+     "k": "photo",
+     "img": "java_air117",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.6,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "night",
+     "label": "Representative footage",
+     "credit": "The coast of Java from the air · Jeromi Mikhael, CC0",
+     "bid": "g16"
+    }
+   ],
+   "tail": 0.5
+  },
+  {
+   "t": "vo",
+   "id": "g17",
+   "text": "Thirteen and a half thousand.",
+   "shots": [
+    {
+     "k": "decision",
+     "n": "Decision point 2",
+     "time": "≈ 20:55 · 13,500 FT",
+     "q": "Below twelve thousand feet, the mountains are out of reach. Keep trying, or turn south for the sea?",
+     "opts": [
+      "Turn now, and ditch a 747 in the ocean at night",
+      "One more restart, down to the line"
+     ],
+     "pick": 1,
+     "at": 0.62,
+     "note": "No airliner of this size had ever ditched. They kept trying.",
+     "w": 1,
+     "sfx": [
+      {
+       "src": "tick",
+       "vol": 0.3
+      },
+      {
+       "src": "hit",
+       "vol": 0.25,
+       "at": 0.1
+      }
+     ],
+     "bid": "g17"
+    }
+   ],
+   "tail": 1.2
+  },
+  {
+   "t": "hold",
+   "id": "ch3",
+   "dur": 5.5,
+   "shots": [
+    {
+     "k": "card",
+     "kicker": "Chapter Three",
+     "title": "Thirteen Thousand Feet",
+     "sfx": [
+      {
+       "src": "boom_hit",
+       "vol": 0.5,
+       "at": 0.2
+      }
+     ],
+     "bid": "ch3"
+    }
+   ],
+   "chapter": "Thirteen Thousand Feet"
+  },
+  {
+   "t": "vo",
+   "id": "r01",
+   "text": "And then, at about thirteen thousand feet, engine number four caught. It was four minutes to nine. The engine that had failed first, fourteen minutes earlier, was the first one to come back.",
+   "shots": [
+    {
+     "k": "board",
+     "head": "Speedbird 9 · engine status",
+     "sub": "20:56 local · about 13,000 ft",
+     "rows": [
+      [
+       "ENGINE 1 · RB211",
+       "FLAMEOUT",
+       "FLAMEOUT",
+       null,
+       false
+      ],
+      [
+       "ENGINE 2 · RB211",
+       "FLAMEOUT",
+       "FLAMEOUT",
+       null,
+       false
+      ],
+      [
+       "ENGINE 3 · RB211",
+       "FLAMEOUT",
+       "FLAMEOUT",
+       null,
+       false
+      ],
+      [
+       "ENGINE 4 · RB211",
+       "FLAMEOUT",
+       "RELIGHT",
+       0.25,
+       false,
+       "g"
+      ]
+     ],
+     "w": 1,
+     "bid": "r01"
+    }
+   ],
+   "tail": 1.0
+  },
+  {
+   "t": "vo",
+   "id": "r02",
+   "text": "Moody used it to slow the descent. Then number three came back. Then one, and two. Within a few minutes, Speedbird 9 had four engines again. The St. Elmo's fire was gone.",
+   "shots": [
+    {
+     "k": "board",
+     "head": "Speedbird 9 · engine status",
+     "sub": null,
+     "rows": [
+      [
+       "ENGINE 1 · RB211",
+       "FLAMEOUT",
+       "RELIGHT",
+       0.5,
+       false,
+       "g"
+      ],
+      [
+       "ENGINE 2 · RB211",
+       "FLAMEOUT",
+       "RELIGHT",
+       0.65,
+       false,
+       "g"
+      ],
+      [
+       "ENGINE 3 · RB211",
+       "FLAMEOUT",
+       "RELIGHT",
+       0.25,
+       false,
+       "g"
+      ],
+      [
+       "ENGINE 4 · RB211",
+       "RELIGHT",
+       "RUNNING",
+       0.1,
+       false,
+       "g"
+      ]
+     ],
+     "w": 1,
+     "bid": "r02"
+    },
+    {
+     "k": "chart",
+     "head": "Speedbird 9 · altitude",
+     "sub": null,
+     "x": [
+      0,
+      26
+     ],
+     "y": [
+      0,
+      40000
+     ],
+     "series": [
+      {
+       "pts": [
+        [
+         2,
+         37000
+        ],
+        [
+         5,
+         33000
+        ],
+        [
+         7,
+         30000
+        ],
+        [
+         9,
+         21000
+        ],
+        [
+         11,
+         19000
+        ],
+        [
+         14,
+         14500
+        ],
+        [
+         16,
+         13000
+        ],
+        [
+         17.5,
+         14400
+        ]
+       ],
+       "col": "amber",
+       "unit": " ft",
+       "at": 0.0,
+       "d": 0.7
+      }
+     ],
+     "w": 1,
+     "yt": [
+      [
+       0,
+       "0"
+      ],
+      [
+       10000,
+       "10,000"
+      ],
+      [
+       20000,
+       "20,000"
+      ],
+      [
+       30000,
+       "30,000"
+      ],
+      [
+       37000,
+       "37,000"
+      ]
+     ],
+     "xt": [
+      [
+       0,
+       "20:40"
+      ],
+      [
+       2,
+       "20:42"
+      ],
+      [
+       10,
+       "20:50"
+      ],
+      [
+       16,
+       "20:56"
+      ],
+      [
+       20,
+       "21:00"
+      ]
+     ],
+     "lines": [
+      {
+       "y": 11500,
+       "label": "minimum safe altitude over Java",
+       "at": 0.1
+      }
+     ],
+     "marks": [
+      {
+       "x": 2,
+       "label": "no. 4 out",
+       "col": "red",
+       "at": 0.1
+      },
+      {
+       "x": 16,
+       "label": "no. 4 relights",
+       "col": "green",
+       "at": 0.6,
+       "dy": 40
+      }
+     ],
+     "src": "Reconstruction · times from Wikipedia / Tootell; intermediate heights approximate",
+     "bid": "r02"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "r03",
+   "text": "Inside the cabin, people heard the engines wind up again. The noise was the best thing they had ever heard.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "bdxh_lhrc",
+     "kb": [
+      [
+       1.3,
+       0.3,
+       0.5
+      ],
+      [
+       1.5,
+       0.25,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "night",
+     "credit": "G-BDXH at Heathrow · G B_NZ, CC BY-SA 2.0",
+     "bid": "r03"
+    }
+   ],
+   "tail": 0.6
+  },
+  {
+   "t": "vo",
+   "id": "r04",
+   "text": "But they still had to get over the mountains. The crew climbed, aiming to clear them with room to spare. At around fifteen thousand feet, the glow came back on the windscreen.",
+   "shots": [
+    {
+     "k": "profile",
+     "view": [
+      -20,
+      -3,
+      265,
+      40
+     ],
+     "w": 1,
+     "head": "Over the mountains",
+     "tag": "Reconstruction",
+     "vex": 3.2,
+     "bg": "sky",
+     "polys": [
+      {
+       "pts": [
+        [
+         -30,
+         0
+        ],
+        [
+         116.3,
+         0
+        ],
+        [
+         116.3,
+         -2.5
+        ],
+        [
+         -30,
+         -2.5
+        ]
+       ],
+       "fill": "water",
+       "op": 0.75
+      },
+      {
+       "pts": [
+        [
+         115.3,
+         0
+        ],
+        [
+         116.3,
+         0.0
+        ],
+        [
+         119.5,
+         0.07
+        ],
+        [
+         122.8,
+         0.09
+        ],
+        [
+         125.9,
+         0.42
+        ],
+        [
+         129.1,
+         0.7
+        ],
+        [
+         132.3,
+         0.56
+        ],
+        [
+         135.5,
+         0.81
+        ],
+        [
+         138.8,
+         0.61
+        ],
+        [
+         142.0,
+         0.85
+        ],
+        [
+         145.1,
+         1.73
+        ],
+        [
+         148.3,
+         1.9
+        ],
+        [
+         151.5,
+         2.22
+        ],
+        [
+         154.7,
+         2.51
+        ],
+        [
+         158.0,
+         2.85
+        ],
+        [
+         161.2,
+         3.36
+        ],
+        [
+         164.3,
+         2.55
+        ],
+        [
+         167.5,
+         2.01
+        ],
+        [
+         170.7,
+         1.7
+        ],
+        [
+         173.9,
+         1.91
+        ],
+        [
+         177.2,
+         2.35
+        ],
+        [
+         180.4,
+         2.99
+        ],
+        [
+         183.5,
+         3.81
+        ],
+        [
+         186.7,
+         4.57
+        ],
+        [
+         189.9,
+         7.72
+        ],
+        [
+         193.1,
+         8.54
+        ],
+        [
+         196.4,
+         4.71
+        ],
+        [
+         199.6,
+         3.43
+        ],
+        [
+         202.7,
+         2.94
+        ],
+        [
+         205.9,
+         3.56
+        ],
+        [
+         209.1,
+         3.17
+        ],
+        [
+         212.3,
+         1.45
+        ],
+        [
+         215.6,
+         0.95
+        ],
+        [
+         218.8,
+         0.7
+        ],
+        [
+         221.9,
+         0.68
+        ],
+        [
+         225.1,
+         0.55
+        ],
+        [
+         228.3,
+         0.31
+        ],
+        [
+         231.5,
+         0.2
+        ],
+        [
+         234.8,
+         0.24
+        ],
+        [
+         238.0,
+         0.15
+        ],
+        [
+         241.1,
+         0.15
+        ],
+        [
+         244.3,
+         0.12
+        ],
+        [
+         247.5,
+         0.09
+        ],
+        [
+         262,
+         0.03
+        ],
+        [
+         262,
+         -2.5
+        ],
+        [
+         115.3,
+         -2.5
+        ]
+       ],
+       "fill": "rock",
+       "stroke": "dim",
+       "sw": 1
+      }
+     ],
+     "bands": [
+      {
+       "y": 11.5,
+       "label": "11,500 FT · MINIMUM SAFE ALTITUDE OVER THE MOUNTAINS"
+      }
+     ],
+     "pins": [
+      {
+       "p": [
+        116.3,
+        0
+       ],
+       "name": "South coast of Java",
+       "at": 0.15
+      },
+      {
+       "p": [
+        193.4,
+        8.54
+       ],
+       "name": "Highest ground on this line",
+       "sub": "about 8,500 ft · Pangrango, nearby: 9,900 ft",
+       "at": 0.25,
+       "up": true
+      }
+     ],
+     "paths": [
+      {
+       "pts": [
+        [
+         -5,
+         37
+        ],
+        [
+         10,
+         36.6
+        ],
+        [
+         30,
+         33
+        ],
+        [
+         50,
+         25
+        ],
+        [
+         70,
+         19
+        ],
+        [
+         88,
+         15
+        ],
+        [
+         100,
+         13.2
+        ]
+       ],
+       "col": "dim",
+       "w": 2,
+       "at": 0.0,
+       "d": 0.05
+      },
+      {
+       "pts": [
+        [
+         100,
+         13.2
+        ],
+        [
+         110,
+         14.4
+        ],
+        [
+         118,
+         15
+        ],
+        [
+         128,
+         13.4
+        ]
+       ],
+       "col": "amber",
+       "w": 3,
+       "at": 0.05,
+       "d": 0.6,
+       "head": true
+      }
+     ],
+     "marker": {
+      "path": 1,
+      "at": 0.05,
+      "d": 0.6,
+      "label": "15,000 FT"
+     },
+     "cam": [
+      [
+       110,
+       13,
+       2.0
+      ],
+      [
+       125,
+       13,
+       2.2
+      ]
+     ],
+     "bid": "r04"
+    },
+    {
+     "k": "photo",
+     "img": "stelmo_ws",
+     "kb": [
+      [
+       1.1,
+       0.5,
+       0.5
+      ],
+      [
+       1.3,
+       0.48,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "night",
+     "label": "Representative footage",
+     "credit": "BabyNuke, CC BY-SA 4.0",
+     "bid": "r04"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "r05",
+   "text": "Engine number two began to surge, banging and shaking. The crew shut it down for good. And they went back down, out of whatever this was, and held twelve thousand feet. Five hundred feet above the minimum. On three engines.",
+   "shots": [
+    {
+     "k": "board",
+     "head": "Speedbird 9 · engine status",
+     "sub": null,
+     "rows": [
+      [
+       "ENGINE 1 · RB211",
+       "RUNNING",
+       "RUNNING",
+       null,
+       false,
+       "g"
+      ],
+      [
+       "ENGINE 2 · RB211",
+       "RUNNING",
+       "SURGE · SHUT DOWN",
+       0.25,
+       true
+      ],
+      [
+       "ENGINE 3 · RB211",
+       "RUNNING",
+       "RUNNING",
+       null,
+       false,
+       "g"
+      ],
+      [
+       "ENGINE 4 · RB211",
+       "RUNNING",
+       "RUNNING",
+       null,
+       false,
+       "g"
+      ]
+     ],
+     "w": 1,
+     "bid": "r05"
+    },
+    {
+     "k": "decision",
+     "n": "Decision point 3",
+     "time": "≈ 21:00",
+     "q": "The glow is back and number two is surging. Climb on for more margin, or go back down?",
+     "opts": [
+      "Keep climbing, through the glow",
+      "Shut down number two, descend, hold 12,000 ft on three"
+     ],
+     "pick": 1,
+     "at": 0.62,
+     "note": null,
+     "w": 1,
+     "sfx": [
+      {
+       "src": "tick",
+       "vol": 0.3
+      },
+      {
+       "src": "hit",
+       "vol": 0.25,
+       "at": 0.1
+      }
+     ],
+     "bid": "r05"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "r06",
+   "text": "Twelve thousand feet over ground that rises to nearly ten thousand. In the dark. On instruments. They crossed the mountains of West Java and headed for Jakarta.",
+   "shots": [
+    {
+     "k": "profile",
+     "view": [
+      -20,
+      -3,
+      265,
+      40
+     ],
+     "w": 1.3,
+     "head": "Twelve thousand feet",
+     "tag": "Reconstruction",
+     "vex": 3.2,
+     "bg": "sky",
+     "polys": [
+      {
+       "pts": [
+        [
+         -30,
+         0
+        ],
+        [
+         116.3,
+         0
+        ],
+        [
+         116.3,
+         -2.5
+        ],
+        [
+         -30,
+         -2.5
+        ]
+       ],
+       "fill": "water",
+       "op": 0.75
+      },
+      {
+       "pts": [
+        [
+         115.3,
+         0
+        ],
+        [
+         116.3,
+         0.0
+        ],
+        [
+         119.5,
+         0.07
+        ],
+        [
+         122.8,
+         0.09
+        ],
+        [
+         125.9,
+         0.42
+        ],
+        [
+         129.1,
+         0.7
+        ],
+        [
+         132.3,
+         0.56
+        ],
+        [
+         135.5,
+         0.81
+        ],
+        [
+         138.8,
+         0.61
+        ],
+        [
+         142.0,
+         0.85
+        ],
+        [
+         145.1,
+         1.73
+        ],
+        [
+         148.3,
+         1.9
+        ],
+        [
+         151.5,
+         2.22
+        ],
+        [
+         154.7,
+         2.51
+        ],
+        [
+         158.0,
+         2.85
+        ],
+        [
+         161.2,
+         3.36
+        ],
+        [
+         164.3,
+         2.55
+        ],
+        [
+         167.5,
+         2.01
+        ],
+        [
+         170.7,
+         1.7
+        ],
+        [
+         173.9,
+         1.91
+        ],
+        [
+         177.2,
+         2.35
+        ],
+        [
+         180.4,
+         2.99
+        ],
+        [
+         183.5,
+         3.81
+        ],
+        [
+         186.7,
+         4.57
+        ],
+        [
+         189.9,
+         7.72
+        ],
+        [
+         193.1,
+         8.54
+        ],
+        [
+         196.4,
+         4.71
+        ],
+        [
+         199.6,
+         3.43
+        ],
+        [
+         202.7,
+         2.94
+        ],
+        [
+         205.9,
+         3.56
+        ],
+        [
+         209.1,
+         3.17
+        ],
+        [
+         212.3,
+         1.45
+        ],
+        [
+         215.6,
+         0.95
+        ],
+        [
+         218.8,
+         0.7
+        ],
+        [
+         221.9,
+         0.68
+        ],
+        [
+         225.1,
+         0.55
+        ],
+        [
+         228.3,
+         0.31
+        ],
+        [
+         231.5,
+         0.2
+        ],
+        [
+         234.8,
+         0.24
+        ],
+        [
+         238.0,
+         0.15
+        ],
+        [
+         241.1,
+         0.15
+        ],
+        [
+         244.3,
+         0.12
+        ],
+        [
+         247.5,
+         0.09
+        ],
+        [
+         262,
+         0.03
+        ],
+        [
+         262,
+         -2.5
+        ],
+        [
+         115.3,
+         -2.5
+        ]
+       ],
+       "fill": "rock",
+       "stroke": "dim",
+       "sw": 1
+      }
+     ],
+     "bands": [
+      {
+       "y": 11.5,
+       "label": "11,500 FT · MINIMUM SAFE ALTITUDE OVER THE MOUNTAINS"
+      },
+      {
+       "y": 12,
+       "label": "12,000 FT"
+      }
+     ],
+     "pins": [
+      {
+       "p": [
+        193.4,
+        8.54
+       ],
+       "name": "Highest ground on this line",
+       "sub": "about 8,500 ft · Pangrango, nearby: 9,900 ft",
+       "at": 0.25,
+       "up": true
+      },
+      {
+       "p": [
+        247.5,
+        0
+       ],
+       "name": "Halim · Jakarta",
+       "at": 0.3,
+       "side": "l"
+      }
+     ],
+     "paths": [
+      {
+       "pts": [
+        [
+         128,
+         13.4
+        ],
+        [
+         140,
+         12
+        ],
+        [
+         200,
+         12
+        ],
+        [
+         228,
+         7
+        ],
+        [
+         247.5,
+         0.1
+        ]
+       ],
+       "col": "amber",
+       "w": 3,
+       "at": 0.05,
+       "d": 0.8,
+       "head": true
+      }
+     ],
+     "marker": {
+      "path": 0,
+      "at": 0.05,
+      "d": 0.8,
+      "label": "3 ENGINES"
+     },
+     "cam": [
+      [
+       140,
+       10,
+       1.6
+      ],
+      [
+       220,
+       7,
+       1.6
+      ]
+     ],
+     "bid": "r06"
+    },
+    {
+     "k": "photo",
+     "img": "gede_aerial",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "night",
+     "credit": "Mount Gede-Pangrango · Afrogindahood, CC BY-SA 4.0",
+     "bid": "r06"
+    }
+   ]
+  },
+  {
+   "t": "hold",
+   "id": "h_mtn",
+   "dur": 3.5,
+   "shots": [
+    {
+     "k": "photo",
+     "img": "java_air81",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "night",
+     "label": "Representative footage",
+     "credit": "West Java from the air · Jeromi Mikhael, CC0",
+     "sfx": [
+      {
+       "src": "wind",
+       "vol": 0.25
+      }
+     ],
+     "bid": "h_mtn"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a01",
+   "text": "Jakarta was reporting good visibility. But as the lights of the city came up, the pilots found they could barely see out. The windscreen in front of them had gone almost completely opaque, as if it had been frosted.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "halim2",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "night",
+     "label": "Representative footage",
+     "credit": "Halim Perdanakusuma airport · Erlyndita Setyawardani, CC BY-SA 4.0",
+     "bid": "a01"
+    },
+    {
+     "k": "photo",
+     "img": "stelmo_ws",
+     "kb": [
+      [
+       1.5,
+       0.5,
+       0.5
+      ],
+      [
+       1.7,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "grayscale(1) blur(6px) brightness(0.7)",
+     "label": "Representative footage",
+     "credit": "BabyNuke, CC BY-SA 4.0",
+     "bid": "a01"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a02",
+   "text": "There was one small strip near the edge that was still clear. About two inches wide, by one account. That was the only way he could see the runway lights.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "icao9691@2",
+     "kb": [
+      [
+       1.3,
+       0.5,
+       0.34
+      ],
+      [
+       1.55,
+       0.5,
+       0.37
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.118,
+        0.343,
+        0.882,
+        0.356
+       ],
+       "at": 0.2,
+       "d": 0.1
+      },
+      {
+       "r": [
+        0.118,
+        0.357,
+        0.882,
+        0.37
+       ],
+       "at": 0.35,
+       "d": 0.1
+      },
+      {
+       "r": [
+        0.118,
+        0.37,
+        0.52,
+        0.384
+       ],
+       "at": 0.5,
+       "d": 0.1
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "ICAO Doc 9691, Manual on Volcanic Ash · Foreword",
+     "bid": "a02"
+    }
+   ],
+   "tail": 0.4
+  },
+  {
+   "t": "vo",
+   "id": "a03",
+   "text": "And there was more. The instrument landing system at Halim normally gives a pilot two things: a beam that lines him up with the runway, and a glide slope that brings him down at the right angle. That night, the glide slope wasn't working.",
+   "shots": [
+    {
+     "k": "gauge",
+     "head": "Halim · runway approach aids",
+     "sub": null,
+     "items": [
+      {
+       "label": "Localizer",
+       "v0": 1,
+       "v1": 1,
+       "unit": "on",
+       "min": 0,
+       "max": 1,
+       "style": "tank",
+       "note": "left–right guidance"
+      },
+      {
+       "label": "Glide slope",
+       "v0": 1,
+       "v1": 0,
+       "unit": "on",
+       "min": 0,
+       "max": 1,
+       "style": "tank",
+       "danger": 0.5,
+       "below": true,
+       "at": 0.4,
+       "d": 0.1,
+       "note": "up–down guidance · not working"
+      }
+     ],
+     "w": 1,
+     "src": "Wikipedia / Mentour Pilot (2022)",
+     "bid": "a03"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a04",
+   "text": "So Roger Greaves built one by hand. He watched the distance to the runway, and called out the height they should be at, mile after mile, while Moody flew. The landing lights didn't seem to be working either. The ash had sandblasted their covers.",
+   "shots": [
+    {
+     "k": "profile",
+     "view": [
+      0,
+      -1,
+      40,
+      4
+     ],
+     "w": 1.3,
+     "head": "Building a glide slope by hand",
+     "tag": "Reconstruction",
+     "vex": 4,
+     "bg": "dark",
+     "polys": [
+      {
+       "pts": [
+        [
+         30,
+         0
+        ],
+        [
+         40,
+         0
+        ],
+        [
+         40,
+         -0.3
+        ],
+        [
+         30,
+         -0.3
+        ]
+       ],
+       "fill": "metal"
+      }
+     ],
+     "paths": [
+      {
+       "pts": [
+        [
+         0,
+         3.0
+        ],
+        [
+         10,
+         2.25
+        ],
+        [
+         20,
+         1.5
+        ],
+        [
+         30,
+         0.75
+        ],
+        [
+         38,
+         0.15
+        ]
+       ],
+       "col": "dim",
+       "w": 2,
+       "dash": "8 10",
+       "at": 0.0,
+       "d": 0.1
+      },
+      {
+       "pts": [
+        [
+         0,
+         3.0
+        ],
+        [
+         10,
+         2.3
+        ],
+        [
+         20,
+         1.48
+        ],
+        [
+         30,
+         0.78
+        ],
+        [
+         38,
+         0.18
+        ]
+       ],
+       "col": "amber",
+       "w": 3,
+       "at": 0.1,
+       "d": 0.8,
+       "head": true
+      }
+     ],
+     "pins": [
+      {
+       "p": [
+        10,
+        2.3
+       ],
+       "name": "Distance → height",
+       "sub": "called out",
+       "at": 0.25,
+       "up": true
+      },
+      {
+       "p": [
+        20,
+        1.48
+       ],
+       "name": "Distance → height",
+       "at": 0.45,
+       "up": true
+      },
+      {
+       "p": [
+        30,
+        0.78
+       ],
+       "name": "Distance → height",
+       "at": 0.65,
+       "up": true
+      },
+      {
+       "p": [
+        38,
+        0
+       ],
+       "name": "Runway",
+       "at": 0.1,
+       "side": "l"
+      }
+     ],
+     "bands": [
+      {
+       "y": 0,
+       "label": "RUNWAY LEVEL"
+      }
+     ],
+     "bid": "a04"
+    },
+    {
+     "k": "photo",
+     "img": "halim",
+     "kb": [
+      [
+       1.15,
+       0.5,
+       0.5
+      ],
+      [
+       1.35,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "night",
+     "label": "Representative footage",
+     "credit": "Matobisar, CC BY-SA 4.0",
+     "bid": "a04"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a05",
+   "text": "They came down the approach, through that one clear strip of glass, and put the 747 on the runway at Halim. On three engines. Nobody was hurt.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "halim2",
+     "kb": [
+      [
+       1.2,
+       0.5,
+       0.5
+      ],
+      [
+       1.4,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "night",
+     "label": "Representative footage",
+     "credit": "Erlyndita Setyawardani, CC BY-SA 4.0",
+     "bid": "a05"
+    },
+    {
+     "k": "photo",
+     "img": "bdxh_2",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "night",
+     "credit": "G-BDXH, photographed in 2007 · Clive R Martin, CC BY-SA 4.0",
+     "bid": "a05"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a06",
+   "text": "Then they found they couldn't taxi. The floodlights on the apron lit up the scratched windscreen like frosted glass. The crew stopped where they were, and waited to be towed.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "bdxh_3",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.45,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "night",
+     "credit": "G-BDXH, photographed in 2007 · Clive R Martin, CC BY-SA 4.0",
+     "bid": "a06"
+    }
+   ],
+   "tail": 1.0
+  },
+  {
+   "t": "vo",
+   "id": "a06b",
+   "text": "The passengers were taken to hotels in Jakarta. Some spent the next days sightseeing. In the cockpit, the crew were still trying to understand what had just happened. They had done everything right, and they had no idea why the engines had stopped.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "bdxh_lhrc",
+     "kb": [
+      [
+       1.2,
+       0.5,
+       0.5
+      ],
+      [
+       1.4,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "night",
+     "credit": "G-BDXH at Heathrow · G B_NZ, CC BY-SA 2.0",
+     "bid": "a06b"
+    }
+   ],
+   "tail": 0.6
+  },
+  {
+   "t": "hold",
+   "id": "h_safe",
+   "dur": 4.0,
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "SPEEDBIRD 9 · ON THE GROUND",
+      "263 ON BOARD · NO INJURIES"
+     ],
+     "w": 1,
+     "sfx": [
+      {
+       "src": "hit",
+       "vol": 0.3,
+       "at": 0.1
+      }
+     ],
+     "bid": "h_safe"
+    }
+   ]
+  },
+  {
+   "t": "hold",
+   "id": "ch4",
+   "dur": 5.5,
+   "shots": [
+    {
+     "k": "card",
+     "kicker": "Chapter Four",
+     "title": "The Cloud",
+     "sfx": [
+      {
+       "src": "boom_hit",
+       "vol": 0.5,
+       "at": 0.2
+      }
+     ],
+     "bid": "ch4"
+    }
+   ],
+   "chapter": "The Cloud"
+  },
+  {
+   "t": "vo",
+   "id": "v01",
+   "text": "In daylight, the aircraft told its own story. The front edges of the wings, the engine intakes, the nose, the cockpit windows. All of it looked sandblasted.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "bdxh_3",
+     "kb": [
+      [
+       1.04,
+       0.4,
+       0.5
+      ],
+      [
+       1.25,
+       0.35,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "archive",
+     "credit": "G-BDXH, photographed in 2007 · Clive R Martin, CC BY-SA 4.0",
+     "bid": "v01"
+    },
+    {
+     "k": "doc",
+     "img": "icao9691@2",
+     "kb": [
+      [
+       1.3,
+       0.5,
+       0.23
+      ],
+      [
+       1.55,
+       0.5,
+       0.26
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.118,
+        0.245,
+        0.882,
+        0.258
+       ],
+       "at": 0.2,
+       "d": 0.1
+      },
+      {
+       "r": [
+        0.118,
+        0.259,
+        0.882,
+        0.272
+       ],
+       "at": 0.35,
+       "d": 0.1
+      },
+      {
+       "r": [
+        0.118,
+        0.273,
+        0.873,
+        0.286
+       ],
+       "at": 0.5,
+       "d": 0.1
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "ICAO Doc 9691, Manual on Volcanic Ash · Foreword",
+     "bid": "v01"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "v02",
+   "text": "Inside the engines, there was no mechanical damage, and nothing wrong with the fuel. But on the blades and vanes at the hot end of each engine, inspectors found heavy deposits of something hard and glassy.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "blades",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.3,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "archive",
+     "credit": "Flight 9 engine parts, Auckland Museum · Nova13, CC BY-SA 3.0",
+     "bid": "v02"
+    },
+    {
+     "k": "photo",
+     "img": "blades",
+     "kb": [
+      [
+       1.4,
+       0.4,
+       0.45
+      ],
+      [
+       1.7,
+       0.38,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "archive",
+     "credit": "Flight 9 engine parts, Auckland Museum · Nova13, CC BY-SA 3.0",
+     "bid": "v02"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "v03",
+   "text": "It was rock. Melted rock. Speedbird 9 had flown into the ash cloud of Galunggung, the volcano about a hundred miles away.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "galung_lt",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.3,
+       0.55,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "none",
+     "credit": "Galunggung, 1982 · R. Hadian, U.S. Geological Survey",
+     "bid": "v03"
+    }
+   ],
+   "tail": 0.6
+  },
+  {
+   "t": "vo",
+   "id": "v04",
+   "text": "Galunggung had been quiet for about a century before 1982. That spring it came back to life. By mid-July it had erupted thirteen times. Ninety thousand people were moved out of the area. Ash fell as far away as Jakarta. On the night of the twenty-fourth of June, the ash went more than sixteen kilometres into the sky. Flight 9 met it about a hundred and fifty kilometres from the volcano.",
+   "shots": [
+    {
+     "k": "map",
+     "geo": "java",
+     "cam": [
+      [
+       107.4,
+       -7.4,
+       150
+      ],
+      [
+       107.4,
+       -7.6,
+       160
+      ]
+     ],
+     "w": 1.3,
+     "relief": false,
+     "kx": 0.84,
+     "pins": [
+      {
+       "ll": [
+        108.058,
+        -7.25
+       ],
+       "name": "Galunggung",
+       "sub": "2,168 m",
+       "at": 0.05,
+       "red": true
+      },
+      {
+       "ll": [
+        106.891,
+        -6.266
+       ],
+       "name": "Halim · Jakarta",
+       "at": 0.2,
+       "side": "l"
+      },
+      {
+       "ll": [
+        106.8,
+        -7.95
+       ],
+       "name": "The encounter",
+       "sub": "about 150 km downwind",
+       "at": 0.6,
+       "side": "l"
+      }
+     ],
+     "areas": [
+      {
+       "ll": [
+        107.4,
+        -7.6
+       ],
+       "r": 0.75,
+       "at": 0.4,
+       "red": true
+      }
+     ],
+     "routes": [
+      {
+       "pts": [
+        [
+         108.058,
+         -7.25
+        ],
+        [
+         106.8,
+         -7.95
+        ]
+       ],
+       "at": 0.45,
+       "d": 0.3,
+       "red": true
+      }
+     ],
+     "sfx": "whoosh",
+     "bid": "v04"
+    },
+    {
+     "k": "photo",
+     "img": "galung_lahar",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "archive",
+     "credit": "Lahar at Galunggung · Robin Holcomb, USGS",
+     "bid": "v04"
+    },
+    {
+     "k": "stat",
+     "sub": "people evacuated around Galunggung by July 1982",
+     "w": 1,
+     "n": 90000,
+     "srcl": "UPI, 14 July 1982",
+     "bid": "v04"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "v05",
+   "text": "Why didn't the radar see it? Because weather radar looks for water. A volcanic ash cloud is dry. At night, from the cockpit, it looked like nothing at all.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "raung_modis",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.25,
+       0.55,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "none",
+     "credit": "Ash plume over Java (Raung, 2015) · NASA MODIS, public domain",
+     "label": "Representative footage",
+     "bid": "v05"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "v06",
+   "text": "And why did the engines stop? Volcanic ash is mostly tiny shards of glassy rock. That glass melts at around eleven hundred degrees Celsius. A jet engine running at normal power is hotter than that, about fourteen hundred. So the ash melted inside the engines, and stuck to the turbine like glaze on pottery, choking the flow until the engines surged and went out.",
+   "shots": [
+    {
+     "k": "gauge",
+     "head": "Inside the hot section",
+     "sub": null,
+     "items": [
+      {
+       "label": "Ash melts",
+       "v0": 1100,
+       "v1": 1100,
+       "unit": "°C",
+       "min": 0,
+       "max": 1600
+      },
+      {
+       "label": "Engine at normal thrust",
+       "v0": 0,
+       "v1": 1400,
+       "unit": "°C",
+       "min": 0,
+       "max": 1600,
+       "danger": 1100,
+       "at": 0.25,
+       "d": 0.4
+      }
+     ],
+     "w": 1,
+     "src": "ICAO Doc 9691, Manual on Volcanic Ash, §4.2",
+     "bid": "v06"
+    },
+    {
+     "k": "profile",
+     "view": [
+      0,
+      0,
+      100,
+      40
+     ],
+     "w": 1.2,
+     "head": "RB211 · how the ash stops an engine",
+     "tag": "Reconstruction",
+     "bg": "dark",
+     "polys": [
+      {
+       "pts": [
+        [
+         5,
+         14
+        ],
+        [
+         30,
+         18
+        ],
+        [
+         70,
+         16
+        ],
+        [
+         95,
+         14
+        ],
+        [
+         95,
+         26
+        ],
+        [
+         70,
+         24
+        ],
+        [
+         30,
+         22
+        ],
+        [
+         5,
+         26
+        ]
+       ],
+       "fill": "metal",
+       "op": 0.7
+      },
+      {
+       "pts": [
+        [
+         55,
+         16.5
+        ],
+        [
+         72,
+         16
+        ],
+        [
+         72,
+         24
+        ],
+        [
+         55,
+         23.5
+        ]
+       ],
+       "fill": "hot",
+       "at": 0.2,
+       "d": 0.2
+      }
+     ],
+     "pins": [
+      {
+       "p": [
+        10,
+        26
+       ],
+       "name": "Fan · ash goes in",
+       "at": 0.1,
+       "up": true
+      },
+      {
+       "p": [
+        62,
+        24
+       ],
+       "name": "Combustion · 1,400 °C",
+       "sub": "the glass melts",
+       "at": 0.35,
+       "up": true,
+       "col": "red"
+      },
+      {
+       "p": [
+        80,
+        14
+       ],
+       "name": "Turbine",
+       "sub": "melted ash fuses on the vanes",
+       "at": 0.6
+      }
+     ],
+     "paths": [
+      {
+       "pts": [
+        [
+         0,
+         20
+        ],
+        [
+         40,
+         20
+        ],
+        [
+         70,
+         20
+        ],
+        [
+         100,
+         20
+        ]
+       ],
+       "col": "dim",
+       "w": 2,
+       "dash": "4 8",
+       "at": 0.05,
+       "d": 0.7
+      }
+     ],
+     "bid": "v06"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "v07",
+   "text": "So how did they restart? Gliding down, the 747 had dropped out of the ash and into clean air. With the engines cold, the glassy crust went brittle. When they tried again, some of it cracked and broke away. Enough to let number four breathe.",
+   "shots": [
+    {
+     "k": "profile",
+     "view": [
+      -20,
+      -3,
+      265,
+      40
+     ],
+     "w": 1,
+     "head": "Out of the cloud",
+     "tag": "Reconstruction",
+     "vex": 3.2,
+     "bg": "sky",
+     "polys": [
+      {
+       "pts": [
+        [
+         -20,
+         40
+        ],
+        [
+         140,
+         40
+        ],
+        [
+         140,
+         17
+        ],
+        [
+         -20,
+         20
+        ]
+       ],
+       "fill": "#6b6257",
+       "op": 0.22
+      },
+      {
+       "pts": [
+        [
+         -30,
+         0
+        ],
+        [
+         116.3,
+         0
+        ],
+        [
+         116.3,
+         -2.5
+        ],
+        [
+         -30,
+         -2.5
+        ]
+       ],
+       "fill": "water",
+       "op": 0.75
+      },
+      {
+       "pts": [
+        [
+         115.3,
+         0
+        ],
+        [
+         116.3,
+         0.0
+        ],
+        [
+         119.5,
+         0.07
+        ],
+        [
+         122.8,
+         0.09
+        ],
+        [
+         125.9,
+         0.42
+        ],
+        [
+         129.1,
+         0.7
+        ],
+        [
+         132.3,
+         0.56
+        ],
+        [
+         135.5,
+         0.81
+        ],
+        [
+         138.8,
+         0.61
+        ],
+        [
+         142.0,
+         0.85
+        ],
+        [
+         145.1,
+         1.73
+        ],
+        [
+         148.3,
+         1.9
+        ],
+        [
+         151.5,
+         2.22
+        ],
+        [
+         154.7,
+         2.51
+        ],
+        [
+         158.0,
+         2.85
+        ],
+        [
+         161.2,
+         3.36
+        ],
+        [
+         164.3,
+         2.55
+        ],
+        [
+         167.5,
+         2.01
+        ],
+        [
+         170.7,
+         1.7
+        ],
+        [
+         173.9,
+         1.91
+        ],
+        [
+         177.2,
+         2.35
+        ],
+        [
+         180.4,
+         2.99
+        ],
+        [
+         183.5,
+         3.81
+        ],
+        [
+         186.7,
+         4.57
+        ],
+        [
+         189.9,
+         7.72
+        ],
+        [
+         193.1,
+         8.54
+        ],
+        [
+         196.4,
+         4.71
+        ],
+        [
+         199.6,
+         3.43
+        ],
+        [
+         202.7,
+         2.94
+        ],
+        [
+         205.9,
+         3.56
+        ],
+        [
+         209.1,
+         3.17
+        ],
+        [
+         212.3,
+         1.45
+        ],
+        [
+         215.6,
+         0.95
+        ],
+        [
+         218.8,
+         0.7
+        ],
+        [
+         221.9,
+         0.68
+        ],
+        [
+         225.1,
+         0.55
+        ],
+        [
+         228.3,
+         0.31
+        ],
+        [
+         231.5,
+         0.2
+        ],
+        [
+         234.8,
+         0.24
+        ],
+        [
+         238.0,
+         0.15
+        ],
+        [
+         241.1,
+         0.15
+        ],
+        [
+         244.3,
+         0.12
+        ],
+        [
+         247.5,
+         0.09
+        ],
+        [
+         262,
+         0.03
+        ],
+        [
+         262,
+         -2.5
+        ],
+        [
+         115.3,
+         -2.5
+        ]
+       ],
+       "fill": "rock",
+       "stroke": "dim",
+       "sw": 1
+      }
+     ],
+     "bands": [
+      {
+       "y": 11.5,
+       "label": "11,500 FT · MINIMUM SAFE ALTITUDE OVER THE MOUNTAINS"
+      }
+     ],
+     "paths": [
+      {
+       "pts": [
+        [
+         -5,
+         37
+        ],
+        [
+         10,
+         36.6
+        ],
+        [
+         30,
+         33
+        ],
+        [
+         50,
+         25
+        ],
+        [
+         70,
+         19
+        ],
+        [
+         88,
+         15
+        ],
+        [
+         100,
+         13.2
+        ]
+       ],
+       "col": "amber",
+       "w": 3,
+       "at": 0.05,
+       "d": 0.8,
+       "head": true
+      }
+     ],
+     "pins": [
+      {
+       "p": [
+        20,
+        30
+       ],
+       "name": "Ash cloud",
+       "sub": "extent approximate",
+       "at": 0.1
+      }
+     ],
+     "marker": {
+      "path": 0,
+      "at": 0.05,
+      "d": 0.8,
+      "label": "SPEEDBIRD 9"
+     },
+     "bid": "v07"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "v07b",
+   "text": "Inspectors found the signs all through the engines. The compressor blades were worn down at the tips, as if someone had taken sandpaper to them. That kind of damage doesn't heal. Engines one, two and three were replaced in Jakarta. Number four was replaced in London. Even the fuel tanks had to be cleaned of ash.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "blades",
+     "kb": [
+      [
+       1.2,
+       0.6,
+       0.55
+      ],
+      [
+       1.5,
+       0.62,
+       0.6
+      ]
+     ],
+     "w": 1,
+     "grade": "archive",
+     "credit": "Flight 9 engine parts, Auckland Museum · Nova13, CC BY-SA 3.0",
+     "bid": "v07b"
+    },
+    {
+     "k": "board",
+     "head": "G-BDXH · after Jakarta",
+     "sub": null,
+     "rows": [
+      [
+       "ENGINES 1, 2, 3",
+       "ASH DAMAGE",
+       "REPLACED · JAKARTA",
+       0.2,
+       false,
+       "g"
+      ],
+      [
+       "ENGINE 4",
+       "ASH DAMAGE",
+       "REPLACED · LONDON",
+       0.35,
+       false,
+       "g"
+      ],
+      [
+       "WINDSCREEN",
+       "OPAQUE",
+       "REPLACED",
+       0.5,
+       false,
+       "g"
+      ],
+      [
+       "FUEL TANKS",
+       "ASH",
+       "CLEANED",
+       0.65,
+       false,
+       "g"
+      ]
+     ],
+     "w": 1,
+     "src": "Wikipedia / Tootell (1985)",
+     "bid": "v07b"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "v08",
+   "text": "None of this was a secret. Galunggung had been erupting for weeks. Back in April, an Indonesian airliner, a Garuda DC-9, had already run into its ash. But there was no system for turning an eruption into a warning for pilots. And after Speedbird 9, the air routes over West Java stayed open.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "galung_82",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.45
+      ],
+      [
+       1.15,
+       0.5,
+       0.4
+      ]
+     ],
+     "w": 1,
+     "grade": "archive",
+     "credit": "Galunggung, 1982 · public domain",
+     "fit": "print",
+     "bid": "v08"
+    },
+    {
+     "k": "timeline",
+     "items": [
+      [
+       "5 APR",
+       "Galunggung erupts · Garuda DC-9 meets ash"
+      ],
+      [
+       "17 MAY",
+       "Eruption"
+      ],
+      [
+       "24 JUN",
+       "Speedbird 9"
+      ],
+      [
+       "14 JUL",
+       "?"
+      ]
+     ],
+     "focus": 2,
+     "w": 0.9,
+     "sfx": "tick",
+     "bid": "v08"
+    }
+   ],
+   "tail": 0.6
+  },
+  {
+   "t": "vo",
+   "id": "s01",
+   "text": "Less than three weeks later, it happened again.",
+   "shots": [
+    {
+     "k": "timeline",
+     "items": [
+      [
+       "5 APR",
+       "Galunggung erupts"
+      ],
+      [
+       "17 MAY",
+       "Eruption"
+      ],
+      [
+       "24 JUN",
+       "Speedbird 9"
+      ],
+      [
+       "14 JUL",
+       "Singapore Airlines 747"
+      ]
+     ],
+     "focus": 3,
+     "w": 1,
+     "sfx": "tick",
+     "bid": "s01"
+    }
+   ],
+   "tail": 0.6
+  },
+  {
+   "t": "vo",
+   "id": "s02",
+   "text": "In the early hours of the fourteenth of July, a Singapore Airlines 747, bound for Melbourne, flew into a Galunggung ash plume about seven miles high. About two hours after an eruption. Two hundred and thirty people were on board.",
+   "shots": [
+    {
+     "k": "map",
+     "geo": "java",
+     "cam": [
+      [
+       107.4,
+       -7.2,
+       120
+      ],
+      [
+       107.4,
+       -7.3,
+       130
+      ]
+     ],
+     "w": 1,
+     "relief": false,
+     "kx": 0.84,
+     "pins": [
+      {
+       "ll": [
+        108.058,
+        -7.25
+       ],
+       "name": "Galunggung",
+       "sub": "erupting again",
+       "at": 0.1,
+       "red": true
+      },
+      {
+       "ll": [
+        106.891,
+        -6.266
+       ],
+       "name": "Halim · Jakarta",
+       "at": 0.3,
+       "side": "l"
+      }
+     ],
+     "areas": [
+      {
+       "ll": [
+        107.6,
+        -7.3
+       ],
+       "r": 0.6,
+       "at": 0.2,
+       "red": true
+      }
+     ],
+     "sfx": "whoosh",
+     "bid": "s02"
+    },
+    {
+     "k": "stat",
+     "sub": "people on board the Singapore Airlines 747",
+     "w": 1,
+     "n": 230,
+     "srcl": "UPI, 14 July 1982",
+     "bid": "s02"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "s03",
+   "text": "According to its captain, three of the four engines stalled. The jet dropped eight thousand feet before one restarted. It landed at Halim, the same airport, on two engines. Again, nobody was hurt. And again, the warning never reached the controllers. They told reporters they had no report of an eruption.",
+   "shots": [
+    {
+     "k": "board",
+     "head": "Singapore Airlines 747 · 14 July 1982",
+     "sub": "As reported by its captain to UPI · ICAO's manual says two engines",
+     "rows": [
+      [
+       "ENGINE 1",
+       "RUNNING",
+       "STALLED",
+       0.15,
+       true
+      ],
+      [
+       "ENGINE 2",
+       "RUNNING",
+       "STALLED",
+       0.25,
+       true
+      ],
+      [
+       "ENGINE 3",
+       "RUNNING",
+       "STALLED",
+       0.35,
+       true
+      ],
+      [
+       "ENGINE 4",
+       "RUNNING",
+       "RUNNING",
+       null,
+       false,
+       "g"
+      ],
+      [
+       "ALTITUDE LOST",
+       "—",
+       "8,000 FT",
+       0.55,
+       true
+      ]
+     ],
+     "w": 1,
+     "src": "UPI, 14 July 1982",
+     "bid": "s03"
+    },
+    {
+     "k": "doc",
+     "head": [
+      "UPI · 14 JULY 1982"
+     ],
+     "lines": [
+      "SINGAPORE AIRLINES 747 · SINGAPORE – MELBOURNE",
+      "ASH PLUME ABOUT 7 MILES HIGH",
+      "THREE OF FOUR ENGINES STALLED (CAPT. NICHOLAS EVANS)",
+      "DROPPED 8,000 FT BEFORE A RESTART",
+      "LANDED AT HALIM ON TWO ENGINES · NO INJURIES",
+      "CONTROLLERS: NO REPORT OF THE ERUPTION"
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "line": 2,
+       "at": 0.3,
+       "d": 0.08
+      },
+      {
+       "line": 5,
+       "at": 0.65,
+       "d": 0.08
+      }
+     ],
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.35
+      ],
+      [
+       1.2,
+       0.5,
+       0.42
+      ]
+     ],
+     "credit": "Summary card · UPI archive",
+     "bid": "s03"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "s04",
+   "text": "Two jumbo jets, the same volcano, three weeks apart. After the second one, Indonesia closed the airspace around Galunggung and moved the air routes. The question now was how to stop it happening anywhere else.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "galung_lt",
+     "kb": [
+      [
+       1.2,
+       0.5,
+       0.4
+      ],
+      [
+       1.45,
+       0.5,
+       0.35
+      ]
+     ],
+     "w": 1,
+     "grade": "none",
+     "credit": "Galunggung, 1982 · R. Hadian, U.S. Geological Survey",
+     "bid": "s04"
+    }
+   ],
+   "tail": 1.0
+  },
+  {
+   "t": "hold",
+   "id": "ch5",
+   "dur": 5.5,
+   "shots": [
+    {
+     "k": "card",
+     "kicker": "Chapter Five",
+     "title": "The Watch",
+     "sfx": [
+      {
+       "src": "boom_hit",
+       "vol": 0.5,
+       "at": 0.2
+      }
+     ],
+     "bid": "ch5"
+    }
+   ],
+   "chapter": "The Watch"
+  },
+  {
+   "t": "vo",
+   "id": "w01",
+   "text": "The International Civil Aviation Organization moved fast, by its standards. First came interim guidance: how to pass news of an eruption to pilots, and how to send aircraft around the ash. Then came the formal rules, adopted in March 1987. They became the framework for something called the International Airways Volcano Watch.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "icao9691@2",
+     "kb": [
+      [
+       1.3,
+       0.5,
+       0.63
+      ],
+      [
+       1.55,
+       0.5,
+       0.66
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.118,
+        0.621,
+        0.883,
+        0.635
+       ],
+       "at": 0.15,
+       "d": 0.1
+      },
+      {
+       "r": [
+        0.118,
+        0.635,
+        0.882,
+        0.649
+       ],
+       "at": 0.3,
+       "d": 0.1
+      },
+      {
+       "r": [
+        0.118,
+        0.677,
+        0.882,
+        0.69
+       ],
+       "at": 0.44999999999999996,
+       "d": 0.1
+      },
+      {
+       "r": [
+        0.118,
+        0.691,
+        0.463,
+        0.704
+       ],
+       "at": 0.6,
+       "d": 0.1
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "ICAO Doc 9691, Manual on Volcanic Ash · Foreword",
+     "bid": "w01"
+    },
+    {
+     "k": "timeline",
+     "items": [
+      [
+       "1982",
+       "Galunggung · two 747s"
+      ],
+      [
+       "1987",
+       "ICAO rules adopted"
+      ],
+      [
+       "1989",
+       "KLM 867"
+      ],
+      [
+       "1991",
+       "Pinatubo"
+      ],
+      [
+       "1998",
+       "VAACs in ICAO rules"
+      ]
+     ],
+     "focus": 1,
+     "w": 1,
+     "sfx": "tick",
+     "bid": "w01"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "w02",
+   "text": "It was still being built when the next one came. In December 1989, a KLM 747 with two hundred and thirty-one passengers flew into ash from Redoubt volcano in Alaska. All four engines failed. It fell from nearly twenty-eight thousand feet to about thirteen thousand before the crew got them running again. The repairs cost eighty million dollars.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "redoubt",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "none",
+     "credit": "Redoubt Volcano erupting, 1990 · R. Clucas, USGS",
+     "bid": "w02"
+    },
+    {
+     "k": "chart",
+     "head": "KLM 867 · 15 December 1989",
+     "sub": "Four engines out over the Talkeetna Mountains",
+     "x": [
+      0,
+      6
+     ],
+     "y": [
+      10000,
+      30000
+     ],
+     "series": [
+      {
+       "pts": [
+        [
+         0,
+         27900
+        ],
+        [
+         5,
+         13300
+        ]
+       ],
+       "col": "red",
+       "unit": " ft",
+       "at": 0.1,
+       "d": 0.7
+      }
+     ],
+     "w": 1,
+     "yt": [
+      [
+       13300,
+       "13,300"
+      ],
+      [
+       20000,
+       "20,000"
+      ],
+      [
+       27900,
+       "27,900"
+      ]
+     ],
+     "xt": [
+      [
+       0,
+       "flameout"
+      ],
+      [
+       5,
+       "≈ 5 min"
+      ]
+     ],
+     "src": "USGS Fact Sheet 030-97",
+     "bid": "w02"
+    }
+   ],
+   "tail": 0.3
+  },
+  {
+   "t": "vo",
+   "id": "w03",
+   "text": "In 1991, the ash cloud from Pinatubo in the Philippines crossed more than five thousand miles in under three days, and damaged more than twenty aircraft. By the late 1990s, the U.S. Geological Survey counted eighty encounters between jets and volcanic ash since 1980.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "pinatubo",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.4
+      ]
+     ],
+     "w": 1,
+     "grade": "none",
+     "credit": "Pinatubo, 12 June 1991 · Dave Harlow, USGS",
+     "bid": "w03"
+    },
+    {
+     "k": "stat",
+     "sub": "jet aircraft encounters with volcanic ash, 1980 – 1997",
+     "w": 1,
+     "n": 80,
+     "srcl": "USGS Fact Sheet 030-97",
+     "bid": "w03"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "w03b",
+   "text": "In all of those encounters, nobody died. That's partly luck. The ash melts and blocks an engine, but the cooling air can crack it free. Each time, the crew had enough height to fall out of the cloud first.",
+   "shots": [
+    {
+     "k": "stat",
+     "sub": "deaths in jet encounters with volcanic ash, to the late 1990s",
+     "w": 1,
+     "n": 0,
+     "srcl": "USGS Fact Sheet 030-97",
+     "size": 150,
+     "bid": "w03b"
+    }
+   ],
+   "tail": 0.5
+  },
+  {
+   "t": "vo",
+   "id": "w04",
+   "text": "The answer was a network. Nine Volcanic Ash Advisory Centres, run by weather services in eight countries, watching the whole planet around the clock. From Darwin to London, Anchorage to Buenos Aires. When a volcano erupts, they track the cloud by satellite, forecast where it will drift, and tell the people who issue warnings to pilots.",
+   "shots": [
+    {
+     "k": "map",
+     "geo": "world",
+     "cam": [
+      [
+       60,
+       10,
+       4.6
+      ],
+      [
+       80,
+       5,
+       5.2
+      ]
+     ],
+     "w": 1.3,
+     "relief": false,
+     "kx": 0.84,
+     "pins": [
+      {
+       "ll": [
+        -149.9,
+        61.2
+       ],
+       "name": "Anchorage",
+       "at": 0.05
+      },
+      {
+       "ll": [
+        -73.6,
+        45.5
+       ],
+       "name": "Montreal",
+       "at": 0.1
+      },
+      {
+       "ll": [
+        -77.0,
+        38.9
+       ],
+       "name": "Washington",
+       "at": 0.15,
+       "side": "l"
+      },
+      {
+       "ll": [
+        -58.4,
+        -34.6
+       ],
+       "name": "Buenos Aires",
+       "at": 0.2
+      },
+      {
+       "ll": [
+        -0.1,
+        51.5
+       ],
+       "name": "London",
+       "at": 0.25,
+       "side": "l"
+      },
+      {
+       "ll": [
+        1.44,
+        43.6
+       ],
+       "name": "Toulouse",
+       "at": 0.3
+      },
+      {
+       "ll": [
+        139.7,
+        35.7
+       ],
+       "name": "Tokyo",
+       "at": 0.35
+      },
+      {
+       "ll": [
+        130.8,
+        -12.5
+       ],
+       "name": "Darwin",
+       "at": 0.4,
+       "red": true
+      },
+      {
+       "ll": [
+        174.8,
+        -41.3
+       ],
+       "name": "Wellington",
+       "at": 0.45,
+       "side": "l"
+      }
+     ],
+     "areas": [
+      {
+       "ll": [
+        108.058,
+        -7.25
+       ],
+       "r": 3,
+       "at": 0.5,
+       "red": true
+      }
+     ],
+     "sfx": "whoosh",
+     "bid": "w04"
+    },
+    {
+     "k": "stat",
+     "sub": "Volcanic Ash Advisory Centres · eight countries · 24 hours a day",
+     "w": 1,
+     "n": 9,
+     "srcl": "ICAO Doc 9691",
+     "bid": "w04"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "w05",
+   "text": "Their job was written into the international rules in 1998. Pilots are now trained for the signs that Moody's crew had no name for. The glow on the windscreen. The smell of sulphur. The smoke. And in 2010, when an Icelandic volcano spread ash over Europe, much of the continent's airspace was shut down.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "icao9691@3",
+     "kb": [
+      [
+       1.3,
+       0.5,
+       0.2
+      ],
+      [
+       1.55,
+       0.5,
+       0.22
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.118,
+        0.203,
+        0.883,
+        0.216
+       ],
+       "at": 0.2,
+       "d": 0.1
+      },
+      {
+       "r": [
+        0.118,
+        0.217,
+        0.882,
+        0.23
+       ],
+       "at": 0.35,
+       "d": 0.1
+      },
+      {
+       "r": [
+        0.118,
+        0.231,
+        0.687,
+        0.244
+       ],
+       "at": 0.5,
+       "d": 0.1
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "ICAO Doc 9691, Manual on Volcanic Ash · Foreword",
+     "bid": "w05"
+    },
+    {
+     "k": "photo",
+     "img": "eyja16",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "none",
+     "credit": "Eyjafjallajökull ash plume, 16 April 2010 · NASA, public domain",
+     "bid": "w05"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "w05b",
+   "text": "ICAO's own manual admits the system's weak point. It depends on a chain of people: volcano watchers, weather offices, air traffic controllers. Eruptions are rare in any one country, so the procedures can sit unused for years. In 1982, that chain didn't exist. On the night of June the twenty-fourth, it was just a glow on the windscreen, and three men working it out for themselves.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "icao9691@3",
+     "kb": [
+      [
+       1.3,
+       0.5,
+       0.4
+      ],
+      [
+       1.55,
+       0.5,
+       0.43
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.118,
+        0.384,
+        0.882,
+        0.397
+       ],
+       "at": 0.2,
+       "d": 0.1
+      },
+      {
+       "r": [
+        0.118,
+        0.398,
+        0.883,
+        0.411
+       ],
+       "at": 0.35,
+       "d": 0.1
+      },
+      {
+       "r": [
+        0.118,
+        0.44,
+        0.883,
+        0.453
+       ],
+       "at": 0.5,
+       "d": 0.1
+      },
+      {
+       "r": [
+        0.118,
+        0.454,
+        0.882,
+        0.467
+       ],
+       "at": 0.6499999999999999,
+       "d": 0.1
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "ICAO Doc 9691, Manual on Volcanic Ash · Foreword",
+     "bid": "w05b"
+    },
+    {
+     "k": "photo",
+     "img": "ck_speyer",
+     "kb": [
+      [
+       1.1,
+       0.5,
+       0.5
+      ],
+      [
+       1.3,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "night",
+     "label": "Representative footage",
+     "credit": "Snowdog, public domain",
+     "bid": "w05b"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "x01",
+   "text": "Eric Moody received the Queen's Commendation for Valuable Service in the Air. So did the cabin manager, Graham Skinner. The passengers and crew started a club, and named it the Galunggung Gliding Club. They met for reunions for years.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "bdxh_lhr",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.6,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "archive",
+     "credit": "G-BDXH at Heathrow · G B_NZ, CC BY-SA 2.0",
+     "bid": "x01"
+    },
+    {
+     "k": "type",
+     "lines": [
+      "THE GALUNGGUNG GLIDING CLUB",
+      "PASSENGERS AND CREW OF SPEEDBIRD 9"
+     ],
+     "w": 1,
+     "sfx": "tick",
+     "bid": "x01"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "x02",
+   "text": "City of Edinburgh got new engines and a new windscreen, and flew on for another twenty years. It was broken up at Bournemouth in 2009. Its cockpit survives, in a museum in South Wales. Eric Moody retired in 1996, with more than seventeen thousand hours in the air. He died in March 2024. He was eighty-two.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "bdxh_man",
+     "kb": [
+      [
+       1.15,
+       0.6,
+       0.5
+      ],
+      [
+       1.3,
+       0.62,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "archive",
+     "credit": "G-BDXH, 2003 · Ken Fielding, CC BY-SA 3.0",
+     "bid": "x02"
+    },
+    {
+     "k": "photo",
+     "img": "bdxh_4",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.18,
+       0.6,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "archive",
+     "credit": "G-BDXH, photographed in 2007 · Clive R Martin, CC BY-SA 4.0",
+     "bid": "x02"
+    },
+    {
+     "k": "photo",
+     "img": "bdxh_scrap",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.18,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "archive",
+     "credit": "G-BDXH being scrapped, Bournemouth · GLakin, CC BY-SA 4.0",
+     "bid": "x02"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "x03",
+   "text": "For a quarter of an hour, over the dark sea south of Java, a planeload of people waited for an answer nobody on board could give them. Today, there is a watch on every volcano that could do it again.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "stelmo_ws",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.3,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "night",
+     "label": "Representative footage",
+     "credit": "BabyNuke, CC BY-SA 4.0",
+     "bid": "x03"
+    },
+    {
+     "k": "photo",
+     "img": "galung_sun",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "cool",
+     "credit": "Galunggung today · Ocyid X, CC BY-SA 4.0",
+     "bid": "x03"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "x04",
+   "text": "It began with four words on a flight engineer's panel. And a captain who called it a small problem.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "ck_fe",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.4,
+       0.45,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "night",
+     "label": "Representative footage",
+     "credit": "Leftright, public domain",
+     "bid": "x04"
+    }
+   ],
+   "tail": 2.5
+  },
+  {
+   "t": "hold",
+   "id": "end",
+   "dur": 9.0,
+   "shots": [
+    {
+     "k": "end",
+     "lines": [
+      "SPEEDBIRD 9",
+      "Records: ICAO Doc 9691 · USGS Fact Sheet 030-97 · Smithsonian Global Volcanism Program · UPI (1982) · Tootell, All Four Engines Have Failed (1985)",
+      "Photos: USGS, NASA, U.S. Air Force, Wikimedia Commons contributors (CC BY / CC BY-SA, credited on screen) · Terrain: SRTM / NASA",
+      "Music: Kevin MacLeod (incompetech.com), CC BY 3.0 · Sources for every fact are listed in the description"
+     ],
+     "bid": "end"
+    }
+   ]
+  },
+  {
+   "t": "hold",
+   "id": "brand",
+   "dur": 6.0,
+   "shots": [
+    {
+     "k": "brand",
+     "sub": "Secret cases. Hidden truths.",
+     "sfx": [
+      {
+       "src": "boom1_far",
+       "vol": 0.35,
+       "at": 0.3
+      }
+     ],
+     "bid": "brand"
+    }
+   ]
+  }
+ ],
+ "music": [
+  {
+   "at": "open",
+   "until": "ident",
+   "src": "mu_drone_d",
+   "vol": 0.45,
+   "fin": 20
+  },
+  {
+   "at": "title",
+   "until": "ch1",
+   "src": "mu_lightless_dawn",
+   "vol": 0.5,
+   "fin": 10
+  },
+  {
+   "at": "b01",
+   "until": "n01",
+   "src": "mu_echoes_of_time",
+   "vol": 0.22
+  },
+  {
+   "at": "n01",
+   "until": "h_allfour",
+   "src": "mu_gathering_darkness",
+   "vol": 0.24
+  },
+  {
+   "at": "g01",
+   "until": "h_dark",
+   "src": "mu_static_motion",
+   "vol": 0.22
+  },
+  {
+   "at": "g09",
+   "until": "h_pa",
+   "src": "mu_long_note_two",
+   "vol": 0.22
+  },
+  {
+   "at": "g11",
+   "until": "ch3",
+   "src": "mu_unseen_horrors",
+   "vol": 0.22
+  },
+  {
+   "at": "r01",
+   "until": "h_mtn",
+   "src": "mu_lightless_dawn",
+   "vol": 0.26
+  },
+  {
+   "at": "a01",
+   "until": "ch4",
+   "src": "mu_phantom_from_space",
+   "vol": 0.22
+  },
+  {
+   "at": "v01",
+   "until": "s01",
+   "src": "mu_dark_walk",
+   "vol": 0.22
+  },
+  {
+   "at": "s01",
+   "until": "ch5",
+   "src": "mu_ossuary_turn",
+   "vol": 0.22
+  },
+  {
+   "at": "w01",
+   "until": "x01",
+   "src": "mu_echoes_of_time",
+   "vol": 0.22
+  },
+  {
+   "at": "x01",
+   "until": "brand",
+   "src": "mu_heartbreaking",
+   "vol": 0.3,
+   "uoff": 5
+  }
+ ],
+ "sfx": [
+  {
+   "at": "c02",
+   "src": "static",
+   "vol": 0.15
+  },
+  {
+   "at": "n05",
+   "src": "subhum",
+   "vol": 0.25
+  },
+  {
+   "at": "g05",
+   "src": "static",
+   "vol": 0.25
+  },
+  {
+   "at": "g06",
+   "src": "static",
+   "vol": 0.18
+  },
+  {
+   "at": "g09",
+   "src": "cabin",
+   "vol": 0.2
+  },
+  {
+   "at": "r01",
+   "src": "swell",
+   "vol": 0.25
+  },
+  {
+   "at": "a05",
+   "src": "hit",
+   "vol": 0.25
+  },
+  {
+   "at": "x04",
+   "src": "subhum",
+   "vol": 0.22
+  }
+ ],
+ "credits": {},
+ "cd": {
+  "fmt": "hms",
+  "label": "",
+  "clock": [
+   [
+    "open",
+    74585,
+    {
+     "fmt": "hms",
+     "label": "Java local time · reconstructed"
+    }
+   ],
+   [
+    "c03",
+    74620,
+    {}
+   ],
+   [
+    "ident",
+    null,
+    {}
+   ],
+   [
+    "n01",
+    74400,
+    {
+     "fmt": "hms",
+     "label": "Java local time · reconstructed"
+    }
+   ],
+   [
+    "n04",
+    74460,
+    {}
+   ],
+   [
+    "n05",
+    74520,
+    {}
+   ],
+   [
+    "n06",
+    74530,
+    {}
+   ],
+   [
+    "n07",
+    74600,
+    {}
+   ],
+   [
+    "ch2",
+    null,
+    {}
+   ],
+   [
+    "g01",
+    74610,
+    {
+     "fmt": "hms",
+     "label": "Java local time · reconstructed"
+    }
+   ],
+   [
+    "g05",
+    74640,
+    {}
+   ],
+   [
+    "g07",
+    74690,
+    {}
+   ],
+   [
+    "g09",
+    74790,
+    {}
+   ],
+   [
+    "g12",
+    74880,
+    {}
+   ],
+   [
+    "g14",
+    75000,
+    {}
+   ],
+   [
+    "g15",
+    75090,
+    {}
+   ],
+   [
+    "g16",
+    75240,
+    {}
+   ],
+   [
+    "g17",
+    75320,
+    {}
+   ],
+   [
+    "ch3",
+    null,
+    {}
+   ],
+   [
+    "r01",
+    75360,
+    {
+     "fmt": "hms",
+     "label": "Java local time"
+    }
+   ],
+   [
+    "r02",
+    75390,
+    {}
+   ],
+   [
+    "r04",
+    75480,
+    {
+     "fmt": "hms",
+     "label": "Java local time · approximate"
+    }
+   ],
+   [
+    "r06",
+    75660,
+    {}
+   ],
+   [
+    "a01",
+    null,
+    {}
+   ]
+  ],
+  "tl": {
+   "a": 74400,
+   "b": 75720,
+   "l0": "20:40",
+   "l1": "21:02",
+   "marks": [
+    [
+     74520,
+     "No. 4 out",
+     true
+    ],
+    [
+     74600,
+     "All four out",
+     true
+    ],
+    [
+     74640,
+     "Mayday"
+    ],
+    [
+     74880,
+     "Oxygen dive"
+    ],
+    [
+     75320,
+     "Ditch or continue",
+     true
+    ],
+    [
+     75360,
+     "No. 4 relights"
+    ],
+    [
+     75570,
+     "No. 2 shut down",
+     true
+    ]
+   ]
+  }
+ }
+}

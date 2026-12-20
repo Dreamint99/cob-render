@@ -1,0 +1,5263 @@
+{
+ "id": "df-hsbc",
+ "title": "TOO BIG TO JAIL",
+ "file": "05",
+ "voice": {
+  "ref": "fd176117735446968cca7911ee4da42b",
+  "speed": 1.0,
+  "name": "DEEP STORY (fish.audio library voice)"
+ },
+ "seq": [
+  {
+   "t": "hold",
+   "dur": 3.2,
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "MEXICO · 2008",
+      "A BANK TELLER'S WINDOW"
+     ],
+     "w": 1
+    }
+   ],
+   "id": "open",
+   "chapter": "Cold open"
+  },
+  {
+   "t": "vo",
+   "id": "o01",
+   "text": "The boxes were made to measure. Cardboard, packed with American cash, cut to the exact width of a bank teller's window. So they would slide straight through.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "df_hsbc_cash1",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.22,
+       0.46,
+       0.52
+      ]
+     ],
+     "w": 1,
+     "label": "Representative footage",
+     "grade": "cool"
+    },
+    {
+     "k": "doc",
+     "img": "df_hsbc_sof@17",
+     "kb": [
+      [
+       1.5,
+       0.5,
+       0.261
+      ],
+      [
+       1.75,
+       0.5,
+       0.283
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.502,
+        0.245,
+        0.8160000000000001,
+        0.266
+       ],
+       "at": 0.12,
+       "d": 0.15
+      },
+      {
+       "r": [
+        0.11399999999999999,
+        0.262,
+        0.851,
+        0.28300000000000003
+       ],
+       "at": 0.287,
+       "d": 0.15
+      },
+      {
+       "r": [
+        0.11399999999999999,
+        0.279,
+        0.286,
+        0.3
+       ],
+       "at": 0.453,
+       "d": 0.15
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "DOJ · Statement of Facts (Attachment A to the DPA), Dec. 11, 2012"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o02",
+   "text": "The people who built them were drug traffickers. The window belonged to a bank in Mexico. And the boxes kept coming. Hundreds of thousands of dollars a day, into the same accounts.",
+   "shots": [
+    {
+     "k": "counter",
+     "to": 7000000000.0,
+     "from": 0,
+     "label": "in physical U.S. dollars shipped by HSBC Mexico to its U.S. sister bank in two years, 2007–2008",
+     "src": "U.S. Senate PSI report, July 2012",
+     "fmt": {
+      "pre": "$",
+      "unit": "B"
+     },
+     "w": 1,
+     "sfx": "tick",
+     "kicker": "Cash · 2007–2008",
+     "c": "amber"
+    },
+    {
+     "k": "photo",
+     "img": "df_hsbc_cash3",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.18,
+       0.52,
+       0.46
+      ]
+     ],
+     "w": 1,
+     "label": "Representative footage"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o03",
+   "text": "Over two years, that bank shipped seven billion dollars in paper money north, across the border, to its sister bank in the United States. More than any other bank in Mexico.",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       -96,
+       28,
+       26
+      ],
+      [
+       -90,
+       31,
+       30
+      ]
+     ],
+     "w": 1,
+     "geo": "world",
+     "relief": false,
+     "kx": 0.8,
+     "pins": [
+      {
+       "ll": [
+        -107.39,
+        24.8
+       ],
+       "name": "Culiacán",
+       "at": 0.1,
+       "red": true,
+       "side": "l"
+      },
+      {
+       "ll": [
+        -99.13,
+        19.43
+       ],
+       "name": "Mexico City",
+       "sub": "HSBC Mexico",
+       "at": 0.2
+      },
+      {
+       "ll": [
+        -74.0,
+        40.71
+       ],
+       "name": "New York",
+       "sub": "HSBC Bank USA",
+       "at": 0.6
+      }
+     ],
+     "routes": [
+      {
+       "pts": [
+        [
+         -107.39,
+         24.8
+        ],
+        [
+         -104.5,
+         23.0
+        ],
+        [
+         -99.13,
+         19.43
+        ],
+        [
+         -99.4,
+         27.6
+        ],
+        [
+         -90,
+         36
+        ],
+        [
+         -74.0,
+         40.71
+        ]
+       ],
+       "at": 0.15,
+       "d": 0.6
+      }
+     ],
+     "sfx": "whoosh"
+    },
+    {
+     "k": "photo",
+     "img": "df_hsbc_452",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.16,
+       0.5,
+       0.42
+      ]
+     ],
+     "w": 1,
+     "loc": "HSBC Bank USA · 452 Fifth Avenue, New York"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o04",
+   "text": "The parent company was HSBC. At the time, one of the biggest banks in the world.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "df_hsbc_canary",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.55,
+       0.4
+      ]
+     ],
+     "w": 1,
+     "loc": "HSBC Group headquarters · Canary Wharf, London"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o05",
+   "text": "Years later, American prosecutors would say at least eight hundred and eighty-one million dollars in drug money moved through its U.S. arm without being detected. Including money from the Sinaloa Cartel.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "df_hsbc_sof@3",
+     "kb": [
+      [
+       1.5,
+       0.5,
+       0.643
+      ],
+      [
+       1.75,
+       0.5,
+       0.665
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.478,
+        0.619,
+        0.839,
+        0.64
+       ],
+       "at": 0.12,
+       "d": 0.12
+      },
+      {
+       "r": [
+        0.11399999999999999,
+        0.636,
+        0.357,
+        0.657
+       ],
+       "at": 0.245,
+       "d": 0.12
+      },
+      {
+       "r": [
+        0.161,
+        0.653,
+        0.863,
+        0.675
+       ],
+       "at": 0.37,
+       "d": 0.12
+      },
+      {
+       "r": [
+        0.11399999999999999,
+        0.671,
+        0.216,
+        0.692
+       ],
+       "at": 0.495,
+       "d": 0.12
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "DOJ · Statement of Facts (Attachment A to the DPA), Dec. 11, 2012"
+    },
+    {
+     "k": "stat",
+     "sub": "in drug proceeds laundered through HSBC Bank USA, as admitted in 2012",
+     "w": 1,
+     "n": 881,
+     "pre": "$",
+     "post": " million",
+     "srcl": "DOJ Statement of Facts, U.S. v. HSBC, Dec. 2012",
+     "red": true
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o06",
+   "text": "So here is the question. How does one of the largest banks on Earth take in billions of dollars in cash from cartel country, and not notice?",
+   "shots": [
+    {
+     "k": "black",
+     "w": 1
+    },
+    {
+     "k": "type",
+     "lines": [
+      "HOW DO YOU NOT NOTICE",
+      "SEVEN BILLION DOLLARS?"
+     ],
+     "w": 1
+    }
+   ],
+   "tail": 1.0
+  },
+  {
+   "t": "hold",
+   "dur": 5.5,
+   "shots": [
+    {
+     "k": "dfopen",
+     "title": "The Bank That Moved the Cartels' Cash",
+     "w": 1,
+     "sfx": [
+      {
+       "src": "boom_hit",
+       "vol": 0.45,
+       "at": 0.5
+      }
+     ]
+    }
+   ],
+   "id": "dfopen"
+  },
+  {
+   "t": "vo",
+   "id": "o09",
+   "text": "In December twenty twelve, HSBC admitted it, and paid one point nine two billion dollars. Not one person at the bank was charged with a crime. This is how the money moved, and how the case got its name.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "df_hsbc_doj",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.15,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "loc": "U.S. Department of Justice · Washington"
+    },
+    {
+     "k": "type",
+     "lines": [
+      "$1.92 BILLION",
+      "0 PEOPLE CHARGED"
+     ],
+     "w": 1,
+     "sfx": "boom1_far"
+    }
+   ]
+  },
+  {
+   "t": "hold",
+   "dur": 7.5,
+   "shots": [
+    {
+     "k": "title",
+     "title": "TOO BIG TO JAIL",
+     "sub": "How cartel cash flowed through HSBC",
+     "sfx": {
+      "src": "boom_hit",
+      "vol": 0.6,
+      "at": 0.3
+     }
+    }
+   ],
+   "id": "title"
+  },
+  {
+   "t": "hold",
+   "id": "ch1",
+   "dur": 5.5,
+   "chapter": "The Fifth-Largest Bank",
+   "shots": [
+    {
+     "k": "card",
+     "kicker": "Chapter One",
+     "title": "The Fifth-Largest Bank",
+     "sfx": [
+      {
+       "src": "boom_hit",
+       "vol": 0.5,
+       "at": 0.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c101",
+   "text": "HSBC began in eighteen sixty-five as the Hongkong and Shanghai Banking Corporation. By twenty twelve it was run from a tower in London's Canary Wharf, with about sixty-nine hundred offices in more than eighty countries.",
+   "shots": [
+    {
+     "k": "split",
+     "img_split": "df_hsbc_tower",
+     "head": "HSBC Holdings plc · 2012",
+     "rows": [
+      {
+       "l": "Founded",
+       "vt": "1865 · Hong Kong"
+      },
+      {
+       "l": "Offices worldwide",
+       "v": 6900
+      },
+      {
+       "l": "Countries",
+       "vt": "80+"
+      }
+     ],
+     "w": 1,
+     "src2": "DOJ Statement of Facts, U.S. v. HSBC, Dec. 2012 · HSBC history"
+    },
+    {
+     "k": "map",
+     "cam": [
+      [
+       0,
+       30,
+       6
+      ],
+      [
+       -0.1,
+       45,
+       9
+      ]
+     ],
+     "w": 1,
+     "geo": "world",
+     "relief": false,
+     "kx": 0.8,
+     "pins": [
+      {
+       "ll": [
+        -0.02,
+        51.505
+       ],
+       "name": "London",
+       "sub": "HSBC Holdings",
+       "at": 0.15,
+       "red": true
+      },
+      {
+       "ll": [
+        114.16,
+        22.28
+       ],
+       "name": "Hong Kong",
+       "sub": "founded 1865",
+       "at": 0.3
+      },
+      {
+       "ll": [
+        -74.0,
+        40.71
+       ],
+       "name": "New York",
+       "at": 0.45
+      },
+      {
+       "ll": [
+        -99.13,
+        19.43
+       ],
+       "name": "Mexico City",
+       "at": 0.55
+      }
+     ],
+     "sfx": "whoosh"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c102",
+   "text": "In November two thousand two, it bought a Mexican bank called Bital, for about one point one billion dollars. Bital was the fifth-largest bank in Mexico. Fourteen hundred branches. Six million customers.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "df_hsbc_hear@230",
+     "kb": [
+      [
+       1.4,
+       0.5,
+       0.201
+      ],
+      [
+       1.65,
+       0.5,
+       0.224
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.409,
+        0.205,
+        0.538,
+        0.222
+       ],
+       "at": 0.12,
+       "d": 0.45
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "U.S. Senate · PSI hearing record and report, July 17, 2012"
+    },
+    {
+     "k": "split",
+     "img_split": "df_hsbc_reforma",
+     "head": "Bital → HSBC Mexico · 2002",
+     "rows": [
+      {
+       "l": "Price",
+       "v": 1100000000.0,
+       "fmt": {
+        "pre": "$",
+        "unit": "B"
+       }
+      },
+      {
+       "l": "Branches",
+       "v": 1400
+      },
+      {
+       "l": "Customers",
+       "vt": "6 million"
+      },
+      {
+       "l": "Rank in Mexico",
+       "vt": "5th largest"
+      }
+     ],
+     "w": 1,
+     "src2": "DOJ Statement of Facts, U.S. v. HSBC, Dec. 2012 · U.S. Senate PSI report, July 2012"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c104",
+   "text": "Before the deal closed, HSBC looked inside. Its head of compliance summed it up. There was no recognizable compliance or money laundering function in Bital at present. Fixing it, the bank thought, would take one to four years.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "df_hsbc_sof@11",
+     "kb": [
+      [
+       1.4,
+       0.5,
+       0.539
+      ],
+      [
+       1.65,
+       0.5,
+       0.561
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.525,
+        0.532,
+        0.886,
+        0.553
+       ],
+       "at": 0.12,
+       "d": 0.225
+      },
+      {
+       "r": [
+        0.11399999999999999,
+        0.549,
+        0.651,
+        0.57
+       ],
+       "at": 0.37,
+       "d": 0.225
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "DOJ · Statement of Facts (Attachment A to the DPA), Dec. 11, 2012"
+    },
+    {
+     "k": "timeline",
+     "items": [
+      [
+       "2002",
+       "\"one to four years\""
+      ],
+      [
+       "2006",
+       "still not fixed"
+      ],
+      [
+       "2010",
+       "still below group standard"
+      ]
+     ],
+     "focus": 2,
+     "w": 1
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c106",
+   "text": "Mexico was a hard place to run a clean bank. As early as two thousand, the State Department named it a jurisdiction of primary concern for money laundering. Drug money, its reports said, was the main source of funds laundered there.",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       -102,
+       23,
+       30
+      ],
+      [
+       -102,
+       24,
+       36
+      ]
+     ],
+     "w": 1,
+     "geo": "world",
+     "relief": false,
+     "kx": 0.8,
+     "hl": [
+      "Mexico"
+     ],
+     "pins": [
+      {
+       "ll": [
+        -99.13,
+        19.43
+       ],
+       "name": "Mexico City",
+       "at": 0.2
+      },
+      {
+       "ll": [
+        -107.39,
+        24.8
+       ],
+       "name": "Sinaloa",
+       "at": 0.35,
+       "red": true
+      }
+     ],
+     "sfx": "whoosh"
+    },
+    {
+     "k": "doc",
+     "img": "df_hsbc_sof@6",
+     "kb": [
+      [
+       1.4,
+       0.5,
+       0.584
+      ],
+      [
+       1.65,
+       0.5,
+       0.606
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.531,
+        0.569,
+        0.81,
+        0.59
+       ],
+       "at": 0.12,
+       "d": 0.15
+      },
+      {
+       "r": [
+        0.20199999999999999,
+        0.586,
+        0.869,
+        0.607
+       ],
+       "at": 0.287,
+       "d": 0.15
+      },
+      {
+       "r": [
+        0.20199999999999999,
+        0.603,
+        0.633,
+        0.624
+       ],
+       "at": 0.453,
+       "d": 0.15
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "DOJ · Statement of Facts (Attachment A to the DPA), Dec. 11, 2012"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c107",
+   "text": "The method was simple. Dollars from drug sales in American cities were smuggled south in bulk, deposited in Mexico, and sent back north. By courier. By armored car. By wire.",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       -99,
+       30,
+       22
+      ],
+      [
+       -97,
+       31,
+       24
+      ]
+     ],
+     "w": 1,
+     "geo": "world",
+     "relief": false,
+     "kx": 0.8,
+     "routes": [
+      {
+       "pts": [
+        [
+         -118.24,
+         34.05
+        ],
+        [
+         -106.45,
+         31.76
+        ],
+        [
+         -106.1,
+         28.6
+        ],
+        [
+         -107.39,
+         24.8
+        ]
+       ],
+       "at": 0.05,
+       "d": 0.35,
+       "red": true
+      },
+      {
+       "pts": [
+        [
+         -87.63,
+         41.88
+        ],
+        [
+         -95,
+         31
+        ],
+        [
+         -99.5,
+         27.5
+        ],
+        [
+         -99.13,
+         19.43
+        ]
+       ],
+       "at": 0.12,
+       "d": 0.35,
+       "red": true
+      },
+      {
+       "pts": [
+        [
+         -99.13,
+         19.43
+        ],
+        [
+         -99.3,
+         25.5
+        ],
+        [
+         -99.5,
+         27.5
+        ],
+        [
+         -84.39,
+         33.75
+        ],
+        [
+         -74.0,
+         40.71
+        ]
+       ],
+       "at": 0.55,
+       "d": 0.4
+      }
+     ],
+     "pins": [
+      {
+       "ll": [
+        -118.24,
+        34.05
+       ],
+       "name": "Los Angeles",
+       "at": 0.05,
+       "side": "l"
+      },
+      {
+       "ll": [
+        -87.63,
+        41.88
+       ],
+       "name": "Chicago",
+       "at": 0.1
+      },
+      {
+       "ll": [
+        -99.13,
+        19.43
+       ],
+       "name": "Mexico",
+       "at": 0.45,
+       "red": true
+      },
+      {
+       "ll": [
+        -74.0,
+        40.71
+       ],
+       "name": "back north",
+       "at": 0.85
+      }
+     ]
+    },
+    {
+     "k": "flow",
+     "head": "Where the cash went",
+     "nodes": [
+      {
+       "id": "c",
+       "l": "Drug cash",
+       "sub": "U.S. street sales",
+       "x": 0.0,
+       "y": 0.5,
+       "c": "red",
+       "at": 0.0
+      },
+      {
+       "id": "x",
+       "l": "Casas de cambio",
+       "sub": "exchange houses",
+       "x": 0.25,
+       "y": 0.2,
+       "at": 0.15
+      },
+      {
+       "id": "m",
+       "l": "HSBC Mexico",
+       "sub": "branch deposits",
+       "x": 0.45,
+       "y": 0.65,
+       "at": 0.25
+      },
+      {
+       "id": "u",
+       "l": "HSBC Bank USA",
+       "sub": "Banknotes, New York",
+       "x": 0.72,
+       "y": 0.35,
+       "at": 0.45
+      },
+      {
+       "id": "f",
+       "l": "U.S. system",
+       "sub": "Federal Reserve · wires",
+       "x": 1.0,
+       "y": 0.6,
+       "c": "grey",
+       "at": 0.65
+      }
+     ],
+     "edges": [
+      {
+       "a": "c",
+       "b": "x",
+       "v": 2,
+       "c": "red",
+       "at": 0.05
+      },
+      {
+       "a": "c",
+       "b": "m",
+       "v": 3,
+       "c": "red",
+       "at": 0.12
+      },
+      {
+       "a": "x",
+       "b": "m",
+       "v": 2,
+       "at": 0.22
+      },
+      {
+       "a": "m",
+       "b": "u",
+       "v": 7,
+       "l": "$7B · 2007–08",
+       "at": 0.35,
+       "d": 0.2
+      },
+      {
+       "a": "u",
+       "b": "f",
+       "v": 5,
+       "at": 0.6
+      }
+     ],
+     "src": "U.S. Senate PSI report, July 2012 · DOJ Statement of Facts, U.S. v. HSBC, Dec. 2012",
+     "w": 1.6,
+     "sfx": "whoosh"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c109",
+   "text": "HSBC Mexico had something else, too. A branch in the Cayman Islands.",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       -90,
+       21,
+       40
+      ],
+      [
+       -83,
+       20,
+       70
+      ]
+     ],
+     "w": 1,
+     "geo": "world",
+     "relief": false,
+     "kx": 0.8,
+     "pins": [
+      {
+       "ll": [
+        -81.38,
+        19.29
+       ],
+       "name": "Cayman Islands",
+       "sub": "HSBC Mexico branch",
+       "at": 0.35,
+       "red": true
+      },
+      {
+       "ll": [
+        -99.13,
+        19.43
+       ],
+       "name": "Mexico City",
+       "at": 0.1,
+       "side": "l"
+      }
+     ],
+     "sfx": "whoosh"
+    }
+   ],
+   "tail": 0.4
+  },
+  {
+   "t": "vo",
+   "id": "c110",
+   "text": "Mexican law barred most people from holding U.S. dollar accounts at home. Offshore, they could. So HSBC Mexico offered dollar accounts in the Caymans, from a branch with no office there. Every account was run from Mexico.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "df_hsbc_cayman",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.15,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "loc": "George Town, Grand Cayman"
+    },
+    {
+     "k": "doc",
+     "img": "df_hsbc_sof@12",
+     "kb": [
+      [
+       1.4,
+       0.5,
+       0.275
+      ],
+      [
+       1.65,
+       0.5,
+       0.297
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.455,
+        0.277,
+        0.851,
+        0.298
+       ],
+       "at": 0.12,
+       "d": 0.45
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "DOJ · Statement of Facts (Attachment A to the DPA), Dec. 11, 2012"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c111",
+   "text": "In January twenty oh six, an internal audit looked at those accounts. More than half were missing basic information about the customer. Fifteen percent had none at all.",
+   "shots": [
+    {
+     "k": "dots",
+     "head": "Cayman U.S. dollar accounts · internal audit, Jan. 2006",
+     "n": 100,
+     "k_": 15,
+     "label": "of audited accounts had no know-your-customer documents at all. Over 50% lacked proper KYC.",
+     "src": "DOJ Statement of Facts, U.S. v. HSBC, Dec. 2012",
+     "w": 1,
+     "sfx": "tick",
+     "big": "15%",
+     "cols": 10,
+     "cell": 44
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c112",
+   "text": "There were about fifteen hundred of them then. Over the next two years, nothing was done to fix them. By twenty oh eight there were thirty-five thousand.",
+   "shots": [
+    {
+     "k": "compare",
+     "head": "Cayman U.S. dollar accounts at HSBC Mexico",
+     "a": {
+      "l": "January 2006",
+      "v": 1500
+     },
+     "b": {
+      "l": "2008",
+      "v": 35000,
+      "c": "amber"
+     },
+     "src": "DOJ Statement of Facts, U.S. v. HSBC, Dec. 2012",
+     "fmt": {},
+     "w": 1,
+     "sfx": "tick",
+     "verdict": "×23 IN TWO YEARS"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c113",
+   "text": "At its peak, the Senate found, the branch held nearly fifty thousand client accounts, with two point one billion dollars in them. One HSBC Mexico compliance officer described the massive misuse of these accounts by organized crime.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "df_hsbc_hear@231",
+     "kb": [
+      [
+       1.4,
+       0.5,
+       0.555
+      ],
+      [
+       1.65,
+       0.5,
+       0.577
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.607,
+        0.552,
+        0.697,
+        0.57
+       ],
+       "at": 0.12,
+       "d": 0.225
+      },
+      {
+       "r": [
+        0.288,
+        0.565,
+        0.558,
+        0.583
+       ],
+       "at": 0.37,
+       "d": 0.225
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "U.S. Senate · PSI hearing record and report, July 17, 2012"
+    },
+    {
+     "k": "quote",
+     "text": "...the massive misuse of [the HSBC Mexico Cayman Islands U.S. dollar accounts] by organized crime.",
+     "who": "HSBC Mexico compliance officer · as quoted in the DOJ Statement of Facts",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c115",
+   "text": "All of this was reported up, to London. It was not reported across. HSBC Mexico never told its sister bank in the United States.",
+   "shots": [
+    {
+     "k": "flow",
+     "head": "How information moved inside HSBC",
+     "nodes": [
+      {
+       "id": "g",
+       "l": "HSBC Group",
+       "sub": "London",
+       "x": 0.5,
+       "y": 0.0,
+       "at": 0.0
+      },
+      {
+       "id": "m",
+       "l": "HSBC Mexico",
+       "sub": "AML problems",
+       "x": 0.08,
+       "y": 0.9,
+       "c": "red",
+       "at": 0.15
+      },
+      {
+       "id": "n",
+       "l": "HSBC North America",
+       "x": 0.85,
+       "y": 0.45,
+       "c": "grey",
+       "at": 0.3
+      },
+      {
+       "id": "u",
+       "l": "HSBC Bank USA",
+       "sub": "took the dollars",
+       "x": 0.85,
+       "y": 1.0,
+       "at": 0.4
+      }
+     ],
+     "edges": [
+      {
+       "a": "m",
+       "b": "g",
+       "v": 3,
+       "l": "reported up",
+       "at": 0.2
+      },
+      {
+       "a": "g",
+       "b": "n",
+       "v": 1,
+       "c": "grey",
+       "at": 0.35,
+       "dots": false
+      },
+      {
+       "a": "n",
+       "b": "u",
+       "v": 1,
+       "c": "grey",
+       "at": 0.45,
+       "dots": false
+      },
+      {
+       "a": "m",
+       "b": "u",
+       "v": 6,
+       "l": "$ cash + wires",
+       "c": "red",
+       "at": 0.55
+      }
+     ],
+     "src": "DOJ Statement of Facts, U.S. v. HSBC, Dec. 2012",
+     "w": 1.4,
+     "sfx": "whoosh"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c116",
+   "text": "The group's head of compliance later explained why, in words prosecutors quoted. HSBC did not air the dirty linen of one affiliate with another. We go in and fix the problems.",
+   "shots": [
+    {
+     "k": "quote",
+     "text": "[HSBC does not] air the dirty linen of one affiliate with another . . . we go in and fix the problems.",
+     "who": "HSBC Group head of compliance · as quoted in the DOJ Statement of Facts",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c117",
+   "text": "So the American bank took HSBC Mexico's dollars without knowing any of it. And it had its own list of who to worry about. Mexico was at the very bottom.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "df_hsbc_452b",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.45
+      ],
+      [
+       1.18,
+       0.5,
+       0.35
+      ]
+     ],
+     "w": 1
+    }
+   ],
+   "tail": 1.2
+  },
+  {
+   "t": "hold",
+   "id": "ch2",
+   "dur": 5.5,
+   "chapter": "Standard Risk",
+   "shots": [
+    {
+     "k": "card",
+     "kicker": "Chapter Two",
+     "title": "Standard Risk",
+     "sfx": [
+      {
+       "src": "boom_hit",
+       "vol": 0.5,
+       "at": 0.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c201",
+   "text": "HSBC Bank USA, with its main office in New York, was supposed to watch the wires that came in from abroad. It used software called CAMP, the Customer Account Monitoring Program.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "df_hsbc_sof@5",
+     "kb": [
+      [
+       1.4,
+       0.5,
+       0.702
+      ],
+      [
+       1.65,
+       0.5,
+       0.724
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.243,
+        0.703,
+        0.663,
+        0.724
+       ],
+       "at": 0.12,
+       "d": 0.45
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "DOJ · Statement of Facts (Attachment A to the DPA), Dec. 11, 2012"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c202",
+   "text": "CAMP sorted every country into four boxes, from lowest risk to highest. Standard. Medium. Cautionary. High. Wires from customers in standard and medium countries were not run through automated monitoring, unless the customer itself was rated high risk.",
+   "shots": [
+    {
+     "k": "tx",
+     "head": "HSBC Bank USA · country risk categories, 2006–2009",
+     "cols": [
+      "Category",
+      "Risk",
+      "Automated wire monitoring"
+     ],
+     "rows": [
+      [
+       "STANDARD",
+       "lowest",
+       "NOT MONITORED"
+      ],
+      [
+       "MEDIUM",
+       "low",
+       "NOT MONITORED"
+      ],
+      [
+       "CAUTIONARY",
+       "elevated",
+       "MONITORED"
+      ],
+      [
+       "HIGH",
+       "highest",
+       "MONITORED"
+      ]
+     ],
+     "src": "DOJ Statement of Facts, U.S. v. HSBC, Dec. 2012",
+     "w": 1.3,
+     "sfx": "tick",
+     "widths": [
+      1.2,
+      1,
+      1.4
+     ],
+     "hi": 0
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c203",
+   "text": "From at least twenty oh six to twenty oh nine, the bank rated Mexico standard. Its lowest risk category.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "df_hsbc_sof@8",
+     "kb": [
+      [
+       1.4,
+       0.5,
+       0.205
+      ],
+      [
+       1.65,
+       0.5,
+       0.227
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.184,
+        0.198,
+        0.851,
+        0.219
+       ],
+       "at": 0.12,
+       "d": 0.225
+      },
+      {
+       "r": [
+        0.11399999999999999,
+        0.215,
+        0.322,
+        0.23600000000000002
+       ],
+       "at": 0.37,
+       "d": 0.225
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "DOJ · Statement of Facts (Attachment A to the DPA), Dec. 11, 2012"
+    },
+    {
+     "k": "type",
+     "lines": [
+      "MEXICO",
+      "\"STANDARD\" RISK"
+     ],
+     "w": 1,
+     "sfx": "boom1_far"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c204",
+   "text": "That one setting had a price. From twenty oh six until May twenty oh nine, more than three hundred and sixteen thousand transfers from HSBC Mexico, worth more than six hundred and seventy billion dollars, were left out of monitoring.",
+   "shots": [
+    {
+     "k": "counter",
+     "to": 670000000000.0,
+     "from": 0,
+     "label": "in wire transfers from HSBC Mexico excluded from monitoring, 2006 – May 2009",
+     "src": "DOJ Statement of Facts, U.S. v. HSBC, Dec. 2012",
+     "fmt": {
+      "pre": "$",
+      "unit": "B",
+      "dec": 0
+     },
+     "w": 1,
+     "sfx": "tick",
+     "per": "316,000+ TRANSACTIONS",
+     "kicker": "Never reviewed"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c205",
+   "text": "Across the whole bank it was bigger still. In those four years HSBC USA processed more than three hundred trillion dollars in wires. More than two hundred trillion came from standard or medium risk countries, and was never reviewed by CAMP.",
+   "shots": [
+    {
+     "k": "bars",
+     "head": "Wire transfers at HSBC Bank USA, 2006–2009",
+     "rows": [
+      {
+       "l": "All wires processed",
+       "v": 300000000000000.0,
+       "vt": "$300 trillion+"
+      },
+      {
+       "l": "Not reviewed in CAMP",
+       "v": 200000000000000.0,
+       "c": "red",
+       "vt": "$200 trillion+"
+      },
+      {
+       "l": "From HSBC Mexico alone",
+       "v": 670000000000.0,
+       "hi": true,
+       "vt": "$670 billion+"
+      }
+     ],
+     "src": "DOJ Statement of Facts, U.S. v. HSBC, Dec. 2012",
+     "fmt": {},
+     "w": 1,
+     "sfx": "tick",
+     "log": true,
+     "note": "LOG SCALE"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c206",
+   "text": "And the warnings were public. A Treasury advisory on Mexican bulk cash in twenty oh six. Cases against exchange houses with accounts at HSBC Mexico. And in twenty oh eight, an investigation of another American bank, Wachovia, over Mexican exchange-house money. Mexico stayed standard.",
+   "shots": [
+    {
+     "k": "timeline",
+     "items": [
+      [
+       "2000",
+       "Mexico: \"primary concern\""
+      ],
+      [
+       "2006",
+       "FinCEN bulk-cash advisory"
+      ],
+      [
+       "2007–08",
+       "exchange-house cases"
+      ],
+      [
+       "2008",
+       "Wachovia probe public"
+      ]
+     ],
+     "focus": 3,
+     "w": 1
+    },
+    {
+     "k": "doc",
+     "img": "df_hsbc_sof@7",
+     "kb": [
+      [
+       1.4,
+       0.5,
+       0.275
+      ],
+      [
+       1.65,
+       0.5,
+       0.297
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.20199999999999999,
+        0.277,
+        0.869,
+        0.298
+       ],
+       "at": 0.12,
+       "d": 0.45
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "DOJ · Statement of Facts (Attachment A to the DPA), Dec. 11, 2012"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c208",
+   "text": "Then there was the cash itself. Inside HSBC USA was a business called Banknotes. It traded paper currency in bulk, about sixty percent of the world market, for central banks, big banks, and Mexican exchange houses.",
+   "shots": [
+    {
+     "k": "split",
+     "img_split": "df_hsbc_cash2",
+     "head": "HSBC Bank USA · Banknotes",
+     "rows": [
+      {
+       "l": "Share of global physical-currency trade",
+       "v": 60,
+       "fmt": {
+        "post": "%"
+       }
+      },
+      {
+       "l": "Operations centers",
+       "vt": "New York · London · Hong Kong · Singapore"
+      },
+      {
+       "l": "Customers",
+       "vt": "≈ 500–600"
+      }
+     ],
+     "w": 1,
+     "src2": "DOJ Statement of Facts, U.S. v. HSBC, Dec. 2012"
+    },
+    {
+     "k": "doc",
+     "img": "df_hsbc_sof@8",
+     "kb": [
+      [
+       1.4,
+       0.5,
+       0.495
+      ],
+      [
+       1.65,
+       0.5,
+       0.517
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.525,
+        0.488,
+        0.874,
+        0.509
+       ],
+       "at": 0.12,
+       "d": 0.225
+      },
+      {
+       "r": [
+        0.11399999999999999,
+        0.505,
+        0.451,
+        0.526
+       ],
+       "at": 0.37,
+       "d": 0.225
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "DOJ · Statement of Facts (Attachment A to the DPA), Dec. 11, 2012"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c210",
+   "text": "Cash is about the riskiest thing a bank can touch. Yet from twenty oh six to twenty oh nine, compliance for this whole business was one officer. At times, two. With no automated system, they were responsible for the transactions of about five hundred to six hundred customers.",
+   "shots": [
+    {
+     "k": "dots",
+     "head": "Banknotes AML compliance, 2006–2009",
+     "n": 600,
+     "k_": 1,
+     "label": "compliance officer (at times two), reviewing by hand the transactions of ≈500–600 Banknotes customers",
+     "src": "DOJ Statement of Facts, U.S. v. HSBC, Dec. 2012",
+     "w": 1,
+     "sfx": "tick",
+     "big": "1",
+     "c": "amber",
+     "cols": 30,
+     "cell": 16
+    }
+   ],
+   "w": 1.3
+  },
+  {
+   "t": "vo",
+   "id": "c211",
+   "text": "In April twenty oh six, the Treasury's financial crimes unit, FinCEN, warned of a dramatic increase in drug cash smuggled from the United States into Mexico, and then returned. The warning went to everyone at Banknotes who dealt with Mexico.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "df_hsbc_sof@9",
+     "kb": [
+      [
+       1.4,
+       0.5,
+       0.342
+      ],
+      [
+       1.65,
+       0.5,
+       0.364
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.631,
+        0.327,
+        0.769,
+        0.348
+       ],
+       "at": 0.12,
+       "d": 0.15
+      },
+      {
+       "r": [
+        0.23099999999999998,
+        0.344,
+        0.698,
+        0.365
+       ],
+       "at": 0.287,
+       "d": 0.15
+      },
+      {
+       "r": [
+        0.23099999999999998,
+        0.361,
+        0.333,
+        0.382
+       ],
+       "at": 0.453,
+       "d": 0.15
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "DOJ · Statement of Facts (Attachment A to the DPA), Dec. 11, 2012"
+    },
+    {
+     "k": "quote",
+     "text": "U.S. law enforcement has observed a dramatic increase in the smuggling of bulk cash proceeds from the sale of narcotics ... from the United States into Mexico.",
+     "who": "FinCEN advisory FIN-2006-A003, April 28, 2006",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c212",
+   "text": "A few weeks later, in July twenty oh six, Banknotes stopped its regular monthly monitoring of HSBC's own affiliates. Including HSBC Mexico. It did not resume for three years.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "df_hsbc_sof@9",
+     "kb": [
+      [
+       1.4,
+       0.5,
+       0.613
+      ],
+      [
+       1.65,
+       0.5,
+       0.635
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.22,
+        0.606,
+        0.792,
+        0.627
+       ],
+       "at": 0.12,
+       "d": 0.225
+      },
+      {
+       "r": [
+        0.11399999999999999,
+        0.623,
+        0.569,
+        0.644
+       ],
+       "at": 0.37,
+       "d": 0.225
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "DOJ · Statement of Facts (Attachment A to the DPA), Dec. 11, 2012"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c213",
+   "text": "At that moment, Banknotes was buying about seven billion dollars in U.S. cash out of Mexico every year. Nearly half of it came from HSBC Mexico.",
+   "shots": [
+    {
+     "k": "squares",
+     "head": "U.S. cash bought from Mexico by Banknotes, per year (c. 2006)",
+     "items": [
+      {
+       "l": "All Mexican suppliers",
+       "v": 7000000000.0,
+       "c": "grey",
+       "vt": "≈ $7 billion"
+      },
+      {
+       "l": "HSBC Mexico · \"nearly half\"",
+       "v": 3400000000.0,
+       "vt": "≈ $3.4 billion"
+      }
+     ],
+     "src": "DOJ Statement of Facts, U.S. v. HSBC, Dec. 2012",
+     "fmt": {},
+     "w": 1,
+     "sfx": "tick",
+     "note": "HALF IS AN ESTIMATE FROM \"NEARLY HALF\""
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c215",
+   "text": "Part of the reason was money. In twenty oh seven, senior executives told the compliance department to freeze its staffing, to cut costs and raise returns.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "df_hsbc_sof@10",
+     "kb": [
+      [
+       1.4,
+       0.5,
+       0.252
+      ],
+      [
+       1.65,
+       0.5,
+       0.274
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.502,
+        0.244,
+        0.863,
+        0.265
+       ],
+       "at": 0.12,
+       "d": 0.225
+      },
+      {
+       "r": [
+        0.11399999999999999,
+        0.262,
+        0.145,
+        0.28300000000000003
+       ],
+       "at": 0.37,
+       "d": 0.225
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "DOJ · Statement of Facts (Attachment A to the DPA), Dec. 11, 2012"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c217",
+   "text": "By March twenty oh eight, an internal review found four employees reviewing thirteen to fifteen thousand suspicious wire alerts every month. After the scandal, the same work took about four hundred and thirty.",
+   "shots": [
+    {
+     "k": "compare",
+     "head": "People reviewing suspicious wire alerts at HSBC Bank USA",
+     "a": {
+      "l": "March 2008",
+      "v": 4,
+      "sub": "13,000–15,000 alerts a month"
+     },
+     "b": {
+      "l": "2012, after remediation",
+      "v": 430,
+      "c": "amber",
+      "sub": "approx."
+     },
+     "src": "DOJ Statement of Facts, U.S. v. HSBC, Dec. 2012",
+     "fmt": {},
+     "w": 1,
+     "sfx": "tick",
+     "verdict": "4 vs. 430"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c218",
+   "text": "An employee warned that compliance was in the midst of a staffing crisis. By October twenty oh nine, a senior compliance executive wrote that anti-money laundering had gone down the hole in the past eighteen months.",
+   "shots": [
+    {
+     "k": "quote",
+     "text": "AML has gone down the hole in the past 18 months.",
+     "who": "Senior HSBC Bank USA compliance executive, Oct. 2009 · as quoted in the DOJ Statement of Facts",
+     "w": 1
+    },
+    {
+     "k": "doc",
+     "img": "df_hsbc_sof@11",
+     "kb": [
+      [
+       1.4,
+       0.5,
+       0.267
+      ],
+      [
+       1.65,
+       0.5,
+       0.289
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.831,
+        0.259,
+        0.886,
+        0.281
+       ],
+       "at": 0.12,
+       "d": 0.225
+      },
+      {
+       "r": [
+        0.11399999999999999,
+        0.277,
+        0.639,
+        0.298
+       ],
+       "at": 0.37,
+       "d": 0.225
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "DOJ · Statement of Facts (Attachment A to the DPA), Dec. 11, 2012"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c219",
+   "text": "In Mexico, meanwhile, the dollars kept piling up. And a large share of them came from one city.",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       -102,
+       24,
+       36
+      ],
+      [
+       -107.39,
+       24.8,
+       260
+      ]
+     ],
+     "w": 1,
+     "geo": "world",
+     "relief": false,
+     "kx": 0.8,
+     "pins": [
+      {
+       "ll": [
+        -107.39,
+        24.8
+       ],
+       "name": "Culiacán",
+       "sub": "Sinaloa",
+       "at": 0.55,
+       "red": true
+      }
+     ],
+     "sfx": "whoosh"
+    }
+   ],
+   "tail": 1.2
+  },
+  {
+   "t": "hold",
+   "id": "ch3",
+   "dur": 5.5,
+   "chapter": "Seven Billion in Cash",
+   "shots": [
+    {
+     "k": "card",
+     "kicker": "Chapter Three",
+     "title": "Seven Billion in Cash",
+     "sfx": [
+      {
+       "src": "boom_hit",
+       "vol": 0.5,
+       "at": 0.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c301",
+   "text": "Culiacán is the capital of the state of Sinaloa, on Mexico's Pacific side. The Justice Department's statement of facts describes it in one line. Culiacán is home to the Sinaloa drug cartel.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "df_hsbc_culiacan",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.16,
+       0.55,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "loc": "Culiacán, Sinaloa"
+    },
+    {
+     "k": "doc",
+     "img": "df_hsbc_sof@14",
+     "kb": [
+      [
+       1.4,
+       0.5,
+       0.308
+      ],
+      [
+       1.65,
+       0.5,
+       0.331
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.11399999999999999,
+        0.31,
+        0.627,
+        0.331
+       ],
+       "at": 0.12,
+       "d": 0.45
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "DOJ · Statement of Facts (Attachment A to the DPA), Dec. 11, 2012"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c302",
+   "text": "From twenty oh six to twenty oh eight, HSBC Mexico sent more than one point one billion dollars in physical U.S. cash from Sinaloa state alone to its sister bank in the United States.",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       -100,
+       28,
+       22
+      ],
+      [
+       -92,
+       31,
+       25
+      ]
+     ],
+     "w": 1,
+     "geo": "world",
+     "relief": false,
+     "kx": 0.8,
+     "pins": [
+      {
+       "ll": [
+        -107.39,
+        24.8
+       ],
+       "name": "Sinaloa",
+       "sub": "$1.1B+ · 2006–08",
+       "at": 0.1,
+       "red": true,
+       "side": "l"
+      },
+      {
+       "ll": [
+        -74.0,
+        40.71
+       ],
+       "name": "HSBC Bank USA",
+       "sub": "New York",
+       "at": 0.65
+      }
+     ],
+     "routes": [
+      {
+       "pts": [
+        [
+         -107.39,
+         24.8
+        ],
+        [
+         -104.5,
+         23.0
+        ],
+        [
+         -99.13,
+         19.43
+        ],
+        [
+         -99.4,
+         27.6
+        ],
+        [
+         -90,
+         36
+        ],
+        [
+         -74.0,
+         40.71
+        ]
+       ],
+       "at": 0.15,
+       "d": 0.55,
+       "red": true
+      }
+     ],
+     "sfx": "whoosh"
+    },
+    {
+     "k": "doc",
+     "img": "df_hsbc_sof@14",
+     "kb": [
+      [
+       1.4,
+       0.5,
+       0.471
+      ],
+      [
+       1.65,
+       0.5,
+       0.493
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.419,
+        0.464,
+        0.886,
+        0.485
+       ],
+       "at": 0.12,
+       "d": 0.225
+      },
+      {
+       "r": [
+        0.11399999999999999,
+        0.481,
+        0.486,
+        0.502
+       ],
+       "at": 0.37,
+       "d": 0.225
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "DOJ · Statement of Facts (Attachment A to the DPA), Dec. 11, 2012"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c303",
+   "text": "In twenty oh seven, HSBC's own emails described a massive money laundering scheme run by staff at several Sinaloa branches. The accounts were closed. The staff were let go. The branches kept taking dollars.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "df_hsbc_sof@14",
+     "kb": [
+      [
+       1.4,
+       0.5,
+       0.377
+      ],
+      [
+       1.65,
+       0.5,
+       0.399
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.184,
+        0.378,
+        0.557,
+        0.399
+       ],
+       "at": 0.12,
+       "d": 0.45
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "DOJ · Statement of Facts (Attachment A to the DPA), Dec. 11, 2012"
+    },
+    {
+     "k": "photo",
+     "img": "df_hsbc_culiacan2",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.45
+      ],
+      [
+       1.14,
+       0.5,
+       0.4
+      ]
+     ],
+     "w": 1
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c305",
+   "text": "Investigators call it the Black Market Peso Exchange. Cartels sell drugs in the United States for dollars. Colombian cartels want pesos at home. So a middleman, a peso broker, buys their dollars at a discount, and pays them in pesos that belong to businessmen in Colombia.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "df_hsbc_cash4",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "label": "Representative footage"
+    },
+    {
+     "k": "flow",
+     "head": "The Black Market Peso Exchange",
+     "nodes": [
+      {
+       "id": "d",
+       "l": "Drug dollars",
+       "sub": "U.S. cities",
+       "x": 0.0,
+       "y": 0.15,
+       "c": "red",
+       "at": 0.0
+      },
+      {
+       "id": "b",
+       "l": "Peso broker",
+       "sub": "buys at a discount",
+       "x": 0.3,
+       "y": 0.15,
+       "at": 0.15
+      },
+      {
+       "id": "m",
+       "l": "HSBC Mexico",
+       "sub": "cash deposits",
+       "x": 0.55,
+       "y": 0.55,
+       "at": 0.3
+      },
+      {
+       "id": "e",
+       "l": "U.S. exporters",
+       "sub": "New York and others",
+       "x": 0.82,
+       "y": 0.15,
+       "at": 0.5
+      },
+      {
+       "id": "u",
+       "l": "HSBC Bank USA",
+       "sub": "Banknotes",
+       "x": 0.82,
+       "y": 0.95,
+       "at": 0.55
+      },
+      {
+       "id": "k",
+       "l": "Colombia",
+       "sub": "goods sold for pesos",
+       "x": 0.2,
+       "y": 0.95,
+       "c": "grey",
+       "at": 0.75
+      }
+     ],
+     "edges": [
+      {
+       "a": "d",
+       "b": "b",
+       "v": 3,
+       "c": "red",
+       "at": 0.05
+      },
+      {
+       "a": "b",
+       "b": "m",
+       "v": 4,
+       "l": "smuggled south",
+       "c": "red",
+       "at": 0.2
+      },
+      {
+       "a": "m",
+       "b": "e",
+       "v": 3,
+       "l": "wires",
+       "at": 0.4
+      },
+      {
+       "a": "m",
+       "b": "u",
+       "v": 4,
+       "l": "bulk cash",
+       "at": 0.48
+      },
+      {
+       "a": "e",
+       "b": "k",
+       "v": 2,
+       "c": "grey",
+       "l": "goods",
+       "at": 0.65
+      }
+     ],
+     "src": "DOJ Statement of Facts, U.S. v. HSBC, Dec. 2012",
+     "w": 2.0,
+     "sfx": "whoosh"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c306",
+   "text": "The broker has the cash smuggled into Mexico and deposited. Then wires the dollars to exporters in New York and other American cities, to pay for goods. The goods are shipped to Colombia and sold for pesos. Everyone gets paid. The drug money has become a stack of invoices.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "df_hsbc_sof@17",
+     "kb": [
+      [
+       1.4,
+       0.5,
+       0.339
+      ],
+      [
+       1.65,
+       0.5,
+       0.361
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.23099999999999998,
+        0.331,
+        0.886,
+        0.353
+       ],
+       "at": 0.12,
+       "d": 0.225
+      },
+      {
+       "r": [
+        0.11399999999999999,
+        0.349,
+        0.616,
+        0.37
+       ],
+       "at": 0.37,
+       "d": 0.225
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "DOJ · Statement of Facts (Attachment A to the DPA), Dec. 11, 2012"
+    },
+    {
+     "k": "map",
+     "cam": [
+      [
+       -88,
+       22,
+       13
+      ],
+      [
+       -86,
+       22,
+       15
+      ]
+     ],
+     "w": 1,
+     "geo": "world",
+     "relief": false,
+     "kx": 0.8,
+     "pins": [
+      {
+       "ll": [
+        -74.0,
+        40.71
+       ],
+       "name": "New York",
+       "sub": "exporters",
+       "at": 0.3
+      },
+      {
+       "ll": [
+        -99.13,
+        19.43
+       ],
+       "name": "Mexico",
+       "at": 0.1,
+       "side": "l"
+      },
+      {
+       "ll": [
+        -74.07,
+        4.71
+       ],
+       "name": "Colombia",
+       "sub": "goods sold for pesos",
+       "at": 0.6,
+       "red": true
+      }
+     ],
+     "routes": [
+      {
+       "pts": [
+        [
+         -99.13,
+         19.43
+        ],
+        [
+         -90,
+         30
+        ],
+        [
+         -74.0,
+         40.71
+        ]
+       ],
+       "at": 0.15,
+       "d": 0.3
+      },
+      {
+       "pts": [
+        [
+         -74.0,
+         40.71
+        ],
+        [
+         -72,
+         20
+        ],
+        [
+         -74.07,
+         4.71
+        ]
+       ],
+       "at": 0.5,
+       "d": 0.35,
+       "red": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c307",
+   "text": "In twenty oh eight, a federal task force in New York called El Dorado began tracing those wires. It found traffickers depositing hundreds of thousands of dollars in cash every day into HSBC Mexico accounts. In boxes built to fit the teller windows.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "df_hsbc_sof@17",
+     "kb": [
+      [
+       1.4,
+       0.5,
+       0.192
+      ],
+      [
+       1.65,
+       0.5,
+       0.214
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.714,
+        0.176,
+        0.78,
+        0.197
+       ],
+       "at": 0.12,
+       "d": 0.15
+      },
+      {
+       "r": [
+        0.11399999999999999,
+        0.193,
+        0.874,
+        0.215
+       ],
+       "at": 0.287,
+       "d": 0.15
+      },
+      {
+       "r": [
+        0.11399999999999999,
+        0.211,
+        0.745,
+        0.232
+       ],
+       "at": 0.453,
+       "d": 0.15
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "DOJ · Statement of Facts (Attachment A to the DPA), Dec. 11, 2012"
+    },
+    {
+     "k": "photo",
+     "img": "df_hsbc_cash1",
+     "kb": [
+      [
+       1.25,
+       0.45,
+       0.5
+      ],
+      [
+       1.4,
+       0.45,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "label": "Representative footage",
+     "grade": "cool"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c308",
+   "text": "Because of its lax controls, the investigation found, HSBC Mexico was the preferred financial institution for drug cartels and money launderers.",
+   "shots": [
+    {
+     "k": "quote",
+     "text": "...because of its lax AML controls, HSBC Mexico was the preferred financial institution for drug cartels and money launderers.",
+     "who": "DOJ Statement of Facts, Dec. 2012 (¶ 51)",
+     "w": 1
+    }
+   ],
+   "tail": 0.6
+  },
+  {
+   "t": "vo",
+   "id": "c309",
+   "text": "The volumes told the same story. From twenty oh four to twenty oh seven, HSBC Mexico sent more than three billion dollars a year north through Banknotes. In twenty oh eight, more than four billion.",
+   "shots": [
+    {
+     "k": "line",
+     "head": "HSBC Mexico U.S.-dollar cash exports to HSBC Bank USA",
+     "series": [
+      {
+       "name": "HSBC Mexico",
+       "pts": [
+        [
+         2004,
+         3000000000.0
+        ],
+        [
+         2005,
+         3000000000.0
+        ],
+        [
+         2006,
+         3000000000.0
+        ],
+        [
+         2007,
+         3000000000.0
+        ],
+        [
+         2008,
+         4100000000.0
+        ]
+       ],
+       "c": "amber",
+       "area": true
+      }
+     ],
+     "src": "DOJ Statement of Facts, U.S. v. HSBC, Dec. 2012 · U.S. Senate PSI report, July 2012",
+     "fmt": {
+      "pre": "$",
+      "unit": "B"
+     },
+     "w": 1,
+     "sfx": "whoosh",
+     "ymin": 0,
+     "ymax": 4600000000.0,
+     "xticks": [
+      2004,
+      2005,
+      2006,
+      2007,
+      2008
+     ],
+     "marks": [
+      {
+       "x": 2007.85,
+       "text": "Nov. 2007 · central bank asks why",
+       "c": "red",
+       "left": true
+      }
+     ],
+     "sub": "2004–2007: \"over $3 billion\" per year (minimum shown)"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c310",
+   "text": "And it was out of all proportion to the bank's size. From January to September of twenty oh eight, HSBC Mexico repatriated three billion dollars. Thirty-six percent of the whole market. Banamex, the biggest bank in Mexico, sent one point three billion. Seventeen percent.",
+   "shots": [
+    {
+     "k": "bars",
+     "head": "Share of U.S. dollars repatriated by Mexican banks · Jan.–Sept. 2008",
+     "rows": [
+      {
+       "l": "HSBC Mexico · 5th-largest bank",
+       "v": 36,
+       "hi": true,
+       "vt": "36%  ·  $3.0B"
+      },
+      {
+       "l": "Banamex · largest bank",
+       "v": 17,
+       "vt": "17%  ·  $1.3B"
+      },
+      {
+       "l": "All other banks",
+       "v": 47,
+       "c": "grey",
+       "vt": "47% (remainder)"
+      }
+     ],
+     "src": "U.S. Senate PSI report, July 2012 · HSBC email, Exhibit",
+     "fmt": {
+      "post": "%"
+     },
+     "w": 1,
+     "sfx": "tick"
+    },
+    {
+     "k": "doc",
+     "img": "df_hsbc_hear@315",
+     "kb": [
+      [
+       1.4,
+       0.5,
+       0.401
+      ],
+      [
+       1.65,
+       0.5,
+       0.423
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.37,
+        0.398,
+        0.709,
+        0.416
+       ],
+       "at": 0.12,
+       "d": 0.225
+      },
+      {
+       "r": [
+        0.287,
+        0.411,
+        0.482,
+        0.429
+       ],
+       "at": 0.37,
+       "d": 0.225
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "U.S. Senate · PSI hearing record and report, July 17, 2012"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c311",
+   "text": "The fifth-largest bank in the country was moving more than twice as many dollars as the largest.",
+   "shots": [
+    {
+     "k": "squares",
+     "head": "U.S. dollars repatriated · Jan.–Sept. 2008",
+     "items": [
+      {
+       "l": "Banamex · largest bank in Mexico",
+       "v": 1300000000.0,
+       "c": "grey"
+      },
+      {
+       "l": "HSBC Mexico · fifth-largest",
+       "v": 3000000000.0
+      }
+     ],
+     "src": "U.S. Senate PSI report, July 2012",
+     "fmt": {
+      "pre": "$",
+      "unit": "B"
+     },
+     "w": 1,
+     "sfx": "tick"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c312",
+   "text": "The money was concentrated, too. In January twenty oh eight, three hundred and twelve customers accounted for about thirty-two percent of all the physical dollars deposited at the bank.",
+   "shots": [
+    {
+     "k": "dots",
+     "head": "HSBC Mexico physical U.S.-dollar deposits · January 2008",
+     "n": 100,
+     "k_": 32,
+     "label": "of all physical dollar deposits came from just 312 customers",
+     "src": "DOJ Statement of Facts, U.S. v. HSBC, Dec. 2012",
+     "w": 1,
+     "sfx": "tick",
+     "big": "32%",
+     "cols": 10,
+     "cell": 44
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c313",
+   "text": "Mexico noticed. In November twenty oh seven, the central bank, Banco de México, asked HSBC Mexico why its dollar exports were so much larger than its market share would suggest.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "df_hsbc_banxico",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.15,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "loc": "Banco de México · Mexico City"
+    },
+    {
+     "k": "doc",
+     "img": "df_hsbc_sof@13",
+     "kb": [
+      [
+       1.4,
+       0.5,
+       0.661
+      ],
+      [
+       1.65,
+       0.5,
+       0.683
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.267,
+        0.653,
+        0.851,
+        0.675
+       ],
+       "at": 0.12,
+       "d": 0.225
+      },
+      {
+       "r": [
+        0.11399999999999999,
+        0.671,
+        0.20400000000000001,
+        0.692
+       ],
+       "at": 0.37,
+       "d": 0.225
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "DOJ · Statement of Facts (Attachment A to the DPA), Dec. 11, 2012"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c314",
+   "text": "In February twenty oh eight, the head of HSBC Mexico was called in by the national banking regulator and the financial intelligence unit. Law enforcement in both countries, he was told, feared the dollars were drug money.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "df_hsbc_sof@13",
+     "kb": [
+      [
+       1.4,
+       0.5,
+       0.788
+      ],
+      [
+       1.65,
+       0.5,
+       0.81
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.631,
+        0.807,
+        0.886,
+        0.828
+       ],
+       "at": 0.12,
+       "d": 0.225
+      },
+      {
+       "r": [
+        0.11399999999999999,
+        0.824,
+        0.357,
+        0.845
+       ],
+       "at": 0.37,
+       "d": 0.225
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "DOJ · Statement of Facts (Attachment A to the DPA), Dec. 11, 2012"
+    },
+    {
+     "k": "photo",
+     "img": "df_hsbc_reforma",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.4
+      ],
+      [
+       1.14,
+       0.5,
+       0.3
+      ]
+     ],
+     "w": 1,
+     "grade": "cool"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c315",
+   "text": "And he was told something else. Mexican law enforcement had a recording of a drug lord saying that HSBC Mexico was the place to launder money.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "df_hsbc_sof@13",
+     "kb": [
+      [
+       1.5,
+       0.5,
+       0.788
+      ],
+      [
+       1.8,
+       0.5,
+       0.81
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.537,
+        0.841,
+        0.874,
+        0.862
+       ],
+       "at": 0.12,
+       "d": 0.225
+      },
+      {
+       "r": [
+        0.11399999999999999,
+        0.858,
+        0.8160000000000001,
+        0.879
+       ],
+       "at": 0.37,
+       "d": 0.225
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "DOJ · Statement of Facts (Attachment A to the DPA), Dec. 11, 2012"
+    },
+    {
+     "k": "type",
+     "lines": [
+      "\"THE PLACE TO",
+      "LAUNDER MONEY\""
+     ],
+     "w": 1,
+     "sfx": "boom_hit"
+    }
+   ],
+   "tail": 0.8
+  },
+  {
+   "t": "vo",
+   "id": "c316",
+   "text": "The warning went straight up to HSBC's group chief executive in London. And in twenty oh eight, HSBC Mexico shipped more physical dollars north than in any year before. More than four point one billion.",
+   "shots": [
+    {
+     "k": "tx",
+     "head": "Warnings, and what followed",
+     "cols": [
+      "Date",
+      "Warning",
+      "Outcome"
+     ],
+     "rows": [
+      [
+       "APR 2006",
+       "FinCEN advisory on bulk cash",
+       "CIRCULATED"
+      ],
+      [
+       "JUL 2006",
+       "Banknotes affiliate monitoring",
+       "STOPPED"
+      ],
+      [
+       "NOV 2007",
+       "Banco de México asks why",
+       "NO CHANGE"
+      ],
+      [
+       "FEB 2008",
+       "regulators: \"drug proceeds\"",
+       "ESCALATED"
+      ],
+      [
+       "2008",
+       "record exports: $4.1 billion",
+       "RECORD YEAR"
+      ]
+     ],
+     "src": "DOJ Statement of Facts, U.S. v. HSBC, Dec. 2012",
+     "w": 1.3,
+     "sfx": "tick",
+     "widths": [
+      0.8,
+      2,
+      1.2
+     ],
+     "hi": 4
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c317",
+   "text": "Then there were the accounts the bank itself had flagged for possible money laundering and approved for closure. Every year, more of them stayed open. Sixteen from twenty oh five. Three hundred and nine from twenty oh eight.",
+   "shots": [
+    {
+     "k": "cols",
+     "head": "HSBC Mexico accounts approved for closure (suspected laundering), by year approved",
+     "items": [
+      [
+       "2005",
+       16
+      ],
+      [
+       "2006",
+       130
+      ],
+      [
+       "2007",
+       172
+      ],
+      [
+       "2008",
+       309,
+       "red"
+      ]
+     ],
+     "src": "DOJ Statement of Facts, U.S. v. HSBC, Dec. 2012",
+     "fmt": {},
+     "w": 1.3,
+     "sfx": "tick",
+     "hiFrom": 0
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c318",
+   "text": "In December twenty oh eight, six hundred and seventy-five of them were still waiting to be closed. All of them remained open into twenty oh nine, still moving money.",
+   "shots": [
+    {
+     "k": "counter",
+     "to": 675,
+     "from": 0,
+     "label": "accounts pending closure for suspected money laundering — all still open into 2009",
+     "src": "DOJ Statement of Facts, U.S. v. HSBC, Dec. 2012",
+     "fmt": {},
+     "w": 1,
+     "sfx": "tick",
+     "kicker": "December 2008",
+     "c": "red"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c319",
+   "text": "Back in July twenty oh seven, a senior group compliance officer had warned HSBC Mexico in writing. We have seen this movie before, the email said, and it ends badly.",
+   "shots": [
+    {
+     "k": "quote",
+     "text": "We have seen this movie before, and it ends badly.",
+     "who": "Senior HSBC Group compliance officer, July 2007 · as quoted in the DOJ Statement of Facts",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c320",
+   "text": "Only in November twenty oh eight, after Mexico's regulator took its concerns straight to the group chief executive, did HSBC Mexico stop accepting U.S. dollar cash at its branches. It was the first bank in Mexico to do so.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "df_hsbc_sof@14",
+     "kb": [
+      [
+       1.4,
+       0.5,
+       0.59
+      ],
+      [
+       1.65,
+       0.5,
+       0.612
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.372,
+        0.583,
+        0.839,
+        0.604
+       ],
+       "at": 0.12,
+       "d": 0.225
+      },
+      {
+       "r": [
+        0.11399999999999999,
+        0.6,
+        0.545,
+        0.621
+       ],
+       "at": 0.37,
+       "d": 0.225
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "DOJ · Statement of Facts (Attachment A to the DPA), Dec. 11, 2012"
+    },
+    {
+     "k": "photo",
+     "img": "df_hsbc_reformanight",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.15,
+       0.5,
+       0.48
+      ]
+     ],
+     "w": 1,
+     "grade": "night"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c321",
+   "text": "By then, regulators in Washington were starting to look at the American side. What they found took the Senate more than a million documents to piece together.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "df_hsbc_capitol",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.14,
+       0.5,
+       0.48
+      ]
+     ],
+     "w": 1,
+     "grade": "cool"
+    }
+   ],
+   "tail": 1.2
+  },
+  {
+   "t": "hold",
+   "id": "ch4",
+   "dur": 5.5,
+   "chapter": "The Hearing",
+   "shots": [
+    {
+     "k": "card",
+     "kicker": "Chapter Four",
+     "title": "The Hearing",
+     "sfx": [
+      {
+       "src": "boom_hit",
+       "vol": 0.5,
+       "at": 0.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c401",
+   "text": "In September twenty ten, the Office of the Comptroller of the Currency, the bank's main federal regulator, sent HSBC USA a thirty-one page letter listing its failures. In October it issued a cease and desist order.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "df_hsbc_hear@15",
+     "kb": [
+      [
+       1.4,
+       0.5,
+       0.358
+      ],
+      [
+       1.65,
+       0.5,
+       0.38
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.571,
+        0.356,
+        0.768,
+        0.372
+       ],
+       "at": 0.12,
+       "d": 0.225
+      },
+      {
+       "r": [
+        0.236,
+        0.368,
+        0.617,
+        0.385
+       ],
+       "at": 0.37,
+       "d": 0.225
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "U.S. Senate · PSI hearing record and report, July 17, 2012"
+    },
+    {
+     "k": "type",
+     "lines": [
+      "SEPTEMBER 2010 · 31-PAGE SUPERVISORY LETTER",
+      "OCTOBER 6, 2010 · CEASE AND DESIST ORDER"
+     ],
+     "w": 1,
+     "left": true
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c402",
+   "text": "Near the top of the list was a backlog. More than seventeen thousand alerts about possibly suspicious activity that no one had reviewed.",
+   "shots": [
+    {
+     "k": "counter",
+     "to": 17000,
+     "from": 0,
+     "label": "alerts of possible suspicious activity left unreviewed in HSBC Bank USA's monitoring system, early 2010",
+     "src": "U.S. Senate PSI report, July 2012",
+     "fmt": {},
+     "w": 1,
+     "sfx": "tick",
+     "kicker": "Unreviewed",
+     "c": "red"
+    }
+   ],
+   "tail": 0.4
+  },
+  {
+   "t": "vo",
+   "id": "c404",
+   "text": "The regulator's list went on. Sixty trillion dollars a year in wire activity left unmonitored. Fifteen billion dollars in bulk cash from its affiliates, unchecked. And no due diligence at all on HSBC's own foreign banks before opening accounts for them.",
+   "shots": [
+    {
+     "k": "tx",
+     "head": "What the OCC found · supervisory letter, Sept. 2010",
+     "cols": [
+      "Finding",
+      "Scale",
+      "Status"
+     ],
+     "rows": [
+      [
+       "Alerts not reviewed",
+       "17,000+",
+       "BACKLOG"
+      ],
+      [
+       "Wire activity, \"lower-risk\" countries",
+       "$60 trillion / year",
+       "NOT MONITORED"
+      ],
+      [
+       "Bulk cash from affiliates, 2006–09",
+       "$15 billion+",
+       "NOT MONITORED"
+      ],
+      [
+       "Due diligence on HSBC affiliates",
+       "80+ affiliates",
+       "FAILED"
+      ]
+     ],
+     "src": "U.S. Senate PSI report, July 2012",
+     "w": 1.4,
+     "sfx": "tick",
+     "widths": [
+      2,
+      1.3,
+      1.1
+     ],
+     "hi": 1
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c406",
+   "text": "The Senate's Permanent Subcommittee on Investigations took up the case. Its investigators reviewed more than one point four million documents and interviewed HSBC officials around the world.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "df_hsbc_dirksen",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.16,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "loc": "U.S. Senate · Dirksen Office Building"
+    },
+    {
+     "k": "doc",
+     "img": "df_hsbc_hear@15",
+     "kb": [
+      [
+       1.4,
+       0.5,
+       0.516
+      ],
+      [
+       1.65,
+       0.5,
+       0.538
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.296,
+        0.52,
+        0.5630000000000001,
+        0.536
+       ],
+       "at": 0.12,
+       "d": 0.45
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "U.S. Senate · PSI hearing record and report, July 17, 2012"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c407",
+   "text": "On July seventeenth, twenty twelve, the subcommittee held its hearing. The chairman, Senator Carl Levin of Michigan, opened with the numbers.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "df_hsbc_levin",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.3
+      ],
+      [
+       1.1,
+       0.5,
+       0.28
+      ]
+     ],
+     "w": 1,
+     "fit": "print",
+     "lt": [
+      "Sen. Carl Levin",
+      "Chairman, Permanent Subcommittee on Investigations"
+     ]
+    },
+    {
+     "k": "type",
+     "lines": [
+      "JULY 17, 2012",
+      "WASHINGTON"
+     ],
+     "w": 1
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c408",
+   "text": "Over two years, from two thousand seven to two thousand eight, he said, HSBC Mexico shipped seven billion dollars in physical U.S. dollars to HSBC's American bank. That was more than any other Mexican bank, even one twice its size.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "df_hsbc_hear@16",
+     "kb": [
+      [
+       1.6,
+       0.5,
+       0.554
+      ],
+      [
+       1.9,
+       0.5,
+       0.576
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.253,
+        0.545,
+        0.764,
+        0.562
+       ],
+       "at": 0.12,
+       "d": 0.21
+      },
+      {
+       "r": [
+        0.236,
+        0.558,
+        0.764,
+        0.574
+       ],
+       "at": 0.353,
+       "d": 0.21
+      },
+      {
+       "r": [
+        0.236,
+        0.57,
+        0.532,
+        0.587
+       ],
+       "at": 0.587,
+       "d": 0.21
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "U.S. Senate · PSI hearing record and report, July 17, 2012"
+    }
+   ],
+   "w": 1.4
+  },
+  {
+   "t": "vo",
+   "id": "c409",
+   "text": "The report went beyond Mexico. From two thousand one to two thousand seven, HSBC affiliates sent nearly twenty-five thousand transactions involving Iran through U.S. accounts. In eighty-five percent, an outside auditor found, the link to Iran was hidden.",
+   "shots": [
+    {
+     "k": "dots",
+     "head": "Iran-related transactions sent by HSBC affiliates through U.S. accounts, 2001–2007",
+     "n": 100,
+     "k_": 85,
+     "label": "concealed any link to Iran. Nearly 25,000 transactions worth over $19 billion.",
+     "src": "U.S. Senate PSI hearing record, S. Hrg. 112-597 (Levin statement)",
+     "w": 1,
+     "sfx": "tick",
+     "big": "85%",
+     "cols": 10,
+     "cell": 44
+    },
+    {
+     "k": "doc",
+     "img": "df_hsbc_hear@17",
+     "kb": [
+      [
+       1.4,
+       0.5,
+       0.188
+      ],
+      [
+       1.65,
+       0.5,
+       0.21
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.52,
+        0.191,
+        0.758,
+        0.208
+       ],
+       "at": 0.12,
+       "d": 0.45
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "U.S. Senate · PSI hearing record and report, July 17, 2012"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c410",
+   "text": "Then HSBC's head of group compliance, David Bagley, testified. He had held the job since two thousand two. HSBC, he told the senators, had fallen short of its own expectations and those of its regulators.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "df_hsbc_hear@33",
+     "kb": [
+      [
+       1.5,
+       0.5,
+       0.669
+      ],
+      [
+       1.75,
+       0.5,
+       0.691
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.299,
+        0.672,
+        0.758,
+        0.6890000000000001
+       ],
+       "at": 0.12,
+       "d": 0.45
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "U.S. Senate · PSI hearing record and report, July 17, 2012"
+    },
+    {
+     "k": "photo",
+     "img": "df_hsbc_dirksen",
+     "kb": [
+      [
+       1.25,
+       0.5,
+       0.5
+      ],
+      [
+       1.4,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "cool"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c411",
+   "text": "At the end of his statement, he said this. I recommended to the group that now is the appropriate time, for me and for the bank, for someone new to serve as the head of group compliance. He was stepping down, at the witness table.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "df_hsbc_hear@34",
+     "kb": [
+      [
+       1.6,
+       0.5,
+       0.707
+      ],
+      [
+       1.85,
+       0.5,
+       0.729
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.236,
+        0.704,
+        0.764,
+        0.721
+       ],
+       "at": 0.12,
+       "d": 0.225
+      },
+      {
+       "r": [
+        0.236,
+        0.717,
+        0.577,
+        0.734
+       ],
+       "at": 0.37,
+       "d": 0.225
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "U.S. Senate · PSI hearing record and report, July 17, 2012"
+    },
+    {
+     "k": "quote",
+     "text": "...now is the appropriate time, for me and for the bank, for someone new to serve as the head of Group Compliance.",
+     "who": "David Bagley, HSBC head of group compliance · Senate PSI testimony, July 17, 2012",
+     "w": 1
+    }
+   ],
+   "tail": 0.8
+  },
+  {
+   "t": "vo",
+   "id": "c412",
+   "text": "Five months later, on December eleventh, twenty twelve, the Justice Department announced the outcome.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "DECEMBER 11, 2012",
+      "U.S. DEPARTMENT OF JUSTICE"
+     ],
+     "w": 1
+    },
+    {
+     "k": "photo",
+     "img": "df_hsbc_dojsign",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.16,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c413",
+   "text": "In Brooklyn, prosecutors filed four criminal counts. Two under the Bank Secrecy Act. Two under U.S. sanctions laws. HSBC accepted responsibility, and agreed to forfeit one point two five six billion dollars.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "df_hsbc_dpa@1",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.35
+      ],
+      [
+       1.15,
+       0.5,
+       0.42
+      ]
+     ],
+     "hl": [],
+     "w": 1,
+     "sfx": "page",
+     "credit": "DOJ · Deferred Prosecution Agreement, Dec. 11, 2012"
+    },
+    {
+     "k": "type",
+     "lines": [
+      "4 FELONY COUNTS",
+      "BANK SECRECY ACT × 2 · IEEPA · TWEA"
+     ],
+     "w": 1,
+     "left": true,
+     "sfx": "tick"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c414",
+   "text": "Add the regulators. Five hundred million dollars to the O.C.C. One hundred and sixty-five million to the Federal Reserve. In total, one point nine two billion dollars.",
+   "shots": [
+    {
+     "k": "cols",
+     "head": "HSBC's December 2012 settlement · $1.921 billion",
+     "items": [
+      [
+       "DOJ forfeiture",
+       1256000000.0,
+       "amber",
+       "$1.256B"
+      ],
+      [
+       "OCC penalty",
+       500000000.0,
+       "grey",
+       "$500M"
+      ],
+      [
+       "Federal Reserve",
+       165000000.0,
+       "grey",
+       "$165M"
+      ]
+     ],
+     "src": "DOJ press release, Dec. 11, 2012",
+     "fmt": {
+      "pre": "$",
+      "unit": "B"
+     },
+     "w": 1,
+     "sfx": "tick",
+     "note": "OFAC $375M AND FINCEN $500M SATISFIED BY THESE"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c415",
+   "text": "The U.S. Attorney in Brooklyn, Loretta Lynch, called it the largest penalty in any Bank Secrecy Act prosecution to date. The head of the Criminal Division, Lanny Breuer, called the record of dysfunction at HSBC astonishing.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "df_hsbc_lynch",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.3
+      ],
+      [
+       1.1,
+       0.5,
+       0.28
+      ]
+     ],
+     "w": 1,
+     "fit": "print",
+     "lt": [
+      "Loretta Lynch",
+      "U.S. Attorney, Eastern District of New York, 2012"
+     ]
+    },
+    {
+     "k": "quote",
+     "text": "The record of dysfunction that prevailed at HSBC for many years was astonishing.",
+     "who": "Lanny Breuer, Assistant Attorney General · Dec. 11, 2012",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c416",
+   "text": "But it was a deferred prosecution. If HSBC kept its promises for five years, the charges would be dropped. A monitor would watch the bank. The top executives would have part of their bonuses deferred.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "df_hsbc_dpa@2",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.35
+      ],
+      [
+       1.15,
+       0.5,
+       0.42
+      ]
+     ],
+     "hl": [],
+     "w": 1,
+     "sfx": "page",
+     "credit": "DOJ · Deferred Prosecution Agreement, Dec. 11, 2012"
+    },
+    {
+     "k": "type",
+     "lines": [
+      "DEFERRED PROSECUTION · 5 YEARS",
+      "INDEPENDENT MONITOR",
+      "CHARGES DROPPED IF IT COMPLIES"
+     ],
+     "w": 1,
+     "left": true
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c417",
+   "text": "Was it a big number? In twenty twelve, HSBC reported a profit before tax of twenty point six billion dollars. The penalty came to about nine percent of that. Less than five weeks of profit.",
+   "shots": [
+    {
+     "k": "compare",
+     "head": "The penalty vs. one year of HSBC profit",
+     "a": {
+      "l": "Settlement, Dec. 2012",
+      "v": 1921000000.0,
+      "c": "red"
+     },
+     "b": {
+      "l": "HSBC profit before tax, 2012",
+      "v": 20649000000.0,
+      "c": "amber"
+     },
+     "src": "HSBC Annual Report 2012 · DOJ",
+     "fmt": {
+      "pre": "$",
+      "unit": "B"
+     },
+     "w": 1,
+     "sfx": "tick",
+     "verdict": "≈ 4.8 WEEKS OF PROFIT"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c418",
+   "text": "And profits barely moved. Nineteen billion in twenty ten. Twenty-one point nine in twenty eleven. Twenty point six in the year of the settlement.",
+   "shots": [
+    {
+     "k": "line",
+     "head": "HSBC reported profit before tax",
+     "series": [
+      {
+       "name": "HSBC",
+       "pts": [
+        [
+         2010,
+         19037000000.0
+        ],
+        [
+         2011,
+         21872000000.0
+        ],
+        [
+         2012,
+         20649000000.0
+        ]
+       ],
+       "c": "amber",
+       "area": true
+      }
+     ],
+     "src": "HSBC Annual Report 2012",
+     "fmt": {
+      "pre": "$",
+      "unit": "B"
+     },
+     "w": 1,
+     "sfx": "whoosh",
+     "ymin": 0,
+     "ymax": 25000000000.0,
+     "xticks": [
+      2010,
+      2011,
+      2012
+     ],
+     "marks": [
+      {
+       "x": 2011.95,
+       "text": "Dec. 2012 · $1.92B settlement",
+       "c": "red",
+       "left": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c419",
+   "text": "The bank kept its American charter. It kept its American customers. And not one HSBC employee was charged.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "df_hsbc_canaryskyline",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.16,
+       0.55,
+       0.5
+      ]
+     ],
+     "w": 1
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c420",
+   "text": "For a while it was the largest penalty of its kind. It has since been passed. Danske Bank, two billion dollars. TD Bank, about three billion. The crypto exchange Binance, four point three billion.",
+   "shots": [
+    {
+     "k": "bars",
+     "head": "Largest U.S. money-laundering-related resolutions, selected",
+     "rows": [
+      {
+       "l": "Binance · 2023",
+       "v": 4300000000.0,
+       "c": "grey"
+      },
+      {
+       "l": "TD Bank · 2024",
+       "v": 3000000000.0,
+       "c": "grey",
+       "vt": "≈ $3.0 billion"
+      },
+      {
+       "l": "Danske Bank · 2022",
+       "v": 2000000000.0,
+       "c": "grey"
+      },
+      {
+       "l": "HSBC · 2012",
+       "v": 1921000000.0,
+       "hi": true
+      },
+      {
+       "l": "Wachovia · 2010",
+       "v": 160000000.0,
+       "c": "grey",
+       "vt": "$160 million"
+      }
+     ],
+     "src": "DOJ press releases 2010–2024",
+     "fmt": {
+      "pre": "$",
+      "unit": "B"
+     },
+     "w": 1,
+     "sfx": "tick",
+     "note": "TOTALS INCL. REGULATORS WHERE ANNOUNCED"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c421",
+   "text": "But the number was never the real question. The real question was the one nobody in Washington wanted to answer in public. Why not a criminal trial?",
+   "shots": [
+    {
+     "k": "black",
+     "w": 1
+    },
+    {
+     "k": "type",
+     "lines": [
+      "WHY NOT A TRIAL?"
+     ],
+     "w": 1,
+     "sfx": "boom1_far"
+    }
+   ],
+   "tail": 1.2
+  },
+  {
+   "t": "hold",
+   "id": "ch5",
+   "dur": 5.5,
+   "chapter": "The Decision",
+   "shots": [
+    {
+     "k": "card",
+     "kicker": "Chapter Five",
+     "title": "The Decision",
+     "sfx": [
+      {
+       "src": "boom_hit",
+       "vol": 0.5,
+       "at": 0.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c501",
+   "text": "In twenty sixteen, the Republican staff of the House Financial Services Committee published a report. It was built on Treasury Department emails the committee had subpoenaed. Its title was Too Big to Jail.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "df_hsbc_tbtj@1",
+     "kb": [
+      [
+       1.2,
+       0.5,
+       0.582
+      ],
+      [
+       1.35,
+       0.5,
+       0.604
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.409,
+        0.582,
+        0.584,
+        0.606
+       ],
+       "at": 0.12,
+       "d": 0.45
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "House Financial Services Committee (majority staff), July 11, 2016"
+    },
+    {
+     "k": "doc",
+     "img": "df_hsbc_tbtj@7",
+     "kb": [
+      [
+       1.4,
+       0.5,
+       0.349
+      ],
+      [
+       1.65,
+       0.5,
+       0.371
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.717,
+        0.341,
+        0.845,
+        0.363
+       ],
+       "at": 0.12,
+       "d": 0.225
+      },
+      {
+       "r": [
+        0.173,
+        0.36,
+        0.411,
+        0.381
+       ],
+       "at": 0.37,
+       "d": 0.225
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "House Financial Services Committee (majority staff), July 11, 2016"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c502",
+   "text": "According to those emails, the Justice Department's own money laundering section had recommended in September twenty twelve that HSBC be made to plead guilty.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "df_hsbc_tbtj@19",
+     "kb": [
+      [
+       1.4,
+       0.5,
+       0.666
+      ],
+      [
+       1.65,
+       0.5,
+       0.688
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.247,
+        0.667,
+        0.868,
+        0.6890000000000001
+       ],
+       "at": 0.12,
+       "d": 0.45
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "House Financial Services Committee (majority staff), July 11, 2016"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c503",
+   "text": "On September tenth, Britain's finance minister, George Osborne, wrote to the Federal Reserve chairman, Ben Bernanke, with a copy to Treasury Secretary Timothy Geithner. Prosecuting a bank like HSBC, he warned, could lead to contagion, with very serious implications for financial stability in Europe and Asia.",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       -40,
+       46,
+       8
+      ],
+      [
+       -38,
+       46,
+       9
+      ]
+     ],
+     "w": 1,
+     "geo": "world",
+     "relief": false,
+     "kx": 0.8,
+     "pins": [
+      {
+       "ll": [
+        -0.02,
+        51.505
+       ],
+       "name": "London",
+       "sub": "Chancellor Osborne",
+       "at": 0.1
+      },
+      {
+       "ll": [
+        -77.03,
+        38.9
+       ],
+       "name": "Washington",
+       "sub": "Fed · Treasury",
+       "at": 0.55,
+       "red": true,
+       "side": "l"
+      }
+     ],
+     "routes": [
+      {
+       "pts": [
+        [
+         -0.02,
+         51.505
+        ],
+        [
+         -38,
+         55
+        ],
+        [
+         -77.03,
+         38.9
+        ]
+       ],
+       "at": 0.15,
+       "d": 0.4
+      }
+     ],
+     "sfx": "whoosh"
+    },
+    {
+     "k": "doc",
+     "img": "df_hsbc_tbtj@20",
+     "kb": [
+      [
+       1.4,
+       0.5,
+       0.505
+      ],
+      [
+       1.65,
+       0.5,
+       0.527
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.366,
+        0.506,
+        0.679,
+        0.528
+       ],
+       "at": 0.12,
+       "d": 0.45
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "House Financial Services Committee (majority staff), July 11, 2016"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c504",
+   "text": "On a call the next day, Britain's bank regulator, the F.S.A., called HSBC the second most systemically important bank in the world. Even the threat of losing its U.S. charter, they said, could result in a global financial disaster.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "df_hsbc_tbtj@21",
+     "kb": [
+      [
+       1.4,
+       0.5,
+       0.405
+      ],
+      [
+       1.65,
+       0.5,
+       0.427
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.544,
+        0.379,
+        0.785,
+        0.401
+       ],
+       "at": 0.12,
+       "d": 0.12
+      },
+      {
+       "r": [
+        0.173,
+        0.397,
+        0.438,
+        0.419
+       ],
+       "at": 0.245,
+       "d": 0.12
+      },
+      {
+       "r": [
+        0.471,
+        0.416,
+        0.734,
+        0.437
+       ],
+       "at": 0.37,
+       "d": 0.12
+      },
+      {
+       "r": [
+        0.173,
+        0.434,
+        0.65,
+        0.456
+       ],
+       "at": 0.495,
+       "d": 0.12
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "House Financial Services Committee (majority staff), July 11, 2016"
+    },
+    {
+     "k": "quote",
+     "text": "...even the threat of a charter revocation could result in a global financial disaster.",
+     "who": "UK FSA view, as summarized in a Treasury email, Sept. 11, 2012 · House Financial Services Committee staff report, July 2016",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c505",
+   "text": "The fear was specific. A guilty plea could force a hearing on revoking the bank's American charter. Without it, HSBC could not clear dollars.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "df_hsbc_tbtj@21",
+     "kb": [
+      [
+       1.4,
+       0.5,
+       0.269
+      ],
+      [
+       1.65,
+       0.5,
+       0.291
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.253,
+        0.27,
+        0.556,
+        0.292
+       ],
+       "at": 0.12,
+       "d": 0.45
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "House Financial Services Committee (majority staff), July 11, 2016"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c506",
+   "text": "On November seventh, twenty twelve, HSBC executives met the Justice Department in Washington. According to a Treasury email, Attorney General Eric Holder himself made an appearance. The bank was offered a deferred prosecution agreement. Take it or leave it.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "df_hsbc_holder",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.3
+      ],
+      [
+       1.1,
+       0.5,
+       0.28
+      ]
+     ],
+     "w": 1,
+     "fit": "print",
+     "lt": [
+      "Eric Holder",
+      "U.S. Attorney General, 2009–2015"
+     ]
+    },
+    {
+     "k": "doc",
+     "img": "df_hsbc_tbtj@23",
+     "kb": [
+      [
+       1.4,
+       0.5,
+       0.313
+      ],
+      [
+       1.65,
+       0.5,
+       0.335
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.3,
+        0.305,
+        0.675,
+        0.327
+       ],
+       "at": 0.12,
+       "d": 0.225
+      },
+      {
+       "r": [
+        0.555,
+        0.323,
+        0.821,
+        0.34500000000000003
+       ],
+       "at": 0.37,
+       "d": 0.225
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "House Financial Services Committee (majority staff), July 11, 2016"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c507",
+   "text": "A Treasury summary the next morning said why a guilty plea had been dropped. It was likely to have serious collateral consequences for the bank, including a hearing on revoking its U.S. charter.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "df_hsbc_tbtj@23",
+     "kb": [
+      [
+       1.4,
+       0.5,
+       0.712
+      ],
+      [
+       1.65,
+       0.5,
+       0.734
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.316,
+        0.704,
+        0.801,
+        0.726
+       ],
+       "at": 0.12,
+       "d": 0.225
+      },
+      {
+       "r": [
+        0.173,
+        0.722,
+        0.509,
+        0.744
+       ],
+       "at": 0.37,
+       "d": 0.225
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "House Financial Services Committee (majority staff), July 11, 2016"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c508",
+   "text": "Three months after the deal, Holder told the Senate. I am concerned that the size of some of these institutions becomes so large that it does become difficult for us to prosecute them.",
+   "shots": [
+    {
+     "k": "quote",
+     "text": "I am concerned that the size of some of these institutions becomes so large that it does become difficult for us to prosecute them...",
+     "who": "Eric Holder, Attorney General · Senate Judiciary Committee, March 6, 2013",
+     "w": 1.2
+    },
+    {
+     "k": "doc",
+     "img": "df_hsbc_tbtj@14",
+     "kb": [
+      [
+       1.4,
+       0.5,
+       0.316
+      ],
+      [
+       1.65,
+       0.5,
+       0.338
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.24,
+        0.253,
+        0.848,
+        0.275
+       ],
+       "at": 0.12,
+       "d": 0.12
+      },
+      {
+       "r": [
+        0.11399999999999999,
+        0.271,
+        0.2,
+        0.293
+       ],
+       "at": 0.245,
+       "d": 0.12
+      },
+      {
+       "r": [
+        0.519,
+        0.362,
+        0.821,
+        0.384
+       ],
+       "at": 0.37,
+       "d": 0.12
+      },
+      {
+       "r": [
+        0.173,
+        0.38,
+        0.5650000000000001,
+        0.402
+       ],
+       "at": 0.495,
+       "d": 0.12
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "House Financial Services Committee (majority staff), July 11, 2016"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c509",
+   "text": "Two months later, he took it back. Banks are not too big to jail, he told the House. The Justice Department has said a bank's size was never the deciding factor. The committee's staff concluded the emails told a different story.",
+   "shots": [
+    {
+     "k": "quote",
+     "text": "Banks are not too big to jail.",
+     "who": "Eric Holder · House Judiciary Committee, May 15, 2013",
+     "w": 1
+    },
+    {
+     "k": "doc",
+     "img": "df_hsbc_tbtj@24",
+     "kb": [
+      [
+       1.4,
+       0.5,
+       0.205
+      ],
+      [
+       1.65,
+       0.5,
+       0.228
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.62,
+        0.197,
+        0.788,
+        0.219
+       ],
+       "at": 0.12,
+       "d": 0.225
+      },
+      {
+       "r": [
+        0.11399999999999999,
+        0.216,
+        0.243,
+        0.238
+       ],
+       "at": 0.37,
+       "d": 0.225
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "House Financial Services Committee (majority staff), July 11, 2016"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c510",
+   "text": "Something did change. In June twenty ten, Mexico's finance ministry announced limits on U.S. dollar cash at its banks. Four thousand dollars a month for an account holder. Three hundred a day for anyone else. Most businesses, none at all, outside the border and tourist zones.",
+   "shots": [
+    {
+     "k": "split",
+     "img_split": "df_hsbc_reformasky",
+     "head": "Mexico caps U.S. dollar cash · June 15, 2010",
+     "rows": [
+      {
+       "l": "Individual account holder",
+       "v": 4000,
+       "fmt": {
+        "pre": "$",
+        "post": " / month"
+       }
+      },
+      {
+       "l": "Individual, no account",
+       "v": 300,
+       "fmt": {
+        "pre": "$",
+        "post": " / day"
+       }
+      },
+      {
+       "l": "Businesses (border & tourist zones only)",
+       "v": 7000,
+       "fmt": {
+        "pre": "$",
+        "post": " / month"
+       }
+      }
+     ],
+     "w": 1,
+     "src2": "FinCEN advisory FIN-2010-A007"
+    },
+    {
+     "k": "doc",
+     "img": "df_hsbc_fin2010@1",
+     "kb": [
+      [
+       1.4,
+       0.5,
+       0.59
+      ],
+      [
+       1.65,
+       0.5,
+       0.612
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.736,
+        0.349,
+        0.854,
+        0.37
+       ],
+       "at": 0.12,
+       "d": 0.225
+      },
+      {
+       "r": [
+        0.447,
+        0.835,
+        0.546,
+        0.853
+       ],
+       "at": 0.37,
+       "d": 0.225
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "FinCEN advisory FIN-2010-A007"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c511",
+   "text": "The flow north collapsed. In twenty oh nine, Mexican banks exported an average of two point seven billion dollars in cash every quarter. By twenty twelve, nine hundred and ninety million. A drop of sixty-three percent.",
+   "shots": [
+    {
+     "k": "compare",
+     "head": "U.S. cash exported by Mexican banks · quarterly average",
+     "a": {
+      "l": "2009",
+      "v": 2700000000.0,
+      "c": "amber"
+     },
+     "b": {
+      "l": "2012",
+      "v": 990000000.0,
+      "c": "grey",
+      "vt": "$990 million"
+     },
+     "src": "FinCEN FIN-2013-A007 (citing Mexico's CNBV)",
+     "fmt": {
+      "pre": "$",
+      "unit": "B"
+     },
+     "w": 1,
+     "sfx": "tick",
+     "verdict": "−63%"
+    },
+    {
+     "k": "doc",
+     "img": "df_hsbc_fin2013@2",
+     "kb": [
+      [
+       1.4,
+       0.5,
+       0.261
+      ],
+      [
+       1.65,
+       0.5,
+       0.283
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.126,
+        0.261,
+        0.467,
+        0.285
+       ],
+       "at": 0.12,
+       "d": 0.45
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "FinCEN advisory FIN-2013-A007"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c512",
+   "text": "HSBC's American bank had already walked away from the business. In June twenty ten it closed its global Banknotes offices in New York, London, Hong Kong and Singapore.",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       10,
+       30,
+       6
+      ],
+      [
+       20,
+       30,
+       6.5
+      ]
+     ],
+     "w": 1,
+     "geo": "world",
+     "relief": false,
+     "kx": 0.8,
+     "pins": [
+      {
+       "ll": [
+        -74.0,
+        40.71
+       ],
+       "name": "New York",
+       "at": 0.1,
+       "red": true
+      },
+      {
+       "ll": [
+        -0.02,
+        51.505
+       ],
+       "name": "London",
+       "at": 0.25,
+       "red": true
+      },
+      {
+       "ll": [
+        114.16,
+        22.28
+       ],
+       "name": "Hong Kong",
+       "at": 0.4,
+       "red": true
+      },
+      {
+       "ll": [
+        103.85,
+        1.29
+       ],
+       "name": "Singapore",
+       "at": 0.55,
+       "red": true
+      }
+     ]
+    },
+    {
+     "k": "doc",
+     "img": "df_hsbc_hear@205",
+     "kb": [
+      [
+       1.4,
+       0.5,
+       0.311
+      ],
+      [
+       1.65,
+       0.5,
+       0.333
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.361,
+        0.308,
+        0.697,
+        0.326
+       ],
+       "at": 0.12,
+       "d": 0.225
+      },
+      {
+       "r": [
+        0.288,
+        0.32,
+        0.446,
+        0.339
+       ],
+       "at": 0.37,
+       "d": 0.225
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "U.S. Senate · PSI hearing record and report, July 17, 2012"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c513",
+   "text": "The deferred prosecution agreement ran its five years. In December twenty seventeen, the Justice Department agreed to let it end. HSBC said it had met its commitments.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "DECEMBER 2012 → DECEMBER 2017",
+      "AGREEMENT ENDS · CHARGES DROPPED"
+     ],
+     "w": 1
+    },
+    {
+     "k": "photo",
+     "img": "df_hsbc_canarynight",
+     "kb": [
+      [
+       1.15,
+       0.5,
+       0.5
+      ],
+      [
+       1.3,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "night"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c514",
+   "text": "In twenty twenty, reporters published the FinCEN Files: leaked suspicious activity reports that banks had filed with the U.S. Treasury.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "SEPTEMBER 2020",
+      "THE FINCEN FILES · ICIJ / BUZZFEED NEWS"
+     ],
+     "w": 1
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c515",
+   "text": "Their reporting found that from twenty thirteen to twenty seventeen, while HSBC was still under the agreement, sixteen shell companies moved nearly one and a half billion dollars through HSBC in Hong Kong. A suspicious activity report is not proof of a crime. HSBC said it was a much safer institution than in twenty twelve.",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       110,
+       25,
+       30
+      ],
+      [
+       114.16,
+       22.3,
+       120
+      ]
+     ],
+     "w": 1,
+     "geo": "world",
+     "relief": false,
+     "kx": 0.8,
+     "pins": [
+      {
+       "ll": [
+        114.16,
+        22.28
+       ],
+       "name": "Hong Kong",
+       "sub": "16 shell companies · ≈ $1.5B · 2013–17",
+       "at": 0.4,
+       "red": true
+      }
+     ],
+     "sfx": "whoosh"
+    },
+    {
+     "k": "stat",
+     "sub": "moved through HSBC Hong Kong by 16 shell companies, 2013–2017, per ICIJ reporting on leaked SARs",
+     "w": 1,
+     "n": 1.5,
+     "pre": "$",
+     "post": " billion",
+     "srcl": "ICIJ / BuzzFeed News, FinCEN Files, Sept. 2020"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c516",
+   "text": "As for the people. The Senate laid out the decisions in detail. The bank clawed back some bonuses. But no individual at HSBC was charged in the case.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "BONUSES CLAWED BACK OR DEFERRED",
+      "INDIVIDUALS CHARGED: 0"
+     ],
+     "w": 1,
+     "left": true
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c517",
+   "text": "Seven billion dollars in cash in two years. Eight hundred and eighty-one million in drug money admitted. One point nine two billion paid, out of twenty point six billion in profit. And the bank, judged too important to put on trial.",
+   "shots": [
+    {
+     "k": "squares",
+     "head": "The case in three squares",
+     "items": [
+      {
+       "l": "Drug proceeds admitted",
+       "v": 881000000.0,
+       "c": "red"
+      },
+      {
+       "l": "Settlement paid",
+       "v": 1921000000.0,
+       "c": "amber"
+      },
+      {
+       "l": "HSBC profit before tax, 2012",
+       "v": 20649000000.0,
+       "c": "grey"
+      }
+     ],
+     "src": "DOJ · HSBC Annual Report 2012",
+     "fmt": {
+      "pre": "$",
+      "unit": "B"
+     },
+     "w": 1,
+     "sfx": "tick"
+    }
+   ],
+   "w": 1.2
+  },
+  {
+   "t": "vo",
+   "id": "c518",
+   "text": "Somewhere in Mexico, someone once stood at a bank counter, measured a teller's window, and built a box to fit it. The box worked. The bank's systems were never built to see it.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "df_hsbc_sof@17",
+     "kb": [
+      [
+       1.6,
+       0.5,
+       0.261
+      ],
+      [
+       1.9,
+       0.5,
+       0.283
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.11399999999999999,
+        0.262,
+        0.839,
+        0.28300000000000003
+       ],
+       "at": 0.12,
+       "d": 0.45
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "DOJ · Statement of Facts (Attachment A to the DPA), Dec. 11, 2012"
+    },
+    {
+     "k": "photo",
+     "img": "df_hsbc_cash1",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.25,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "label": "Representative footage",
+     "grade": "cool"
+    }
+   ],
+   "tail": 2.5
+  },
+  {
+   "t": "hold",
+   "dur": 9.0,
+   "shots": [
+    {
+     "k": "end",
+     "lines": [
+      "TOO BIG TO JAIL",
+      "Documents quoted: DOJ Deferred Prosecution Agreement and Statement of Facts (Dec. 2012) · U.S. Senate PSI report and hearing record (July 2012) · House Financial Services Committee staff report (July 2016) · FinCEN advisories",
+      "Photographs: Wikimedia Commons contributors (CC BY / CC BY-SA) and U.S. Customs and Border Protection (public domain)",
+      "Music: Kevin MacLeod (incompetech.com), CC BY 3.0 · Sources for every figure are listed in the description"
+     ]
+    }
+   ],
+   "id": "end"
+  },
+  {
+   "t": "hold",
+   "dur": 6.0,
+   "shots": [
+    {
+     "k": "brand",
+     "sub": "Secret cases. Hidden truths.",
+     "sfx": [
+      {
+       "src": "boom1_far",
+       "vol": 0.35,
+       "at": 0.3
+      }
+     ]
+    }
+   ],
+   "id": "brand"
+  }
+ ],
+ "music": [
+  {
+   "at": "open",
+   "until": "o03",
+   "src": "mu_drone_d",
+   "vol": 0.48,
+   "fin": 30
+  },
+  {
+   "at": "o03",
+   "until": "dfopen",
+   "src": "mu_dark_fog",
+   "vol": 0.26,
+   "fin": 20
+  },
+  {
+   "at": "dfopen",
+   "until": "title",
+   "src": "mu_long_note_two",
+   "vol": 0.3,
+   "fin": 10
+  },
+  {
+   "at": "title",
+   "until": "ch1",
+   "src": "mu_lightless_dawn",
+   "vol": 0.5,
+   "fin": 10
+  },
+  {
+   "at": "c101",
+   "until": "c109",
+   "src": "mu_echoes_of_time",
+   "vol": 0.24
+  },
+  {
+   "at": "c109",
+   "until": "ch2",
+   "src": "mu_interloper",
+   "vol": 0.24
+  },
+  {
+   "at": "c201",
+   "until": "c208",
+   "src": "mu_ossuary_air",
+   "vol": 0.24
+  },
+  {
+   "at": "c208",
+   "until": "ch3",
+   "src": "mu_dark_walk",
+   "vol": 0.24
+  },
+  {
+   "at": "c301",
+   "until": "c309",
+   "src": "mu_gathering_darkness",
+   "vol": 0.25
+  },
+  {
+   "at": "c309",
+   "until": "ch4",
+   "src": "mu_phantom_from_space",
+   "vol": 0.24
+  },
+  {
+   "at": "c401",
+   "until": "c410",
+   "src": "mu_long_note_three",
+   "vol": 0.25
+  },
+  {
+   "at": "c410",
+   "until": "ch5",
+   "src": "mu_darkest_child",
+   "vol": 0.24
+  },
+  {
+   "at": "c501",
+   "until": "c510",
+   "src": "mu_ossuary_turn",
+   "vol": 0.24
+  },
+  {
+   "at": "c510",
+   "until": "c517",
+   "src": "mu_drone_d",
+   "vol": 0.3
+  },
+  {
+   "at": "c517",
+   "until": "brand",
+   "src": "mu_heartbreaking",
+   "vol": 0.3,
+   "uoff": 5
+  }
+ ],
+ "sfx": [
+  {
+   "at": "o06",
+   "src": "subhum",
+   "vol": 0.22
+  },
+  {
+   "at": "c315",
+   "src": "subhum",
+   "vol": 0.24
+  },
+  {
+   "at": "c421",
+   "src": "subhum",
+   "vol": 0.22
+  }
+ ],
+ "credits": {
+  "df_hsbc_sof": "DOJ · Statement of Facts, Dec. 2012",
+  "df_hsbc_dpa": "DOJ · Deferred Prosecution Agreement, Dec. 2012",
+  "df_hsbc_hear": "U.S. Senate PSI · S. Hrg. 112-597",
+  "df_hsbc_tbtj": "House Financial Services Committee staff report, 2016",
+  "df_hsbc_fin2010": "FinCEN advisory FIN-2010-A007",
+  "df_hsbc_fin2013": "FinCEN advisory FIN-2013-A007",
+  "df_hsbc_canary": "mattbuck (category), CC BY-SA 4.0",
+  "df_hsbc_tower": "Retignano, CC BY-SA 3.0",
+  "df_hsbc_canarynight": "Dave Pape",
+  "df_hsbc_canaryskyline": "Diliff, CC BY-SA 3.0",
+  "df_hsbc_reforma": "Felipe Alfonso Castillo Vázquez, CC BY-SA 3.0",
+  "df_hsbc_reformasky": "Alejandro Islas Photograph AC, CC BY 2.0",
+  "df_hsbc_reformanight": "victor_kappa, CC BY 2.0",
+  "df_hsbc_452": "Patrick Nouhailler from Genève, Suisse, CC BY-SA 2.0",
+  "df_hsbc_452b": "Epicgenius, CC BY-SA 4.0",
+  "df_hsbc_culiacan": "FAL56, CC BY-SA 4.0",
+  "df_hsbc_culiacan2": "Ee1824, CC BY-SA 4.0",
+  "df_hsbc_culbridge": "Carlos Valenzuela, CC BY-SA 4.0",
+  "df_hsbc_cash1": "CBP Photography",
+  "df_hsbc_cash2": "CBP Photography",
+  "df_hsbc_cash3": "U.S. Customs and Border Protection",
+  "df_hsbc_cash4": "U.S. Customs and Border Protection",
+  "df_hsbc_cash5": "U.S. Customs and Border Protection",
+  "df_hsbc_dea2007": "Drug Enforcement Administration",
+  "df_hsbc_laredo": "U.S. Customs and Border Protection",
+  "df_hsbc_laredo2": "U.S. Customs and Border Protection",
+  "df_hsbc_cayman": "rh43, CC BY 3.0",
+  "df_hsbc_banxico": "Juan Carlos Fonseca Mata, CC BY-SA 4.0",
+  "df_hsbc_armored": "Lynx-extra, CC BY-SA 4.0",
+  "df_hsbc_fedny": "Beyond My Ken, CC BY-SA 4.0",
+  "df_hsbc_dirksen": "Mrs. Gemstone, CC BY-SA 2.0",
+  "df_hsbc_capitol": "Noclip",
+  "df_hsbc_capdome": "Diliff, CC BY 2.5",
+  "df_hsbc_doj": "APK, CC BY 4.0",
+  "df_hsbc_dojsign": "Gregory Varnum, CC BY-SA 3.0",
+  "df_hsbc_holder": "United States Department of Justice",
+  "df_hsbc_lynch": "United States Department of Justice",
+  "df_hsbc_hkhsbc": "鄒延, CC BY-SA 4.0",
+  "df_hsbc_elpaso": "U.S. Customs and Border Protection"
+ }
+}

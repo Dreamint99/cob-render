@@ -1,0 +1,5967 @@
+{
+ "id": "dc-azorian",
+ "title": "PROJECT AZORIAN",
+ "voice": {
+  "ref": "fd176117735446968cca7911ee4da42b",
+  "speed": 1.0,
+  "name": "DEEP STORY (fish.audio library voice)"
+ },
+ "seq": [
+  {
+   "t": "hold",
+   "dur": 3.4,
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "AUGUST 1974",
+      "NORTH PACIFIC OCEAN"
+     ],
+     "w": 1
+    }
+   ],
+   "id": "open",
+   "chapter": "Cold open"
+  },
+  {
+   "t": "vo",
+   "id": "a01",
+   "text": "August, 1974. In the middle of the North Pacific, fifteen hundred miles north-west of Hawaii, a strange ship sits dead still on the open sea. Her papers say she is mining the ocean floor for an American billionaire. So why is a Soviet Navy tug circling her, day and night?",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "az_ship",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.55,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "cool",
+     "credit": "U.S. Government · Hughes Glomar Explorer"
+    },
+    {
+     "k": "map",
+     "cam": [
+      [
+       205,
+       36,
+       22
+      ],
+      [
+       181,
+       40,
+       55
+      ]
+     ],
+     "w": 1,
+     "geo": "pacific",
+     "relief": false,
+     "kx": 0.8,
+     "pins": [
+      {
+       "ll": [
+        179.9,
+        40.1
+       ],
+       "name": "40°N · 180°",
+       "sub": "August 1974",
+       "at": 0.45,
+       "red": true
+      },
+      {
+       "ll": [
+        202.14,
+        21.31
+       ],
+       "name": "Hawaii",
+       "at": 0.15
+      }
+     ],
+     "sfx": "whoosh"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a02",
+   "text": "The ship's name is the Hughes Glomar Explorer. Publicly, she belongs to Howard Hughes, and she is here to scoop up lumps of metal from three miles down.",
+   "shots": [
+    {
+     "k": "dc_print",
+     "dimg": "az_hughes",
+     "cap": "HOWARD HUGHES · 1938",
+     "w": 1,
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.45
+      ],
+      [
+       1.1,
+       0.5,
+       0.4
+      ]
+     ],
+     "tab": "EXHIBIT 1"
+    },
+    {
+     "k": "dc_print",
+     "dimg": "az_nodule",
+     "cap": "MANGANESE NODULE · GLOMAR EXPLORER · CIA MUSEUM",
+     "w": 1,
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.12,
+       0.5,
+       0.45
+      ]
+     ],
+     "tab": "EXHIBIT 2"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a03",
+   "text": "None of that is true.",
+   "shots": [
+    {
+     "k": "black"
+    }
+   ],
+   "tail": 1.0
+  },
+  {
+   "t": "vo",
+   "id": "a04",
+   "text": "Under her hull, hanging from a string of steel pipe three miles long, a giant claw is closing around something the Soviet Union lost six years before, and has never been able to find.",
+   "shots": [
+    {
+     "k": "dc_recon",
+     "w": 1,
+     "sfx": "shutter",
+     "dimg": "az_model",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.6,
+       0.52,
+       0.5
+      ]
+     ],
+     "sensor": "CIA MODEL OF THE WRECK",
+     "coords": "16,500 FT",
+     "date": "AUG 1974",
+     "boxes": [
+      {
+       "r": [
+        0.18,
+        0.3,
+        0.86,
+        0.72
+       ],
+       "at": 0.45,
+       "label": "TARGET OBJECT"
+      }
+     ],
+     "credit": "CIA Museum · model of the sunken K-129"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a05",
+   "text": "A submarine armed with nuclear missiles. And the bodies of its crew.",
+   "shots": [
+    {
+     "k": "dc_print",
+     "dimg": "az_k129",
+     "cap": "PENDANT 722 · GOLF II CLASS · LOST 1968",
+     "w": 1,
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.12,
+       0.5,
+       0.45
+      ]
+     ],
+     "tab": "EXHIBIT 3",
+     "stamps": [
+      {
+       "text": "LOST WITH ALL HANDS",
+       "at": 0.45,
+       "x": 0.16,
+       "y": 0.72,
+       "rot": -7
+      }
+     ],
+     "sfx": [
+      {
+       "src": "stamp",
+       "at": 0.45,
+       "vol": 0.5
+      }
+     ]
+    }
+   ],
+   "tail": 0.8
+  },
+  {
+   "t": "vo",
+   "id": "a06",
+   "text": "The ship is working for the C.I.A. And within days, one of the most ambitious secret operations of the Cold War is going to break apart, more than a mile below the surface.",
+   "shots": [
+    {
+     "k": "clip",
+     "v": "az_v_burial",
+     "ss": 30.0,
+     "w": 1,
+     "label": "Representative footage",
+     "credit": "CIA · burial at sea of six K-129 crewmen, Sept. 4, 1974",
+     "crop": "600:440:20:20",
+     "grade": "archive"
+    },
+    {
+     "k": "photo",
+     "img": "az_painting",
+     "kb": [
+      [
+       1.15,
+       0.62,
+       0.42
+      ],
+      [
+       1.35,
+       0.64,
+       0.4
+      ]
+     ],
+     "w": 1,
+     "credit": "CIA · painting of the AZORIAN lift, CIA headquarters"
+    }
+   ],
+   "tail": 0.6
+  },
+  {
+   "t": "vo",
+   "id": "a07",
+   "text": "For decades, Washington would not say what the ship had been doing out there. When people asked, the government gave an answer that has been used ever since, every time a secret agency doesn't want to talk. We can neither confirm, nor deny.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "az_longbeach",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "credit": "Hughes Glomar Explorer, Long Beach · TedQuackenbush, CC BY-SA 3.0",
+     "grade": "cool"
+    },
+    {
+     "k": "type",
+     "lines": [
+      "\"NEITHER CONFIRMED",
+      "NOR DENIED\""
+     ],
+     "w": 1,
+     "sfx": "tick"
+    }
+   ],
+   "tail": 0.8
+  },
+  {
+   "t": "vo",
+   "id": "a08",
+   "text": "So what did the C.I.A. pull up from the bottom of the Pacific? Its own secret history of the operation was finally released in 2010. It runs to fifty pages. And a lot of it is blank.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "az_ciahist@1",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.2
+      ],
+      [
+       1.25,
+       0.5,
+       0.2
+      ]
+     ],
+     "w": 1,
+     "sfx": [
+      {
+       "src": "page",
+       "vol": 0.4
+      },
+      {
+       "src": "stamp",
+       "at": 0.12,
+       "vol": 0.5
+      }
+     ],
+     "hl": [
+      {
+       "r": [
+        0.08,
+        0.066,
+        0.333,
+        0.081
+       ],
+       "at": 0.18,
+       "d": 0.28
+      }
+     ],
+     "tab": "CIA · STUDIES IN INTELLIGENCE",
+     "ref": "C05301269 · approved for release 01-04-2010 · page 1 of 50",
+     "credit": "CIA · \"Project AZORIAN: The Story of the Hughes Glomar Explorer\" · released 2010",
+     "stamps": [
+      {
+       "text": "SECRET",
+       "at": 0.12,
+       "x": 0.66,
+       "y": 0.07,
+       "rot": -8
+      }
+     ],
+     "cnt": 1
+    },
+    {
+     "k": "dc_doc",
+     "dimg": "az_ciahist@3",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.48
+      ],
+      [
+       1.12,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [],
+     "tab": "PAGE 3 · WITHHELD IN FULL",
+     "ref": "C05301269 · approved for release 01-04-2010 · page 3 of 50",
+     "credit": "CIA · \"Project AZORIAN: The Story of the Hughes Glomar Explorer\" · released 2010",
+     "cnt": 2
+    }
+   ],
+   "tail": 1.0
+  },
+  {
+   "t": "hold",
+   "id": "declass",
+   "dur": 5.8,
+   "shots": [
+    {
+     "k": "dc_open",
+     "sub": "CIA · PROJECT AZORIAN · 1968–1975",
+     "ref": "C05301269 · STUDIES IN INTELLIGENCE",
+     "sfx": [
+      {
+       "src": "stamp",
+       "vol": 0.6,
+       "at": 0.9
+      },
+      {
+       "src": "stamp",
+       "vol": 0.75,
+       "at": 2.1
+      },
+      {
+       "src": "type",
+       "vol": 0.3,
+       "at": 2.8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "hold",
+   "id": "title",
+   "dur": 6.0,
+   "chapter": null,
+   "shots": [
+    {
+     "k": "dc_title",
+     "title": "PROJECT AZORIAN",
+     "sub": "The CIA's secret mission to steal a Soviet submarine",
+     "sfx": [
+      {
+       "src": "boom1_far",
+       "vol": 0.4,
+       "at": 0.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "hold",
+   "id": "ch1",
+   "dur": 5.5,
+   "chapter": "The Lost Boat",
+   "shots": [
+    {
+     "k": "dc_chapter",
+     "n": "FILE 01",
+     "title": "The Lost Boat",
+     "sfx": [
+      {
+       "src": "drawer",
+       "vol": 0.4,
+       "at": 0.05
+      },
+      {
+       "src": "boom_hit",
+       "vol": 0.45,
+       "at": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a09",
+   "text": "The file begins with a submarine. Pendant number 722. The Americans called her class Golf-two: a diesel-electric boat carrying three nuclear ballistic missiles, standing upright in her tower.",
+   "shots": [
+    {
+     "k": "dc_print",
+     "dimg": "az_golf2",
+     "cap": "SOVIET GOLF II CLASS SUBMARINE · U.S. NAVY PHOTO",
+     "w": 1,
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.15,
+       0.55,
+       0.45
+      ]
+     ],
+     "tab": "EXHIBIT 4",
+     "label": "Representative footage"
+    },
+    {
+     "k": "dc_doc",
+     "dimg": "az_ciahist@2",
+     "kb": [
+      [
+       1.5,
+       0.5,
+       0.8
+      ],
+      [
+       1.95,
+       0.5,
+       0.8
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.195,
+        0.904,
+        0.697,
+        0.922
+       ],
+       "at": 0.18,
+       "d": 0.28
+      }
+     ],
+     "tab": "CIA · STUDIES IN INTELLIGENCE",
+     "ref": "C05301269 · approved for release 01-04-2010 · page 2 of 50",
+     "credit": "CIA · \"Project AZORIAN: The Story of the Hughes Glomar Explorer\" · released 2010",
+     "cnt": 3
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a10",
+   "text": "According to the C.I.A. history, she sailed from Petropavlovsk, on the Kamchatka peninsula, on about the first of March, 1968. Her orders were to take up a patrol station north-east of Hawaii, within range of the United States.",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       200,
+       38,
+       24
+      ],
+      [
+       185,
+       40,
+       22
+      ]
+     ],
+     "w": 1.3,
+     "geo": "pacific",
+     "relief": false,
+     "kx": 0.8,
+     "pins": [
+      {
+       "ll": [
+        158.65,
+        53.02
+       ],
+       "name": "Petropavlovsk",
+       "sub": "sailed ~1 March 1968",
+       "at": 0.1,
+       "red": true
+      },
+      {
+       "ll": [
+        202.14,
+        21.31
+       ],
+       "name": "Hawaii",
+       "at": 0.3
+      },
+      {
+       "ll": [
+        210.0,
+        29.0
+       ],
+       "name": "patrol area",
+       "sub": "approx.",
+       "at": 0.65
+      }
+     ],
+     "routes": [
+      {
+       "pts": [
+        [
+         158.65,
+         53.02
+        ],
+        [
+         170,
+         47
+        ],
+        [
+         179.9,
+         40.1
+        ],
+        [
+         198,
+         34
+        ],
+        [
+         210.0,
+         29.0
+        ]
+       ],
+       "at": 0.25,
+       "d": 0.55,
+       "red": true
+      }
+     ],
+     "sfx": "whoosh"
+    },
+    {
+     "k": "photo",
+     "img": "az_avacha",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.48
+      ]
+     ],
+     "w": 1,
+     "grade": "cool",
+     "credit": "Petropavlovsk-Kamchatsky, Avacha Bay · Dr.Clang, public domain",
+     "loc": "Petropavlovsk · Kamchatka"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a11",
+   "text": "In Russian records, she was {K one twenty-nine|K-129}. By the usual count, ninety-eight men were aboard. She never reached her station. And she never came home.",
+   "shots": [
+    {
+     "k": "dc_print",
+     "dimg": "az_k129",
+     "cap": "K-129 · PROJECT 629A · HULL 722",
+     "w": 1,
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.45,
+       0.5
+      ]
+     ],
+     "tab": "EXHIBIT 3",
+     "rot": 1.5
+    },
+    {
+     "k": "dc_count",
+     "n": 98,
+     "sub": "crew aboard K-129, by Russian lists",
+     "w": 1,
+     "unit": "MEN",
+     "srcl": "as usually reported"
+    }
+   ],
+   "tail": 0.8
+  },
+  {
+   "t": "vo",
+   "id": "a12",
+   "text": "The history gives her loss a single sentence. The submarine suffered an accident, cause unknown, and sank one thousand, five hundred and sixty miles north-west of Hawaii.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "az_ciahist@4",
+     "kb": [
+      [
+       1.6,
+       0.5,
+       0.2
+      ],
+      [
+       2.05,
+       0.5,
+       0.2
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.129,
+        0.184,
+        0.694,
+        0.203
+       ],
+       "at": 0.25,
+       "d": 0.4
+      }
+     ],
+     "tab": "CIA · STUDIES IN INTELLIGENCE",
+     "ref": "C05301269 · approved for release 01-04-2010 · page 4 of 50",
+     "credit": "CIA · \"Project AZORIAN: The Story of the Hughes Glomar Explorer\" · released 2010",
+     "cnt": 4
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a13",
+   "text": "Moscow searched for two months, from Kamchatka all the way out to the patrol area. The history sums up that search in four words. The Soviet search was fruitless.",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       185,
+       42,
+       22
+      ],
+      [
+       182,
+       41,
+       26
+      ]
+     ],
+     "w": 1,
+     "geo": "pacific",
+     "relief": false,
+     "kx": 0.8,
+     "areas": [
+      {
+       "ll": [
+        172,
+        46
+       ],
+       "r": 11,
+       "at": 0.1
+      },
+      {
+       "ll": [
+        195,
+        36
+       ],
+       "r": 9,
+       "at": 0.3
+      }
+     ],
+     "pins": [
+      {
+       "ll": [
+        158.65,
+        53.02
+       ],
+       "name": "Petropavlovsk",
+       "at": 0.05
+      }
+     ]
+    },
+    {
+     "k": "dc_doc",
+     "dimg": "az_ciahist@4",
+     "kb": [
+      [
+       1.7,
+       0.5,
+       0.2
+      ],
+      [
+       2.1,
+       0.5,
+       0.2215
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.129,
+        0.198,
+        0.694,
+        0.218
+       ],
+       "at": 0.1,
+       "d": 0.3
+      },
+      {
+       "r": [
+        0.128,
+        0.228,
+        0.302,
+        0.242
+       ],
+       "at": 0.45,
+       "d": 0.3
+      }
+     ],
+     "tab": "CIA · STUDIES IN INTELLIGENCE",
+     "ref": "C05301269 · approved for release 01-04-2010 · page 4 of 50",
+     "credit": "CIA · \"Project AZORIAN: The Story of the Hughes Glomar Explorer\" · released 2010",
+     "cnt": 5
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a14",
+   "text": "The Americans, it turns out, had a much better idea where to look. How they knew is not in the history at all. Turn the page, and page three is gone. Withheld in full.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "az_ciahist@3",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.3,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [],
+     "tab": "PAGE 3 · WITHHELD IN FULL",
+     "ref": "C05301269 · approved for release 01-04-2010 · page 3 of 50",
+     "credit": "CIA · \"Project AZORIAN: The Story of the Hughes Glomar Explorer\" · released 2010",
+     "slide": "left",
+     "cnt": 6
+    }
+   ],
+   "tail": 1.0
+  },
+  {
+   "t": "vo",
+   "id": "a15",
+   "text": "Other accounts fill the gap. A review in the C.I.A.'s own in-house journal says the first clue came from Air Force hydrophones, underwater microphones laid to listen for nuclear tests. The Navy's {Sosus|SOSUS} network may have heard it too, but too briefly to recognise.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "az_robarge@2",
+     "kb": [
+      [
+       1.8,
+       0.2745,
+       0.6034999999999999
+      ],
+      [
+       2.3,
+       0.2745,
+       0.6435
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.111,
+        0.629,
+        0.438,
+        0.642
+       ],
+       "at": 0.18,
+       "d": 0.28
+      },
+      {
+       "r": [
+        0.111,
+        0.645,
+        0.438,
+        0.658
+       ],
+       "at": 0.51,
+       "d": 0.28
+      }
+     ],
+     "tab": "CIA · STUDIES IN INTELLIGENCE · 2012",
+     "ref": "Studies in Intelligence Vol. 56, No. 1 · page 26",
+     "credit": "CIA · Studies in Intelligence 56/1 (2012) · review by David Robarge",
+     "cnt": 7
+    },
+    {
+     "k": "dc_recon",
+     "w": 1,
+     "sfx": "shutter",
+     "ocean": true,
+     "ll": [
+      179.9,
+      40.1
+     ],
+     "span": [
+      60,
+      24
+     ],
+     "coords": "NORTH PACIFIC",
+     "sensor": "AFTAC · HYDROPHONE ARRAYS",
+     "date": "MAR 1968",
+     "label": "RECONSTRUCTION"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a16",
+   "text": "Plotted on a chart, later accounts say, the bearings crossed over one patch of ocean. Roughly forty degrees north, right on the line where one day becomes the next. One hundred and eighty degrees.",
+   "shots": [
+    {
+     "k": "dc_recon",
+     "w": 1.4,
+     "sfx": "shutter",
+     "ocean": true,
+     "ll": [
+      179.9,
+      40.1
+     ],
+     "span": [
+      30,
+      3
+     ],
+     "coords": "≈ 40°06′N · 179°54′E (as later reported)",
+     "sensor": "ACOUSTIC FIX · LINES OF BEARING",
+     "date": "08 MAR 1968",
+     "label": "RECONSTRUCTION"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a17",
+   "text": "That summer, according to later accounts, the Navy sent a specially fitted spy submarine, the U.S.S. Halibut, towing cameras over the bottom. After weeks of searching, she found the wreck. Sixteen thousand, five hundred feet down.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "az_halibut",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.47
+      ]
+     ],
+     "w": 1,
+     "grade": "archive",
+     "credit": "U.S. Navy · USS Halibut, 1965",
+     "lt": [
+      "USS Halibut (SSN-587)",
+      "U.S. Navy special-projects submarine"
+     ]
+    },
+    {
+     "k": "dc_count",
+     "n": 16500,
+     "sub": "feet of water over the wreck",
+     "w": 1,
+     "unit": "FEET",
+     "srcl": "CIA history"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a18",
+   "text": "On the bottom lay a missile submarine, nuclear warheads, and whatever papers and code equipment had gone down with her. The U.S. Intelligence Board later said the prize would give information which can be obtained from no other source.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "az_model",
+     "kb": [
+      [
+       1.1,
+       0.45,
+       0.5
+      ],
+      [
+       1.3,
+       0.4,
+       0.52
+      ]
+     ],
+     "w": 1,
+     "credit": "CIA Museum · model of the sunken K-129 made during AZORIAN"
+    },
+    {
+     "k": "dc_doc",
+     "dimg": "az_ciahist@36",
+     "kb": [
+      [
+       1.6,
+       0.5,
+       0.5514999999999999
+      ],
+      [
+       2.05,
+       0.5,
+       0.5914999999999999
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.258,
+        0.582,
+        0.759,
+        0.601
+       ],
+       "at": 0.18,
+       "d": 0.28
+      }
+     ],
+     "tab": "CIA · STUDIES IN INTELLIGENCE",
+     "ref": "C05301269 · approved for release 01-04-2010 · page 36 of 50",
+     "credit": "CIA · \"Project AZORIAN: The Story of the Hughes Glomar Explorer\" · released 2010",
+     "cnt": 8
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a19",
+   "text": "There was just one problem. Nobody had ever lifted anything that big from anywhere near that deep. The history puts it plainly. No country in the world had ever succeeded in raising an object of this size and weight, from such a depth.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "az_ciahist@5",
+     "kb": [
+      [
+       1.6,
+       0.5,
+       0.725
+      ],
+      [
+       2.0,
+       0.5,
+       0.765
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.194,
+        0.748,
+        0.752,
+        0.768
+       ],
+       "at": 0.3,
+       "d": 0.28
+      },
+      {
+       "r": [
+        0.194,
+        0.763,
+        0.724,
+        0.781
+       ],
+       "at": 0.63,
+       "d": 0.28
+      }
+     ],
+     "tab": "CIA · STUDIES IN INTELLIGENCE",
+     "ref": "C05301269 · approved for release 01-04-2010 · page 5 of 50",
+     "credit": "CIA · \"Project AZORIAN: The Story of the Hughes Glomar Explorer\" · released 2010",
+     "cnt": 9
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a20",
+   "text": "Before this, the C.I.A. journal says, the deepest salvage of a ship had been from two hundred and forty-five feet. The Soviet submarine lay nearly seventy times deeper.",
+   "shots": [
+    {
+     "k": "dc_bars",
+     "title": "HOW DEEP",
+     "bars": [
+      [
+       "Deepest ship salvage before AZORIAN",
+       245
+      ],
+      [
+       "K-129 on the sea floor",
+       16500
+      ]
+     ],
+     "w": 1,
+     "unit": "feet",
+     "src": "CIA, Studies in Intelligence, 2012",
+     "hi": 1
+    },
+    {
+     "k": "dc_doc",
+     "dimg": "az_robarge@1",
+     "kb": [
+      [
+       1.8,
+       0.75,
+       0.5465
+      ],
+      [
+       2.3,
+       0.75,
+       0.5865
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.702,
+        0.572,
+        0.876,
+        0.585
+       ],
+       "at": 0.18,
+       "d": 0.28
+      },
+      {
+       "r": [
+        0.612,
+        0.588,
+        0.717,
+        0.601
+       ],
+       "at": 0.51,
+       "d": 0.28
+      }
+     ],
+     "tab": "CIA · STUDIES IN INTELLIGENCE · 2012",
+     "ref": "Studies in Intelligence Vol. 56, No. 1 · page 25",
+     "credit": "CIA · Studies in Intelligence 56/1 (2012) · review by David Robarge",
+     "cnt": 10
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a21",
+   "text": "And it was heavy. The history estimates the target at seventeen hundred and fifty tons, about the weight of a thousand cars, hanging from the end of a line three miles long.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "az_ciahist@9",
+     "kb": [
+      [
+       1.6,
+       0.5,
+       0.5955
+      ],
+      [
+       2.0,
+       0.5,
+       0.6355000000000001
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.182,
+        0.618,
+        0.738,
+        0.639
+       ],
+       "at": 0.18,
+       "d": 0.28
+      },
+      {
+       "r": [
+        0.182,
+        0.632,
+        0.739,
+        0.653
+       ],
+       "at": 0.51,
+       "d": 0.28
+      }
+     ],
+     "tab": "CIA · STUDIES IN INTELLIGENCE",
+     "ref": "C05301269 · approved for release 01-04-2010 · page 9 of 50",
+     "credit": "CIA · \"Project AZORIAN: The Story of the Hughes Glomar Explorer\" · released 2010",
+     "cnt": 11
+    },
+    {
+     "k": "dc_count",
+     "n": 1750,
+     "sub": "estimated weight of the target object",
+     "w": 1,
+     "unit": "TONS",
+     "srcl": "CIA history"
+    }
+   ],
+   "tail": 1.0
+  },
+  {
+   "t": "hold",
+   "id": "ch2",
+   "dur": 5.5,
+   "chapter": "The Billionaire's Ship",
+   "shots": [
+    {
+     "k": "dc_chapter",
+     "n": "FILE 02",
+     "title": "The Billionaire's Ship",
+     "sfx": [
+      {
+       "src": "drawer",
+       "vol": 0.4,
+       "at": 0.05
+      },
+      {
+       "src": "boom_hit",
+       "vol": 0.45,
+       "at": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a22",
+   "text": "On the first of April, 1969, the Deputy Secretary of Defense, David Packard, wrote to the Director of Central Intelligence, Richard Helms. What could be done, he asked, in the next few years, to recover significant components of the sunken submarine?",
+   "shots": [
+    {
+     "k": "dc_print",
+     "dimg": "az_helms",
+     "cap": "RICHARD HELMS · DIRECTOR OF CENTRAL INTELLIGENCE 1966–73",
+     "w": 1,
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.12,
+       0.5,
+       0.45
+      ]
+     ],
+     "tab": "EXHIBIT 6"
+    },
+    {
+     "k": "dc_doc",
+     "dimg": "az_ciahist@4",
+     "kb": [
+      [
+       1.6,
+       0.5,
+       0.35900000000000004
+      ],
+      [
+       2.05,
+       0.5,
+       0.399
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.126,
+        0.388,
+        0.69,
+        0.41
+       ],
+       "at": 0.18,
+       "d": 0.28
+      }
+     ],
+     "tab": "CIA · STUDIES IN INTELLIGENCE",
+     "ref": "C05301269 · approved for release 01-04-2010 · page 4 of 50",
+     "credit": "CIA · \"Project AZORIAN: The Story of the Hughes Glomar Explorer\" · released 2010",
+     "cnt": 12
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a23",
+   "text": "Helms handed it to the agency's scientists. On the first of July, 1969, a small new office opened, carried in C.I.A. records as the Special Projects Staff. Its chief, John Parangosky, had helped run the U-2 and the A-12 spy plane programs.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "az_ciahist@5",
+     "kb": [
+      [
+       1.6,
+       0.5,
+       0.42025
+      ],
+      [
+       2.0,
+       0.5,
+       0.46025
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.196,
+        0.445,
+        0.752,
+        0.462
+       ],
+       "at": 0.18,
+       "d": 0.28
+      },
+      {
+       "r": [
+        0.195,
+        0.457,
+        0.754,
+        0.477
+       ],
+       "at": 0.51,
+       "d": 0.28
+      }
+     ],
+     "tab": "CIA · STUDIES IN INTELLIGENCE",
+     "ref": "C05301269 · approved for release 01-04-2010 · page 5 of 50",
+     "credit": "CIA · \"Project AZORIAN: The Story of the Hughes Glomar Explorer\" · released 2010",
+     "cnt": 13
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a24",
+   "text": "The project got a code name: AZORIAN. Its security system got another one: JENNIFER. When the story finally broke, the newspapers used the wrong one.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "PROJECT · AZORIAN",
+      "SECURITY SYSTEM · JENNIFER"
+     ],
+     "w": 1,
+     "sfx": "tick"
+    },
+    {
+     "k": "dc_doc",
+     "dimg": "az_ciahist@2",
+     "kb": [
+      [
+       1.6,
+       0.5,
+       0.7545
+      ],
+      [
+       2.05,
+       0.5,
+       0.7945
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.16,
+        0.786,
+        0.698,
+        0.803
+       ],
+       "at": 0.18,
+       "d": 0.28
+      }
+     ],
+     "tab": "CIA · STUDIES IN INTELLIGENCE",
+     "ref": "C05301269 · approved for release 01-04-2010 · page 2 of 50",
+     "credit": "CIA · \"Project AZORIAN: The Story of the Hughes Glomar Explorer\" · released 2010",
+     "cnt": 14
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a25",
+   "text": "On paper, the chain ran from the President, through Henry Kissinger's Forty Committee and an executive committee chaired by Packard, down to the Special Projects Staff, and out to a handful of private companies, sworn to secrecy.",
+   "shots": [
+    {
+     "k": "dc_org",
+     "title": "WHO RAN AZORIAN",
+     "nodes": [
+      {
+       "id": "pres",
+       "name": "President Nixon",
+       "role": "approved the mission, June 1974",
+       "x": 0.5,
+       "y": 0.17,
+       "at": 0.02
+      },
+      {
+       "id": "forty",
+       "name": "40 Committee",
+       "role": "Henry Kissinger · covert-action review",
+       "x": 0.24,
+       "y": 0.42,
+       "at": 0.12
+      },
+      {
+       "id": "excom",
+       "name": "Executive Committee",
+       "role": "chair: David Packard, DoD · with DCI Helms",
+       "x": 0.76,
+       "y": 0.42,
+       "at": 0.2,
+       "dimg": "az_helms"
+      },
+      {
+       "id": "sps",
+       "name": "Special Projects Staff",
+       "role": "CIA Science & Technology · John Parangosky",
+       "x": 0.5,
+       "y": 0.62,
+       "at": 0.32
+      },
+      {
+       "id": "gmi",
+       "name": "Global Marine",
+       "role": "designed and ran the ship",
+       "x": 0.16,
+       "y": 0.84,
+       "at": 0.45
+      },
+      {
+       "id": "lock",
+       "name": "Lockheed",
+       "role": "built the claw",
+       "x": 0.5,
+       "y": 0.84,
+       "at": 0.5
+      },
+      {
+       "id": "hughes",
+       "name": "Hughes / Summa Corp.",
+       "role": "the cover story",
+       "x": 0.84,
+       "y": 0.84,
+       "at": 0.58,
+       "red": true,
+       "dimg": "az_hughes"
+      }
+     ],
+     "edges": [
+      [
+       "pres",
+       "forty"
+      ],
+      [
+       "pres",
+       "excom"
+      ],
+      [
+       "forty",
+       "sps"
+      ],
+      [
+       "excom",
+       "sps"
+      ],
+      [
+       "sps",
+       "gmi"
+      ],
+      [
+       "sps",
+       "lock"
+      ],
+      [
+       "sps",
+       "hughes",
+       {
+        "dash": true
+       }
+      ]
+     ],
+     "w": 1.6,
+     "focus": "hughes",
+     "focusAt": 0.72
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a26",
+   "text": "In a room they called the think tank, the engineers weighed everything. Giant floating winches. Buoyancy tanks. Making gas on the sea floor to float the wreck to the top. By the autumn of 1970, they had settled on the most brutal option of all. A ship would simply pull it up.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "az_ciahist@5",
+     "kb": [
+      [
+       1.5,
+       0.5,
+       0.5105
+      ],
+      [
+       1.9,
+       0.5,
+       0.5505
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.228,
+        0.541,
+        0.75,
+        0.56
+       ],
+       "at": 0.18,
+       "d": 0.28
+      }
+     ],
+     "tab": "CIA · STUDIES IN INTELLIGENCE",
+     "ref": "C05301269 · approved for release 01-04-2010 · page 5 of 50",
+     "credit": "CIA · \"Project AZORIAN: The Story of the Hughes Glomar Explorer\" · released 2010",
+     "cnt": 15
+    },
+    {
+     "k": "dc_doc",
+     "dimg": "az_ciahist@9",
+     "kb": [
+      [
+       1.3,
+       0.5,
+       0.5885
+      ],
+      [
+       1.6,
+       0.5,
+       0.6285000000000001
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.182,
+        0.618,
+        0.738,
+        0.639
+       ],
+       "at": 0.4,
+       "d": 0.28
+      }
+     ],
+     "tab": "CIA · STUDIES IN INTELLIGENCE",
+     "ref": "C05301269 · approved for release 01-04-2010 · page 9 of 50",
+     "credit": "CIA · \"Project AZORIAN: The Story of the Hughes Glomar Explorer\" · released 2010",
+     "cnt": 16
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a27",
+   "text": "The ship would lower a claw on a string of pipe, close it around the submarine, and haul it up into a well in the middle of her own hull, where no one outside could see.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "az_ciahist@21",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.45
+      ],
+      [
+       1.4,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [],
+     "tab": "FIGURE 5 · SCHEMATIC DRAWING",
+     "ref": "C05301269 · approved for release 01-04-2010 · page 21 of 50",
+     "credit": "CIA · \"Project AZORIAN: The Story of the Hughes Glomar Explorer\" · released 2010",
+     "cnt": 17
+    },
+    {
+     "k": "photo",
+     "img": "az_ship",
+     "kb": [
+      [
+       1.2,
+       0.5,
+       0.45
+      ],
+      [
+       1.4,
+       0.5,
+       0.4
+      ]
+     ],
+     "w": 1,
+     "grade": "cool",
+     "credit": "U.S. Government"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a28",
+   "text": "And all of it needed a reason to exist. As the engineering took shape, the history says, a cover story began to form. Deep-ocean mining.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "az_ciahist@9",
+     "kb": [
+      [
+       1.6,
+       0.5,
+       0.48200000000000004
+      ],
+      [
+       2.0,
+       0.5,
+       0.522
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.214,
+        0.511,
+        0.74,
+        0.533
+       ],
+       "at": 0.18,
+       "d": 0.28
+      }
+     ],
+     "tab": "CIA · STUDIES IN INTELLIGENCE",
+     "ref": "C05301269 · approved for release 01-04-2010 · page 9 of 50",
+     "credit": "CIA · \"Project AZORIAN: The Story of the Hughes Glomar Explorer\" · released 2010",
+     "cnt": 18
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a29",
+   "text": "The deep Pacific floor is littered with lumps of manganese and other metals, called nodules. In those years, mining them was a real idea. All the C.I.A. needed was a man rich enough, and odd enough, to be believed.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "az_nodules",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.25,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "credit": "NOAA Ocean Exploration · ferromanganese nodules",
+     "label": "Representative footage"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a30",
+   "text": "Howard Hughes. Aviator, film producer, billionaire, by then a recluse that almost nobody saw. His companies were privately owned, with no shareholders to answer to. And he was known for exotic projects. Who would doubt he wanted to mine the ocean?",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "az_hughes2",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.35
+      ],
+      [
+       1.12,
+       0.5,
+       0.3
+      ]
+     ],
+     "w": 1,
+     "fit": "print",
+     "grade": "bw",
+     "credit": "Howard Hughes, 1938 · public domain",
+     "lt": [
+      "Howard Hughes",
+      "the cover"
+     ]
+    },
+    {
+     "k": "dc_doc",
+     "dimg": "az_robarge@4",
+     "kb": [
+      [
+       1.6,
+       0.72,
+       0.2
+      ],
+      [
+       2.0,
+       0.72,
+       0.2385
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.53,
+        0.216,
+        0.895,
+        0.262
+       ],
+       "at": 0.3,
+       "d": 0.35
+      }
+     ],
+     "tab": "CIA · STUDIES IN INTELLIGENCE · 2012",
+     "ref": "Studies in Intelligence Vol. 56, No. 1 · page 28",
+     "credit": "CIA · Studies in Intelligence 56/1 (2012) · review by David Robarge",
+     "cnt": 19
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a31",
+   "text": "In April 1971, the drilling company Global Marine announced it would build a six-hundred-foot mining ship, for the Hughes Tool Company.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "az_ciahist@19",
+     "kb": [
+      [
+       1.6,
+       0.5,
+       0.5055000000000001
+      ],
+      [
+       2.05,
+       0.5,
+       0.5455000000000001
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.208,
+        0.537,
+        0.772,
+        0.554
+       ],
+       "at": 0.18,
+       "d": 0.28
+      }
+     ],
+     "tab": "CIA · STUDIES IN INTELLIGENCE",
+     "ref": "C05301269 · approved for release 01-04-2010 · page 19 of 50",
+     "credit": "CIA · \"Project AZORIAN: The Story of the Hughes Glomar Explorer\" · released 2010",
+     "cnt": 20
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a32",
+   "text": "Inside the government, the odds looked terrible. At an early review, the chance of success was put at about ten percent. The history calls that, quote, a not very assuring number.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "az_ciahist@11",
+     "kb": [
+      [
+       1.5,
+       0.5,
+       0.8
+      ],
+      [
+       1.95,
+       0.5,
+       0.86
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.338,
+        0.889,
+        0.75,
+        0.906
+       ],
+       "at": 0.18,
+       "d": 0.28
+      },
+      {
+       "r": [
+        0.184,
+        0.902,
+        0.752,
+        0.923
+       ],
+       "at": 0.51,
+       "d": 0.28
+      }
+     ],
+     "tab": "CIA · STUDIES IN INTELLIGENCE",
+     "ref": "C05301269 · approved for release 01-04-2010 · page 11 of 50",
+     "credit": "CIA · \"Project AZORIAN: The Story of the Hughes Glomar Explorer\" · released 2010",
+     "cnt": 21
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a33",
+   "text": "The number moved. In 1972 a senior Pentagon official put the odds at twenty to thirty percent, and wanted the program killed. By the eve of the mission, the team's own estimate was ninety.",
+   "shots": [
+    {
+     "k": "dc_bars",
+     "title": "ODDS OF SUCCESS",
+     "bars": [
+      [
+       "Early estimate, 1970",
+       10
+      ],
+      [
+       "Deputy Defense Secretary, 1972",
+       25
+      ],
+      [
+       "Just before the mission, 1974",
+       90
+      ]
+     ],
+     "w": 1,
+     "unit": "%",
+     "src": "CIA history (the 1972 figure was 20–30%)",
+     "hi": 2
+    },
+    {
+     "k": "dc_doc",
+     "dimg": "az_ciahist@17",
+     "kb": [
+      [
+       1.6,
+       0.5,
+       0.7095
+      ],
+      [
+       2.05,
+       0.5,
+       0.7495
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.183,
+        0.741,
+        0.749,
+        0.758
+       ],
+       "at": 0.18,
+       "d": 0.28
+      }
+     ],
+     "tab": "CIA · STUDIES IN INTELLIGENCE",
+     "ref": "C05301269 · approved for release 01-04-2010 · page 17 of 50",
+     "credit": "CIA · \"Project AZORIAN: The Story of the Hughes Glomar Explorer\" · released 2010",
+     "cnt": 22
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a34",
+   "text": "Then there was the money. Almost every time the history gets to the cost, the figure has been cut out. Total cost now was projected to. And then, a white box.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "az_ciahist@12",
+     "kb": [
+      [
+       1.6,
+       0.5,
+       0.82
+      ],
+      [
+       2.3,
+       0.6,
+       0.9
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.146,
+        0.898,
+        0.541,
+        0.916
+       ],
+       "at": 0.35,
+       "d": 0.35
+      }
+     ],
+     "tab": "CIA · STUDIES IN INTELLIGENCE",
+     "ref": "C05301269 · approved for release 01-04-2010 · page 12 of 50",
+     "credit": "CIA · \"Project AZORIAN: The Story of the Hughes Glomar Explorer\" · released 2010",
+     "cnt": 23
+    }
+   ],
+   "tail": 1.0
+  },
+  {
+   "t": "vo",
+   "id": "a35",
+   "text": "What survives is the growth. In less than a year, it jumped more than fifty percent. On the fourth of August, 1971, Packard opened a meeting by saying he considered it necessary to terminate AZORIAN.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "az_ciahist@13",
+     "kb": [
+      [
+       1.5,
+       0.5,
+       0.8
+      ],
+      [
+       1.95,
+       0.5,
+       0.86
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.249,
+        0.903,
+        0.727,
+        0.919
+       ],
+       "at": 0.18,
+       "d": 0.28
+      }
+     ],
+     "tab": "CIA · STUDIES IN INTELLIGENCE",
+     "ref": "C05301269 · approved for release 01-04-2010 · page 13 of 50",
+     "credit": "CIA · \"Project AZORIAN: The Story of the Hughes Glomar Explorer\" · released 2010",
+     "cnt": 24
+    },
+    {
+     "k": "dc_doc",
+     "dimg": "az_ciahist@13",
+     "kb": [
+      [
+       1.6,
+       0.5,
+       0.24249999999999997
+      ],
+      [
+       2.05,
+       0.5,
+       0.2825
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.228,
+        0.275,
+        0.761,
+        0.29
+       ],
+       "at": 0.18,
+       "d": 0.28
+      }
+     ],
+     "tab": "CIA · STUDIES IN INTELLIGENCE",
+     "ref": "C05301269 · approved for release 01-04-2010 · page 13 of 50",
+     "credit": "CIA · \"Project AZORIAN: The Story of the Hughes Glomar Explorer\" · released 2010",
+     "cnt": 25
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a36",
+   "text": "He was talked out of it. So, in turn, were the chairman of the Joint Chiefs, the Navy and the Defense Intelligence Agency, who argued the prize was worth less than promised, and losing value every year it lay on the bottom. In December 1972, President Nixon ordered the work to go on.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "az_ciahist@17",
+     "kb": [
+      [
+       1.6,
+       0.5,
+       0.3245
+      ],
+      [
+       2.0,
+       0.5,
+       0.3645
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.182,
+        0.357,
+        0.748,
+        0.372
+       ],
+       "at": 0.18,
+       "d": 0.28
+      }
+     ],
+     "tab": "CIA · STUDIES IN INTELLIGENCE",
+     "ref": "C05301269 · approved for release 01-04-2010 · page 17 of 50",
+     "credit": "CIA · \"Project AZORIAN: The Story of the Hughes Glomar Explorer\" · released 2010",
+     "cnt": 26
+    },
+    {
+     "k": "dc_doc",
+     "dimg": "az_ciahist@19",
+     "kb": [
+      [
+       1.6,
+       0.5,
+       0.2
+      ],
+      [
+       2.0,
+       0.5,
+       0.22849999999999998
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.207,
+        0.214,
+        0.772,
+        0.228
+       ],
+       "at": 0.18,
+       "d": 0.28
+      },
+      {
+       "r": [
+        0.207,
+        0.229,
+        0.771,
+        0.243
+       ],
+       "at": 0.51,
+       "d": 0.28
+      }
+     ],
+     "tab": "CIA · STUDIES IN INTELLIGENCE",
+     "ref": "C05301269 · approved for release 01-04-2010 · page 19 of 50",
+     "credit": "CIA · \"Project AZORIAN: The Story of the Hughes Glomar Explorer\" · released 2010",
+     "cnt": 27
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a37",
+   "text": "Later reports put the bill at hundreds of millions of dollars. In the agency's own history, the figure is still blanked out.",
+   "shots": [
+    {
+     "k": "stat",
+     "sub": "later estimates of the cost, in 1974 dollars",
+     "w": 1,
+     "big": "up to $500 million",
+     "size": 120,
+     "srcl": "later reports · the CIA figure is still withheld"
+    }
+   ],
+   "tail": 0.6
+  },
+  {
+   "t": "vo",
+   "id": "a38",
+   "text": "The keel was laid on the sixteenth of November, 1971, at Sun Shipbuilding, in Chester, Pennsylvania. Just under a year later she was launched, with champagne, speeches, and a press release. The Hughes Glomar Explorer.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "az_sunship",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "archive",
+     "credit": "National Archives · Sun Shipbuilding, Chester, Pa. (World War I)",
+     "label": "Representative footage"
+    },
+    {
+     "k": "dc_doc",
+     "dimg": "az_ciahist@15",
+     "kb": [
+      [
+       1.6,
+       0.5,
+       0.7934999999999999
+      ],
+      [
+       2.05,
+       0.5,
+       0.8
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.181,
+        0.824,
+        0.746,
+        0.843
+       ],
+       "at": 0.18,
+       "d": 0.28
+      }
+     ],
+     "tab": "CIA · STUDIES IN INTELLIGENCE",
+     "ref": "C05301269 · approved for release 01-04-2010 · page 15 of 50",
+     "credit": "CIA · \"Project AZORIAN: The Story of the Hughes Glomar Explorer\" · released 2010",
+     "cnt": 28
+    },
+    {
+     "k": "dc_print",
+     "dimg": "az_launch",
+     "cap": "LAUNCH · CHESTER, PA. · NOVEMBER 1972",
+     "w": 1,
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.12,
+       0.5,
+       0.45
+      ]
+     ],
+     "tab": "EXHIBIT 7"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a39",
+   "text": "She was a strange-looking ship. A derrick two hundred and thirty-six feet above the waterline. A huge A-frame. Docking legs. A well in her belly big enough to swallow a submarine. To anyone who asked, it was all mining gear.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "az_longbeach",
+     "kb": [
+      [
+       1.1,
+       0.5,
+       0.4
+      ],
+      [
+       1.3,
+       0.5,
+       0.3
+      ]
+     ],
+     "w": 1,
+     "credit": "TedQuackenbush, CC BY-SA 3.0",
+     "grade": "cool"
+    },
+    {
+     "k": "dc_doc",
+     "dimg": "az_ciahist@25",
+     "kb": [
+      [
+       1.6,
+       0.5,
+       0.5149999999999999
+      ],
+      [
+       2.0,
+       0.5,
+       0.5549999999999999
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.275,
+        0.546,
+        0.834,
+        0.564
+       ],
+       "at": 0.18,
+       "d": 0.28
+      }
+     ],
+     "tab": "CIA · STUDIES IN INTELLIGENCE",
+     "ref": "C05301269 · approved for release 01-04-2010 · page 25 of 50",
+     "credit": "CIA · \"Project AZORIAN: The Story of the Hughes Glomar Explorer\" · released 2010",
+     "cnt": 29
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a40",
+   "text": "The claw was built somewhere else. Lockheed put it together out of sight, inside a giant covered barge, the {H.M.B. one|HMB-1}, Hughes Mining Barge number one. The engineers nicknamed the claw Clementine.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "az_mothball",
+     "kb": [
+      [
+       1.1,
+       0.6,
+       0.5
+      ],
+      [
+       1.5,
+       0.62,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "credit": "HMB-1 in Suisun Bay · Loco Steve, CC BY 2.0",
+     "loc": "HMB-1 · later laid up in Suisun Bay"
+    },
+    {
+     "k": "dc_doc",
+     "dimg": "az_robarge@3",
+     "kb": [
+      [
+       1.9,
+       0.35,
+       0.8
+      ],
+      [
+       2.4,
+       0.35,
+       0.8
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.275,
+        0.895,
+        0.341,
+        0.905
+       ],
+       "at": 0.18,
+       "d": 0.28
+      }
+     ],
+     "tab": "CIA · STUDIES IN INTELLIGENCE · 2012",
+     "ref": "Studies in Intelligence Vol. 56, No. 1 · page 27",
+     "credit": "CIA · Studies in Intelligence 56/1 (2012) · review by David Robarge",
+     "cnt": 30
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a41",
+   "text": "Off Catalina Island, the barge was submerged in a quiet cove. At night, the ship moved over it, and the claw was lifted up into her belly. According to one later account, she sailed out carrying thousands of squid, drawn in by the lights.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "az_hmb1",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.15,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "fit": "print",
+     "credit": "HMB-1 · KateK, CC BY-SA 3.0"
+    },
+    {
+     "k": "dc_doc",
+     "dimg": "az_robarge@4",
+     "kb": [
+      [
+       1.6,
+       0.3,
+       0.446
+      ],
+      [
+       2.0,
+       0.3,
+       0.486
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.316,
+        0.377,
+        0.464,
+        0.39
+       ],
+       "at": 0.18,
+       "d": 0.28
+      },
+      {
+       "r": [
+        0.37,
+        0.582,
+        0.471,
+        0.595
+       ],
+       "at": 0.51,
+       "d": 0.28
+      }
+     ],
+     "tab": "CIA · STUDIES IN INTELLIGENCE · 2012",
+     "ref": "Studies in Intelligence Vol. 56, No. 1 · page 28",
+     "credit": "CIA · Studies in Intelligence 56/1 (2012) · review by David Robarge",
+     "cnt": 31
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a42",
+   "text": "She was too wide for the Panama Canal. So in the summer of 1973, she went the long way, down the Atlantic and around South America, through the Strait of Magellan. Twelve thousand, seven hundred miles.",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       275,
+       0,
+       10.5
+      ],
+      [
+       272,
+       -8,
+       10
+      ]
+     ],
+     "w": 1.4,
+     "geo": "pacific",
+     "relief": false,
+     "kx": 0.8,
+     "pins": [
+      {
+       "ll": [
+        284.6,
+        39.85
+       ],
+       "name": "Chester, Pa.",
+       "at": 0.05
+      },
+      {
+       "ll": [
+        289.6,
+        -52.6
+       ],
+       "name": "Strait of Magellan",
+       "at": 0.5,
+       "side": "l"
+      },
+      {
+       "ll": [
+        241.8,
+        33.77
+       ],
+       "name": "Long Beach",
+       "at": 0.85,
+       "side": "l"
+      }
+     ],
+     "routes": [
+      {
+       "pts": [
+        [
+         284.6,
+         39.85
+        ],
+        [
+         295.2,
+         32.3
+        ],
+        [
+         318,
+         10
+        ],
+        [
+         330,
+         -6
+        ],
+        [
+         318,
+         -25
+        ],
+        [
+         300,
+         -45
+        ],
+        [
+         292,
+         -52.0
+        ],
+        [
+         289.6,
+         -52.6
+        ],
+        [
+         285.5,
+         -52.8
+        ],
+        [
+         284,
+         -40
+        ],
+        [
+         288.4,
+         -33.05
+        ],
+        [
+         276,
+         -10
+        ],
+        [
+         262,
+         10
+        ],
+        [
+         248,
+         23
+        ],
+        [
+         241.8,
+         33.77
+        ]
+       ],
+       "at": 0.1,
+       "d": 0.8
+      }
+     ],
+     "sfx": "whoosh"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a43",
+   "text": "On the twelfth of September, she anchored off Valparaíso, Chile, the day after a military coup. Tanks in the streets, a curfew, technicians stuck in a hotel surrounded by soldiers. A covert American intelligence ship, in port during a coup. It was, the history insists, a bizarre coincidence.",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       285,
+       -30,
+       22
+      ],
+      [
+       288.4,
+       -33,
+       40
+      ]
+     ],
+     "w": 1,
+     "geo": "pacific",
+     "relief": false,
+     "kx": 0.8,
+     "pins": [
+      {
+       "ll": [
+        288.4,
+        -33.05
+       ],
+       "name": "Valparaíso",
+       "sub": "12 September 1973",
+       "at": 0.3,
+       "red": true
+      }
+     ]
+    },
+    {
+     "k": "dc_doc",
+     "dimg": "az_ciahist@24",
+     "kb": [
+      [
+       1.6,
+       0.5,
+       0.5479999999999999
+      ],
+      [
+       2.05,
+       0.5,
+       0.588
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.141,
+        0.579,
+        0.707,
+        0.597
+       ],
+       "at": 0.18,
+       "d": 0.28
+      }
+     ],
+     "tab": "CIA · STUDIES IN INTELLIGENCE",
+     "ref": "C05301269 · approved for release 01-04-2010 · page 24 of 50",
+     "credit": "CIA · \"Project AZORIAN: The Story of the Hughes Glomar Explorer\" · released 2010",
+     "cnt": 32
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a44",
+   "text": "On the thirtieth of September, 1973, she tied up at Pier E, in Long Beach, California. Soviet merchant ships came and went from a berth four hundred yards across the channel. There's no evidence, the history says, that they ever guessed.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "az_longbeach2",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "credit": "Tequask, CC BY-SA 4.0",
+     "loc": "Pier E · Long Beach, California"
+    },
+    {
+     "k": "dc_doc",
+     "dimg": "az_ciahist@28",
+     "kb": [
+      [
+       1.6,
+       0.5,
+       0.37000000000000005
+      ],
+      [
+       2.05,
+       0.5,
+       0.41000000000000003
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.212,
+        0.403,
+        0.776,
+        0.417
+       ],
+       "at": 0.18,
+       "d": 0.28
+      }
+     ],
+     "tab": "CIA · STUDIES IN INTELLIGENCE",
+     "ref": "C05301269 · approved for release 01-04-2010 · page 28 of 50",
+     "credit": "CIA · \"Project AZORIAN: The Story of the Hughes Glomar Explorer\" · released 2010",
+     "cnt": 33
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a45",
+   "text": "And still, nothing worked the way it should. The pipe kept jamming. A well gate broke on the first sea trial. A union dispute put a hundred pickets on the pier. In the North Pacific, the weather window ran from July to mid-September. Miss it, and the whole thing slipped a year.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "az_ciahist@27",
+     "kb": [
+      [
+       1.6,
+       0.5,
+       0.622
+      ],
+      [
+       2.0,
+       0.5,
+       0.662
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.285,
+        0.645,
+        0.848,
+        0.664
+       ],
+       "at": 0.18,
+       "d": 0.28
+      },
+      {
+       "r": [
+        0.285,
+        0.66,
+        0.85,
+        0.679
+       ],
+       "at": 0.51,
+       "d": 0.28
+      }
+     ],
+     "tab": "CIA · STUDIES IN INTELLIGENCE",
+     "ref": "C05301269 · approved for release 01-04-2010 · page 27 of 50",
+     "credit": "CIA · \"Project AZORIAN: The Story of the Hughes Glomar Explorer\" · released 2010",
+     "cnt": 34
+    },
+    {
+     "k": "dc_doc",
+     "dimg": "az_ciahist@28",
+     "kb": [
+      [
+       1.5,
+       0.5,
+       0.2
+      ],
+      [
+       1.9,
+       0.5,
+       0.2215
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.211,
+        0.185,
+        0.777,
+        0.2
+       ],
+       "at": 0.18,
+       "d": 0.28
+      },
+      {
+       "r": [
+        0.212,
+        0.244,
+        0.776,
+        0.257
+       ],
+       "at": 0.51,
+       "d": 0.28
+      }
+     ],
+     "tab": "CIA · STUDIES IN INTELLIGENCE",
+     "ref": "C05301269 · approved for release 01-04-2010 · page 28 of 50",
+     "credit": "CIA · \"Project AZORIAN: The Story of the Hughes Glomar Explorer\" · released 2010",
+     "cnt": 35
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a46",
+   "text": "On the seventh of June, 1974, President Nixon approved the mission, with one condition. The recovery must not begin until he was home from a summit in Moscow.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "az_ciahist@36",
+     "kb": [
+      [
+       1.6,
+       0.5,
+       0.6387499999999999
+      ],
+      [
+       2.0,
+       0.5,
+       0.67875
+      ]
+     ],
+     "w": 1,
+     "sfx": [
+      {
+       "src": "page",
+       "vol": 0.4
+      },
+      {
+       "src": "stamp",
+       "at": 0.6,
+       "vol": 0.5
+      }
+     ],
+     "hl": [
+      {
+       "r": [
+        0.227,
+        0.663,
+        0.789,
+        0.68
+       ],
+       "at": 0.18,
+       "d": 0.28
+      },
+      {
+       "r": [
+        0.227,
+        0.678,
+        0.79,
+        0.694
+       ],
+       "at": 0.51,
+       "d": 0.28
+      }
+     ],
+     "tab": "CIA · STUDIES IN INTELLIGENCE",
+     "ref": "C05301269 · approved for release 01-04-2010 · page 36 of 50",
+     "credit": "CIA · \"Project AZORIAN: The Story of the Hughes Glomar Explorer\" · released 2010",
+     "stamps": [
+      {
+       "text": "APPROVED",
+       "at": 0.6,
+       "x": 0.62,
+       "y": 0.55,
+       "rot": -10
+      }
+     ],
+     "cnt": 36
+    }
+   ],
+   "tail": 1.0
+  },
+  {
+   "t": "hold",
+   "id": "ch3",
+   "dur": 5.5,
+   "chapter": "Three Miles Down",
+   "shots": [
+    {
+     "k": "dc_chapter",
+     "n": "FILE 03",
+     "title": "Three Miles Down",
+     "sfx": [
+      {
+       "src": "drawer",
+       "vol": 0.4,
+       "at": 0.05
+      },
+      {
+       "src": "boom_hit",
+       "vol": 0.45,
+       "at": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a47",
+   "text": "On the twentieth of June, 1974, the Hughes Glomar Explorer sailed from Long Beach, with a hundred and seventy-eight men aboard. That was as many as her lifeboats could carry.",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       220,
+       34,
+       24
+      ],
+      [
+       200,
+       38,
+       26
+      ]
+     ],
+     "w": 1,
+     "geo": "pacific",
+     "relief": false,
+     "kx": 0.8,
+     "pins": [
+      {
+       "ll": [
+        241.8,
+        33.77
+       ],
+       "name": "Long Beach",
+       "sub": "20 June 1974",
+       "at": 0.05,
+       "side": "l"
+      },
+      {
+       "ll": [
+        179.9,
+        40.1
+       ],
+       "name": "target",
+       "sub": "4 July 1974",
+       "at": 0.7,
+       "red": true
+      }
+     ],
+     "routes": [
+      {
+       "pts": [
+        [
+         241.8,
+         33.77
+        ],
+        [
+         215,
+         37
+        ],
+        [
+         179.9,
+         40.1
+        ]
+       ],
+       "at": 0.15,
+       "d": 0.6
+      }
+     ],
+     "sfx": "whoosh"
+    },
+    {
+     "k": "dc_doc",
+     "dimg": "az_ciahist@25",
+     "kb": [
+      [
+       1.6,
+       0.5,
+       0.214
+      ],
+      [
+       2.0,
+       0.5,
+       0.254
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.276,
+        0.237,
+        0.835,
+        0.256
+       ],
+       "at": 0.18,
+       "d": 0.28
+      },
+      {
+       "r": [
+        0.277,
+        0.252,
+        0.837,
+        0.271
+       ],
+       "at": 0.51,
+       "d": 0.28
+      }
+     ],
+     "tab": "CIA · STUDIES IN INTELLIGENCE",
+     "ref": "C05301269 · approved for release 01-04-2010 · page 25 of 50",
+     "credit": "CIA · \"Project AZORIAN: The Story of the Hughes Glomar Explorer\" · released 2010",
+     "cnt": 37
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a48",
+   "text": "On the way, they rehearsed two things. How to handle radioactive wreckage. And how to destroy every classified document on board, in a hurry.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "az_ciahist@37",
+     "kb": [
+      [
+       1.6,
+       0.5,
+       0.21116666666666664
+      ],
+      [
+       2.0,
+       0.5,
+       0.25116666666666665
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.292,
+        0.209,
+        0.848,
+        0.226
+       ],
+       "at": 0.12,
+       "d": 0.22
+      },
+      {
+       "r": [
+        0.584,
+        0.253,
+        0.847,
+        0.27
+       ],
+       "at": 0.39,
+       "d": 0.22
+      },
+      {
+       "r": [
+        0.291,
+        0.266,
+        0.65,
+        0.283
+       ],
+       "at": 0.66,
+       "d": 0.22
+      }
+     ],
+     "tab": "CIA · STUDIES IN INTELLIGENCE",
+     "ref": "C05301269 · approved for release 01-04-2010 · page 37 of 50",
+     "credit": "CIA · \"Project AZORIAN: The Story of the Hughes Glomar Explorer\" · released 2010",
+     "cnt": 38
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a49",
+   "text": "On the fourth of July, at one minute past one in the afternoon, she arrived over the target. President Nixon had left Moscow the day before.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "az_ciahist@37",
+     "kb": [
+      [
+       1.6,
+       0.5,
+       0.27825000000000005
+      ],
+      [
+       2.05,
+       0.5,
+       0.31825000000000003
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.289,
+        0.302,
+        0.846,
+        0.32
+       ],
+       "at": 0.18,
+       "d": 0.28
+      },
+      {
+       "r": [
+        0.291,
+        0.317,
+        0.848,
+        0.334
+       ],
+       "at": 0.51,
+       "d": 0.28
+      }
+     ],
+     "tab": "CIA · STUDIES IN INTELLIGENCE",
+     "ref": "C05301269 · approved for release 01-04-2010 · page 37 of 50",
+     "credit": "CIA · \"Project AZORIAN: The Story of the Hughes Glomar Explorer\" · released 2010",
+     "cnt": 39
+    },
+    {
+     "k": "dc_recon",
+     "w": 1,
+     "sfx": "shutter",
+     "ocean": true,
+     "ll": [
+      179.9,
+      40.1
+     ],
+     "span": [
+      8,
+      1.2
+     ],
+     "coords": "RECOVERY SITE · 16,500 FT",
+     "sensor": "HGE · STATION KEEPING",
+     "date": "04 JUL 1974 · 1301",
+     "label": "RECONSTRUCTION"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a50",
+   "text": "Then the Pacific got in the way. Fog. A typhoon, then a tropical storm. Cracks in the docking legs that took seventy-two hours to weld. For two weeks, the claw never left the ship.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "az_ciahist@38",
+     "kb": [
+      [
+       1.5,
+       0.5,
+       0.5723333333333332
+      ],
+      [
+       1.9,
+       0.5,
+       0.6123333333333333
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.212,
+        0.551,
+        0.773,
+        0.568
+       ],
+       "at": 0.1,
+       "d": 0.25
+      },
+      {
+       "r": [
+        0.21,
+        0.623,
+        0.774,
+        0.641
+       ],
+       "at": 0.4,
+       "d": 0.25
+      },
+      {
+       "r": [
+        0.21,
+        0.637,
+        0.776,
+        0.654
+       ],
+       "at": 0.7,
+       "d": 0.25
+      }
+     ],
+     "tab": "CIA · STUDIES IN INTELLIGENCE",
+     "ref": "C05301269 · approved for release 01-04-2010 · page 38 of 50",
+     "credit": "CIA · \"Project AZORIAN: The Story of the Hughes Glomar Explorer\" · released 2010",
+     "cnt": 40
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a51",
+   "text": "On the seventeenth of July, a warning came in. A Soviet Navy ship was heading their way. The Chazhma, a missile-range tracking ship out of Petropavlovsk, with a helicopter on board.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "az_chazhma",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.25,
+       0.45,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "cool",
+     "credit": "U.S. Navy · Soviet missile-range ship Chazhma",
+     "lt": [
+      "Chazhma",
+      "Soviet missile-range instrumentation ship"
+     ]
+    },
+    {
+     "k": "dc_doc",
+     "dimg": "az_ciahist@38",
+     "kb": [
+      [
+       1.6,
+       0.5,
+       0.733
+      ],
+      [
+       2.05,
+       0.5,
+       0.773
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.208,
+        0.764,
+        0.772,
+        0.782
+       ],
+       "at": 0.18,
+       "d": 0.28
+      }
+     ],
+     "tab": "CIA · STUDIES IN INTELLIGENCE",
+     "ref": "C05301269 · approved for release 01-04-2010 · page 38 of 50",
+     "credit": "CIA · \"Project AZORIAN: The Story of the Hughes Glomar Explorer\" · released 2010",
+     "cnt": 41
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a52",
+   "text": "The mission director had canvas-covered crates stacked on the helicopter deck, so the Soviet helicopter could not land. He sent crewmen to the bow, in case it tried to lower men down there.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "az_ciahist@38",
+     "kb": [
+      [
+       1.5,
+       0.5,
+       0.78
+      ],
+      [
+       1.95,
+       0.5,
+       0.84
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.209,
+        0.823,
+        0.771,
+        0.839
+       ],
+       "at": 0.18,
+       "d": 0.28
+      },
+      {
+       "r": [
+        0.208,
+        0.837,
+        0.771,
+        0.854
+       ],
+       "at": 0.51,
+       "d": 0.28
+      }
+     ],
+     "tab": "CIA · STUDIES IN INTELLIGENCE",
+     "ref": "C05301269 · approved for release 01-04-2010 · page 38 of 50",
+     "credit": "CIA · \"Project AZORIAN: The Story of the Hughes Glomar Explorer\" · released 2010",
+     "cnt": 42
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a53",
+   "text": "And he told the officer in charge to be prepared to order emergency destruction of sensitive material, if the Soviets tried to board. A team was picked to hold the control room long enough to do it. The history adds one more detail. Guns were not issued.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "az_ciahist@39",
+     "kb": [
+      [
+       1.6,
+       0.5,
+       0.433
+      ],
+      [
+       2.05,
+       0.5,
+       0.473
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.261,
+        0.466,
+        0.816,
+        0.48
+       ],
+       "at": 0.18,
+       "d": 0.28
+      }
+     ],
+     "tab": "CIA · STUDIES IN INTELLIGENCE",
+     "ref": "C05301269 · approved for release 01-04-2010 · page 39 of 50",
+     "credit": "CIA · \"Project AZORIAN: The Story of the Hughes Glomar Explorer\" · released 2010",
+     "cnt": 43
+    },
+    {
+     "k": "dc_doc",
+     "dimg": "az_ciahist@39",
+     "kb": [
+      [
+       1.9,
+       0.5,
+       0.47500000000000003
+      ],
+      [
+       2.3,
+       0.5,
+       0.515
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.261,
+        0.507,
+        0.504,
+        0.523
+       ],
+       "at": 0.3,
+       "d": 0.3
+      }
+     ],
+     "tab": "CIA · STUDIES IN INTELLIGENCE",
+     "ref": "C05301269 · approved for release 01-04-2010 · page 39 of 50",
+     "credit": "CIA · \"Project AZORIAN: The Story of the Hughes Glomar Explorer\" · released 2010",
+     "cnt": 44
+    }
+   ],
+   "tail": 0.8
+  },
+  {
+   "t": "vo",
+   "id": "a54",
+   "text": "For an hour, the Chazhma's helicopter circled, photographing the ship from every angle. Then the Soviets came on the radio.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "az_chazhma",
+     "kb": [
+      [
+       1.4,
+       0.6,
+       0.45
+      ],
+      [
+       1.7,
+       0.62,
+       0.42
+      ]
+     ],
+     "w": 1,
+     "grade": "cool",
+     "credit": "U.S. Navy"
+    }
+   ],
+   "tail": 0.5
+  },
+  {
+   "t": "vo",
+   "id": "a55",
+   "text": "What kind of vessel are you, they asked. A deep-ocean mining vessel. What kind of equipment? Experimental deep-ocean mining equipment. How much time will you be here? Two to three weeks. And then the Soviet ship signed off. I wish you all the best.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "head": [
+      "RADIO EXCHANGE · 18 JULY 1974",
+      "CHAZHMA and HUGHES GLOMAR EXPLORER"
+     ],
+     "lines": [
+      "CHAZHMA: What kind of vessel are you?",
+      "HGE: A deep-ocean mining vessel.",
+      "HGE: We have experimental deep-ocean mining equipment onboard.",
+      "CHAZHMA: How much time will you be here?",
+      "HGE: We expect to finish testing in two to three weeks.",
+      "CHAZHMA: I wish you all the best."
+     ],
+     "kb": [
+      [
+       1.1,
+       0.5,
+       0.3
+      ],
+      [
+       1.28,
+       0.5,
+       0.33
+      ]
+     ],
+     "w": 1.5,
+     "sfx": "type",
+     "hl": [
+      {
+       "line": 0,
+       "at": 0.05,
+       "d": 0.12
+      },
+      {
+       "line": 1,
+       "at": 0.2,
+       "d": 0.12
+      },
+      {
+       "line": 5,
+       "at": 0.82,
+       "d": 0.12
+      }
+     ],
+     "tab": "CIA · STUDIES IN INTELLIGENCE",
+     "credit": "Text as quoted in the CIA history (released 2010)",
+     "cnt": 45
+    },
+    {
+     "k": "dc_doc",
+     "dimg": "az_ciahist@40",
+     "kb": [
+      [
+       1.7,
+       0.5,
+       0.2
+      ],
+      [
+       2.1,
+       0.5,
+       0.2
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.232,
+        0.151,
+        0.791,
+        0.169
+       ],
+       "at": 0.3,
+       "d": 0.28
+      }
+     ],
+     "tab": "CIA · STUDIES IN INTELLIGENCE",
+     "ref": "C05301269 · approved for release 01-04-2010 · page 40 of 50",
+     "credit": "CIA · \"Project AZORIAN: The Story of the Hughes Glomar Explorer\" · released 2010",
+     "cnt": 46
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a56",
+   "text": "The Chazhma left that night. Four days later, a Soviet salvage tug arrived. The {S.B. ten|SB-10}. It did not leave. It came within two hundred feet. Its crew lounged on deck in swim trunks, took photographs, and measured the ship with a sextant.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "az_ciahist@40",
+     "kb": [
+      [
+       1.5,
+       0.5,
+       0.3666666666666667
+      ],
+      [
+       1.9,
+       0.5,
+       0.4066666666666667
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.263,
+        0.328,
+        0.786,
+        0.343
+       ],
+       "at": 0.1,
+       "d": 0.22
+      },
+      {
+       "r": [
+        0.262,
+        0.414,
+        0.788,
+        0.431
+       ],
+       "at": 0.37,
+       "d": 0.22
+      },
+      {
+       "r": [
+        0.231,
+        0.454,
+        0.788,
+        0.47
+       ],
+       "at": 0.64,
+       "d": 0.22
+      }
+     ],
+     "tab": "CIA · STUDIES IN INTELLIGENCE",
+     "ref": "C05301269 · approved for release 01-04-2010 · page 40 of 50",
+     "credit": "CIA · \"Project AZORIAN: The Story of the Hughes Glomar Explorer\" · released 2010",
+     "cnt": 47
+    },
+    {
+     "k": "dc_doc",
+     "dimg": "az_ciahist@42",
+     "kb": [
+      [
+       1.2,
+       0.5,
+       0.75
+      ],
+      [
+       1.4,
+       0.5,
+       0.8
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [],
+     "tab": "CIA · STUDIES IN INTELLIGENCE",
+     "ref": "C05301269 · approved for release 01-04-2010 · page 42 of 50",
+     "credit": "CIA · \"Project AZORIAN: The Story of the Hughes Glomar Explorer\" · released 2010",
+     "cnt": 48
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a57",
+   "text": "With the tug watching, the pipe went down. Sixty feet at a time, each double length weighing fifteen tons. On the twenty-sixth of July, sonar touched the bottom.",
+   "shots": [
+    {
+     "k": "dc_count",
+     "n": 274,
+     "sub": "sixty-foot doubles of pipe, 16,440 feet, hanging below the ship",
+     "w": 1,
+     "unit": "DOUBLES",
+     "srcl": "CIA history"
+    },
+    {
+     "k": "dc_doc",
+     "dimg": "az_ciahist@40",
+     "kb": [
+      [
+       1.6,
+       0.5,
+       0.615
+      ],
+      [
+       2.05,
+       0.5,
+       0.655
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.263,
+        0.648,
+        0.788,
+        0.662
+       ],
+       "at": 0.18,
+       "d": 0.28
+      }
+     ],
+     "tab": "CIA · STUDIES IN INTELLIGENCE",
+     "ref": "C05301269 · approved for release 01-04-2010 · page 40 of 50",
+     "credit": "CIA · \"Project AZORIAN: The Story of the Hughes Glomar Explorer\" · released 2010",
+     "cnt": 49
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a58",
+   "text": "Then, on a screen in the control center, a hump rose out of the flat line of the sea floor. Again, and again. The history quotes one man who was there. It was the submarine hull, for sure. We were on target.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "az_ciahist@41",
+     "kb": [
+      [
+       1.6,
+       0.5,
+       0.514
+      ],
+      [
+       2.05,
+       0.5,
+       0.554
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.308,
+        0.533,
+        0.824,
+        0.546
+       ],
+       "at": 0.3,
+       "d": 0.28
+      },
+      {
+       "r": [
+        0.306,
+        0.562,
+        0.603,
+        0.575
+       ],
+       "at": 0.63,
+       "d": 0.28
+      }
+     ],
+     "tab": "CIA · STUDIES IN INTELLIGENCE",
+     "ref": "C05301269 · approved for release 01-04-2010 · page 41 of 50",
+     "credit": "CIA · \"Project AZORIAN: The Story of the Hughes Glomar Explorer\" · released 2010",
+     "cnt": 50
+    },
+    {
+     "k": "dc_recon",
+     "w": 1,
+     "sfx": "shutter",
+     "dimg": "az_model",
+     "kb": [
+      [
+       1.3,
+       0.4,
+       0.5
+      ],
+      [
+       1.9,
+       0.38,
+       0.52
+      ]
+     ],
+     "sensor": "HIGH-RESOLUTION SONAR · TV",
+     "coords": "16,500 FT",
+     "date": "JUL 1974",
+     "label": "CIA MODEL OF THE WRECK",
+     "boxes": [
+      {
+       "r": [
+        0.2,
+        0.35,
+        0.6,
+        0.65
+       ],
+       "at": 0.3,
+       "label": "HULL"
+      }
+     ],
+     "credit": "CIA Museum"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a59",
+   "text": "The mission director let the crew file through the control center a few at a time, to see it for themselves. And he had television monitors put up around the ship, so the cooks and divers and drill hands could all watch the lift.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "az_ciahist@41",
+     "kb": [
+      [
+       1.5,
+       0.5,
+       0.6597500000000001
+      ],
+      [
+       1.9,
+       0.5,
+       0.6997500000000001
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.305,
+        0.624,
+        0.827,
+        0.64
+       ],
+       "at": 0.18,
+       "d": 0.28
+      },
+      {
+       "r": [
+        0.305,
+        0.759,
+        0.826,
+        0.776
+       ],
+       "at": 0.51,
+       "d": 0.28
+      }
+     ],
+     "tab": "CIA · STUDIES IN INTELLIGENCE",
+     "ref": "C05301269 · approved for release 01-04-2010 · page 41 of 50",
+     "credit": "CIA · \"Project AZORIAN: The Story of the Hughes Glomar Explorer\" · released 2010",
+     "cnt": 51
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a60",
+   "text": "On the first of August, 1974, the claw closed around the submarine. And lifted it off the bottom.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "az_ciahist@43",
+     "kb": [
+      [
+       1.6,
+       0.45,
+       0.22
+      ],
+      [
+       2.2,
+       0.45,
+       0.2
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.283,
+        0.16,
+        0.341,
+        0.178
+       ],
+       "at": 0.2,
+       "d": 0.2
+      },
+      {
+       "r": [
+        0.316,
+        0.183,
+        0.408,
+        0.197
+       ],
+       "at": 0.45,
+       "d": 0.2
+      },
+      {
+       "r": [
+        0.398,
+        0.198,
+        0.554,
+        0.211
+       ],
+       "at": 0.7,
+       "d": 0.2
+      }
+     ],
+     "tab": "CIA · STUDIES IN INTELLIGENCE",
+     "ref": "C05301269 · approved for release 01-04-2010 · page 43 of 50",
+     "credit": "CIA · \"Project AZORIAN: The Story of the Hughes Glomar Explorer\" · released 2010",
+     "cnt": 52
+    }
+   ],
+   "tail": 1.2
+  },
+  {
+   "t": "vo",
+   "id": "a61",
+   "text": "This is the page where it happens. Lift-off. On the first of August. Lifted from the bottom. Almost everything around those words is withheld.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "az_ciahist@43",
+     "kb": [
+      [
+       2.0,
+       0.45,
+       0.22
+      ],
+      [
+       1.0,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.398,
+        0.198,
+        0.554,
+        0.211
+       ],
+       "at": 0.05,
+       "d": 0.2
+      }
+     ],
+     "tab": "CIA · STUDIES IN INTELLIGENCE",
+     "ref": "C05301269 · approved for release 01-04-2010 · page 43 of 50",
+     "credit": "CIA · \"Project AZORIAN: The Story of the Hughes Glomar Explorer\" · released 2010",
+     "slide": "none",
+     "cnt": 53
+    }
+   ],
+   "tail": 1.5
+  },
+  {
+   "t": "hold",
+   "dur": 2.4,
+   "shots": [
+    {
+     "k": "black",
+     "sfx": {
+      "src": "boom1_far",
+      "vol": 0.5
+     }
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a62",
+   "text": "What the C.I.A. still won't print in its history, its own journal printed in 2012. The claw had been hauled up more than six thousand seven hundred feet, when two of its grabber arms snapped.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "az_robarge@3",
+     "kb": [
+      [
+       1.8,
+       0.2875,
+       0.5954999999999999
+      ],
+      [
+       2.3,
+       0.2875,
+       0.6355
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.131,
+        0.621,
+        0.444,
+        0.634
+       ],
+       "at": 0.35,
+       "d": 0.28
+      },
+      {
+       "r": [
+        0.131,
+        0.637,
+        0.39,
+        0.65
+       ],
+       "at": 0.68,
+       "d": 0.28
+      }
+     ],
+     "tab": "CIA · STUDIES IN INTELLIGENCE · 2012",
+     "ref": "Studies in Intelligence Vol. 56, No. 1 · page 27",
+     "credit": "CIA · Studies in Intelligence 56/1 (2012) · review by David Robarge",
+     "cnt": 54
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a63",
+   "text": "Nearly a hundred feet of the submarine broke away, and fell through the gap. Back to the ocean floor went the missile, its fire control system, and possibly the code equipment. One of the most coveted prizes of the whole operation.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "az_robarge@3",
+     "kb": [
+      [
+       1.8,
+       0.2875,
+       0.6407499999999999
+      ],
+      [
+       2.3,
+       0.2875,
+       0.68075
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.131,
+        0.637,
+        0.444,
+        0.65
+       ],
+       "at": 0.08,
+       "d": 0.18
+      },
+      {
+       "r": [
+        0.131,
+        0.668,
+        0.486,
+        0.681
+       ],
+       "at": 0.31,
+       "d": 0.18
+      },
+      {
+       "r": [
+        0.131,
+        0.684,
+        0.468,
+        0.697
+       ],
+       "at": 0.54,
+       "d": 0.18
+      },
+      {
+       "r": [
+        0.131,
+        0.7,
+        0.444,
+        0.729
+       ],
+       "at": 0.77,
+       "d": 0.18
+      }
+     ],
+     "tab": "CIA · STUDIES IN INTELLIGENCE · 2012",
+     "ref": "Studies in Intelligence Vol. 56, No. 1 · page 27",
+     "credit": "CIA · Studies in Intelligence 56/1 (2012) · review by David Robarge",
+     "cnt": 55
+    },
+    {
+     "k": "clip",
+     "v": "az_v_burial",
+     "ss": 813.0,
+     "w": 1,
+     "label": "Representative footage",
+     "credit": "CIA · burial at sea of six K-129 crewmen, Sept. 4, 1974",
+     "crop": "600:440:20:20",
+     "grade": "archive",
+     "rate": 0.6
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a64",
+   "text": "The engineers later found two causes. The sea floor was harder than expected, so the claw had been driven into it with an extra million pounds of weight. And the steel in the grabbers, very strong, was also brittle. Especially in the cold of the deep ocean.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "az_robarge@3",
+     "kb": [
+      [
+       1.8,
+       0.2875,
+       0.7295
+      ],
+      [
+       2.3,
+       0.2875,
+       0.7695000000000001
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.131,
+        0.763,
+        0.444,
+        0.776
+       ],
+       "at": 0.18,
+       "d": 0.28
+      }
+     ],
+     "tab": "CIA · STUDIES IN INTELLIGENCE · 2012",
+     "ref": "Studies in Intelligence Vol. 56, No. 1 · page 27",
+     "credit": "CIA · Studies in Intelligence 56/1 (2012) · review by David Robarge",
+     "cnt": 56
+    },
+    {
+     "k": "dc_doc",
+     "dimg": "az_robarge@3",
+     "kb": [
+      [
+       1.8,
+       0.72,
+       0.2
+      ],
+      [
+       2.3,
+       0.72,
+       0.2
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.537,
+        0.105,
+        0.89,
+        0.135
+       ],
+       "at": 0.2,
+       "d": 0.28
+      },
+      {
+       "r": [
+        0.537,
+        0.154,
+        0.89,
+        0.183
+       ],
+       "at": 0.53,
+       "d": 0.28
+      }
+     ],
+     "tab": "CIA · STUDIES IN INTELLIGENCE · 2012",
+     "ref": "Studies in Intelligence Vol. 56, No. 1 · page 27",
+     "credit": "CIA · Studies in Intelligence 56/1 (2012) · review by David Robarge",
+     "cnt": 57
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a65",
+   "text": "Decades later, one of the ship's lead engineers told the C.I.A., Why the claw broke has continued to haunt me.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "az_painting",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.15,
+       0.45,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "credit": "CIA · engineer Sherman Wetmore at CIA headquarters, 2022"
+    },
+    {
+     "k": "quote",
+     "text": "Why the claw broke has continued to haunt me.",
+     "who": "Sherman Wetmore, Global Marine engineer · CIA, 2022",
+     "w": 1
+    }
+   ],
+   "tail": 1.0
+  },
+  {
+   "t": "vo",
+   "id": "a66",
+   "text": "What stayed in the claw was the front of the submarine. By the most common account, about thirty-eight feet of it. Still coming up.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "az_model",
+     "kb": [
+      [
+       1.4,
+       0.25,
+       0.5
+      ],
+      [
+       1.6,
+       0.22,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "credit": "CIA Museum · model of the sunken K-129"
+    },
+    {
+     "k": "stat",
+     "sub": "of the submarine raised, by the most common account",
+     "w": 1,
+     "big": "≈ 38 ft",
+     "size": 140,
+     "srcl": "Sontag & Drew, 1998 · as cited by the National Security Archive"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a67",
+   "text": "On the surface, the Soviet tug was still circling. On the sixth of August, it came within seventy-five yards, sounded three long blasts of its whistle, and turned for home. Its crew were waving.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "az_ciahist@45",
+     "kb": [
+      [
+       1.6,
+       0.5,
+       0.3995
+      ],
+      [
+       2.0,
+       0.5,
+       0.4395
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.308,
+        0.418,
+        0.826,
+        0.432
+       ],
+       "at": 0.18,
+       "d": 0.28
+      },
+      {
+       "r": [
+        0.277,
+        0.446,
+        0.829,
+        0.462
+       ],
+       "at": 0.51,
+       "d": 0.28
+      }
+     ],
+     "tab": "CIA · STUDIES IN INTELLIGENCE",
+     "ref": "C05301269 · approved for release 01-04-2010 · page 45 of 50",
+     "credit": "CIA · \"Project AZORIAN: The Story of the Hughes Glomar Explorer\" · released 2010",
+     "cnt": 58
+    },
+    {
+     "k": "dc_doc",
+     "dimg": "az_ciahist@46",
+     "kb": [
+      [
+       1.7,
+       0.5,
+       0.2
+      ],
+      [
+       2.1,
+       0.5,
+       0.2
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.244,
+        0.111,
+        0.804,
+        0.128
+       ],
+       "at": 0.18,
+       "d": 0.28
+      }
+     ],
+     "tab": "CIA · STUDIES IN INTELLIGENCE",
+     "ref": "C05301269 · approved for release 01-04-2010 · page 46 of 50",
+     "credit": "CIA · \"Project AZORIAN: The Story of the Hughes Glomar Explorer\" · released 2010",
+     "cnt": 59
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a68",
+   "text": "The history allows itself a small joke. One can only conjecture, it says, the reaction and chagrin of Soviet authorities, when they later realized that two Soviet Navy ships had, in effect, witnessed the recovery of their own lost submarine.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "az_ciahist@46",
+     "kb": [
+      [
+       1.6,
+       0.5,
+       0.2
+      ],
+      [
+       2.0,
+       0.5,
+       0.22849999999999998
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.244,
+        0.206,
+        0.805,
+        0.222
+       ],
+       "at": 0.15,
+       "d": 0.35
+      },
+      {
+       "r": [
+        0.245,
+        0.236,
+        0.678,
+        0.25
+       ],
+       "at": 0.55,
+       "d": 0.35
+      }
+     ],
+     "tab": "CIA · STUDIES IN INTELLIGENCE",
+     "ref": "C05301269 · approved for release 01-04-2010 · page 46 of 50",
+     "credit": "CIA · \"Project AZORIAN: The Story of the Hughes Glomar Explorer\" · released 2010",
+     "cnt": 60
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a69",
+   "text": "By the eighth of August, the section was inside the ship. Before anything else, a team checked it for radiation. Evidence of plutonium was found.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "az_ciahist@46",
+     "kb": [
+      [
+       1.7,
+       0.5,
+       0.6784999999999999
+      ],
+      [
+       2.15,
+       0.5,
+       0.7184999999999999
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.435,
+        0.712,
+        0.802,
+        0.725
+       ],
+       "at": 0.5,
+       "d": 0.25
+      }
+     ],
+     "tab": "CIA · STUDIES IN INTELLIGENCE",
+     "ref": "C05301269 · approved for release 01-04-2010 · page 46 of 50",
+     "credit": "CIA · \"Project AZORIAN: The Story of the Hughes Glomar Explorer\" · released 2010",
+     "cnt": 61
+    }
+   ],
+   "tail": 0.6
+  },
+  {
+   "t": "vo",
+   "id": "a70",
+   "text": "The high explosive in one or more of the nuclear torpedoes had gone off, without setting off a nuclear blast. The warheads, the history says, were one point safe.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "az_ciahist@46",
+     "kb": [
+      [
+       1.7,
+       0.5,
+       0.7355
+      ],
+      [
+       2.15,
+       0.5,
+       0.7755000000000001
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.244,
+        0.769,
+        0.805,
+        0.782
+       ],
+       "at": 0.18,
+       "d": 0.28
+      }
+     ],
+     "tab": "CIA · STUDIES IN INTELLIGENCE",
+     "ref": "C05301269 · approved for release 01-04-2010 · page 46 of 50",
+     "credit": "CIA · \"Project AZORIAN: The Story of the Hughes Glomar Explorer\" · released 2010",
+     "cnt": 62
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a71",
+   "text": "Other things came up from three miles down. A jerry can, full of what the crew called torpedo juice, without a drop spilled. And wedged in the hull, manganese nodules. Real ones. As if the cover story had come true.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "az_ciahist@47",
+     "kb": [
+      [
+       1.6,
+       0.5,
+       0.6114999999999999
+      ],
+      [
+       2.0,
+       0.5,
+       0.6515
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.287,
+        0.639,
+        0.814,
+        0.664
+       ],
+       "at": 0.18,
+       "d": 0.28
+      }
+     ],
+     "tab": "CIA · STUDIES IN INTELLIGENCE",
+     "ref": "C05301269 · approved for release 01-04-2010 · page 47 of 50",
+     "credit": "CIA · \"Project AZORIAN: The Story of the Hughes Glomar Explorer\" · released 2010",
+     "cnt": 63
+    },
+    {
+     "k": "dc_print",
+     "dimg": "az_nodule",
+     "cap": "MANGANESE NODULE · ENCASED IN LUCITE · CIA MUSEUM",
+     "w": 1,
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.12,
+       0.5,
+       0.45
+      ]
+     ],
+     "tab": "EXHIBIT 8",
+     "rot": 1.2
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a72",
+   "text": "And six men. The remains of six Soviet submariners.",
+   "shots": [
+    {
+     "k": "clip",
+     "v": "az_v_burial",
+     "ss": 180.0,
+     "w": 1,
+     "credit": "CIA · burial at sea of six K-129 crewmen, Sept. 4, 1974",
+     "crop": "600:440:20:20",
+     "grade": "archive",
+     "rate": 0.8
+    }
+   ],
+   "tail": 1.2
+  },
+  {
+   "t": "vo",
+   "id": "a73",
+   "text": "On the fourth of September, 1974, the crew of the Glomar Explorer gave them a military burial at sea. The Soviet naval flag and the American flag were hung side by side. The men were lowered into the Pacific in a metal casket. The C.I.A. filmed all of it.",
+   "shots": [
+    {
+     "k": "clip",
+     "v": "az_v_burial",
+     "ss": 300.0,
+     "w": 1,
+     "credit": "CIA · burial at sea of six K-129 crewmen, Sept. 4, 1974",
+     "crop": "600:440:20:20",
+     "grade": "archive"
+    },
+    {
+     "k": "clip",
+     "v": "az_v_burial",
+     "ss": 662.0,
+     "w": 1,
+     "credit": "CIA · burial at sea of six K-129 crewmen, Sept. 4, 1974",
+     "crop": "600:440:20:20",
+     "grade": "archive"
+    }
+   ],
+   "tail": 1.5
+  },
+  {
+   "t": "vo",
+   "id": "a74",
+   "text": "What else they found, what it told them, and whether it was worth it, the history does not say. It follows the mission to Hawaii. And then, as the important task of exploiting the intelligence began, the page goes white.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "az_ciahist@48",
+     "kb": [
+      [
+       1.5,
+       0.5,
+       0.78
+      ],
+      [
+       1.15,
+       0.5,
+       0.7
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.232,
+        0.798,
+        0.763,
+        0.815
+       ],
+       "at": 0.18,
+       "d": 0.28
+      },
+      {
+       "r": [
+        0.429,
+        0.814,
+        0.765,
+        0.83
+       ],
+       "at": 0.51,
+       "d": 0.28
+      }
+     ],
+     "tab": "CIA · STUDIES IN INTELLIGENCE",
+     "ref": "C05301269 · approved for release 01-04-2010 · page 48 of 50",
+     "credit": "CIA · \"Project AZORIAN: The Story of the Hughes Glomar Explorer\" · released 2010",
+     "cnt": 64
+    },
+    {
+     "k": "dc_doc",
+     "dimg": "az_ciahist@49",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.3
+      ],
+      [
+       1.15,
+       0.5,
+       0.28
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [],
+     "tab": "CIA · STUDIES IN INTELLIGENCE",
+     "ref": "C05301269 · approved for release 01-04-2010 · page 49 of 50",
+     "credit": "CIA · \"Project AZORIAN: The Story of the Hughes Glomar Explorer\" · released 2010",
+     "cnt": 65
+    }
+   ],
+   "tail": 1.0
+  },
+  {
+   "t": "hold",
+   "id": "ch4",
+   "dur": 5.5,
+   "chapter": "The Leak",
+   "shots": [
+    {
+     "k": "dc_chapter",
+     "n": "FILE 04",
+     "title": "The Leak",
+     "sfx": [
+      {
+       "src": "drawer",
+       "vol": 0.4,
+       "at": 0.05
+      },
+      {
+       "src": "boom_hit",
+       "vol": 0.45,
+       "at": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a75",
+   "text": "The ship was back in Hawaii by mid-August. The Director of Central Intelligence, William Colby, wanted to go back for the rest. A second mission was planned. Code name, MATADOR.",
+   "shots": [
+    {
+     "k": "dc_print",
+     "dimg": "az_colby",
+     "cap": "WILLIAM E. COLBY · DIRECTOR OF CENTRAL INTELLIGENCE 1973–76",
+     "w": 1,
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.45
+      ],
+      [
+       1.12,
+       0.5,
+       0.4
+      ]
+     ],
+     "tab": "EXHIBIT 9"
+    },
+    {
+     "k": "dc_doc",
+     "dimg": "az_robarge@5",
+     "kb": [
+      [
+       1.9,
+       0.3,
+       0.2
+      ],
+      [
+       2.4,
+       0.3,
+       0.2225
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.253,
+        0.216,
+        0.343,
+        0.229
+       ],
+       "at": 0.18,
+       "d": 0.28
+      }
+     ],
+     "tab": "CIA · STUDIES IN INTELLIGENCE · 2012",
+     "ref": "Studies in Intelligence Vol. 56, No. 1 · page 29",
+     "credit": "CIA · Studies in Intelligence 56/1 (2012) · review by David Robarge",
+     "cnt": 66
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a76",
+   "text": "But the secret was already leaking. And it started with a burglary. In June 1974, weeks before the lift, thieves broke into the Los Angeles headquarters of Hughes's Summa Corporation, and stole documents.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "az_ciahist@2",
+     "kb": [
+      [
+       1.6,
+       0.5,
+       0.5295
+      ],
+      [
+       2.0,
+       0.5,
+       0.5695
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.161,
+        0.554,
+        0.697,
+        0.57
+       ],
+       "at": 0.18,
+       "d": 0.28
+      },
+      {
+       "r": [
+        0.129,
+        0.569,
+        0.698,
+        0.585
+       ],
+       "at": 0.51,
+       "d": 0.28
+      }
+     ],
+     "tab": "CIA · STUDIES IN INTELLIGENCE",
+     "ref": "C05301269 · approved for release 01-04-2010 · page 2 of 50",
+     "credit": "CIA · \"Project AZORIAN: The Story of the Hughes Glomar Explorer\" · released 2010",
+     "cnt": 67
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a77",
+   "text": "The C.I.A. feared that one of them was a memo to Howard Hughes about a plan to raise a Soviet submarine. To get it back, investigators had to be told why it mattered. And from there, the story reached reporters. The memo, by a later account, had probably never left the building.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "az_ciahist@2",
+     "kb": [
+      [
+       1.5,
+       0.5,
+       0.58
+      ],
+      [
+       1.8,
+       0.5,
+       0.62
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.129,
+        0.569,
+        0.698,
+        0.585
+       ],
+       "at": 0.18,
+       "d": 0.28
+      }
+     ],
+     "tab": "CIA · STUDIES IN INTELLIGENCE",
+     "ref": "C05301269 · approved for release 01-04-2010 · page 2 of 50",
+     "credit": "CIA · \"Project AZORIAN: The Story of the Hughes Glomar Explorer\" · released 2010",
+     "cnt": 68
+    },
+    {
+     "k": "dc_doc",
+     "dimg": "az_robarge@4",
+     "kb": [
+      [
+       1.9,
+       0.45,
+       0.86
+      ],
+      [
+       2.3,
+       0.45,
+       0.9
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.098,
+        0.908,
+        0.79,
+        0.922
+       ],
+       "at": 0.18,
+       "d": 0.28
+      }
+     ],
+     "tab": "CIA · STUDIES IN INTELLIGENCE · 2012",
+     "ref": "Studies in Intelligence Vol. 56, No. 1 · page 28",
+     "credit": "CIA · Studies in Intelligence 56/1 (2012) · review by David Robarge",
+     "cnt": 69
+    }
+   ],
+   "w": 1
+  },
+  {
+   "t": "vo",
+   "id": "a78",
+   "text": "For months, Colby went to editors in person and asked them to hold the story. On the seventh of February, 1975, in the Oval Office, he had to tell President Ford it hadn't worked.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "az_colbynsc",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.45
+      ],
+      [
+       1.2,
+       0.5,
+       0.4
+      ]
+     ],
+     "w": 1,
+     "grade": "archive",
+     "credit": "National Archives · Colby at a National Security Council meeting, 1975"
+    },
+    {
+     "k": "dc_doc",
+     "dimg": "az_memcon02@1",
+     "kb": [
+      [
+       1.4,
+       0.5,
+       0.337675
+      ],
+      [
+       1.75,
+       0.5,
+       0.377675
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.4141,
+        0.4078,
+        0.6413,
+        0.4224
+       ],
+       "at": 0.18,
+       "d": 0.28
+      },
+      {
+       "r": [
+        0.4219,
+        0.3332,
+        0.6823,
+        0.3473
+       ],
+       "at": 0.51,
+       "d": 0.28
+      }
+     ],
+     "tab": "THE WHITE HOUSE · MEMORANDUM OF CONVERSATION",
+     "ref": "Gerald R. Ford Library · declassified w/ portions exempted",
+     "credit": "White House memorandum of conversation · Feb. 7, 1975 · Gerald R. Ford Library",
+     "cnt": 70
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a79",
+   "text": "The note-taker wrote down his words. I hate to raise this, but the Los Angeles Times just asked whether we had raised a piece of a Soviet submarine.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "az_memcon02@2",
+     "kb": [
+      [
+       1.6,
+       0.5,
+       0.2
+      ],
+      [
+       2.0,
+       0.5,
+       0.2
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.1738,
+        0.1447,
+        0.7324,
+        0.1628
+       ],
+       "at": 0.15,
+       "d": 0.35
+      },
+      {
+       "r": [
+        0.1732,
+        0.1593,
+        0.7669,
+        0.1779
+       ],
+       "at": 0.55,
+       "d": 0.35
+      }
+     ],
+     "tab": "THE WHITE HOUSE · MEMORANDUM OF CONVERSATION",
+     "ref": "Gerald R. Ford Library · declassified w/ portions exempted",
+     "credit": "White House memorandum of conversation · Feb. 7, 1975 · Gerald R. Ford Library",
+     "stamps": [
+      {
+       "text": "CONFIDENTIAL",
+       "at": 0.05,
+       "x": 0.62,
+       "y": 0.06,
+       "rot": -6
+      }
+     ],
+     "cnt": 71
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a80",
+   "text": "That same day, the Times put it on the front page. U.S. Reported After Russ Sub. It was garbled. It even placed the operation in the Atlantic. But it was out.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "U.S. REPORTED AFTER RUSS SUB",
+      "LOS ANGELES TIMES · FEBRUARY 7, 1975"
+     ],
+     "w": 1,
+     "credit": "Headline as quoted by the CIA"
+    },
+    {
+     "k": "dc_doc",
+     "dimg": "az_robarge@4",
+     "kb": [
+      [
+       1.7,
+       0.72,
+       0.44950000000000007
+      ],
+      [
+       2.1,
+       0.72,
+       0.48950000000000005
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.662,
+        0.38,
+        0.854,
+        0.393
+       ],
+       "at": 0.18,
+       "d": 0.28
+      },
+      {
+       "r": [
+        0.803,
+        0.586,
+        0.867,
+        0.599
+       ],
+       "at": 0.51,
+       "d": 0.28
+      }
+     ],
+     "tab": "CIA · STUDIES IN INTELLIGENCE · 2012",
+     "ref": "Studies in Intelligence Vol. 56, No. 1 · page 28",
+     "credit": "CIA · Studies in Intelligence 56/1 (2012) · review by David Robarge",
+     "cnt": 72
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a81",
+   "text": "For five more weeks, Colby held the line. Then the columnist Jack Anderson pieced the whole story together, turned down a personal appeal from Colby, and on the eighteenth of March, 1975, put it out on national television and radio.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "az_robarge@4",
+     "kb": [
+      [
+       1.7,
+       0.72,
+       0.5925
+      ],
+      [
+       2.1,
+       0.72,
+       0.6325000000000001
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.587,
+        0.618,
+        0.759,
+        0.631
+       ],
+       "at": 0.18,
+       "d": 0.28
+      },
+      {
+       "r": [
+        0.584,
+        0.634,
+        0.791,
+        0.647
+       ],
+       "at": 0.51,
+       "d": 0.28
+      }
+     ],
+     "tab": "CIA · STUDIES IN INTELLIGENCE · 2012",
+     "ref": "Studies in Intelligence Vol. 56, No. 1 · page 28",
+     "credit": "CIA · Studies in Intelligence 56/1 (2012) · review by David Robarge",
+     "cnt": 73
+    },
+    {
+     "k": "dc_doc",
+     "dimg": "az_ciahist@2",
+     "kb": [
+      [
+       1.6,
+       0.5,
+       0.443
+      ],
+      [
+       2.05,
+       0.5,
+       0.483
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.162,
+        0.475,
+        0.697,
+        0.491
+       ],
+       "at": 0.18,
+       "d": 0.28
+      }
+     ],
+     "tab": "CIA · STUDIES IN INTELLIGENCE",
+     "ref": "C05301269 · approved for release 01-04-2010 · page 2 of 50",
+     "credit": "CIA · \"Project AZORIAN: The Story of the Hughes Glomar Explorer\" · released 2010",
+     "cnt": 74
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a82",
+   "text": "His reason. Navy experts have told us, he said, that the sunken sub contains no real secrets, and that the project, therefore, is a waste of the taxpayers' money.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "az_robarge@5",
+     "kb": [
+      [
+       1.9,
+       0.3,
+       0.2
+      ],
+      [
+       2.4,
+       0.3,
+       0.2
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.271,
+        0.105,
+        0.477,
+        0.118
+       ],
+       "at": 0.1,
+       "d": 0.2
+      },
+      {
+       "r": [
+        0.118,
+        0.121,
+        0.477,
+        0.134
+       ],
+       "at": 0.35,
+       "d": 0.2
+      },
+      {
+       "r": [
+        0.118,
+        0.137,
+        0.491,
+        0.15
+       ],
+       "at": 0.6,
+       "d": 0.2
+      },
+      {
+       "r": [
+        0.118,
+        0.153,
+        0.3,
+        0.166
+       ],
+       "at": 0.85,
+       "d": 0.2
+      }
+     ],
+     "tab": "CIA · STUDIES IN INTELLIGENCE · 2012",
+     "ref": "Studies in Intelligence Vol. 56, No. 1 · page 29",
+     "credit": "CIA · Studies in Intelligence 56/1 (2012) · review by David Robarge",
+     "cnt": 75
+    },
+    {
+     "k": "quote",
+     "text": "Navy experts have told us that the sunken sub contains no real secrets...",
+     "who": "Jack Anderson, March 1975 · as quoted by the CIA",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a83",
+   "text": "The next morning, the New York Times had it too, and the President's team met in the Cabinet Room. The Defense Secretary, James Schlesinger, sounded almost proud. This episode has been a major American accomplishment, he said. The operation is a marvel. Technically, and with maintaining secrecy.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "az_memcon03@1",
+     "kb": [
+      [
+       1.4,
+       0.5,
+       0.33780000000000004
+      ],
+      [
+       1.7,
+       0.5,
+       0.3778
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.4023,
+        0.3705,
+        0.6517,
+        0.3851
+       ],
+       "at": 0.18,
+       "d": 0.28
+      }
+     ],
+     "tab": "THE WHITE HOUSE · MEMORANDUM OF CONVERSATION",
+     "ref": "Gerald R. Ford Library · declassified w/ portions exempted",
+     "credit": "White House memorandum of conversation · Mar. 19, 1975 · Gerald R. Ford Library",
+     "cnt": 76
+    },
+    {
+     "k": "dc_doc",
+     "dimg": "az_memcon03@1",
+     "kb": [
+      [
+       1.6,
+       0.5,
+       0.4665500000000001
+      ],
+      [
+       2.0,
+       0.5,
+       0.5065500000000001
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.166,
+        0.4909,
+        0.8053,
+        0.5066
+       ],
+       "at": 0.2,
+       "d": 0.3
+      },
+      {
+       "r": [
+        0.166,
+        0.505,
+        0.806,
+        0.5237
+       ],
+       "at": 0.55,
+       "d": 0.3
+      }
+     ],
+     "tab": "THE WHITE HOUSE · MEMORANDUM OF CONVERSATION",
+     "ref": "Gerald R. Ford Library · declassified w/ portions exempted",
+     "credit": "White House memorandum of conversation · Mar. 19, 1975 · Gerald R. Ford Library",
+     "stamps": [
+      {
+       "text": "SECRET / NODIS",
+       "at": 0.05,
+       "x": 0.6,
+       "y": 0.06,
+       "rot": -6
+      }
+     ],
+     "cnt": 77
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a84",
+   "text": "Schlesinger wanted to admit the bare facts. There is no plausible denial story, he said, so no comment will be taken as a confirmation. Colby disagreed. I go back to the U-2, he said. We should not put the Soviet Union under such pressure to respond.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "az_memcon03@1",
+     "kb": [
+      [
+       1.6,
+       0.5,
+       0.5490666666666667
+      ],
+      [
+       2.0,
+       0.5,
+       0.5890666666666667
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.168,
+        0.5665,
+        0.8053,
+        0.5817
+       ],
+       "at": 0.1,
+       "d": 0.2
+      },
+      {
+       "r": [
+        0.1673,
+        0.5822,
+        0.763,
+        0.5958
+       ],
+       "at": 0.35,
+       "d": 0.2
+      },
+      {
+       "r": [
+        0.168,
+        0.5968,
+        0.8118,
+        0.6114
+       ],
+       "at": 0.6,
+       "d": 0.2
+      }
+     ],
+     "tab": "THE WHITE HOUSE · MEMORANDUM OF CONVERSATION",
+     "ref": "Gerald R. Ford Library · declassified w/ portions exempted",
+     "credit": "White House memorandum of conversation · Mar. 19, 1975 · Gerald R. Ford Library",
+     "cnt": 78
+    },
+    {
+     "k": "dc_doc",
+     "dimg": "az_memcon03@2",
+     "kb": [
+      [
+       1.6,
+       0.5,
+       0.2
+      ],
+      [
+       2.0,
+       0.5,
+       0.2
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.14,
+        0.1416,
+        0.748,
+        0.1583
+       ],
+       "at": 0.15,
+       "d": 0.3
+      },
+      {
+       "r": [
+        0.1393,
+        0.1568,
+        0.4264,
+        0.1724
+       ],
+       "at": 0.5,
+       "d": 0.3
+      }
+     ],
+     "tab": "THE WHITE HOUSE · MEMORANDUM OF CONVERSATION",
+     "ref": "Gerald R. Ford Library · declassified w/ portions exempted",
+     "credit": "White House memorandum of conversation · Mar. 19, 1975 · Gerald R. Ford Library",
+     "cnt": 79
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a85",
+   "text": "Colby won. Officially, the government said nothing. The Soviets didn't need to be told. They sent a ship to sit over the wreck. And with the cover blown, the White House cancelled MATADOR. Most of {K one twenty-nine|K-129} is still down there.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "az_ciahist@49",
+     "kb": [
+      [
+       1.6,
+       0.5,
+       0.40825000000000006
+      ],
+      [
+       2.0,
+       0.5,
+       0.44825000000000004
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.291,
+        0.429,
+        0.858,
+        0.453
+       ],
+       "at": 0.18,
+       "d": 0.28
+      },
+      {
+       "r": [
+        0.293,
+        0.445,
+        0.857,
+        0.466
+       ],
+       "at": 0.51,
+       "d": 0.28
+      }
+     ],
+     "tab": "CIA · STUDIES IN INTELLIGENCE",
+     "ref": "C05301269 · approved for release 01-04-2010 · page 49 of 50",
+     "credit": "CIA · \"Project AZORIAN: The Story of the Hughes Glomar Explorer\" · released 2010",
+     "cnt": 80
+    },
+    {
+     "k": "dc_recon",
+     "w": 1,
+     "sfx": "shutter",
+     "ocean": true,
+     "ll": [
+      179.9,
+      40.1
+     ],
+     "span": [
+      6,
+      1.5
+     ],
+     "coords": "≈ 40°N · 180°",
+     "sensor": "SOVIET NAVY · SITE WATCH",
+     "date": "MAR 1975",
+     "label": "RECONSTRUCTION"
+    }
+   ],
+   "tail": 1.0
+  },
+  {
+   "t": "hold",
+   "id": "ch5",
+   "dur": 5.5,
+   "chapter": "Neither Confirm Nor Deny",
+   "shots": [
+    {
+     "k": "dc_chapter",
+     "n": "FILE 05",
+     "title": "Neither Confirm Nor Deny",
+     "sfx": [
+      {
+       "src": "drawer",
+       "vol": 0.4,
+       "at": 0.05
+      },
+      {
+       "src": "boom_hit",
+       "vol": 0.45,
+       "at": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a86",
+   "text": "That silence produced the most famous sentence in American secrecy. A journalist named Harriet Ann Phillippi asked the C.I.A., under the Freedom of Information Act, for its records on the agency's efforts to keep the press from publishing the story.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "head": [
+      "PHILLIPPI v. CENTRAL INTELLIGENCE AGENCY",
+      "U.S. Court of Appeals, D.C. Circuit · 546 F.2d 1009"
+     ],
+     "lines": [
+      "Appellant, a journalist, filed a Freedom of Information Act request",
+      "for records relating to the CIA's reported attempts",
+      "to persuade the media not to publicize the activities",
+      "of the Hughes Glomar Explorer."
+     ],
+     "kb": [
+      [
+       1.1,
+       0.5,
+       0.3
+      ],
+      [
+       1.28,
+       0.5,
+       0.33
+      ]
+     ],
+     "w": 1,
+     "sfx": "type",
+     "hl": [
+      {
+       "line": 1,
+       "at": 0.3,
+       "d": 0.3
+      }
+     ],
+     "tab": "FEDERAL COURT RECORD",
+     "credit": "Summary of the request as described in Phillippi v. CIA (1976)",
+     "cnt": 81
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a87",
+   "text": "On the twenty-first of May, 1975, the agency wrote back. In the interest of national security, involvement by the U.S. Government in the activities which are the subject matter of your request can neither be confirmed nor denied.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "head": [
+      "CENTRAL INTELLIGENCE AGENCY",
+      "21 May 1975 · reply to FOIA request"
+     ],
+     "lines": [
+      "Mr. Duckett has determined that, in the interest of national security,",
+      "involvement by the U.S. Government in the activities",
+      "which are the subject matter of your request",
+      "can neither be confirmed nor denied."
+     ],
+     "kb": [
+      [
+       1.1,
+       0.5,
+       0.3
+      ],
+      [
+       1.28,
+       0.5,
+       0.33
+      ]
+     ],
+     "w": 1.4,
+     "sfx": [
+      {
+       "src": "type",
+       "vol": 0.3
+      },
+      {
+       "src": "stamp",
+       "at": 0.8,
+       "vol": 0.55
+      }
+     ],
+     "hl": [
+      {
+       "line": 3,
+       "at": 0.55,
+       "d": 0.3
+      }
+     ],
+     "stamps": [
+      {
+       "text": "DENIED",
+       "at": 0.8,
+       "x": 0.66,
+       "y": 0.7,
+       "rot": -9
+      }
+     ],
+     "tab": "CIA · FOIA",
+     "credit": "Text as quoted in Phillippi v. CIA, 546 F.2d 1009 (D.C. Cir. 1976)",
+     "cnt": 82
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a88",
+   "text": "Phillippi sued. In November 1976, a federal appeals court in Washington sent the case back. The agency, the judges said, would have to explain in public why it could not even say whether such records existed. That kind of answer has been accepted by the courts ever since.",
+   "shots": [
+    {
+     "k": "timeline",
+     "items": [
+      [
+       "JUN 1974",
+       "Summa break-in"
+      ],
+      [
+       "FEB 1975",
+       "LA Times story"
+      ],
+      [
+       "MAR 1975",
+       "Anderson broadcast"
+      ],
+      [
+       "MAY 1975",
+       "\"neither confirmed nor denied\""
+      ],
+      [
+       "NOV 1976",
+       "Phillippi v. CIA"
+      ]
+     ],
+     "w": 1,
+     "focus": 4
+    },
+    {
+     "k": "photo",
+     "img": "az_longbeach",
+     "kb": [
+      [
+       1.25,
+       0.45,
+       0.35
+      ],
+      [
+       1.45,
+       0.45,
+       0.3
+      ]
+     ],
+     "w": 1,
+     "credit": "TedQuackenbush, CC BY-SA 3.0",
+     "grade": "bw"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a89",
+   "text": "Lawyers named it after the ship. The Glomar response. Agencies across the American government use it to this day. We can neither confirm, nor deny.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "THE \"GLOMAR RESPONSE\"",
+      "WE CAN NEITHER CONFIRM NOR DENY"
+     ],
+     "w": 1,
+     "sfx": "tick"
+    },
+    {
+     "k": "dc_print",
+     "dimg": "az_patch",
+     "cap": "GLOMAR EXPLORER CREW PATCH · SUMMA CORPORATION · CIA MUSEUM",
+     "w": 1,
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.12,
+       0.5,
+       0.45
+      ]
+     ],
+     "tab": "EXHIBIT 10"
+    }
+   ],
+   "tail": 0.8
+  },
+  {
+   "t": "vo",
+   "id": "a90",
+   "text": "In Russia, the families had been told almost nothing. But in 1992, after the Soviet Union had collapsed, its director, Robert Gates, went to Moscow and handed President Boris Yeltsin a videotape. The burial of the six sailors, eighteen years before.",
+   "shots": [
+    {
+     "k": "clip",
+     "v": "az_v_burial",
+     "ss": 90.0,
+     "w": 1,
+     "credit": "CIA · burial at sea of six K-129 crewmen, Sept. 4, 1974 · given to Russia, 1992",
+     "crop": "600:440:20:20",
+     "grade": "archive"
+    },
+    {
+     "k": "clip",
+     "v": "az_v_burial",
+     "ss": 690.0,
+     "w": 1,
+     "credit": "CIA · burial at sea of six K-129 crewmen, Sept. 4, 1974",
+     "crop": "600:440:20:20",
+     "grade": "archive"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a91",
+   "text": "And in 2010, after a request from the National Security Archive, the agency released its history of AZORIAN. Approved for release on the fourth of January. Fifty pages long. Eight of them withheld in full.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "az_ciahist@1",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.42
+      ],
+      [
+       1.5,
+       0.35,
+       0.18
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.08,
+        0.066,
+        0.333,
+        0.081
+       ],
+       "at": 0.4,
+       "d": 0.3
+      }
+     ],
+     "tab": "CIA · STUDIES IN INTELLIGENCE",
+     "ref": "C05301269 · approved for release 01-04-2010 · page 1 of 50",
+     "credit": "CIA · \"Project AZORIAN: The Story of the Hughes Glomar Explorer\" · released 2010",
+     "cnt": 83
+    },
+    {
+     "k": "dc_files",
+     "tabs": [
+      "PAGE 3",
+      "PAGE 7",
+      "PAGE 8",
+      "PAGE 10",
+      "PAGE 14",
+      "PAGE 29",
+      "PAGE 31",
+      "PAGE 32"
+     ],
+     "pick": 5,
+     "title": "AZORIAN HISTORY · 50 PAGES · 8 WITHHELD IN FULL",
+     "w": 1,
+     "sfx": "drawer"
+    }
+   ],
+   "w": 1
+  },
+  {
+   "t": "vo",
+   "id": "a92",
+   "text": "On its very first page, the history warns its own readers. It is still firm U.S. Government policy, it says, that nothing further about the project is to be said or acknowledged.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "az_ciahist@1",
+     "kb": [
+      [
+       1.6,
+       0.5,
+       0.33875000000000005
+      ],
+      [
+       2.0,
+       0.5,
+       0.37875000000000003
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.183,
+        0.365,
+        0.727,
+        0.38
+       ],
+       "at": 0.25,
+       "d": 0.35
+      },
+      {
+       "r": [
+        0.182,
+        0.377,
+        0.727,
+        0.393
+       ],
+       "at": 0.65,
+       "d": 0.35
+      }
+     ],
+     "tab": "CIA · STUDIES IN INTELLIGENCE",
+     "ref": "C05301269 · approved for release 01-04-2010 · page 1 of 50",
+     "credit": "CIA · \"Project AZORIAN: The Story of the Hughes Glomar Explorer\" · released 2010",
+     "cnt": 84
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a93",
+   "text": "So what did America get? The history weighs it up. To evaluate Project AZORIAN, it says, one must consider not only the immediate intelligence gained. And there, the sentence runs into a white box.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "az_ciahist@49",
+     "kb": [
+      [
+       1.6,
+       0.55,
+       0.66
+      ],
+      [
+       2.3,
+       0.62,
+       0.7
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.286,
+        0.684,
+        0.64,
+        0.703
+       ],
+       "at": 0.25,
+       "d": 0.35
+      }
+     ],
+     "tab": "CIA · STUDIES IN INTELLIGENCE",
+     "ref": "C05301269 · approved for release 01-04-2010 · page 49 of 50",
+     "credit": "CIA · \"Project AZORIAN: The Story of the Hughes Glomar Explorer\" · released 2010",
+     "cnt": 85
+    }
+   ],
+   "tail": 1.5
+  },
+  {
+   "t": "vo",
+   "id": "a94",
+   "text": "The Hughes Glomar Explorer went on to drill for oil and gas for years, doing at last the kind of work she had only pretended to do. And near forty degrees north, on the line where one day becomes the next, most of a Soviet submarine still lies on the floor of the Pacific, with the men who never came up.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "az_ship",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.15,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "cool",
+     "credit": "U.S. Government"
+    },
+    {
+     "k": "dc_recon",
+     "w": 1,
+     "sfx": "shutter",
+     "ocean": true,
+     "ll": [
+      179.9,
+      40.1
+     ],
+     "span": [
+      40,
+      2
+     ],
+     "coords": "≈ 40°N · 180°",
+     "sensor": "K-129 · 16,500 FT",
+     "date": "TODAY",
+     "label": "RECONSTRUCTION"
+    }
+   ],
+   "tail": 2.5
+  },
+  {
+   "t": "hold",
+   "id": "end",
+   "dur": 9.0,
+   "shots": [
+    {
+     "k": "end",
+     "lines": [
+      "PROJECT AZORIAN",
+      "Documents quoted: CIA, \"Project AZORIAN: The Story of the Hughes Glomar Explorer\" (released 2010, via the National Security Archive) · CIA Studies in Intelligence 56/1 (2012) · White House memoranda, Feb. 7 & Mar. 19, 1975 (Gerald R. Ford Library) · Phillippi v. CIA (1976)",
+      "Photographs: CIA, U.S. Navy, U.S. Government, National Archives, NOAA (public domain) · Wikimedia Commons: TedQuackenbush (CC BY-SA 3.0), Tequask (CC BY-SA 4.0), KateK (CC BY-SA 3.0), Loco Steve (CC BY 2.0) · Burial film: CIA",
+      "Music: Kevin MacLeod (incompetech.com), CC BY 3.0 · Sources for every fact are listed in the description"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "hold",
+   "id": "brand",
+   "dur": 6.0,
+   "shots": [
+    {
+     "k": "brand",
+     "sub": "Secret cases. Hidden truths.",
+     "sfx": [
+      {
+       "src": "boom1_far",
+       "vol": 0.35,
+       "at": 0.3
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "music": [
+  {
+   "at": "open",
+   "until": "a03",
+   "src": "mu_drone_d",
+   "vol": 0.5,
+   "fin": 30
+  },
+  {
+   "at": "a04",
+   "until": "declass",
+   "src": "mu_gathering_darkness",
+   "vol": 0.28,
+   "fin": 20
+  },
+  {
+   "at": "declass",
+   "until": "ch1",
+   "src": "mu_lightless_dawn",
+   "vol": 0.5,
+   "fin": 10
+  },
+  {
+   "at": "a09",
+   "until": "a15",
+   "src": "mu_interloper",
+   "vol": 0.26
+  },
+  {
+   "at": "a15",
+   "until": "ch2",
+   "src": "mu_echoes_of_time",
+   "vol": 0.24
+  },
+  {
+   "at": "a22",
+   "until": "a32",
+   "src": "mu_dark_walk",
+   "vol": 0.24
+  },
+  {
+   "at": "a32",
+   "until": "a42",
+   "src": "mu_long_note_two",
+   "vol": 0.26
+  },
+  {
+   "at": "a42",
+   "until": "ch3",
+   "src": "mu_phantom_from_space",
+   "vol": 0.24
+  },
+  {
+   "at": "a47",
+   "until": "a54",
+   "src": "mu_ossuary_air",
+   "vol": 0.24
+  },
+  {
+   "at": "a54",
+   "until": "a60",
+   "src": "mu_long_note_three",
+   "vol": 0.26
+  },
+  {
+   "at": "a60",
+   "until": "a62",
+   "src": "mu_drone_d",
+   "vol": 0.42
+  },
+  {
+   "at": "a62",
+   "until": "a72",
+   "src": "mu_darkest_child",
+   "vol": 0.24
+  },
+  {
+   "at": "a72",
+   "until": "ch4",
+   "src": "mu_heartbreaking",
+   "vol": 0.28
+  },
+  {
+   "at": "a75",
+   "until": "a83",
+   "src": "mu_ossuary_turn",
+   "vol": 0.24
+  },
+  {
+   "at": "a83",
+   "until": "ch5",
+   "src": "mu_dark_fog",
+   "vol": 0.22
+  },
+  {
+   "at": "a86",
+   "until": "a93",
+   "src": "mu_long_note_two",
+   "vol": 0.22
+  },
+  {
+   "at": "a93",
+   "until": "brand",
+   "src": "mu_heartbreaking",
+   "vol": 0.3,
+   "uoff": 5
+  }
+ ],
+ "sfx": [
+  {
+   "at": "a03",
+   "src": "subhum",
+   "vol": 0.22
+  },
+  {
+   "at": "a60",
+   "src": "subhum",
+   "vol": 0.25
+  },
+  {
+   "at": "a72",
+   "src": "subhum",
+   "vol": 0.2
+  }
+ ],
+ "credits": {},
+ "docs_total": 85,
+ "case": "AZORIAN",
+ "style": "declassified"
+}

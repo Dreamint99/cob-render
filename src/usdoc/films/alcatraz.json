@@ -1,0 +1,4497 @@
+{
+ "id": "alcatraz",
+ "title": "THE ROCK",
+ "voice": {
+  "ref": "fd176117735446968cca7911ee4da42b",
+  "speed": 1.0,
+  "name": "DEEP STORY (fish.audio library voice)"
+ },
+ "seq": [
+  {
+   "t": "hold",
+   "dur": 4.5,
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "JUNE 12, 1962 · 7:15 AM",
+      "U.S. PENITENTIARY · ALCATRAZ ISLAND · SAN FRANCISCO BAY"
+     ],
+     "w": 1,
+     "sfx": [
+      {
+       "src": "subhum",
+       "vol": 0.35
+      }
+     ]
+    }
+   ],
+   "id": "open",
+   "chapter": "Cold open"
+  },
+  {
+   "t": "vo",
+   "id": "o01",
+   "text": "At a quarter past seven in the morning, a guard on Alcatraz walked the cellhouse for the morning count. In one cell, the figure in the bed didn't move.",
+   "shots": [
+    {
+     "k": "clip",
+     "v": "alc_pre38",
+     "ss": 96.0,
+     "w": 1,
+     "grade": "bw",
+     "weave": true,
+     "credit": "Alcatraz from the water, ca. 1938 · Prelinger Archives",
+     "label": "Representative footage"
+    },
+    {
+     "k": "photo",
+     "img": "alc_broadway",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.55
+      ],
+      [
+       1.22,
+       0.5,
+       0.6
+      ]
+     ],
+     "w": 1.2,
+     "grade": "bw",
+     "credit": "HABS / Library of Congress · the cellhouse, B and C blocks"
+    },
+    {
+     "k": "photo",
+     "img": "alc_dummybed",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.45
+      ],
+      [
+       1.3,
+       0.45,
+       0.4
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "FBI · Clarence Anglin's cell, June 1962"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o02",
+   "text": "The guard reached through the bars and pushed. The head rolled off the pillow, hit the floor, and broke. It wasn't a head at all.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "alc_dummybed",
+     "kb": [
+      [
+       1.3,
+       0.45,
+       0.4
+      ],
+      [
+       1.6,
+       0.42,
+       0.38
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "FBI"
+    },
+    {
+     "k": "photo",
+     "img": "alc_dummy",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.45
+      ],
+      [
+       1.25,
+       0.42,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "FBI · dummy head found in Frank Morris's cell"
+    }
+   ],
+   "tail": 0.8
+  },
+  {
+   "t": "hold",
+   "dur": 3.5,
+   "shots": [
+    {
+     "k": "photo",
+     "img": "alc_dummy",
+     "kb": [
+      [
+       1.25,
+       0.42,
+       0.45
+      ],
+      [
+       1.4,
+       0.38,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "FBI",
+     "sfx": [
+      {
+       "src": "hit",
+       "vol": 0.3,
+       "at": 0.1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o03",
+   "text": "It was a dummy. Painted the color of skin, with real human hair. There were three of them that morning, in three beds. And three men were gone.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "alc_dummies",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "FBI · the dummy heads"
+    },
+    {
+     "k": "photo",
+     "img": "alc_morris",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.45
+      ],
+      [
+       1.14,
+       0.5,
+       0.42
+      ]
+     ],
+     "w": 0.6,
+     "grade": "bw",
+     "credit": "FBI"
+    },
+    {
+     "k": "photo",
+     "img": "alc_john",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.45
+      ],
+      [
+       1.14,
+       0.5,
+       0.42
+      ]
+     ],
+     "w": 0.6,
+     "grade": "bw",
+     "credit": "FBI"
+    },
+    {
+     "k": "photo",
+     "img": "alc_clar_c",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.45
+      ],
+      [
+       1.14,
+       0.5,
+       0.42
+      ]
+     ],
+     "w": 0.6,
+     "grade": "bw",
+     "credit": "U.S. Bureau of Prisons"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o04",
+   "text": "Frank Morris. John Anglin. His brother, Clarence. By the end of the day, the F.B.I. had sent their descriptions across the country. The Coast Guard was searching the bay. And the bureau's San Francisco office had to report that no trace of them had been found. Not on the island. Not on the mainland. Not in the water.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "alc_vault01@32",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.35
+      ],
+      [
+       1.45,
+       0.5,
+       0.45
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.17,
+        0.405,
+        0.95,
+        0.432
+       ],
+       "at": 0.12,
+       "d": 0.1
+      },
+      {
+       "r": [
+        0.17,
+        0.435,
+        0.95,
+        0.462
+       ],
+       "at": 0.22,
+       "d": 0.1
+      },
+      {
+       "r": [
+        0.17,
+        0.464,
+        0.95,
+        0.491
+       ],
+       "at": 0.32,
+       "d": 0.1
+      },
+      {
+       "r": [
+        0.17,
+        0.487,
+        0.55,
+        0.512
+       ],
+       "at": 0.42000000000000004,
+       "d": 0.1
+      },
+      {
+       "r": [
+        0.17,
+        0.515,
+        0.95,
+        0.54
+       ],
+       "at": 0.52,
+       "d": 0.1
+      }
+     ],
+     "w": 1.2,
+     "sfx": "page",
+     "credit": "FBI Vault · Alcatraz Escape, file 76-26295 · teletype, June 12, 1962"
+    },
+    {
+     "k": "clip",
+     "v": "alc_pre38",
+     "ss": 194.0,
+     "w": 1,
+     "grade": "bw",
+     "weave": true,
+     "credit": "Prelinger Archives, ca. 1938",
+     "label": "Representative footage"
+    },
+    {
+     "k": "doc",
+     "img": "alc_vault01@2",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.3
+      ],
+      [
+       1.5,
+       0.5,
+       0.36
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.18,
+        0.33,
+        0.89,
+        0.35
+       ],
+       "at": 0.2,
+       "d": 0.1
+      },
+      {
+       "r": [
+        0.18,
+        0.348,
+        0.89,
+        0.366
+       ],
+       "at": 0.35,
+       "d": 0.1
+      },
+      {
+       "r": [
+        0.18,
+        0.364,
+        0.79,
+        0.382
+       ],
+       "at": 0.5,
+       "d": 0.1
+      }
+     ],
+     "w": 1.2,
+     "sfx": "page",
+     "credit": "FBI Vault · Alcatraz Escape, file 76-26295 · memorandum, June 12, 1962"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o05",
+   "text": "Sixty-four years later, they're still listed as missing. The F.B.I. closed its file in 1979. But the U.S. Marshals never did. Officially, all three are still wanted.",
+   "shots": [
+    {
+     "k": "doc",
+     "head": [
+      "CASE SUMMARY · U.S. MARSHALS SERVICE, NORTHERN DISTRICT OF CALIFORNIA",
+      "WANTED FOR: ESCAPE"
+     ],
+     "lines": [
+      "FRANK LEE MORRIS",
+      "JOHN WILLIAM ANGLIN",
+      "CLARENCE ANGLIN",
+      "",
+      "DATE OF WARRANT:   JUNE 11, 1962",
+      "WANTED SINCE:      1962",
+      "STATUS:            ACTIVE"
+     ],
+     "w": 1,
+     "hl": [
+      {
+       "line": 0,
+       "at": 0.25,
+       "d": 0.08
+      },
+      {
+       "line": 1,
+       "at": 0.35,
+       "d": 0.08
+      },
+      {
+       "line": 2,
+       "at": 0.45,
+       "d": 0.08
+      },
+      {
+       "line": 6,
+       "at": 0.7,
+       "d": 0.1
+      }
+     ],
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.35
+      ],
+      [
+       1.25,
+       0.5,
+       0.4
+      ]
+     ],
+     "sfx": "page",
+     "credit": "Summary card · source: usmarshals.gov fugitive profiles"
+    },
+    {
+     "k": "stat",
+     "sub": "years · still wanted by the U.S. Marshals",
+     "w": 0.7,
+     "n": 64,
+     "red": true,
+     "srcl": "U.S. Marshals Service"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o06",
+   "text": "So did they drown in the cold water of San Francisco Bay? Or did three men do the one thing Alcatraz was built to make impossible?",
+   "shots": [
+    {
+     "k": "clip",
+     "v": "alc_v_ruby",
+     "ss": 20.0,
+     "w": 1,
+     "grade": "cool",
+     "crop": "1080:608:0:640",
+     "credit": "Alcatraz, 2026 · Sarah Stierch, CC0",
+     "rate": 0.7
+    }
+   ],
+   "tail": 1.0
+  },
+  {
+   "t": "hold",
+   "dur": 7.5,
+   "shots": [
+    {
+     "k": "title",
+     "title": "THE ROCK",
+     "sub": "The Alcatraz escape that was never solved",
+     "sfx": [
+      {
+       "src": "boom_hit",
+       "vol": 0.6,
+       "at": 0.3
+      },
+      {
+       "src": "riser",
+       "vol": 0.25,
+       "at": 0
+      }
+     ]
+    }
+   ],
+   "id": "title"
+  },
+  {
+   "t": "hold",
+   "id": "ch1",
+   "dur": 5.5,
+   "chapter": "The Rock",
+   "shots": [
+    {
+     "k": "card",
+     "kicker": "Chapter One",
+     "title": "The Rock",
+     "sfx": [
+      {
+       "src": "boom_hit",
+       "vol": 0.5,
+       "at": 0.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o07",
+   "text": "Alcatraz is a lump of rock about a mile and a quarter off the San Francisco waterfront. The Army held prisoners there going back to the Civil War era. Then, in 1934, at the height of the government's war on crime, it was rebuilt as the toughest federal prison in the country.",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       -122.43,
+       37.8,
+       5200
+      ],
+      [
+       -122.4229,
+       37.82,
+       14000
+      ]
+     ],
+     "w": 1.2,
+     "geo": "bay",
+     "relief": false,
+     "kx": 0.79,
+     "pins": [
+      {
+       "ll": [
+        -122.4229,
+        37.8267
+       ],
+       "name": "Alcatraz",
+       "at": 0.25,
+       "red": true
+      },
+      {
+       "ll": [
+        -122.4177,
+        37.8085
+       ],
+       "name": "San Francisco waterfront",
+       "at": 0.45,
+       "side": "l"
+      }
+     ],
+     "dist": {
+      "a": [
+       -122.4229,
+       37.8267
+      ],
+      "b": [
+       -122.4177,
+       37.8085
+      ],
+      "at": 0.6,
+      "text": "1¼ MI",
+      "dx": 90
+     },
+     "sfx": "whoosh"
+    },
+    {
+     "k": "photo",
+     "img": "alc_island32",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "archive",
+     "credit": "FBI · Alcatraz Island, January 1932"
+    },
+    {
+     "k": "photo",
+     "img": "alc_front",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.16,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "HABS / Library of Congress · the cellhouse"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o07b",
+   "text": "The name is Spanish. In 1775, the first European expedition to sail into the bay named one of its islands Alcatraces, usually translated as pelican, or strange bird. By the 1850s, the Army had built a fortress on top of it, and the first working lighthouse on the West Coast.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "alc_chart",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       2.4,
+       0.555,
+       0.36
+      ]
+     ],
+     "w": 1.2,
+     "grade": "archive",
+     "credit": "Admiralty Chart 591, San Francisco Harbor, 1952 · public domain"
+    },
+    {
+     "k": "clip",
+     "v": "alc_pre38",
+     "ss": 80.0,
+     "w": 1,
+     "grade": "bw",
+     "weave": true,
+     "credit": "Alcatraz from the water, ca. 1938 · Prelinger Archives",
+     "label": "Representative footage"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o08",
+   "text": "Its inmates included Al Capone, George Machine Gun Kelly, and Alvin Karpis, once billed as Public Enemy Number One. But most of the men on the island weren't famous. They were the prisoners other prisons couldn't hold, or wouldn't. The violent ones. And the ones who escaped.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "alc_karpis",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.45
+      ],
+      [
+       1.16,
+       0.65,
+       0.4
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "U.S. Bureau of Prisons · Alvin Karpis, 1958",
+     "lt": [
+      "Alvin Karpis",
+      "Inmate, Alcatraz"
+     ]
+    },
+    {
+     "k": "photo",
+     "img": "alc_blockA",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.45,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "HABS / Library of Congress · Cell Block A"
+    },
+    {
+     "k": "photo",
+     "img": "alc_dblock",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.18,
+       0.55,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "HABS / Library of Congress · D Block isolation cells"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o08b",
+   "text": "On Alcatraz, according to the Bureau of Prisons, a man had four rights. Food. Clothing. Shelter. Medical care. Everything else was a privilege he had to earn. Work. Letters. Visits from family. The library. Music. The average man stayed about five years, then was sent back to an ordinary prison to finish his time.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "alc_cellC",
+     "kb": [
+      [
+       1.2,
+       0.5,
+       0.6
+      ],
+      [
+       1.35,
+       0.5,
+       0.62
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "HABS / Library of Congress · a cell in C Block"
+    },
+    {
+     "k": "type",
+     "lines": [
+      "FOUR RIGHTS",
+      "FOOD · CLOTHING · SHELTER · MEDICAL CARE"
+     ],
+     "w": 1,
+     "sfx": "tick"
+    },
+    {
+     "k": "photo",
+     "img": "alc_int86",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.6
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "Library of Congress · the cellhouse, 1986"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o09",
+   "text": "Never more than a few hundred men. Always one man to a cell. Tougher bars. Guard towers. And, according to the F.B.I., a dozen checks a day.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "alc_cells149",
+     "kb": [
+      [
+       1.3,
+       0.4,
+       0.5
+      ],
+      [
+       1.45,
+       0.35,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "HABS / Library of Congress · a row of cells"
+    },
+    {
+     "k": "photo",
+     "img": "alc_guardhouse",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.18,
+       0.6,
+       0.4
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "HABS / Library of Congress · guard house over the yard"
+    },
+    {
+     "k": "stat",
+     "sub": "checks of the prisoners, every day",
+     "w": 1,
+     "n": 12,
+     "srcl": "FBI"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o10",
+   "text": "And around all of it, the water. Fifty to fifty-five degrees, on average. Strong currents through the Golden Gate. At least a mile and a quarter to the nearest shore. The Bureau of Prisons says the sharks were a myth. The cold and the current were not.",
+   "shots": [
+    {
+     "k": "clip",
+     "v": "alc_pre38",
+     "ss": 120.0,
+     "w": 1,
+     "grade": "bw",
+     "weave": true,
+     "credit": "San Francisco Bay, ca. 1938 · Prelinger Archives",
+     "label": "Representative footage"
+    },
+    {
+     "k": "clip",
+     "v": "alc_hm50",
+     "ss": 198.0,
+     "w": 1,
+     "grade": "bw",
+     "weave": true,
+     "credit": "The Golden Gate in fog · Prelinger Archives",
+     "label": "Representative footage"
+    },
+    {
+     "k": "stat",
+     "sub": "degrees Fahrenheit · average water temperature",
+     "w": 1,
+     "n": 55,
+     "pre": "50–",
+     "srcl": "U.S. Bureau of Prisons"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o11",
+   "text": "In the twenty-nine years the federal prison was open, thirty-six men tried to escape, in fourteen separate attempts. Twenty-three were caught. Six were shot and killed. Two drowned.",
+   "shots": [
+    {
+     "k": "timeline",
+     "items": [
+      [
+       "1936",
+       "Headstrong"
+      ],
+      [
+       "1937",
+       "Storm is Brewing"
+      ],
+      [
+       "1938",
+       "Workshop attack"
+      ],
+      [
+       "1939",
+       "The failed five"
+      ],
+      [
+       "1941",
+       "Using the force"
+      ],
+      [
+       "1941",
+       "Cold as ice"
+      ],
+      [
+       "1943",
+       "Spidermen"
+      ],
+      [
+       "1943",
+       "Missing sock"
+      ],
+      [
+       "1945",
+       "Uncle Sam"
+      ],
+      [
+       "1946",
+       "Battle of Alcatraz"
+      ],
+      [
+       "1956",
+       "Docked"
+      ],
+      [
+       "1958",
+       "Backstroke"
+      ],
+      [
+       "1962",
+       "June 11"
+      ],
+      [
+       "1962",
+       "December 16"
+      ]
+     ],
+     "focus": 12,
+     "w": 1.4,
+     "sfx": "tick"
+    },
+    {
+     "k": "stat",
+     "sub": "men · 14 escape attempts · 1934–1963",
+     "w": 1,
+     "n": 36,
+     "srcl": "U.S. Bureau of Prisons"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o11b",
+   "text": "The bloodiest try came in May 1946, the Battle of Alcatraz. Two of the men caught that time were later executed in the gas chamber at San Quentin, for the deaths of two officers.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "alc_broadway",
+     "kb": [
+      [
+       1.3,
+       0.5,
+       0.5
+      ],
+      [
+       1.45,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "HABS / Library of Congress · the cellhouse"
+    },
+    {
+     "k": "timeline",
+     "items": [
+      [
+       "1943",
+       "Missing sock"
+      ],
+      [
+       "1945",
+       "Uncle Sam"
+      ],
+      [
+       "1946",
+       "Battle of Alcatraz"
+      ],
+      [
+       "1956",
+       "Docked"
+      ]
+     ],
+     "focus": 2,
+     "w": 0.8
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o11c",
+   "text": "Most of those attempts ended at the water's edge. One did not. In December 1937, during a bad storm, Theodore Cole and Ralph Roe filed through the flat iron bars of a workshop window, climbed down to the shore, and disappeared into the bay. The currents that day were especially fast and strong. Most people believe they were swept out to sea. Officially, they are listed as missing, and presumed dead.",
+   "shots": [
+    {
+     "k": "timeline",
+     "items": [
+      [
+       "1936",
+       "Headstrong"
+      ],
+      [
+       "1937",
+       "Storm is Brewing"
+      ],
+      [
+       "1938",
+       "Workshop attack"
+      ],
+      [
+       "1939",
+       "The failed five"
+      ]
+     ],
+     "focus": 1,
+     "w": 0.8,
+     "sfx": "tick"
+    },
+    {
+     "k": "clip",
+     "v": "alc_pre38",
+     "ss": 194.0,
+     "w": 1,
+     "grade": "night",
+     "weave": true,
+     "rate": 0.7,
+     "credit": "Prelinger Archives, ca. 1938",
+     "label": "Representative footage"
+    },
+    {
+     "k": "clip",
+     "v": "alc_hm50",
+     "ss": 176.0,
+     "w": 1,
+     "grade": "bw",
+     "weave": true,
+     "rate": 0.6,
+     "credit": "Prelinger Archives",
+     "label": "Representative footage"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o11d",
+   "text": "In 1943, four men climbed out of a workshop window and went into the water. Officers fired on the swimmers. One of them, James Boarman, was hit and sank. His body was never recovered. Another, Floyd Hamilton, was presumed drowned. Two days later, he climbed back up from a small cave on the shoreline, where he had been hiding, and was found by officers in the industries area.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "alc_fromnorth",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.55
+      ],
+      [
+       1.2,
+       0.4,
+       0.6
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "Wikimedia Commons · CC BY-SA 4.0"
+    },
+    {
+     "k": "timeline",
+     "items": [
+      [
+       "1941",
+       "Cold as ice"
+      ],
+      [
+       "1943",
+       "Spidermen"
+      ],
+      [
+       "1943",
+       "Missing sock"
+      ]
+     ],
+     "focus": 1,
+     "w": 0.8,
+     "sfx": "tick"
+    },
+    {
+     "k": "type",
+     "lines": [
+      "PRESUMED DROWNED",
+      "FOUND ALIVE, TWO DAYS LATER"
+     ],
+     "w": 1,
+     "sfx": "tick"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o11e",
+   "text": "In 1945, a man named John Giles, who unloaded army laundry at the dock, stole an entire army uniform, a piece at a time. Dressed in it, he calmly walked aboard an army launch. It was headed for Angel Island, not San Francisco. When he stepped ashore, officers were waiting to take him back.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "alc_angel",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.18,
+       0.4,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "cool",
+     "credit": "Taras Bobrovytsky · CC0"
+    },
+    {
+     "k": "map",
+     "cam": [
+      [
+       -122.43,
+       37.84,
+       9000
+      ],
+      [
+       -122.43,
+       37.845,
+       11000
+      ]
+     ],
+     "w": 1,
+     "geo": "bay",
+     "relief": false,
+     "kx": 0.79,
+     "pins": [
+      {
+       "ll": [
+        -122.4229,
+        37.8267
+       ],
+       "name": "Alcatraz",
+       "at": 0.2,
+       "red": true
+      },
+      {
+       "ll": [
+        -122.4326,
+        37.8609
+       ],
+       "name": "Angel Island",
+       "at": 0.4
+      }
+     ],
+     "routes": [
+      {
+       "pts": [
+        [
+         -122.4229,
+         37.8267
+        ],
+        [
+         -122.4326,
+         37.8609
+        ]
+       ],
+       "at": 0.5,
+       "d": 0.3
+      }
+     ],
+     "sfx": "whoosh"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o11f",
+   "text": "And in 1958, Aaron Burgett went into the water from the garbage detail. An intensive search turned up nothing. Two weeks later, his body was found floating in the bay.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "alc_chart",
+     "kb": [
+      [
+       1.3,
+       0.55,
+       0.45
+      ],
+      [
+       1.5,
+       0.55,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "archive",
+     "credit": "Admiralty Chart 591, San Francisco Harbor, 1952 · public domain"
+    },
+    {
+     "k": "timeline",
+     "items": [
+      [
+       "1946",
+       "Battle of Alcatraz"
+      ],
+      [
+       "1956",
+       "Docked"
+      ],
+      [
+       "1958",
+       "Backstroke"
+      ]
+     ],
+     "focus": 2,
+     "w": 0.8,
+     "sfx": "tick"
+    }
+   ],
+   "tail": 0.8
+  },
+  {
+   "t": "vo",
+   "id": "o12",
+   "text": "Officially, no one ever made it. But five men are still listed as missing, presumed drowned. And three of them went out together, on the same night.",
+   "shots": [
+    {
+     "k": "stat",
+     "sub": "men listed “missing and presumed drowned”",
+     "w": 1,
+     "n": 5,
+     "red": true,
+     "srcl": "U.S. Bureau of Prisons"
+    },
+    {
+     "k": "photo",
+     "img": "alc_aerial",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.25,
+       0.45,
+       0.55
+      ]
+     ],
+     "w": 1,
+     "grade": "cool",
+     "credit": "Carol M. Highsmith · Library of Congress"
+    }
+   ],
+   "tail": 1.0
+  },
+  {
+   "t": "hold",
+   "id": "ch2",
+   "dur": 5.5,
+   "chapter": "Three Men and a Fourth",
+   "shots": [
+    {
+     "k": "card",
+     "kicker": "Chapter Two",
+     "title": "Three Men and a Fourth",
+     "sfx": [
+      {
+       "src": "boom_hit",
+       "vol": 0.5,
+       "at": 0.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o13",
+   "text": "Frank Lee Morris came to Alcatraz in January 1960. He was thirty-three, serving fourteen years for a bank burglary in Slidell, Louisiana. And he had a record of trying to escape from other prisons.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "alc_morris_c",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.45
+      ],
+      [
+       1.18,
+       0.5,
+       0.35
+      ]
+     ],
+     "w": 1.3,
+     "grade": "bw",
+     "credit": "U.S. Bureau of Prisons · Alcatraz no. 1441, January 20, 1960",
+     "lt": [
+      "Frank Lee Morris",
+      "Alcatraz no. 1441 · born 1926, Washington, D.C."
+     ]
+    },
+    {
+     "k": "map",
+     "cam": [
+      [
+       -92,
+       37.5,
+       26
+      ],
+      [
+       -89.8,
+       31.0,
+       60
+      ]
+     ],
+     "w": 1,
+     "geo": "usa",
+     "relief": false,
+     "kx": 0.8,
+     "pins": [
+      {
+       "ll": [
+        -89.78,
+        30.28
+       ],
+       "name": "Slidell, Louisiana",
+       "sub": "bank burglary · 14 years",
+       "at": 0.3,
+       "red": true
+      },
+      {
+       "ll": [
+        -77.04,
+        38.9
+       ],
+       "name": "Washington, D.C.",
+       "sub": "born 1926",
+       "at": 0.1
+      }
+     ],
+     "sfx": "whoosh"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o14",
+   "text": "Later that year, John Anglin arrived. His younger brother Clarence followed in early 1961. The Anglins were serving time for robbing a bank in Columbia, Alabama, together. All three men had met before, in other prisons.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "alc_john_c",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.45
+      ],
+      [
+       1.16,
+       0.5,
+       0.38
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "U.S. Bureau of Prisons · Alcatraz no. 1476, October 24, 1960",
+     "lt": [
+      "John William Anglin",
+      "Alcatraz no. 1476 · born 1930"
+     ]
+    },
+    {
+     "k": "photo",
+     "img": "alc_clar_c",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.45
+      ],
+      [
+       1.16,
+       0.5,
+       0.38
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "U.S. Bureau of Prisons",
+     "lt": [
+      "Clarence Anglin",
+      "Born 1931 · arrived early 1961"
+     ]
+    },
+    {
+     "k": "map",
+     "cam": [
+      [
+       -86,
+       32.5,
+       70
+      ],
+      [
+       -85.2,
+       31.4,
+       130
+      ]
+     ],
+     "w": 1,
+     "geo": "usa",
+     "relief": false,
+     "kx": 0.8,
+     "pins": [
+      {
+       "ll": [
+        -85.16,
+        31.29
+       ],
+       "name": "Columbia, Alabama",
+       "sub": "bank robbery, 1958",
+       "at": 0.3,
+       "red": true
+      }
+     ],
+     "sfx": "whoosh"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o14b",
+   "text": "The bureau's own descriptions of them read like a ledger. Clarence Anglin. Born May eleventh, 1931. Five feet eleven and a half. A hundred and sixty-eight pounds. Hazel eyes. John Anglin. Born May second, 1930. Five feet ten. A hundred and forty pounds. Blue eyes. Blond hair. Frank Morris. Five feet eight. Hazel eyes. A tattoo, removed, from his forehead.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "alc_vault01@32",
+     "kb": [
+      [
+       1.3,
+       0.5,
+       0.78
+      ],
+      [
+       1.5,
+       0.5,
+       0.86
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.17,
+        0.745,
+        0.95,
+        0.772
+       ],
+       "at": 0.05,
+       "d": 0.1
+      },
+      {
+       "r": [
+        0.17,
+        0.774,
+        0.95,
+        0.801
+       ],
+       "at": 0.13,
+       "d": 0.1
+      },
+      {
+       "r": [
+        0.17,
+        0.803,
+        0.95,
+        0.83
+       ],
+       "at": 0.21000000000000002,
+       "d": 0.1
+      },
+      {
+       "r": [
+        0.17,
+        0.832,
+        0.5,
+        0.858
+       ],
+       "at": 0.29,
+       "d": 0.1
+      },
+      {
+       "r": [
+        0.17,
+        0.89,
+        0.95,
+        0.917
+       ],
+       "at": 0.37,
+       "d": 0.1
+      },
+      {
+       "r": [
+        0.17,
+        0.919,
+        0.95,
+        0.946
+       ],
+       "at": 0.45,
+       "d": 0.1
+      }
+     ],
+     "w": 1.4,
+     "sfx": "page",
+     "credit": "FBI Vault · Alcatraz Escape, file 76-26295 · teletype, June 12, 1962"
+    },
+    {
+     "k": "doc",
+     "head": [
+      "SUMMARY · U.S. MARSHALS SERVICE FUGITIVE PROFILE",
+      "FRANK LEE MORRIS"
+     ],
+     "lines": [
+      "BORN: SEPTEMBER 1, 1926 · WASHINGTON, D.C.",
+      "HEIGHT: 5'08\"    EYES: HAZEL",
+      "SCARS/TATTOOS: REMOVED TATTOO ON FOREHEAD",
+      "SENTENCED: SEPT. 19, 1956 · 14 YEARS",
+      "OFFENSE: BANK BURGLARY, SLIDELL, LA"
+     ],
+     "w": 1,
+     "hl": [
+      {
+       "line": 1,
+       "at": 0.3,
+       "d": 0.1
+      },
+      {
+       "line": 2,
+       "at": 0.55,
+       "d": 0.1
+      }
+     ],
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.35
+      ],
+      [
+       1.2,
+       0.5,
+       0.4
+      ]
+     ],
+     "sfx": "page",
+     "credit": "Summary card · source: usmarshals.gov"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o15",
+   "text": "On Alcatraz, they were assigned to neighboring cells. According to the F.B.I., Morris, the one known for his intelligence, took the lead in the planning.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "alc_cells149",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.55
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "HABS / Library of Congress · a row of cells, as they were built",
+     "label": "Representative footage"
+    },
+    {
+     "k": "photo",
+     "img": "alc_morris",
+     "kb": [
+      [
+       1.08,
+       0.5,
+       0.42
+      ],
+      [
+       1.22,
+       0.5,
+       0.38
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "FBI"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o16",
+   "text": "There was a fourth man. Another inmate, Allen West. He was in on the plan from the start. Remember his name. On the night it happened, he would be the one left behind.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "ALLEN WEST",
+      "INMATE · ALCATRAZ · THE FOURTH MAN"
+     ],
+     "w": 1,
+     "sfx": "tick"
+    },
+    {
+     "k": "photo",
+     "img": "alc_cells_today",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.18,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "cool",
+     "credit": "The escape cells today · Superchilum, CC BY-SA 3.0"
+    }
+   ],
+   "tail": 0.8
+  },
+  {
+   "t": "hold",
+   "id": "ch3",
+   "dur": 5.5,
+   "chapter": "Six Months of Work",
+   "shots": [
+    {
+     "k": "card",
+     "kicker": "Chapter Three",
+     "title": "Six Months of Work",
+     "sfx": [
+      {
+       "src": "boom_hit",
+       "vol": 0.5,
+       "at": 0.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o17",
+   "text": "The F.B.I. later pieced the plan together, with the help of the man who stayed behind. It began, they found, in December 1961, when one of the men came across some old saw blades.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "alc_vtools",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.25,
+       0.45,
+       0.55
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "FBI Vault · Alcatraz Escape, file 76-26295 · evidence photograph, June 14, 1962"
+    }
+   ],
+   "tail": 0.4
+  },
+  {
+   "t": "vo",
+   "id": "o18",
+   "text": "At the back of each cell was a small air vent in the concrete wall. Using sharpened spoon handles, and a drill they built from the motor of a broken vacuum cleaner, the men drilled rows of closely spaced holes around each vent. Slowly, the whole section of wall came loose.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "alc_cellvent_c",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.3,
+       0.5,
+       0.55
+      ]
+     ],
+     "w": 1,
+     "grade": "cool",
+     "credit": "An enlarged vent in an escape cell · Benlechlitner, public domain"
+    },
+    {
+     "k": "doc",
+     "img": "alc_vtoolscap",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.45
+      ],
+      [
+       1.5,
+       0.45,
+       0.4
+      ]
+     ],
+     "hl": [],
+     "w": 1.1,
+     "sfx": "page",
+     "credit": "FBI Vault · Alcatraz Escape, file 76-26295 · caption to the evidence photo"
+    },
+    {
+     "k": "photo",
+     "img": "alc_vtools",
+     "kb": [
+      [
+       1.3,
+       0.5,
+       0.6
+      ],
+      [
+       1.6,
+       0.48,
+       0.66
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "FBI Vault · Alcatraz Escape, file 76-26295 · sharpened spoons, homemade drill"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o18b",
+   "text": "On June fourteenth, an F.B.I. agent photographed what they'd used, laid out on a table. The caption reads like a parts list. Sharpened spoon handles. The drill. A housing fitted over the vacuum motor, apparently to quiet the noise. Bolts and sleeves that may have been used to spread the bars. A homemade flashlight, running on two penlight batteries.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "alc_vtools",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.15,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 0.8,
+     "grade": "bw",
+     "credit": "FBI Vault · Alcatraz Escape, file 76-26295 · evidence photograph, June 14, 1962"
+    },
+    {
+     "k": "doc",
+     "img": "alc_vtoolscap",
+     "kb": [
+      [
+       1.4,
+       0.42,
+       0.3
+      ],
+      [
+       1.6,
+       0.42,
+       0.5
+      ]
+     ],
+     "hl": [],
+     "w": 1.2,
+     "sfx": "page",
+     "credit": "FBI Vault · Alcatraz Escape, file 76-26295 · photo caption"
+    },
+    {
+     "k": "photo",
+     "img": "alc_vtools",
+     "kb": [
+      [
+       1.5,
+       0.35,
+       0.3
+      ],
+      [
+       1.7,
+       0.3,
+       0.3
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "FBI Vault · Alcatraz Escape, file 76-26295"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o19",
+   "text": "To hide the work, they covered the holes. A suitcase. A piece of cardboard. False panels, made to look like the wall and the vent.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "alc_falsegrid",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "archive",
+     "credit": "FBI / U.S. Bureau of Prisons · the false grille"
+    },
+    {
+     "k": "photo",
+     "img": "alc_vent",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "FBI · vent grate to the utility corridor"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o20",
+   "text": "Behind the cells was a narrow utility corridor, full of pipes, and unguarded. Once they were through the wall, they could climb those pipes all the way to the top of the cell block. Up there, in the dark, under the roof of the cellhouse, they built a workshop.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "alc_corridor",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.22,
+       0.5,
+       0.4
+      ]
+     ],
+     "w": 1,
+     "grade": "cool",
+     "credit": "The utility corridor · Tom.k, CC BY-SA 3.0"
+    },
+    {
+     "k": "photo",
+     "img": "alc_catwalk",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.4
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "FBI · inside the cellhouse, the route to the roof"
+    },
+    {
+     "k": "photo",
+     "img": "alc_cellroof",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.22,
+       0.45,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "FBI · the hidden workshop on top of the cell block"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o21",
+   "text": "They took turns working there in the evenings, before the last count, while one man kept watch with a homemade periscope.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "alc_cellroof",
+     "kb": [
+      [
+       1.22,
+       0.45,
+       0.5
+      ],
+      [
+       1.4,
+       0.4,
+       0.55
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "FBI"
+    }
+   ],
+   "tail": 0.6
+  },
+  {
+   "t": "vo",
+   "id": "o22",
+   "text": "The hardest problem was the water. So they collected raincoats. More than fifty of them, stolen or gathered. They cut them apart, stitched the seams, and sealed them on the prison's hot steam pipes. They made life vests. And a raft, about six feet by fourteen.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "alc_vraincoat",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "FBI Vault · Alcatraz Escape, file 76-26295 · the type of raincoat used"
+    },
+    {
+     "k": "stat",
+     "sub": "raincoats, cut and sealed into a raft and life vests",
+     "w": 1,
+     "n": 50,
+     "pre": "> ",
+     "srcl": "FBI"
+    },
+    {
+     "k": "photo",
+     "img": "alc_vest",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.22,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "FBI · a life vest made by the inmates"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o23",
+   "text": "The idea for sealing the rubber, the F.B.I. believed, came from magazines found in their cells. They carved wooden paddles. And they turned a musical instrument into a bellows, to blow up the raft.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "alc_paddle",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "FBI · a homemade paddle"
+    },
+    {
+     "k": "photo",
+     "img": "alc_vest",
+     "kb": [
+      [
+       1.25,
+       0.45,
+       0.45
+      ],
+      [
+       1.45,
+       0.42,
+       0.42
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "FBI"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o23b",
+   "text": "Two issues of Popular Mechanics ended up in the F.B.I.'s file. One from March 1962, with an article on life preservers. One from November 1960, from which, the bureau wrote, the men apparently got their information on vulcanizing rubber. Do-it-yourself magazines, bought for a few cents, in the most secure prison in America.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "alc_vault17@53",
+     "kb": [
+      [
+       1.6,
+       0.52,
+       0.28
+      ],
+      [
+       1.8,
+       0.52,
+       0.28
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.2,
+        0.19,
+        0.88,
+        0.27
+       ],
+       "at": 0.3,
+       "d": 0.1
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "FBI Vault · Alcatraz Escape, file 76-26295 · Part 17, evidence caption"
+    },
+    {
+     "k": "doc",
+     "img": "alc_vault17@58",
+     "kb": [
+      [
+       1.6,
+       0.6,
+       0.28
+      ],
+      [
+       1.8,
+       0.6,
+       0.28
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.2,
+        0.225,
+        0.95,
+        0.335
+       ],
+       "at": 0.3,
+       "d": 0.1
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "FBI Vault · Alcatraz Escape, file 76-26295 · Part 17, evidence caption"
+    },
+    {
+     "k": "photo",
+     "img": "alc_vraincoat",
+     "kb": [
+      [
+       1.2,
+       0.5,
+       0.4
+      ],
+      [
+       1.35,
+       0.5,
+       0.35
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "FBI Vault · Alcatraz Escape, file 76-26295"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o24",
+   "text": "At the same time, they needed a way off the cell block. The ceiling was about thirty feet up. At the top of a ventilator shaft, they worked the cover loose, and held it in place with a fake bolt, made of soap.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "alc_roofvent",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.55
+      ],
+      [
+       1.22,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "FBI · the ventilator on the cellhouse roof"
+    },
+    {
+     "k": "photo",
+     "img": "alc_roofhabs",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.18,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "HABS / Library of Congress · the cellhouse roof"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o25",
+   "text": "And for the guards walking past at night, they made faces. The F.B.I.'s history page says plaster and flesh-tone paint. A later bureau release lists toilet paper, cardboard, and chips of cement. Both agree on the hair. Real human hair, from the floor of the prison barbershop. Arranged on the pillows, under the blankets, each one looked like a man asleep.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "alc_dummy",
+     "kb": [
+      [
+       1.05,
+       0.55,
+       0.5
+      ],
+      [
+       1.3,
+       0.45,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "FBI"
+    },
+    {
+     "k": "photo",
+     "img": "alc_dummies",
+     "kb": [
+      [
+       1.2,
+       0.3,
+       0.5
+      ],
+      [
+       1.2,
+       0.7,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "FBI"
+    },
+    {
+     "k": "photo",
+     "img": "alc_dummybed",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "FBI"
+    }
+   ],
+   "tail": 1.0
+  },
+  {
+   "t": "hold",
+   "id": "ch4",
+   "dur": 5.5,
+   "chapter": "June 11, 1962",
+   "shots": [
+    {
+     "k": "card",
+     "kicker": "Chapter Four",
+     "title": "June 11, 1962",
+     "sfx": [
+      {
+       "src": "boom_hit",
+       "vol": 0.5,
+       "at": 0.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o26",
+   "text": "By the evening of June eleventh, they were ready. The heads went into the beds. Morris and the two Anglins pulled the panels out of their walls and slipped into the corridor.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "alc_corridor2",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.22,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "night",
+     "credit": "The utility corridor · Grendelkhan, CC BY-SA 4.0"
+    },
+    {
+     "k": "photo",
+     "img": "alc_dummybed",
+     "kb": [
+      [
+       1.15,
+       0.5,
+       0.45
+      ],
+      [
+       1.3,
+       0.48,
+       0.42
+      ]
+     ],
+     "w": 1,
+     "grade": "night",
+     "credit": "FBI"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o27",
+   "text": "Allen West didn't come. He hadn't gotten his own vent grille completely out. The other three went without him.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "ALLEN WEST",
+      "STILL IN HIS CELL"
+     ],
+     "w": 1
+    }
+   ],
+   "tail": 1.2
+  },
+  {
+   "t": "vo",
+   "id": "o28",
+   "text": "They climbed to the workshop, collected the raft and the vests and the paddles, and pushed up through the ventilator onto the roof of the cellhouse. From there, according to the F.B.I., they shimmied down the bakery smokestack at the back of the building, climbed over the fence, and crept to the northeast shore of the island.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "alc_catwalk",
+     "kb": [
+      [
+       1.15,
+       0.5,
+       0.35
+      ],
+      [
+       1.35,
+       0.5,
+       0.25
+      ]
+     ],
+     "w": 1,
+     "grade": "night",
+     "credit": "FBI"
+    },
+    {
+     "k": "photo",
+     "img": "alc_roofvent",
+     "kb": [
+      [
+       1.2,
+       0.5,
+       0.5
+      ],
+      [
+       1.4,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "night",
+     "credit": "FBI"
+    },
+    {
+     "k": "photo",
+     "img": "alc_fromnorth",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.22,
+       0.55,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "night",
+     "credit": "Alcatraz from the north · RL0919, CC BY-SA 4.0",
+     "label": "Representative footage"
+    },
+    {
+     "k": "map",
+     "cam": [
+      [
+       -122.4229,
+       37.8265,
+       60000
+      ],
+      [
+       -122.422,
+       37.8272,
+       90000
+      ]
+     ],
+     "w": 1,
+     "geo": "bay",
+     "relief": false,
+     "kx": 0.79,
+     "pins": [
+      {
+       "ll": [
+        -122.4212,
+        37.8278
+       ],
+       "name": "Northeast shore",
+       "sub": "launch point, per the FBI",
+       "at": 0.3,
+       "red": true
+      }
+     ],
+     "sfx": "whoosh"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o29",
+   "text": "There, in the dark, they inflated the raft and pushed off into the bay. They were never seen again.",
+   "shots": [
+    {
+     "k": "clip",
+     "v": "alc_pre38",
+     "ss": 121.0,
+     "w": 1,
+     "grade": "night",
+     "weave": true,
+     "rate": 0.6,
+     "credit": "Prelinger Archives",
+     "label": "Representative footage"
+    }
+   ],
+   "tail": 1.5
+  },
+  {
+   "t": "hold",
+   "dur": 4.0,
+   "shots": [
+    {
+     "k": "clip",
+     "v": "alc_hm50",
+     "ss": 175.0,
+     "w": 1,
+     "grade": "bw",
+     "weave": true,
+     "rate": 0.6,
+     "credit": "Prelinger Archives",
+     "label": "Representative footage",
+     "sfx": [
+      {
+       "src": "wind",
+       "vol": 0.25
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o30",
+   "text": "The plan, according to an informant inside the prison, was to paddle north to Angel Island, about two miles away. Then cross a narrow channel called Raccoon Strait, to the shore of Marin County. Steal a car. Steal some clothes. And disappear.",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       -122.43,
+       37.845,
+       16000
+      ],
+      [
+       -122.44,
+       37.855,
+       20000
+      ]
+     ],
+     "w": 1.4,
+     "geo": "bay",
+     "relief": false,
+     "kx": 0.79,
+     "routes": [
+      {
+       "pts": [
+        [
+         -122.4212,
+         37.8278
+        ],
+        [
+         -122.42,
+         37.84
+        ],
+        [
+         -122.4196,
+         37.8537
+        ],
+        [
+         -122.43,
+         37.8665
+        ],
+        [
+         -122.4475,
+         37.869
+        ],
+        [
+         -122.456,
+         37.8745
+        ]
+       ],
+       "at": 0.15,
+       "d": 0.55
+      }
+     ],
+     "pins": [
+      {
+       "ll": [
+        -122.4229,
+        37.8267
+       ],
+       "name": "Alcatraz",
+       "at": 0.05,
+       "red": true
+      },
+      {
+       "ll": [
+        -122.4326,
+        37.8609
+       ],
+       "name": "Angel Island",
+       "at": 0.3
+      },
+      {
+       "ll": [
+        -122.456,
+        37.8745
+       ],
+       "name": "Marin County",
+       "at": 0.6,
+       "side": "l"
+      }
+     ],
+     "labels": [
+      {
+       "ll": [
+        -122.452,
+        37.8665
+       ],
+       "text": "Raccoon Strait",
+       "at": 0.5,
+       "size": 20
+      }
+     ],
+     "sfx": "whoosh"
+    },
+    {
+     "k": "doc",
+     "img": "alc_vault01@32",
+     "kb": [
+      [
+       1.2,
+       0.5,
+       0.6
+      ],
+      [
+       1.5,
+       0.5,
+       0.64
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.17,
+        0.571,
+        0.95,
+        0.598
+       ],
+       "at": 0.15,
+       "d": 0.1
+      },
+      {
+       "r": [
+        0.17,
+        0.6,
+        0.95,
+        0.627
+       ],
+       "at": 0.27,
+       "d": 0.1
+      },
+      {
+       "r": [
+        0.17,
+        0.629,
+        0.95,
+        0.656
+       ],
+       "at": 0.39,
+       "d": 0.1
+      },
+      {
+       "r": [
+        0.17,
+        0.658,
+        0.95,
+        0.685
+       ],
+       "at": 0.51,
+       "d": 0.1
+      },
+      {
+       "r": [
+        0.17,
+        0.687,
+        0.8,
+        0.713
+       ],
+       "at": 0.63,
+       "d": 0.1
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "FBI Vault · Alcatraz Escape, file 76-26295 · teletype, June 12, 1962"
+    },
+    {
+     "k": "photo",
+     "img": "alc_raccoon",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.18,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "cool",
+     "credit": "Raccoon Strait · Rhododendrites, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o31",
+   "text": "At seven fifteen the next morning, the guards found the heads.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "alc_dummy",
+     "kb": [
+      [
+       1.2,
+       0.4,
+       0.45
+      ],
+      [
+       1.3,
+       0.4,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "FBI"
+    }
+   ],
+   "tail": 1.0
+  },
+  {
+   "t": "vo",
+   "id": "o32",
+   "text": "The F.B.I.'s San Francisco office sent an urgent teletype to field offices from Seattle to Mobile, Alabama. Missing at morning check. Dummies found in cots in respective cells. And a warning from a confidential source inside the prison: they might try for Angel Island.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "alc_vault01@32",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.3
+      ],
+      [
+       1.4,
+       0.5,
+       0.45
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.17,
+        0.405,
+        0.95,
+        0.432
+       ],
+       "at": 0.12,
+       "d": 0.1
+      },
+      {
+       "r": [
+        0.17,
+        0.435,
+        0.95,
+        0.462
+       ],
+       "at": 0.22,
+       "d": 0.1
+      },
+      {
+       "r": [
+        0.17,
+        0.464,
+        0.95,
+        0.491
+       ],
+       "at": 0.32,
+       "d": 0.1
+      },
+      {
+       "r": [
+        0.17,
+        0.487,
+        0.55,
+        0.512
+       ],
+       "at": 0.42000000000000004,
+       "d": 0.1
+      },
+      {
+       "r": [
+        0.17,
+        0.515,
+        0.95,
+        0.54
+       ],
+       "at": 0.52,
+       "d": 0.1
+      }
+     ],
+     "w": 1.2,
+     "sfx": "page",
+     "credit": "FBI Vault · Alcatraz Escape, file 76-26295 · URGENT teletype, June 12, 1962"
+    },
+    {
+     "k": "map",
+     "cam": [
+      [
+       -104,
+       39,
+       21
+      ],
+      [
+       -104,
+       39,
+       24
+      ]
+     ],
+     "w": 1.2,
+     "geo": "usa",
+     "relief": false,
+     "kx": 0.8,
+     "pins": [
+      {
+       "ll": [
+        -122.42,
+        37.77
+       ],
+       "name": "San Francisco",
+       "at": 0.02,
+       "red": true
+      },
+      {
+       "ll": [
+        -122.33,
+        47.61
+       ],
+       "name": "Seattle",
+       "at": 0.08
+      },
+      {
+       "ll": [
+        -122.68,
+        45.52
+       ],
+       "name": "Portland",
+       "at": 0.12
+      },
+      {
+       "ll": [
+        -112.53,
+        46.0
+       ],
+       "name": "Butte",
+       "at": 0.16
+      },
+      {
+       "ll": [
+        -118.24,
+        34.05
+       ],
+       "name": "Los Angeles",
+       "at": 0.2
+      },
+      {
+       "ll": [
+        -117.16,
+        32.72
+       ],
+       "name": "San Diego",
+       "at": 0.24,
+       "side": "l"
+      },
+      {
+       "ll": [
+        -115.14,
+        36.17
+       ],
+       "name": "Las Vegas",
+       "at": 0.28
+      },
+      {
+       "ll": [
+        -112.07,
+        33.45
+       ],
+       "name": "Phoenix",
+       "at": 0.32
+      },
+      {
+       "ll": [
+        -111.89,
+        40.76
+       ],
+       "name": "Salt Lake City",
+       "at": 0.36
+      },
+      {
+       "ll": [
+        -94.58,
+        39.1
+       ],
+       "name": "Kansas City",
+       "at": 0.4
+      },
+      {
+       "ll": [
+        -90.07,
+        29.95
+       ],
+       "name": "New Orleans",
+       "at": 0.44,
+       "side": "l"
+      },
+      {
+       "ll": [
+        -88.04,
+        30.69
+       ],
+       "name": "Mobile",
+       "at": 0.48
+      }
+     ],
+     "routes": [
+      {
+       "pts": [
+        [
+         -122.42,
+         37.77
+        ],
+        [
+         -122.33,
+         47.61
+        ]
+       ],
+       "at": 0.05,
+       "d": 0.15,
+       "wd": 1.5
+      },
+      {
+       "pts": [
+        [
+         -122.42,
+         37.77
+        ],
+        [
+         -122.68,
+         45.52
+        ]
+       ],
+       "at": 0.09,
+       "d": 0.15,
+       "wd": 1.5
+      },
+      {
+       "pts": [
+        [
+         -122.42,
+         37.77
+        ],
+        [
+         -112.53,
+         46.0
+        ]
+       ],
+       "at": 0.13,
+       "d": 0.15,
+       "wd": 1.5
+      },
+      {
+       "pts": [
+        [
+         -122.42,
+         37.77
+        ],
+        [
+         -118.24,
+         34.05
+        ]
+       ],
+       "at": 0.16999999999999998,
+       "d": 0.15,
+       "wd": 1.5
+      },
+      {
+       "pts": [
+        [
+         -122.42,
+         37.77
+        ],
+        [
+         -117.16,
+         32.72
+        ]
+       ],
+       "at": 0.21000000000000002,
+       "d": 0.15,
+       "wd": 1.5
+      },
+      {
+       "pts": [
+        [
+         -122.42,
+         37.77
+        ],
+        [
+         -115.14,
+         36.17
+        ]
+       ],
+       "at": 0.25,
+       "d": 0.15,
+       "wd": 1.5
+      },
+      {
+       "pts": [
+        [
+         -122.42,
+         37.77
+        ],
+        [
+         -112.07,
+         33.45
+        ]
+       ],
+       "at": 0.29,
+       "d": 0.15,
+       "wd": 1.5
+      },
+      {
+       "pts": [
+        [
+         -122.42,
+         37.77
+        ],
+        [
+         -111.89,
+         40.76
+        ]
+       ],
+       "at": 0.33,
+       "d": 0.15,
+       "wd": 1.5
+      },
+      {
+       "pts": [
+        [
+         -122.42,
+         37.77
+        ],
+        [
+         -94.58,
+         39.1
+        ]
+       ],
+       "at": 0.37,
+       "d": 0.15,
+       "wd": 1.5
+      },
+      {
+       "pts": [
+        [
+         -122.42,
+         37.77
+        ],
+        [
+         -90.07,
+         29.95
+        ]
+       ],
+       "at": 0.41,
+       "d": 0.15,
+       "wd": 1.5
+      },
+      {
+       "pts": [
+        [
+         -122.42,
+         37.77
+        ],
+        [
+         -88.04,
+         30.69
+        ]
+       ],
+       "at": 0.45,
+       "d": 0.15,
+       "wd": 1.5
+      }
+     ],
+     "sfx": "whoosh"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o33",
+   "text": "The prison went into lockdown. In the cells and on top of the cell block, investigators found the holes, the tools, and a paint bucket where the men had hidden them. On the roof, the ventilator. Behind it all, the man who didn't make it out began to talk.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "alc_vent",
+     "kb": [
+      [
+       1.1,
+       0.5,
+       0.5
+      ],
+      [
+       1.3,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "FBI"
+    },
+    {
+     "k": "photo",
+     "img": "alc_vtools",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "FBI Vault · Alcatraz Escape, file 76-26295"
+    },
+    {
+     "k": "photo",
+     "img": "alc_int86",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "FBI / Library of Congress · B and C blocks"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o33b",
+   "text": "That evening, at seven twenty-eight, the San Francisco office reported in again. An assistant director of the Bureau of Prisons was flying in that night to check the prison's facilities. Investigation, the memo said, was being pressed vigorously.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "alc_vault01@2",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.3
+      ],
+      [
+       1.45,
+       0.5,
+       0.5
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.18,
+        0.47,
+        0.89,
+        0.488
+       ],
+       "at": 0.25,
+       "d": 0.1
+      },
+      {
+       "r": [
+        0.18,
+        0.486,
+        0.89,
+        0.504
+       ],
+       "at": 0.4,
+       "d": 0.1
+      },
+      {
+       "r": [
+        0.18,
+        0.502,
+        0.7,
+        0.52
+       ],
+       "at": 0.55,
+       "d": 0.1
+      },
+      {
+       "r": [
+        0.18,
+        0.58,
+        0.89,
+        0.598
+       ],
+       "at": 0.7,
+       "d": 0.1
+      }
+     ],
+     "w": 1.3,
+     "sfx": "page",
+     "credit": "FBI Vault · Alcatraz Escape, file 76-26295 · memorandum, June 12, 1962"
+    },
+    {
+     "k": "clip",
+     "v": "alc_pre38",
+     "ss": 126.0,
+     "w": 1,
+     "grade": "bw",
+     "weave": true,
+     "credit": "Prelinger Archives, ca. 1938",
+     "label": "Representative footage"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o34",
+   "text": "Out on the water, boat crews were told to watch for debris. On the morning of June thirteenth, the Coast Guard found a paddle, of the type the men had made, floating between Alcatraz and Angel Island.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "alc_vault01@2",
+     "kb": [
+      [
+       1.1,
+       0.6,
+       0.7
+      ],
+      [
+       1.6,
+       0.65,
+       0.76
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.4,
+        0.74,
+        0.93,
+        0.758
+       ],
+       "at": 0.2,
+       "d": 0.1
+      },
+      {
+       "r": [
+        0.4,
+        0.755,
+        0.93,
+        0.773
+       ],
+       "at": 0.32,
+       "d": 0.1
+      },
+      {
+       "r": [
+        0.4,
+        0.77,
+        0.93,
+        0.788
+       ],
+       "at": 0.44,
+       "d": 0.1
+      },
+      {
+       "r": [
+        0.4,
+        0.785,
+        0.93,
+        0.803
+       ],
+       "at": 0.56,
+       "d": 0.1
+      }
+     ],
+     "w": 1.2,
+     "sfx": "page",
+     "credit": "FBI Vault · Alcatraz Escape, file 76-26295 · addendum, June 13, 1962"
+    },
+    {
+     "k": "photo",
+     "img": "alc_paddle",
+     "kb": [
+      [
+       1.1,
+       0.5,
+       0.5
+      ],
+      [
+       1.3,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "FBI"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o35",
+   "text": "The next day, another paddle, about a mile east of the island. And a waterproof bag, sealed in rubber, holding letters and photographs. Some of them mentioned the names Anglin and Morris.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "alc_vault01@39",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.35
+      ],
+      [
+       1.45,
+       0.5,
+       0.52
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.15,
+        0.483,
+        0.9,
+        0.506
+       ],
+       "at": 0.1,
+       "d": 0.1
+      },
+      {
+       "r": [
+        0.15,
+        0.501,
+        0.9,
+        0.524
+       ],
+       "at": 0.23,
+       "d": 0.1
+      },
+      {
+       "r": [
+        0.15,
+        0.536,
+        0.9,
+        0.558
+       ],
+       "at": 0.36,
+       "d": 0.1
+      },
+      {
+       "r": [
+        0.15,
+        0.553,
+        0.9,
+        0.575
+       ],
+       "at": 0.49,
+       "d": 0.1
+      },
+      {
+       "r": [
+        0.15,
+        0.57,
+        0.72,
+        0.592
+       ],
+       "at": 0.62,
+       "d": 0.1
+      }
+     ],
+     "w": 1.3,
+     "sfx": "page",
+     "credit": "FBI Vault · Alcatraz Escape, file 76-26295 · memorandum, June 14, 1962"
+    },
+    {
+     "k": "map",
+     "cam": [
+      [
+       -122.425,
+       37.835,
+       16000
+      ],
+      [
+       -122.425,
+       37.835,
+       18000
+      ]
+     ],
+     "w": 1,
+     "geo": "bay",
+     "relief": false,
+     "kx": 0.79,
+     "pins": [
+      {
+       "ll": [
+        -122.4229,
+        37.8267
+       ],
+       "name": "Alcatraz",
+       "at": 0.05,
+       "red": true
+      },
+      {
+       "ll": [
+        -122.4045,
+        37.827
+       ],
+       "name": "Paddle and letters",
+       "sub": "June 14 · ~1 mile east",
+       "at": 0.3
+      },
+      {
+       "ll": [
+        -122.428,
+        37.843
+       ],
+       "name": "Paddle",
+       "sub": "June 13",
+       "at": 0.15,
+       "side": "l"
+      }
+     ],
+     "sfx": "whoosh"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o35b",
+   "text": "The agents arranged to collect it all from the Coast Guard right away. And if newspapers asked about it, the memo noted, the bureau would have no comment.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "alc_vault01@39",
+     "kb": [
+      [
+       1.3,
+       0.45,
+       0.66
+      ],
+      [
+       1.5,
+       0.45,
+       0.8
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.15,
+        0.613,
+        0.9,
+        0.635
+       ],
+       "at": 0.15,
+       "d": 0.1
+      },
+      {
+       "r": [
+        0.15,
+        0.63,
+        0.9,
+        0.652
+       ],
+       "at": 0.3,
+       "d": 0.1
+      },
+      {
+       "r": [
+        0.15,
+        0.776,
+        0.9,
+        0.798
+       ],
+       "at": 0.44999999999999996,
+       "d": 0.1
+      },
+      {
+       "r": [
+        0.15,
+        0.793,
+        0.8,
+        0.815
+       ],
+       "at": 0.6,
+       "d": 0.1
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "FBI Vault · Alcatraz Escape, file 76-26295 · memorandum, June 14, 1962"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o36",
+   "text": "Then a homemade life vest, washed up on Cronkhite Beach, on the far side of the Golden Gate. A paddle like theirs was also recovered on Angel Island. But that was all. No raft. No bodies. No men.",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       -122.47,
+       37.835,
+       9000
+      ],
+      [
+       -122.48,
+       37.835,
+       11000
+      ]
+     ],
+     "w": 1,
+     "geo": "bay",
+     "relief": false,
+     "kx": 0.79,
+     "pins": [
+      {
+       "ll": [
+        -122.4229,
+        37.8267
+       ],
+       "name": "Alcatraz",
+       "at": 0.05,
+       "red": true
+      },
+      {
+       "ll": [
+        -122.5372,
+        37.8322
+       ],
+       "name": "Cronkhite Beach",
+       "sub": "life vest",
+       "at": 0.25,
+       "side": "l"
+      },
+      {
+       "ll": [
+        -122.4326,
+        37.8609
+       ],
+       "name": "Angel Island",
+       "sub": "paddle",
+       "at": 0.45
+      },
+      {
+       "ll": [
+        -122.4783,
+        37.8199
+       ],
+       "name": "Golden Gate",
+       "at": 0.15,
+       "side": "l"
+      }
+     ],
+     "sfx": "whoosh"
+    },
+    {
+     "k": "photo",
+     "img": "alc_rodeo",
+     "kb": [
+      [
+       1.3,
+       0.35,
+       0.5
+      ],
+      [
+       1.3,
+       0.55,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "cool",
+     "credit": "Fort Cronkhite and Rodeo Beach · Brocken Inaglory, public domain"
+    },
+    {
+     "k": "photo",
+     "img": "alc_vest",
+     "kb": [
+      [
+       1.1,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "FBI"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o37",
+   "text": "Weeks later, a man's body, dressed in blue clothing similar to a prison uniform, was found a short distance up the coast. It was too badly decomposed to identify.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "alc_ggfog",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.16,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "cool",
+     "credit": "Fog in the Golden Gate · Dicklyon, CC BY-SA 4.0",
+     "label": "Representative footage"
+    }
+   ],
+   "tail": 1.2
+  },
+  {
+   "t": "hold",
+   "id": "ch5",
+   "dur": 5.5,
+   "chapter": "Missing, Presumed Drowned",
+   "shots": [
+    {
+     "k": "card",
+     "kicker": "Chapter Five",
+     "title": "Missing, Presumed Drowned",
+     "sfx": [
+      {
+       "src": "boom_hit",
+       "vol": 0.5,
+       "at": 0.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o38",
+   "text": "For seventeen years, the F.B.I. worked the case. Its agents checked records in field offices across the country, and interviewed the men's relatives. In the end, the bureau concluded the men almost certainly didn't make it. It gave four reasons.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "alc_vault01@1",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.3
+      ],
+      [
+       1.3,
+       0.45,
+       0.25
+      ]
+     ],
+     "hl": [],
+     "w": 1,
+     "sfx": "page",
+     "credit": "FBI Vault · Alcatraz Escape, file 76-26295 · file cover"
+    },
+    {
+     "k": "photo",
+     "img": "alc_morris",
+     "kb": [
+      [
+       1.15,
+       0.5,
+       0.42
+      ],
+      [
+       1.3,
+       0.5,
+       0.4
+      ]
+     ],
+     "w": 0.6,
+     "grade": "bw",
+     "credit": "FBI"
+    },
+    {
+     "k": "photo",
+     "img": "alc_john",
+     "kb": [
+      [
+       1.15,
+       0.5,
+       0.42
+      ],
+      [
+       1.3,
+       0.5,
+       0.4
+      ]
+     ],
+     "w": 0.6,
+     "grade": "bw",
+     "credit": "FBI"
+    },
+    {
+     "k": "photo",
+     "img": "alc_clar_c",
+     "kb": [
+      [
+       1.15,
+       0.5,
+       0.42
+      ],
+      [
+       1.3,
+       0.5,
+       0.4
+      ]
+     ],
+     "w": 0.6,
+     "grade": "bw",
+     "credit": "U.S. Bureau of Prisons"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o39",
+   "text": "One. The water. Strong currents and freezing temperatures; the odds, the bureau said, were clearly against them. Two. The plan, according to the bureau's informant, was to steal clothes and a car. No such theft was ever found. Three. The families didn't seem to have the money to hide three fugitives. Four. In seventeen years, there was no credible evidence that any of them was alive.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "1 · THE WATER",
+      "STRONG CURRENTS, FRIGID BAY WATER"
+     ],
+     "w": 0.9,
+     "left": true,
+     "sfx": "tick"
+    },
+    {
+     "k": "type",
+     "lines": [
+      "2 · NO THEFTS",
+      "NO STOLEN CAR, NO STOLEN CLOTHES"
+     ],
+     "w": 1.1,
+     "left": true,
+     "sfx": "tick"
+    },
+    {
+     "k": "type",
+     "lines": [
+      "3 · NO MONEY",
+      "NO SUBSTANTIATED HELP FROM THE FAMILIES"
+     ],
+     "w": 0.9,
+     "left": true,
+     "sfx": "tick"
+    },
+    {
+     "k": "type",
+     "lines": [
+      "4 · NO TRACE",
+      "NO CREDIBLE EVIDENCE OF LIFE IN 17 YEARS"
+     ],
+     "w": 1.0,
+     "left": true,
+     "sfx": "tick"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o40",
+   "text": "The F.B.I. closed its case on December thirty-first, 1979, and handed it to the U.S. Marshals Service.",
+   "shots": [
+    {
+     "k": "stat",
+     "sub": "the FBI closes the Alcatraz escape case",
+     "w": 1,
+     "big": "DEC 31, 1979",
+     "size": 120,
+     "srcl": "FBI"
+    }
+   ],
+   "tail": 0.8
+  },
+  {
+   "t": "vo",
+   "id": "o41",
+   "text": "But the bay had already given one answer, six months after the escape. In December 1962, two more inmates bent the bars of a kitchen window and went into the water. One was found clinging to a rock near the island. The other, John Paul Scott, made it all the way across, to the rocks below the Golden Gate Bridge. Teenagers found him there, in shock and hypothermia.",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       -122.45,
+       37.82,
+       12000
+      ],
+      [
+       -122.46,
+       37.818,
+       14000
+      ]
+     ],
+     "w": 1.2,
+     "geo": "bay",
+     "relief": false,
+     "kx": 0.79,
+     "routes": [
+      {
+       "pts": [
+        [
+         -122.4229,
+         37.8267
+        ],
+        [
+         -122.445,
+         37.818
+        ],
+        [
+         -122.465,
+         37.812
+        ],
+        [
+         -122.477,
+         37.8106
+        ]
+       ],
+       "at": 0.3,
+       "d": 0.4,
+       "red": true
+      }
+     ],
+     "pins": [
+      {
+       "ll": [
+        -122.4229,
+        37.8267
+       ],
+       "name": "Alcatraz",
+       "at": 0.05
+      },
+      {
+       "ll": [
+        -122.477,
+        37.8106
+       ],
+       "name": "Fort Point",
+       "sub": "December 16, 1962",
+       "at": 0.6,
+       "red": true,
+       "side": "l"
+      }
+     ],
+     "sfx": "whoosh"
+    },
+    {
+     "k": "photo",
+     "img": "alc_fog",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.4,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "cool",
+     "credit": "Alcatraz and the Golden Gate in fog · The wub, CC BY 4.0"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o42",
+   "text": "So the water could be crossed. But Scott was pulled off the rocks half-frozen, and, after a stay in the hospital, sent back to Alcatraz.",
+   "shots": [
+    {
+     "k": "clip",
+     "v": "alc_v_ruby",
+     "ss": 6.0,
+     "w": 1,
+     "grade": "cool",
+     "crop": "1080:608:0:640",
+     "credit": "Alcatraz, 2026 · Sarah Stierch, CC0",
+     "rate": 0.8
+    }
+   ],
+   "tail": 0.6
+  },
+  {
+   "t": "vo",
+   "id": "o42b",
+   "text": "The Bureau of Prisons says a well-trained, well-conditioned swimmer can survive that water. Before the federal prison opened, a teenage girl swam out to the island to prove it. The fitness star Jack LaLanne once swam it towing a rowboat. But the prisoners had no control over their diet, no real exercise beyond sit-ups and push-ups, and no knowledge of the tides. For them, the bureau says, the odds were slim.",
+   "shots": [
+    {
+     "k": "clip",
+     "v": "alc_pre38",
+     "ss": 88.0,
+     "w": 1,
+     "grade": "bw",
+     "weave": true,
+     "credit": "Alcatraz from the water, ca. 1938 · Prelinger Archives",
+     "label": "Representative footage"
+    },
+    {
+     "k": "quote",
+     "text": "...for prisoners ... the odds for success were slim.",
+     "who": "U.S. Bureau of Prisons",
+     "w": 1,
+     "size": 62
+    },
+    {
+     "k": "photo",
+     "img": "alc_ggfog",
+     "kb": [
+      [
+       1.16,
+       0.5,
+       0.5
+      ],
+      [
+       1.3,
+       0.45,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "cool",
+     "credit": "Dicklyon, CC BY-SA 4.0"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o43",
+   "text": "Three months after that, on March twenty-first, 1963, Alcatraz closed. Not because of the escape, according to the Bureau of Prisons. That decision had been made long before. It closed because it was too expensive. Every drop of fresh water, nearly a million gallons a week, had to come by boat.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "alc_yard",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.18,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "HABS / Library of Congress · the empty yard"
+    },
+    {
+     "k": "stat",
+     "sub": "per inmate, per day at Alcatraz in 1959 · $3.00 at Atlanta",
+     "w": 1,
+     "big": "$10.10",
+     "srcl": "U.S. Bureau of Prisons"
+    },
+    {
+     "k": "clip",
+     "v": "alc_pre38",
+     "ss": 200.0,
+     "w": 1,
+     "grade": "bw",
+     "weave": true,
+     "credit": "Prelinger Archives, ca. 1938",
+     "label": "Representative footage"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o43b",
+   "text": "The island stood empty for years. From 1969, Native American activists occupied it for nineteen months. In 1972 it became part of a national park, and the next year it opened to visitors. Today, more than a million people a year walk through the cellhouse. Many of them stop at the cells with the holes in the back walls.",
+   "shots": [
+    {
+     "k": "clip",
+     "v": "alc_v_ruby",
+     "ss": 14.0,
+     "w": 1,
+     "grade": "cool",
+     "crop": "1080:608:0:640",
+     "credit": "Alcatraz, 2026 · Sarah Stierch, CC0"
+    },
+    {
+     "k": "photo",
+     "img": "alc_cells_today",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.25,
+       0.5,
+       0.6
+      ]
+     ],
+     "w": 1,
+     "grade": "cool",
+     "credit": "Superchilum, CC BY-SA 3.0"
+    },
+    {
+     "k": "photo",
+     "img": "alc_corridor",
+     "kb": [
+      [
+       1.2,
+       0.5,
+       0.4
+      ],
+      [
+       1.35,
+       0.5,
+       0.35
+      ]
+     ],
+     "w": 1,
+     "grade": "cool",
+     "credit": "Tom.k, CC BY-SA 3.0"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o44",
+   "text": "The men's families never stopped believing. In 2013, a letter arrived at a San Francisco police station, from someone claiming to be John Anglin. It claimed all three men had survived. It stayed out of public view until a local TV station reported it, in 2018. The F.B.I.'s testing, it was reported, was inconclusive.",
+   "shots": [
+    {
+     "k": "doc",
+     "head": [
+      "CASE NOTE · THE 2013 LETTER",
+      "RECEIVED BY SAN FRANCISCO POLICE · CLAIMING TO BE FROM JOHN ANGLIN"
+     ],
+     "lines": [
+      "CLAIMS: ALL THREE MEN SURVIVED THE ESCAPE",
+      "",
+      "MADE PUBLIC: JANUARY 2018 (KPIX / CBS)",
+      "FBI TESTING: REPORTED INCONCLUSIVE",
+      "",
+      "AUTHENTICITY: NOT ESTABLISHED"
+     ],
+     "w": 1,
+     "hl": [
+      {
+       "line": 0,
+       "at": 0.25,
+       "d": 0.1
+      },
+      {
+       "line": 3,
+       "at": 0.7,
+       "d": 0.1
+      },
+      {
+       "line": 5,
+       "at": 0.85,
+       "d": 0.08
+      }
+     ],
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.35
+      ],
+      [
+       1.25,
+       0.5,
+       0.4
+      ]
+     ],
+     "sfx": "page",
+     "credit": "Summary card · as reported by CBS News / KPIX, 2018"
+    },
+    {
+     "k": "photo",
+     "img": "alc_aerial_sf",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "cool",
+     "credit": "Carol M. Highsmith · Library of Congress"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o45",
+   "text": "In 2015, Anglin relatives presented a photograph they said showed John and Clarence in Brazil, in 1975. Experts who looked at it disagreed about who the men in it really were. It proved nothing either way.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "BRAZIL, 1975?",
+      "A PHOTOGRAPH PRESENTED BY THE ANGLIN FAMILY, 2015 · DISPUTED"
+     ],
+     "w": 1
+    }
+   ],
+   "tail": 0.6
+  },
+  {
+   "t": "vo",
+   "id": "o46",
+   "text": "And in 2022, sixty years after the escape, the U.S. Marshals released new, computer-aged images of what the three men might look like, in their nineties. The warrants are still active. The case is still open.",
+   "shots": [
+    {
+     "k": "doc",
+     "head": [
+      "CASE SUMMARY · U.S. MARSHALS SERVICE",
+      "ALCATRAZ ESCAPE · JUNE 11, 1962"
+     ],
+     "lines": [
+      "2022 · AGE-PROGRESSED IMAGES RELEASED",
+      "",
+      "FRANK LEE MORRIS ........ WANTED",
+      "JOHN WILLIAM ANGLIN ..... WANTED",
+      "CLARENCE ANGLIN ......... WANTED"
+     ],
+     "w": 1,
+     "hl": [
+      {
+       "line": 2,
+       "at": 0.45,
+       "d": 0.08
+      },
+      {
+       "line": 3,
+       "at": 0.55,
+       "d": 0.08
+      },
+      {
+       "line": 4,
+       "at": 0.65,
+       "d": 0.08
+      }
+     ],
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.35
+      ],
+      [
+       1.25,
+       0.5,
+       0.42
+      ]
+     ],
+     "sfx": "page",
+     "credit": "Summary card · source: usmarshals.gov"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o46b",
+   "text": "The dummy heads themselves have not aged well. They are fragile now. In August 2017, a team from the F.B.I. Laboratory in Quantico scanned them with 3D lasers at the park's archive. The lab printed copies, painted them, and fixed human hair to them, like the originals. In November 2018, on the island, the bureau handed the copies to the National Park Service. The original heads are still held as evidence, in an investigation that is still open.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "alc_dummy",
+     "kb": [
+      [
+       1.1,
+       0.5,
+       0.45
+      ],
+      [
+       1.3,
+       0.5,
+       0.42
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "FBI"
+    },
+    {
+     "k": "type",
+     "lines": [
+      "AUGUST 2017",
+      "3D LASER SCAN · FBI LABORATORY, QUANTICO"
+     ],
+     "w": 1,
+     "sfx": "tick"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o46c",
+   "text": "Don O'Keefe of the U.S. Marshals Service spoke at the handover. None of the escapees, he said, have ever been located. But the Marshals still investigate any and all credible leads.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "alc_dummies",
+     "kb": [
+      [
+       1.1,
+       0.5,
+       0.5
+      ],
+      [
+       1.25,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "FBI"
+    }
+   ]
+  },
+  {
+   "t": "hold",
+   "dur": 9.0,
+   "shots": [
+    {
+     "k": "quote",
+     "text": "Some may believe that we're chasing shadows, but ... U.S. Marshals don't give up because of the passing of time.",
+     "who": "Don O'Keefe, U.S. Marshals Service · November 2018",
+     "w": 1,
+     "size": 58
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o47",
+   "text": "So what happened out there? The honest answer is that nobody knows. The cold, the current, and the dark were against them. But so was everything else on that island, and they got through all of it.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "alc_aerial_sf",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "cool",
+     "credit": "Carol M. Highsmith · Library of Congress"
+    },
+    {
+     "k": "photo",
+     "img": "alc_angel",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.18,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "cool",
+     "credit": "Angel Island · Taras Bobrovytsky, CC0"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o48",
+   "text": "Somewhere between Alcatraz and Angel Island, three men and a raft made of raincoats went into the water. What came back was a paddle, a life vest, and a bag of letters.",
+   "shots": [
+    {
+     "k": "clip",
+     "v": "alc_pre38",
+     "ss": 84.0,
+     "w": 1,
+     "grade": "bw",
+     "weave": true,
+     "rate": 0.5,
+     "credit": "Prelinger Archives, ca. 1938",
+     "label": "Representative footage"
+    },
+    {
+     "k": "photo",
+     "img": "alc_paddle",
+     "kb": [
+      [
+       1.15,
+       0.5,
+       0.5
+      ],
+      [
+       1.3,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "FBI"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o49",
+   "text": "In the F.B.I.'s photographs, the heads they left behind are still on the pillows. Still pretending to be asleep.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "alc_dummybed",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.35,
+       0.45,
+       0.42
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "FBI"
+    }
+   ],
+   "tail": 2.5
+  },
+  {
+   "t": "hold",
+   "dur": 9.0,
+   "shots": [
+    {
+     "k": "end",
+     "lines": [
+      "THE ROCK",
+      "Records quoted: FBI file 76-26295 (vault.fbi.gov), U.S. Bureau of Prisons, U.S. Marshals Service",
+      "Archive film: Prelinger Archives · Photos: FBI, HABS / Library of Congress, Wikimedia Commons · Map data © OpenStreetMap contributors",
+      "Music: Kevin MacLeod (incompetech.com), CC BY 3.0 · Sources for every fact are listed in the description"
+     ]
+    }
+   ],
+   "id": "end"
+  },
+  {
+   "t": "hold",
+   "dur": 6.0,
+   "shots": [
+    {
+     "k": "brand",
+     "sub": "Secret cases. Hidden truths.",
+     "sfx": [
+      {
+       "src": "boom1_far",
+       "vol": 0.35,
+       "at": 0.3
+      }
+     ]
+    }
+   ],
+   "id": "brand"
+  }
+ ],
+ "music": [
+  {
+   "at": "open",
+   "until": "o04",
+   "src": "mu_drone_d",
+   "vol": 0.45,
+   "fin": 30
+  },
+  {
+   "at": "o04",
+   "until": "title",
+   "src": "mu_gathering_darkness",
+   "vol": 0.26,
+   "fin": 20
+  },
+  {
+   "at": "title",
+   "until": "ch1",
+   "src": "mu_lightless_dawn",
+   "vol": 0.5,
+   "fin": 10
+  },
+  {
+   "at": "o07",
+   "until": "o11",
+   "src": "mu_echoes_of_time",
+   "vol": 0.24
+  },
+  {
+   "at": "o11",
+   "until": "ch2",
+   "src": "mu_long_note_two",
+   "vol": 0.26
+  },
+  {
+   "at": "o13",
+   "until": "ch3",
+   "src": "mu_interloper",
+   "vol": 0.24
+  },
+  {
+   "at": "o17",
+   "until": "o22",
+   "src": "mu_dark_walk",
+   "vol": 0.22
+  },
+  {
+   "at": "o22",
+   "until": "ch4",
+   "src": "mu_ossuary_turn",
+   "vol": 0.24
+  },
+  {
+   "at": "o26",
+   "until": "o31",
+   "src": "mu_phantom_from_space",
+   "vol": 0.24
+  },
+  {
+   "at": "o31",
+   "until": "o37",
+   "src": "mu_darkest_child",
+   "vol": 0.22
+  },
+  {
+   "at": "o37",
+   "until": "ch5",
+   "src": "mu_ossuary_air",
+   "vol": 0.26
+  },
+  {
+   "at": "o38",
+   "until": "o44",
+   "src": "mu_long_note_three",
+   "vol": 0.24
+  },
+  {
+   "at": "o44",
+   "until": "o47",
+   "src": "mu_gathering_darkness",
+   "vol": 0.22
+  },
+  {
+   "at": "o47",
+   "until": "brand",
+   "src": "mu_heartbreaking",
+   "vol": 0.3,
+   "uoff": 5
+  }
+ ],
+ "sfx": [
+  {
+   "at": "o29",
+   "src": "wind",
+   "vol": 0.2
+  },
+  {
+   "at": "o31",
+   "src": "subhum",
+   "vol": 0.25
+  },
+  {
+   "at": "o49",
+   "src": "subhum",
+   "vol": 0.22
+  }
+ ],
+ "credits": {}
+}

@@ -1,0 +1,4848 @@
+{
+ "id": "dc-gordievsky",
+ "title": "OPERATION PIMLICO",
+ "voice": {
+  "ref": "fd176117735446968cca7911ee4da42b",
+  "speed": 1.0,
+  "name": "DEEP STORY (fish.audio library voice)"
+ },
+ "seq": [
+  {
+   "t": "hold",
+   "dur": 2.6,
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "JULY 1985",
+      "MOSCOW"
+     ],
+     "w": 1
+    }
+   ],
+   "id": "open",
+   "chapter": "Cold open: Moscow, July 1985"
+  },
+  {
+   "t": "vo",
+   "id": "g01",
+   "text": "Moscow, July 1985. A {K.G.B.|KGB} colonel steps out of his apartment, as if for his usual run.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "og_kutuz",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.55,
+       0.55
+      ]
+     ],
+     "w": 1,
+     "grade": "archive",
+     "label": "Representative footage",
+     "loc": "Kutuzovsky Prospekt, Moscow (2008)"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g02",
+   "text": "In a few hours, his own service will discover that he is gone. The question is whether he can reach a border five hundred miles away before they do.",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       34,
+       58,
+       60
+      ],
+      [
+       33,
+       58.2,
+       85
+      ]
+     ],
+     "w": 1,
+     "geo": "world",
+     "relief": false,
+     "kx": 0.8,
+     "pins": [
+      {
+       "ll": [
+        37.62,
+        55.75
+       ],
+       "name": "Moscow",
+       "at": 0.1,
+       "red": true
+      },
+      {
+       "ll": [
+        27.85,
+        60.58
+       ],
+       "name": "Finnish border",
+       "at": 0.5
+      }
+     ],
+     "routes": [
+      {
+       "pts": [
+        [
+         37.62,
+         55.75
+        ],
+        [
+         30.32,
+         59.94
+        ],
+        [
+         28.75,
+         60.71
+        ],
+        [
+         27.85,
+         60.58
+        ]
+       ],
+       "at": 0.35,
+       "d": 0.5,
+       "red": true
+      }
+     ],
+     "sfx": "whoosh"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g03",
+   "text": "No suitcase. No passport for the West. His wife and two small daughters are away on holiday, far to the south. He has told them nothing.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "og_moscow85",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.45,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "archive",
+     "credit": "Don S. Montgomery, U.S. Navy · Moscow, 1985",
+     "loc": "Moscow · 1985"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g04",
+   "text": "His apartment is bugged. The street outside is watched. For eleven years he has been secretly working for British intelligence, and the {K.G.B.|KGB} is now almost certain of it. It just cannot prove it yet.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "og_kgb85",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.22,
+       0.55,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "cool",
+     "credit": "Don S. Montgomery, U.S. Navy · KGB headquarters, 1985"
+    },
+    {
+     "k": "dc_print",
+     "dimg": "og_portrait",
+     "cap": "OLEG GORDIEVSKY · KGB COLONEL",
+     "w": 1,
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.12,
+       0.5,
+       0.45
+      ]
+     ],
+     "tab": "SUBJECT",
+     "rot": -2,
+     "stamps": [
+      {
+       "text": "UNDER SURVEILLANCE",
+       "at": 0.5,
+       "x": 0.62,
+       "y": 0.78,
+       "rot": -9
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g05",
+   "text": "His name is Oleg Gordievsky. And in London, a plan for this exact day has been sitting in a drawer since 1978.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "head": [
+      "SECRET INTELLIGENCE SERVICE",
+      "EXFILTRATION PLAN"
+     ],
+     "lines": [
+      "CODENAME: PIMLICO",
+      "ROUTE: MOSCOW – LENINGRAD – FINNISH BORDER",
+      "METHOD: BY CAR"
+     ],
+     "kb": [
+      [
+       1.1,
+       0.5,
+       0.3
+      ],
+      [
+       1.28,
+       0.5,
+       0.33
+      ]
+     ],
+     "w": 1,
+     "sfx": "type",
+     "hl": [
+      {
+       "line": 0,
+       "at": 0.3,
+       "d": 0.3
+      }
+     ],
+     "red": [
+      {
+       "line": 1,
+       "peel": 0.55
+      }
+     ],
+     "stamps": [
+      {
+       "text": "TOP SECRET",
+       "at": 0.1,
+       "x": 0.74,
+       "y": 0.1,
+       "rot": -8
+      }
+     ],
+     "tab": "PIMLICO",
+     "credit": "RECONSTRUCTION · plan as described in CIA Studies in Intelligence (2019)",
+     "label": "RECONSTRUCTION",
+     "cnt": 1
+    }
+   ],
+   "tail": 0.8
+  },
+  {
+   "t": "hold",
+   "id": "declass",
+   "dur": 5.8,
+   "shots": [
+    {
+     "k": "dc_open",
+     "sub": "MI6 · KGB · CIA · OPERATION PIMLICO · 1985",
+     "ref": "PFIAB 1990 · TNA PREM 19/1647",
+     "sfx": [
+      {
+       "src": "stamp",
+       "vol": 0.6,
+       "at": 0.9
+      },
+      {
+       "src": "stamp",
+       "vol": 0.75,
+       "at": 2.1
+      },
+      {
+       "src": "type",
+       "vol": 0.3,
+       "at": 2.8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g06",
+   "text": "Forty years on, much of his story can be read in papers that were secret for decades. A top secret report to the President of the United States. The private files of a British prime minister. And the man's own account.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "og_pfiab@1",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.42
+      ],
+      [
+       1.25,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.37,
+        0.385,
+        0.62,
+        0.412
+       ],
+       "at": 0.35,
+       "d": 0.3
+      }
+     ],
+     "credit": "PFIAB, The Soviet \"War Scare\" (15 Feb 1990) · declassified 2015",
+     "stamps": [
+      {
+       "text": "DECLASSIFIED",
+       "at": 0.55,
+       "x": 0.7,
+       "y": 0.72,
+       "rot": -8
+      }
+     ],
+     "slide": "left",
+     "tab": "PFIAB · TOP SECRET UMBRA GAMMA",
+     "ref": "PFIAB 1990 · ISCAP 2013-015 · page 1",
+     "cnt": 2
+    },
+    {
+     "k": "dc_doc",
+     "dimg": "og_tna_mtmsg@1",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.4
+      ],
+      [
+       1.2,
+       0.5,
+       0.35
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [],
+     "credit": "The National Archives, PREM 19 · Crown copyright, OGL · via Margaret Thatcher Foundation",
+     "ref": "PREM 19/1647 f65 · 7 September 1985",
+     "tab": "THE PRIME MINISTER",
+     "cnt": 3
+    }
+   ]
+  },
+  {
+   "t": "hold",
+   "id": "title",
+   "dur": 6.0,
+   "chapter": null,
+   "shots": [
+    {
+     "k": "dc_title",
+     "title": "OPERATION PIMLICO",
+     "sub": "The KGB colonel who spied for Britain, and the run of his life",
+     "sfx": [
+      {
+       "src": "boom1_far",
+       "vol": 0.4,
+       "at": 0.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "hold",
+   "id": "ch1",
+   "dur": 5.5,
+   "chapter": "Copenhagen",
+   "shots": [
+    {
+     "k": "dc_chapter",
+     "n": "FILE 01",
+     "title": "Copenhagen",
+     "sfx": [
+      {
+       "src": "drawer",
+       "vol": 0.4,
+       "at": 0.05
+      },
+      {
+       "src": "boom_hit",
+       "vol": 0.45,
+       "at": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g07",
+   "text": "Oleg Gordievsky was born in Moscow on October tenth, 1938, into the secret police. His father was a career officer of the {N.K.V.D.|NKVD}, the forerunner of the {K.G.B.|KGB} His older brother, Vasili, would join it too.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "og_lubyanka83",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.18,
+       0.45,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "archive",
+     "credit": "Lubyanka, KGB headquarters, 1983 · public domain",
+     "loc": "Lubyanka, Moscow"
+    },
+    {
+     "k": "type",
+     "lines": [
+      "BORN 10 OCTOBER 1938",
+      "MOSCOW"
+     ],
+     "w": 1,
+     "left": true
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g08",
+   "text": "The {K.G.B.|KGB} was the family business. Oleg joined in 1962. His brother was training as an illegal, a spy who lives abroad under a false identity. Oleg's job would be to support illegals.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "1962 · JOINS THE KGB",
+      "FIRST CHIEF DIRECTORATE",
+      "DIRECTORATE S · ILLEGALS"
+     ],
+     "w": 1,
+     "left": true,
+     "sfx": "tick"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g09",
+   "text": "In 1966 he was posted to the Soviet embassy in Copenhagen. Denmark was a revelation. Newspapers, libraries, and the classical music he loved. Looking back, he would describe the Soviet Union as a vast, sterile concentration camp.",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       22,
+       56,
+       70
+      ],
+      [
+       12.6,
+       55.7,
+       260
+      ]
+     ],
+     "w": 1,
+     "geo": "world",
+     "relief": false,
+     "kx": 0.8,
+     "pins": [
+      {
+       "ll": [
+        12.57,
+        55.68
+       ],
+       "name": "Copenhagen",
+       "sub": "1966",
+       "at": 0.45,
+       "red": true
+      },
+      {
+       "ll": [
+        37.62,
+        55.75
+       ],
+       "name": "Moscow",
+       "at": 0.1
+      }
+     ],
+     "sfx": "whoosh"
+    },
+    {
+     "k": "photo",
+     "img": "og_copenhagen",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "credit": "Niels Elgaard Larsen, CC BY-SA 3.0",
+     "loc": "Russian (formerly Soviet) embassy, Copenhagen"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g10",
+   "text": "The Danish security service was watching that embassy closely. By its count, only six of the twenty Soviet staff were real diplomats. The other fourteen were intelligence officers.",
+   "shots": [
+    {
+     "k": "dc_bars",
+     "title": "SOVIET EMBASSY, COPENHAGEN",
+     "bars": [
+      [
+       "Real diplomats",
+       6
+      ],
+      [
+       "KGB or GRU officers",
+       14
+      ]
+     ],
+     "w": 1,
+     "unit": "staff",
+     "src": "Danish security service count, as cited by CIA, 2019",
+     "hi": 1
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g11",
+   "text": "In August 1968, Soviet tanks rolled into Czechoslovakia to crush the Prague Spring. For Gordievsky it was the end of belief. He kept it to himself. But someone noticed.",
+   "shots": [
+    {
+     "k": "clip",
+     "v": "og_v_redsq",
+     "ss": 2.0,
+     "w": 1,
+     "label": "Representative footage",
+     "grade": "archive",
+     "rate": 0.8,
+     "credit": "Reagan Library, CC BY 3.0 · Moscow, 1988"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g12",
+   "text": "A friend from his student days, a Czech named Standa Kaplan, defected to the West. He told the British that his old running partner was disillusioned. {M.I.6|MI6} opened a file, and gave the man a code name. SUNBEAM.",
+   "shots": [
+    {
+     "k": "dc_files",
+     "tabs": [
+      "SUBJECT: GORDIEVSKY, O.",
+      "CODENAME: SUNBEAM",
+      "COPENHAGEN STATION",
+      "SOURCE: KAPLAN"
+     ],
+     "pick": 1,
+     "title": "MI6 · SOVIET TARGETS · COPENHAGEN",
+     "w": 1,
+     "sfx": "drawer"
+    }
+   ],
+   "tail": 0.6
+  },
+  {
+   "t": "vo",
+   "id": "g13",
+   "text": "In 1972 he went back to Copenhagen, now a major. A British officer came to see him. Gordievsky never reported the meeting to his own side. In that world, the silence was an answer. By 1974, by most accounts, he was working for {M.I.6|MI6}.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "og_copenhagen",
+     "kb": [
+      [
+       1.25,
+       0.4,
+       0.45
+      ],
+      [
+       1.4,
+       0.38,
+       0.42
+      ]
+     ],
+     "w": 1,
+     "grade": "cool",
+     "credit": "Niels Elgaard Larsen, CC BY-SA 3.0"
+    }
+   ],
+   "dstamp": {
+    "text": "RECRUITED · 1974",
+    "at": 0.4,
+    "x": 0.68,
+    "y": 0.75,
+    "rot": -8
+   }
+  },
+  {
+   "t": "vo",
+   "id": "g14",
+   "text": "He met his British handlers in safe flats around Copenhagen, and told them what the {K.G.B.|KGB} was doing in Scandinavia. They offered him something in return. A way out, at any time, if he ever wanted it, or if it all went wrong.",
+   "shots": [
+    {
+     "k": "clip",
+     "v": "og_v_type",
+     "ss": 30.0,
+     "w": 1,
+     "label": "Representative footage",
+     "grade": "cool",
+     "credit": "IIVQ, CC BY-SA 4.0"
+    },
+    {
+     "k": "dc_doc",
+     "head": [
+      "SUNBEAM · STANDING OFFER"
+     ],
+     "lines": [
+      "The agent may defect to the United Kingdom at any time.",
+      "An escape plan from the Soviet Union is to be kept ready."
+     ],
+     "kb": [
+      [
+       1.1,
+       0.5,
+       0.3
+      ],
+      [
+       1.28,
+       0.5,
+       0.33
+      ]
+     ],
+     "w": 1,
+     "sfx": "type",
+     "hl": [
+      {
+       "line": 0,
+       "at": 0.25,
+       "d": 0.35
+      },
+      {
+       "line": 1,
+       "at": 0.6,
+       "d": 0.3
+      }
+     ],
+     "tab": "SUNBEAM",
+     "credit": "RECONSTRUCTION · offer as described in CIA Studies in Intelligence (2019)",
+     "label": "RECONSTRUCTION",
+     "cnt": 4
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g15",
+   "text": "They decided the best route out was by car, from Moscow to the Finnish border. They named the plan after a district of London. PIMLICO. Officers in the Moscow station practiced it, down to the smallest detail, for years.",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       33,
+       58,
+       90
+      ],
+      [
+       31,
+       59,
+       120
+      ]
+     ],
+     "w": 1,
+     "geo": "world",
+     "relief": false,
+     "kx": 0.8,
+     "pins": [
+      {
+       "ll": [
+        37.62,
+        55.75
+       ],
+       "name": "Moscow",
+       "at": 0.05
+      },
+      {
+       "ll": [
+        30.32,
+        59.94
+       ],
+       "name": "Leningrad",
+       "at": 0.3
+      },
+      {
+       "ll": [
+        28.75,
+        60.71
+       ],
+       "name": "Vyborg",
+       "at": 0.45
+      },
+      {
+       "ll": [
+        27.85,
+        60.58
+       ],
+       "name": "Finland",
+       "at": 0.6,
+       "red": true
+      }
+     ],
+     "routes": [
+      {
+       "pts": [
+        [
+         37.62,
+         55.75
+        ],
+        [
+         30.32,
+         59.94
+        ],
+        [
+         28.75,
+         60.71
+        ],
+        [
+         27.85,
+         60.58
+        ]
+       ],
+       "at": 0.15,
+       "d": 0.55
+      }
+     ],
+     "sfx": "whoosh"
+    },
+    {
+     "k": "dc_files",
+     "tabs": [
+      "PIMLICO · ROUTE",
+      "PIMLICO · SIGNALS",
+      "PIMLICO · VEHICLES",
+      "PIMLICO · BORDER"
+     ],
+     "pick": 0,
+     "title": "MI6 · MOSCOW STATION",
+     "w": 1,
+     "sfx": "drawer"
+    }
+   ],
+   "tail": 0.5
+  },
+  {
+   "t": "vo",
+   "id": "g16",
+   "text": "In 1978 his time in Denmark ended. He had divorced and remarried, which the {K.G.B.|KGB} frowned on, and he was called home to Moscow. There, {M.I.6|MI6} would not risk contacting him. For about four years, the British could only wait, and hope their man would be posted abroad again.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "og_redsq85",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.18,
+       0.45,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "archive",
+     "credit": "Bart Everson, CC BY 2.0",
+     "loc": "Red Square · 1985"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g17",
+   "text": "Then, to the delight of {M.I.6|MI6}, a vacancy came up in London. He had been studying English. In June 1982, Oleg Gordievsky arrived at the Soviet embassy in Kensington, as one of the senior officers of the {K.G.B.|KGB} station, the rezidentura.",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       20,
+       54,
+       40
+      ],
+      [
+       -0.12,
+       51.5,
+       300
+      ]
+     ],
+     "w": 1,
+     "geo": "world",
+     "relief": false,
+     "kx": 0.8,
+     "pins": [
+      {
+       "ll": [
+        -0.12,
+        51.5
+       ],
+       "name": "London",
+       "sub": "June 1982",
+       "at": 0.5,
+       "red": true
+      },
+      {
+       "ll": [
+        37.62,
+        55.75
+       ],
+       "name": "Moscow",
+       "at": 0.05
+      }
+     ],
+     "routes": [
+      {
+       "pts": [
+        [
+         37.62,
+         55.75
+        ],
+        [
+         20,
+         56
+        ],
+        [
+         -0.12,
+         51.5
+        ]
+       ],
+       "at": 0.15,
+       "d": 0.4
+      }
+     ],
+     "sfx": "whoosh"
+    },
+    {
+     "k": "photo",
+     "img": "og_embassy",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "credit": "Kbthompson, CC BY 3.0",
+     "loc": "13 Kensington Palace Gardens, London"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g18",
+   "text": "For {M.I.6|MI6}, it was the dream. A spy inside the {K.G.B.|KGB}'s London station. And within months, he told them something that frightened them.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "og_tna_cabinet@1",
+     "kb": [
+      [
+       1.4,
+       0.5,
+       0.6
+      ],
+      [
+       1.6,
+       0.48,
+       0.62
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.12,
+        0.539,
+        0.9,
+        0.625
+       ],
+       "at": 0.25,
+       "d": 0.35
+      },
+      {
+       "r": [
+        0.12,
+        0.625,
+        0.9,
+        0.713
+       ],
+       "at": 0.6,
+       "d": 0.3
+      }
+     ],
+     "credit": "The National Archives, PREM 19 · Crown copyright, OGL · via Margaret Thatcher Foundation",
+     "ref": "PREM 19/1647 f193 · 11 September 1985",
+     "tab": "CABINET OFFICE",
+     "cnt": 5
+    }
+   ],
+   "tail": 1.0
+  },
+  {
+   "t": "hold",
+   "id": "ch2",
+   "dur": 5.5,
+   "chapter": "Operation RYAN",
+   "shots": [
+    {
+     "k": "dc_chapter",
+     "n": "FILE 02",
+     "title": "Operation RYAN",
+     "sfx": [
+      {
+       "src": "drawer",
+       "vol": 0.4,
+       "at": 0.05
+      },
+      {
+       "src": "boom_hit",
+       "vol": 0.45,
+       "at": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g19",
+   "text": "In May 1981, at a closed meeting of {K.G.B.|KGB} officers in Moscow, the chairman of the {K.G.B.|KGB}, Yuri Andropov, said that the United States was preparing a surprise nuclear attack on the Soviet Union.",
+   "shots": [
+    {
+     "k": "dc_print",
+     "dimg": "og_andropov",
+     "cap": "YURI ANDROPOV · KGB CHAIRMAN 1967–82",
+     "w": 1,
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.12,
+       0.5,
+       0.45
+      ]
+     ],
+     "tab": "EXHIBIT 1",
+     "rot": -2
+    },
+    {
+     "k": "photo",
+     "img": "og_kgbreport",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.25,
+       0.3,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "fit": "print",
+     "credit": "KGB report on 1981 · Library of Congress, Volkogonov collection"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g20",
+   "text": "The {K.G.B.|KGB} and military intelligence would hunt for the warning signs together. The operation was called RYAN, a Russian acronym for nuclear missile attack. Its first orders reached {K.G.B.|KGB} stations in the West in November 1981.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "RYAN",
+      "РАКЕТНО-ЯДЕРНОЕ НАПАДЕНИЕ",
+      "NUCLEAR MISSILE ATTACK"
+     ],
+     "w": 1,
+     "sfx": "tick"
+    },
+    {
+     "k": "dc_doc",
+     "dimg": "og_pfiab@5",
+     "kb": [
+      [
+       1.45,
+       0.5,
+       0.76
+      ],
+      [
+       1.65,
+       0.5,
+       0.77
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.094,
+        0.734,
+        0.848,
+        0.779
+       ],
+       "at": 0.2,
+       "d": 0.35
+      },
+      {
+       "r": [
+        0.094,
+        0.778,
+        0.672,
+        0.801
+       ],
+       "at": 0.5,
+       "d": 0.3
+      }
+     ],
+     "credit": "PFIAB, The Soviet \"War Scare\" (15 Feb 1990) · declassified 2015",
+     "tab": "PFIAB · TOP SECRET UMBRA GAMMA",
+     "ref": "PFIAB 1990 · ISCAP 2013-015 · page 5",
+     "cnt": 6
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g21",
+   "text": "In London, the cables kept coming. One, in February 1983, was marked top secret, copy number one, strictly personal, for the head of the station.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "head": [
+      "No. 373/PR/52 · 17.02.83 · TOP SECRET · Copy No 1",
+      "LONDON · Comrade Yermakov (strictly personal)"
+     ],
+     "lines": [
+      "Permanent Operational Assignment to Uncover NATO Preparations for a Nuclear Missile Attack on the USSR",
+      "In view of the growing urgency of the task of discovering promptly any preparations by the adversary for a nuclear missile attack (RYAN) on the USSR, we are sending you a permanently operative assignment."
+     ],
+     "kb": [
+      [
+       1.1,
+       0.5,
+       0.3
+      ],
+      [
+       1.28,
+       0.5,
+       0.33
+      ]
+     ],
+     "w": 1.3,
+     "sfx": "type",
+     "hl": [
+      {
+       "line": 0,
+       "at": 0.35,
+       "d": 0.35
+      }
+     ],
+     "stamps": [
+      {
+       "text": "СОВ. СЕКРЕТНО",
+       "at": 0.1,
+       "x": 0.76,
+       "y": 0.08,
+       "rot": -8
+      }
+     ],
+     "tab": "KGB CENTRE → LONDON",
+     "credit": "Text as quoted in CIA, A Cold War Conundrum (B. Fischer, 1997) · translation by O. Gordievsky",
+     "cnt": 7
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g22",
+   "text": "Gordievsky passed the instructions to {M.I.6|MI6}. They were strange. Officers were to watch for lights burning late at night in government offices. To check the price paid for blood at donor banks. To visit meat plants, looking for a mass slaughter of cattle.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "head": [
+      "RYAN · TELL-TALE INDICATORS",
+      "as described by Gordievsky"
+     ],
+     "lines": [
+      "Lights burning late at night in government offices and military installations",
+      "Prices paid for blood at urban donor banks",
+      "Mass slaughter of cattle, meat put into long cold storage"
+     ],
+     "kb": [
+      [
+       1.1,
+       0.5,
+       0.3
+      ],
+      [
+       1.28,
+       0.5,
+       0.33
+      ]
+     ],
+     "w": 1.3,
+     "sfx": "type",
+     "hl": [
+      {
+       "line": 0,
+       "at": 0.12,
+       "d": 0.25
+      },
+      {
+       "line": 1,
+       "at": 0.42,
+       "d": 0.25
+      },
+      {
+       "line": 2,
+       "at": 0.72,
+       "d": 0.25
+      }
+     ],
+     "tab": "RYAN",
+     "credit": "Text as quoted in CIA, A Cold War Conundrum (1997)",
+     "cnt": 8
+    },
+    {
+     "k": "photo",
+     "img": "og_kgb85",
+     "kb": [
+      [
+       1.3,
+       0.5,
+       0.35
+      ],
+      [
+       1.45,
+       0.52,
+       0.33
+      ]
+     ],
+     "w": 1,
+     "grade": "night",
+     "credit": "Don S. Montgomery, U.S. Navy"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g23",
+   "text": "Some of it rested on a mistake. In Britain, blood donors are not paid, so there was no price to watch. But the men in the Kremlin meant it. And that autumn, the world gave them plenty to fear.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "og_pershing",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.6
+      ],
+      [
+       1.2,
+       0.5,
+       0.55
+      ]
+     ],
+     "w": 1,
+     "credit": "U.S. Department of Defense · Pershing II test launch"
+    }
+   ],
+   "tail": 0.6
+  },
+  {
+   "t": "vo",
+   "id": "g24",
+   "text": "In September 1983 a Soviet fighter shot down a Korean airliner. In Western Europe, huge crowds protested against new American missiles, the Pershing Two, which could reach Moscow in minutes. Then, in early November, {N.A.T.O.|NATO} held its annual exercise to practice the release of nuclear weapons.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "og_pfiab@20",
+     "kb": [
+      [
+       1.4,
+       0.5,
+       0.62
+      ],
+      [
+       1.6,
+       0.5,
+       0.66
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.1,
+        0.632,
+        0.85,
+        0.697
+       ],
+       "at": 0.35,
+       "d": 0.4
+      }
+     ],
+     "credit": "PFIAB, The Soviet \"War Scare\" (15 Feb 1990) · declassified 2015",
+     "tab": "PFIAB · TOP SECRET UMBRA GAMMA",
+     "ref": "PFIAB 1990 · ISCAP 2013-015 · page 20",
+     "cnt": 9
+    }
+   ],
+   "w": 1
+  },
+  {
+   "t": "vo",
+   "id": "g25",
+   "text": "It was called Able Archer. It was a command exercise, played out on paper and radio, with no real weapons. The Soviets had watched it before. In 1983, the President's advisory board later found, their reaction was unprecedented.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "og_aar",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.35
+      ],
+      [
+       1.2,
+       0.5,
+       0.3
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "tab": "USAF · SEVENTH AIR FORCE",
+     "ref": "After Action Report, Exercise ABLE ARCHER 83",
+     "credit": "U.S. Air Force · public domain",
+     "cnt": 10
+    },
+    {
+     "k": "dc_doc",
+     "dimg": "og_pfiab@20",
+     "kb": [
+      [
+       1.5,
+       0.4,
+       0.74
+      ],
+      [
+       1.75,
+       0.38,
+       0.76
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.1,
+        0.739,
+        0.4,
+        0.762
+       ],
+       "at": 0.2,
+       "d": 0.3
+      },
+      {
+       "r": [
+        0.1,
+        0.761,
+        0.35,
+        0.784
+       ],
+       "at": 0.55,
+       "d": 0.3
+      }
+     ],
+     "credit": "PFIAB, The Soviet \"War Scare\" (15 Feb 1990) · declassified 2015",
+     "tab": "PFIAB · TOP SECRET UMBRA GAMMA",
+     "ref": "PFIAB 1990 · ISCAP 2013-015 · page 20",
+     "cnt": 11
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g26",
+   "text": "Soviet air units in East Germany and Poland were put on alert. Reconnaissance flights went up. And on the night of the eighth or ninth of November, according to Gordievsky, Moscow Centre sent a flash cable to its stations in Western Europe. American forces, it said, had gone on alert. Was this the countdown?",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       20,
+       52,
+       70
+      ],
+      [
+       17,
+       52,
+       95
+      ]
+     ],
+     "w": 1,
+     "geo": "world",
+     "relief": false,
+     "kx": 0.8,
+     "pins": [
+      {
+       "ll": [
+        13.4,
+        52.52
+       ],
+       "name": "East Germany",
+       "sub": "air armies on alert",
+       "at": 0.25,
+       "red": true
+      },
+      {
+       "ll": [
+        21.0,
+        52.2
+       ],
+       "name": "Poland",
+       "at": 0.4,
+       "red": true,
+       "side": "l"
+      },
+      {
+       "ll": [
+        -0.12,
+        51.5
+       ],
+       "name": "London",
+       "sub": "flash cable",
+       "at": 0.65
+      }
+     ],
+     "areas": [
+      {
+       "ll": [
+        16,
+        52
+       ],
+       "r": 4,
+       "at": 0.2,
+       "red": true
+      }
+     ],
+     "sfx": "subhum"
+    },
+    {
+     "k": "dc_doc",
+     "head": [
+      "KGB CENTRE · FLASH · 8/9 NOVEMBER 1983",
+      "to residencies in Western Europe"
+     ],
+     "lines": [
+      "US forces in Europe have gone on alert.",
+      "Troops at some bases are being mobilised.",
+      "Confirm the alert and evaluate."
+     ],
+     "kb": [
+      [
+       1.1,
+       0.5,
+       0.3
+      ],
+      [
+       1.28,
+       0.5,
+       0.33
+      ]
+     ],
+     "w": 1,
+     "sfx": "type",
+     "hl": [
+      {
+       "line": 0,
+       "at": 0.2,
+       "d": 0.3
+      }
+     ],
+     "stamps": [
+      {
+       "text": "FLASH",
+       "at": 0.1,
+       "x": 0.78,
+       "y": 0.08,
+       "rot": -8
+      }
+     ],
+     "tab": "KGB CENTRE",
+     "credit": "RECONSTRUCTION · content as described by Gordievsky, in CIA, A Cold War Conundrum (1997)",
+     "label": "RECONSTRUCTION",
+     "cnt": 12
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g27",
+   "text": "There was no American alert. The exercise ended on schedule, and the moment passed. In Washington, almost nobody noticed. The board later wrote that the Soviet behavior sounded no alarm bells in the American warning system.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "og_pfiab@21",
+     "kb": [
+      [
+       1.5,
+       0.5,
+       0.2
+      ],
+      [
+       1.7,
+       0.5,
+       0.22
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.163,
+        0.199,
+        0.851,
+        0.221
+       ],
+       "at": 0.15,
+       "d": 0.3
+      },
+      {
+       "r": [
+        0.104,
+        0.221,
+        0.851,
+        0.242
+       ],
+       "at": 0.45,
+       "d": 0.35
+      }
+     ],
+     "credit": "PFIAB, The Soviet \"War Scare\" (15 Feb 1990) · declassified 2015",
+     "tab": "PFIAB · TOP SECRET UMBRA GAMMA",
+     "ref": "PFIAB 1990 · ISCAP 2013-015 · page 21",
+     "cnt": 13
+    }
+   ],
+   "tail": 0.8
+  },
+  {
+   "t": "vo",
+   "id": "g28",
+   "text": "In London, they noticed. Gordievsky's reporting reached the Joint Intelligence Committee. In March 1984 it concluded that the evidence reflected a disturbing state of mind in the Soviet leadership, which seemed to accept that America might start a nuclear war. Perhaps, under cover of an exercise.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "og_tna_mtcnv84@1",
+     "kb": [
+      [
+       1.3,
+       0.5,
+       0.48
+      ],
+      [
+       1.55,
+       0.52,
+       0.53
+      ]
+     ],
+     "w": 1.4,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.18,
+        0.512,
+        0.905,
+        0.55
+       ],
+       "at": 0.2,
+       "d": 0.35
+      },
+      {
+       "r": [
+        0.18,
+        0.554,
+        0.79,
+        0.578
+       ],
+       "at": 0.6,
+       "d": 0.3
+      }
+     ],
+     "credit": "The National Archives, PREM 19 · Crown copyright, OGL · via Margaret Thatcher Foundation",
+     "ref": "PREM 19/1393 f56 · 10 April 1984",
+     "tab": "NO. 10 DOWNING STREET",
+     "cnt": 14
+    },
+    {
+     "k": "dc_doc",
+     "dimg": "og_tna_mtcnv84@1",
+     "kb": [
+      [
+       1.3,
+       0.5,
+       0.3
+      ],
+      [
+       1.5,
+       0.5,
+       0.33
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.27,
+        0.352,
+        0.77,
+        0.376
+       ],
+       "at": 0.2,
+       "d": 0.3
+      }
+     ],
+     "credit": "The National Archives, PREM 19 · Crown copyright, OGL · via Margaret Thatcher Foundation",
+     "ref": "PREM 19/1393 f56 · 10 April 1984",
+     "stamps": [
+      {
+       "text": "UK TOP SECRET",
+       "at": 0.1,
+       "x": 0.72,
+       "y": 0.12,
+       "rot": -8
+      }
+     ],
+     "tab": "NO. 10 DOWNING STREET",
+     "cnt": 15
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g29",
+   "text": "On April tenth, Margaret Thatcher called her senior ministers to a meeting on it. The record says she found the picture disturbing, and wanted to remove the danger that the Soviet Union, misreading Western intentions, would over-react.",
+   "shots": [
+    {
+     "k": "dc_print",
+     "dimg": "og_thatcher07",
+     "cap": "MARGARET THATCHER · (photographed 2007)",
+     "w": 1,
+     "kb": [
+      [
+       1.0,
+       0.6,
+       0.45
+      ],
+      [
+       1.15,
+       0.65,
+       0.4
+      ]
+     ],
+     "tab": "THE PRIME MINISTER",
+     "rot": 2
+    },
+    {
+     "k": "dc_doc",
+     "dimg": "og_tna_mtcnv84@1",
+     "kb": [
+      [
+       1.4,
+       0.55,
+       0.69
+      ],
+      [
+       1.6,
+       0.55,
+       0.7
+      ]
+     ],
+     "w": 1.3,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.18,
+        0.653,
+        0.87,
+        0.687
+       ],
+       "at": 0.15,
+       "d": 0.3
+      },
+      {
+       "r": [
+        0.18,
+        0.682,
+        0.92,
+        0.73
+       ],
+       "at": 0.5,
+       "d": 0.35
+      }
+     ],
+     "credit": "The National Archives, PREM 19 · Crown copyright, OGL · via Margaret Thatcher Foundation",
+     "ref": "PREM 19/1393 f56 · 10 April 1984",
+     "tab": "NO. 10 DOWNING STREET",
+     "cnt": 16
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g30",
+   "text": "Britain shared its fears with Washington. Early in 1984, the {C.I.A.|CIA} director William Casey sent the White House a survey of Soviet attitudes, based in part on Gordievsky's reports. According to his national security adviser, Ronald Reagan read it and asked: Do you suppose they really believe that?",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "og_reagan10",
+     "kb": [
+      [
+       1.05,
+       0.4,
+       0.45
+      ],
+      [
+       1.2,
+       0.38,
+       0.42
+      ]
+     ],
+     "w": 1,
+     "credit": "White House photo · Reagan Library",
+     "loc": "The Oval Office"
+    },
+    {
+     "k": "quote",
+     "text": "Do you suppose they really believe that? ... it's something to think about.",
+     "who": "Ronald Reagan, 1984 · as recounted by Robert McFarlane, quoted in CIA, A Cold War Conundrum",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g31",
+   "text": "That year, Reagan's tone toward Moscow began to soften. Thatcher, meanwhile, went looking for a Soviet leader she could talk to. The same meeting floated an idea: invite a senior member of the Politburo to Britain. Perhaps, the record says, Mister Gorbachev. In December 1984, he came.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "og_tna_mtcnv84@2",
+     "kb": [
+      [
+       1.4,
+       0.55,
+       0.7
+      ],
+      [
+       1.6,
+       0.55,
+       0.71
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.172,
+        0.687,
+        0.946,
+        0.733
+       ],
+       "at": 0.3,
+       "d": 0.4
+      }
+     ],
+     "credit": "The National Archives, PREM 19 · Crown copyright, OGL · via Margaret Thatcher Foundation",
+     "ref": "PREM 19/1393 f56 · page 2",
+     "tab": "NO. 10 DOWNING STREET",
+     "cnt": 17
+    },
+    {
+     "k": "dc_print",
+     "dimg": "og_gorb85",
+     "cap": "MIKHAIL GORBACHEV · 1985",
+     "w": 1,
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.12,
+       0.5,
+       0.45
+      ]
+     ],
+     "tab": "EXHIBIT 4",
+     "rot": -2
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g32",
+   "text": "Gordievsky had become one of the most valuable spies in the West. And in April 1985, Moscow gave him the top job. He was named rezident, head of the {K.G.B.|KGB} in Britain.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "og_tna_cabinet@1",
+     "kb": [
+      [
+       1.5,
+       0.5,
+       0.62
+      ],
+      [
+       1.7,
+       0.5,
+       0.63
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.12,
+        0.58,
+        0.9,
+        0.66
+       ],
+       "at": 0.2,
+       "d": 0.35
+      }
+     ],
+     "credit": "The National Archives, PREM 19 · Crown copyright, OGL · via Margaret Thatcher Foundation",
+     "ref": "PREM 19/1647 f193 · 11 September 1985",
+     "tab": "CABINET OFFICE",
+     "cnt": 18
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g33",
+   "text": "He had reached the top. A few weeks later, a cable arrived from Moscow.",
+   "shots": [
+    {
+     "k": "dc_org",
+     "title": "WHO KNEW · SPRING 1985",
+     "nodes": [
+      {
+       "id": "fcd",
+       "name": "KGB First Chief Directorate",
+       "role": "foreign intelligence · Moscow Centre",
+       "x": 0.18,
+       "y": 0.2,
+       "at": 0.05
+      },
+      {
+       "id": "lon",
+       "name": "London rezidentura",
+       "role": "Soviet embassy, Kensington",
+       "x": 0.18,
+       "y": 0.56,
+       "at": 0.15
+      },
+      {
+       "id": "og",
+       "name": "Oleg Gordievsky",
+       "role": "rezident-designate, 1985",
+       "x": 0.5,
+       "y": 0.82,
+       "at": 0.25,
+       "dimg": "og_portrait"
+      },
+      {
+       "id": "sis",
+       "name": "MI6 · Secret Intelligence Service",
+       "role": "codenames SUNBEAM · NOCTON",
+       "x": 0.5,
+       "y": 0.2,
+       "at": 0.32
+      },
+      {
+       "id": "cia",
+       "name": "CIA",
+       "role": "told of a British source · TICKLE",
+       "x": 0.82,
+       "y": 0.2,
+       "at": 0.38
+      },
+      {
+       "id": "ames",
+       "name": "Aldrich Ames",
+       "role": "chief, Soviet counterintelligence branch",
+       "x": 0.82,
+       "y": 0.56,
+       "at": 0.45,
+       "dimg": "og_ames",
+       "red": true,
+       "redact": true
+      }
+     ],
+     "edges": [
+      [
+       "fcd",
+       "lon"
+      ],
+      [
+       "lon",
+       "og"
+      ],
+      [
+       "sis",
+       "og",
+       {
+        "dash": true
+       }
+      ],
+      [
+       "sis",
+       "cia",
+       {
+        "dash": true
+       }
+      ],
+      [
+       "cia",
+       "ames"
+      ],
+      [
+       "ames",
+       "fcd",
+       {
+        "dash": true
+       }
+      ]
+     ],
+     "w": 1.6,
+     "focus": "og",
+     "focusAt": 0.4
+    }
+   ],
+   "tail": 0.8
+  },
+  {
+   "t": "vo",
+   "id": "g34",
+   "text": "What Gordievsky did not know was that, across the Atlantic, someone else had just started selling secrets to the {K.G.B.|KGB} Someone who had been trying to work out the identity of Britain's mystery source.",
+   "shots": [
+    {
+     "k": "dc_org",
+     "title": "WHO KNEW · SPRING 1985",
+     "nodes": [
+      {
+       "id": "fcd",
+       "name": "KGB First Chief Directorate",
+       "role": "foreign intelligence · Moscow Centre",
+       "x": 0.18,
+       "y": 0.2,
+       "at": 0.05
+      },
+      {
+       "id": "lon",
+       "name": "London rezidentura",
+       "role": "Soviet embassy, Kensington",
+       "x": 0.18,
+       "y": 0.56,
+       "at": 0.15
+      },
+      {
+       "id": "og",
+       "name": "Oleg Gordievsky",
+       "role": "rezident-designate, 1985",
+       "x": 0.5,
+       "y": 0.82,
+       "at": 0.25,
+       "dimg": "og_portrait"
+      },
+      {
+       "id": "sis",
+       "name": "MI6 · Secret Intelligence Service",
+       "role": "codenames SUNBEAM · NOCTON",
+       "x": 0.5,
+       "y": 0.2,
+       "at": 0.32
+      },
+      {
+       "id": "cia",
+       "name": "CIA",
+       "role": "told of a British source · TICKLE",
+       "x": 0.82,
+       "y": 0.2,
+       "at": 0.38
+      },
+      {
+       "id": "ames",
+       "name": "Aldrich Ames",
+       "role": "chief, Soviet counterintelligence branch",
+       "x": 0.82,
+       "y": 0.56,
+       "at": 0.45,
+       "dimg": "og_ames",
+       "red": true,
+       "redact": true
+      }
+     ],
+     "edges": [
+      [
+       "fcd",
+       "lon"
+      ],
+      [
+       "lon",
+       "og"
+      ],
+      [
+       "sis",
+       "og",
+       {
+        "dash": true
+       }
+      ],
+      [
+       "sis",
+       "cia",
+       {
+        "dash": true
+       }
+      ],
+      [
+       "cia",
+       "ames"
+      ],
+      [
+       "ames",
+       "fcd",
+       {
+        "dash": true
+       }
+      ]
+     ],
+     "w": 1.6,
+     "focus": "ames",
+     "focusAt": 0.3
+    }
+   ],
+   "tail": 1.0
+  },
+  {
+   "t": "hold",
+   "id": "ch3",
+   "dur": 5.5,
+   "chapter": "The Recall",
+   "shots": [
+    {
+     "k": "dc_chapter",
+     "n": "FILE 03",
+     "title": "The Recall",
+     "sfx": [
+      {
+       "src": "drawer",
+       "vol": 0.4,
+       "at": 0.05
+      },
+      {
+       "src": "boom_hit",
+       "vol": 0.45,
+       "at": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g35",
+   "text": "London. Friday, May seventeenth, 1985. The cable ordered him to Moscow urgently, to confirm his promotion and meet the two most senior men in the {K.G.B.|KGB}",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "head": [
+      "MOSCOW CENTRE → LONDON · 17 MAY 1985"
+     ],
+     "lines": [
+      "Report to Moscow urgently.",
+      "Purpose: confirmation of appointment as rezident.",
+      "Meetings with the leadership."
+     ],
+     "kb": [
+      [
+       1.1,
+       0.5,
+       0.3
+      ],
+      [
+       1.28,
+       0.5,
+       0.33
+      ]
+     ],
+     "w": 1,
+     "sfx": "type",
+     "hl": [
+      {
+       "line": 0,
+       "at": 0.2,
+       "d": 0.3
+      }
+     ],
+     "stamps": [
+      {
+       "text": "URGENT",
+       "at": 0.15,
+       "x": 0.75,
+       "y": 0.1,
+       "rot": -8
+      }
+     ],
+     "tab": "KGB CENTRE",
+     "credit": "RECONSTRUCTION · content as described by Gordievsky to David Wise, Smithsonian (2015)",
+     "label": "RECONSTRUCTION",
+     "cnt": 19
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g36",
+   "text": "He had been in Moscow only four months earlier, and everything had seemed fine. He told the journalist David Wise how he felt. Cold fear started to run down my back. Because I knew it was a death sentence.",
+   "shots": [
+    {
+     "k": "quote",
+     "text": "Cold fear started to run down my back. Because I knew it was a death sentence.",
+     "who": "Oleg Gordievsky · to David Wise, Smithsonian, 2015",
+     "w": 1
+    }
+   ],
+   "tail": 0.8
+  },
+  {
+   "t": "vo",
+   "id": "g37",
+   "text": "His {M.I.6|MI6} handlers had picked up no sign of trouble. They offered him the chance to stay in Britain. He decided to go. If something was wrong, there was always PIMLICO.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "og_embassy",
+     "kb": [
+      [
+       1.2,
+       0.5,
+       0.5
+      ],
+      [
+       1.35,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "cool",
+     "credit": "Kbthompson, CC BY 3.0"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g38",
+   "text": "On May nineteenth he flew to Moscow. At his apartment, someone had locked a third lock on the front door, one he never used because he had lost the key. He had to break in. The {K.G.B.|KGB} had searched his flat.",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       15,
+       54,
+       40
+      ],
+      [
+       37.6,
+       55.75,
+       220
+      ]
+     ],
+     "w": 1,
+     "geo": "world",
+     "relief": false,
+     "kx": 0.8,
+     "pins": [
+      {
+       "ll": [
+        -0.12,
+        51.5
+       ],
+       "name": "London",
+       "at": 0.05
+      },
+      {
+       "ll": [
+        37.62,
+        55.75
+       ],
+       "name": "Moscow",
+       "sub": "19 May 1985",
+       "at": 0.55,
+       "red": true
+      }
+     ],
+     "routes": [
+      {
+       "pts": [
+        [
+         -0.12,
+         51.5
+        ],
+        [
+         20,
+         56
+        ],
+        [
+         37.62,
+         55.75
+        ]
+       ],
+       "at": 0.1,
+       "d": 0.45,
+       "red": true
+      }
+     ],
+     "sfx": "whoosh"
+    }
+   ],
+   "tail": 0.5
+  },
+  {
+   "t": "vo",
+   "id": "g39",
+   "text": "Some days later, his boss, Viktor Grushko, drove him to a {K.G.B.|KGB} country house. Some people, he said, wanted to talk to him. Gordievsky was served sandwiches, and Armenian brandy.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "og_lubyanka83",
+     "kb": [
+      [
+       1.3,
+       0.55,
+       0.5
+      ],
+      [
+       1.45,
+       0.55,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "night",
+     "credit": "public domain"
+    }
+   ],
+   "tail": 0.5
+  },
+  {
+   "t": "vo",
+   "id": "g40",
+   "text": "The next thing he knew, he was waking up, half dressed, in a bedroom of the house. He had been drugged. A {K.G.B.|KGB} general told him he had already confessed. Confess again, the general shouted.",
+   "shots": [
+    {
+     "k": "black",
+     "sfx": {
+      "src": "boom1_far",
+      "vol": 0.4
+     }
+    },
+    {
+     "k": "quote",
+     "text": "Confess again!",
+     "who": "a KGB general · as recounted by Gordievsky to David Wise, 2015",
+     "w": 1
+    }
+   ],
+   "tail": 0.8
+  },
+  {
+   "t": "vo",
+   "id": "g41",
+   "text": "He had not confessed. Of that, he was sure. The next day, Grushko faced him. We know very well, he said, that you have been deceiving us for years.",
+   "shots": [
+    {
+     "k": "quote",
+     "text": "We know very well that you've been deceiving us for years.",
+     "who": "Viktor Grushko · as recounted by Gordievsky, Smithsonian 2015",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g42",
+   "text": "But they did not arrest him. They told him his London posting was over, and sent him on leave, to a sanatorium for senior officials. Watched, day and night. They seemed to be waiting for him to make contact with the British.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "og_pfiab@35",
+     "kb": [
+      [
+       1.45,
+       0.5,
+       0.36
+      ],
+      [
+       1.65,
+       0.5,
+       0.38
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.349,
+        0.354,
+        0.847,
+        0.375
+       ],
+       "at": 0.2,
+       "d": 0.3
+      },
+      {
+       "r": [
+        0.101,
+        0.375,
+        0.624,
+        0.397
+       ],
+       "at": 0.5,
+       "d": 0.3
+      }
+     ],
+     "credit": "PFIAB, The Soviet \"War Scare\" (15 Feb 1990) · declassified 2015",
+     "tab": "PFIAB · TOP SECRET UMBRA GAMMA",
+     "ref": "PFIAB 1990 · ISCAP 2013-015 · page 35",
+     "cnt": 20
+    },
+    {
+     "k": "quote",
+     "text": "They expected I would do something stupid.",
+     "who": "Oleg Gordievsky · to David Wise, Smithsonian, 2015",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g43",
+   "text": "His wife Leila had been ordered home from London too, with their daughters, who were five and three. Leila was the daughter of a {K.G.B.|KGB} general. She knew nothing of his double life.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "LEILA",
+      "MARIA · 5",
+      "ANNA · 3"
+     ],
+     "w": 1,
+     "left": true
+    }
+   ],
+   "tail": 0.4
+  },
+  {
+   "t": "vo",
+   "id": "g44",
+   "text": "Gordievsky understood his position. Sooner or later, they would arrest him. And in the Soviet Union, the penalty for treason was death.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "og_redsq85",
+     "kb": [
+      [
+       1.25,
+       0.4,
+       0.5
+      ],
+      [
+       1.4,
+       0.38,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "cool",
+     "credit": "Bart Everson, CC BY 2.0"
+    }
+   ],
+   "tail": 1.0
+  },
+  {
+   "t": "vo",
+   "id": "g45",
+   "text": "He decided to run. He did not tell Leila. He tested her once, carefully. According to the historian Ben Macintyre, she told him not to be idiotic. Leila, Macintyre writes, was still {K.G.B.|KGB} And he was not.",
+   "shots": [
+    {
+     "k": "dc_print",
+     "dimg": "og_portrait",
+     "cap": "O. GORDIEVSKY · (photographed 1987)",
+     "w": 1,
+     "kb": [
+      [
+       1.1,
+       0.5,
+       0.4
+      ],
+      [
+       1.25,
+       0.5,
+       0.35
+      ]
+     ],
+     "tab": "SUBJECT",
+     "rot": 1
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g46",
+   "text": "So, in June 1985, under surveillance, in a city of eight million people, a colonel of the {K.G.B.|KGB} had to find a way to send one message to London.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "og_moscow85",
+     "kb": [
+      [
+       1.2,
+       0.6,
+       0.5
+      ],
+      [
+       1.35,
+       0.62,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "cool",
+     "credit": "Don S. Montgomery, U.S. Navy"
+    }
+   ],
+   "tail": 0.8
+  },
+  {
+   "t": "hold",
+   "id": "ch4",
+   "dur": 5.5,
+   "chapter": "Pimlico",
+   "shots": [
+    {
+     "k": "dc_chapter",
+     "n": "FILE 04",
+     "title": "Pimlico",
+     "sfx": [
+      {
+       "src": "drawer",
+       "vol": 0.4,
+       "at": 0.05
+      },
+      {
+       "src": "boom_hit",
+       "vol": 0.45,
+       "at": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g47",
+   "text": "The escape plan was hidden in a book in his flat. In one account, a collection of Shakespeare's sonnets, its instructions in invisible ink. Under a bed sheet, out of sight of the cameras, he soaked the cover and memorized what it said.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "head": [
+      "PIMLICO · SIGNAL"
+     ],
+     "lines": [
+      "Stand at the agreed place on the agreed evening, at 7.30 pm.",
+      "Carry a plastic bag from Safeway.",
+      "Wait until a British-looking man walks past, eating something.",
+      "The plan is then in motion."
+     ],
+     "kb": [
+      [
+       1.1,
+       0.5,
+       0.3
+      ],
+      [
+       1.28,
+       0.5,
+       0.33
+      ]
+     ],
+     "w": 1,
+     "sfx": "type",
+     "hl": [
+      {
+       "line": 1,
+       "at": 0.2,
+       "d": 0.3
+      },
+      {
+       "line": 2,
+       "at": 0.55,
+       "d": 0.3
+      }
+     ],
+     "tab": "PIMLICO",
+     "credit": "RECONSTRUCTION · signal as described in D. Wise, Smithsonian (2015), and later accounts",
+     "label": "RECONSTRUCTION",
+     "cnt": 21
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g48",
+   "text": "The place was a stretch of pavement on Kutuzovsky Prospekt, one of Moscow's great avenues, near a bakery. For years, British officers had checked it on schedule, waiting for a signal that might never come.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "og_kutuz",
+     "kb": [
+      [
+       1.1,
+       0.5,
+       0.55
+      ],
+      [
+       1.3,
+       0.6,
+       0.6
+      ]
+     ],
+     "w": 1,
+     "credit": "Artyom Svetlov, CC BY 4.0",
+     "loc": "Kutuzovsky Prospekt, Moscow (2008)"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g49",
+   "text": "His first attempt went wrong. For the second, he walked for three hours to shake off the men following him, and found Red Square closed for repairs. Then, on Tuesday, July sixteenth, according to later accounts, he stood on the pavement with his Safeway bag.",
+   "shots": [
+    {
+     "k": "timeline",
+     "items": [
+      [
+       "FIRST SIGNAL",
+       "Kutuzovsky Prospekt · no contact"
+      ],
+      [
+       "SECOND MEETING",
+       "St Basil's · Red Square closed"
+      ],
+      [
+       "TUES 16 JULY",
+       "the Safeway bag"
+      ]
+     ],
+     "w": 1,
+     "focus": 2
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g50",
+   "text": "A man walked past. He was carrying a dark green bag from Harrods. He was eating a Mars bar. For a second, he looked Gordievsky in the eye. The signal had been seen.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "og_kutuz",
+     "kb": [
+      [
+       1.4,
+       0.45,
+       0.6
+      ],
+      [
+       1.6,
+       0.42,
+       0.62
+      ]
+     ],
+     "w": 1,
+     "grade": "night",
+     "credit": "Artyom Svetlov, CC BY 4.0"
+    },
+    {
+     "k": "type",
+     "lines": [
+      "A HARRODS BAG",
+      "A MARS BAR"
+     ],
+     "w": 1,
+     "sfx": "tick"
+    }
+   ],
+   "tail": 1.0
+  },
+  {
+   "t": "vo",
+   "id": "g50b",
+   "text": "He also had to tell London what was happening. According to Macintyre, his message read: Am under strong suspicion, and in bad trouble. Need exfiltration soonest. Beware of radioactive dust, and car accidents.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "head": [
+      "NOCTON → LONDON"
+     ],
+     "lines": [
+      "AM UNDER STRONG SUSPICION AND IN BAD TROUBLE,",
+      "NEED EXFILTRATION SOONEST.",
+      "BEWARE OF RADIOACTIVE DUST AND CAR ACCIDENTS."
+     ],
+     "kb": [
+      [
+       1.1,
+       0.5,
+       0.3
+      ],
+      [
+       1.28,
+       0.5,
+       0.33
+      ]
+     ],
+     "w": 1.2,
+     "sfx": "type",
+     "hl": [
+      {
+       "line": 1,
+       "at": 0.35,
+       "d": 0.3
+      }
+     ],
+     "red": [],
+     "stamps": [
+      {
+       "text": "MOST URGENT",
+       "at": 0.1,
+       "x": 0.74,
+       "y": 0.1,
+       "rot": -8
+      }
+     ],
+     "tab": "NOCTON",
+     "credit": "Text as quoted in B. Macintyre, The Spy and the Traitor (2018), via CIA Studies in Intelligence review (2019)",
+     "cnt": 22
+    }
+   ],
+   "tail": 0.8
+  },
+  {
+   "t": "vo",
+   "id": "g51",
+   "text": "In London, the operation needed the approval of the prime minister. According to the history of the case, Margaret Thatcher gave it, without knowing that the escape was already under way.",
+   "shots": [
+    {
+     "k": "dc_print",
+     "dimg": "og_thatcher07",
+     "cap": "MARGARET THATCHER",
+     "w": 1,
+     "kb": [
+      [
+       1.15,
+       0.72,
+       0.4
+      ],
+      [
+       1.3,
+       0.74,
+       0.38
+      ]
+     ],
+     "tab": "APPROVED",
+     "rot": -1,
+     "stamps": [
+      {
+       "text": "APPROVED",
+       "at": 0.5,
+       "x": 0.3,
+       "y": 0.78,
+       "rot": -6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g52",
+   "text": "Friday, July nineteenth. At five in the afternoon, by his own account, Gordievsky left his apartment in a worn jacket and corduroy trousers. Then he began what the {K.G.B.|KGB} itself taught its officers. Proverka. Dry-cleaning. A long, looping route to throw off anyone watching.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "FRIDAY 19 JULY 1985",
+      "5:00 PM"
+     ],
+     "w": 1,
+     "sfx": "tick"
+    },
+    {
+     "k": "photo",
+     "img": "og_moscow85",
+     "kb": [
+      [
+       1.4,
+       0.3,
+       0.5
+      ],
+      [
+       1.6,
+       0.28,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "cool",
+     "credit": "Don S. Montgomery, U.S. Navy"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g53",
+   "text": "That evening he boarded the overnight train from Moscow's Leningradsky station. He had a ticket to Leningrad. He had not been followed. Or so he believed.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "og_leningradsky",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "night",
+     "credit": "Mike1979 Russia, CC BY-SA 3.0",
+     "loc": "Leningradsky station, Moscow"
+    },
+    {
+     "k": "map",
+     "cam": [
+      [
+       34,
+       57.8,
+       90
+      ],
+      [
+       32.5,
+       58.5,
+       110
+      ]
+     ],
+     "w": 1,
+     "geo": "world",
+     "relief": false,
+     "kx": 0.8,
+     "pins": [
+      {
+       "ll": [
+        37.62,
+        55.75
+       ],
+       "name": "Moscow",
+       "at": 0.05
+      },
+      {
+       "ll": [
+        30.32,
+        59.94
+       ],
+       "name": "Leningrad",
+       "sub": "overnight train",
+       "at": 0.5,
+       "red": true
+      }
+     ],
+     "routes": [
+      {
+       "pts": [
+        [
+         37.62,
+         55.75
+        ],
+        [
+         35.9,
+         56.86
+        ],
+        [
+         33.4,
+         57.6
+        ],
+        [
+         30.32,
+         59.94
+        ]
+       ],
+       "at": 0.1,
+       "d": 0.6,
+       "red": true
+      }
+     ],
+     "sfx": "whoosh"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g54",
+   "text": "Remarkably, the {K.G.B.|KGB} did not realize at first that he was gone. Even when it began to look for him, Macintyre writes, it did so with no particular urgency.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "og_kgb85",
+     "kb": [
+      [
+       1.2,
+       0.4,
+       0.5
+      ],
+      [
+       1.35,
+       0.38,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "night",
+     "credit": "Don S. Montgomery, U.S. Navy"
+    }
+   ],
+   "tail": 0.6
+  },
+  {
+   "t": "vo",
+   "id": "g55",
+   "text": "Saturday morning. From Leningrad he took a suburban electric train north to Zelenogorsk, then a bus toward Vyborg, close to the Finnish border.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "og_ertrain",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.45,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "label": "Representative footage",
+     "grade": "archive",
+     "credit": "Smiley.toerist, CC BY-SA 3.0 · Soviet electric train, 1982"
+    },
+    {
+     "k": "map",
+     "cam": [
+      [
+       30.2,
+       60.2,
+       400
+      ],
+      [
+       29.4,
+       60.4,
+       520
+      ]
+     ],
+     "w": 1,
+     "geo": "world",
+     "relief": false,
+     "kx": 0.8,
+     "pins": [
+      {
+       "ll": [
+        30.32,
+        59.94
+       ],
+       "name": "Leningrad",
+       "at": 0.05
+      },
+      {
+       "ll": [
+        29.7,
+        60.2
+       ],
+       "name": "Zelenogorsk",
+       "at": 0.3
+      },
+      {
+       "ll": [
+        28.75,
+        60.71
+       ],
+       "name": "Vyborg",
+       "at": 0.6,
+       "red": true
+      }
+     ],
+     "routes": [
+      {
+       "pts": [
+        [
+         30.32,
+         59.94
+        ],
+        [
+         29.7,
+         60.2
+        ],
+        [
+         29.2,
+         60.45
+        ],
+        [
+         28.75,
+         60.71
+        ]
+       ],
+       "at": 0.1,
+       "d": 0.65,
+       "red": true
+      }
+     ],
+     "sfx": "whoosh"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g56",
+   "text": "He wasn't sure where the meeting point was. So, he later said, he pretended to feel sick, got the driver to let him off, and walked back along the road until he found it. A lay-by, in the forest.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "og_zelen",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "credit": "Dor Shabashewitz, CC BY 4.0",
+     "loc": "Zelenogorsk station"
+    },
+    {
+     "k": "dc_recon",
+     "w": 1,
+     "sfx": "shutter",
+     "dimg": "og_lapland",
+     "kb": [
+      [
+       1,
+       0.5,
+       0.5
+      ],
+      [
+       2.0,
+       0.5,
+       0.55
+      ]
+     ],
+     "coords": "ROAD TO VYBORG",
+     "sensor": "RECONSTRUCTION · MEETING POINT",
+     "date": "20 JUL 1985",
+     "label": "RECONSTRUCTION",
+     "credit": "Ximonic, CC BY-SA 4.0 · representative forest",
+     "boxes": [
+      {
+       "r": [
+        0.44,
+        0.5,
+        0.56,
+        0.62
+       ],
+       "at": 0.55,
+       "label": "LAY-BY"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g57",
+   "text": "He lay down in the woods, and waited. By his own account, for about three hours.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "og_lapland",
+     "kb": [
+      [
+       1.1,
+       0.5,
+       0.55
+      ],
+      [
+       1.3,
+       0.5,
+       0.6
+      ]
+     ],
+     "w": 1,
+     "label": "Representative footage",
+     "grade": "night",
+     "credit": "Ximonic, CC BY-SA 4.0 · northern forest"
+    }
+   ],
+   "tail": 1.6
+  },
+  {
+   "t": "vo",
+   "id": "g58",
+   "text": "Two cars from the British embassy were on their way from Leningrad. Inside, according to later accounts, were British intelligence officers, and two women. Behind them, as always with Western diplomats, came a {K.G.B.|KGB} surveillance car.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "og_sierra",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.55
+      ],
+      [
+       1.2,
+       0.5,
+       0.55
+      ]
+     ],
+     "w": 1,
+     "label": "Representative footage",
+     "credit": "Kieran White, CC BY 2.0 · a 1985 Ford Sierra"
+    },
+    {
+     "k": "dc_doc",
+     "head": [
+      "PIMLICO · PICK-UP"
+     ],
+     "lines": [
+      "Car 1: British embassy · diplomatic plates",
+      "Car 2: British embassy · diplomatic plates",
+      "Behind: KGB surveillance car from Leningrad"
+     ],
+     "kb": [
+      [
+       1.1,
+       0.5,
+       0.3
+      ],
+      [
+       1.28,
+       0.5,
+       0.33
+      ]
+     ],
+     "w": 1,
+     "sfx": "type",
+     "hl": [
+      {
+       "line": 2,
+       "at": 0.55,
+       "d": 0.3
+      }
+     ],
+     "tab": "PIMLICO",
+     "credit": "RECONSTRUCTION · as described by Gordievsky to RFE/RL (2015) and D. Wise, Smithsonian (2015); names withheld",
+     "label": "RECONSTRUCTION",
+     "cnt": 23
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g59",
+   "text": "On the road north, they got lucky. At a railway crossing, by his account, a slow goods train came between the British cars and their tail. The cars waited out of sight, and the {K.G.B.|KGB} car sped straight past.",
+   "shots": [
+    {
+     "k": "dc_recon",
+     "w": 1,
+     "sfx": "shutter",
+     "dimg": "og_vaalimaa",
+     "kb": [
+      [
+       1,
+       0.5,
+       0.5
+      ],
+      [
+       2.2,
+       0.55,
+       0.55
+      ]
+     ],
+     "coords": "SOVIET–FINNISH BORDER ROAD",
+     "sensor": "RECONSTRUCTION · THE ROUTE",
+     "date": "20 JUL 1985",
+     "label": "RECONSTRUCTION",
+     "credit": "Kymi, CC BY-SA 3.0 · representative road",
+     "boxes": [
+      {
+       "r": [
+        0.47,
+        0.45,
+        0.6,
+        0.6
+       ],
+       "at": 0.55,
+       "label": "BRITISH CARS"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g60",
+   "text": "Gordievsky climbed out of the trees and into the boot of one of the cars. He said later that it took less than a minute. They covered him with a blanket designed to hide his body heat from the border guards. Then they drove for the border.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "og_sierra",
+     "kb": [
+      [
+       1.4,
+       0.75,
+       0.6
+      ],
+      [
+       1.6,
+       0.8,
+       0.62
+      ]
+     ],
+     "w": 1,
+     "label": "Representative footage",
+     "grade": "night",
+     "credit": "Kieran White, CC BY 2.0"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g61",
+   "text": "They passed several checkpoints. Then came Soviet customs, at the border. The driver turned off the engine. In the boot, he could hear dogs close by. Minutes passed. His fear mounted. He started having trouble breathing.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "og_torf",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "night",
+     "credit": "Kreecher, CC BY-SA 3.0",
+     "loc": "Torfyanovka border post (2011)"
+    },
+    {
+     "k": "black",
+     "sfx": {
+      "src": "subhum",
+      "vol": 0.35
+     }
+    }
+   ],
+   "tail": 1.2
+  },
+  {
+   "t": "vo",
+   "id": "g62",
+   "text": "Outside, the two women were feeding potato crisps to the dogs, to keep them away from the boot.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "og_bordersign",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "night",
+     "credit": "Finnish Border Guard · public domain"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g63",
+   "text": "The guards waved them through. The engine started again. The car stereo had been playing pop songs, Doctor Hook, which he later called horrible, horrible music. Now, suddenly, it changed. Through the boot, Gordievsky heard Finlandia, by Sibelius.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "og_vaalimaa",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "credit": "Kymi, CC BY-SA 3.0",
+     "loc": "Vaalimaa, Finland"
+    },
+    {
+     "k": "quote",
+     "text": "...the enchanting notes of Jean Sibelius' Finlandia coming from the cassette deck.",
+     "who": "CIA Studies in Intelligence, review of The Spy and the Traitor, 2019",
+     "w": 1
+    }
+   ],
+   "tail": 1.0
+  },
+  {
+   "t": "vo",
+   "id": "g64",
+   "text": "That's how I realized, he said later, that we were on Finnish territory. Eleven years after he first sat down with the British in Copenhagen, Oleg Gordievsky was out.",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       28.6,
+       60.6,
+       160
+      ],
+      [
+       28.1,
+       60.6,
+       230
+      ]
+     ],
+     "w": 1,
+     "geo": "world",
+     "relief": false,
+     "kx": 0.8,
+     "hl": [
+      "Finland"
+     ],
+     "pins": [
+      {
+       "ll": [
+        28.75,
+        60.71
+       ],
+       "name": "USSR",
+       "at": 0.05,
+       "side": "l"
+      },
+      {
+       "ll": [
+        27.5,
+        60.55
+       ],
+       "name": "FINLAND",
+       "at": 0.45,
+       "red": true
+      }
+     ],
+     "routes": [
+      {
+       "pts": [
+        [
+         28.6,
+         60.65
+        ],
+        [
+         28.2,
+         60.61
+        ],
+        [
+         27.6,
+         60.56
+        ]
+       ],
+       "at": 0.1,
+       "d": 0.6,
+       "red": true
+      }
+     ]
+    }
+   ],
+   "tail": 1.5
+  },
+  {
+   "t": "vo",
+   "id": "g65",
+   "text": "Once out of the boot, by his own account, he heard a British officer report the news to London. The luggage has arrived. It's all in order.",
+   "shots": [
+    {
+     "k": "quote",
+     "text": "The luggage has arrived. It's all in order.",
+     "who": "message to London · as recalled by Gordievsky to RFE/RL, 2015",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g66",
+   "text": "From Finland they drove north, into Norway. From there he was flown to Britain. Years after it was first drawn up, Operation PIMLICO had worked, the one time it was ever used.",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       22,
+       61,
+       26
+      ],
+      [
+       14,
+       59,
+       22
+      ]
+     ],
+     "w": 1.4,
+     "geo": "world",
+     "relief": false,
+     "kx": 0.8,
+     "hl": [
+      "Finland",
+      "Norway"
+     ],
+     "pins": [
+      {
+       "ll": [
+        37.62,
+        55.75
+       ],
+       "name": "Moscow",
+       "at": 0.02
+      },
+      {
+       "ll": [
+        30.32,
+        59.94
+       ],
+       "name": "Leningrad",
+       "at": 0.06
+      },
+      {
+       "ll": [
+        27.85,
+        60.58
+       ],
+       "name": "Finland",
+       "at": 0.15,
+       "red": true
+      },
+      {
+       "ll": [
+        14.5,
+        64.5
+       ],
+       "name": "Norway",
+       "at": 0.35
+      },
+      {
+       "ll": [
+        -0.12,
+        51.5
+       ],
+       "name": "Britain",
+       "at": 0.6,
+       "red": true
+      }
+     ],
+     "routes": [
+      {
+       "pts": [
+        [
+         37.62,
+         55.75
+        ],
+        [
+         30.32,
+         59.94
+        ],
+        [
+         28.75,
+         60.71
+        ],
+        [
+         27.85,
+         60.58
+        ]
+       ],
+       "at": 0.0,
+       "d": 0.15,
+       "red": true
+      },
+      {
+       "pts": [
+        [
+         27.85,
+         60.58
+        ],
+        [
+         26,
+         64
+        ],
+        [
+         24,
+         68
+        ],
+        [
+         14.5,
+         64.5
+        ]
+       ],
+       "at": 0.15,
+       "d": 0.25
+      },
+      {
+       "pts": [
+        [
+         14.5,
+         64.5
+        ],
+        [
+         5,
+         58
+        ],
+        [
+         -0.12,
+         51.5
+        ]
+       ],
+       "at": 0.4,
+       "d": 0.25
+      }
+     ],
+     "sfx": "whoosh"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g67",
+   "text": "Here is the timeline, as best the accounts agree. One official review puts the crossing a day later, on the Sunday morning.",
+   "shots": [
+    {
+     "k": "timeline",
+     "items": [
+      [
+       "FRI 19 JULY · ≈ 5 PM",
+       "leaves his flat"
+      ],
+      [
+       "FRI · NIGHT",
+       "train to Leningrad"
+      ],
+      [
+       "SAT 20 JULY · MORNING",
+       "Zelenogorsk · bus to Vyborg"
+      ],
+      [
+       "SAT · DAY",
+       "hides by the lay-by"
+      ],
+      [
+       "SAT",
+       "boot of a British car"
+      ],
+      [
+       "SAT 20 JULY · EVENING",
+       "across the border · Finland"
+      ]
+     ],
+     "w": 1.6,
+     "focus": 5
+    }
+   ]
+  },
+  {
+   "t": "hold",
+   "id": "ch5",
+   "dur": 5.5,
+   "chapter": "Who Sold Him",
+   "shots": [
+    {
+     "k": "dc_chapter",
+     "n": "FILE 05",
+     "title": "Who Sold Him",
+     "sfx": [
+      {
+       "src": "drawer",
+       "vol": 0.4,
+       "at": 0.05
+      },
+      {
+       "src": "boom_hit",
+       "vol": 0.45,
+       "at": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g68",
+   "text": "He was taken to an {M.I.6|MI6} base on the English coast and debriefed for months. In early September, Thatcher and her advisers had to decide what to do with what he had given them.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "og_monckton",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "credit": "gordon james brown, CC BY-SA 2.0",
+     "loc": "Fort Monckton, Hampshire"
+    },
+    {
+     "k": "dc_doc",
+     "dimg": "og_tna_expel@1",
+     "kb": [
+      [
+       1.2,
+       0.5,
+       0.3
+      ],
+      [
+       1.4,
+       0.5,
+       0.3
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [],
+     "credit": "The National Archives, PREM 19 · Crown copyright, OGL · via Margaret Thatcher Foundation",
+     "ref": "PREM 19/1647 f101 · 4 September 1985",
+     "stamps": [
+      {
+       "text": "TOP SECRET AND STRICTLY PERSONAL",
+       "at": 0.1,
+       "x": 0.62,
+       "y": 0.05,
+       "rot": -4
+      }
+     ],
+     "tab": "NO. 10 DOWNING STREET",
+     "cnt": 24
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g69",
+   "text": "In Downing Street's files he was HETMAN. The meeting decided there was no realistic prospect that Moscow would release his family. And the right response to what he had revealed was to expel twenty-five Soviet intelligence officers.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "og_tna_expel@1",
+     "kb": [
+      [
+       1.4,
+       0.55,
+       0.55
+      ],
+      [
+       1.6,
+       0.55,
+       0.56
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.15,
+        0.507,
+        0.88,
+        0.598
+       ],
+       "at": 0.15,
+       "d": 0.4
+      }
+     ],
+     "credit": "The National Archives, PREM 19 · Crown copyright, OGL · via Margaret Thatcher Foundation",
+     "ref": "PREM 19/1647 f101 · 4 September 1985",
+     "tab": "NO. 10 DOWNING STREET",
+     "cnt": 25
+    },
+    {
+     "k": "dc_doc",
+     "dimg": "og_tna_expel@1",
+     "kb": [
+      [
+       1.5,
+       0.55,
+       0.81
+      ],
+      [
+       1.7,
+       0.55,
+       0.82
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.15,
+        0.788,
+        0.88,
+        0.879
+       ],
+       "at": 0.2,
+       "d": 0.4
+      }
+     ],
+     "credit": "The National Archives, PREM 19 · Crown copyright, OGL · via Margaret Thatcher Foundation",
+     "ref": "PREM 19/1647 f101 · 4 September 1985",
+     "tab": "NO. 10 DOWNING STREET",
+     "cnt": 26
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g70",
+   "text": "Three days later, Thatcher wrote to him herself. Dear Mister Gordievsky. We had to face up to the reality of the kind of people with whom we are dealing, and the fact that their values are very different from ours.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "og_tna_mtmsg@1",
+     "kb": [
+      [
+       1.1,
+       0.5,
+       0.35
+      ],
+      [
+       1.25,
+       0.5,
+       0.35
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [],
+     "credit": "The National Archives, PREM 19 · Crown copyright, OGL · via Margaret Thatcher Foundation",
+     "ref": "PREM 19/1647 f65 · 7 September 1985",
+     "tab": "THE PRIME MINISTER",
+     "cnt": 27
+    },
+    {
+     "k": "dc_doc",
+     "dimg": "og_tna_mtmsg@1",
+     "kb": [
+      [
+       1.45,
+       0.5,
+       0.57
+      ],
+      [
+       1.65,
+       0.5,
+       0.58
+      ]
+     ],
+     "w": 1.3,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.12,
+        0.515,
+        0.9,
+        0.628
+       ],
+       "at": 0.2,
+       "d": 0.45
+      }
+     ],
+     "credit": "The National Archives, PREM 19 · Crown copyright, OGL · via Margaret Thatcher Foundation",
+     "ref": "PREM 19/1647 f65",
+     "tab": "THE PRIME MINISTER",
+     "cnt": 28
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g71",
+   "text": "Having children of my own, she went on, I know the kind of thoughts and feelings which are going through your mind each and every day. Please do not say that life has no meaning. There is always hope.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "og_tna_mtmsg@1",
+     "kb": [
+      [
+       1.45,
+       0.5,
+       0.75
+      ],
+      [
+       1.65,
+       0.5,
+       0.77
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.12,
+        0.66,
+        0.9,
+        0.72
+       ],
+       "at": 0.1,
+       "d": 0.3
+      },
+      {
+       "r": [
+        0.12,
+        0.72,
+        0.9,
+        0.82
+       ],
+       "at": 0.45,
+       "d": 0.35
+      }
+     ],
+     "credit": "The National Archives, PREM 19 · Crown copyright, OGL · via Margaret Thatcher Foundation",
+     "ref": "PREM 19/1647 f65",
+     "tab": "THE PRIME MINISTER",
+     "cnt": 29
+    },
+    {
+     "k": "dc_doc",
+     "dimg": "og_tna_mtmsg@2",
+     "kb": [
+      [
+       1.5,
+       0.5,
+       0.2
+      ],
+      [
+       1.7,
+       0.5,
+       0.21
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.12,
+        0.162,
+        0.9,
+        0.22
+       ],
+       "at": 0.2,
+       "d": 0.4
+      }
+     ],
+     "credit": "The National Archives, PREM 19 · Crown copyright, OGL · via Margaret Thatcher Foundation",
+     "ref": "PREM 19/1647 f65 · page 2",
+     "tab": "THE PRIME MINISTER",
+     "cnt": 30
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g72",
+   "text": "Four days after that, the head of {M.I.6|MI6} reported back. HETMAN was very moved by the Prime Minister's letter. He was very anxious to get a message to his wife. One of his main worries was that she might not yet know he was alive.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "og_tna_cletter@6",
+     "kb": [
+      [
+       1.2,
+       0.5,
+       0.35
+      ],
+      [
+       1.35,
+       0.5,
+       0.37
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [],
+     "credit": "The National Archives, PREM 19 · Crown copyright, OGL · via Margaret Thatcher Foundation",
+     "ref": "PREM 19/1647 · 'C' to No.10 · 11 September 1985",
+     "tab": "SECRET INTELLIGENCE SERVICE",
+     "cnt": 31
+    },
+    {
+     "k": "dc_doc",
+     "dimg": "og_tna_cletter@6",
+     "kb": [
+      [
+       1.5,
+       0.5,
+       0.71
+      ],
+      [
+       1.7,
+       0.5,
+       0.72
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.12,
+        0.688,
+        0.9,
+        0.742
+       ],
+       "at": 0.2,
+       "d": 0.4
+      }
+     ],
+     "credit": "The National Archives, PREM 19 · Crown copyright, OGL · via Margaret Thatcher Foundation",
+     "ref": "PREM 19/1647 · 'C' to No.10 · 11 September 1985",
+     "tab": "SECRET INTELLIGENCE SERVICE",
+     "cnt": 32
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g73",
+   "text": "On September twelfth, Britain announced that a senior official of the Soviet embassy had sought asylum, and expelled the twenty-five. Moscow expelled the same number of British. In the end, each side threw out thirty-one.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "og_tna_cabinet@1",
+     "kb": [
+      [
+       1.4,
+       0.5,
+       0.58
+      ],
+      [
+       1.6,
+       0.5,
+       0.6
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.12,
+        0.539,
+        0.9,
+        0.6
+       ],
+       "at": 0.2,
+       "d": 0.35
+      }
+     ],
+     "credit": "The National Archives, PREM 19 · Crown copyright, OGL · via Margaret Thatcher Foundation",
+     "ref": "PREM 19/1647 f193 · 11 September 1985",
+     "tab": "CABINET OFFICE",
+     "cnt": 33
+    },
+    {
+     "k": "dc_bars",
+     "title": "EXPELLED, SEPTEMBER 1985",
+     "bars": [
+      [
+       "Soviet officials · first wave",
+       25
+      ],
+      [
+       "Soviet officials · total",
+       31
+      ],
+      [
+       "British officials · total",
+       31
+      ]
+     ],
+     "w": 1,
+     "unit": "officials",
+     "src": "TNA PREM 19/1647 · CIA Studies in Intelligence, 2019",
+     "hi": 0
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g74",
+   "text": "In November 1985, a Soviet military court tried him in his absence for treason, and sentenced him to death.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "NOVEMBER 1985",
+      "SENTENCED TO DEATH · IN ABSENTIA"
+     ],
+     "w": 1,
+     "sfx": "tick"
+    }
+   ],
+   "tail": 1.0
+  },
+  {
+   "t": "vo",
+   "id": "g75",
+   "text": "In Washington, his debriefings reached the top. A report from them, titled K.G.B. Response to Soviet Leadership Concern over U.S. Nuclear Attack, was first circulated, in a restricted way, inside the American intelligence community in October 1985. The next month, Reagan met Gorbachev for the first time, in Geneva.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "og_pfiab@35",
+     "kb": [
+      [
+       1.45,
+       0.5,
+       0.56
+      ],
+      [
+       1.65,
+       0.5,
+       0.58
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.43,
+        0.526,
+        0.846,
+        0.551
+       ],
+       "at": 0.15,
+       "d": 0.25
+      },
+      {
+       "r": [
+        0.1,
+        0.549,
+        0.475,
+        0.573
+       ],
+       "at": 0.35,
+       "d": 0.2
+      },
+      {
+       "r": [
+        0.1,
+        0.572,
+        0.848,
+        0.594
+       ],
+       "at": 0.6,
+       "d": 0.3
+      }
+     ],
+     "credit": "PFIAB, The Soviet \"War Scare\" (15 Feb 1990) · declassified 2015",
+     "tab": "PFIAB · TOP SECRET UMBRA GAMMA",
+     "ref": "PFIAB 1990 · ISCAP 2013-015 · page 35",
+     "cnt": 34
+    },
+    {
+     "k": "dc_doc",
+     "dimg": "og_pfiab@36",
+     "kb": [
+      [
+       1.5,
+       0.5,
+       0.28
+      ],
+      [
+       1.7,
+       0.5,
+       0.3
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.104,
+        0.284,
+        0.802,
+        0.309
+       ],
+       "at": 0.3,
+       "d": 0.3
+      }
+     ],
+     "credit": "PFIAB, The Soviet \"War Scare\" (15 Feb 1990) · declassified 2015",
+     "tab": "PFIAB · TOP SECRET UMBRA GAMMA",
+     "ref": "PFIAB 1990 · ISCAP 2013-015 · page 36",
+     "cnt": 35
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g76",
+   "text": "The {C.I.A.|CIA} director came to see him in England, to ask what Reagan should say to Gorbachev. And in July 1987, the former {K.G.B.|KGB} colonel was shown into the Oval Office.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "og_reagan04",
+     "kb": [
+      [
+       1.05,
+       0.55,
+       0.45
+      ],
+      [
+       1.2,
+       0.6,
+       0.42
+      ]
+     ],
+     "w": 1,
+     "credit": "Mary Anne Fackelman, White House · Reagan Library",
+     "loc": "The Oval Office · 21 July 1987"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g77",
+   "text": "In 1990, the President's Foreign Intelligence Advisory Board finished a top secret review of the war scare. It named Gordievsky, and concluded that there had been a genuine belief, among key members of the Soviet leadership, that America might launch a sudden nuclear missile attack.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "og_pfiab@8",
+     "kb": [
+      [
+       1.4,
+       0.5,
+       0.5
+      ],
+      [
+       1.6,
+       0.5,
+       0.53
+      ]
+     ],
+     "w": 1.3,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.099,
+        0.483,
+        0.842,
+        0.528
+       ],
+       "at": 0.15,
+       "d": 0.35
+      },
+      {
+       "r": [
+        0.097,
+        0.53,
+        0.842,
+        0.573
+       ],
+       "at": 0.55,
+       "d": 0.35
+      }
+     ],
+     "credit": "PFIAB, The Soviet \"War Scare\" (15 Feb 1990) · declassified 2015",
+     "tab": "PFIAB · TOP SECRET UMBRA GAMMA",
+     "ref": "PFIAB 1990 · ISCAP 2013-015 · page 8",
+     "cnt": 36
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g78",
+   "text": "And it put the danger in one sentence. In 1983, we may have inadvertently placed our relations with the Soviet Union on a hair trigger. The report stayed classified for twenty-five years.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "og_pfiab@12",
+     "kb": [
+      [
+       1.5,
+       0.48,
+       0.8
+      ],
+      [
+       1.75,
+       0.48,
+       0.83
+      ]
+     ],
+     "w": 1.3,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.147,
+        0.81,
+        0.832,
+        0.834
+       ],
+       "at": 0.15,
+       "d": 0.35
+      },
+      {
+       "r": [
+        0.089,
+        0.832,
+        0.471,
+        0.856
+       ],
+       "at": 0.45,
+       "d": 0.3
+      }
+     ],
+     "credit": "PFIAB, The Soviet \"War Scare\" (15 Feb 1990) · declassified 2015",
+     "tab": "PFIAB · TOP SECRET UMBRA GAMMA",
+     "ref": "PFIAB 1990 · ISCAP 2013-015 · page 12",
+     "cnt": 37
+    },
+    {
+     "k": "dc_count",
+     "n": 25,
+     "sub": "years before the war scare report was declassified · 1990 → 2015",
+     "w": 1,
+     "unit": "YEARS"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g79",
+   "text": "Which leaves the question the British asked from the first day. Their agent had been safe for eleven years. Then, in a matter of weeks, Moscow knew. Who gave him away?",
+   "shots": [
+    {
+     "k": "dc_org",
+     "title": "WHO KNEW · SPRING 1985",
+     "nodes": [
+      {
+       "id": "fcd",
+       "name": "KGB First Chief Directorate",
+       "role": "foreign intelligence · Moscow Centre",
+       "x": 0.18,
+       "y": 0.2,
+       "at": 0.05
+      },
+      {
+       "id": "lon",
+       "name": "London rezidentura",
+       "role": "Soviet embassy, Kensington",
+       "x": 0.18,
+       "y": 0.56,
+       "at": 0.15
+      },
+      {
+       "id": "og",
+       "name": "Oleg Gordievsky",
+       "role": "rezident-designate, 1985",
+       "x": 0.5,
+       "y": 0.82,
+       "at": 0.25,
+       "dimg": "og_portrait"
+      },
+      {
+       "id": "sis",
+       "name": "MI6 · Secret Intelligence Service",
+       "role": "codenames SUNBEAM · NOCTON",
+       "x": 0.5,
+       "y": 0.2,
+       "at": 0.32
+      },
+      {
+       "id": "cia",
+       "name": "CIA",
+       "role": "told of a British source · TICKLE",
+       "x": 0.82,
+       "y": 0.2,
+       "at": 0.38
+      },
+      {
+       "id": "ames",
+       "name": "Aldrich Ames",
+       "role": "chief, Soviet counterintelligence branch",
+       "x": 0.82,
+       "y": 0.56,
+       "at": 0.45,
+       "dimg": "og_ames",
+       "red": true,
+       "redact": true
+      }
+     ],
+     "edges": [
+      [
+       "fcd",
+       "lon"
+      ],
+      [
+       "lon",
+       "og"
+      ],
+      [
+       "sis",
+       "og",
+       {
+        "dash": true
+       }
+      ],
+      [
+       "sis",
+       "cia",
+       {
+        "dash": true
+       }
+      ],
+      [
+       "cia",
+       "ames"
+      ],
+      [
+       "ames",
+       "fcd",
+       {
+        "dash": true
+       }
+      ]
+     ],
+     "w": 1.6,
+     "focus": "ames",
+     "focusAt": 0.2
+    }
+   ],
+   "tail": 1.2
+  },
+  {
+   "t": "vo",
+   "id": "g80",
+   "text": "In February 1994, the F.B.I. arrested a veteran {C.I.A.|CIA} officer named Aldrich Ames. In 1985 he had been chief of the {C.I.A.|CIA}'s Soviet counterintelligence branch. He had been selling secrets to the {K.G.B.|KGB} since that April.",
+   "shots": [
+    {
+     "k": "dc_org",
+     "title": "WHO KNEW · SPRING 1985",
+     "nodes": [
+      {
+       "id": "fcd",
+       "name": "KGB First Chief Directorate",
+       "role": "foreign intelligence · Moscow Centre",
+       "x": 0.18,
+       "y": 0.2,
+       "at": 0.05
+      },
+      {
+       "id": "lon",
+       "name": "London rezidentura",
+       "role": "Soviet embassy, Kensington",
+       "x": 0.18,
+       "y": 0.56,
+       "at": 0.15
+      },
+      {
+       "id": "og",
+       "name": "Oleg Gordievsky",
+       "role": "rezident-designate, 1985",
+       "x": 0.5,
+       "y": 0.82,
+       "at": 0.25,
+       "dimg": "og_portrait"
+      },
+      {
+       "id": "sis",
+       "name": "MI6 · Secret Intelligence Service",
+       "role": "codenames SUNBEAM · NOCTON",
+       "x": 0.5,
+       "y": 0.2,
+       "at": 0.32
+      },
+      {
+       "id": "cia",
+       "name": "CIA",
+       "role": "told of a British source · TICKLE",
+       "x": 0.82,
+       "y": 0.2,
+       "at": 0.38
+      },
+      {
+       "id": "ames",
+       "name": "Aldrich Ames",
+       "role": "chief, Soviet counterintelligence branch",
+       "x": 0.82,
+       "y": 0.56,
+       "at": 0.45,
+       "dimg": "og_ames",
+       "red": true,
+       "redact": true,
+       "peel": 0.25
+      }
+     ],
+     "edges": [
+      [
+       "fcd",
+       "lon"
+      ],
+      [
+       "lon",
+       "og"
+      ],
+      [
+       "sis",
+       "og",
+       {
+        "dash": true
+       }
+      ],
+      [
+       "sis",
+       "cia",
+       {
+        "dash": true
+       }
+      ],
+      [
+       "cia",
+       "ames"
+      ],
+      [
+       "ames",
+       "fcd",
+       {
+        "dash": true
+       }
+      ]
+     ],
+     "w": 1.6,
+     "focus": "ames",
+     "focusAt": 0.45
+    },
+    {
+     "k": "dc_print",
+     "dimg": "og_ames",
+     "cap": "ALDRICH H. AMES · FBI · 21 FEB 1994",
+     "w": 1,
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.12,
+       0.5,
+       0.45
+      ]
+     ],
+     "tab": "EXHIBIT 9",
+     "rot": -2,
+     "stamps": [
+      {
+       "text": "ARRESTED",
+       "at": 0.5,
+       "x": 0.72,
+       "y": 0.8,
+       "rot": -10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g81",
+   "text": "Ames said that on June thirteenth, 1985, he walked out of {C.I.A.|CIA} headquarters with a bag of documents and handed over the names of, in his words, virtually all Soviet agents of the {C.I.A.|CIA} and other American and foreign services known to me. Gordievsky was on the list.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "og_cia",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "credit": "Carol M. Highsmith · Library of Congress",
+     "loc": "CIA headquarters, Langley, Virginia"
+    },
+    {
+     "k": "quote",
+     "text": "...virtually all Soviet agents of the CIA and other American and foreign services known to me.",
+     "who": "Aldrich Ames, in his debriefings · as quoted by David Wise, Smithsonian 2015",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g82",
+   "text": "But there's a problem with the dates. Gordievsky was recalled in May, a month before Ames says he gave his name. The F.B.I. agent who ran the Ames case said the timeline just didn't work.",
+   "shots": [
+    {
+     "k": "timeline",
+     "items": [
+      [
+       "16 APRIL 1985",
+       "Ames volunteers to the KGB"
+      ],
+      [
+       "17 MAY 1985",
+       "Gordievsky recalled to Moscow"
+      ],
+      [
+       "13 JUNE 1985",
+       "Ames hands over the names"
+      ]
+     ],
+     "w": 1,
+     "focus": 1
+    },
+    {
+     "k": "quote",
+     "text": "The timeline just didn't work.",
+     "who": "FBI Special Agent Leslie Wiser · to David Wise, Smithsonian 2015",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g83",
+   "text": "Most of those involved, and the historian Ben Macintyre, believe Ames was already pointing the {K.G.B.|KGB} toward London at his first meeting, that spring. Others, including the F.B.I.'s own investigators at the time, wondered whether someone else was involved. Ames was sentenced to life in prison.",
+   "shots": [
+    {
+     "k": "dc_print",
+     "dimg": "og_ames",
+     "cap": "ALDRICH AMES · LIFE SENTENCE, 1994",
+     "w": 1,
+     "kb": [
+      [
+       1.2,
+       0.5,
+       0.35
+      ],
+      [
+       1.35,
+       0.5,
+       0.3
+      ]
+     ],
+     "tab": "EXHIBIT 9",
+     "rot": 1
+    }
+   ],
+   "tail": 0.8
+  },
+  {
+   "t": "vo",
+   "id": "g84",
+   "text": "Gordievsky's wife and daughters stayed in Moscow, under watch, for six years. Thatcher raised the family with Gorbachev in person. In June 1987, Gordievsky wrote to thank her. He saw in it, he wrote, a pledge that one day, God willing, freedom will be restored to the people of Russia.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "og_tna_oglet@1",
+     "kb": [
+      [
+       1.3,
+       0.5,
+       0.33
+      ],
+      [
+       1.5,
+       0.5,
+       0.35
+      ]
+     ],
+     "w": 1.3,
+     "sfx": "page",
+     "hl": [
+      {
+       "r": [
+        0.12,
+        0.315,
+        0.9,
+        0.39
+       ],
+       "at": 0.3,
+       "d": 0.45
+      }
+     ],
+     "credit": "The National Archives, PREM 19 · Crown copyright, OGL · via Margaret Thatcher Foundation",
+     "ref": "PREM 19/2530 f17 · 6 June 1987",
+     "tab": "O. GORDIYEVSKIY",
+     "cnt": 38
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g85",
+   "text": "It took the collapse of the Soviet system. In September 1991, after the failed coup in Moscow, the new head of the {K.G.B.|KGB} let them go. Leila and the girls flew to London. Three months later, the Soviet Union was gone. The marriage did not survive. They parted in 1993.",
+   "shots": [
+    {
+     "k": "clip",
+     "v": "og_v_redsq",
+     "ss": 30.0,
+     "w": 1,
+     "label": "Representative footage",
+     "grade": "archive",
+     "credit": "Reagan Library, CC BY 3.0 · Moscow, 1988"
+    },
+    {
+     "k": "type",
+     "lines": [
+      "SEPTEMBER 1991",
+      "THE FAMILY IS RELEASED"
+     ],
+     "w": 1,
+     "left": true
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g86",
+   "text": "He lived out his life in England, under another name, and under protection. In 2007 the Queen made him a Companion of the Order of Saint Michael and Saint George, for services to the security of the United Kingdom. Margaret Thatcher came to congratulate him.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "og_thatcher07",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.45
+      ],
+      [
+       1.15,
+       0.45,
+       0.42
+      ]
+     ],
+     "w": 1,
+     "credit": "Sergei Kristo · public domain",
+     "loc": "London · 2007"
+    },
+    {
+     "k": "photo",
+     "img": "og_og2007",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.4
+      ],
+      [
+       1.12,
+       0.5,
+       0.35
+      ]
+     ],
+     "w": 1,
+     "fit": "print",
+     "credit": "Sergei Kristo · public domain"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "g87",
+   "text": "Oleg Gordievsky died at his home in Surrey on March fourth, 2025. He was eighty-six. The police said the death was not being treated as suspicious. He had outlived the state that sentenced him to death by more than thirty years.",
+   "shots": [
+    {
+     "k": "dc_print",
+     "dimg": "og_portrait",
+     "cap": "OLEG GORDIEVSKY · 1938 – 2025",
+     "w": 1,
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.12,
+       0.5,
+       0.45
+      ]
+     ],
+     "tab": "CLOSED",
+     "rot": -1,
+     "stamps": [
+      {
+       "text": "FILE CLOSED",
+       "at": 0.55,
+       "x": 0.68,
+       "y": 0.78,
+       "rot": -8
+      }
+     ]
+    }
+   ],
+   "tail": 1.2
+  },
+  {
+   "t": "vo",
+   "id": "g88",
+   "text": "What's left is a stretch of pavement on a Moscow avenue, where a man stood one summer evening holding a shopping bag, and waited to see if anyone from the other side would walk by.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "og_kutuz",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.3,
+       0.55,
+       0.58
+      ]
+     ],
+     "w": 1,
+     "grade": "archive",
+     "credit": "Artyom Svetlov, CC BY 4.0 · Kutuzovsky Prospekt"
+    }
+   ],
+   "tail": 2.5
+  },
+  {
+   "t": "hold",
+   "id": "end",
+   "dur": 9.0,
+   "shots": [
+    {
+     "k": "end",
+     "lines": [
+      "OPERATION PIMLICO",
+      "Documents quoted: PFIAB, The Soviet \"War Scare\" (1990, declassified 2015) · UK National Archives PREM 19/1393, 1647, 2530 (Crown copyright, OGL, via Margaret Thatcher Foundation) · CIA Center for the Study of Intelligence",
+      "Photographs: White House / Reagan Library, FBI, U.S. Navy, DoD, Finnish Border Guard (public domain) and Wikimedia Commons contributors",
+      "Music: Kevin MacLeod (incompetech.com), CC BY 3.0 · Sources for every fact are listed in the description"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "hold",
+   "id": "brand",
+   "dur": 6.0,
+   "shots": [
+    {
+     "k": "brand",
+     "sub": "Secret cases. Hidden truths.",
+     "sfx": [
+      {
+       "src": "boom1_far",
+       "vol": 0.35,
+       "at": 0.3
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "music": [
+  {
+   "at": "open",
+   "until": "declass",
+   "src": "mu_drone_d",
+   "vol": 0.5,
+   "fin": 30
+  },
+  {
+   "at": "g06",
+   "until": "title",
+   "src": "mu_gathering_darkness",
+   "vol": 0.28,
+   "fin": 20
+  },
+  {
+   "at": "title",
+   "until": "ch1",
+   "src": "mu_lightless_dawn",
+   "vol": 0.5,
+   "fin": 10
+  },
+  {
+   "at": "g07",
+   "until": "g13",
+   "src": "mu_echoes_of_time",
+   "vol": 0.24
+  },
+  {
+   "at": "g13",
+   "until": "ch2",
+   "src": "mu_interloper",
+   "vol": 0.24
+  },
+  {
+   "at": "g19",
+   "until": "g26",
+   "src": "mu_dark_walk",
+   "vol": 0.24
+  },
+  {
+   "at": "g26",
+   "until": "g30",
+   "src": "mu_long_note_two",
+   "vol": 0.28
+  },
+  {
+   "at": "g30",
+   "until": "ch3",
+   "src": "mu_ossuary_air",
+   "vol": 0.24
+  },
+  {
+   "at": "g35",
+   "until": "g42",
+   "src": "mu_darkest_child",
+   "vol": 0.24
+  },
+  {
+   "at": "g42",
+   "until": "ch4",
+   "src": "mu_long_note_three",
+   "vol": 0.26
+  },
+  {
+   "at": "g47",
+   "until": "g53",
+   "src": "mu_phantom_from_space",
+   "vol": 0.24
+  },
+  {
+   "at": "g53",
+   "until": "g61",
+   "src": "mu_ossuary_turn",
+   "vol": 0.25
+  },
+  {
+   "at": "g61",
+   "until": "g63",
+   "src": "mu_drone_d",
+   "vol": 0.4
+  },
+  {
+   "at": "g63",
+   "until": "ch5",
+   "src": "mu_lightless_dawn",
+   "vol": 0.32
+  },
+  {
+   "at": "g68",
+   "until": "g79",
+   "src": "mu_dark_fog",
+   "vol": 0.22
+  },
+  {
+   "at": "g79",
+   "until": "g84",
+   "src": "mu_interloper",
+   "vol": 0.24
+  },
+  {
+   "at": "g84",
+   "until": "brand",
+   "src": "mu_heartbreaking",
+   "vol": 0.3,
+   "uoff": 5
+  }
+ ],
+ "sfx": [
+  {
+   "at": "g01",
+   "src": "subhum",
+   "vol": 0.2
+  },
+  {
+   "at": "g57",
+   "src": "subhum",
+   "vol": 0.25
+  }
+ ],
+ "credits": {},
+ "docs_total": 38,
+ "case": "GORDIEVSKY",
+ "style": "declassified"
+}

@@ -1,0 +1,628 @@
+{
+ "id": "cd-test",
+ "title": "TEST",
+ "voice": {
+  "ref": "fd176117735446968cca7911ee4da42b",
+  "speed": 1.0,
+  "name": "DEEP STORY (fish.audio library voice)"
+ },
+ "seq": [
+  {
+   "t": "hold",
+   "id": "open",
+   "dur": 3.0,
+   "shots": [
+    {
+     "k": "cdopen",
+     "n": 5,
+     "sub": null,
+     "sfx": [
+      {
+       "src": "tick",
+       "vol": 0.3
+      },
+      {
+       "src": "tick",
+       "vol": 0.3,
+       "at": 0.27
+      },
+      {
+       "src": "tick",
+       "vol": 0.3,
+       "at": 0.54
+      },
+      {
+       "src": "tick",
+       "vol": 0.3,
+       "at": 0.81
+      },
+      {
+       "src": "tick",
+       "vol": 0.3,
+       "at": 1.08
+      },
+      {
+       "src": "boom_hit",
+       "vol": 0.5,
+       "at": 1.4
+      }
+     ],
+     "bid": "open"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a1",
+   "text": "Test line one for the gauge.",
+   "shots": [
+    {
+     "k": "gauge",
+     "head": "Service module · oxygen tank 2",
+     "sub": "Pressure falls to zero in seconds",
+     "items": [
+      {
+       "label": "O2 tank 2",
+       "v0": 82,
+       "v1": 0,
+       "unit": "%",
+       "min": 0,
+       "max": 100,
+       "danger": 20,
+       "below": true
+      },
+      {
+       "label": "O2 tank 1",
+       "v0": 85,
+       "v1": 40,
+       "unit": "%",
+       "min": 0,
+       "max": 100,
+       "danger": 20,
+       "below": true
+      },
+      {
+       "label": "Cabin CO2",
+       "v0": 1,
+       "v1": 15,
+       "unit": "mm Hg",
+       "min": 0,
+       "max": 20,
+       "danger": 7.6,
+       "style": "tank"
+      }
+     ],
+     "w": 1,
+     "src": "NASA, Apollo 13 Review Board",
+     "bid": "a1"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a2",
+   "text": "Test line two for the chart and the decision point.",
+   "shots": [
+    {
+     "k": "chart",
+     "head": "Reactor power",
+     "sub": "Seconds after the test began",
+     "x": [
+      0,
+      60
+     ],
+     "y": [
+      10,
+      400000
+     ],
+     "series": [
+      {
+       "pts": [
+        [
+         0,
+         200
+        ],
+        [
+         20,
+         200
+        ],
+        [
+         40,
+         200
+        ],
+        [
+         50,
+         30000
+        ],
+        [
+         55,
+         330000
+        ]
+       ],
+       "col": "red",
+       "unit": " MW",
+       "label": "thermal power"
+      }
+     ],
+     "w": 1,
+     "log": true,
+     "yt": [
+      [
+       10,
+       "10"
+      ],
+      [
+       200,
+       "200"
+      ],
+      [
+       3200,
+       "3,200"
+      ],
+      [
+       30000,
+       "30,000"
+      ]
+     ],
+     "xt": [
+      [
+       0,
+       "01:23:04"
+      ],
+      [
+       40,
+       "01:23:40"
+      ],
+      [
+       55,
+       "01:23:44"
+      ]
+     ],
+     "lines": [
+      {
+       "y": 3200,
+       "label": "design maximum"
+      }
+     ],
+     "marks": [
+      {
+       "x": 40,
+       "label": "AZ-5 pressed"
+      }
+     ],
+     "src": "IAEA INSAG-7",
+     "bid": "a2"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a3",
+   "text": "Decision time. Which way do they go?",
+   "shots": [
+    {
+     "k": "decision",
+     "n": "Decision point 2",
+     "time": "15:27:36",
+     "q": "Turn back to LaGuardia, divert to Teterboro, or put it in the river?",
+     "opts": [
+      "Return to LaGuardia",
+      "Teterboro, New Jersey",
+      "The Hudson River"
+     ],
+     "pick": 2,
+     "at": 0.62,
+     "note": null,
+     "w": 1,
+     "sfx": [
+      {
+       "src": "tick",
+       "vol": 0.3
+      },
+      {
+       "src": "hit",
+       "vol": 0.25,
+       "at": 0.1
+      }
+     ],
+     "bid": "a3"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a4",
+   "text": "The water rises in the cave while the boys wait on a ledge.",
+   "shots": [
+    {
+     "k": "profile",
+     "view": [
+      0,
+      -200,
+      2500,
+      60
+     ],
+     "w": 1,
+     "tilt": 14,
+     "bg": "rock",
+     "head": "Tham Luang · cross-section",
+     "vex": 4,
+     "polys": [
+      {
+       "pts": [
+        [
+         0,
+         0
+        ],
+        [
+         300,
+         -20
+        ],
+        [
+         700,
+         -10
+        ],
+        [
+         1200,
+         -60
+        ],
+        [
+         1800,
+         -40
+        ],
+        [
+         2400,
+         -70
+        ],
+        [
+         2400,
+         -200
+        ],
+        [
+         0,
+         -200
+        ]
+       ],
+       "fill": "rock"
+      },
+      {
+       "pts": [
+        [
+         900,
+         -80
+        ],
+        [
+         1500,
+         -80
+        ],
+        [
+         1500,
+         -30
+        ],
+        [
+         900,
+         -30
+        ]
+       ],
+       "fill": "water",
+       "rise": [
+        -80,
+        -35
+       ],
+       "at": 0.0,
+       "rat": 0.1,
+       "rd": 0.8
+      }
+     ],
+     "paths": [
+      {
+       "pts": [
+        [
+         0,
+         0
+        ],
+        [
+         300,
+         -20
+        ],
+        [
+         700,
+         -10
+        ],
+        [
+         1200,
+         -60
+        ],
+        [
+         1800,
+         -40
+        ],
+        [
+         2400,
+         -70
+        ]
+       ],
+       "col": "amber",
+       "w": 3,
+       "at": 0.05,
+       "d": 0.6,
+       "head": true
+      }
+     ],
+     "pins": [
+      {
+       "p": [
+        0,
+        0
+       ],
+       "name": "Entrance",
+       "at": 0.1
+      },
+      {
+       "p": [
+        2400,
+        -70
+       ],
+       "name": "Nern Nom Sao",
+       "sub": "the ledge · 2.5 km in",
+       "at": 0.6,
+       "col": "red",
+       "side": "l"
+      }
+     ],
+     "marker": {
+      "path": 0,
+      "at": 0.2,
+      "d": 0.6,
+      "label": "DIVER"
+     },
+     "bands": [
+      {
+       "y": 0,
+       "label": "ENTRANCE LEVEL"
+      },
+      {
+       "y": -100,
+       "label": "-100 M"
+      }
+     ],
+     "bid": "a4"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a5",
+   "text": "Meanwhile, in two places at once.",
+   "shots": [
+    {
+     "k": "split",
+     "panels": [
+      {
+       "img": "alc_dummy",
+       "loc": "Mission Control · Houston",
+       "time": "55:55:20 GET",
+       "label": "Flight director Gene Kranz",
+       "kb": null
+      },
+      {
+       "img": "alc_dummy",
+       "loc": "Aquarius · 200,000 miles out",
+       "time": "55:55:20 GET",
+       "label": "Lovell, Haise, Swigert",
+       "kb": null
+      }
+     ],
+     "head": "MEANWHILE",
+     "w": 1,
+     "sfx": "whoosh_b",
+     "bid": "a5"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a6",
+   "text": "The board lights up with failures one by one.",
+   "shots": [
+    {
+     "k": "board",
+     "head": "Main bus status",
+     "sub": null,
+     "rows": [
+      [
+       "MAIN BUS B",
+       "NOMINAL",
+       "UNDERVOLT",
+       0.2,
+       true
+      ],
+      [
+       "O2 TANK 2",
+       "906 PSI",
+       "0 PSI",
+       0.4,
+       true
+      ],
+      [
+       "FUEL CELL 1",
+       "ON",
+       "OFF",
+       0.6,
+       true
+      ],
+      [
+       "FUEL CELL 2",
+       "ON",
+       "ON",
+       null,
+       false,
+       "g"
+      ]
+     ],
+     "w": 1,
+     "bid": "a6"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "a7",
+   "text": "And the Earth and the Moon.",
+   "shots": [
+    {
+     "k": "profile",
+     "view": [
+      -60,
+      -40,
+      260,
+      40
+     ],
+     "w": 1,
+     "bg": "space",
+     "circles": [
+      {
+       "c": [
+        0,
+        0
+       ],
+       "r": 6,
+       "kind": "earth",
+       "name": "Earth"
+      },
+      {
+       "c": [
+        230,
+        0
+       ],
+       "r": 2,
+       "kind": "moon",
+       "name": "Moon",
+       "at": 0.1
+      }
+     ],
+     "paths": [
+      {
+       "pts": [
+        [
+         6,
+         2
+        ],
+        [
+         80,
+         14
+        ],
+        [
+         160,
+         16
+        ],
+        [
+         225,
+         6
+        ],
+        [
+         234,
+         -2
+        ],
+        [
+         228,
+         -6
+        ],
+        [
+         160,
+         -14
+        ],
+        [
+         80,
+         -12
+        ],
+        [
+         6,
+         -2
+        ]
+       ],
+       "col": "amber",
+       "w": 3,
+       "at": 0.05,
+       "d": 0.85,
+       "dash": "2 0",
+       "glow": true
+      }
+     ],
+     "marker": {
+      "path": 0,
+      "at": 0.05,
+      "d": 0.85,
+      "label": "AQUARIUS + ODYSSEY"
+     },
+     "bid": "a7"
+    }
+   ]
+  }
+ ],
+ "music": [],
+ "sfx": [],
+ "credits": {},
+ "cd": {
+  "fmt": "hms",
+  "label": "",
+  "clock": [
+   [
+    "a1",
+    201293,
+    {
+     "fmt": "get",
+     "label": "Ground elapsed time"
+    }
+   ],
+   [
+    "a3",
+    201360,
+    {}
+   ],
+   [
+    "a4",
+    55620,
+    {
+     "fmt": "hms",
+     "label": "Local time",
+     "hold": true
+    }
+   ],
+   [
+    "a5",
+    201320,
+    {
+     "fmt": "get",
+     "label": "GET"
+    }
+   ],
+   [
+    "a7",
+    205200,
+    {}
+   ]
+  ],
+  "tl": {
+   "a": 201240,
+   "b": 208800,
+   "marks": [
+    [
+     201293,
+     "Explosion",
+     true
+    ],
+    [
+     201360,
+     "Abort"
+    ],
+    [
+     207000,
+     "Free return"
+    ]
+   ],
+   "l0": "55:54",
+   "l1": "58:00"
+  }
+ }
+}

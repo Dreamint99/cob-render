@@ -1,0 +1,529 @@
+{
+ "id": "dc-test",
+ "title": "THE TEST FILE",
+ "voice": {
+  "ref": "fd176117735446968cca7911ee4da42b",
+  "speed": 1.0,
+  "name": "DEEP STORY (fish.audio library voice)"
+ },
+ "seq": [
+  {
+   "t": "hold",
+   "id": "declass",
+   "dur": 5.8,
+   "shots": [
+    {
+     "k": "dc_open",
+     "sub": "FBI · HANSSEN · 1985–2001",
+     "ref": "65A-HQ-1234567",
+     "sfx": [
+      {
+       "src": "stamp",
+       "vol": 0.6,
+       "at": 0.9
+      },
+      {
+       "src": "stamp",
+       "vol": 0.75,
+       "at": 2.1
+      },
+      {
+       "src": "type",
+       "vol": 0.3,
+       "at": 2.8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "hold",
+   "id": "title",
+   "dur": 6.0,
+   "chapter": null,
+   "shots": [
+    {
+     "k": "dc_title",
+     "title": "THE TEST FILE",
+     "sub": "Every Declassified shot kind, one after another",
+     "sfx": [
+      {
+       "src": "boom1_far",
+       "vol": 0.4,
+       "at": 0.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "hold",
+   "id": "ch1",
+   "dur": 5.5,
+   "chapter": "The Documents",
+   "shots": [
+    {
+     "k": "dc_chapter",
+     "n": "FILE 01",
+     "title": "The Documents",
+     "sfx": [
+      {
+       "src": "drawer",
+       "vol": 0.4,
+       "at": 0.05
+      },
+      {
+       "src": "boom_hit",
+       "vol": 0.45,
+       "at": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "t1",
+   "text": "A scanned page with a redaction that peels away, a highlight, and two stamps.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "dimg": "zz_hanssen_affpdf@18",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.4
+      ],
+      [
+       1.3,
+       0.5,
+       0.42
+      ]
+     ],
+     "w": 1,
+     "sfx": "page",
+     "red": [
+      {
+       "r": [
+        0.318,
+        0.41,
+        0.88,
+        0.429
+       ],
+       "peel": 0.35
+      }
+     ],
+     "hl": [
+      {
+       "r": [
+        0.318,
+        0.41,
+        0.88,
+        0.429
+       ],
+       "at": 0.5,
+       "d": 0.3
+      }
+     ],
+     "stamps": [
+      {
+       "text": "TOP SECRET",
+       "at": 0.1,
+       "x": 0.7,
+       "y": 0.1,
+       "rot": -8
+      },
+      {
+       "text": "RECEIVED",
+       "at": 0.25,
+       "x": 0.25,
+       "y": 0.9,
+       "rot": 6,
+       "col": "blue"
+      }
+     ],
+     "tab": "EXHIBIT 7",
+     "ref": "FBI affidavit · Feb. 2001 · page 18",
+     "cnt": 17
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "t2",
+   "text": "A typed memo, with one line redacted that peels later, and a word-range redaction that stays.",
+   "shots": [
+    {
+     "k": "dc_doc",
+     "head": [
+      "MEMORANDUM FOR THE RECORD",
+      "13 April 1953"
+     ],
+     "lines": [
+      "The Director has approved the project known as MKULTRA, under which research will be conducted.",
+      "Funds are to be provided by the Technical Services Staff.",
+      "Details of the subproject are known only to two officers of this Agency."
+     ],
+     "kb": [
+      [
+       1.1,
+       0.5,
+       0.3
+      ],
+      [
+       1.28,
+       0.5,
+       0.33
+      ]
+     ],
+     "w": 1,
+     "sfx": "type",
+     "red": [
+      {
+       "line": 0,
+       "peel": 0.5
+      },
+      {
+       "line": 2,
+       "word": [
+        6,
+        8
+       ]
+      }
+     ],
+     "hl": [
+      {
+       "line": 1,
+       "at": 0.2,
+       "d": 0.3
+      }
+     ],
+     "stamps": [
+      {
+       "text": "SECRET",
+       "at": 0.15,
+       "x": 0.75,
+       "y": 0.08,
+       "rot": -8
+      }
+     ],
+     "tab": "MKULTRA",
+     "cnt": 18,
+     "credit": "Text as quoted in the 1977 Senate hearing"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "t3",
+   "text": "A photo clipped into the file with a typed caption.",
+   "shots": [
+    {
+     "k": "dc_print",
+     "dimg": "zz_hanssen_mug",
+     "cap": "ROBERT P. HANSSEN · FBI · 2001",
+     "w": 1,
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.12,
+       0.5,
+       0.45
+      ]
+     ],
+     "tab": "EXHIBIT 3",
+     "stamps": [
+      {
+       "text": "ARRESTED",
+       "at": 0.5,
+       "x": 0.75,
+       "y": 0.75,
+       "rot": -12
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "t4",
+   "text": "An org chart of who ran the operation, with a dashed covert link and a redacted name.",
+   "shots": [
+    {
+     "k": "dc_org",
+     "title": "WHO RAN IT",
+     "nodes": [
+      {
+       "id": "a",
+       "name": "Director of Central Intelligence",
+       "role": "Allen Dulles",
+       "x": 0.5,
+       "y": 0.2,
+       "at": 0.05,
+       "dimg": "zz_hanssen_mug"
+      },
+      {
+       "id": "b",
+       "name": "Technical Services Staff",
+       "role": "Sidney Gottlieb, chief chemist",
+       "x": 0.5,
+       "y": 0.5,
+       "at": 0.25
+      },
+      {
+       "id": "c",
+       "name": "Society for the Investigation of Human Ecology",
+       "role": "CIA front foundation",
+       "x": 0.25,
+       "y": 0.8,
+       "at": 0.45,
+       "red": true
+      },
+      {
+       "id": "d",
+       "name": "Name withheld",
+       "role": "a university researcher",
+       "x": 0.75,
+       "y": 0.8,
+       "at": 0.55,
+       "redact": true,
+       "peel": 0.8
+      }
+     ],
+     "edges": [
+      [
+       "a",
+       "b"
+      ],
+      [
+       "b",
+       "c",
+       {
+        "dash": true
+       }
+      ],
+      [
+       "b",
+       "d"
+      ]
+     ],
+     "w": 1,
+     "focus": "c",
+     "focusAt": 0.65
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "t5",
+   "text": "A recon zoom on an aerial photo with a target box.",
+   "shots": [
+    {
+     "k": "dc_recon",
+     "w": 1,
+     "sfx": "shutter",
+     "dimg": "zz_cia_aerial",
+     "kb": [
+      [
+       1,
+       0.5,
+       0.5
+      ],
+      [
+       2.2,
+       0.55,
+       0.45
+      ]
+     ],
+     "sensor": "KH-9 HEXAGON",
+     "coords": "38°57′N 77°08′W",
+     "date": "08 MAR 1968",
+     "boxes": [
+      {
+       "r": [
+        0.5,
+        0.4,
+        0.6,
+        0.5
+       ],
+       "at": 0.5,
+       "label": "TARGET"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "t6",
+   "text": "A recon zoom over open ocean, north of Hawaii, onto the place the submarine went down.",
+   "shots": [
+    {
+     "k": "dc_recon",
+     "w": 1,
+     "sfx": "shutter",
+     "ocean": true,
+     "ll": [
+      -178.5,
+      40.1
+     ],
+     "span": [
+      60,
+      4
+     ],
+     "coords": "40°06′N 179°57′E",
+     "sensor": "SOSUS · ACOUSTIC FIX",
+     "date": "08 MAR 1968"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "t7",
+   "text": "Twenty thousand pages, found in boxes nobody had shredded.",
+   "shots": [
+    {
+     "k": "dc_count",
+     "n": 20000,
+     "sub": "pages of MKULTRA financial records found in 1977",
+     "w": 1,
+     "unit": "PAGES",
+     "srcl": "Senate hearing, 1977"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "t8",
+   "text": "An archive drawer, where one file is pulled and stamped.",
+   "shots": [
+    {
+     "k": "dc_files",
+     "tabs": [
+      "SUBPROJECT 8",
+      "SUBPROJECT 42",
+      "SUBPROJECT 58",
+      "SUBPROJECT 68",
+      "SUBPROJECT 119"
+     ],
+     "pick": 3,
+     "title": "MKULTRA · 149 SUBPROJECTS",
+     "w": 1,
+     "sfx": "drawer"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "t9",
+   "text": "And a bar chart of what it cost.",
+   "shots": [
+    {
+     "k": "dc_bars",
+     "title": "WHAT IT COST",
+     "bars": [
+      [
+       "Hughes Glomar Explorer",
+       200
+      ],
+      [
+       "Capture vehicle (the claw)",
+       80
+      ],
+      [
+       "Total, est.",
+       500
+      ]
+     ],
+     "w": 1,
+     "unit": "$ million",
+     "src": "CIA history, 2010",
+     "hi": 2
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "t10",
+   "text": "Any shot can take a stamp overlay and the document ticker.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "zz_hanssen_mug",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.14,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "fit": "print",
+     "dstamp": {
+      "text": "DECLASSIFIED",
+      "at": 0.3,
+      "x": 0.72,
+      "y": 0.3,
+      "rot": -8
+     },
+     "cnt": 19
+    }
+   ]
+  },
+  {
+   "t": "hold",
+   "id": "end",
+   "dur": 9.0,
+   "shots": [
+    {
+     "k": "end",
+     "lines": [
+      "THE TEST FILE",
+      "Documents: test"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "hold",
+   "id": "brand",
+   "dur": 6.0,
+   "shots": [
+    {
+     "k": "brand",
+     "sub": "Secret cases. Hidden truths.",
+     "sfx": [
+      {
+       "src": "boom1_far",
+       "vol": 0.35,
+       "at": 0.3
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "music": [
+  {
+   "at": "declass",
+   "until": "brand",
+   "src": "mu_drone_d",
+   "vol": 0.4
+  }
+ ],
+ "sfx": [],
+ "credits": {},
+ "docs_total": 142,
+ "case": "HANSSEN",
+ "style": "declassified"
+}

@@ -1,0 +1,5524 @@
+{
+ "id": "df-madoff",
+ "title": "THE $65 BILLION NUMBER",
+ "file": "02",
+ "voice": {
+  "ref": "fd176117735446968cca7911ee4da42b",
+  "speed": 1.0,
+  "name": "DEEP STORY (fish.audio library voice)"
+ },
+ "seq": [
+  {
+   "t": "hold",
+   "dur": 3.0,
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "NEW YORK · DECEMBER 10, 2008",
+      "MADOFF'S MANHATTAN APARTMENT"
+     ],
+     "w": 1
+    }
+   ],
+   "id": "open",
+   "chapter": "Cold open"
+  },
+  {
+   "t": "vo",
+   "id": "o01",
+   "text": "December the tenth, two thousand eight. In his apartment in Manhattan, a seventy-year-old investment manager tells two senior employees that his business is finished. On paper, his clients own sixty-four point eight billion dollars.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "df_madoff_housearrest",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.16,
+       0.48,
+       0.45
+      ]
+     ],
+     "w": 0.8,
+     "grade": "night",
+     "loc": "Outside Madoff's apartment building · Manhattan, December 2008"
+    },
+    {
+     "k": "counter",
+     "to": 64800000000.0,
+     "from": 0,
+     "label": "on the November 2008 statements of about 4,800 Madoff client accounts",
+     "src": "U.S. v. Madoff, Criminal Information, Mar. 2009",
+     "fmt": {
+      "pre": "$",
+      "unit": "B"
+     },
+     "w": 1.4,
+     "sfx": "tick",
+     "kicker": "On paper · Dec. 1, 2008",
+     "c": "amber"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o02",
+   "text": "He has, he tells them, absolutely nothing. It is all just one big lie. Basically, a giant Ponzi scheme.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "df_madoff_seccomp@6",
+     "kb": [
+      [
+       1.5,
+       0.5,
+       0.39
+      ],
+      [
+       1.75,
+       0.5,
+       0.412
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.386,
+        0.378,
+        0.459,
+        0.403
+       ],
+       "at": 0.12,
+       "d": 0.15
+      },
+      {
+       "r": [
+        0.595,
+        0.378,
+        0.684,
+        0.403
+       ],
+       "at": 0.287,
+       "d": 0.15
+      },
+      {
+       "r": [
+        0.213,
+        0.413,
+        0.373,
+        0.438
+       ],
+       "at": 0.453,
+       "d": 0.15
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "SEC v. Madoff · complaint, Dec. 11, 2008"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o03",
+   "text": "The next day, an FBI agent comes to his door, and says they are there to find out if there is an innocent explanation. Bernard Madoff answers him. There is no innocent explanation.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "df_madoff_complaint@4",
+     "kb": [
+      [
+       1.5,
+       0.5,
+       0.604
+      ],
+      [
+       1.75,
+       0.5,
+       0.626
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.489,
+        0.596,
+        0.735,
+        0.62
+       ],
+       "at": 0.12,
+       "d": 0.225
+      },
+      {
+       "r": [
+        0.37,
+        0.613,
+        0.615,
+        0.636
+       ],
+       "at": 0.37,
+       "d": 0.225
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "U.S. v. Madoff · criminal complaint, Dec. 11, 2008"
+    },
+    {
+     "k": "quote",
+     "text": "There is no innocent explanation.",
+     "who": "Bernard L. Madoff to an FBI agent, Dec. 11, 2008 · criminal complaint",
+     "w": 1
+    }
+   ],
+   "tail": 0.5
+  },
+  {
+   "t": "vo",
+   "id": "o04",
+   "text": "When the government and his own bank later added it up, the real assets came to about three hundred million dollars. Against sixty-five billion on paper. Less than half of one percent.",
+   "shots": [
+    {
+     "k": "compare",
+     "head": "Madoff Securities at the collapse, December 2008",
+     "a": {
+      "l": "Client statements",
+      "v": 64800000000.0,
+      "c": "grey"
+     },
+     "b": {
+      "l": "Real assets",
+      "v": 300000000.0,
+      "c": "red",
+      "sub": "incl. ≈$234M cash at JPMorgan"
+     },
+     "src": "U.S. v. Madoff, Criminal Information, Mar. 2009 · U.S. v. JPMorgan Chase Bank, Statement of Facts, Jan. 2014",
+     "fmt": {
+      "pre": "$",
+      "unit": "B"
+     },
+     "w": 1,
+     "sfx": "tick",
+     "verdict": "≈ 0.5%"
+    },
+    {
+     "k": "photo",
+     "img": "df_madoff_lipstick2",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.16,
+       0.5,
+       0.4
+      ]
+     ],
+     "w": 1,
+     "grade": "night",
+     "loc": "The Lipstick Building · 885 Third Avenue, Manhattan"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o05",
+   "text": "The returns were invented. The trades were invented. And for years, the numbers that should have given it away sat in plain view. In his clients' statements, and in the government's own files.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "df_madoff_oig@40",
+     "kb": [
+      [
+       1.45,
+       0.5,
+       0.782
+      ],
+      [
+       1.7,
+       0.5,
+       0.804
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.707,
+        0.775,
+        0.857,
+        0.796
+       ],
+       "at": 0.12,
+       "d": 0.225
+      },
+      {
+       "r": [
+        0.143,
+        0.792,
+        0.244,
+        0.8130000000000001
+       ],
+       "at": 0.37,
+       "d": 0.225
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "SEC Office of Inspector General · Report OIG-509, Aug. 31, 2009"
+    },
+    {
+     "k": "photo",
+     "img": "df_madoff_sechq",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.15,
+       0.45,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "cool",
+     "loc": "U.S. Securities and Exchange Commission · Washington"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o06",
+   "text": "So here is the question. How does a sixty-five billion dollar number that never existed survive for decades, in plain sight?",
+   "shots": [
+    {
+     "k": "black",
+     "w": 1
+    },
+    {
+     "k": "type",
+     "lines": [
+      "$65 BILLION THAT NEVER EXISTED.",
+      "HOW DID IT SURVIVE?"
+     ],
+     "w": 1
+    }
+   ],
+   "tail": 1.0
+  },
+  {
+   "t": "hold",
+   "dur": 5.5,
+   "shots": [
+    {
+     "k": "dfopen",
+     "title": "The $65 Billion Number",
+     "w": 1,
+     "sfx": [
+      {
+       "src": "boom_hit",
+       "vol": 0.45,
+       "at": 0.5
+      }
+     ]
+    }
+   ],
+   "id": "dfopen"
+  },
+  {
+   "t": "vo",
+   "id": "o07",
+   "text": "This film follows the numbers. Court records. The bank's own admissions. The inspector general's report. And the trustee's accounts, which are still being added up today.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "df_madoff_oig@1",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.4
+      ],
+      [
+       1.14,
+       0.5,
+       0.33
+      ]
+     ],
+     "hl": [],
+     "w": 0.9,
+     "sfx": "page",
+     "credit": "SEC Office of Inspector General · Report OIG-509, Aug. 31, 2009"
+    },
+    {
+     "k": "doc",
+     "img": "df_madoff_dpa@23",
+     "kb": [
+      [
+       1.35,
+       0.5,
+       0.552
+      ],
+      [
+       1.6,
+       0.5,
+       0.574
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.235,
+        0.546,
+        0.96,
+        0.563
+       ],
+       "at": 0.12,
+       "d": 0.225
+      },
+      {
+       "r": [
+        0.235,
+        0.565,
+        0.96,
+        0.582
+       ],
+       "at": 0.37,
+       "d": 0.225
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "U.S. v. JPMorgan Chase Bank · DPA and Statement of Facts, Jan. 2014"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o08",
+   "text": "They show a fraud that was not hidden in complexity. It was hidden in smoothness. In returns too steady to be real. And they show one man in Boston who did the math, and kept sending it to the government.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "df_madoff_markopolos",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.45
+      ],
+      [
+       1.15,
+       0.5,
+       0.38
+      ]
+     ],
+     "w": 1,
+     "grade": "archive",
+     "lt": [
+      "Harry Markopolos",
+      "Options analyst · Boston"
+     ]
+    },
+    {
+     "k": "type",
+     "lines": [
+      "2000 · 2001 · 2005 · 2007 · 2008",
+      "FIVE SUBMISSIONS TO THE SEC"
+     ],
+     "w": 1
+    }
+   ]
+  },
+  {
+   "t": "hold",
+   "dur": 7.5,
+   "shots": [
+    {
+     "k": "title",
+     "title": "THE $65 BILLION NUMBER",
+     "sub": "Bernie Madoff and the math nobody checked",
+     "sfx": {
+      "src": "boom_hit",
+      "vol": 0.6,
+      "at": 0.3
+     }
+    }
+   ],
+   "id": "title"
+  },
+  {
+   "t": "hold",
+   "id": "ch1",
+   "dur": 5.5,
+   "chapter": "Too Smooth",
+   "shots": [
+    {
+     "k": "card",
+     "kicker": "Chapter One",
+     "title": "Too Smooth",
+     "sfx": [
+      {
+       "src": "boom_hit",
+       "vol": 0.5,
+       "at": 0.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c101",
+   "text": "Bernard L. Madoff Investment Securities was founded in nineteen sixty. By the two thousands it was one of the best-known names on Wall Street. Madoff himself had been chairman of the board of the Nasdaq stock market.",
+   "shots": [
+    {
+     "k": "split",
+     "img_split": "df_madoff_lipstick1",
+     "head": "Bernard L. Madoff Investment Securities LLC",
+     "rows": [
+      {
+       "l": "Founded",
+       "vt": "1960 · New York"
+      },
+      {
+       "l": "Founder's past role",
+       "vt": "Chairman, NASDAQ board"
+      },
+      {
+       "l": "Firm capital it advertised",
+       "vt": "more than $700 million"
+      },
+      {
+       "l": "Offices",
+       "vt": "885 Third Avenue"
+      }
+     ],
+     "w": 1,
+     "src2": "SEC v. Madoff, complaint, Dec. 11, 2008"
+    },
+    {
+     "k": "photo",
+     "img": "df_madoff_nyse08",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.15,
+       0.55,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "loc": "Wall Street · New York"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c102",
+   "text": "Its offices filled several floors of an oval tower in Midtown Manhattan, nicknamed the Lipstick Building. The firm had a real business, trading stocks for other brokers. And on a separate floor, it had something else.",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       -73.985,
+       40.735,
+       2400
+      ],
+      [
+       -73.972,
+       40.757,
+       5200
+      ]
+     ],
+     "w": 1,
+     "geo": "world",
+     "relief": false,
+     "kx": 0.8,
+     "pins": [
+      {
+       "ll": [
+        -73.9717,
+        40.7579
+       ],
+       "name": "885 Third Avenue",
+       "sub": "Madoff Securities",
+       "at": 0.25,
+       "red": true
+      },
+      {
+       "ll": [
+        -74.009,
+        40.706
+       ],
+       "name": "Wall Street",
+       "at": 0.1,
+       "side": "l"
+      }
+     ],
+     "sfx": "whoosh"
+    },
+    {
+     "k": "photo",
+     "img": "df_madoff_lipstick3",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.18,
+       0.5,
+       0.42
+      ]
+     ],
+     "w": 1
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c103",
+   "text": "The investment advisory business. It took money from individuals, from charities and pension funds, and from feeder funds, big funds that gathered investors' money and handed almost all of it to Madoff to manage.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "df_madoff_lipstick_top",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.4
+      ]
+     ],
+     "w": 1,
+     "grade": "cool"
+    },
+    {
+     "k": "doc",
+     "img": "df_madoff_seccomp@5",
+     "kb": [
+      [
+       1.45,
+       0.5,
+       0.188
+      ],
+      [
+       1.7,
+       0.5,
+       0.21
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.624,
+        0.17099999999999999,
+        0.74,
+        0.196
+       ],
+       "at": 0.12,
+       "d": 0.45
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "SEC v. Madoff · complaint, Dec. 11, 2008"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c104",
+   "text": "By late November two thousand eight, the advisory business had about four thousand eight hundred client accounts.",
+   "shots": [
+    {
+     "k": "counter",
+     "to": 4800,
+     "from": 0,
+     "label": "client accounts at Madoff's investment advisory business, Nov. 30, 2008",
+     "src": "U.S. v. Madoff, Criminal Information, Mar. 2009",
+     "fmt": {},
+     "w": 1,
+     "sfx": "tick",
+     "kicker": "Accounts",
+     "c": "amber"
+    },
+    {
+     "k": "doc",
+     "img": "df_madoff_info@7",
+     "kb": [
+      [
+       1.5,
+       0.5,
+       0.788
+      ],
+      [
+       1.75,
+       0.5,
+       0.81
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.282,
+        0.841,
+        0.34600000000000003,
+        0.864
+       ],
+       "at": 0.12,
+       "d": 0.45
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "U.S. v. Madoff · Criminal Information, Mar. 10, 2009"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c105",
+   "text": "What did those clients get? Not spectacular returns. Steady ones. Roughly ten to twelve percent a year, year after year, whatever the market did.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "df_madoff_nysefloor",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.16,
+       0.45,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "archive",
+     "label": "Representative footage"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c106",
+   "text": "The clearest record comes from the largest feeder fund, Fairfield Sentry, run by the Fairfield Greenwich Group. Its monthly returns, filed years later as an exhibit in the trustee's lawsuits, run from December nineteen ninety to July two thousand seven.",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       -73.9,
+       40.9,
+       60
+      ],
+      [
+       -73.7,
+       41.0,
+       140
+      ]
+     ],
+     "w": 1,
+     "geo": "usa",
+     "relief": false,
+     "kx": 0.8,
+     "pins": [
+      {
+       "ll": [
+        -73.62,
+        41.03
+       ],
+       "name": "Greenwich, Conn.",
+       "sub": "Fairfield Greenwich Group",
+       "at": 0.3,
+       "red": true
+      },
+      {
+       "ll": [
+        -74.0,
+        40.71
+       ],
+       "name": "New York",
+       "sub": "Madoff Securities",
+       "at": 0.15,
+       "side": "l"
+      }
+     ],
+     "routes": [
+      {
+       "pts": [
+        [
+         -73.62,
+         41.03
+        ],
+        [
+         -74.0,
+         40.71
+        ]
+       ],
+       "at": 0.45,
+       "d": 0.4
+      }
+     ],
+     "sfx": "whoosh"
+    },
+    {
+     "k": "photo",
+     "img": "df_madoff_greenwich",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.15,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "loc": "Greenwich, Connecticut"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c107",
+   "text": "Calendar year by calendar year, they look like this. Seventeen point six percent in nineteen ninety-one. Then thirteen point seven. Ten point eight. Ten point six. Twelve. Twelve. Thirteen. Twelve and a half. Thirteen. Not one losing year.",
+   "shots": [
+    {
+     "k": "cols",
+     "head": "Fairfield Sentry · reported return by calendar year (%)",
+     "items": [
+      [
+       "1991",
+       17.6,
+       "amber"
+      ],
+      [
+       "1992",
+       13.7,
+       "amber"
+      ],
+      [
+       "1993",
+       10.7,
+       "amber"
+      ],
+      [
+       "1994",
+       10.6,
+       "amber"
+      ],
+      [
+       "1995",
+       12.0,
+       "amber"
+      ],
+      [
+       "1996",
+       12.1,
+       "amber"
+      ],
+      [
+       "1997",
+       13.1,
+       "amber"
+      ],
+      [
+       "1998",
+       12.5,
+       "amber"
+      ],
+      [
+       "1999",
+       13.3,
+       "amber"
+      ],
+      [
+       "2000",
+       10.7,
+       "amber"
+      ],
+      [
+       "2001",
+       9.8,
+       "amber"
+      ],
+      [
+       "2002",
+       8.4,
+       "amber"
+      ],
+      [
+       "2003",
+       7.3,
+       "amber"
+      ],
+      [
+       "2004",
+       6.5,
+       "amber"
+      ],
+      [
+       "2005",
+       7.3,
+       "amber"
+      ],
+      [
+       "2006",
+       9.4,
+       "amber"
+      ]
+     ],
+     "src": "Fairfield Sentry return stream, court exhibit (Picard v. Merrill Lynch Int'l) · annual figures compounded from monthly",
+     "fmt": {
+      "post": "%"
+     },
+     "w": 1.6,
+     "sfx": "tick"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c108",
+   "text": "Now put the stock market beside it. A hundred dollars in the S and P five hundred at the end of nineteen ninety, with dividends reinvested, grew to about five hundred and eighty-four dollars by the end of two thousand six. In Fairfield Sentry, to about five hundred and twenty-four.",
+   "shots": [
+    {
+     "k": "line",
+     "head": "Growth of $100 · end-1990 to end-2006",
+     "series": [
+      {
+       "name": "S&P 500 (total return)",
+       "pts": [
+        [
+         1990,
+         100.0
+        ],
+        [
+         1991,
+         130.2
+        ],
+        [
+         1992,
+         140.0
+        ],
+        [
+         1993,
+         153.9
+        ],
+        [
+         1994,
+         156.0
+        ],
+        [
+         1995,
+         214.0
+        ],
+        [
+         1996,
+         262.6
+        ],
+        [
+         1997,
+         349.5
+        ],
+        [
+         1998,
+         448.5
+        ],
+        [
+         1999,
+         542.2
+        ],
+        [
+         2000,
+         493.2
+        ],
+        [
+         2001,
+         434.8
+        ],
+        [
+         2002,
+         339.3
+        ],
+        [
+         2003,
+         435.5
+        ],
+        [
+         2004,
+         482.2
+        ],
+        [
+         2005,
+         505.5
+        ],
+        [
+         2006,
+         584.4
+        ]
+       ],
+       "c": "grey"
+      },
+      {
+       "name": "Fairfield Sentry (reported)",
+       "pts": [
+        [
+         1990,
+         100.0
+        ],
+        [
+         1991,
+         117.6
+        ],
+        [
+         1992,
+         133.7
+        ],
+        [
+         1993,
+         148.0
+        ],
+        [
+         1994,
+         163.7
+        ],
+        [
+         1995,
+         183.4
+        ],
+        [
+         1996,
+         205.5
+        ],
+        [
+         1997,
+         232.5
+        ],
+        [
+         1998,
+         261.5
+        ],
+        [
+         1999,
+         296.3
+        ],
+        [
+         2000,
+         328.0
+        ],
+        [
+         2001,
+         360.2
+        ],
+        [
+         2002,
+         390.4
+        ],
+        [
+         2003,
+         418.9
+        ],
+        [
+         2004,
+         446.1
+        ],
+        [
+         2005,
+         478.7
+        ],
+        [
+         2006,
+         523.7
+        ]
+       ],
+       "c": "amber",
+       "area": true
+      }
+     ],
+     "src": "Fairfield Sentry return stream, court exhibit (Picard v. Merrill Lynch Int'l) · S&P 500 total returns · Damodaran, NYU Stern",
+     "fmt": {
+      "pre": "$"
+     },
+     "w": 1.6,
+     "sfx": "whoosh",
+     "ymin": 0,
+     "ymax": 650,
+     "xticks": [
+      1990,
+      1994,
+      1998,
+      2002,
+      2006
+     ],
+     "marks": [
+      {
+       "x": 2002,
+       "text": "2000–2002 · market falls three years running",
+       "c": "red",
+       "left": true
+      }
+     ]
+    },
+    {
+     "k": "photo",
+     "img": "df_madoff_nysefloor",
+     "kb": [
+      [
+       1.15,
+       0.4,
+       0.5
+      ],
+      [
+       1.28,
+       0.6,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "label": "Representative footage"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c109",
+   "text": "So Madoff did not beat the market. He did not need to. What was impossible was the shape of the line. The market lurches. Fairfield's line barely bends.",
+   "shots": [
+    {
+     "k": "line",
+     "head": "Annual return · S&P 500 vs. Fairfield Sentry (%)",
+     "series": [
+      {
+       "name": "S&P 500",
+       "pts": [
+        [
+         1991,
+         30.23
+        ],
+        [
+         1992,
+         7.49
+        ],
+        [
+         1993,
+         9.97
+        ],
+        [
+         1994,
+         1.33
+        ],
+        [
+         1995,
+         37.2
+        ],
+        [
+         1996,
+         22.68
+        ],
+        [
+         1997,
+         33.1
+        ],
+        [
+         1998,
+         28.34
+        ],
+        [
+         1999,
+         20.89
+        ],
+        [
+         2000,
+         -9.03
+        ],
+        [
+         2001,
+         -11.85
+        ],
+        [
+         2002,
+         -21.97
+        ],
+        [
+         2003,
+         28.36
+        ],
+        [
+         2004,
+         10.74
+        ],
+        [
+         2005,
+         4.83
+        ],
+        [
+         2006,
+         15.61
+        ]
+       ],
+       "c": "grey"
+      },
+      {
+       "name": "Fairfield Sentry",
+       "pts": [
+        [
+         1991,
+         17.6
+        ],
+        [
+         1992,
+         13.7
+        ],
+        [
+         1993,
+         10.7
+        ],
+        [
+         1994,
+         10.6
+        ],
+        [
+         1995,
+         12.0
+        ],
+        [
+         1996,
+         12.1
+        ],
+        [
+         1997,
+         13.1
+        ],
+        [
+         1998,
+         12.5
+        ],
+        [
+         1999,
+         13.3
+        ],
+        [
+         2000,
+         10.7
+        ],
+        [
+         2001,
+         9.8
+        ],
+        [
+         2002,
+         8.4
+        ],
+        [
+         2003,
+         7.3
+        ],
+        [
+         2004,
+         6.5
+        ],
+        [
+         2005,
+         7.3
+        ],
+        [
+         2006,
+         9.4
+        ]
+       ],
+       "c": "amber"
+      }
+     ],
+     "src": "Fairfield Sentry return stream, court exhibit (Picard v. Merrill Lynch Int'l) · S&P 500 total returns · Damodaran, NYU Stern",
+     "fmt": {
+      "post": "%"
+     },
+     "w": 1.5,
+     "sfx": "whoosh",
+     "ymin": -25,
+     "ymax": 40,
+     "yticks": [
+      -20,
+      0,
+      20,
+      40
+     ],
+     "xticks": [
+      1991,
+      1996,
+      2001,
+      2006
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c110",
+   "text": "From two thousand to two thousand two, the S and P five hundred lost nine percent, then nearly twelve, then twenty-two. Fairfield Sentry reported gains in all three years. Ten point seven. Nine point eight. Eight point four.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "df_madoff_wallst",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "cool"
+    },
+    {
+     "k": "type",
+     "lines": [
+      "2000 · 2001 · 2002",
+      "MARKET  −9%  −12%  −22%",
+      "FAIRFIELD  +10.7%  +9.8%  +8.4%"
+     ],
+     "w": 1
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c111",
+   "text": "Now count the months. Two hundred monthly returns. Only fourteen are negative. The worst, in November nineteen ninety-four, is minus zero point six four percent. That was the worst month in seventeen years.",
+   "shots": [
+    {
+     "k": "dots",
+     "head": "Fairfield Sentry · 200 reported months, Dec. 1990 – Jul. 2007",
+     "n": 200,
+     "k_": 14,
+     "label": "months with a loss. The worst: −0.64%, November 1994.",
+     "src": "Fairfield Sentry return stream, court exhibit (Picard v. Merrill Lynch Int'l)",
+     "w": 1.5,
+     "sfx": "tick",
+     "big": "14",
+     "cols": 20,
+     "cell": 30
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c112",
+   "text": "From September nineteen ninety-five to the end of two thousand one, Fairfield reported seventy-six months in a row without a loss.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "SEPT 1995 → DEC 2001",
+      "76 MONTHS. NO LOSS."
+     ],
+     "w": 1,
+     "sfx": "boom1_far"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c113",
+   "text": "Madoff said he did it with a strategy called split-strike conversion. Buy a basket of big stocks from the S and P one hundred. Buy put options to protect against a fall. Sell call options to help pay for them. And move in and out of the market, into Treasury bills, at the right moments.",
+   "shots": [
+    {
+     "k": "flow",
+     "head": "Split-strike conversion · as Madoff described it",
+     "nodes": [
+      {
+       "id": "i",
+       "l": "Investors' money",
+       "x": 0.0,
+       "y": 0.5,
+       "at": 0.0
+      },
+      {
+       "id": "m",
+       "l": "Madoff Securities",
+       "sub": "advisory business",
+       "x": 0.3,
+       "y": 0.5,
+       "c": "amber",
+       "at": 0.1
+      },
+      {
+       "id": "s",
+       "l": "S&P 100 stocks",
+       "sub": "a basket of 35–50",
+       "x": 0.66,
+       "y": 0.15,
+       "c": "grey",
+       "at": 0.3
+      },
+      {
+       "id": "p",
+       "l": "Index put options",
+       "sub": "bought · the floor",
+       "x": 0.66,
+       "y": 0.5,
+       "c": "grey",
+       "at": 0.42
+      },
+      {
+       "id": "c",
+       "l": "Index call options",
+       "sub": "sold · the ceiling",
+       "x": 0.66,
+       "y": 0.85,
+       "c": "grey",
+       "at": 0.52
+      },
+      {
+       "id": "t",
+       "l": "Treasury bills",
+       "sub": "out of the market",
+       "x": 1.0,
+       "y": 0.5,
+       "c": "grey",
+       "at": 0.7
+      }
+     ],
+     "edges": [
+      {
+       "a": "i",
+       "b": "m",
+       "v": 6,
+       "at": 0.05
+      },
+      {
+       "a": "m",
+       "b": "s",
+       "v": 4,
+       "at": 0.25
+      },
+      {
+       "a": "m",
+       "b": "p",
+       "v": 2,
+       "at": 0.38
+      },
+      {
+       "a": "m",
+       "b": "c",
+       "v": 2,
+       "at": 0.48
+      },
+      {
+       "a": "s",
+       "b": "t",
+       "v": 3,
+       "l": "timing",
+       "at": 0.66
+      }
+     ],
+     "src": "SEC Inspector General, Report OIG-509, Aug. 2009 · SEC v. Madoff, complaint, Dec. 11, 2008",
+     "w": 1.7,
+     "sfx": "whoosh"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c114",
+   "text": "On paper, a strategy like that limits losses. It also caps gains. What it cannot do is produce that line. A climb so steady it went straight through crashes and recessions.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "df_madoff_cbotfloor",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.16,
+       0.5,
+       0.55
+      ]
+     ],
+     "w": 1,
+     "label": "Representative footage",
+     "grade": "archive"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c115",
+   "text": "Madoff did not take the usual hedge fund fees. He said he earned his money from commissions on the trades, about four cents a share. The feeder funds charged the fees. Fairfield Sentry, Harry Markopolos later told Congress, was getting about two hundred and eighty million dollars a year.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "df_madoff_hrg@50",
+     "kb": [
+      [
+       1.5,
+       0.5,
+       0.651
+      ],
+      [
+       1.75,
+       0.5,
+       0.673
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.29,
+        0.655,
+        0.451,
+        0.672
+       ],
+       "at": 0.12,
+       "d": 0.45
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "House Financial Services Committee · hearing, Feb. 4, 2009"
+    },
+    {
+     "k": "photo",
+     "img": "df_madoff_greenwich",
+     "kb": [
+      [
+       1.2,
+       0.35,
+       0.5
+      ],
+      [
+       1.32,
+       0.45,
+       0.48
+      ]
+     ],
+     "w": 1,
+     "grade": "cool"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c116",
+   "text": "In January two thousand eight, Madoff's firm finally filed a form with the S E C describing its advisory business. It reported more than seventeen billion dollars under management. And twenty-three clients.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "df_madoff_seccomp@4",
+     "kb": [
+      [
+       1.45,
+       0.5,
+       0.674
+      ],
+      [
+       1.7,
+       0.5,
+       0.696
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.304,
+        0.691,
+        0.389,
+        0.716
+       ],
+       "at": 0.12,
+       "d": 0.225
+      },
+      {
+       "r": [
+        0.718,
+        0.656,
+        0.812,
+        0.681
+       ],
+       "at": 0.37,
+       "d": 0.225
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "SEC v. Madoff · complaint, Dec. 11, 2008"
+    },
+    {
+     "k": "type",
+     "lines": [
+      "FORM ADV · JANUARY 2008",
+      "$17 BILLION · 23 CLIENTS"
+     ],
+     "w": 1
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c117",
+   "text": "Smooth returns. Hardly any losing months. Fees left for others to collect. To one options analyst in Boston, it took about five minutes to see the problem.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "df_madoff_markopolos",
+     "kb": [
+      [
+       1.06,
+       0.5,
+       0.42
+      ],
+      [
+       1.2,
+       0.5,
+       0.36
+      ]
+     ],
+     "w": 1,
+     "grade": "bw"
+    }
+   ],
+   "tail": 0.6
+  },
+  {
+   "t": "hold",
+   "id": "ch2",
+   "dur": 5.5,
+   "chapter": "Five Minutes of Math",
+   "shots": [
+    {
+     "k": "card",
+     "kicker": "Chapter Two",
+     "title": "Five Minutes of Math",
+     "sfx": [
+      {
+       "src": "boom_hit",
+       "vol": 0.5,
+       "at": 0.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c201",
+   "text": "Harry Markopolos worked at Rampart Investment Management, a Boston firm that traded options. His employer asked him to work out how Madoff's split-strike strategy could produce those returns, so it could offer something similar.",
+   "shots": [
+    {
+     "k": "split",
+     "img_split": "df_madoff_markopolos",
+     "head": "Harry Markopolos",
+     "rows": [
+      {
+       "l": "Firm",
+       "vt": "Rampart Investment Mgmt. · Boston"
+      },
+      {
+       "l": "Speciality",
+       "vt": "Equity derivatives"
+      },
+      {
+       "l": "Submissions to the SEC",
+       "v": 5
+      },
+      {
+       "l": "First one",
+       "vt": "May 2000"
+      }
+     ],
+     "w": 1,
+     "src2": "House Financial Services hearing, Feb. 4, 2009 · SEC Inspector General, Report OIG-509, Aug. 2009"
+    },
+    {
+     "k": "map",
+     "cam": [
+      [
+       -73.5,
+       41.3,
+       50
+      ],
+      [
+       -72.5,
+       41.6,
+       70
+      ]
+     ],
+     "w": 1,
+     "geo": "usa",
+     "relief": false,
+     "kx": 0.8,
+     "pins": [
+      {
+       "ll": [
+        -71.06,
+        42.36
+       ],
+       "name": "Boston",
+       "sub": "Rampart · SEC Boston office",
+       "at": 0.2,
+       "red": true
+      },
+      {
+       "ll": [
+        -74.0,
+        40.71
+       ],
+       "name": "New York",
+       "sub": "Madoff",
+       "at": 0.4,
+       "side": "l"
+      }
+     ],
+     "routes": [
+      {
+       "pts": [
+        [
+         -71.06,
+         42.36
+        ],
+        [
+         -74.0,
+         40.71
+        ]
+       ],
+       "at": 0.5,
+       "d": 0.35
+      }
+     ],
+     "sfx": "whoosh"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c202",
+   "text": "Years later, he told Congress how long it took. It took me five minutes, he said. But I did about four hours of modeling.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "df_madoff_hrg@19",
+     "kb": [
+      [
+       1.5,
+       0.5,
+       0.218
+      ],
+      [
+       1.75,
+       0.5,
+       0.24
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.398,
+        0.217,
+        0.57,
+        0.234
+       ],
+       "at": 0.12,
+       "d": 0.15
+      },
+      {
+       "r": [
+        0.648,
+        0.217,
+        0.768,
+        0.234
+       ],
+       "at": 0.287,
+       "d": 0.15
+      },
+      {
+       "r": [
+        0.236,
+        0.23,
+        0.335,
+        0.247
+       ],
+       "at": 0.453,
+       "d": 0.15
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "House Financial Services Committee · hearing, Feb. 4, 2009"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c203",
+   "text": "In May two thousand, he took an eight-page complaint to the S E C's regional office in Boston. His conclusion was blunt. The entire fund, he wrote, is nothing more than a Ponzi scheme.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "df_madoff_m2000@1",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.35
+      ],
+      [
+       1.15,
+       0.5,
+       0.3
+      ]
+     ],
+     "hl": [],
+     "w": 1,
+     "sfx": "page",
+     "credit": "Markopolos submission, May 2000 · SEC OIG Exhibit 134"
+    },
+    {
+     "k": "doc",
+     "img": "df_madoff_oig@47",
+     "kb": [
+      [
+       1.5,
+       0.5,
+       0.244
+      ],
+      [
+       1.75,
+       0.5,
+       0.267
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.411,
+        0.246,
+        0.693,
+        0.267
+       ],
+       "at": 0.12,
+       "d": 0.45
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "SEC Office of Inspector General · Report OIG-509, Aug. 31, 2009"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c204",
+   "text": "His case was built on numbers. Madoff, he wrote, claimed to provide eighty percent of the market's return with only one third of the risk.",
+   "shots": [
+    {
+     "k": "quote",
+     "text": "Madoff claim[ed] to provide 80% of the market's return with only 1/3rd of the risk.",
+     "who": "Harry Markopolos · submission to the SEC, May 2000",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c205",
+   "text": "And Madoff's returns barely moved with the market. A fund trading big S and P stocks should rise and fall with the index. Markopolos expected a correlation of around fifty percent. He measured six.",
+   "shots": [
+    {
+     "k": "compare",
+     "head": "Correlation with the S&P 500",
+     "a": {
+      "l": "Expected for that strategy",
+      "v": 50,
+      "c": "grey",
+      "sub": "\"30 to 60 percent\""
+     },
+     "b": {
+      "l": "Madoff's returns",
+      "v": 6,
+      "c": "red"
+     },
+     "src": "SEC Inspector General, Report OIG-509, Aug. 2009 (Markopolos 2000 submission)",
+     "fmt": {
+      "post": "%"
+     },
+     "w": 1,
+     "sfx": "tick",
+     "verdict": "6% — \"OUTSIDE THE BOUNDS OF RATIONALITY\""
+    },
+    {
+     "k": "doc",
+     "img": "df_madoff_oig@82",
+     "kb": [
+      [
+       1.45,
+       0.5,
+       0.323
+      ],
+      [
+       1.7,
+       0.5,
+       0.345
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.594,
+        0.333,
+        0.777,
+        0.354
+       ],
+       "at": 0.12,
+       "d": 0.225
+      },
+      {
+       "r": [
+        0.395,
+        0.316,
+        0.5650000000000001,
+        0.337
+       ],
+       "at": 0.37,
+       "d": 0.225
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "SEC Office of Inspector General · Report OIG-509, Aug. 31, 2009"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c206",
+   "text": "He counted losing months too. Over the eighty-seven months he examined, Madoff reported only three down months. The market had twenty-six.",
+   "shots": [
+    {
+     "k": "bars",
+     "head": "Down months over the same 87 months",
+     "rows": [
+      {
+       "l": "S&P 500",
+       "v": 26,
+       "c": "grey"
+      },
+      {
+       "l": "Madoff, as reported",
+       "v": 3,
+       "c": "red",
+       "hi": true
+      }
+     ],
+     "src": "SEC Inspector General, Report OIG-509, Aug. 2009 (Markopolos 2000 submission)",
+     "fmt": {},
+     "w": 1.3,
+     "sfx": "tick"
+    },
+    {
+     "k": "doc",
+     "img": "df_madoff_oig@47",
+     "kb": [
+      [
+       1.5,
+       0.5,
+       0.526
+      ],
+      [
+       1.75,
+       0.5,
+       0.548
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.415,
+        0.528,
+        0.613,
+        0.549
+       ],
+       "at": 0.12,
+       "d": 0.45
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "SEC Office of Inspector General · Report OIG-509, Aug. 31, 2009"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c207",
+   "text": "And when Madoff did lose, he barely lost. His worst month in that stretch, Markopolos wrote in two thousand one, was minus one point four four percent. The market's worst was minus fourteen point five eight.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "df_madoff_nysefloor",
+     "kb": [
+      [
+       1.2,
+       0.6,
+       0.4
+      ],
+      [
+       1.34,
+       0.55,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "label": "Representative footage"
+    },
+    {
+     "k": "compare",
+     "head": "Worst single month",
+     "a": {
+      "l": "The market",
+      "v": 14.58,
+      "c": "grey",
+      "vt": "−14.58%"
+     },
+     "b": {
+      "l": "Madoff, as reported",
+      "v": 1.44,
+      "c": "red",
+      "vt": "−1.44%"
+     },
+     "src": "SEC Inspector General, Report OIG-509, Aug. 2009 (Markopolos 2001 submission)",
+     "fmt": {},
+     "w": 1,
+     "sfx": "tick",
+     "verdict": "10× SMALLER"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c208",
+   "text": "The Boston office sent his complaint to New York. New York decided not to investigate. In March two thousand one, the Inspector General later found, it made that decision one day after receiving it.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "df_madoff_oig@47",
+     "kb": [
+      [
+       1.5,
+       0.5,
+       0.668
+      ],
+      [
+       1.75,
+       0.5,
+       0.691
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.40499999999999997,
+        0.67,
+        0.515,
+        0.691
+       ],
+       "at": 0.12,
+       "d": 0.45
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "SEC Office of Inspector General · Report OIG-509, Aug. 31, 2009"
+    },
+    {
+     "k": "photo",
+     "img": "df_madoff_sechq",
+     "kb": [
+      [
+       1.2,
+       0.5,
+       0.45
+      ],
+      [
+       1.32,
+       0.55,
+       0.4
+      ]
+     ],
+     "w": 1,
+     "grade": "cool"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c209",
+   "text": "Markopolos kept going. In October two thousand five he gave the S E C a longer document, with a title nobody could miss.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "df_madoff_m2005@1",
+     "kb": [
+      [
+       1.25,
+       0.5,
+       0.22
+      ],
+      [
+       1.45,
+       0.5,
+       0.2
+      ]
+     ],
+     "hl": [],
+     "w": 1,
+     "sfx": "page",
+     "credit": "Markopolos submission, Nov. 2005 · SEC OIG Exhibit 268"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c210",
+   "text": "The World's Largest Hedge Fund is a Fraud. It listed about thirty red flags, and two possible explanations. Madoff was trading ahead of his own brokerage customers, which Markopolos called unlikely. Or it was a Ponzi scheme. That, he wrote, was highly likely.",
+   "shots": [
+    {
+     "k": "quote",
+     "text": "The World's Largest Hedge Fund is a Fraud",
+     "who": "Title of Harry Markopolos's submission to the SEC · Oct. 25, 2005, resubmitted Nov. 4, 2005",
+     "w": 1
+    },
+    {
+     "k": "doc",
+     "img": "df_madoff_oig@41",
+     "kb": [
+      [
+       1.45,
+       0.5,
+       0.454
+      ],
+      [
+       1.7,
+       0.5,
+       0.476
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.355,
+        0.438,
+        0.606,
+        0.459
+       ],
+       "at": 0.12,
+       "d": 0.225
+      },
+      {
+       "r": [
+        0.173,
+        0.473,
+        0.281,
+        0.493
+       ],
+       "at": 0.37,
+       "d": 0.225
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "SEC Office of Inspector General · Report OIG-509, Aug. 31, 2009"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c211",
+   "text": "One red flag was plain arithmetic. To protect that much money, Madoff would need huge numbers of index put options. Even at three billion dollars, Markopolos had estimated in two thousand, Madoff would be at least one third of all the open interest in those options.",
+   "shots": [
+    {
+     "k": "squares",
+     "head": "Index put options · open interest, 2000 estimate",
+     "items": [
+      {
+       "l": "Every other holder",
+       "v": 2,
+       "c": "grey",
+       "vt": "≈ 2/3"
+      },
+      {
+       "l": "Madoff alone, at only $3B",
+       "v": 1,
+       "vt": "≥ 1/3"
+      }
+     ],
+     "src": "SEC Inspector General, Report OIG-509, Aug. 2009 (Markopolos 2000 submission)",
+     "fmt": {},
+     "w": 1,
+     "sfx": "tick"
+    },
+    {
+     "k": "doc",
+     "img": "df_madoff_oig@82",
+     "kb": [
+      [
+       1.5,
+       0.5,
+       0.627
+      ],
+      [
+       1.75,
+       0.5,
+       0.649
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.27999999999999997,
+        0.629,
+        0.46900000000000003,
+        0.65
+       ],
+       "at": 0.12,
+       "d": 0.45
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "SEC Office of Inspector General · Report OIG-509, Aug. 31, 2009"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c212",
+   "text": "By two thousand five, he wrote, Madoff would have to hold more than one hundred percent of all the index put options in existence on the exchange. More than the entire market.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "df_madoff_oig@259",
+     "kb": [
+      [
+       1.45,
+       0.5,
+       0.607
+      ],
+      [
+       1.7,
+       0.5,
+       0.629
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.531,
+        0.6,
+        0.72,
+        0.621
+       ],
+       "at": 0.12,
+       "d": 0.225
+      },
+      {
+       "r": [
+        0.32,
+        0.617,
+        0.627,
+        0.638
+       ],
+       "at": 0.37,
+       "d": 0.225
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "SEC Office of Inspector General · Report OIG-509, Aug. 31, 2009"
+    },
+    {
+     "k": "type",
+     "lines": [
+      "MORE THAN 100%",
+      "OF THE WHOLE MARKET"
+     ],
+     "w": 1,
+     "sfx": "boom1_far"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c213",
+   "text": "Madoff's answer, passed on by investors, was that he traded these options privately, over the counter, with big banks. Markopolos did the sum. That would mean twenty to fifty billion dollars in index put options every month, through only two firms.",
+   "shots": [
+    {
+     "k": "flow",
+     "head": "The over-the-counter explanation · as Markopolos tested it",
+     "nodes": [
+      {
+       "id": "m",
+       "l": "Madoff",
+       "sub": "\"$30 billion\" fund",
+       "x": 0.0,
+       "y": 0.5,
+       "c": "amber",
+       "at": 0.0
+      },
+      {
+       "id": "o",
+       "l": "Private option trades",
+       "sub": "over the counter",
+       "x": 0.45,
+       "y": 0.5,
+       "at": 0.2
+      },
+      {
+       "id": "a",
+       "l": "Dealer one",
+       "x": 0.95,
+       "y": 0.22,
+       "c": "grey",
+       "at": 0.4
+      },
+      {
+       "id": "b",
+       "l": "Dealer two",
+       "x": 0.95,
+       "y": 0.78,
+       "c": "grey",
+       "at": 0.45
+      }
+     ],
+     "edges": [
+      {
+       "a": "m",
+       "b": "o",
+       "v": 6,
+       "l": "$20–50B a month",
+       "c": "red",
+       "at": 0.15,
+       "d": 0.25
+      },
+      {
+       "a": "o",
+       "b": "a",
+       "v": 3,
+       "at": 0.38
+      },
+      {
+       "a": "o",
+       "b": "b",
+       "v": 3,
+       "at": 0.43
+      }
+     ],
+     "src": "SEC Inspector General, Report OIG-509, Aug. 2009 (Markopolos 2005 submission)",
+     "w": 1.4,
+     "sfx": "whoosh"
+    },
+    {
+     "k": "doc",
+     "img": "df_madoff_oig@259",
+     "kb": [
+      [
+       1.5,
+       0.5,
+       0.788
+      ],
+      [
+       1.75,
+       0.5,
+       0.81
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.669,
+        0.793,
+        0.731,
+        0.8140000000000001
+       ],
+       "at": 0.12,
+       "d": 0.225
+      },
+      {
+       "r": [
+        0.32,
+        0.81,
+        0.369,
+        0.831
+       ],
+       "at": 0.37,
+       "d": 0.225
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "SEC Office of Inspector General · Report OIG-509, Aug. 31, 2009"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c214",
+   "text": "There was more. Madoff's statements showed him out of the market, entirely in cash, at the end of every year. And twelve percent average returns, with only seven losing months in fourteen and a half years, cannot possibly be achieved, Markopolos wrote, with that strategy.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "df_madoff_oig@258",
+     "kb": [
+      [
+       1.4,
+       0.5,
+       0.788
+      ],
+      [
+       1.6,
+       0.5,
+       0.81
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.425,
+        0.755,
+        0.68,
+        0.775
+       ],
+       "at": 0.12,
+       "d": 0.225
+      },
+      {
+       "r": [
+        0.647,
+        0.86,
+        0.705,
+        0.881
+       ],
+       "at": 0.37,
+       "d": 0.225
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "SEC Office of Inspector General · Report OIG-509, Aug. 31, 2009"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c215",
+   "text": "It was all in the S E C's hands by November two thousand five. Two months later, the S E C finally opened an investigation. What it chose to look at is the next part of the story.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "df_madoff_m2005@6",
+     "kb": [
+      [
+       1.2,
+       0.5,
+       0.25
+      ],
+      [
+       1.35,
+       0.5,
+       0.3
+      ]
+     ],
+     "hl": [],
+     "w": 1,
+     "sfx": "page",
+     "credit": "Markopolos submission, Nov. 2005 · SEC OIG Exhibit 268"
+    }
+   ],
+   "tail": 0.6
+  },
+  {
+   "t": "hold",
+   "id": "ch3",
+   "dur": 5.5,
+   "chapter": "Six Warnings",
+   "shots": [
+    {
+     "k": "card",
+     "kicker": "Chapter Three",
+     "title": "Six Warnings",
+     "sfx": [
+      {
+       "src": "boom_hit",
+       "vol": 0.5,
+       "at": 0.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c301",
+   "text": "In two thousand nine, after the collapse, the S E C's own Inspector General, David Kotz, went back through everything the agency had received. His report runs to hundreds of pages.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "df_madoff_oig@1",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.45
+      ],
+      [
+       1.18,
+       0.5,
+       0.35
+      ]
+     ],
+     "hl": [],
+     "w": 1,
+     "sfx": "page",
+     "credit": "SEC Office of Inspector General · Report OIG-509, Aug. 31, 2009"
+    },
+    {
+     "k": "photo",
+     "img": "df_madoff_sechq",
+     "kb": [
+      [
+       1.04,
+       0.3,
+       0.5
+      ],
+      [
+       1.15,
+       0.4,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "bw"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c302",
+   "text": "It found that between June nineteen ninety-two and December two thousand eight, the S E C received six substantive complaints raising significant red flags about Madoff's trading. Arguably eight.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "df_madoff_oig@41",
+     "kb": [
+      [
+       1.45,
+       0.5,
+       0.397
+      ],
+      [
+       1.7,
+       0.5,
+       0.419
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.435,
+        0.159,
+        0.466,
+        0.18
+       ],
+       "at": 0.12,
+       "d": 0.15
+      },
+      {
+       "r": [
+        0.181,
+        0.878,
+        0.208,
+        0.896
+       ],
+       "at": 0.287,
+       "d": 0.15
+      },
+      {
+       "r": [
+        0.477,
+        0.159,
+        0.837,
+        0.18
+       ],
+       "at": 0.453,
+       "d": 0.15
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "SEC Office of Inspector General · Report OIG-509, Aug. 31, 2009"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c303",
+   "text": "Here they are, in order, with what happened to each one.",
+   "shots": [
+    {
+     "k": "tx",
+     "head": "Complaints and tips received by the SEC, 1992–2008",
+     "cols": [
+      "Date",
+      "Source and claim",
+      "Outcome"
+     ],
+     "rows": [
+      [
+       "JUN 1992",
+       "Unregistered fund: \"100%\" safe returns",
+       "NOT VERIFIED"
+      ],
+      [
+       "MAY 2000",
+       "Markopolos: \"a Ponzi Scheme\"",
+       "NOT PURSUED"
+      ],
+      [
+       "MAR 2001",
+       "Markopolos: new analysis",
+       "REJECTED · 1 DAY"
+      ],
+      [
+       "MAY 2003",
+       "Hedge fund manager",
+       "EXAM · NOT VERIFIED"
+      ],
+      [
+       "APR 2004",
+       "Another firm's e-mails",
+       "EXAM · NOT VERIFIED"
+      ],
+      [
+       "OCT 2005",
+       "Markopolos: ~30 red flags",
+       "INVESTIGATED"
+      ],
+      [
+       "OCT 2005",
+       "Anonymous informant",
+       "NO REVIEW"
+      ],
+      [
+       "DEC 2006",
+       "\"Concerned citizen\"",
+       "ANSWER ACCEPTED"
+      ],
+      [
+       "MAR 2008",
+       "Same tip: \"two sets of records\"",
+       "REJECTED"
+      ]
+     ],
+     "src": "SEC Inspector General, Report OIG-509, Aug. 2009",
+     "w": 2.0,
+     "sfx": "tick",
+     "widths": [
+      0.7,
+      2,
+      1.3
+     ],
+     "hi": 8
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c304",
+   "text": "The first came in nineteen ninety-two, about an unregistered firm promising one hundred percent safe returns, which invested everything with Madoff. The S E C never checked his trades with an independent source. The Inspector General concluded there was an excellent chance the fraud could have been uncovered then.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "df_madoff_oig@43",
+     "kb": [
+      [
+       1.5,
+       0.5,
+       0.54
+      ],
+      [
+       1.75,
+       0.5,
+       0.562
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.383,
+        0.542,
+        0.521,
+        0.5630000000000001
+       ],
+       "at": 0.12,
+       "d": 0.45
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "SEC Office of Inspector General · Report OIG-509, Aug. 31, 2009"
+    },
+    {
+     "k": "type",
+     "lines": [
+      "JUNE 1992",
+      "THE FIRST CHANCE"
+     ],
+     "w": 1
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c305",
+   "text": "In two thousand three and two thousand four, two more warnings led to two examinations. Examiners caught Madoff in contradictions. But when his answers were implausible, the report says, they accepted them at face value.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "df_madoff_oig@43",
+     "kb": [
+      [
+       1.5,
+       0.5,
+       0.788
+      ],
+      [
+       1.75,
+       0.5,
+       0.81
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.228,
+        0.839,
+        0.453,
+        0.86
+       ],
+       "at": 0.12,
+       "d": 0.45
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "SEC Office of Inspector General · Report OIG-509, Aug. 31, 2009"
+    },
+    {
+     "k": "photo",
+     "img": "df_madoff_lipstick4",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.16,
+       0.5,
+       0.42
+      ]
+     ],
+     "w": 1,
+     "grade": "cool"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c306",
+   "text": "In October two thousand five, an anonymous informant wrote in. If my suspicions are true, the letter said, they are running a highly sophisticated scheme on a massive scale. That complaint, the Inspector General found, was never reviewed or analyzed.",
+   "shots": [
+    {
+     "k": "quote",
+     "text": "If my suspicions are true, then they are running a highly sophisticated scheme on a massive scale.",
+     "who": "Anonymous complaint to the SEC, October 2005 · quoted in SEC Inspector General, Report OIG-509, Aug. 2009",
+     "w": 1
+    },
+    {
+     "k": "doc",
+     "img": "df_madoff_oig@57",
+     "kb": [
+      [
+       1.5,
+       0.5,
+       0.227
+      ],
+      [
+       1.75,
+       0.5,
+       0.249
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.514,
+        0.229,
+        0.743,
+        0.25
+       ],
+       "at": 0.12,
+       "d": 0.45
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "SEC Office of Inspector General · Report OIG-509, Aug. 31, 2009"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c307",
+   "text": "The investigation opened in January two thousand six, after Markopolos's last big submission. Most of its effort, the report found, went into a narrower question. Whether Madoff should register as an investment adviser.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "df_madoff_oig@57",
+     "kb": [
+      [
+       1.5,
+       0.5,
+       0.384
+      ],
+      [
+       1.75,
+       0.5,
+       0.406
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.708,
+        0.386,
+        0.853,
+        0.406
+       ],
+       "at": 0.12,
+       "d": 0.45
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "SEC Office of Inspector General · Report OIG-509, Aug. 31, 2009"
+    },
+    {
+     "k": "timeline",
+     "items": [
+      [
+       "JAN 2006",
+       "investigation opened"
+      ],
+      [
+       "MAY 2006",
+       "Madoff testifies"
+      ],
+      [
+       "AUG 2006",
+       "he registers"
+      ],
+      [
+       "JAN 2008",
+       "case closed"
+      ]
+     ],
+     "focus": 0,
+     "w": 1
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c308",
+   "text": "In May two thousand six, Madoff testified under oath. He gave the staff his account number at the Depository Trust Company, the central clearinghouse where real trades would have to show up.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "df_madoff_oig@59",
+     "kb": [
+      [
+       1.25,
+       0.5,
+       0.45
+      ],
+      [
+       1.4,
+       0.5,
+       0.5
+      ]
+     ],
+     "hl": [],
+     "w": 1,
+     "sfx": "page",
+     "credit": "SEC Office of Inspector General · Report OIG-509, Aug. 31, 2009"
+    },
+    {
+     "k": "photo",
+     "img": "df_madoff_wallst",
+     "kb": [
+      [
+       1.15,
+       0.6,
+       0.5
+      ],
+      [
+       1.3,
+       0.6,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "bw"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c309",
+   "text": "He later told the Inspector General what he thought would happen next. I thought it was the end game, over. Monday morning they'll call D T C, and this will be over. And it never happened.",
+   "shots": [
+    {
+     "k": "quote",
+     "text": "I thought it was the end game, over. Monday morning they'll call DTC and this will be over . . . and it never happened.",
+     "who": "Bernard L. Madoff, interviewed by the SEC Inspector General, 2009",
+     "w": 1
+    },
+    {
+     "k": "doc",
+     "img": "df_madoff_oig@59",
+     "kb": [
+      [
+       1.5,
+       0.5,
+       0.524
+      ],
+      [
+       1.75,
+       0.5,
+       0.546
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.245,
+        0.525,
+        0.389,
+        0.546
+       ],
+       "at": 0.12,
+       "d": 0.45
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "SEC Office of Inspector General · Report OIG-509, Aug. 31, 2009"
+    }
+   ],
+   "tail": 0.5
+  },
+  {
+   "t": "vo",
+   "id": "c310",
+   "text": "The Inspector General made the comparison the staff never did. On January thirty-first, two thousand five, one feeder fund's statement alone showed about two and a half billion dollars of S and P one hundred stocks. Madoff's account at the clearinghouse held less than eighteen million dollars of them.",
+   "shots": [
+    {
+     "k": "compare",
+     "head": "S&P 100 stocks · January 31, 2005",
+     "a": {
+      "l": "On one feeder fund's statement",
+      "v": 2500000000.0,
+      "c": "amber"
+     },
+     "b": {
+      "l": "At the clearinghouse (DTC)",
+      "v": 18000000.0,
+      "c": "red",
+      "vt": "< $18M"
+     },
+     "src": "SEC Inspector General, Report OIG-509, Aug. 2009",
+     "fmt": {
+      "pre": "$",
+      "unit": "B"
+     },
+     "w": 1,
+     "sfx": "tick",
+     "verdict": "LESS THAN 1%"
+    },
+    {
+     "k": "doc",
+     "img": "df_madoff_oig@59",
+     "kb": [
+      [
+       1.5,
+       0.5,
+       0.779
+      ],
+      [
+       1.75,
+       0.5,
+       0.801
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.699,
+        0.772,
+        0.825,
+        0.793
+       ],
+       "at": 0.12,
+       "d": 0.225
+      },
+      {
+       "r": [
+        0.143,
+        0.789,
+        0.241,
+        0.81
+       ],
+       "at": 0.37,
+       "d": 0.225
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "SEC Office of Inspector General · Report OIG-509, Aug. 31, 2009"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c311",
+   "text": "In other words, less than one cent of real stock for every dollar on that one statement. It was the same in May two thousand six, and again that August.",
+   "shots": [
+    {
+     "k": "dots",
+     "head": "What the clearinghouse held, per $100 on that statement",
+     "n": 100,
+     "k_": 1,
+     "label": "Under $18M vs. ≈$2.5B in Jan. 2005; under $24M in May 2006; under $28M in Aug. 2006.",
+     "src": "SEC Inspector General, Report OIG-509, Aug. 2009",
+     "w": 1,
+     "sfx": "tick",
+     "big": "< 1¢ per $1",
+     "cols": 10,
+     "cell": 44,
+     "c": "red"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c312",
+   "text": "After the collapse, the report noted, confirming that the trades did not exist took a few days, and a phone call to the clearinghouse.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "df_madoff_oig@60",
+     "kb": [
+      [
+       1.5,
+       0.5,
+       0.188
+      ],
+      [
+       1.75,
+       0.5,
+       0.21
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.737,
+        0.176,
+        0.829,
+        0.197
+       ],
+       "at": 0.12,
+       "d": 0.45
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "SEC Office of Inspector General · Report OIG-509, Aug. 31, 2009"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c313",
+   "text": "Instead, the investigation went quiet. Madoff registered as an adviser in August two thousand six, and the case was effectively over. It sat inactive for about eighteen months, and was formally closed in January two thousand eight.",
+   "shots": [
+    {
+     "k": "counter",
+     "to": 18,
+     "from": 0,
+     "label": "months the investigation sat inactive before it was closed, January 2008",
+     "src": "SEC Inspector General, Report OIG-509, Aug. 2009",
+     "fmt": {},
+     "w": 1,
+     "sfx": "tick",
+     "kicker": "Months",
+     "c": "red"
+    },
+    {
+     "k": "timeline",
+     "items": [
+      [
+       "JAN 2006",
+       "investigation opened"
+      ],
+      [
+       "MAY 2006",
+       "Madoff testifies"
+      ],
+      [
+       "AUG 2006",
+       "he registers"
+      ],
+      [
+       "JAN 2008",
+       "case closed"
+      ]
+     ],
+     "focus": 3,
+     "w": 1
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c314",
+   "text": "In December two thousand six, a concerned citizen wrote that a wealthy, long-time investor's assets had been mixed with Madoff's own. The staff asked Madoff's lawyer, and accepted the answer that Madoff had never managed that investor's money. This turned out to be false.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "df_madoff_oig@61",
+     "kb": [
+      [
+       1.5,
+       0.5,
+       0.188
+      ],
+      [
+       1.75,
+       0.5,
+       0.21
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.254,
+        0.124,
+        0.467,
+        0.145
+       ],
+       "at": 0.12,
+       "d": 0.45
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "SEC Office of Inspector General · Report OIG-509, Aug. 31, 2009"
+    },
+    {
+     "k": "photo",
+     "img": "df_madoff_nycnight",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.15,
+       0.55,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "night"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c315",
+   "text": "In March two thousand eight, the same source wrote again. Mister Bernard Madoff keeps two sets of records. The reply from the enforcement staff: we will not be pursuing the allegations in it.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "df_madoff_oig@61",
+     "kb": [
+      [
+       1.4,
+       0.5,
+       0.567
+      ],
+      [
+       1.6,
+       0.5,
+       0.589
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.261,
+        0.525,
+        0.494,
+        0.546
+       ],
+       "at": 0.12,
+       "d": 0.225
+      },
+      {
+       "r": [
+        0.237,
+        0.612,
+        0.521,
+        0.633
+       ],
+       "at": 0.37,
+       "d": 0.225
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "SEC Office of Inspector General · Report OIG-509, Aug. 31, 2009"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c316",
+   "text": "The Inspector General added a footnote. The allegation that Madoff kept two sets of records also turned out to be true.",
+   "shots": [
+    {
+     "k": "quote",
+     "text": "The allegation that Madoff kept two sets of records also turned out to be true.",
+     "who": "SEC Inspector General · Report OIG-509, footnote 14",
+     "w": 1
+    }
+   ],
+   "tail": 0.5
+  },
+  {
+   "t": "vo",
+   "id": "c317",
+   "text": "Markopolos's own estimate of the fraud kept growing. Three to seven billion dollars in two thousand. Twelve to twenty billion in two thousand one. Thirty billion in two thousand five. By the time he testified to Congress, fifty.",
+   "shots": [
+    {
+     "k": "cols",
+     "head": "Markopolos's estimate of the fraud's size, by year (upper figure)",
+     "items": [
+      [
+       "2000",
+       7,
+       "grey",
+       "$3–7B"
+      ],
+      [
+       "2001",
+       20,
+       "grey",
+       "$12–20B"
+      ],
+      [
+       "2005",
+       30,
+       "amber",
+       "$30B"
+      ],
+      [
+       "2009",
+       50,
+       "red",
+       "$50B"
+      ]
+     ],
+     "src": "House Financial Services hearing, Feb. 4, 2009",
+     "fmt": {
+      "pre": "$",
+      "unit": "B"
+     },
+     "w": 1,
+     "sfx": "tick",
+     "hiFrom": 3
+    },
+    {
+     "k": "doc",
+     "img": "df_madoff_hrg@11",
+     "kb": [
+      [
+       1.4,
+       0.5,
+       0.756
+      ],
+      [
+       1.6,
+       0.5,
+       0.778
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.611,
+        0.696,
+        0.764,
+        0.713
+       ],
+       "at": 0.12,
+       "d": 0.225
+      },
+      {
+       "r": [
+        0.236,
+        0.823,
+        0.399,
+        0.839
+       ],
+       "at": 0.37,
+       "d": 0.225
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "House Financial Services Committee · hearing, Feb. 4, 2009"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c318",
+   "text": "In June two thousand seven he sent one more e-mail. When Madoff finally does blow up, he wrote, it's going to be spectacular.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "df_madoff_oig@61",
+     "kb": [
+      [
+       1.5,
+       0.5,
+       0.332
+      ],
+      [
+       1.75,
+       0.5,
+       0.354
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.152,
+        0.333,
+        0.436,
+        0.354
+       ],
+       "at": 0.12,
+       "d": 0.45
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "SEC Office of Inspector General · Report OIG-509, Aug. 31, 2009"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c319",
+   "text": "Three examinations. Two investigations. Not once did the S E C verify Madoff's trading with an independent third party. In the end, it was not a regulator that brought him down. It was the market.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "df_madoff_oig@41",
+     "kb": [
+      [
+       1.5,
+       0.5,
+       0.188
+      ],
+      [
+       1.75,
+       0.5,
+       0.21
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.5619999999999999,
+        0.107,
+        0.786,
+        0.128
+       ],
+       "at": 0.12,
+       "d": 0.45
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "SEC Office of Inspector General · Report OIG-509, Aug. 31, 2009"
+    },
+    {
+     "k": "photo",
+     "img": "df_madoff_nyse08",
+     "kb": [
+      [
+       1.15,
+       0.5,
+       0.5
+      ],
+      [
+       1.28,
+       0.45,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "bw"
+    }
+   ],
+   "tail": 0.6
+  },
+  {
+   "t": "hold",
+   "id": "ch4",
+   "dur": 5.5,
+   "chapter": "The 703 Account",
+   "shots": [
+    {
+     "k": "card",
+     "kicker": "Chapter Four",
+     "title": "The 703 Account",
+     "sfx": [
+      {
+       "src": "boom_hit",
+       "vol": 0.5,
+       "at": 0.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c401",
+   "text": "In two thousand eight, the stock market did what Madoff's returns never did. The S and P five hundred fell thirty-seven percent, its worst year since nineteen thirty-one.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "df_madoff_nysefloor",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.18,
+       0.5,
+       0.42
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "label": "Representative footage"
+    },
+    {
+     "k": "type",
+     "lines": [
+      "2008",
+      "S&P 500  −36.55%"
+     ],
+     "w": 1,
+     "sfx": "boom1_far"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c402",
+   "text": "Investors who needed cash asked for it from the places that looked safest. In the first week of December alone, Madoff's clients asked to withdraw about seven billion dollars.",
+   "shots": [
+    {
+     "k": "counter",
+     "to": 7000000000.0,
+     "from": 0,
+     "label": "in redemption requests from Madoff clients, first week of December 2008",
+     "src": "SEC v. Madoff, complaint, Dec. 11, 2008",
+     "fmt": {
+      "pre": "$",
+      "unit": "B"
+     },
+     "w": 1,
+     "sfx": "tick",
+     "kicker": "One week",
+     "c": "red"
+    },
+    {
+     "k": "doc",
+     "img": "df_madoff_seccomp@5",
+     "kb": [
+      [
+       1.5,
+       0.5,
+       0.38
+      ],
+      [
+       1.75,
+       0.5,
+       0.402
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.539,
+        0.38,
+        0.623,
+        0.404
+       ],
+       "at": 0.12,
+       "d": 0.45
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "SEC v. Madoff · complaint, Dec. 11, 2008"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c403",
+   "text": "To see why that broke him, follow the account where the money really went. Number one four zero, zero eight one seven zero three, at JPMorgan Chase and the banks that became it. Prosecutors called it the seven-oh-three account.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "df_madoff_dpa@23",
+     "kb": [
+      [
+       1.35,
+       0.5,
+       0.788
+      ],
+      [
+       1.6,
+       0.5,
+       0.81
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.235,
+        0.79,
+        0.96,
+        0.806
+       ],
+       "at": 0.12,
+       "d": 0.225
+      },
+      {
+       "r": [
+        0.235,
+        0.808,
+        0.96,
+        0.825
+       ],
+       "at": 0.37,
+       "d": 0.225
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "U.S. v. JPMorgan Chase Bank · DPA and Statement of Facts, Jan. 2014"
+    },
+    {
+     "k": "photo",
+     "img": "df_madoff_270park",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.16,
+       0.5,
+       0.4
+      ]
+     ],
+     "w": 1,
+     "loc": "JPMorgan Chase headquarters · 270 Park Avenue, 2010s"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c404",
+   "text": "From about nineteen eighty-six until his arrest, the seven-oh-three account took in about one hundred and fifty billion dollars, almost all of it from Madoff's investors. None of it was used to buy stocks, bonds or options. None of it went to other brokers to trade.",
+   "shots": [
+    {
+     "k": "flow",
+     "head": "The 703 Account · JPMorgan Chase, c. 1986 – Dec. 2008",
+     "nodes": [
+      {
+       "id": "i",
+       "l": "Madoff investors",
+       "sub": "deposits",
+       "x": 0.0,
+       "y": 0.5,
+       "at": 0.0
+      },
+      {
+       "id": "a",
+       "l": "The 703 Account",
+       "sub": "no. 140-081703",
+       "x": 0.38,
+       "y": 0.5,
+       "c": "amber",
+       "at": 0.12
+      },
+      {
+       "id": "o",
+       "l": "Other investors",
+       "sub": "withdrawals · \"profits\"",
+       "x": 0.85,
+       "y": 0.2,
+       "c": "red",
+       "at": 0.4
+      },
+      {
+       "id": "t",
+       "l": "Stocks · bonds · options",
+       "sub": "none bought",
+       "x": 0.85,
+       "y": 0.82,
+       "c": "grey",
+       "at": 0.6
+      }
+     ],
+     "edges": [
+      {
+       "a": "i",
+       "b": "a",
+       "v": 9,
+       "l": "≈ $150 billion in",
+       "at": 0.06,
+       "d": 0.25
+      },
+      {
+       "a": "a",
+       "b": "o",
+       "v": 8,
+       "l": "paid back out",
+       "c": "red",
+       "at": 0.35,
+       "d": 0.25
+      },
+      {
+       "a": "a",
+       "b": "t",
+       "v": 0.5,
+       "l": "$0",
+       "c": "grey",
+       "at": 0.6
+      }
+     ],
+     "src": "U.S. v. JPMorgan Chase Bank, Statement of Facts, Jan. 2014",
+     "w": 1.7,
+     "sfx": "whoosh"
+    },
+    {
+     "k": "doc",
+     "img": "df_madoff_dpa@23",
+     "kb": [
+      [
+       1.35,
+       0.5,
+       0.788
+      ],
+      [
+       1.6,
+       0.5,
+       0.81
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.235,
+        0.92,
+        0.96,
+        0.937
+       ],
+       "at": 0.12,
+       "d": 0.225
+      },
+      {
+       "r": [
+        0.235,
+        0.938,
+        0.96,
+        0.955
+       ],
+       "at": 0.37,
+       "d": 0.225
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "U.S. v. JPMorgan Chase Bank · DPA and Statement of Facts, Jan. 2014"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c405",
+   "text": "That is the whole machine. A Ponzi scheme pays old investors with new investors' money. It survives only as long as more comes in than goes out.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "df_madoff_lipstick_top",
+     "kb": [
+      [
+       1.15,
+       0.5,
+       0.35
+      ],
+      [
+       1.3,
+       0.5,
+       0.3
+      ]
+     ],
+     "w": 1,
+     "grade": "night"
+    },
+    {
+     "k": "type",
+     "lines": [
+      "MONEY IN  >  MONEY OUT",
+      "OR IT ENDS"
+     ],
+     "w": 1
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c406",
+   "text": "For years, more came in. The balance passed one billion dollars around two thousand five. In August two thousand eight it peaked at about five point six billion. Then the withdrawals began. By the day of his arrest, about two hundred and thirty-four million dollars were left.",
+   "shots": [
+    {
+     "k": "line",
+     "head": "703 Account balance (approximate)",
+     "series": [
+      {
+       "name": "703 Account",
+       "pts": [
+        [
+         2005,
+         1000000000.0
+        ],
+        [
+         2007,
+         3000000000.0
+        ],
+        [
+         2008.6,
+         5600000000.0
+        ],
+        [
+         2008.94,
+         234000000.0
+        ]
+       ],
+       "c": "amber",
+       "area": true
+      }
+     ],
+     "src": "U.S. v. JPMorgan Chase Bank, Statement of Facts, Jan. 2014",
+     "fmt": {
+      "pre": "$",
+      "unit": "B"
+     },
+     "w": 1.5,
+     "sfx": "whoosh",
+     "ymin": 0,
+     "ymax": 6500000000.0,
+     "xticks": [
+      2005,
+      2006,
+      2007,
+      2008
+     ],
+     "marks": [
+      {
+       "x": 2008.6,
+       "text": "Aug. 2008 · peak ≈ $5.6B",
+       "c": "amber",
+       "left": true
+      },
+      {
+       "x": 2008.94,
+       "text": "Dec. 11 · ≈ $234M",
+       "c": "red"
+      }
+     ],
+     "sub": "2005: \"well more than $1 billion\" · 2007 point interpolated"
+    },
+    {
+     "k": "doc",
+     "img": "df_madoff_dpa@24",
+     "kb": [
+      [
+       1.35,
+       0.5,
+       0.203
+      ],
+      [
+       1.6,
+       0.5,
+       0.225
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.18,
+        0.19,
+        0.88,
+        0.207
+       ],
+       "at": 0.12,
+       "d": 0.225
+      },
+      {
+       "r": [
+        0.18,
+        0.222,
+        0.6,
+        0.24
+       ],
+       "at": 0.37,
+       "d": 0.225
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "U.S. v. JPMorgan Chase Bank · DPA and Statement of Facts, Jan. 2014"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c407",
+   "text": "Side by side, the scale is almost absurd. A hundred and fifty billion through the account. Sixty-four point eight billion on the statements. Five point six billion at the very top. And two hundred and thirty-four million at the end.",
+   "shots": [
+    {
+     "k": "squares",
+     "head": "The 703 Account vs. the statements",
+     "items": [
+      {
+       "l": "Through the account, 1986–2008",
+       "v": 150000000000.0,
+       "c": "grey",
+       "vt": "≈ $150B"
+      },
+      {
+       "l": "On client statements, Nov. 2008",
+       "v": 64800000000.0,
+       "c": "grey",
+       "vt": "$64.8B"
+      },
+      {
+       "l": "Peak balance, Aug. 2008",
+       "v": 5600000000.0,
+       "c": "amber",
+       "vt": "≈ $5.6B"
+      },
+      {
+       "l": "Left at arrest",
+       "v": 234000000.0,
+       "c": "red",
+       "vt": "≈ $234M"
+      }
+     ],
+     "src": "U.S. v. JPMorgan Chase Bank, Statement of Facts, Jan. 2014 · U.S. v. Madoff, Criminal Information, Mar. 2009",
+     "fmt": {
+      "pre": "$",
+      "unit": "B"
+     },
+     "w": 1.4,
+     "sfx": "tick"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c408",
+   "text": "JPMorgan later admitted, in a statement of facts, that from the late nineteen nineties people in different parts of the bank had raised questions about Madoff. None of those concerns reached the anti-money-laundering staff in the United States who covered his accounts. The bank filed no suspicious activity report in the U.S. until after his arrest.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "df_madoff_dpa@24",
+     "kb": [
+      [
+       1.3,
+       0.5,
+       0.292
+      ],
+      [
+       1.5,
+       0.5,
+       0.315
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.18,
+        0.268,
+        0.88,
+        0.285
+       ],
+       "at": 0.12,
+       "d": 0.225
+      },
+      {
+       "r": [
+        0.18,
+        0.305,
+        0.88,
+        0.36
+       ],
+       "at": 0.37,
+       "d": 0.225
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "U.S. v. JPMorgan Chase Bank · DPA and Statement of Facts, Jan. 2014"
+    },
+    {
+     "k": "photo",
+     "img": "df_madoff_270park",
+     "kb": [
+      [
+       1.2,
+       0.5,
+       0.35
+      ],
+      [
+       1.32,
+       0.5,
+       0.3
+      ]
+     ],
+     "w": 1,
+     "grade": "bw"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c409",
+   "text": "By early December, the withdrawals could not be met. On December ninth, Madoff told a senior employee he wanted to pay the year's bonuses early. The next day, at his apartment, he told two senior employees the truth.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "df_madoff_seccomp@5",
+     "kb": [
+      [
+       1.5,
+       0.5,
+       0.624
+      ],
+      [
+       1.75,
+       0.5,
+       0.646
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.265,
+        0.589,
+        0.337,
+        0.614
+       ],
+       "at": 0.12,
+       "d": 0.15
+      },
+      {
+       "r": [
+        0.187,
+        0.624,
+        0.259,
+        0.649
+       ],
+       "at": 0.287,
+       "d": 0.15
+      },
+      {
+       "r": [
+        0.225,
+        0.659,
+        0.3,
+        0.683
+       ],
+       "at": 0.453,
+       "d": 0.15
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "SEC v. Madoff · complaint, Dec. 11, 2008"
+    },
+    {
+     "k": "photo",
+     "img": "df_madoff_nycnight2",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.16,
+       0.45,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "night"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c410",
+   "text": "He said he had about two to three hundred million dollars left, and planned to pay it to selected employees, family and friends, before turning himself in in about a week. The two employees, his lawyer later told the court, were his sons.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "df_madoff_complaint@4",
+     "kb": [
+      [
+       1.45,
+       0.5,
+       0.394
+      ],
+      [
+       1.7,
+       0.5,
+       0.416
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.442,
+        0.386,
+        0.637,
+        0.409
+       ],
+       "at": 0.12,
+       "d": 0.225
+      },
+      {
+       "r": [
+        0.666,
+        0.402,
+        0.885,
+        0.426
+       ],
+       "at": 0.37,
+       "d": 0.225
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "U.S. v. Madoff · criminal complaint, Dec. 11, 2008"
+    },
+    {
+     "k": "photo",
+     "img": "df_madoff_housearrest",
+     "kb": [
+      [
+       1.15,
+       0.5,
+       0.45
+      ],
+      [
+       1.28,
+       0.5,
+       0.4
+      ]
+     ],
+     "w": 1,
+     "grade": "night"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c411",
+   "text": "On December eleventh, the FBI was at his door. That day he was arrested and charged with securities fraud. The S E C filed its own emergency case the same day.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "df_madoff_arrestpr@1",
+     "kb": [
+      [
+       1.1,
+       0.5,
+       0.3
+      ],
+      [
+       1.25,
+       0.5,
+       0.28
+      ]
+     ],
+     "hl": [],
+     "w": 1,
+     "sfx": "page",
+     "credit": "U.S. Attorney SDNY · Dec. 11, 2008"
+    },
+    {
+     "k": "doc",
+     "img": "df_madoff_seccomp@1",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.35
+      ],
+      [
+       1.2,
+       0.5,
+       0.3
+      ]
+     ],
+     "hl": [],
+     "w": 1,
+     "sfx": "page",
+     "credit": "SEC v. Madoff · complaint, Dec. 11, 2008"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c412",
+   "text": "Three months later, on March twelfth, two thousand nine, he pleaded guilty to all eleven counts against him. There was no plea agreement.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "df_madoff_info@1",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.3
+      ],
+      [
+       1.2,
+       0.5,
+       0.28
+      ]
+     ],
+     "hl": [],
+     "w": 1,
+     "sfx": "page",
+     "credit": "U.S. v. Madoff · Criminal Information, Mar. 10, 2009"
+    },
+    {
+     "k": "photo",
+     "img": "df_madoff_court1",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.16,
+       0.5,
+       0.42
+      ]
+     ],
+     "w": 1,
+     "loc": "Daniel Patrick Moynihan U.S. Courthouse · Manhattan"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c413",
+   "text": "In court he read a statement. For many years, he said, up until my arrest, I operated a Ponzi scheme. He said he knew what he was doing was wrong. Indeed criminal.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "df_madoff_plea@23",
+     "kb": [
+      [
+       1.45,
+       0.5,
+       0.651
+      ],
+      [
+       1.7,
+       0.5,
+       0.673
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.408,
+        0.553,
+        0.708,
+        0.577
+       ],
+       "at": 0.12,
+       "d": 0.225
+      },
+      {
+       "r": [
+        0.46699999999999997,
+        0.75,
+        0.651,
+        0.774
+       ],
+       "at": 0.37,
+       "d": 0.225
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "U.S. v. Madoff · plea transcript, Mar. 12, 2009"
+    },
+    {
+     "k": "map",
+     "cam": [
+      [
+       -74.0,
+       40.725,
+       3000
+      ],
+      [
+       -74.001,
+       40.716,
+       6000
+      ]
+     ],
+     "w": 1,
+     "geo": "world",
+     "relief": false,
+     "kx": 0.8,
+     "pins": [
+      {
+       "ll": [
+        -74.001,
+        40.714
+       ],
+       "name": "500 Pearl Street",
+       "sub": "U.S. District Court",
+       "at": 0.25,
+       "red": true
+      }
+     ],
+     "sfx": "whoosh"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c414",
+   "text": "I never invested these funds, he said. Instead, those funds were deposited in a bank account at Chase Manhattan Bank. The seven-oh-three account.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "df_madoff_plea@24",
+     "kb": [
+      [
+       1.45,
+       0.5,
+       0.661
+      ],
+      [
+       1.7,
+       0.5,
+       0.683
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.595,
+        0.585,
+        0.928,
+        0.609
+       ],
+       "at": 0.12,
+       "d": 0.15
+      },
+      {
+       "r": [
+        0.606,
+        0.65,
+        0.85,
+        0.675
+       ],
+       "at": 0.287,
+       "d": 0.15
+      },
+      {
+       "r": [
+        0.263,
+        0.748,
+        0.507,
+        0.773
+       ],
+       "at": 0.453,
+       "d": 0.15
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "U.S. v. Madoff · plea transcript, Mar. 12, 2009"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c415",
+   "text": "He said the fraud began in the early nineteen nineties. Prosecutors said it began at least as early as the nineteen eighties. We do not agree with all the assertions made by Mister Madoff today, the acting U.S. Attorney said.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "df_madoff_plea@25",
+     "kb": [
+      [
+       1.5,
+       0.5,
+       0.488
+      ],
+      [
+       1.75,
+       0.5,
+       0.51
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.184,
+        0.488,
+        0.323,
+        0.512
+       ],
+       "at": 0.12,
+       "d": 0.45
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "U.S. v. Madoff · plea transcript, Mar. 12, 2009"
+    },
+    {
+     "k": "doc",
+     "img": "df_madoff_pleapr@2",
+     "kb": [
+      [
+       1.45,
+       0.5,
+       0.354
+      ],
+      [
+       1.7,
+       0.5,
+       0.377
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.772,
+        0.349,
+        0.875,
+        0.368
+       ],
+       "at": 0.12,
+       "d": 0.225
+      },
+      {
+       "r": [
+        0.11399999999999999,
+        0.365,
+        0.463,
+        0.384
+       ],
+       "at": 0.37,
+       "d": 0.225
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "U.S. Attorney SDNY · Mar. 12, 2009"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c416",
+   "text": "He was taken to jail that afternoon.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "df_madoff_mug",
+     "kb": [
+      [
+       1.02,
+       0.5,
+       0.45
+      ],
+      [
+       1.1,
+       0.5,
+       0.4
+      ]
+     ],
+     "w": 1,
+     "grade": "bw",
+     "credit": "U.S. Department of Justice · 2009"
+    }
+   ],
+   "tail": 0.6
+  },
+  {
+   "t": "vo",
+   "id": "c417",
+   "text": "On June twenty-ninth, two thousand nine, Judge Denny Chin sentenced him to one hundred and fifty years in prison, the maximum the law allowed. The judge called the fraud extraordinarily evil.",
+   "shots": [
+    {
+     "k": "counter",
+     "to": 150,
+     "from": 0,
+     "label": "years in prison · the statutory maximum",
+     "src": "U.S. Attorney SDNY, June 29, 2009",
+     "fmt": {},
+     "w": 1,
+     "sfx": "tick",
+     "kicker": "Sentence · June 29, 2009",
+     "c": "red"
+    },
+    {
+     "k": "doc",
+     "img": "df_madoff_sentpr@1",
+     "kb": [
+      [
+       1.5,
+       0.5,
+       0.613
+      ],
+      [
+       1.75,
+       0.5,
+       0.635
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.349,
+        0.616,
+        0.592,
+        0.635
+       ],
+       "at": 0.12,
+       "d": 0.45
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "U.S. Attorney SDNY · June 29, 2009"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c418",
+   "text": "He was also ordered to forfeit one hundred and seventy point eight billion dollars. A legal measure of the money involved in his crimes, not a sum anyone expected to collect.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "df_madoff_sentpr@1",
+     "kb": [
+      [
+       1.5,
+       0.5,
+       0.776
+      ],
+      [
+       1.75,
+       0.5,
+       0.798
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.372,
+        0.778,
+        0.569,
+        0.797
+       ],
+       "at": 0.12,
+       "d": 0.45
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "U.S. Attorney SDNY · June 29, 2009"
+    },
+    {
+     "k": "photo",
+     "img": "df_madoff_court2",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.16,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "cool"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c419",
+   "text": "Sixty-five billion on paper. A hundred and seventy billion forfeited. Fifty billion, by Madoff's own guess. So how much did his victims actually lose?",
+   "shots": [
+    {
+     "k": "black",
+     "w": 1
+    },
+    {
+     "k": "type",
+     "lines": [
+      "$64.8B · $170.8B · $50B",
+      "WHICH NUMBER IS REAL?"
+     ],
+     "w": 1
+    }
+   ],
+   "tail": 0.8
+  },
+  {
+   "t": "hold",
+   "id": "ch5",
+   "dur": 5.5,
+   "chapter": "The Real Number",
+   "shots": [
+    {
+     "k": "card",
+     "kicker": "Chapter Five",
+     "title": "The Real Number",
+     "sfx": [
+      {
+       "src": "boom_hit",
+       "vol": 0.5,
+       "at": 0.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c501",
+   "text": "There are at least five official numbers for the Madoff fraud. They measure very different things.",
+   "shots": [
+    {
+     "k": "bars",
+     "head": "Five official numbers for one fraud",
+     "rows": [
+      {
+       "l": "Forfeiture judgment, June 2009",
+       "v": 170.8,
+       "c": "grey",
+       "vt": "$170.8B"
+      },
+      {
+       "l": "Client statements, Nov. 2008",
+       "v": 64.8,
+       "c": "grey",
+       "vt": "$64.8B"
+      },
+      {
+       "l": "Madoff's own estimate, Dec. 2008",
+       "v": 50,
+       "c": "grey",
+       "vt": "≈ $50B"
+      },
+      {
+       "l": "Principal lost · approved claims",
+       "v": 17.5,
+       "c": "red",
+       "hi": true,
+       "vt": "≈ $17.5B"
+      },
+      {
+       "l": "Government's \"conservative\" loss estimate, 2009",
+       "v": 13,
+       "c": "grey",
+       "vt": "≈ $13B"
+      }
+     ],
+     "src": "U.S. Attorney SDNY, June 29, 2009 · U.S. v. Madoff, Criminal Information, Mar. 2009 · SEC v. Madoff, complaint, Dec. 11, 2008 · SIPC",
+     "fmt": {},
+     "w": 1.5,
+     "sfx": "tick"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c502",
+   "text": "The statements were mostly invented profit. The number that matters to victims is principal. The cash they put in, minus what they took out. For customers with approved claims, the trustee and the Securities Investor Protection Corporation put that at about seventeen point five billion dollars.",
+   "shots": [
+    {
+     "k": "compare",
+     "head": "On paper vs. principal actually lost",
+     "a": {
+      "l": "Client statements",
+      "v": 64800000000.0,
+      "c": "grey"
+     },
+     "b": {
+      "l": "Principal lost (approved claims)",
+      "v": 17500000000.0,
+      "c": "red"
+     },
+     "src": "U.S. v. Madoff, Criminal Information, Mar. 2009 · SIPC / trustee filings",
+     "fmt": {
+      "pre": "$",
+      "unit": "B"
+     },
+     "w": 1,
+     "sfx": "tick",
+     "verdict": "≈ 27%"
+    },
+    {
+     "k": "photo",
+     "img": "df_madoff_lipstick4",
+     "kb": [
+      [
+       1.15,
+       0.5,
+       0.4
+      ],
+      [
+       1.28,
+       0.5,
+       0.35
+      ]
+     ],
+     "w": 1,
+     "grade": "night"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c503",
+   "text": "That cash-in, cash-out rule was fought over all the way to the appeals courts, and it held. Investors who had withdrawn more than they ever put in had no claim at all. Some were sued to give the difference back.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "df_madoff_court2",
+     "kb": [
+      [
+       1.18,
+       0.5,
+       0.4
+      ],
+      [
+       1.3,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "bw"
+    },
+    {
+     "k": "type",
+     "lines": [
+      "NET EQUITY",
+      "CASH IN − CASH OUT"
+     ],
+     "w": 1
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c504",
+   "text": "Even the smaller number puts Madoff in a class of his own. Allen Stanford's Ponzi scheme was about seven billion dollars. Tom Petters, three point seven billion. Scott Rothstein, one point two billion. All three were convicted.",
+   "shots": [
+    {
+     "k": "bars",
+     "head": "Largest U.S. Ponzi schemes, by losses or size cited by prosecutors",
+     "rows": [
+      {
+       "l": "Bernard Madoff · principal lost",
+       "v": 17.5,
+       "hi": true,
+       "vt": "≈ $17.5B"
+      },
+      {
+       "l": "R. Allen Stanford · 110 years",
+       "v": 7,
+       "c": "grey",
+       "vt": "$7B"
+      },
+      {
+       "l": "Tom Petters · 50 years",
+       "v": 3.7,
+       "c": "grey",
+       "vt": "$3.7B"
+      },
+      {
+       "l": "Scott Rothstein · 50 years",
+       "v": 1.2,
+       "c": "grey",
+       "vt": "$1.2B"
+      }
+     ],
+     "src": "SIPC · U.S. Dept. of Justice · FBI",
+     "fmt": {},
+     "w": 1.3,
+     "sfx": "tick"
+    },
+    {
+     "k": "photo",
+     "img": "df_madoff_court1",
+     "kb": [
+      [
+       1.15,
+       0.5,
+       0.4
+      ],
+      [
+       1.28,
+       0.55,
+       0.35
+      ]
+     ],
+     "w": 1,
+     "grade": "cool"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c505",
+   "text": "Since December two thousand eight, a court-appointed trustee, Irving Picard, has been trying to get the money back. From feeder funds, from banks, and from investors who took out fictitious profits. As of November twenty twenty-six, he reports fifteen point five billion dollars recovered or agreed.",
+   "shots": [
+    {
+     "k": "counter",
+     "to": 15511000000.0,
+     "from": 0,
+     "label": "recovered or agreed by the SIPA trustee for Madoff's customers",
+     "src": "SIPA Trustee Irving H. Picard, madofftrustee.com (Nov. 24, 2026)",
+     "fmt": {
+      "pre": "$",
+      "unit": "B"
+     },
+     "w": 1,
+     "sfx": "tick",
+     "kicker": "Recovered · Nov. 2026",
+     "c": "amber"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c506",
+   "text": "The biggest single recovery was five billion dollars from the estate of one investor, Jeffry Picower, in two thousand eleven, with another two point two billion forfeited to the government. Then came the Tremont funds, Kingate, Thema, JPMorgan, and Herald and Primeo.",
+   "shots": [
+    {
+     "k": "bars",
+     "head": "Largest recoveries by the Madoff trustee",
+     "rows": [
+      {
+       "l": "Picower estate · 2011",
+       "v": 5000,
+       "hi": true,
+       "vt": "$5.0B"
+      },
+      {
+       "l": "Tremont · 2011",
+       "v": 1025,
+       "c": "grey",
+       "vt": "$1.03B"
+      },
+      {
+       "l": "Kingate · 2019",
+       "v": 860,
+       "c": "grey",
+       "vt": "$860M"
+      },
+      {
+       "l": "Thema · 2017",
+       "v": 687,
+       "c": "grey",
+       "vt": "≈ $687M"
+      },
+      {
+       "l": "JPMorgan · 2014",
+       "v": 543,
+       "c": "grey",
+       "vt": "≈ $543M"
+      },
+      {
+       "l": "Herald / Primeo · 2014",
+       "v": 497,
+       "c": "grey",
+       "vt": "≈ $497M"
+      }
+     ],
+     "src": "SIPA Trustee Irving H. Picard, madofftrustee.com (Nov. 24, 2026)",
+     "fmt": {},
+     "w": 1.4,
+     "sfx": "tick"
+    },
+    {
+     "k": "photo",
+     "img": "df_madoff_court2",
+     "kb": [
+      [
+       1.04,
+       0.3,
+       0.5
+      ],
+      [
+       1.15,
+       0.4,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "cool"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c507",
+   "text": "Of two thousand two hundred and ninety-one customer accounts with approved claims, one thousand five hundred and forty-seven have now been repaid in full. About two in three.",
+   "shots": [
+    {
+     "k": "dots",
+     "head": "Customer accounts with approved claims · after 17th distribution, Feb. 2026",
+     "n": 100,
+     "k_": 68,
+     "label": "fully repaid: 1,547 of 2,291 accounts",
+     "src": "SIPC, Feb. 27, 2026",
+     "w": 1,
+     "sfx": "tick",
+     "big": "68%",
+     "cols": 10,
+     "cell": 44,
+     "c": "amber"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c508",
+   "text": "In all, about fourteen point eight billion dollars has gone back to customers from the trustee's fund.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "$14.8 BILLION",
+      "RETURNED TO CUSTOMERS · NOV. 2026"
+     ],
+     "w": 1
+    },
+    {
+     "k": "photo",
+     "img": "df_madoff_lipstick1",
+     "kb": [
+      [
+       1.15,
+       0.5,
+       0.4
+      ],
+      [
+       1.3,
+       0.5,
+       0.35
+      ]
+     ],
+     "w": 1,
+     "grade": "night"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c509",
+   "text": "A second pool, the Madoff Victim Fund, was run by the Justice Department with forfeited money. It paid out more than four billion dollars to over forty thousand victims, many of whom had invested through feeder funds. After its final payment in December twenty twenty-four, it said victims had recovered nearly ninety-four percent of their losses.",
+   "shots": [
+    {
+     "k": "dots",
+     "head": "Madoff Victim Fund · final distribution, Dec. 2024",
+     "n": 100,
+     "k_": 94,
+     "label": "of eligible fraud losses recovered (93.71%) · ≈ $4.3B to 40,930 victims",
+     "src": "U.S. Dept. of Justice · Madoff Victim Fund, Dec. 2024",
+     "w": 1,
+     "sfx": "tick",
+     "big": "94%",
+     "cols": 10,
+     "cell": 44,
+     "c": "amber"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c510",
+   "text": "Put the paper fortune, the real loss and the recovery side by side, and the sixty-five billion dollar number shrinks to what it always was. A story told on statements.",
+   "shots": [
+    {
+     "k": "squares",
+     "head": "Paper, loss and recovery · trustee estate",
+     "items": [
+      {
+       "l": "Client statements, Nov. 2008",
+       "v": 64800000000.0,
+       "c": "grey",
+       "vt": "$64.8B"
+      },
+      {
+       "l": "Principal lost · approved claims",
+       "v": 17500000000.0,
+       "c": "red",
+       "vt": "≈ $17.5B"
+      },
+      {
+       "l": "Recovered by trustee",
+       "v": 15511000000.0,
+       "vt": "$15.5B"
+      }
+     ],
+     "src": "SIPA Trustee Irving H. Picard, madofftrustee.com (Nov. 24, 2026) · U.S. v. Madoff, Criminal Information, Mar. 2009 · SIPC",
+     "fmt": {
+      "pre": "$",
+      "unit": "B"
+     },
+     "w": 1.4,
+     "sfx": "tick",
+     "note": "VICTIM FUND ($4.3B) IS A SEPARATE POOL"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c511",
+   "text": "Some of that money came from the bank. In January two thousand fourteen, JPMorgan entered a deferred prosecution agreement and paid one point seven billion dollars, for Madoff's victims. Plus about five hundred and forty-three million to the trustee.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "df_madoff_dpa@2",
+     "kb": [
+      [
+       1.4,
+       0.5,
+       0.219
+      ],
+      [
+       1.65,
+       0.5,
+       0.241
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.2,
+        0.222,
+        0.95,
+        0.24
+       ],
+       "at": 0.12,
+       "d": 0.45
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "U.S. v. JPMorgan Chase Bank · DPA and Statement of Facts, Jan. 2014"
+    },
+    {
+     "k": "photo",
+     "img": "df_madoff_270park",
+     "kb": [
+      [
+       1.15,
+       0.5,
+       0.55
+      ],
+      [
+       1.28,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "cool"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c512",
+   "text": "Others went to prison. His brother Peter, the firm's chief compliance officer, pleaded guilty in twenty twelve and was sentenced to ten years. In twenty fourteen, a federal jury convicted five former employees of the firm.",
+   "shots": [
+    {
+     "k": "tx",
+     "head": "Held to account · criminal cases",
+     "cols": [
+      "Who",
+      "Case",
+      "Result"
+     ],
+     "rows": [
+      [
+       "Bernard L. Madoff",
+       "pleaded guilty · 11 counts · 2009",
+       "150 YEARS"
+      ],
+      [
+       "Peter Madoff · compliance chief",
+       "pleaded guilty · 2012",
+       "10 YEARS"
+      ],
+      [
+       "Five former employees",
+       "jury trial · March 2014",
+       "CONVICTED"
+      ],
+      [
+       "JPMorgan Chase Bank",
+       "deferred prosecution · 2014",
+       "$1.7B FORFEITED"
+      ]
+     ],
+     "src": "U.S. Attorney SDNY, 2009–2014",
+     "w": 1.4,
+     "sfx": "tick",
+     "widths": [
+      1.4,
+      1.6,
+      1.0
+     ],
+     "hi": 0
+    },
+    {
+     "k": "doc",
+     "img": "df_madoff_peterinfo@1",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.3
+      ],
+      [
+       1.2,
+       0.5,
+       0.28
+      ]
+     ],
+     "hl": [],
+     "w": 1,
+     "sfx": "page",
+     "credit": "U.S. v. Peter Madoff · Information, 2012"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c513",
+   "text": "And the S E C's Inspector General summed up his own agency in one sentence. Despite numerous credible and detailed complaints, the S E C never properly examined or investigated Madoff's trading.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "df_madoff_oig@61",
+     "kb": [
+      [
+       1.5,
+       0.5,
+       0.663
+      ],
+      [
+       1.75,
+       0.5,
+       0.685
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.309,
+        0.664,
+        0.634,
+        0.685
+       ],
+       "at": 0.12,
+       "d": 0.45
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "SEC Office of Inspector General · Report OIG-509, Aug. 31, 2009"
+    },
+    {
+     "k": "photo",
+     "img": "df_madoff_sechq",
+     "kb": [
+      [
+       1.15,
+       0.6,
+       0.45
+      ],
+      [
+       1.28,
+       0.6,
+       0.4
+      ]
+     ],
+     "w": 1,
+     "grade": "bw"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c514",
+   "text": "Bernard Madoff died at the federal medical center in Butner, North Carolina, on April fourteenth, twenty twenty-one. He was eighty-two. He had served about twelve years of his one hundred and fifty.",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       -77.0,
+       38.5,
+       45
+      ],
+      [
+       -78.5,
+       36.3,
+       70
+      ]
+     ],
+     "w": 1,
+     "geo": "usa",
+     "relief": false,
+     "kx": 0.8,
+     "pins": [
+      {
+       "ll": [
+        -74.0,
+        40.71
+       ],
+       "name": "New York",
+       "at": 0.1
+      },
+      {
+       "ll": [
+        -78.76,
+        36.13
+       ],
+       "name": "Butner, N.C.",
+       "sub": "FMC Butner · died April 14, 2021",
+       "at": 0.45,
+       "red": true
+      }
+     ],
+     "routes": [
+      {
+       "pts": [
+        [
+         -74.0,
+         40.71
+        ],
+        [
+         -76.5,
+         38.5
+        ],
+        [
+         -78.76,
+         36.13
+        ]
+       ],
+       "at": 0.15,
+       "d": 0.4,
+       "red": true
+      }
+     ],
+     "sfx": "whoosh"
+    },
+    {
+     "k": "photo",
+     "img": "df_madoff_butner",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.14,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "loc": "Federal Correctional Complex · Butner, North Carolina"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c515",
+   "text": "Go back to that apartment in December two thousand eight, and to the statements his clients had just been sent. Sixty-four point eight billion dollars. Almost none of it was ever there.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "df_madoff_housearrest",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.18,
+       0.5,
+       0.42
+      ]
+     ],
+     "w": 1,
+     "grade": "night"
+    },
+    {
+     "k": "counter",
+     "to": 64800000000.0,
+     "from": 0,
+     "label": "on paper · about 0.5% of it real",
+     "src": "U.S. v. Madoff, Criminal Information, Mar. 2009 · U.S. v. JPMorgan Chase Bank, Statement of Facts, Jan. 2014",
+     "fmt": {
+      "pre": "$",
+      "unit": "B"
+     },
+     "w": 1,
+     "sfx": "tick",
+     "kicker": "December 2008",
+     "c": "red"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c516",
+   "text": "The fraud was never hidden in the math. The math was the first thing to give it away. A return that never falls is not proof of safety. It is a question. For sixteen years, the people whose job it was to ask, did not.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "df_madoff_lipstick2",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.35
+      ]
+     ],
+     "w": 1,
+     "grade": "night"
+    },
+    {
+     "k": "black",
+     "w": 1
+    }
+   ],
+   "tail": 1.5
+  },
+  {
+   "t": "hold",
+   "dur": 9.0,
+   "shots": [
+    {
+     "k": "end",
+     "lines": [
+      "THE $65 BILLION NUMBER",
+      "Documents quoted: U.S. v. Madoff (complaint, Information, plea and sentencing records) · SEC v. Madoff · SEC Inspector General Report OIG-509 (2009) · House Financial Services hearing (Feb. 2009) · U.S. v. JPMorgan Chase DPA (2014) · SIPA trustee and SIPC reports · DOJ Madoff Victim Fund",
+      "Photographs: U.S. Department of Justice, U.S. Bureau of Prisons, Library of Congress (Carol M. Highsmith) — public domain; Wikimedia Commons contributors (CC BY / CC BY-SA / CC0)",
+      "Music: Kevin MacLeod (incompetech.com), CC BY 3.0 · Sources for every figure are listed in the description"
+     ]
+    }
+   ],
+   "id": "end"
+  },
+  {
+   "t": "hold",
+   "dur": 6.0,
+   "shots": [
+    {
+     "k": "brand",
+     "sub": "Secret cases. Hidden truths.",
+     "sfx": [
+      {
+       "src": "boom1_far",
+       "vol": 0.35,
+       "at": 0.3
+      }
+     ]
+    }
+   ],
+   "id": "brand"
+  }
+ ],
+ "music": [
+  {
+   "at": "open",
+   "until": "o04",
+   "src": "mu_gathering_darkness",
+   "vol": 0.46,
+   "fin": 30
+  },
+  {
+   "at": "o04",
+   "until": "dfopen",
+   "src": "mu_ossuary_air",
+   "vol": 0.26,
+   "fin": 20
+  },
+  {
+   "at": "dfopen",
+   "until": "title",
+   "src": "mu_drone_d",
+   "vol": 0.3,
+   "fin": 10
+  },
+  {
+   "at": "title",
+   "until": "ch1",
+   "src": "mu_lightless_dawn",
+   "vol": 0.5,
+   "fin": 10
+  },
+  {
+   "at": "c101",
+   "until": "c109",
+   "src": "mu_dark_walk",
+   "vol": 0.24
+  },
+  {
+   "at": "c109",
+   "until": "ch2",
+   "src": "mu_long_note_two",
+   "vol": 0.25
+  },
+  {
+   "at": "c201",
+   "until": "c209",
+   "src": "mu_interloper",
+   "vol": 0.24
+  },
+  {
+   "at": "c209",
+   "until": "ch3",
+   "src": "mu_phantom_from_space",
+   "vol": 0.24
+  },
+  {
+   "at": "c301",
+   "until": "c309",
+   "src": "mu_echoes_of_time",
+   "vol": 0.24
+  },
+  {
+   "at": "c309",
+   "until": "ch4",
+   "src": "mu_dark_fog",
+   "vol": 0.25
+  },
+  {
+   "at": "c401",
+   "until": "c409",
+   "src": "mu_darkest_child",
+   "vol": 0.25
+  },
+  {
+   "at": "c409",
+   "until": "ch5",
+   "src": "mu_long_note_three",
+   "vol": 0.26
+  },
+  {
+   "at": "c501",
+   "until": "c510",
+   "src": "mu_ossuary_turn",
+   "vol": 0.24
+  },
+  {
+   "at": "c510",
+   "until": "c515",
+   "src": "mu_drone_d",
+   "vol": 0.3
+  },
+  {
+   "at": "c515",
+   "until": "brand",
+   "src": "mu_heartbreaking",
+   "vol": 0.3,
+   "uoff": 5
+  }
+ ],
+ "sfx": [
+  {
+   "at": "o06",
+   "src": "subhum",
+   "vol": 0.22
+  },
+  {
+   "at": "c312",
+   "src": "subhum",
+   "vol": 0.24
+  },
+  {
+   "at": "c419",
+   "src": "subhum",
+   "vol": 0.22
+  },
+  {
+   "at": "c410",
+   "src": "boom_hit",
+   "vol": 0.3
+  }
+ ],
+ "credits": {
+  "df_madoff_mug": "U.S. Department of Justice",
+  "df_madoff_mug34": "U.S. Department of Justice",
+  "df_madoff_housearrest": "Red Carlisle, CC BY 2.0",
+  "df_madoff_lipstick1": "\"7 Years of My Life in NYC\", CC BY 2.0",
+  "df_madoff_lipstick2": "Choinowski, CC BY-SA 4.0",
+  "df_madoff_lipstick3": "Kenneth C. Zirkel, CC BY 4.0",
+  "df_madoff_lipstick_top": "East Midtown, CC BY-SA 2.0",
+  "df_madoff_lipstick4": "ajay_suresh, CC BY 2.0",
+  "df_madoff_markopolos": "Loyola College in Maryland",
+  "df_madoff_sechq": "David (dbking), CC BY 2.0",
+  "df_madoff_cbot": "Richie Diesterheft, CC BY 2.0",
+  "df_madoff_cbotfloor": "Fixedsun, CC0",
+  "df_madoff_butner": "United States Bureau of Prisons",
+  "df_madoff_270park": "Wikipedia Takes Manhattan participant, CC BY-SA 3.0",
+  "df_madoff_wallst": "Alex Proimos, CC BY 2.0",
+  "df_madoff_nyse08": "Phillip Capper, CC BY 2.0",
+  "df_madoff_nysefloor": "Carol M. Highsmith",
+  "df_madoff_nycnight": "Diliff, CC BY-SA 3.0",
+  "df_madoff_nycnight2": "Acediscovery, CC BY 4.0",
+  "df_madoff_court1": "Ken Lund, CC BY-SA 2.0",
+  "df_madoff_court2": "Jim.henderson, CC BY-SA 3.0",
+  "df_madoff_greenwich": "Dougtone, CC BY-SA 2.0",
+  "df_madoff_oig": "SEC Office of Inspector General · Report OIG-509, Aug. 2009",
+  "df_madoff_m2005": "Markopolos submission, Nov. 2005 · SEC OIG Exhibit 268",
+  "df_madoff_m2000": "Markopolos submission, May 2000 · SEC OIG Exhibit 134",
+  "df_madoff_seccomp": "SEC v. Madoff · complaint, Dec. 11, 2008",
+  "df_madoff_complaint": "U.S. v. Madoff · criminal complaint, Dec. 11, 2008",
+  "df_madoff_arrestpr": "U.S. Attorney SDNY · Dec. 11, 2008",
+  "df_madoff_info": "U.S. v. Madoff · Criminal Information, Mar. 2009",
+  "df_madoff_plea": "U.S. v. Madoff · plea transcript, Mar. 12, 2009",
+  "df_madoff_pleapr": "U.S. Attorney SDNY · Mar. 12, 2009",
+  "df_madoff_sentpr": "U.S. Attorney SDNY · June 29, 2009",
+  "df_madoff_dpa": "U.S. v. JPMorgan Chase Bank · DPA, Jan. 2014",
+  "df_madoff_hrg": "House Financial Services hearing, Feb. 4, 2009",
+  "df_madoff_peterinfo": "U.S. v. Peter Madoff · Information, 2012"
+ }
+}
