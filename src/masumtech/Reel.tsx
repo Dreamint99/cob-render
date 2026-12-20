@@ -7,7 +7,10 @@
 import React from "react";
 import { AbsoluteFill, Audio, Img, Sequence, interpolate, staticFile, useCurrentFrame, useVideoConfig, Easing, delayRender, continueRender, Loop } from "remotion";
 
-export type Scene = { kind: string; label: string; icon: string; title: string; vo: string; n?: number; big?: string; kick?: string; chips?: string[]; stat?: string[]; steps?: string[][]; src: string; frames: number };
+export type Scene = { kind: string; label: string; icon: string; title: string; vo: string; n?: number; big?: string; kick?: string; chips?: string[]; stat?: string[]; steps?: string[][]; src: string; frames: number;
+  viz?: string; tag?: string; alerts?: string[][]; nodes?: string[][]; num?: number; suffix?: string; note?: string; myth?: string; fact?: string;
+  app?: string; path?: string[]; final?: { kind: string; label?: string; to?: boolean; options?: string[]; from?: number; pick?: number }; items?: (string | string[])[];
+  center?: string; ring?: (string | number)[][]; cards?: string[][] };
 export type Spec = { id: string; title: string; topic?: string; handle?: string; name?: string; scenes: Scene[] };
 export const reelTotal = (s: Spec) => s.scenes.reduce((a, x) => a + x.frames, 0);
 
@@ -40,6 +43,14 @@ const IC: Record<string, string> = {
   msg: "M4 5h16v11H9l-5 4z", share: "M14 5l6 6-6 6M20 11H10a6 6 0 00-6 6", user: "M12 12a4 4 0 100-8 4 4 0 000 8zM4 21a8 8 0 0116 0",
   scissors: "M6 9a3 3 0 100-6 3 3 0 000 6zM6 21a3 3 0 100-6 3 3 0 000 6zM8.5 7.5L20 18M8.5 16.5L20 6", cc: "M3 5h18v14H3zM10 10a2.5 2.5 0 100 4M17 10a2.5 2.5 0 100 4",
   film: "M4 4h16v16H4zM8 4v16M16 4v16M4 9h4M4 15h4M16 9h4M16 15h4", cursor: "M5 3l14 7-6 2-2 6z",
+  phone: "M7 2h10v20H7zM11 18.5h2", globe: "M12 3a9 9 0 100 18 9 9 0 000-18zM3 12h18M12 3c3.5 3.5 3.5 14.5 0 18M12 3c-3.5 3.5-3.5 14.5 0 18",
+  lock: "M6 11h12v10H6zM8.5 11V7.5a3.5 3.5 0 017 0V11", key: "M8 15.5a3.5 3.5 0 110-7 3.5 3.5 0 010 7zM11.5 12H21M18 12v3M21 12v2",
+  cloud: "M7 19h10.5a4.5 4.5 0 00.5-9A6.5 6.5 0 005.6 11.5 3.8 3.8 0 007 19z", eye: "M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12zM12 15a3 3 0 100-6 3 3 0 000 6z",
+  eyeoff: "M3 3l18 18M10.6 6.1A9.6 9.6 0 0112 6c6 0 10 6 10 6a17 17 0 01-3 3.6M6.6 6.6C3.9 8.3 2 12 2 12s4 7 10 7a9.7 9.7 0 004.5-1.1",
+  pin: "M12 22s7-6.5 7-12a7 7 0 00-14 0c0 5.5 7 12 7 12zM12 12.5a2.5 2.5 0 100-5 2.5 2.5 0 000 5z", wifi: "M2 9a15 15 0 0120 0M5 12.5a10 10 0 0114 0M8.5 16a5 5 0 017 0M12 19.5v.1",
+  shield: "M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z", x: "M6 6l12 12M18 6L6 18", cart: "M3 4h2.5l2.2 11h10.6l2-8H6.3M9 20h.1M18 20h.1",
+  mic: "M12 3a3 3 0 00-3 3v6a3 3 0 006 0V6a3 3 0 00-3-3zM5 11a7 7 0 0014 0M12 18v3", game: "M6 8h12a4 4 0 014 4v1.5a3 3 0 01-5.2 2L15 14H9l-1.8 1.5A3 3 0 012 13.5V12a4 4 0 014-4zM8 10.5v3M6.5 12h3M16 11h.1M18 13h.1",
+  back: "M15 5l-7 7 7 7",
 };
 const Icon: React.FC<{ n: string; s?: number; c?: string; fill?: boolean; w?: number }> = ({ n, s = 28, c = INK, fill, w = 2 }) =>
   <svg width={s} height={s} viewBox="0 0 24 24" fill={fill ? c : "none"} stroke={c} strokeWidth={w} strokeLinecap="round" strokeLinejoin="round" style={{ display: "block", flexShrink: 0 }}><path d={IC[n]} /></svg>;
@@ -90,10 +101,10 @@ const Title: React.FC<{ s: Scene }> = ({ s }) => {
   const f = useCurrentFrame();
   const words = s.title.split(" "); const half = Math.ceil(words.length / 2);
   const lines = s.title.length > 20 ? [words.slice(0, half).join(" "), words.slice(half).join(" ")] : [s.title];
-  const top = s.n ? 300 : 262;
+  const top = s.n || s.tag ? 300 : 262; const pill = s.n ? `0${s.n}` : s.tag;
   return <>
-    {s.n ? <div style={abs(64, 246, { display: "flex", alignItems: "center", gap: 14, opacity: t(f, 2, 16) })}>
-      <div style={{ ...enT(700), fontSize: 24, color: ACC, padding: "6px 14px", border: `1.5px solid ${ACC}`, borderRadius: 999, letterSpacing: 1 }}>{`0${s.n}`}</div>
+    {pill ? <div style={abs(64, 246, { display: "flex", alignItems: "center", gap: 14, opacity: t(f, 2, 16) })}>
+      <div style={{ ...(s.n ? enT(700) : bnT(650)), fontSize: 24, color: ACC, padding: "6px 16px", border: `1.5px solid ${ACC}`, borderRadius: 999, letterSpacing: s.n ? 1 : 0 }}>{pill}</div>
       <div style={{ height: 1.5, width: t(f, 6, 30) * 120, background: "rgba(255,90,31,.6)" }} />
     </div> : null}
     <div style={abs(64, top, { right: 64 })}>
@@ -331,8 +342,9 @@ const PlanArt: React.FC<{ s: Scene }> = ({ s }) => {
 };
 
 const CMTS = ["৩", "১", "৫", "১", "২", "৪", "১"];
-const CtaArt: React.FC<{ spec: Spec }> = ({ spec }) => {
-  const f = useCurrentFrame(); const shown = Math.max(0, Math.min(CMTS.length, Math.floor((f - 20) / 16) + 1));
+const CtaArt: React.FC<{ spec: Spec; s: Scene }> = ({ spec, s }) => {
+  const CM = (s.items as string[] | undefined) || CMTS;
+  const f = useCurrentFrame(); const shown = Math.max(0, Math.min(CM.length, Math.floor((f - 20) / 16) + 1));
   const shift = interpolate(Math.max(0, shown - 4), [0, 3], [0, 252], cl); const click = 170; const fol = f > click;
   const cx = interpolate(f, [120, click], [1000, 830], { ...cl, easing: E }), cy = interpolate(f, [120, click], [1250, 1078], { ...cl, easing: E });
   return <>
@@ -340,10 +352,10 @@ const CtaArt: React.FC<{ spec: Spec }> = ({ spec }) => {
       <div style={abs(36, 26, { display: "flex", alignItems: "center", gap: 12, ...bnT(600), fontSize: 26, color: MUT })}><Icon n="msg" s={28} c={MUT} />কমেন্ট</div>
       <div style={abs(36, 84, { width: 848, height: 320, overflow: "hidden" })}>
         <div style={{ transform: `translateY(${-shift}px)` }}>
-          {CMTS.slice(0, shown).map((c, i) => { const p = t(f, 20 + i * 16, 34 + i * 16);
+          {CM.slice(0, shown).map((c, i) => { const p = t(f, 20 + i * 16, 34 + i * 16);
             return <div key={i} style={{ height: 72, marginBottom: 12, display: "flex", alignItems: "center", gap: 16, opacity: p, transform: `translateX(${(1 - p) * -30}px)` }}>
               <div style={{ width: 56, height: 56, borderRadius: 28, background: ["#2b2b30", "#33302c", "#2c3030"][i % 3], display: "grid", placeItems: "center" }}><Icon n="user" s={26} c={MUT} /></div>
-              <div style={{ padding: "8px 26px", borderRadius: 24, background: "#1F1F23", ...bnT(700), fontSize: 38, color: c === "১" ? ACC : INK }}>{c}</div>
+              <div style={{ padding: "8px 26px", borderRadius: 24, background: "#1F1F23", ...bnT(c.length > 3 ? 600 : 700), fontSize: c.length > 3 ? 30 : 38, color: c === "১" || c.includes("✓") ? ACC : INK }}>{c}</div>
               <div style={{ marginLeft: "auto", display: "flex", alignItems: "center", gap: 8, ...enT(600), fontSize: 22, color: MUT }}><Icon n="heart" s={24} c={i % 2 ? MUT : ACC} fill={!(i % 2)} />{(i * 7) % 20 + 3}</div>
             </div>; })}
         </div>
@@ -361,6 +373,14 @@ const CtaArt: React.FC<{ spec: Spec }> = ({ spec }) => {
 };
 
 const Art: React.FC<{ s: Scene; spec: Spec }> = ({ s, spec }) => {
+  if (s.viz === "open") return <OpenArt s={s} />;
+  if (s.viz === "stat") return <StatArt s={s} />;
+  if (s.viz === "myth") return <MythArt s={s} />;
+  if (s.viz === "flow") return <FlowArt s={s} />;
+  if (s.viz === "phone") return <PhoneArt s={s} />;
+  if (s.viz === "list") return <ListArt s={s} />;
+  if (s.viz === "radial") return <RadialArt s={s} />;
+  if (s.viz === "cards") return <CardsArt s={s} />;
   const k = keyOf(s);
   if (k === "hook") return <HookArt />;
   if (k === "why") return <WhyArt />;
@@ -370,7 +390,206 @@ const Art: React.FC<{ s: Scene; spec: Spec }> = ({ s, spec }) => {
   if (k === "mega") return <MegaArt spec={spec} />;
   if (k === "agent") return <AgentArt />;
   if (k === "plan") return <PlanArt s={s} />;
-  return <CtaArt spec={spec} />;
+  return <CtaArt spec={spec} s={s} />;
+};
+
+/* ================= explainer visuals (spec-driven, series ep02+) ================= */
+const fmtN = (n: number) => Math.round(n).toLocaleString("en-US");
+const spread = (s: Scene, n: number, lead = 20, tail = 60) => Math.max(18, (s.frames - lead - tail) / Math.max(1, n));
+
+// hook: a phone lock screen with notifications landing on it
+const OpenArt: React.FC<{ s: Scene }> = ({ s }) => {
+  const f = useCurrentFrame(); const al = s.alerts || []; const gap = spread(s, al.length, 20, s.frames * 0.35);
+  return <>
+    <Panel x={330} y={478} w={420} h={730} d={0} rx={6} ry={-10} style={{ borderRadius: 56, background: "linear-gradient(180deg,#1d1d21,#0d0d0f)" }}>
+      <div style={{ position: "absolute", inset: 14, borderRadius: 44, overflow: "hidden", background: "radial-gradient(90% 60% at 50% 10%, #3a1a0d 0%, #120a07 55%, #0a0a0c 100%)" }}>
+        <div style={abs(0, 70, { width: "100%", textAlign: "center", ...enT(300), fontSize: 110, color: INK, letterSpacing: -3 })}>9:41</div>
+        <div style={abs(0, 200, { width: "100%", textAlign: "center", ...bnT(500), fontSize: 26, color: MUT })}>শনিবার, ২০ ডিসেম্বর</div>
+        <div style={abs(150, 650, { width: 92, height: 6, borderRadius: 3, background: "rgba(255,255,255,.5)" })} />
+      </div>
+    </Panel>
+    {al.map(([ic, app, msg], i) => { const d = 20 + i * gap; const p = t(f, d, d + 20); const hot = i === al.length - 1;
+      return <div key={i} style={abs(130, 760 + i * 170, { width: 820, height: 140, borderRadius: 30, boxSizing: "border-box", padding: "0 30px", display: "flex", alignItems: "center", gap: 24,
+        background: hot ? "linear-gradient(180deg,#2A150C,#1A0E08)" : "#1E1E22", border: `1.5px solid ${hot ? ACC : LINE}`, boxShadow: `0 40px 90px rgba(0,0,0,.7)${hot ? ", 0 0 60px rgba(255,90,31,.25)" : ""}`,
+        opacity: p, transform: `translateY(${(1 - p) * -60}px) scale(${0.92 + 0.08 * p})` })}>
+        <div style={{ width: 76, height: 76, borderRadius: 20, display: "grid", placeItems: "center", background: hot ? ACC : "#2a2a2f", flexShrink: 0 }}><Icon n={ic} s={40} c={hot ? "#120A06" : INK} /></div>
+        <div style={{ minWidth: 0 }}>
+          <div style={{ ...enT(600), fontSize: 24, color: hot ? ACC : MUT }}>{app}</div>
+          <div style={{ ...bnT(650), fontSize: 36, color: INK, whiteSpace: "nowrap" }}>{msg}</div>
+        </div>
+      </div>; })}
+  </>;
+};
+
+// one big number (or one big sentence) + a field of dots that fills up
+const StatArt: React.FC<{ s: Scene }> = ({ s }) => {
+  const f = useCurrentFrame(); const p = t(f, 20, Math.min(150, s.frames * 0.5));
+  return <Panel x={70} y={480} w={940} h={700} d={0} ry={-6}>
+    {s.num != null
+      ? <div style={abs(44, 40, { ...enT(250), fontSize: 210, lineHeight: 1, color: INK, letterSpacing: -8 })}>{fmtN(p * s.num)}<span style={{ color: ACC }}>{s.suffix || ""}</span></div>
+      : <div style={abs(44, 50, { right: 44, ...bnT(700, 92), fontSize: 92, lineHeight: 1.12, color: ACC })}>{(s.big || "").split(" ").map((w, i) => { const q = t(f, 10 + i * 5, 30 + i * 5);
+          return <span key={i} style={{ display: "inline-block", marginRight: "0.25em", opacity: q, transform: `translateY(${(1 - q) * 30}px)` }}>{w}</span>; })}</div>}
+    <div style={abs(48, s.num != null ? 268 : 330, { right: 48, ...bnT(600), fontSize: 40, lineHeight: 1.3, color: INK, opacity: t(f, 40, 60) })}>{s.label}</div>
+    {s.num != null ? <div style={abs(48, 390, { width: 844, display: "grid", gridTemplateColumns: "repeat(30, 1fr)", gap: 8 })}>
+      {Array.from({ length: 180 }, (_, i) => { const on = i / 180 < p; return <div key={i} style={{ height: 20, borderRadius: 6, background: on ? (i % 29 === 7 ? INK : ACC) : "#232327", opacity: on ? 0.55 + 0.45 * ((i * 37) % 10) / 10 : 1 }} />; })}
+    </div> : <div style={abs(48, 520, { display: "flex", alignItems: "center", gap: 16, opacity: t(f, 70, 90) })}><Icon n="key" s={44} c={ACC} /><div style={{ height: 2, width: t(f, 70, 130) * 700, background: "linear-gradient(90deg,rgba(255,90,31,.8),transparent)" }} /></div>}
+    <div style={abs(48, 640, { ...bnT(500), fontSize: 22, color: "#6a6863", letterSpacing: 0.3 })}>সূত্র: {s.note}</div>
+  </Panel>;
+};
+
+// myth card gets struck through, fact card rises in
+const MythArt: React.FC<{ s: Scene }> = ({ s }) => {
+  const f = useCurrentFrame(); const fd = Math.round(s.frames * 0.34); const strike = t(f, fd - 24, fd - 4);
+  return <>
+    <Panel x={80} y={486} w={920} h={290} d={0} ry={6} seed={1}>
+      <div style={abs(40, 34, { display: "flex", alignItems: "center", gap: 12, ...bnT(600), fontSize: 26, color: MUT })}><Icon n="x" s={30} c={MUT} w={3} />ভুল ধারণা</div>
+      <div style={abs(40, 96, { right: 40, ...bnT(650), fontSize: 46, lineHeight: 1.25, color: strike > 0.5 ? "#6a6863" : INK, position: "absolute" })}>
+        <span style={{ backgroundImage: `linear-gradient(${ACC},${ACC})`, backgroundRepeat: "no-repeat", backgroundSize: `${strike * 100}% 4px`, backgroundPosition: "0 55%" }}>{s.myth}</span></div>
+    </Panel>
+    <Panel x={80} y={820} w={920} h={340} d={fd} ry={-6} seed={2} accent>
+      <div style={abs(40, 34, { display: "flex", alignItems: "center", gap: 12, ...bnT(650), fontSize: 26, color: ACC })}><Icon n="check" s={30} c={ACC} w={3} />সত্য</div>
+      <div style={abs(40, 96, { right: 40, ...bnT(700), fontSize: 52, lineHeight: 1.22, color: INK })}>{s.fact}</div>
+    </Panel>
+  </>;
+};
+
+// vertical chain of nodes with data packets travelling down
+const FlowArt: React.FC<{ s: Scene }> = ({ s }) => {
+  const f = useCurrentFrame(); const ns = s.nodes || []; const n = ns.length; const H = 112, W = 640;
+  const top = 500, span = 690 - H; const gap = spread(s, n, 10, s.frames * 0.45);
+  const pos = ns.map((_, i) => ({ x: 540 + (i % 2 ? 80 : -80), y: top + (n > 1 ? (span * i) / (n - 1) : 0) + H / 2 }));
+  return <>
+    <svg width="1080" height="1920" style={abs(0, 0)}>
+      {pos.slice(1).map((b, i) => { const a = pos[i]; const d = `M${a.x} ${a.y + H / 2} C${a.x} ${(a.y + b.y) / 2} ${b.x} ${(a.y + b.y) / 2} ${b.x} ${b.y - H / 2}`;
+        const p = t(f, 20 + (i + 1) * gap - 14, 20 + (i + 1) * gap + 6); const live = f > 20 + (i + 1) * gap;
+        return <g key={i}><path d={d} fill="none" stroke="#3a3a40" strokeWidth="3" pathLength={1} strokeDasharray="1" strokeDashoffset={1 - p} />
+          {live ? <path d={d} fill="none" stroke={ACC} strokeWidth="5" strokeLinecap="round" pathLength={100} strokeDasharray="5 28" strokeDashoffset={-((f * 1.4) % 33)} /> : null}</g>; })}
+    </svg>
+    {ns.map(([ic, l], i) => { const d = 10 + i * gap; const p = t(f, d, d + 22); const last = i === n - 1;
+      return <div key={i} style={abs(pos[i].x - W / 2, pos[i].y - H / 2, { width: W, height: H, borderRadius: 28, boxSizing: "border-box", padding: "0 28px", display: "flex", alignItems: "center", gap: 22,
+        background: last ? "linear-gradient(180deg,#2A150C,#1A0E08)" : "linear-gradient(180deg,#1C1C20,#141416)", border: `1.5px solid ${last ? ACC : LINE}`,
+        boxShadow: `0 30px 70px rgba(0,0,0,.6)${last ? ", 0 0 50px rgba(255,90,31,.22)" : ""}`, opacity: p, transform: `translateY(${(1 - p) * 40}px) scale(${0.9 + 0.1 * p})` })}>
+        <div style={{ width: 64, height: 64, borderRadius: 18, display: "grid", placeItems: "center", background: last ? ACC : "#2a2a2f", flexShrink: 0 }}><Icon n={ic} s={34} c={last ? "#120A06" : INK} /></div>
+        <div style={{ ...bnT(650), fontSize: 38, color: INK, whiteSpace: "nowrap" }}>{l}</div>
+        <div style={{ marginLeft: "auto", ...enT(700), fontSize: 22, color: last ? ACC : "#55534F" }}>{`0${i + 1}`}</div>
+      </div>; })}
+  </>;
+};
+
+// a phone walking through settings screens: tap the row, slide to the next screen, finish with button/toggle/radio
+const FILL = [0.62, 0.48, 0.7, 0.4, 0.56, 0.66, 0.44];
+const ROWAT = [2, 4, 1, 3, 5, 2, 4];
+const PhoneArt: React.FC<{ s: Scene }> = ({ s }) => {
+  const f = useCurrentFrame(); const path = s.path || []; const fin = s.final; const N = path.length + (fin ? 1 : 0);
+  const per = Math.max(24, (s.frames - 50) / N); const T0 = 16;
+  const cur = Math.min(N - 1, Math.max(0, Math.floor((f - T0) / per))); const local = f - T0 - cur * per;
+  const slide = cur > 0 ? t(local, 0, 12) : 1; const tapAt = per * 0.58; const tapped = local > tapAt;
+  const PW = 430, PH = 740, SW = PW - 28, RH = 80;
+  const screenTitle = (i: number) => (i === 0 ? s.app || "" : path[i - 1]);
+  const Screen: React.FC<{ i: number }> = ({ i }) => {
+    const isFin = fin && i === path.length; const target = ROWAT[i % ROWAT.length]; const ring = i === cur ? t(local, tapAt, tapAt + 14) : 0;
+    return <div style={{ position: "absolute", inset: 0 }}>
+      <div style={abs(0, 0, { width: SW, height: 96, display: "flex", alignItems: "center", gap: 10, padding: "24px 22px 0", boxSizing: "border-box" })}>
+        {i > 0 ? <Icon n="back" s={28} c={MUT} /> : null}
+        <div style={{ ...enT(650), fontSize: i === 0 ? 34 : 24, color: INK, whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>{screenTitle(i)}</div>
+      </div>
+      {!isFin ? Array.from({ length: 7 }, (_, r) => { const hit = r === target;
+        return <div key={r} style={abs(14, 110 + r * RH, { width: SW - 28, height: RH - 10, borderRadius: 18, boxSizing: "border-box", padding: "0 18px", display: "flex", alignItems: "center", gap: 14,
+          background: hit && i === cur && tapped ? "rgba(255,90,31,.18)" : hit ? "#1f1f24" : "transparent", border: hit ? `1.5px solid ${i === cur && tapped ? ACC : "#34343a"}` : "1px solid transparent" })}>
+          <div style={{ width: 34, height: 34, borderRadius: 10, background: hit ? ACC : "#26262b", flexShrink: 0 }} />
+          {hit ? <div style={{ ...enT(600), fontSize: path[i].length > 24 ? 20 : 24, lineHeight: 1.15, color: INK }}>{path[i]}</div>
+            : <div style={{ height: 12, width: `${FILL[(r + i) % 7] * 100}%`, borderRadius: 6, background: "#2c2c31" }} />}
+          {hit && ring > 0 && ring < 1 ? <div style={{ position: "absolute", left: "70%", top: "50%", width: 120 * ring, height: 120 * ring, marginLeft: -60 * ring, marginTop: -60 * ring, borderRadius: "50%", border: `3px solid ${ACC}`, opacity: 1 - ring }} /> : null}
+        </div>; })
+        : <FinalCtl s={s} active={i === cur} local={local} tapAt={tapAt} sw={SW} />}
+    </div>;
+  };
+  return <>
+    <Panel x={325} y={474} w={PW} h={PH} d={0} rx={4} ry={-8} style={{ borderRadius: 58, background: "linear-gradient(180deg,#1d1d21,#0d0d0f)" }}>
+      <div style={{ position: "absolute", inset: 14, borderRadius: 46, overflow: "hidden", background: "#0B0B0D" }}>
+        {cur > 0 ? <div style={{ position: "absolute", inset: 0, transform: `translateX(${-slide * 40}%)`, opacity: 1 - slide }}><Screen i={cur - 1} /></div> : null}
+        <div style={{ position: "absolute", inset: 0, transform: `translateX(${(1 - slide) * 100}%)` }}><Screen i={cur} /></div>
+      </div>
+    </Panel>
+    <div style={abs(86, 520, { display: "flex", flexDirection: "column", gap: 18 })}>
+      {Array.from({ length: N }, (_, i) => <div key={i} style={{ width: 54, height: 54, borderRadius: 27, display: "grid", placeItems: "center", ...bnT(700), fontSize: 26,
+        background: i < cur ? ACC : "transparent", color: i < cur ? "#120A06" : i === cur ? ACC : "#55534F", border: `2px solid ${i <= cur ? ACC : "#2e2e34"}` }}>{i < cur ? <Icon n="check" s={26} c="#120A06" w={3} /> : bn(i + 1)}</div>)}
+    </div>
+  </>;
+};
+const FinalCtl: React.FC<{ s: Scene; active: boolean; local: number; tapAt: number; sw: number }> = ({ s, active, local, tapAt, sw }) => {
+  const fin = s.final!; const done = active && local > tapAt; const ring = active ? t(local, tapAt, tapAt + 14) : 0;
+  const Ring = () => (ring > 0 && ring < 1 ? <div style={{ position: "absolute", left: "50%", top: "50%", width: 140 * ring, height: 140 * ring, marginLeft: -70 * ring, marginTop: -70 * ring, borderRadius: "50%", border: `3px solid ${ACC}`, opacity: 1 - ring }} /> : null);
+  if (fin.kind === "button") return <>
+    <div style={abs(22, 130, { width: sw - 44 })}>{[0.9, 0.7, 0.8, 0.5].map((w, i) => <div key={i} style={{ height: 12, width: `${w * 100}%`, borderRadius: 6, background: "#25252a", marginBottom: 16 }} />)}</div>
+    <div style={abs(22, 330, { width: sw - 44, height: 86, borderRadius: 43, display: "grid", placeItems: "center", position: "absolute", background: done ? "#1f1f24" : ACC, border: done ? `1.5px solid ${ACC}` : "none",
+      ...enT(700), fontSize: (fin.label || "").length > 18 ? 22 : 28, color: done ? ACC : "#120A06", transform: `scale(${active && Math.abs(local - tapAt) < 4 ? 0.94 : 1})` })}>
+      {done ? <div style={{ display: "flex", alignItems: "center", gap: 10 }}><Icon n="check" s={28} c={ACC} w={3} />{fin.label}</div> : fin.label}<Ring /></div>
+  </>;
+  if (fin.kind === "toggle") { const on = done ? !!fin.to : !fin.to;
+    return <div style={abs(14, 130, { width: sw - 28, height: 110, borderRadius: 20, boxSizing: "border-box", padding: "0 20px", display: "flex", alignItems: "center", gap: 14, background: "#1f1f24", border: `1.5px solid ${done ? ACC : "#34343a"}` })}>
+      <div style={{ ...enT(600), fontSize: 22, lineHeight: 1.2, color: INK, flex: 1 }}>{fin.label}</div>
+      <div style={{ width: 76, height: 44, borderRadius: 22, background: on ? ACC : "#3a3a40", position: "relative", flexShrink: 0 }}>
+        <div style={{ position: "absolute", top: 5, left: on ? 37 : 5, width: 34, height: 34, borderRadius: 17, background: INK }} /><Ring /></div>
+    </div>; }
+  const sel = done ? fin.pick ?? 0 : fin.from ?? 0;
+  return <div style={abs(14, 120, { width: sw - 28 })}>
+    {(fin.options || []).map((o, i) => <div key={i} style={{ height: 92, marginBottom: 10, borderRadius: 18, boxSizing: "border-box", padding: "0 18px", display: "flex", alignItems: "center", gap: 16, position: "relative",
+      background: i === sel ? "rgba(255,90,31,.14)" : "#17171a", border: `1.5px solid ${i === sel ? ACC : "#2a2a2f"}` }}>
+      <div style={{ width: 30, height: 30, borderRadius: 15, border: `3px solid ${i === sel ? ACC : "#55534F"}`, display: "grid", placeItems: "center", flexShrink: 0 }}>{i === sel ? <div style={{ width: 14, height: 14, borderRadius: 7, background: ACC }} /> : null}</div>
+      <div style={{ ...enT(600), fontSize: 21, lineHeight: 1.2, color: i === sel ? INK : MUT }}>{o}</div>
+      {i === fin.pick ? <Ring /> : null}
+    </div>)}
+  </div>;
+};
+
+// checklist rows landing one by one
+const ListArt: React.FC<{ s: Scene }> = ({ s }) => {
+  const f = useCurrentFrame(); const it = (s.items || []) as string[][]; const gap = spread(s, it.length, 16, 50);
+  const RH = it.length > 3 ? 150 : 180;
+  return <Panel x={70} y={490} w={940} h={RH * it.length + 60} d={0} ry={-5}>
+    {it.map(([ic, l], i) => { const d = 16 + i * gap; const p = t(f, d, d + 20); const done = f > d + gap * 0.7;
+      return <div key={i} style={abs(36, 30 + i * RH, { width: 868, height: RH - 20, display: "flex", alignItems: "center", gap: 26, opacity: 0.15 + 0.85 * p, transform: `translateX(${(1 - p) * -40}px)`,
+        borderBottom: i < it.length - 1 ? `1px solid ${LINE}` : "none" })}>
+        <div style={{ width: 84, height: 84, borderRadius: 22, display: "grid", placeItems: "center", background: done ? ACC : "#232327", flexShrink: 0 }}><Icon n={ic} s={42} c={done ? "#120A06" : INK} /></div>
+        <div style={{ ...bnT(650), fontSize: 40, lineHeight: 1.22, color: INK, flex: 1 }}>{l}</div>
+        <div style={{ width: 52, height: 52, borderRadius: 26, border: `2.5px solid ${done ? ACC : "#34343a"}`, display: "grid", placeItems: "center", flexShrink: 0 }}>{done ? <Icon n="check" s={30} c={ACC} w={3} /> : null}</div>
+      </div>; })}
+  </Panel>;
+};
+
+// a centre with a ring of things around it; flag 1 = exposed/seen (orange), 0 = hidden (grey, locked)
+const RadialArt: React.FC<{ s: Scene }> = ({ s }) => {
+  const f = useCurrentFrame(); const ring = s.ring || []; const n = ring.length; const cx = 540, cy = 840, R = 300;
+  const gap = spread(s, n, 24, 70); const pc = t(f, 0, 24);
+  const pts = ring.map((_, i) => { const a = -Math.PI / 2 + (i * 2 * Math.PI) / n; return { x: cx + Math.cos(a) * R * 1.12, y: cy + Math.sin(a) * R }; });
+  return <>
+    <svg width="1080" height="1920" style={abs(0, 0)}>
+      <circle cx={cx} cy={cy} r={R} fill="none" stroke="rgba(255,255,255,.06)" strokeWidth="2" strokeDasharray="4 10" />
+      {pts.map((q, i) => { const d = 24 + i * gap; const p = t(f, d, d + 18); const on = ring[i][2] !== 0;
+        return <line key={i} x1={cx} y1={cy} x2={cx + (q.x - cx) * p} y2={cy + (q.y - cy) * p} stroke={on ? "rgba(255,90,31,.55)" : "#2e2e34"} strokeWidth="2.5" strokeDasharray={on ? "none" : "6 8"} />; })}
+    </svg>
+    <div style={abs(cx - 150, cy - 150, { width: 300, height: 300, borderRadius: 150, display: "grid", placeItems: "center", textAlign: "center", padding: 30, boxSizing: "border-box",
+      background: "radial-gradient(circle at 50% 35%, #2A150C, #120a07)", border: `2px solid ${ACC}`, boxShadow: `0 0 ${60 + Math.sin(f / 12) * 20}px rgba(255,90,31,.3)`, opacity: pc, transform: `scale(${0.8 + 0.2 * pc})`,
+      ...bnT(700), fontSize: 40, lineHeight: 1.15, color: INK })}>{s.center}</div>
+    {ring.map(([ic, l, flag], i) => { const d = 24 + i * gap; const p = t(f, d, d + 18); const on = flag !== 0; const q = pts[i];
+      return <div key={i} style={abs(q.x - 150, q.y - 44, { width: 300, height: 88, display: "flex", justifyContent: "center", opacity: p, transform: `scale(${0.8 + 0.2 * p})` })}>
+        <div style={{ display: "flex", alignItems: "center", gap: 12, padding: "0 22px", height: 88, borderRadius: 44, background: on ? "#1f1410" : "#17171a", border: `1.5px solid ${on ? ACC : "#2e2e34"}`, boxShadow: "0 20px 50px rgba(0,0,0,.6)" }}>
+          <Icon n={on ? String(ic) : "lock"} s={32} c={on ? ACC : "#55534F"} />
+          <div style={{ ...bnT(650), fontSize: 30, color: on ? INK : "#6a6863", whiteSpace: "nowrap", textDecoration: on ? "none" : "line-through" }}>{l}</div>
+        </div>
+      </div>; })}
+  </>;
+};
+
+// stacked headline cards (news / options)
+const CardsArt: React.FC<{ s: Scene }> = ({ s }) => {
+  const f = useCurrentFrame(); const cs = s.cards || []; const gap = spread(s, cs.length, 12, 60); const H = cs.length > 2 ? 200 : 260;
+  return <>{cs.map(([tag, txt], i) => { const d = 12 + i * gap;
+    return <Panel key={i} x={80} y={490 + i * (H + 30)} w={920} h={H} d={d} ry={i % 2 ? 6 : -6} seed={i} accent={i === cs.length - 1}>
+      <div style={abs(40, 30, { display: "flex", alignItems: "center", gap: 12 })}><div style={{ width: 10, height: 10, borderRadius: 5, background: ACC }} /><div style={{ ...bnT(650), fontSize: 26, color: ACC }}>{tag}</div></div>
+      <div style={abs(40, 78, { right: 40, ...bnT(650), fontSize: H > 220 ? 46 : 40, lineHeight: 1.22, color: INK })}>{txt}</div>
+    </Panel>; })}</>;
 };
 
 /* ---------- scene shell: zoom-through transition + slow camera push ---------- */
