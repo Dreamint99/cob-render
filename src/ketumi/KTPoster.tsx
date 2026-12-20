@@ -133,8 +133,8 @@ const Missing: React.FC<{ p: KTPosterProps; th: typeof THEMES[0] }> = ({ p }) =>
         {(p.lines || []).slice(0, 4).map((l, i) => <div key={i}>• {l}</div>)}
       </div>
     </div>
-    <div style={{ marginTop: 34, borderTop: `5px dashed ${C.ink}`, paddingTop: 22, textAlign: "center", fontSize: 46 }}>{p.sub || w.found}</div>
-    <div style={{ position: "absolute", left: 70, top: 470, transform: "rotate(-12deg)", background: "rgba(251,243,223,.85)", border: `8px solid ${C.red}`, color: C.red, fontFamily: A, fontSize: 72, padding: "0 26px", borderRadius: 14, letterSpacing: 3 }}>{w.urgent}</div>
+    <div style={{ position: "absolute", left: 50, right: 50, bottom: 40, borderTop: `5px dashed ${C.ink}`, paddingTop: 22, textAlign: "center", fontSize: 46 }}>{p.sub || w.found}</div>
+    <div style={{ position: "absolute", right: 60, bottom: 170, transform: "rotate(-10deg)", background: "rgba(251,243,223,.85)", border: `8px solid ${C.red}`, color: C.red, fontFamily: A, fontSize: 72, padding: "0 26px", borderRadius: 14, letterSpacing: 3 }}>{w.urgent}</div>
   </div>
 );
 

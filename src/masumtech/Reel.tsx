@@ -1,374 +1,343 @@
-// Kashimuddin Masum — vertical reel engine (1080x1920), "bold print" style:
-// flat colour fields per scene, thick ink outlines, hard offset shadows, sticker cards, halftone + grain,
-// kinetic Bangla type and one live diagram per scene. No avatar. Spec/VO: public/masumtech/<id>/props.json.
-// NOTE: never call hooks inside conditional JSX — every diagram is its own component.
+// Real Masum (Kashim Uddin Masum) — vertical reel engine, 1080x1920.
+// Style (owner 2026-12-20): minimal, editorial, pro. Near-black ground, warm white type, ONE orange accent,
+// hairline diagrams, mask reveals and eased slides (no bounce, no stickers, no avatar).
+// Type: Anek Bangla (variable wght/wdth) for Bangla, Inter for Latin + figures, JetBrains Mono for code.
+// Spec + VO lengths: public/masumtech/<id>/props.json (scripts/masumtech_make.py). Never call hooks inside conditional JSX.
 import React from "react";
-import { AbsoluteFill, Audio, Sequence, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig, Easing, delayRender, continueRender, Loop } from "remotion";
+import { AbsoluteFill, Audio, Img, Sequence, interpolate, staticFile, useCurrentFrame, useVideoConfig, Easing, delayRender, continueRender, Loop } from "remotion";
 
 export type Scene = { kind: string; label: string; icon: string; title: string; vo: string; n?: number; big?: string; kick?: string; chips?: string[]; stat?: string[]; steps?: string[][]; src: string; frames: number };
-export type Spec = { id: string; title: string; topic?: string; scenes: Scene[] };
+export type Spec = { id: string; title: string; topic?: string; handle?: string; name?: string; scenes: Scene[] };
 export const reelTotal = (s: Spec) => s.scenes.reduce((a, x) => a + x.frames, 0);
 
-const INK = "#111111", WH = "#ffffff";
-const BG: Record<string, string> = { hook: "#FFD60A", why: "#2D5BFF", video: "#FF5A36", data: "#3DDC97", code: "#B79CFF", mega: "#FF7AB6", agent: "#FFD60A", plan: "#2D5BFF", cta: "#FF5A36" };
-const H = "Hind", D = "Montserrat";
-const fh = typeof document !== "undefined" ? delayRender("fonts") : 0;
-if (typeof document !== "undefined") {
-  Promise.all(([["Hind", "fonts/HindSiliguri-Bold.ttf", "700"], ["Hind", "fonts/HindSiliguri-SemiBold.ttf", "600"], ["Montserrat", "fonts/Montserrat.ttf", "100 900"]] as const).map(([n, f, w]) => {
-    const ff = new FontFace(n, `url(${staticFile(f)})`, { weight: w });
-    return ff.load().then(() => document.fonts.add(ff)).catch(() => {});
-  })).then(() => continueRender(fh));
-}
+const BG = "#0B0B0C", INK = "#F2EFE9", MUT = "#8A8782", DIM = "#2A2928", ACC = "#FF5A1F";
+const BN = "Anek", EN = "InterV", MONO = "JBMono";
+const useFonts = (id: string) => {
+  const [h] = React.useState(() => delayRender("fonts"));
+  React.useEffect(() => {
+    Promise.all([[BN, "AnekBangla.ttf", "100 800"], [EN, "Inter.ttf", "100 900"], [MONO, "JetBrainsMono-Regular.ttf", "400"]].map(([n, f, w]) => {
+      const ff = new FontFace(n, `url(${staticFile(`masumtech/${id}/fonts/${f}`)})`, { weight: w });
+      return ff.load().then(() => document.fonts.add(ff)).catch(() => {});
+    })).then(() => continueRender(h));
+  }, [h, id]);
+};
 const bn = (s: number | string) => String(s).replace(/\d/g, (d) => "০১২৩৪৫৬৭৮৯"[+d]);
 const cl = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
-const ease = Easing.bezier(0.22, 1, 0.36, 1);
-// hand-made "boil": every 3 frames each sticker shifts a hair, like stop-motion paper cut-outs
-const rnd = (n: number) => { const x = Math.sin(n * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); };
-const boil = (f: number, seed: number) => { const k = Math.floor(f / 3) + seed * 17; return `translate(${(rnd(k) - 0.5) * 4}px, ${(rnd(k + 5) - 0.5) * 4}px) rotate(${(rnd(k + 9) - 0.5) * 0.8}deg)`; };
-let SEED = 0;
+const E = Easing.bezier(0.16, 1, 0.3, 1); // expo-out: fast in, long settle
+const t = (f: number, a: number, b: number, from = 0, to = 1) => interpolate(f, [a, b], [from, to], { ...cl, easing: E });
 const keyOf = (s: Scene) => (s.kind === "cta" ? "cta" : s.icon);
+const bnType = (w = 600, wd = 100): React.CSSProperties => ({ fontFamily: BN, fontWeight: w, fontVariationSettings: `"wdth" ${wd}` });
+const enType = (w = 600): React.CSSProperties => ({ fontFamily: EN, fontWeight: w, fontFeatureSettings: '"tnum","ss01"' });
 
-const useSp = (delay = 0, damping = 12, mass = 0.6) => {
-  const f = useCurrentFrame(); const { fps } = useVideoConfig();
-  return spring({ frame: f - delay, fps, config: { damping, mass } });
+// line-by-line mask reveal (text slides up from behind a hairline mask)
+const Reveal: React.FC<{ d?: number; children: React.ReactNode; style?: React.CSSProperties }> = ({ d = 0, children, style }) => {
+  const f = useCurrentFrame(); const p = t(f, d, d + 18);
+  return <div style={{ overflow: "hidden", ...style }}><div style={{ transform: `translateY(${(1 - p) * 105}%)`, opacity: 0.2 + 0.8 * p }}>{children}</div></div>;
 };
-const lin = (f: number, a: number, b: number, from = 0, to = 1) => interpolate(f, [a, b], [from, to], { ...cl, easing: ease });
-
-// sticker card: ink border + hard shadow, pops in with a little rotation
-const Card: React.FC<{ d?: number; rot?: number; bg?: string; style?: React.CSSProperties; children?: React.ReactNode; shadow?: number }> = ({ d = 0, rot = 0, bg = WH, style, children, shadow = 14 }) => {
-  const p = useSp(d); const f = useCurrentFrame(); const seed = React.useMemo(() => ++SEED, []);
-  return <div style={{ position: "absolute", background: bg, border: `7px solid ${INK}`, borderRadius: 30, boxShadow: `${shadow}px ${shadow}px 0 ${INK}`,
-    transform: `scale(${0.4 + 0.6 * p}) rotate(${rot + (1 - p) * -10}deg) ${boil(f, seed)}`, opacity: Math.min(1, p * 1.6), ...style }}>{children}</div>;
+const Fade: React.FC<{ d?: number; y?: number; children: React.ReactNode; style?: React.CSSProperties }> = ({ d = 0, y = 30, children, style }) => {
+  const f = useCurrentFrame(); const p = t(f, d, d + 20);
+  return <div style={{ opacity: p, transform: `translateY(${(1 - p) * y}px)`, ...style }}>{children}</div>;
 };
-const Chip: React.FC<{ d: number; t: string; bg?: string; rot?: number; style?: React.CSSProperties }> = ({ d, t, bg = WH, rot = 0, style }) => {
-  const p = useSp(d, 10); const f = useCurrentFrame();
-  return <div style={{ display: "inline-block", padding: "14px 30px", background: bg, border: `6px solid ${INK}`, borderRadius: 999, boxShadow: `7px 7px 0 ${INK}`,
-    fontFamily: /[a-z]/i.test(t) ? D : H, fontWeight: 800, fontSize: 46, color: INK, transform: `translateY(${(1 - p) * 60}px) rotate(${rot}deg) ${boil(f, d + t.length)}`, opacity: p, ...style }}>{t}</div>;
+const Count: React.FC<{ to: number; a: number; b: number; from?: number; dec?: number; bangla?: boolean }> = ({ to, a, b, from = 0, dec = 0, bangla = true }) => {
+  const f = useCurrentFrame(); const v = t(f, a, b, from, to).toFixed(dec);
+  return <>{bangla ? bn(v) : v}</>;
 };
-const Count: React.FC<{ from: number; to: number; a: number; b: number; suffix?: string; dec?: number }> = ({ from, to, a, b, suffix = "", dec = 0 }) => {
-  const f = useCurrentFrame(); const v = interpolate(f, [a, b], [from, to], { ...cl, easing: Easing.out(Easing.cubic) });
-  return <>{bn(v.toFixed(dec))}{suffix}</>;
-};
-// big Bangla headline with ink outline + hard shadow, words drop in one by one
-const Kinetic: React.FC<{ text: string; d?: number; size?: number; color?: string; top: number; left?: number; align?: "left" | "center" }> = ({ text, d = 0, size = 92, color = WH, top, left = 70, align = "left" }) => {
-  const f = useCurrentFrame(); const { fps } = useVideoConfig();
-  return <div style={{ position: "absolute", left, right: 70, top, textAlign: align, fontFamily: H, fontWeight: 700, fontSize: size, lineHeight: 1.12, color }}>
-    {text.split(" ").map((w, i) => { const p = spring({ frame: f - d - i * 3, fps, config: { damping: 11, mass: 0.5 } });
-      return <span key={i} style={{ display: "inline-block", marginRight: "0.25em", transform: `translateY(${(1 - p) * 70}px) rotate(${(1 - p) * 8}deg)`, opacity: Math.min(1, p * 2),
-        WebkitTextStroke: color === WH ? `3px ${INK}` : undefined, textShadow: color === WH ? `6px 6px 0 ${INK}` : undefined }}>{w}</span>; })}
-  </div>;
-};
-
-/* ---------- header: name lockup + "today we discuss" topic, always on ---------- */
-const Header: React.FC<{ topic: string; cur: number; n: number; prog: number[] }> = ({ topic, cur, n, prog }) => {
+const Rule: React.FC<{ d?: number; top: number; left?: number; right?: number; color?: string }> = ({ d = 0, top, left = 72, right = 72, color = DIM }) => {
   const f = useCurrentFrame();
-  const inP = lin(f, 0, 14);
+  return <div style={{ position: "absolute", top, left, right, height: 2, background: color, transform: `scaleX(${t(f, d, d + 24)})`, transformOrigin: "left" }} />;
+};
+
+/* ---------- header ---------- */
+const Header: React.FC<{ spec: Spec; cur: number; prog: number[] }> = ({ spec, cur, prog }) => {
+  const f = useCurrentFrame();
   return <>
-    <div style={{ position: "absolute", left: 40, right: 40, top: 34, display: "flex", gap: 10 }}>
-      {Array.from({ length: n }, (_, i) => <div key={i} style={{ flex: 1, height: 12, borderRadius: 6, background: "#11111133", border: `3px solid ${INK}`, overflow: "hidden" }}>
-        <div style={{ height: "100%", width: `${(i < cur ? 1 : i === cur ? prog[i] : 0) * 100}%`, background: INK }} /></div>)}
+    <div style={{ position: "absolute", left: 72, right: 72, top: 56, display: "flex", gap: 8 }}>
+      {prog.map((p, i) => <div key={i} style={{ flex: 1, height: 4, borderRadius: 2, background: DIM, overflow: "hidden" }}>
+        <div style={{ height: "100%", width: `${(i < cur ? 1 : i === cur ? p : 0) * 100}%`, background: INK }} /></div>)}
     </div>
-    <div style={{ position: "absolute", left: 40, top: 82, display: "flex", alignItems: "center", gap: 22, transform: `translateY(${(1 - inP) * -120}px)` }}>
-      <div style={{ width: 118, height: 118, borderRadius: 30, background: INK, color: "#FFD60A", display: "grid", placeItems: "center", fontFamily: D, fontWeight: 900, fontSize: 52, border: `6px solid ${INK}`, boxShadow: `8px 8px 0 ${WH}` }}>KM</div>
+    <div style={{ position: "absolute", left: 72, right: 72, top: 88, display: "flex", alignItems: "center", gap: 20, opacity: t(f, 0, 16) }}>
+      <Img src={staticFile(`masumtech/${spec.id}/logo.svg`)} style={{ width: 66, height: 66 }} />
+      <div style={{ ...enType(700), fontSize: 34, letterSpacing: 4, color: INK, flex: 1 }}>{spec.name || "KASHIM UDDIN MASUM"}</div>
+      <div style={{ ...enType(500), fontSize: 30, color: MUT }}>{spec.handle || "@realmasum"}</div>
+    </div>
+    <Rule top={170} color="#3a3835" />
+    <div style={{ position: "absolute", left: 72, right: 72, top: 196, display: "flex", gap: 22, alignItems: "flex-start" }}>
+      <div style={{ width: 10, height: 10, borderRadius: 5, background: ACC, marginTop: 18, opacity: t(f, 8, 20) }} />
       <div>
-        <div style={{ fontFamily: D, fontWeight: 900, fontSize: 40, letterSpacing: 3, color: INK, lineHeight: 1 }}>KASHIMUDDIN MASUM</div>
-        <div style={{ fontFamily: H, fontWeight: 700, fontSize: 58, color: INK, lineHeight: 1.15 }}>কাশিমুদ্দিন মাসুম</div>
+        <Reveal d={6}><div style={{ ...bnType(500), fontSize: 30, color: MUT, lineHeight: 1.3 }}>আজকে আমরা আলোচনা করবো</div></Reveal>
+        <Reveal d={10}><div style={{ ...bnType(600, 96), fontSize: 42, color: INK, lineHeight: 1.25 }}>{spec.topic || spec.title}</div></Reveal>
       </div>
-    </div>
-    <div style={{ position: "absolute", left: 40, right: 40, top: 236, background: WH, border: `6px solid ${INK}`, borderRadius: 24, boxShadow: `9px 9px 0 ${INK}`, padding: "14px 26px",
-      transform: `translateX(${(1 - lin(f, 6, 22)) * -1100}px)` }}>
-      <div style={{ fontFamily: H, fontWeight: 600, fontSize: 32, color: "#555", lineHeight: 1.2 }}>আজকে আমরা আলোচনা করবো</div>
-      <div style={{ fontFamily: H, fontWeight: 700, fontSize: 44, color: INK, lineHeight: 1.2 }}>{topic}</div>
     </div>
   </>;
 };
 
-/* ---------- captions: sticker box, current word on a yellow marker ---------- */
+/* ---------- captions: lower third, clean, active word in accent ---------- */
 const Captions: React.FC<{ text: string; frames: number }> = ({ text, frames }) => {
   const f = useCurrentFrame();
   const w = text.split(/\s+/); const speak = Math.max(1, frames - 14);
   const wt = w.map((x) => x.length + 2); const tot = wt.reduce((a, b) => a + b, 0);
   let acc = 0; const at = wt.map((x) => { const s = acc; acc += x; return (s / tot) * speak; });
   let n = at.findIndex((_, i) => f < (at[i + 1] ?? Infinity)); if (n < 0) n = w.length - 1;
-  const per = 4; const c0 = Math.floor(n / per) * per;
-  const pop = spring({ frame: f - at[c0], fps: 30, config: { damping: 12, mass: 0.4 } });
-  return <div style={{ position: "absolute", left: 60, right: 60, top: 1440, display: "flex", justifyContent: "center" }}>
-    <div style={{ background: WH, border: `7px solid ${INK}`, borderRadius: 28, boxShadow: `12px 12px 0 ${INK}`, padding: "18px 30px", textAlign: "center",
-      fontFamily: H, fontWeight: 700, fontSize: 66, lineHeight: 1.3, color: INK, transform: `scale(${0.92 + 0.08 * pop})` }}>
-      {w.slice(c0, c0 + per).map((x, j) => { const i = c0 + j;
-        return <span key={i} style={{ display: "inline-block", margin: "0 8px", padding: "0 10px", borderRadius: 12, background: i === n ? "#FFD60A" : "transparent", opacity: i <= n ? 1 : 0.35 }}>{x}</span>; })}
-    </div>
+  const per = 5; const c0 = Math.floor(n / per) * per;
+  const p = t(f, at[c0], at[c0] + 8);
+  return <div style={{ position: "absolute", left: 72, right: 72, top: 1500, textAlign: "center", ...bnType(600, 100), fontSize: 64, lineHeight: 1.3,
+    opacity: p, transform: `translateY(${(1 - p) * 14}px)` }}>
+    {w.slice(c0, c0 + per).map((x, j) => { const i = c0 + j;
+      return <span key={i} style={{ color: i === n ? ACC : i < n ? INK : "#5b5955", marginRight: "0.26em" }}>{x}</span>; })}
   </div>;
 };
 
-/* ---------- scene title: big number slam or kicker, then the title sticker ---------- */
+/* ---------- scene title: index + headline ---------- */
 const Title: React.FC<{ s: Scene }> = ({ s }) => {
   const f = useCurrentFrame();
-  const slam = s.n ? lin(f, 0, 16) : 1;
-  const big = 1 + (1 - slam) * 1.8;
-  const lineW = lin(f, 26, 44);
+  const words = s.title.split(" ");
+  // split headline into ~2 balanced lines for the mask reveal
+  const half = Math.ceil(words.length / 2); const lines = s.title.length > 18 ? [words.slice(0, half).join(" "), words.slice(half).join(" ")] : [s.title];
   return <>
-    {s.n ? <div style={{ position: "absolute", left: 60, top: 420, width: 170, height: 170, borderRadius: 36, background: INK, color: "#FFD60A", display: "grid", placeItems: "center",
-      fontFamily: H, fontWeight: 700, fontSize: 140, lineHeight: 1, transform: `translate(${(1 - slam) * 380}px, ${(1 - slam) * 380}px) scale(${big}) rotate(${(1 - slam) * -14}deg) ${boil(f, 3)}`, boxShadow: `10px 10px 0 ${WH}`, zIndex: 3 }}>
-      <span style={{ marginTop: 16 }}>{bn(s.n)}</span></div> : null}
-    <div style={{ position: "absolute", left: s.n ? 260 : 70, right: 60, top: 404, fontFamily: H, fontWeight: 700, fontSize: 34, color: INK, opacity: lin(f, 8, 18) }}>
-      {s.n ? "নম্বর স্কিল" : s.kick}</div>
-    <Kinetic text={s.title} d={s.n ? 14 : 4} left={s.n ? 260 : 70} size={s.n ? 64 : s.title.length > 26 ? 76 : 88} top={s.n ? 470 : 466} />
-    <svg width="1080" height="120" style={{ position: "absolute", left: 0, top: s.n ? 612 : 640 }}>
-      <path d={`M${s.n ? 262 : 72} 40 C 380 18, 560 58, 760 30 S 980 34, 1000 38`} fill="none" stroke={INK} strokeWidth="10" strokeLinecap="round" pathLength={1} strokeDasharray="1" strokeDashoffset={1 - lineW} />
-    </svg>
+    <div style={{ position: "absolute", left: 72, right: 72, top: 372, display: "flex", alignItems: "center", gap: 18, opacity: t(f, 4, 18) }}>
+      <div style={{ ...enType(600), fontSize: 28, color: ACC }}>{s.n ? `0${s.n}` : "—"}</div>
+      <div style={{ height: 2, width: t(f, 6, 30) * 80, background: ACC }} />
+      <div style={{ ...bnType(500), fontSize: 30, color: MUT }}>{s.n ? `স্কিল নম্বর ${bn(s.n)}` : s.kick}</div>
+    </div>
+    <div style={{ position: "absolute", left: 72, right: 72, top: 430 }}>
+      {lines.map((l, i) => <Reveal key={i} d={8 + i * 5}><div style={{ ...bnType(650, 92), fontSize: s.title.length > 30 ? 78 : 92, lineHeight: 1.12, color: INK, letterSpacing: -1 }}>{l}</div></Reveal>)}
+    </div>
   </>;
 };
 
-/* ---------- one diagram per scene ---------- */
+/* ---------- hairline diagrams, one per scene (stage y≈700..1380) ---------- */
+const Y0 = 720;
+const Box: React.FC<{ x: number; y: number; w: number; h: number; d?: number; r?: number; fill?: string; stroke?: string }> = ({ x, y, w, h, d = 0, r = 18, fill = "transparent", stroke = "#4a4845" }) => {
+  const f = useCurrentFrame(); const p = t(f, d, d + 22);
+  return <div style={{ position: "absolute", left: x, top: y + (1 - p) * 40, width: w, height: h, borderRadius: r, border: `2px solid ${stroke}`, background: fill, opacity: p }} />;
+};
+
 const HookArt: React.FC = () => {
   const f = useCurrentFrame();
-  const yr = Math.round(interpolate(f, [4, 34], [2024, 2027], cl));
+  const yr = Math.round(interpolate(f, [6, 40], [2024, 2027], { ...cl, easing: Easing.out(Easing.cubic) }));
   return <>
-    <div style={{ position: "absolute", left: 0, right: 0, top: 640, textAlign: "center", fontFamily: H, fontWeight: 700, fontSize: 330, lineHeight: 1, color: WH, WebkitTextStroke: `8px ${INK}`, textShadow: `16px 16px 0 ${INK}`,
-      transform: `scale(${1 + Math.sin(f / 9) * 0.01})` }}>{bn(yr)}</div>
-    <div style={{ position: "absolute", left: 70, right: 70, top: 1040, display: "flex", justifyContent: "space-between" }}>
-      {[5, 4, 3, 2, 1].map((k, i) => { const p = spring({ frame: f - 30 - i * 5, fps: 30, config: { damping: 10, mass: 0.5 } });
-        return <div key={k} style={{ width: 160, height: 160, borderRadius: 30, background: [BG.video, BG.data, BG.code, BG.mega, WH][i], border: `7px solid ${INK}`, boxShadow: `9px 9px 0 ${INK}`,
-          display: "grid", placeItems: "center", fontFamily: D, fontWeight: 900, fontSize: 90, color: INK, transform: `translateY(${(1 - p) * 200}px) rotate(${(i - 2) * 4 * p}deg)`, opacity: p }}>?</div>; })}
+    <div style={{ position: "absolute", left: 60, top: Y0 + 20, ...bnType(700, 80), fontSize: 340, lineHeight: 1, color: INK, letterSpacing: -10, opacity: t(f, 0, 12) }}>{bn(yr)}<span style={{ color: ACC }}>.</span></div>
+    <Rule d={30} top={Y0 + 390} />
+    <div style={{ position: "absolute", left: 72, right: 72, top: Y0 + 420, display: "flex", gap: 18 }}>
+      {[5, 4, 3, 2, 1].map((k, i) => { const p = t(f, 36 + i * 5, 56 + i * 5);
+        return <div key={k} style={{ flex: 1, height: 150, borderRadius: 16, border: `2px solid ${p > 0.95 && i === 4 ? ACC : "#4a4845"}`, display: "grid", placeItems: "center",
+          ...enType(300), fontSize: 64, color: i === 4 ? ACC : MUT, opacity: p, transform: `translateY(${(1 - p) * 40}px)` }}>{bn(k)}</div>; })}
     </div>
-    <Card d={50} rot={-8} bg={INK} style={{ right: 70, top: 600, padding: "14px 30px", zIndex: 2 }}><div style={{ fontFamily: H, fontWeight: 700, fontSize: 60, color: "#FFD60A" }}>৫টি স্কিল</div></Card>
   </>;
 };
 
-const WhyArt: React.FC<{ s: Scene }> = ({ s }) => {
+const WhyArt: React.FC = () => {
   const f = useCurrentFrame();
-  const a = lin(f, 20, 50), b = lin(f, 30, 75);
+  const a = t(f, 20, 60), b = t(f, 34, 84);
+  const H = 420;
   return <>
-    <Card d={10} style={{ left: 70, right: 70, top: 700, height: 520 }}>
-      <div style={{ position: "absolute", left: 60, right: 60, bottom: 70, height: 360, display: "flex", alignItems: "flex-end", gap: 70 }}>
-        {[["সাধারণ চাকরি", 0.58 * a, "#dddddd"], ["AI স্কিল চাওয়া চাকরি", 0.94 * b, BG.video]].map(([t, h, c], i) =>
-          <div key={i} style={{ flex: 1, display: "flex", flexDirection: "column", alignItems: "center", height: "100%", justifyContent: "flex-end" }}>
-            <div style={{ width: "100%", height: `${(h as number) * 100}%`, background: c as string, border: `6px solid ${INK}`, borderRadius: "18px 18px 0 0" }} />
-          </div>)}
-      </div>
-      <div style={{ position: "absolute", left: 60, right: 60, bottom: 14, display: "flex", gap: 70, fontFamily: H, fontWeight: 700, fontSize: 32, color: INK, textAlign: "center" }}>
-        <div style={{ flex: 1 }}>সাধারণ চাকরি</div><div style={{ flex: 1 }}>AI স্কিল চাওয়া চাকরি</div></div>
-    </Card>
-    <Card d={60} rot={6} bg="#FFD60A" style={{ right: 90, top: 650, padding: "10px 34px", zIndex: 2 }}>
-      <div style={{ fontFamily: D, fontWeight: 900, fontSize: 110, color: INK, lineHeight: 1.05 }}>+<Count from={0} to={62} a={60} b={95} />%</div>
-      <div style={{ fontFamily: H, fontWeight: 600, fontSize: 28, color: INK }}>বেশি বেতন অফার (PwC ২০২৬)</div>
-    </Card>
+    <div style={{ position: "absolute", left: 72, top: Y0, ...enType(200), fontSize: 230, lineHeight: 1, color: INK, letterSpacing: -8 }}>
+      +<Count to={62} a={40} b={90} bangla={false} /><span style={{ color: ACC }}>%</span></div>
+    <Fade d={50}><div style={{ position: "absolute", left: 80, top: Y0 + 250, ...bnType(500), fontSize: 32, color: MUT, maxWidth: 440, lineHeight: 1.35 }}>AI স্কিল চাওয়া চাকরিতে বেশি বেতন অফার · PwC ২০২৬</div></Fade>
+    <div style={{ position: "absolute", right: 72, top: Y0 + 40, width: 360, height: H, display: "flex", alignItems: "flex-end", gap: 40, borderBottom: `2px solid #4a4845` }}>
+      <div style={{ flex: 1, height: H * 0.58 * a, border: `2px solid #4a4845`, borderBottom: "none", borderRadius: "10px 10px 0 0" }} />
+      <div style={{ flex: 1, height: H * 0.94 * b, background: ACC, borderRadius: "10px 10px 0 0" }} />
+    </div>
+    <div style={{ position: "absolute", right: 72, top: Y0 + H + 56, width: 360, display: "flex", gap: 40, ...bnType(500), fontSize: 26, color: MUT, textAlign: "center", opacity: t(f, 40, 60) }}>
+      <div style={{ flex: 1 }}>সাধারণ</div><div style={{ flex: 1, color: INK }}>AI স্কিল</div></div>
   </>;
 };
 
 const VideoArt: React.FC = () => {
   const f = useCurrentFrame();
-  const head = lin(f, 30, 200);
-  const clips = [[0, 0.22, "#FFD60A"], [0.22, 0.4, "#2D5BFF"], [0.4, 0.62, "#3DDC97"], [0.62, 0.8, "#FF7AB6"], [0.8, 1, "#B79CFF"]] as const;
-  const feed = (f * 4) % 560;
+  const head = t(f, 30, 220);
+  const clips = [[0, 0.24], [0.26, 0.44], [0.46, 0.7], [0.72, 0.86], [0.88, 1]];
   return <>
-    <Card d={8} rot={-4} bg={INK} style={{ left: 90, top: 690, width: 340, height: 560, borderRadius: 50, overflow: "hidden" }}>
-      <div style={{ position: "absolute", inset: 16, borderRadius: 36, overflow: "hidden", background: "#222" }}>
-        {[0, 1, 2].map((k) => <div key={k} style={{ position: "absolute", left: 0, right: 0, height: 560, top: k * 560 - feed, background: ["#FFD60A", "#2D5BFF", "#3DDC97"][k] }}>
-          <div style={{ position: "absolute", left: 30, bottom: 90, width: 180, height: 22, borderRadius: 11, background: INK }} />
-          <div style={{ position: "absolute", left: 30, bottom: 54, width: 120, height: 22, borderRadius: 11, background: "#1118" }} />
-          <svg viewBox="0 0 24 24" width="70" height="70" style={{ position: "absolute", right: 24, bottom: 160, transform: `scale(${1 + Math.max(0, Math.sin(f / 6)) * 0.25})` }}><path d="M12 21s-8-5.2-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.8-8 11-8 11z" fill={WH} stroke={INK} strokeWidth="2" /></svg>
-        </div>)}
-      </div>
-    </Card>
-    <Card d={18} rot={2} style={{ left: 470, right: 70, top: 760, height: 330, padding: 26 }}>
-      <div style={{ fontFamily: H, fontWeight: 700, fontSize: 34, color: INK, marginBottom: 16 }}>টাইমলাইন</div>
-      {[0, 1].map((row) => <div key={row} style={{ position: "relative", height: 80, marginBottom: 18, background: "#eee", borderRadius: 14, border: `4px solid ${INK}` }}>
-        {clips.map(([a, b, c], i) => { const p = lin(f, 26 + i * 8 + row * 20, 40 + i * 8 + row * 20);
-          return <div key={i} style={{ position: "absolute", top: 6, bottom: 6, left: `${a * 100}%`, width: `${(b - a) * 100 - 1}%`, background: row ? "#ffffff" : c, border: `3px solid ${INK}`, borderRadius: 8, transform: `translateY(${(1 - p) * -90}px)`, opacity: p,
-            backgroundImage: row ? "repeating-linear-gradient(90deg,#111 0 3px,transparent 3px 10px)" : undefined }} />; })}
+    <Box x={72} y={Y0} w={300} h={560} r={44} d={4} />
+    <div style={{ position: "absolute", left: 96, top: Y0 + 24, width: 252, height: 512, borderRadius: 28, overflow: "hidden", opacity: t(f, 10, 30) }}>
+      {[0, 1, 2].map((k) => <div key={k} style={{ position: "absolute", left: 0, right: 0, height: 512, top: k * 512 - ((f * 3) % 512), background: ["#1b1a19", "#232120", "#1b1a19"][k] }}>
+        <div style={{ position: "absolute", left: 20, bottom: 60, width: 150, height: 10, borderRadius: 5, background: "#4a4845" }} />
+        <div style={{ position: "absolute", left: 20, bottom: 36, width: 100, height: 10, borderRadius: 5, background: "#3a3835" }} />
+        <div style={{ position: "absolute", right: 22, bottom: 130, width: 16, height: 16, borderRadius: 8, background: k === 1 ? ACC : "#4a4845" }} />
       </div>)}
-      <div style={{ position: "absolute", top: 70, bottom: 20, left: `calc(26px + ${head} * (100% - 52px))`, width: 6, background: "#FF5A36", boxShadow: `0 0 0 3px ${INK}` }} />
-    </Card>
-    <div style={{ position: "absolute", left: 470, right: 40, top: 1130, display: "flex", flexWrap: "wrap", gap: 16 }}>
-      {["CapCut", "Premiere Pro", "Descript"].map((t, i) => <Chip key={t} d={60 + i * 8} t={t} rot={(i - 1) * 3} style={{ fontSize: 36, padding: "10px 22px" }} />)}
+    </div>
+    <div style={{ position: "absolute", left: 420, right: 72, top: Y0 + 90 }}>
+      <Fade d={16}><div style={{ ...bnType(500), fontSize: 28, color: MUT, marginBottom: 18 }}>টাইমলাইন</div></Fade>
+      {[0, 1, 2].map((row) => <div key={row} style={{ position: "relative", height: 54, marginBottom: 14 }}>
+        {clips.map(([a, b], i) => { const p = t(f, 24 + i * 7 + row * 12, 44 + i * 7 + row * 12);
+          return <div key={i} style={{ position: "absolute", top: 0, bottom: 0, left: `${a * 100}%`, width: `${(b - a) * 100}%`, borderRadius: 8,
+            background: row === 0 ? (i === 2 ? ACC : "#3a3835") : "transparent", border: row ? "2px solid #3a3835" : "none", transform: `scaleX(${p})`, transformOrigin: "left" }} />; })}
+      </div>)}
+      <div style={{ position: "absolute", top: 52, height: 196, left: `${head * 100}%`, width: 2, background: INK }} />
+      <div style={{ position: "absolute", top: 40, left: `calc(${head * 100}% - 7px)`, width: 16, height: 16, borderRadius: 8, background: INK }} />
+    </div>
+    <div style={{ position: "absolute", left: 420, right: 72, top: Y0 + 380, display: "flex", flexDirection: "column", gap: 10 }}>
+      {["CapCut", "Premiere Pro", "Descript"].map((x, i) => <Reveal key={x} d={70 + i * 6}><div style={{ ...enType(500), fontSize: 40, color: i ? MUT : INK }}>{x}</div></Reveal>)}
     </div>
   </>;
 };
 
 const DataArt: React.FC = () => {
   const f = useCurrentFrame();
-  const vals = [42, 67, 38, 85, 59];
+  const vals = [0.42, 0.66, 0.38, 0.92, 0.58, 0.74];
   return <>
-    <Card d={8} rot={-2} style={{ left: 70, top: 700, width: 520, height: 420, padding: 20 }}>
-      <div style={{ display: "grid", gridTemplateColumns: "repeat(4,1fr)", gap: 0, border: `4px solid ${INK}`, borderRadius: 10, overflow: "hidden" }}>
-        {Array.from({ length: 24 }, (_, i) => { const r = Math.floor(i / 4), c = i % 4; const on = f > 20 + i * 3;
-          return <div key={i} style={{ height: 60, borderRight: c < 3 ? `3px solid ${INK}` : "none", borderBottom: r < 5 ? `3px solid ${INK}` : "none", background: r === 0 ? "#3DDC97" : on ? "#fff" : "#f2f2f2",
-            fontFamily: D, fontWeight: 800, fontSize: 26, display: "grid", placeItems: "center", color: INK }}>{r === 0 ? ["মাস", "সেল", "লাভ", "%"][c] : on ? bn((r * 37 + c * 13) % 90 + 10) : ""}</div>; })}
-      </div>
-    </Card>
-    <Card d={30} rot={3} style={{ left: 560, right: 60, top: 760, height: 380, padding: 24 }}>
-      <div style={{ position: "absolute", left: 24, right: 24, bottom: 24, top: 24, display: "flex", alignItems: "flex-end", gap: 14 }}>
-        {vals.map((v, i) => <div key={i} style={{ flex: 1, height: `${v * lin(f, 60 + i * 6, 90 + i * 6)}%`, background: i === 3 ? "#FF5A36" : "#2D5BFF", border: `4px solid ${INK}`, borderRadius: "10px 10px 0 0" }} />)}
-      </div>
-    </Card>
-    <Card d={100} rot={-5} bg="#FFD60A" style={{ left: 120, top: 1150, padding: "6px 30px", zIndex: 2 }}>
-      <div style={{ fontFamily: H, fontWeight: 700, fontSize: 54, color: INK }}>
-        <span style={{ position: "relative" }}>১ দিন<span style={{ position: "absolute", left: -6, right: -6, top: "52%", height: 8, background: "#FF5A36", transform: `scaleX(${lin(f, 115, 130)})`, transformOrigin: "left" }} /></span> → ১০ মিনিট</div>
-    </Card>
+    <div style={{ position: "absolute", left: 72, right: 72, top: Y0, height: 300, display: "grid", gridTemplateColumns: "repeat(4,1fr)", borderTop: `2px solid #3a3835` }}>
+      {Array.from({ length: 16 }, (_, i) => { const r = Math.floor(i / 4); const on = t(f, 14 + i * 3, 24 + i * 3);
+        return <div key={i} style={{ borderBottom: "2px solid #2a2928", display: "flex", alignItems: "center", paddingLeft: 6, ...(r === 0 ? bnType(500) : enType(400)), fontSize: r === 0 ? 26 : 34, color: r === 0 ? MUT : INK, opacity: on }}>
+          {r === 0 ? ["মাস", "সেল", "লাভ", "বৃদ্ধি"][i % 4] : bn(((i * 37) % 80) + 12)}</div>; })}
+    </div>
+    <div style={{ position: "absolute", left: 72, right: 72, top: Y0 + 340, height: 260, display: "flex", alignItems: "flex-end", gap: 22, borderBottom: "2px solid #4a4845" }}>
+      {vals.map((v, i) => <div key={i} style={{ flex: 1, height: `${v * 100 * t(f, 60 + i * 5, 96 + i * 5)}%`, background: i === 3 ? ACC : "#3a3835", borderRadius: "8px 8px 0 0" }} />)}
+    </div>
+    <div style={{ position: "absolute", left: 72, top: Y0 + 630, display: "flex", alignItems: "baseline", gap: 26, opacity: t(f, 110, 130) }}>
+      <div style={{ ...bnType(600), fontSize: 48, color: MUT, position: "relative" }}>১ দিন<div style={{ position: "absolute", left: -4, right: -4, top: "55%", height: 3, background: MUT, transform: `scaleX(${t(f, 125, 140)})`, transformOrigin: "left" }} /></div>
+      <div style={{ ...enType(300), fontSize: 48, color: MUT }}>→</div>
+      <div style={{ ...bnType(650), fontSize: 64, color: ACC }}>১০ মিনিট</div>
+    </div>
   </>;
 };
 
-const CODE = ["<header>Masum Tech</header>", "<h1>আমার প্রথম সাইট</h1>", "<button>শুরু করুন</button>", "const ai = new Agent()", "ai.build('landing page')"];
-const CodeArt: React.FC<{ s: Scene }> = () => {
+const CODE = ["const site = await ai.build({", "  type: 'landing page',", "  lang: 'bn',", "})", "deploy(site)  // ✓ live"];
+const CodeArt: React.FC = () => {
   const f = useCurrentFrame();
-  const chars = Math.floor(Math.max(0, f - 14) * 1.6);
-  let left = chars;
-  const site = useSp(150, 11);
+  let left = Math.floor(Math.max(0, f - 12) * 1.4);
   return <>
-    <Card d={8} rot={-2} bg={INK} style={{ left: 70, right: 230, top: 690, height: 400, padding: 28 }}>
-      <div style={{ display: "flex", gap: 12, marginBottom: 20 }}>{["#FF5A36", "#FFD60A", "#3DDC97"].map((c) => <div key={c} style={{ width: 26, height: 26, borderRadius: 13, background: c }} />)}</div>
-      {CODE.map((l, i) => { const t = l.slice(0, Math.max(0, left)); left -= l.length;
-        return <div key={i} style={{ fontFamily: "JetBrains Mono, Consolas, monospace", fontSize: 30, lineHeight: 1.6, color: i < 3 ? "#B79CFF" : "#3DDC97", whiteSpace: "pre" }}>{t}{left < 0 && left > -l.length - 1 && Math.floor(f / 8) % 2 ? "▌" : ""}</div>; })}
-    </Card>
-    <div style={{ position: "absolute", left: 420, right: 60, top: 930, height: 330, background: WH, border: `7px solid ${INK}`, borderRadius: 26, boxShadow: `14px 14px 0 ${INK}`,
-      transform: `scale(${0.3 + 0.7 * site}) rotate(${4 - 4 * site}deg)`, opacity: site, overflow: "hidden", zIndex: 2 }}>
-      <div style={{ height: 50, background: "#FFD60A", borderBottom: `5px solid ${INK}`, fontFamily: D, fontWeight: 900, fontSize: 24, padding: "10px 20px", color: INK }}>Masum Tech</div>
-      <div style={{ padding: 22, fontFamily: H, fontWeight: 700, fontSize: 44, color: INK }}>আমার প্রথম সাইট</div>
-      <div style={{ marginLeft: 22, display: "inline-block", background: "#FF5A36", border: `5px solid ${INK}`, borderRadius: 16, padding: "8px 26px", fontFamily: H, fontWeight: 700, fontSize: 34, color: WH, boxShadow: `6px 6px 0 ${INK}` }}>শুরু করুন</div>
+    <Box x={72} y={Y0} w={936} h={370} r={20} d={2} />
+    <div style={{ position: "absolute", left: 104, top: Y0 + 30, display: "flex", gap: 10, opacity: t(f, 8, 20) }}>{[0, 1, 2].map((k) => <div key={k} style={{ width: 14, height: 14, borderRadius: 7, background: "#3a3835" }} />)}</div>
+    <div style={{ position: "absolute", left: 104, top: Y0 + 74 }}>
+      {CODE.map((l, i) => { const s = l.slice(0, Math.max(0, left)); const typing = left > 0 && left <= l.length; left -= l.length;
+        return <div key={i} style={{ fontFamily: MONO, fontSize: 34, lineHeight: 1.55, color: i === 4 ? ACC : i % 2 ? MUT : INK, whiteSpace: "pre" }}>{s}{typing && Math.floor(f / 8) % 2 ? <span style={{ color: ACC }}>▍</span> : ""}</div>; })}
     </div>
-    <Card d={175} rot={-6} bg="#FFD60A" style={{ left: 80, top: 1120, padding: "6px 26px", zIndex: 3 }}>
-      <div style={{ fontFamily: D, fontWeight: 900, fontSize: 84, color: INK, lineHeight: 1.05 }}><Count from={0} to={178} a={175} b={215} />%</div>
-      <div style={{ fontFamily: H, fontWeight: 600, fontSize: 26, color: INK }}>বৃদ্ধি, AI ইন্টিগ্রেশন (Upwork)</div>
-    </Card>
+    <div style={{ position: "absolute", left: 72, top: Y0 + 420, display: "flex", alignItems: "flex-end", gap: 30 }}>
+      <div style={{ ...enType(200), fontSize: 200, lineHeight: 0.9, color: INK, letterSpacing: -6, opacity: t(f, 160, 175) }}><Count to={178} a={160} b={210} bangla={false} /><span style={{ color: ACC }}>%</span></div>
+      <Fade d={180}><div style={{ ...bnType(500), fontSize: 30, color: MUT, lineHeight: 1.35, paddingBottom: 18 }}>বছরে বৃদ্ধি<br />AI ইন্টিগ্রেশন · Upwork</div></Fade>
+    </div>
   </>;
 };
 
 const MegaArt: React.FC = () => {
   const f = useCurrentFrame();
-  const likes = interpolate(f, [30, 220], [0, 12.4], cl);
+  const pts = [[0, 300], [140, 262], [260, 278], [400, 190], [540, 168], [700, 70], [936, 10]];
+  const d = pts.map((p, i) => (i ? "L" : "M") + p[0] + " " + p[1]).join(" ");
+  const p = t(f, 30, 140);
+  const last = pts[pts.length - 1];
   return <>
-    <Card d={8} rot={-3} style={{ left: 90, top: 700, width: 520, height: 540, overflow: "hidden" }}>
-      <div style={{ display: "flex", alignItems: "center", gap: 16, padding: 20 }}>
-        <div style={{ width: 70, height: 70, borderRadius: 35, background: INK, color: "#FFD60A", display: "grid", placeItems: "center", fontFamily: D, fontWeight: 900, fontSize: 28 }}>KM</div>
-        <div style={{ fontFamily: H, fontWeight: 700, fontSize: 34, color: INK }}>কাশিমুদ্দিন মাসুম</div></div>
-      <div style={{ height: 290, margin: "0 20px", borderRadius: 18, border: `5px solid ${INK}`, background: "#FFD60A", display: "grid", placeItems: "center", fontFamily: H, fontWeight: 700, fontSize: 64, color: INK }}>নতুন ভিডিও</div>
-      <div style={{ padding: "18px 24px", fontFamily: D, fontWeight: 900, fontSize: 44, color: INK }}>♥ {bn(likes.toFixed(1))}K</div>
-    </Card>
-    {Array.from({ length: 8 }, (_, i) => { const st = 40 + i * 22; const t = (f - st) / 50; if (t < 0 || t > 1) return null;
-      return <svg key={i} viewBox="0 0 24 24" width="80" height="80" style={{ position: "absolute", left: 520 + (i % 3) * 60 + Math.sin(t * 6 + i) * 30, top: 1150 - t * 420, opacity: 1 - t, transform: `scale(${0.6 + t})` }}>
-        <path d="M12 21s-8-5.2-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.8-8 11-8 11z" fill="#FF5A36" stroke={INK} strokeWidth="2" /></svg>; })}
-    <Card d={40} rot={4} style={{ left: 640, right: 60, top: 740, height: 300, padding: 18 }}>
-      <svg viewBox="0 0 300 220" style={{ width: "100%", height: "100%" }}>
-        <path d="M10 200 L70 170 L120 180 L170 120 L220 100 L290 20" fill="none" stroke={INK} strokeWidth="12" strokeLinecap="round" strokeLinejoin="round" strokeDasharray="500" strokeDashoffset={500 * (1 - lin(f, 50, 120))} />
-        <path d="M10 200 L70 170 L120 180 L170 120 L220 100 L290 20" fill="none" stroke="#FF7AB6" strokeWidth="5" strokeLinecap="round" strokeLinejoin="round" strokeDasharray="500" strokeDashoffset={500 * (1 - lin(f, 50, 120))} />
-      </svg>
-    </Card>
-    <div style={{ position: "absolute", left: 640, right: 40, top: 1080, display: "flex", flexWrap: "wrap", gap: 14 }}>
-      {["SEO", "কপিরাইটিং", "ব্র্যান্ড"].map((t, i) => <Chip key={t} d={80 + i * 8} t={t} rot={(i - 1) * 3} style={{ fontSize: 34, padding: "8px 20px" }} />)}
+    <div style={{ position: "absolute", left: 72, top: Y0, ...enType(200), fontSize: 200, lineHeight: 1, color: INK, letterSpacing: -6 }}>
+      <Count to={12.4} a={20} b={200} dec={1} bangla={false} />K</div>
+    <Fade d={30}><div style={{ position: "absolute", left: 80, top: Y0 + 210, ...bnType(500), fontSize: 30, color: MUT }}>ফলোয়ার, একটা পরিষ্কার ব্র্যান্ড থেকে</div></Fade>
+    <svg width="936" height="320" style={{ position: "absolute", left: 72, top: Y0 + 300, overflow: "visible" }}>
+      {[0, 1, 2, 3].map((k) => <line key={k} x1="0" x2="936" y1={k * 100 + 10} y2={k * 100 + 10} stroke="#2a2928" strokeWidth="2" />)}
+      <path d={d} fill="none" stroke={ACC} strokeWidth="5" strokeLinejoin="round" strokeLinecap="round" pathLength={1} strokeDasharray="1" strokeDashoffset={1 - p} />
+      <circle cx={last[0]} cy={last[1]} r={12} fill={ACC} opacity={p > 0.98 ? 1 : 0} />
+    </svg>
+    <div style={{ position: "absolute", left: 72, right: 72, top: Y0 + 660, display: "flex", gap: 40, ...bnType(500), fontSize: 34, color: MUT }}>
+      {["SEO", "কপিরাইটিং", "পার্সোনাল ব্র্যান্ড"].map((x, i) => <Fade key={x} d={90 + i * 8}><span style={{ color: i === 2 ? INK : MUT }}>{x}</span></Fade>)}
     </div>
   </>;
 };
 
-const NODES = [[180, 760, "ট্রিগার", "#FFD60A"], [540, 900, "AI", "#FF5A36"], [180, 1110, "ইমেইল", "#3DDC97"], [900, 760, "ক্লায়েন্ট", "#B79CFF"], [900, 1110, "রিপোর্ট", "#2D5BFF"]] as const;
+const NODES = [[200, 120, "ট্রিগার"], [540, 330, "AI"], [200, 560, "ইমেইল"], [880, 120, "ক্লায়েন্ট"], [880, 560, "রিপোর্ট"]] as const;
 const EDGES = [[0, 1], [1, 2], [1, 3], [1, 4]];
 const AgentArt: React.FC = () => {
   const f = useCurrentFrame();
   return <>
-    <svg width="1080" height="1920" style={{ position: "absolute", inset: 0 }}>
-      {EDGES.map(([a, b], i) => { const p = lin(f, 20 + i * 10, 40 + i * 10); const [x1, y1] = NODES[a], [x2, y2] = NODES[b];
-        return <line key={i} x1={x1} y1={y1} x2={x1 + (x2 - x1) * p} y2={y1 + (y2 - y1) * p} stroke={INK} strokeWidth="12" strokeLinecap="round" />; })}
-      {EDGES.map(([a, b], i) => { const t = ((f - 60 - i * 9) / 36) % 1; if (f < 60 + i * 9) return null; const [x1, y1] = NODES[a], [x2, y2] = NODES[b];
-        return <circle key={"d" + i} cx={x1 + (x2 - x1) * t} cy={y1 + (y2 - y1) * t} r="18" fill={WH} stroke={INK} strokeWidth="6" />; })}
+    <svg width="1080" height="700" style={{ position: "absolute", left: 0, top: Y0 - 20 }}>
+      {EDGES.map(([a, b], i) => { const p = t(f, 20 + i * 8, 46 + i * 8); const [x1, y1] = NODES[a], [x2, y2] = NODES[b];
+        return <line key={i} x1={x1} y1={y1} x2={x1 + (x2 - x1) * p} y2={y1 + (y2 - y1) * p} stroke="#4a4845" strokeWidth="2" />; })}
+      {EDGES.map(([a, b], i) => { if (f < 70 + i * 10) return null; const q = ((f - 70 - i * 10) / 40) % 1; const [x1, y1] = NODES[a], [x2, y2] = NODES[b];
+        return <circle key={"p" + i} cx={x1 + (x2 - x1) * q} cy={y1 + (y2 - y1) * q} r="8" fill={ACC} />; })}
+      {NODES.map(([x, y], i) => { const p = t(f, 8 + i * 6, 30 + i * 6); return <circle key={"n" + i} cx={x} cy={y} r={(i === 1 ? 92 : 14) * p} fill={i === 1 ? ACC : BG} stroke={i === 1 ? ACC : INK} strokeWidth="3" />; })}
     </svg>
-    {NODES.map(([x, y, t, c], i) => { const p = spring({ frame: f - 10 - i * 7, fps: 30, config: { damping: 10, mass: 0.5 } }); const done = i > 1 && f > 110 + i * 12;
-      return <div key={i} style={{ position: "absolute", left: x - (i === 1 ? 120 : 140), top: y - (i === 1 ? 120 : 62), width: i === 1 ? 240 : 280, height: i === 1 ? 240 : 124, borderRadius: i === 1 ? 120 : 28,
-        background: c, border: `7px solid ${INK}`, boxShadow: `10px 10px 0 ${INK}`, display: "grid", placeItems: "center", fontFamily: i === 1 ? D : H, fontWeight: 900, fontSize: i === 1 ? 92 : 46, color: INK,
-        transform: `scale(${p * (i === 1 ? 1 + Math.sin(f / 7) * 0.03 : 1)})` }}>{t}
-        {done ? <div style={{ position: "absolute", right: -22, top: -22, width: 60, height: 60, borderRadius: 30, background: WH, border: `5px solid ${INK}`, display: "grid", placeItems: "center", fontSize: 36, fontFamily: D }}>✓</div> : null}
-      </div>; })}
-    <div style={{ position: "absolute", left: 60, right: 60, top: 1220, display: "flex", justifyContent: "center", gap: 16 }}>
-      {["n8n", "Make", "Zapier"].map((t, i) => <Chip key={t} d={70 + i * 8} t={t} rot={(i - 1) * 3} style={{ fontSize: 34, padding: "6px 22px" }} />)}
+    {NODES.map(([x, y, l], i) => { const done = i > 1 && f > 120 + i * 10;
+      return <div key={i} style={{ position: "absolute", left: x - 160, width: 320, top: Y0 - 20 + y + (i === 1 ? -36 : 30), textAlign: "center", opacity: t(f, 20 + i * 6, 40 + i * 6),
+        ...(i === 1 ? enType(700) : bnType(500)), fontSize: i === 1 ? 64 : 36, color: i === 1 ? BG : INK }}>{l}{done ? <span style={{ color: ACC, ...enType(600) }}>  ✓</span> : null}</div>; })}
+    <div style={{ position: "absolute", left: 72, right: 72, top: Y0 + 640, display: "flex", justifyContent: "center", gap: 44, ...enType(500), fontSize: 36, color: MUT }}>
+      {["n8n", "Make", "Zapier"].map((x, i) => <Fade key={x} d={80 + i * 6}>{x}</Fade>)}
     </div>
   </>;
 };
 
 const PlanArt: React.FC<{ s: Scene }> = ({ s }) => {
   const f = useCurrentFrame();
-  const p = lin(f, 10, 120); const R = 150, Cc = 2 * Math.PI * R;
+  const p = t(f, 10, 130); const R = 170, C = 2 * Math.PI * R;
   return <>
-    <Card d={4} style={{ left: 70, top: 700, width: 420, height: 420, borderRadius: 210 }}>
-      <svg viewBox="0 0 400 400" style={{ position: "absolute", inset: 0 }}>
-        <circle cx="200" cy="200" r={R} fill="none" stroke="#e6e6e6" strokeWidth="44" />
-        <circle cx="200" cy="200" r={R} fill="none" stroke="#FF5A36" strokeWidth="44" strokeDasharray={Cc} strokeDashoffset={Cc * (1 - p)} transform="rotate(-90 200 200)" />
-      </svg>
-      <div style={{ position: "absolute", inset: 0, display: "grid", placeItems: "center", textAlign: "center", fontFamily: H, fontWeight: 700, color: INK }}>
-        <div><div style={{ fontSize: 120, lineHeight: 1 }}><Count from={0} to={90} a={10} b={120} /></div><div style={{ fontSize: 40 }}>দিন</div></div></div>
-    </Card>
-    {(s.steps || []).map((x, i) => <Card key={i} d={30 + i * 22} rot={(i - 1) * 3} bg={["#FFD60A", WH, "#3DDC97"][i]} style={{ left: 530, right: 60, top: 700 + i * 150, padding: "16px 24px" }}>
-      <div style={{ fontFamily: H, fontWeight: 700, fontSize: 44, color: INK, lineHeight: 1.1 }}>{bn(x[0])}</div>
-      <div style={{ fontFamily: H, fontWeight: 600, fontSize: 32, color: INK, lineHeight: 1.2 }}>{x[1]}</div></Card>)}
-  </>;
-};
-
-const CtaArt: React.FC = () => {
-  const f = useCurrentFrame();
-  const press = f > 150 && f < 162 ? 0.9 : 1;
-  const followed = f >= 156;
-  return <>
-    <Card d={6} rot={-3} style={{ left: 80, right: 80, top: 720, padding: "26px 34px" }}>
-      <div style={{ fontFamily: H, fontWeight: 700, fontSize: 46, color: INK }}>কমেন্টে লিখুন</div>
-      <div style={{ display: "flex", gap: 18, marginTop: 18 }}>
-        {[5, 4, 3, 2, 1].map((k, i) => { const p = spring({ frame: f - 30 - i * 10, fps: 30, config: { damping: 9, mass: 0.5 } });
-          return <div key={k} style={{ flex: 1, height: 130, borderRadius: 24, background: [BG.video, BG.data, BG.code, BG.mega, "#FFD60A"][i], border: `6px solid ${INK}`, boxShadow: `7px 7px 0 ${INK}`,
-            display: "grid", placeItems: "center", fontFamily: H, fontWeight: 700, fontSize: 90, color: INK, transform: `scale(${p})` }}><span style={{ marginTop: 12 }}>{bn(k)}</span></div>; })}
-      </div>
-    </Card>
-    <div style={{ position: "absolute", left: 0, right: 0, top: 1110, display: "flex", justifyContent: "center", opacity: lin(f, 90, 105) }}>
-      <div style={{ background: followed ? INK : "#FFD60A", color: followed ? "#FFD60A" : INK, border: `7px solid ${INK}`, borderRadius: 999, boxShadow: `10px 10px 0 ${INK}`, padding: "18px 60px",
-        fontFamily: H, fontWeight: 700, fontSize: 60, transform: `scale(${press})` }}>{followed ? "✓ ফলো করা হয়েছে" : "+ ফলো করুন"}</div>
+    <svg width="400" height="400" style={{ position: "absolute", left: 60, top: Y0 }}>
+      <circle cx="200" cy="200" r={R} fill="none" stroke="#2a2928" strokeWidth="6" />
+      <circle cx="200" cy="200" r={R} fill="none" stroke={ACC} strokeWidth="6" strokeLinecap="round" strokeDasharray={C} strokeDashoffset={C * (1 - p)} transform="rotate(-90 200 200)" />
+    </svg>
+    <div style={{ position: "absolute", left: 60, top: Y0, width: 400, height: 400, display: "grid", placeItems: "center", textAlign: "center" }}>
+      <div><div style={{ ...bnType(650, 85), fontSize: 150, lineHeight: 1, color: INK }}><Count to={90} a={10} b={130} /></div><div style={{ ...bnType(500), fontSize: 34, color: MUT }}>দিন</div></div>
+    </div>
+    <div style={{ position: "absolute", left: 510, right: 72, top: Y0 + 10 }}>
+      {(s.steps || []).map((x, i) => <div key={i} style={{ borderTop: "2px solid #2a2928", padding: "22px 0" }}>
+        <Reveal d={30 + i * 18}><div style={{ ...bnType(650), fontSize: 46, color: i === 0 ? ACC : INK, lineHeight: 1.15 }}>{bn(x[0])}</div></Reveal>
+        <Reveal d={34 + i * 18}><div style={{ ...bnType(500), fontSize: 30, color: MUT, lineHeight: 1.3 }}>{x[1]}</div></Reveal>
+      </div>)}
     </div>
   </>;
 };
 
-const Art: React.FC<{ s: Scene }> = ({ s }) => {
+const CtaArt: React.FC<{ spec: Spec }> = ({ spec }) => {
+  const f = useCurrentFrame();
+  return <>
+    <div style={{ position: "absolute", left: 72, right: 72, top: Y0, display: "flex", justifyContent: "space-between" }}>
+      {[5, 4, 3, 2, 1].map((k, i) => { const p = t(f, 20 + i * 8, 44 + i * 8);
+        return <div key={k} style={{ ...bnType(600, 80), fontSize: 170, lineHeight: 1, color: i === 4 ? ACC : INK, opacity: p, transform: `translateY(${(1 - p) * 60}px)` }}>{bn(k)}</div>; })}
+    </div>
+    <Rule d={60} top={Y0 + 220} />
+    <Fade d={70}><div style={{ position: "absolute", left: 72, top: Y0 + 260, ...bnType(500), fontSize: 36, color: MUT }}>কমেন্টে শুধু নম্বরটা লিখুন</div></Fade>
+    <div style={{ position: "absolute", left: 72, right: 72, top: Y0 + 400, opacity: t(f, 100, 120), transform: `translateY(${(1 - t(f, 100, 120)) * 30}px)` }}>
+      <div style={{ ...bnType(500), fontSize: 30, color: MUT, marginBottom: 8 }}>প্রতিদিন নতুন টেক ভিডিও</div>
+      <div style={{ display: "flex", alignItems: "center", gap: 30 }}>
+        <Img src={staticFile(`masumtech/${spec.id}/logo.svg`)} style={{ width: 150, height: 150 }} />
+        <div style={{ ...enType(700), fontSize: 88, color: INK, letterSpacing: -2 }}>{spec.handle || "@realmasum"}</div>
+      </div>
+    </div>
+  </>;
+};
+
+const Art: React.FC<{ s: Scene; spec: Spec }> = ({ s, spec }) => {
   const k = keyOf(s);
   if (k === "hook") return <HookArt />;
-  if (k === "why") return <WhyArt s={s} />;
+  if (k === "why") return <WhyArt />;
   if (k === "video") return <VideoArt />;
   if (k === "data") return <DataArt />;
-  if (k === "code") return <CodeArt s={s} />;
+  if (k === "code") return <CodeArt />;
   if (k === "mega") return <MegaArt />;
   if (k === "agent") return <AgentArt />;
   if (k === "plan") return <PlanArt s={s} />;
-  return <CtaArt />;
+  return <CtaArt spec={spec} />;
 };
 
-/* ---------- background: colour field, halftone, grain; hard colour wipe between scenes ---------- */
-const GRAIN = `url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .55 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")`;
-const Field: React.FC<{ s: Scene; idx: number }> = ({ s, idx }) => {
+/* ---------- scene shell: content slides out left as the next one enters; a hairline accent sweep marks the cut ---------- */
+const Shell: React.FC<{ s: Scene; spec: Spec; idx: number }> = ({ s, spec, idx }) => {
   const f = useCurrentFrame();
-  const wipe = idx === 0 ? 1 : lin(f, 0, 12);
-  const c = BG[keyOf(s)];
-  return <AbsoluteFill style={{ clipPath: `polygon(0 0, ${wipe * 140}% 0, ${wipe * 140 - 40}% 100%, 0 100%)` }}>
-    <AbsoluteFill style={{ background: c }} />
-    <AbsoluteFill style={{ backgroundImage: "radial-gradient(#00000030 3px, transparent 3.6px)", backgroundSize: "26px 26px", backgroundPosition: `${f * 0.4}px ${f * 0.4}px`,
-      WebkitMaskImage: "radial-gradient(130% 70% at 100% 100%, #000 0%, transparent 60%)" }} />
-    <div style={{ position: "absolute", right: -140, top: 560, width: 520, height: 520, borderRadius: 260, border: `7px solid ${INK}`, opacity: 0.18, transform: `rotate(${f}deg)` }} />
-    <AbsoluteFill style={{ backgroundImage: GRAIN, opacity: 0.22, mixBlendMode: "multiply" }} />
+  const out = t(f, s.frames - 10, s.frames);
+  const sweep = idx === 0 ? 0 : t(f, 0, 14);
+  return <AbsoluteFill>
+    <AbsoluteFill style={{ opacity: 1 - out, transform: `translateX(${-out * 60}px)` }}>
+      <Title s={s} />
+      <Art s={s} spec={spec} />
+      <Captions text={s.vo} frames={s.frames} />
+    </AbsoluteFill>
+    {idx > 0 ? <div style={{ position: "absolute", left: 0, top: 352, height: 2, width: `${sweep * 100}%`, background: ACC, opacity: 1 - t(f, 14, 30) }} /> : null}
   </AbsoluteFill>;
 };
 
+const GRAIN = `url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .5 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")`;
+
 export const Reel: React.FC<{ spec: Spec }> = ({ spec }) => {
+  useFonts(spec.id);
   const f = useCurrentFrame(); const { durationInFrames } = useVideoConfig();
   const starts: number[] = []; let acc = 0; for (const s of spec.scenes) { starts.push(acc); acc += s.frames; }
   const cur = Math.max(0, starts.findIndex((st, i) => f < st + spec.scenes[i].frames));
   const prog = spec.scenes.map((s, i) => Math.min(1, Math.max(0, (f - starts[i]) / s.frames)));
-  const outro = lin(f, durationInFrames - 18, durationInFrames - 1);
-  return <AbsoluteFill style={{ background: INK, overflow: "hidden" }}>
-    <Loop durationInFrames={82 * 30}><Audio src={staticFile(`masumtech/${spec.id}/music.mp3`)} volume={0.08} /></Loop>
-    {spec.scenes.map((s, i) => <Sequence key={i} from={starts[i]} durationInFrames={s.frames + (i < spec.scenes.length - 1 ? 12 : 0)} layout="none">
-      <Sequence durationInFrames={s.frames + (i < spec.scenes.length - 1 ? 12 : 0)}><Field s={s} idx={i} /></Sequence>
-    </Sequence>)}
-    {spec.scenes.map((s, i) => <Sequence key={"c" + i} from={starts[i]} durationInFrames={s.frames}>
-      <Title s={s} />
-      <AbsoluteFill style={{ transform: "translateY(70px)" }}><Art s={s} /></AbsoluteFill>
-      <Captions text={s.vo} frames={s.frames} />
+  const outro = t(f, durationInFrames - 16, durationInFrames - 1);
+  return <AbsoluteFill style={{ background: BG, overflow: "hidden" }}>
+    <AbsoluteFill style={{ background: "radial-gradient(90% 50% at 50% 0%, #1a1918 0%, transparent 70%)" }} />
+    <Loop durationInFrames={82 * 30}><Audio src={staticFile(`masumtech/${spec.id}/music.mp3`)} volume={0.07} /></Loop>
+    {spec.scenes.map((s, i) => <Sequence key={i} from={starts[i]} durationInFrames={s.frames}>
+      <Shell s={s} spec={spec} idx={i} />
       <Audio src={staticFile(s.src)} />
-      {i > 0 ? <Audio src={staticFile(`masumtech/${spec.id}/whoosh.mp3`)} volume={0.3} /> : null}
+      {i > 0 ? <Audio src={staticFile(`masumtech/${spec.id}/whoosh.mp3`)} volume={0.18} /> : null}
     </Sequence>)}
-    <Header topic={spec.topic || spec.title} cur={cur} n={spec.scenes.length} prog={prog} />
-    <AbsoluteFill style={{ background: INK, opacity: outro }} />
+    <Header spec={spec} cur={cur} prog={prog} />
+    <AbsoluteFill style={{ backgroundImage: GRAIN, opacity: 0.06, mixBlendMode: "screen", pointerEvents: "none" }} />
+    <AbsoluteFill style={{ background: BG, opacity: outro }} />
   </AbsoluteFill>;
 };
