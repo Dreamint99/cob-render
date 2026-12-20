@@ -31,16 +31,20 @@ const Hl: React.FC<{ text: string; hl?: string }> = ({ text, hl }) => {
 const Glyph: React.FC<{ n: string; s: number; c: string; w?: number }> = ({ n, s, c, w = 1.8 }) =>
   <svg width={s} height={s} viewBox="0 0 24 24" fill="none" stroke={c} strokeWidth={w} strokeLinecap="round" strokeLinejoin="round"><path d={IC[n] || IC.bolt} /></svg>;
 
-export type ThumbProps = { kicker: string; l1: string; l2?: string; hl?: string; sub?: string; icon: string };
-export const Thumb: React.FC<ThumbProps> = ({ kicker, l1, l2, hl, sub, icon }) => {
+export type ThumbProps = { kicker: string; l1: string; l2?: string; hl?: string; sub?: string; icon: string; photo?: string };
+export const Thumb: React.FC<ThumbProps> = ({ kicker, l1, l2, hl, sub, icon, photo }) => {
   useFonts();
   return <AbsoluteFill style={{ background: BG, overflow: "hidden" }}>
+    {photo ? <>
+      <Img src={staticFile(photo)} style={{ position: "absolute", right: 0, top: 0, width: 760, height: 720, objectFit: "cover" }} />
+      <AbsoluteFill style={{ background: "linear-gradient(90deg, #08080A 0%, #08080A 40%, rgba(8,8,10,.75) 55%, rgba(8,8,10,0) 80%)" }} />
+    </> : null}
     <AbsoluteFill style={{ background: "radial-gradient(50% 70% at 82% 50%, rgba(255,90,31,.35) 0%, rgba(255,90,31,.06) 45%, transparent 70%)" }} />
     <AbsoluteFill style={{ backgroundImage: "radial-gradient(rgba(255,255,255,.06) 1.5px, transparent 1.5px)", backgroundSize: "34px 34px" }} />
-    <div style={{ position: "absolute", right: 70, top: 150, width: 420, height: 420, borderRadius: 210, background: "radial-gradient(circle at 40% 35%, #FF7A3D, #E0440F 60%, #8a2508)",
+    {photo ? null : <div style={{ position: "absolute", right: 70, top: 150, width: 420, height: 420, borderRadius: 210, background: "radial-gradient(circle at 40% 35%, #FF7A3D, #E0440F 60%, #8a2508)",
       boxShadow: "0 0 0 18px rgba(255,90,31,.14), 0 0 0 40px rgba(255,90,31,.06), 0 40px 120px rgba(255,90,31,.45)", display: "grid", placeItems: "center" }}>
       <Glyph n={icon} s={250} c="#120A06" />
-    </div>
+    </div>}
     <div style={{ position: "absolute", left: 64, top: 64, padding: "10px 22px", borderRadius: 999, border: `2px solid ${ACC}`, color: ACC, ...bn(650), fontSize: 30 }}>{kicker}</div>
     <div style={{ position: "absolute", left: 60, top: 150, width: 800, whiteSpace: "nowrap", ...bn(800, 88), fontSize: Math.min(124, Math.round(1500 / Math.max(l1.length, (l2 || "").length))), lineHeight: 1.08, color: INK, letterSpacing: -1, textShadow: "0 8px 40px rgba(0,0,0,.6)" }}>
       <div><Hl text={l1} hl={hl} /></div>{l2 ? <div><Hl text={l2} hl={hl} /></div> : null}
