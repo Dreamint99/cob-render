@@ -1,0 +1,3833 @@
+{
+ "id": "df-bankdark",
+ "title": "BANKS WENT DARK",
+ "file": "07",
+ "voice": {
+  "ref": "fd176117735446968cca7911ee4da42b",
+  "speed": 1.0,
+  "name": "DEEP STORY (fish.audio library voice)"
+ },
+ "seq": [
+  {
+   "t": "hold",
+   "dur": 3.0,
+   "shots": [
+    {
+     "k": "stat",
+     "sub": "left one bank account in Dhaka in about five minutes · Dec. 19, 2026 (reported)",
+     "w": 1,
+     "n": 1000000,
+     "pre": "Tk ",
+     "srcl": "bdnews24.com · The Daily Star reports Tk 9 lakh",
+     "red": true
+    }
+   ],
+   "id": "open",
+   "chapter": "Cold open: Dhaka, 9:25 p.m."
+  },
+  {
+   "t": "vo",
+   "id": "o01",
+   "text": "Five minutes. About ten lakh taka. And no code ever arrived.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "df_bdk_phone3",
+     "kb": [
+      [
+       1.1,
+       0.55,
+       0.5
+      ],
+      [
+       1.3,
+       0.6,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "label": "Representative footage",
+     "grade": "night"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o02",
+   "text": "Saturday night, December nineteenth, twenty twenty-six. Dhaka. At nine twenty-five, a phone lights up with a bank alert. Money has left an account. Then a second alert. A third. By nine thirty, there are five.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "SATURDAY, DECEMBER 19, 2026",
+      "DHAKA · 9:25 P.M."
+     ],
+     "w": 1,
+     "sfx": "tick"
+    },
+    {
+     "k": "dots",
+     "head": "Bank alerts received · 9:25 to 9:30 p.m.",
+     "n": 5,
+     "k_": 5,
+     "label": "alert messages in five minutes, the account holder says. No one-time password reached his phone.",
+     "src": "bdnews24.com, Dec. 20, 2026",
+     "w": 1,
+     "sfx": "tick",
+     "big": "5",
+     "cols": 5,
+     "cell": 130,
+     "c": "red"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o03",
+   "text": "The account belongs to a newspaper editor, at the state-owned Bangladesh Development Bank. He says he never approved those transfers, and the one-time password that should have protected them never reached his phone.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "df_laz_dhaka_night",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.55,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "night",
+     "loc": "Dhaka · Bangladesh"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o04",
+   "text": "He was not the only one. That same week, at least seventeen banks in Bangladesh switched off, restricted, or warned about their online services. The country's biggest state bank cut its link to SWIFT, the network banks use to send money across borders.",
+   "shots": [
+    {
+     "k": "counter",
+     "to": 17,
+     "from": 0,
+     "label": "banks in Bangladesh suspended, restricted or warned of disruption to digital services, Dec. 2026",
+     "src": "The Daily Star, Dec. 20–21, 2026",
+     "fmt": {},
+     "w": 1,
+     "sfx": "tick",
+     "kicker": "At least",
+     "c": "red"
+    },
+    {
+     "k": "photo",
+     "img": "df_bdk_motijheel1",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.18,
+       0.55,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "cool",
+     "loc": "Motijheel · Dhaka's banking district"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o05",
+   "text": "Ten years ago, in the same city, the same network was used to steal eighty-one million dollars from the central bank. So who is inside the banks this time? And why, in the very same weeks, were banks from Paris to Pune to Seoul going dark too?",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "df_laz_bb1",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.45
+      ],
+      [
+       1.2,
+       0.5,
+       0.4
+      ]
+     ],
+     "w": 1,
+     "grade": "night",
+     "loc": "Bangladesh Bank · Motijheel, Dhaka"
+    }
+   ],
+   "tail": 0.8
+  },
+  {
+   "t": "hold",
+   "dur": 5.5,
+   "shots": [
+    {
+     "k": "dfopen",
+     "title": "Bangladesh Banks Went Dark: The Numbers",
+     "w": 1,
+     "sfx": [
+      {
+       "src": "boom_hit",
+       "vol": 0.45,
+       "at": 0.5
+      }
+     ]
+    }
+   ],
+   "id": "dfopen"
+  },
+  {
+   "t": "vo",
+   "id": "o06",
+   "text": "This is a story that is still unfolding. Everything here is as of December twenty-first, twenty twenty-six. Every number on screen has a source, and anything that is not confirmed is marked as such.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "DEVELOPING STORY",
+      "AS OF DECEMBER 21, 2026"
+     ],
+     "w": 1
+    },
+    {
+     "k": "photo",
+     "img": "df_bdk_motijheel3",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.16,
+       0.45,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "cool"
+    }
+   ]
+  },
+  {
+   "t": "hold",
+   "dur": 7.5,
+   "shots": [
+    {
+     "k": "title",
+     "title": "BANKS WENT DARK",
+     "sub": "Bangladesh, December 2026, and a world of banks under attack",
+     "sfx": {
+      "src": "boom_hit",
+      "vol": 0.6,
+      "at": 0.3
+     }
+    }
+   ],
+   "id": "title"
+  },
+  {
+   "t": "hold",
+   "id": "ch1",
+   "dur": 5.5,
+   "chapter": "Ten Years Ago",
+   "shots": [
+    {
+     "k": "card",
+     "kicker": "Chapter One",
+     "title": "Ten Years Ago",
+     "sfx": [
+      {
+       "src": "boom_hit",
+       "vol": 0.5,
+       "at": 0.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c101",
+   "text": "To understand why Bangladesh's banks reach for the off switch so fast, go back to February twenty sixteen.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "THURSDAY, FEBRUARY 4, 2016",
+      "BANGLADESH BANK · DHAKA"
+     ],
+     "w": 1
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c102",
+   "text": "Over one night, thirty-five payment orders left Bangladesh Bank over SWIFT, addressed to its dollar account at the Federal Reserve Bank of New York. Together they asked for nine hundred and fifty-one million dollars.",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       40,
+       30,
+       6.5
+      ],
+      [
+       10,
+       33,
+       5.8
+      ]
+     ],
+     "w": 1,
+     "geo": "world",
+     "relief": false,
+     "kx": 0.8,
+     "routes": [
+      {
+       "pts": [
+        [
+         90.41,
+         23.81
+        ],
+        [
+         45,
+         42
+        ],
+        [
+         -74.01,
+         40.71
+        ]
+       ],
+       "at": 0.15,
+       "d": 0.6,
+       "red": true
+      }
+     ],
+     "pins": [
+      {
+       "ll": [
+        90.41,
+        23.81
+       ],
+       "name": "Dhaka",
+       "sub": "Bangladesh Bank",
+       "at": 0.05,
+       "red": true
+      },
+      {
+       "ll": [
+        -74.01,
+        40.71
+       ],
+       "name": "New York",
+       "sub": "Federal Reserve Bank",
+       "at": 0.6,
+       "side": "l"
+      }
+     ],
+     "sfx": "whoosh"
+    },
+    {
+     "k": "counter",
+     "to": 951000000.0,
+     "from": 0,
+     "label": "requested in 35 SWIFT payment orders · Feb. 4, 2016",
+     "src": "Reuters, 2016",
+     "fmt": {
+      "pre": "$",
+      "unit": "M"
+     },
+     "w": 1,
+     "sfx": "tick",
+     "kicker": "Bangladesh Bank · one night",
+     "c": "red"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c103",
+   "text": "The intruders had been inside for a year. The F.B.I. later wrote that they could craft, authenticate and send SWIFT messages that looked as if they came from the bank itself.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "df_laz_complaint@61",
+     "kb": [
+      [
+       1.5,
+       0.5,
+       0.188
+      ],
+      [
+       1.75,
+       0.5,
+       0.21
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.805,
+        0.118,
+        0.867,
+        0.14200000000000002
+       ],
+       "at": 0.12,
+       "d": 0.225
+      },
+      {
+       "r": [
+        0.11399999999999999,
+        0.149,
+        0.492,
+        0.17300000000000001
+       ],
+       "at": 0.37,
+       "d": 0.225
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "U.S. Department of Justice · FBI affidavit, U.S. v. Park Jin Hyok (2018)"
+    },
+    {
+     "k": "photo",
+     "img": "df_laz_server1",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "label": "Representative footage",
+     "grade": "cool"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c104",
+   "text": "Five orders went through. A hundred and one million dollars. Thirty were held, after staff in New York noticed something odd. One payment was going to a bank branch on Jupiter Street in Manila, and Jupiter was also the name of a tanker under U.S. sanctions.",
+   "shots": [
+    {
+     "k": "dots",
+     "head": "Orders paid out of 35 · Feb. 2016",
+     "n": 35,
+     "k_": 5,
+     "label": "orders paid by the New York Fed · $101 million",
+     "src": "Reuters, 2016",
+     "w": 1,
+     "sfx": "tick",
+     "cols": 7,
+     "cell": 58,
+     "big": "5",
+     "c": "red"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c104b",
+   "text": "The timing was chosen with care. Thursday night in Dhaka was Thursday morning in New York. Friday and Saturday are the weekend in Bangladesh. Monday was a holiday in Manila. And inside the bank, the printer that should have spat out confirmations stayed empty. The intruders had planted their own program to stop it.",
+   "shots": [
+    {
+     "k": "split",
+     "img_split": "df_laz_bb_gate",
+     "head": "Why that weekend · 2016",
+     "rows": [
+      {
+       "l": "Thursday, Feb. 4",
+       "vt": "orders sent, Dhaka night"
+      },
+      {
+       "l": "Friday–Saturday",
+       "vt": "weekend in Bangladesh"
+      },
+      {
+       "l": "Saturday–Sunday",
+       "vt": "weekend in New York"
+      },
+      {
+       "l": "Monday, Feb. 8",
+       "vt": "Lunar New Year, Manila"
+      },
+      {
+       "l": "SWIFT printer",
+       "vt": "silenced by malware",
+       "c": "red"
+      }
+     ],
+     "w": 1,
+     "src2": "Reuters, 2016 · FBI affidavit, U.S. v. Park Jin Hyok (2018)"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c105",
+   "text": "Twenty million to Sri Lanka was stopped because the hackers misspelled the word foundation. That left eighty-one million dollars, in four accounts opened in Manila under fake names.",
+   "shots": [
+    {
+     "k": "compare",
+     "head": "What the orders asked for, and what got away",
+     "a": {
+      "l": "Requested",
+      "v": 951000000.0,
+      "sub": "35 orders",
+      "c": "grey"
+     },
+     "b": {
+      "l": "Lost via Manila",
+      "v": 81000000.0,
+      "sub": "4 fake-name accounts",
+      "c": "red"
+     },
+     "src": "Reuters, 2016 · FBI affidavit, U.S. v. Park Jin Hyok (2018)",
+     "fmt": {
+      "pre": "$",
+      "unit": "M"
+     },
+     "w": 1,
+     "sfx": "tick",
+     "note": "≈ 1 DOLLAR IN 12 GOT AWAY"
+    },
+    {
+     "k": "photo",
+     "img": "df_laz_makati",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.16,
+       0.55,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "loc": "Makati City · Manila"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c106",
+   "text": "From there, the money moved through a remittance business and into casinos, where cash becomes chips, and chips leave little paper trail.",
+   "shots": [
+    {
+     "k": "flow",
+     "head": "Where the $81 million went · 2016",
+     "nodes": [
+      {
+       "id": "fed",
+       "l": "NY Fed",
+       "sub": "Bangladesh account",
+       "x": 0.0,
+       "y": 0.5
+      },
+      {
+       "id": "rcbc",
+       "l": "Manila bank",
+       "sub": "4 fake-name accounts",
+       "x": 0.3,
+       "y": 0.5,
+       "c": "red",
+       "at": 0.12
+      },
+      {
+       "id": "fx",
+       "l": "Remittance firm",
+       "sub": "dollars → pesos",
+       "x": 0.58,
+       "y": 0.5,
+       "at": 0.3
+      },
+      {
+       "id": "cas",
+       "l": "Manila casinos",
+       "sub": "≈ $63M (testimony)",
+       "x": 0.92,
+       "y": 0.2,
+       "c": "red",
+       "at": 0.48
+      },
+      {
+       "id": "un",
+       "l": "Unaccounted",
+       "sub": "≈ $17M (disputed)",
+       "x": 0.92,
+       "y": 0.82,
+       "c": "grey",
+       "at": 0.56
+      }
+     ],
+     "edges": [
+      {
+       "a": "fed",
+       "b": "rcbc",
+       "v": 81,
+       "l": "$81M",
+       "at": 0.05,
+       "d": 0.12,
+       "c": "red"
+      },
+      {
+       "a": "rcbc",
+       "b": "fx",
+       "v": 81,
+       "at": 0.25,
+       "d": 0.12
+      },
+      {
+       "a": "fx",
+       "b": "cas",
+       "v": 63,
+       "l": "$63M",
+       "at": 0.42,
+       "d": 0.14,
+       "c": "red"
+      },
+      {
+       "a": "fx",
+       "b": "un",
+       "v": 17,
+       "at": 0.52,
+       "d": 0.12
+      }
+     ],
+     "src": "FBI affidavit, U.S. v. Park Jin Hyok (2018) · Philippine Senate testimony, as reported",
+     "w": 1.5,
+     "sfx": "whoosh"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c107",
+   "text": "About fifteen million dollars came back. Most of it never did. The F.B.I. called it the largest successful cyber-theft from a financial institution to date.",
+   "shots": [
+    {
+     "k": "reveal",
+     "w": 1,
+     "sfx": "page",
+     "red": [
+      {
+       "r": [
+        0.267,
+        0.845,
+        0.847,
+        0.87
+       ],
+       "peel": 0.25
+      }
+     ],
+     "hl": [
+      {
+       "r": [
+        0.267,
+        0.845,
+        0.847,
+        0.87
+       ],
+       "at": 0.35,
+       "d": 0.16
+      }
+     ],
+     "kb": [
+      [
+       1.45,
+       0.5,
+       0.788
+      ],
+      [
+       1.7,
+       0.5,
+       0.81
+      ]
+     ],
+     "ink": {
+      "text": "$81 MILLION",
+      "at": 0.66,
+      "x": 0.62,
+      "y": 0.62
+     },
+     "credit": "U.S. Department of Justice · FBI affidavit, U.S. v. Park Jin Hyok (2018)",
+     "img_reveal": "df_laz_complaint@7"
+    },
+    {
+     "k": "split",
+     "img_split": "df_laz_bb2",
+     "head": "The 2016 Bangladesh Bank heist",
+     "rows": [
+      {
+       "l": "Requested",
+       "v": 951000000.0,
+       "fmt": {
+        "pre": "$",
+        "unit": "M"
+       },
+       "count": false
+      },
+      {
+       "l": "Paid out by the Fed",
+       "v": 101000000.0,
+       "fmt": {
+        "pre": "$",
+        "unit": "M"
+       },
+       "count": false
+      },
+      {
+       "l": "Lost via Manila",
+       "v": 81000000.0,
+       "fmt": {
+        "pre": "$",
+        "unit": "M"
+       },
+       "c": "red"
+      },
+      {
+       "l": "Recovered (reported, 2025)",
+       "v": 15000000.0,
+       "fmt": {
+        "pre": "$",
+        "unit": "M"
+       }
+      }
+     ],
+     "w": 1,
+     "src2": "FBI affidavit, U.S. v. Park Jin Hyok (2018) · Reuters · Financial Express"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c108",
+   "text": "U.S. prosecutors later charged a North Korean programmer over that heist. He has never been tried. North Korea denies it. That attribution belongs to twenty sixteen only. For what happened in Dhaka this December, no one has named an attacker.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "2016: CHARGED BY U.S. PROSECUTORS · NOT TRIED",
+      "2026: NO ATTACKER IDENTIFIED"
+     ],
+     "w": 1,
+     "left": true
+    }
+   ],
+   "tail": 0.6
+  },
+  {
+   "t": "vo",
+   "id": "c109",
+   "text": "The lesson Dhaka took from twenty sixteen was simple. When something feels wrong, pull the plug first and count later. In twenty twenty-six, that is exactly what the banks did.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "df_laz_bb_gate",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "loc": "Bangladesh Bank · Dhaka"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c110",
+   "text": "But this time, the first warning did not come from a bank, and it did not come from a printer. It came from the government's own cyber emergency team. And it was about the state itself.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "df_bdk_agargaon",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.18,
+       0.55,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "cool",
+     "loc": "Agargaon · Dhaka's government district"
+    }
+   ],
+   "tail": 1.2
+  },
+  {
+   "t": "hold",
+   "id": "ch2",
+   "dur": 5.5,
+   "chapter": "The Warning",
+   "shots": [
+    {
+     "k": "card",
+     "kicker": "Chapter Two",
+     "title": "The Warning",
+     "sfx": [
+      {
+       "src": "boom_hit",
+       "vol": 0.5,
+       "at": 0.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c201",
+   "text": "In early December, the systems of the National Savings Directorate, which runs the country's savings certificates, went quiet. Operations were suspended from December sixth until two in the afternoon of December thirteenth.",
+   "shots": [
+    {
+     "k": "timeline",
+     "items": [
+      [
+       "Dec. 6",
+       "National Savings Directorate suspended"
+      ],
+      [
+       "Dec. 13, 2 p.m.",
+       "operations resume"
+      ]
+     ],
+     "focus": 1,
+     "w": 1
+    },
+    {
+     "k": "photo",
+     "img": "df_bdk_motijheel2",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.16,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "cool"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c202",
+   "text": "On December ninth, Bangladesh's government computer emergency response team issued an alert. After a joint forensic investigation with the Bangladesh Computer Council, it confirmed multi-stage intrusions into several state institutions.",
+   "shots": [
+    {
+     "k": "reveal",
+     "w": 1.4,
+     "sfx": "page",
+     "head": [
+      "BGD e-GOV CIRT · ALERT · DECEMBER 9, 2026",
+      "as reported by The Daily Star · not the original document"
+     ],
+     "lines": [
+      "Joint forensic investigation with the Bangladesh Computer Council.",
+      "Confirmed: multi-stage intrusions into several state institutions.",
+      "Entry: internet-facing websites.",
+      "Method: unpatched software flaws; weak or compromised passwords."
+     ],
+     "red": [
+      {
+       "line": 1,
+       "peel": 0.3
+      }
+     ],
+     "hl": [
+      {
+       "line": 1,
+       "at": 0.4,
+       "d": 0.15
+      },
+      {
+       "line": 3,
+       "at": 0.5,
+       "d": 0.15
+      }
+     ],
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.45
+      ],
+      [
+       1.14,
+       0.5,
+       0.5
+      ]
+     ],
+     "tag": "CIRT ALERT · AS REPORTED",
+     "ink": {
+      "text": "CONFIRMED",
+      "at": 0.66,
+      "x": 0.6,
+      "y": 0.78
+     }
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c203",
+   "text": "How did they get in? Not through some exotic weapon. Through websites facing the internet. Through software that had not been patched. And through passwords that were weak, or already stolen.",
+   "shots": [
+    {
+     "k": "tx",
+     "head": "How the state systems were entered, per the alerts",
+     "cols": [
+      "Door",
+      "What was wrong",
+      "Status"
+     ],
+     "rows": [
+      [
+       "Public websites",
+       "facing the internet",
+       "BREACHED"
+      ],
+      [
+       "Software",
+       "known flaws, unpatched",
+       "BREACHED"
+      ],
+      [
+       "Passwords",
+       "weak or compromised",
+       "BREACHED"
+      ],
+      [
+       "Old systems",
+       "outdated legacy technology",
+       "FLAGGED DEC. 15"
+      ]
+     ],
+     "src": "BGD e-GOV CIRT alerts, Dec. 9 and 15, via The Daily Star",
+     "w": 1,
+     "sfx": "tick",
+     "widths": [
+      1.1,
+      1.7,
+      1.1
+     ],
+     "at": 0.6
+    },
+    {
+     "k": "photo",
+     "img": "df_bdk_keys",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.55
+      ]
+     ],
+     "w": 1,
+     "label": "Representative footage",
+     "grade": "cool"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c204",
+   "text": "A follow-up advisory on December fifteenth said the intrusions mostly used known flaws in outdated, legacy technology. Old doors, left unlocked.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "DECEMBER 15, 2026",
+      "KNOWN FLAWS · LEGACY TECHNOLOGY"
+     ],
+     "w": 1,
+     "sfx": "tick"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c205",
+   "text": "Officials went further. The head of the response team told bdnews twenty-four that A.I. agents had been used in attacks on the National Data Centre and other systems. That is their claim. It has not been independently verified.",
+   "shots": [
+    {
+     "k": "quote",
+     "text": "AI agents were used in attacks on the National Data Centre and other systems.",
+     "who": "Nazmul Khandaker, director, BGD e-GOV CIRT · as paraphrased by bdnews24.com, Dec. 20, 2026",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c206",
+   "text": "This was not the first scare of the autumn. In October, after a global alert about critical flaws in a common web language, Bangladesh Bank took its own website offline for three days, as a precaution.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "df_laz_bb1",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.45
+      ],
+      [
+       1.2,
+       0.45,
+       0.4
+      ]
+     ],
+     "w": 1,
+     "grade": "cool",
+     "loc": "Bangladesh Bank · website offline ≈ 3 days, Oct. 2026"
+    },
+    {
+     "k": "type",
+     "lines": [
+      "OCTOBER 2026",
+      "BANGLADESH BANK WEBSITE OFFLINE · 3 DAYS",
+      "\"A PRECAUTION\""
+     ],
+     "w": 1,
+     "left": true
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c207",
+   "text": "On December sixteenth, Sonali Bank received its own cybersecurity alert. Sonali is the country's largest state-owned bank. It has more than twelve hundred branches, and more than twenty million customers.",
+   "shots": [
+    {
+     "k": "split",
+     "img_split": "df_bdk_sonali",
+     "head": "Sonali Bank · December 2026",
+     "rows": [
+      {
+       "l": "Branches",
+       "vt": "1,235+"
+      },
+      {
+       "l": "Customers",
+       "vt": "20 million+ (2 crore)"
+      },
+      {
+       "l": "Cyber alert",
+       "vt": "December 16"
+      },
+      {
+       "l": "Core banking, ATMs",
+       "vt": "kept running"
+      },
+      {
+       "l": "SWIFT, internet banking",
+       "vt": "switched off",
+       "c": "red"
+      }
+     ],
+     "w": 1,
+     "src2": "The Daily Star, Dec. 20–21, 2026"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c208",
+   "text": "It switched off SWIFT messaging, the bank's line to the rest of the world. It switched off internet banking. Its I.T. chief put it plainly.",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       85,
+       24,
+       30
+      ],
+      [
+       90.3,
+       23.8,
+       120
+      ]
+     ],
+     "w": 1,
+     "geo": "world",
+     "relief": false,
+     "kx": 0.8,
+     "pins": [
+      {
+       "ll": [
+        90.41,
+        23.81
+       ],
+       "name": "Dhaka",
+       "sub": "Sonali Bank head office",
+       "at": 0.3,
+       "red": true
+      }
+     ],
+     "sfx": "whoosh"
+    },
+    {
+     "k": "quote",
+     "text": "For security reasons, we have shut down internet-based services.",
+     "who": "Mohammad Iqbal Kabir, IT chief, Sonali Bank · bdnews24.com",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c208b",
+   "text": "That matters for a country like Bangladesh. SWIFT is how a bank sends and receives money across borders. Import payments. Export earnings. Money sent home by workers abroad. Sonali has not said how many international payments were held up while the link was down, so we can't put a number on it.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "df_bdk_motijheel2",
+     "kb": [
+      [
+       1.1,
+       0.45,
+       0.5
+      ],
+      [
+       1.25,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "cool",
+     "loc": "Motijheel · Dhaka"
+    },
+    {
+     "k": "type",
+     "lines": [
+      "INTERNATIONAL PAYMENTS HELD UP",
+      "NUMBER NOT DISCLOSED"
+     ],
+     "w": 1,
+     "sfx": "tick"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c209",
+   "text": "The next day, a bank letter suspended five domestic payment channels, until further notice. The real-time system for large transfers. The electronic funds network. The automated cheque clearing house. And two more.",
+   "shots": [
+    {
+     "k": "tx",
+     "head": "Sonali Bank · payment channels, from Dec. 17",
+     "cols": [
+      "Channel",
+      "What it does",
+      "Status"
+     ],
+     "rows": [
+      [
+       "RTGS",
+       "real-time large transfers",
+       "STOPPED"
+      ],
+      [
+       "BEFTN",
+       "electronic funds transfer",
+       "STOPPED"
+      ],
+      [
+       "BACH",
+       "automated cheque clearing",
+       "STOPPED"
+      ],
+      [
+       "RPS",
+       "retail payments",
+       "STOPPED"
+      ],
+      [
+       "SPG",
+       "Sonali Payment Gateway",
+       "STOPPED"
+      ]
+     ],
+     "src": "The Daily Star, Dec. 20–21, 2026 · bank letter dated Dec. 17",
+     "w": 1.3,
+     "sfx": "tick",
+     "widths": [
+      0.8,
+      1.8,
+      0.9
+     ],
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c210",
+   "text": "The letter itself spoke of maintenance and modernisation of I.T. systems. The bank's managing director said customers' money was safe, and that Sonali had not been attacked. Other banks had been, he said. A source quoted by the Dhaka Tribune said some internal systems had been compromised. The two accounts do not match.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "SONALI'S MD: \"NOT ATTACKED\"",
+      "SOURCE, PER DHAKA TRIBUNE: SOME INTERNAL SYSTEMS COMPROMISED"
+     ],
+     "w": 1,
+     "left": true
+    },
+    {
+     "k": "photo",
+     "img": "df_bdk_sonali_hq",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.16,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "loc": "Sonali Bank head office · Motijheel (archive)"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c211",
+   "text": "On the seventeenth and eighteenth, the response team warned of yet another campaign, hunting for working Microsoft three-sixty-five accounts at Bangladeshi organisations. The warnings were stacking up.",
+   "shots": [
+    {
+     "k": "timeline",
+     "items": [
+      [
+       "Dec. 9",
+       "intrusions confirmed"
+      ],
+      [
+       "Dec. 15",
+       "legacy flaws"
+      ],
+      [
+       "Dec. 16",
+       "Sonali alert"
+      ],
+      [
+       "Dec. 17–18",
+       "new campaign warning"
+      ]
+     ],
+     "focus": 3,
+     "w": 1
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c212",
+   "text": "Then, on Saturday night, the money started to move.",
+   "shots": [
+    {
+     "k": "black",
+     "w": 1,
+     "sfx": {
+      "src": "boom1_far",
+      "vol": 0.5
+     }
+    }
+   ],
+   "tail": 1.4
+  },
+  {
+   "t": "hold",
+   "id": "ch3",
+   "dur": 5.5,
+   "chapter": "Five Minutes",
+   "shots": [
+    {
+     "k": "card",
+     "kicker": "Chapter Three",
+     "title": "Five Minutes",
+     "sfx": [
+      {
+       "src": "boom_hit",
+       "vol": 0.5,
+       "at": 0.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c301",
+   "text": "Back to that phone. Between nine twenty-five and nine thirty on Saturday night, five alerts. The editor told bdnews twenty-four he lost one million taka. The Daily Star reported nine lakh. Either way, roughly eight thousand dollars, gone in about five minutes.",
+   "shots": [
+    {
+     "k": "split",
+     "img_split": "df_bdk_phone",
+     "head": "One BDBL account",
+     "rows": [
+      {
+       "l": "When",
+       "vt": "Sat. 9:25–9:30 p.m."
+      },
+      {
+       "l": "Alerts",
+       "v": 5
+      },
+      {
+       "l": "Amount (reports differ)",
+       "vt": "Tk 9–10 lakh",
+       "c": "red"
+      },
+      {
+       "l": "One-time password",
+       "vt": "never came, he says"
+      }
+     ],
+     "w": 1,
+     "src2": "bdnews24.com, Dec. 20, 2026 · The Daily Star, Dec. 20–21, 2026",
+     "credit": "Representative photo"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c302",
+   "text": "Five transfers, in five minutes. That is the speed of an automated machine, not of a person at a counter. And the one thing that should have slowed it, a one-time password sent to the owner's phone, he says never came.",
+   "shots": [
+    {
+     "k": "cols",
+     "head": "Five alerts, 9:25 to 9:30 p.m. (as the account holder reports)",
+     "items": [
+      [
+       "Alert 1",
+       1,
+       "red",
+       "9:25"
+      ],
+      [
+       "Alert 2",
+       1,
+       "red",
+       "·"
+      ],
+      [
+       "Alert 3",
+       1,
+       "red",
+       "·"
+      ],
+      [
+       "Alert 4",
+       1,
+       "red",
+       "·"
+      ],
+      [
+       "Alert 5",
+       1,
+       "red",
+       "by 9:30"
+      ]
+     ],
+     "src": "bdnews24.com, Dec. 20, 2026",
+     "fmt": {},
+     "w": 1,
+     "sfx": "tick",
+     "sub": "exact time of alerts 2–4 not published"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c302b",
+   "text": "How can a payment skip that code? In general, there are only a few ways. The code is intercepted on the customer's side, through a cloned SIM card, malware on the phone, or a trick that gets the owner to read it out. Or the check is skipped on the bank's side. In this case, nobody has said which. The bank is still investigating.",
+   "shots": [
+    {
+     "k": "tx",
+     "head": "How a one-time password can be bypassed · in general",
+     "cols": [
+      "Where",
+      "How",
+      "In this case"
+     ],
+     "rows": [
+      [
+       "Customer side",
+       "SIM swap · phone malware · trickery",
+       "NOT ESTABLISHED"
+      ],
+      [
+       "Bank side",
+       "check skipped or tampered",
+       "NOT ESTABLISHED"
+      ]
+     ],
+     "src": "General explanation · not a finding about BDBL",
+     "w": 1,
+     "sfx": "tick",
+     "widths": [
+      1.0,
+      1.8,
+      1.2
+     ],
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c303",
+   "text": "He complained in writing the next morning. He was not alone. The bank says money left three customers' accounts. Its deputy general manager put the total at nearly one point three million taka.",
+   "shots": [
+    {
+     "k": "cols",
+     "head": "Money taken from BDBL accounts (reported)",
+     "items": [
+      [
+       "Editor's account",
+       1000000,
+       "red"
+      ],
+      [
+       "Two other accounts",
+       300000,
+       "grey"
+      ],
+      [
+       "Total, per BDBL",
+       1300000,
+       "amber"
+      ]
+     ],
+     "src": "bdnews24.com, Dec. 20, 2026",
+     "fmt": {
+      "pre": "Tk "
+     },
+     "w": 1,
+     "sfx": "tick",
+     "sub": "\"nearly Tk 1.3 million\" · another official: Tk 12–13 lakh"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c304",
+   "text": "The bank froze the account that received the money, and blocked withdrawals. And it said something important. It was still investigating whether the breach began with the customers, or inside its own network.",
+   "shots": [
+    {
+     "k": "flow",
+     "head": "BDBL · what the bank has said (as of Dec. 21)",
+     "nodes": [
+      {
+       "id": "a",
+       "l": "3 customer accounts",
+       "sub": "≈ Tk 1.3M out",
+       "x": 0.0,
+       "y": 0.5,
+       "c": "red"
+      },
+      {
+       "id": "r",
+       "l": "Receiving account",
+       "sub": "FROZEN by BDBL",
+       "x": 0.5,
+       "y": 0.5,
+       "c": "amber",
+       "at": 0.2
+      },
+      {
+       "id": "q1",
+       "l": "Customer side?",
+       "sub": "phones, links, apps",
+       "x": 1.0,
+       "y": 0.15,
+       "c": "grey",
+       "at": 0.45
+      },
+      {
+       "id": "q2",
+       "l": "Bank side?",
+       "sub": "its own network",
+       "x": 1.0,
+       "y": 0.85,
+       "c": "grey",
+       "at": 0.55
+      }
+     ],
+     "edges": [
+      {
+       "a": "a",
+       "b": "r",
+       "v": 4,
+       "l": "transfers",
+       "c": "red",
+       "at": 0.1
+      },
+      {
+       "a": "r",
+       "b": "q1",
+       "v": 1,
+       "l": "under investigation",
+       "c": "grey",
+       "at": 0.45,
+       "dots": false
+      },
+      {
+       "a": "r",
+       "b": "q2",
+       "v": 1,
+       "l": "under investigation",
+       "c": "grey",
+       "at": 0.55,
+       "dots": false
+      }
+     ],
+     "src": "bdnews24.com, Dec. 20, 2026",
+     "w": 1.3,
+     "sfx": "whoosh"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c305",
+   "text": "An official there summed it up this way.",
+   "shots": [
+    {
+     "k": "quote",
+     "text": "There was a bit of a problem. Our IT team says it has largely been resolved.",
+     "who": "Mohammad Mannan Hossain, deputy general manager, BDBL · bdnews24.com",
+     "w": 1
+    }
+   ],
+   "tail": 0.6
+  },
+  {
+   "t": "vo",
+   "id": "c306",
+   "text": "At Islami Bank, the country's largest private bank, online banking was closed for several days. Local reports said some customers complained of money moving without their say. The bank says no. Its acting managing director said staff had beaten back an attempt to hack its website.",
+   "shots": [
+    {
+     "k": "quote",
+     "text": "We have not been affected. Our IT team has strengthened protection and remains on alert round the clock.",
+     "who": "Md Altaf Hossain, acting managing director, Islami Bank · bdnews24.com",
+     "w": 1
+    },
+    {
+     "k": "type",
+     "lines": [
+      "ISLAMI BANK CUSTOMER COMPLAINTS",
+      "REPORTED · NUMBER UNCONFIRMED"
+     ],
+     "w": 1,
+     "sfx": "tick"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c307",
+   "text": "Then, on Sunday night, the announcements came, most of them on Facebook. One bank after another. By the Daily Star's count, at least seventeen banks suspended, restricted, or warned about digital services.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "df_bdk_phone2",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "label": "Representative footage",
+     "grade": "night"
+    },
+    {
+     "k": "bars",
+     "head": "What some banks switched off · Dec. 20, 2026",
+     "rows": [
+      {
+       "l": "BRAC Bank",
+       "v": 3,
+       "vt": "ALL DIGITAL",
+       "c": "red"
+      },
+      {
+       "l": "UCB",
+       "v": 3,
+       "vt": "ALL DIGITAL",
+       "c": "red"
+      },
+      {
+       "l": "City Bank",
+       "v": 2.4,
+       "vt": "APPS, WEB",
+       "c": "red"
+      },
+      {
+       "l": "Prime Bank",
+       "v": 2,
+       "vt": "APPS"
+      },
+      {
+       "l": "Bank Asia",
+       "v": 2,
+       "vt": "APP"
+      },
+      {
+       "l": "Rupali Bank",
+       "v": 1,
+       "vt": "LIMITED",
+       "c": "grey"
+      }
+     ],
+     "src": "The Daily Star, Dec. 20–21, 2026",
+     "fmt": {},
+     "w": 1,
+     "sfx": "tick",
+     "note": "ATMs AND CARD PAYMENTS MOSTLY KEPT RUNNING"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c307b",
+   "text": "Some banks pulled everything. BRAC Bank stopped all digital and agent banking. Others cut only the riskiest parts. Uttara Bank even halted card and A.T.M. transactions. Most kept A.T.M.s and card payments running, so for many customers, the money was there, but the phone could not reach it.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "df_bdk_atm",
+     "kb": [
+      [
+       1.3,
+       0.5,
+       0.75
+      ],
+      [
+       1.45,
+       0.5,
+       0.8
+      ]
+     ],
+     "w": 1,
+     "label": "Representative footage",
+     "grade": "cool"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c308",
+   "text": "Twelve of them said they were acting on a cyber threat, or a precaution after an alert. Five spoke only of system upgrades or service quality. The banks citing cyber risks gave no date for coming back.",
+   "shots": [
+    {
+     "k": "dots",
+     "head": "The 17 banks, by the reason they gave",
+     "n": 17,
+     "k_": 12,
+     "label": "cited cyber threats or a precaution after an alert · 5 cited upgrades or service quality",
+     "src": "The Daily Star, Dec. 20–21, 2026",
+     "w": 1,
+     "sfx": "tick",
+     "big": "12",
+     "cols": 17,
+     "cell": 48,
+     "c": "red"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c309",
+   "text": "Bangladesh Bank, the central bank, called the shutdowns precautionary. It said it had been hearing about attack risks for several days, and pointed to recent attacks on banks abroad. Some lenders, it said, had taken their websites offline simply to stay out of reach. In other words, a whole banking system chose to go partly dark, rather than find out the hard way what was waiting at the door.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "df_laz_bb2",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.45
+      ],
+      [
+       1.2,
+       0.5,
+       0.4
+      ]
+     ],
+     "w": 1,
+     "grade": "cool",
+     "loc": "Bangladesh Bank · Motijheel"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c310",
+   "text": "So here is what is known, and what is not. State systems were breached. Banks shut services. Money left a handful of accounts. But no official has shown that these events are connected. No one has been named. And no one has said who did it.",
+   "shots": [
+    {
+     "k": "tx",
+     "head": "What is proven, as of Dec. 21, 2026",
+     "cols": [
+      "Claim",
+      "Status"
+     ],
+     "rows": [
+      [
+       "State systems breached",
+       "CONFIRMED BY CIRT"
+      ],
+      [
+       "Banks restricted services",
+       "CONFIRMED"
+      ],
+      [
+       "Money left BDBL accounts",
+       "CONFIRMED BY BANK"
+      ],
+      [
+       "Link between the two",
+       "NOT PROVEN"
+      ],
+      [
+       "Who did it",
+       "NOT IDENTIFIED"
+      ]
+     ],
+     "src": "The Daily Star, Dec. 20–21, 2026 · bdnews24.com, Dec. 20, 2026",
+     "w": 1.4,
+     "sfx": "tick",
+     "widths": [
+      1.6,
+      1.1
+     ],
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c311",
+   "text": "How ready were the banks? Last month, the Bangladesh Institute of Bank Management published a survey of thirty-four banks. Only thirty-one percent said they regularly test their plans for responding to an attack on their banking apps.",
+   "shots": [
+    {
+     "k": "dots",
+     "head": "Banks that regularly test incident-response plans for banking apps",
+     "n": 100,
+     "k_": 31,
+     "label": "percent of 34 surveyed banks (self-reported)",
+     "src": "BIBM survey of 34 banks (Nov. 2026), via The Daily Star",
+     "w": 1,
+     "sfx": "tick",
+     "big": "31%",
+     "cols": 20,
+     "cell": 36,
+     "c": "amber"
+    },
+    {
+     "k": "photo",
+     "img": "df_bdk_shapla",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.6
+      ],
+      [
+       1.18,
+       0.5,
+       0.55
+      ]
+     ],
+     "w": 1,
+     "loc": "Shapla Chattar · Motijheel"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c312",
+   "text": "Forty-four percent watch their app connections in real time. Thirty-four percent keep a constant eye on the risks that come from outside partners. And these are the banks' own answers, not an audit.",
+   "shots": [
+    {
+     "k": "bars",
+     "head": "BIBM survey · 34 banks (self-reported)",
+     "rows": [
+      {
+       "l": "Test response plans",
+       "v": 31,
+       "c": "red"
+      },
+      {
+       "l": "Watch partner API risk",
+       "v": 34,
+       "c": "amber"
+      },
+      {
+       "l": "Watch API traffic live",
+       "v": 44,
+       "c": "grey"
+      }
+     ],
+     "src": "BIBM survey of 34 banks (Nov. 2026), via The Daily Star",
+     "fmt": {
+      "post": "%"
+     },
+     "w": 1,
+     "sfx": "tick"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c313",
+   "text": "One bank chief, at Mutual Trust Bank, which kept its services running, said out loud what others would not.",
+   "shots": [
+    {
+     "k": "quote",
+     "text": "If a major cyberattack occurs, our country's banks are at risk.",
+     "who": "Syed Mahbubur Rahman, managing director, Mutual Trust Bank · The Daily Star, Dec. 2026",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c314",
+   "text": "It would be easy to tell this as a Bangladeshi story. It is not. In the same weeks, the screens were going dark in Paris, in Pune, in Hong Kong, and in Melbourne.",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       70,
+       22,
+       4.0
+      ],
+      [
+       70,
+       20,
+       4.6
+      ]
+     ],
+     "w": 1,
+     "geo": "world",
+     "relief": false,
+     "kx": 0.8,
+     "pins": [
+      {
+       "ll": [
+        90.41,
+        23.81
+       ],
+       "name": "Dhaka",
+       "at": 0.05,
+       "red": true,
+       "side": "l"
+      },
+      {
+       "ll": [
+        2.35,
+        48.86
+       ],
+       "name": "Paris",
+       "at": 0.3,
+       "side": "l"
+      },
+      {
+       "ll": [
+        73.86,
+        18.52
+       ],
+       "name": "Pune",
+       "at": 0.45,
+       "side": "l"
+      },
+      {
+       "ll": [
+        114.16,
+        22.28
+       ],
+       "name": "Hong Kong",
+       "at": 0.6
+      },
+      {
+       "ll": [
+        144.95,
+        -37.82
+       ],
+       "name": "Melbourne",
+       "at": 0.75
+      }
+     ],
+     "sfx": "whoosh"
+    }
+   ],
+   "tail": 1.2
+  },
+  {
+   "t": "hold",
+   "id": "ch4",
+   "dur": 5.5,
+   "chapter": "Dark Screens",
+   "shots": [
+    {
+     "k": "card",
+     "kicker": "Chapter Four",
+     "title": "Dark Screens",
+     "sfx": [
+      {
+       "src": "boom_hit",
+       "vol": 0.5,
+       "at": 0.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c401",
+   "text": "Start in France. Crédit Mutuel Arkéa, a cooperative banking group based in Brittany. In November, it said hackers had stolen about one hundred million euros.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "df_bdk_arkea",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.18,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "loc": "Crédit Mutuel Arkéa headquarters · Le Relecq-Kerhuon, Brittany"
+    },
+    {
+     "k": "map",
+     "cam": [
+      [
+       0,
+       47,
+       45
+      ],
+      [
+       -3,
+       48.2,
+       120
+      ]
+     ],
+     "w": 1,
+     "geo": "world",
+     "relief": false,
+     "kx": 0.8,
+     "pins": [
+      {
+       "ll": [
+        -4.4,
+        48.4
+       ],
+       "name": "Le Relecq-Kerhuon",
+       "sub": "Arkéa HQ",
+       "at": 0.3,
+       "red": true
+      },
+      {
+       "ll": [
+        2.35,
+        48.86
+       ],
+       "name": "Paris",
+       "sub": "prosecutors",
+       "at": 0.5
+      }
+     ],
+     "sfx": "whoosh"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c402",
+   "text": "According to Reuters, the attackers came in through a flaw at an outside I.T. services provider. Over three days, from November first to third, funds were diverted through accounts at other European banks, and turned into cryptocurrency.",
+   "shots": [
+    {
+     "k": "flow",
+     "head": "Arkéa · the route, as reported",
+     "nodes": [
+      {
+       "id": "v",
+       "l": "IT services provider",
+       "sub": "the flaw",
+       "x": 0.0,
+       "y": 0.5,
+       "c": "red"
+      },
+      {
+       "id": "a",
+       "l": "Arkéa systems",
+       "sub": "Nov. 1–3",
+       "x": 0.3,
+       "y": 0.5,
+       "at": 0.12
+      },
+      {
+       "id": "e",
+       "l": "Other European banks",
+       "sub": "accounts",
+       "x": 0.62,
+       "y": 0.5,
+       "at": 0.3
+      },
+      {
+       "id": "c",
+       "l": "Cryptocurrency",
+       "sub": "converted",
+       "x": 0.95,
+       "y": 0.5,
+       "c": "red",
+       "at": 0.48
+      }
+     ],
+     "edges": [
+      {
+       "a": "v",
+       "b": "a",
+       "v": 3,
+       "c": "red",
+       "at": 0.05
+      },
+      {
+       "a": "a",
+       "b": "e",
+       "v": 4,
+       "at": 0.22
+      },
+      {
+       "a": "e",
+       "b": "c",
+       "v": 4,
+       "c": "red",
+       "at": 0.4
+      }
+     ],
+     "src": "Reuters / franceinfo, Dec. 19–20, 2026",
+     "w": 1.3,
+     "sfx": "whoosh"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c403",
+   "text": "On December nineteenth, Paris prosecutors said nine people had been placed under formal investigation, for criminal conspiracy and money laundering. Five were held in custody. None has been tried.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "df_bdk_paris",
+     "kb": [
+      [
+       1.1,
+       0.5,
+       0.5
+      ],
+      [
+       1.3,
+       0.55,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "night",
+     "loc": "Paris"
+    },
+    {
+     "k": "dots",
+     "head": "People placed under formal investigation · Arkéa case",
+     "n": 9,
+     "k_": 5,
+     "label": "of 9 held in pre-trial detention · none tried",
+     "src": "Reuters / franceinfo, Dec. 19–20, 2026",
+     "w": 1,
+     "sfx": "tick",
+     "big": "9",
+     "cols": 9,
+     "cell": 110,
+     "c": "amber"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c404",
+   "text": "Then the number moved. A French newspaper reported, with the prosecutors' confirmation, that the loss was about two hundred and twenty million euros. More than double. Within a day, prosecutors said that figure could in no way be treated as final.",
+   "shots": [
+    {
+     "k": "compare",
+     "head": "Arkéa · how much was stolen?",
+     "a": {
+      "l": "Bank, Nov. 2026",
+      "v": 100000000.0,
+      "sub": "\"more than\"",
+      "c": "grey"
+     },
+     "b": {
+      "l": "Prosecutors, Dec. 19",
+      "v": 220000000.0,
+      "sub": "later: \"not definitive\"",
+      "c": "red"
+     },
+     "src": "Reuters / franceinfo, Dec. 19–20, 2026",
+     "fmt": {
+      "pre": "€",
+      "unit": "M"
+     },
+     "w": 1,
+     "sfx": "tick",
+     "note": "× 2.2 · FIGURE DISPUTED BY PROSECUTORS THEMSELVES"
+    },
+    {
+     "k": "quote",
+     "text": "It can in no way be given as the definitive damage.",
+     "who": "Paris prosecutor's office on the €220 million figure · via Reuters, Dec. 20, 2026",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c405",
+   "text": "Now India. December fourteenth to seventeenth. Bank of Maharashtra, a state-owned lender based in Pune.",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       78,
+       21,
+       22
+      ],
+      [
+       74,
+       18.8,
+       90
+      ]
+     ],
+     "w": 1,
+     "geo": "world",
+     "relief": false,
+     "kx": 0.8,
+     "pins": [
+      {
+       "ll": [
+        73.86,
+        18.52
+       ],
+       "name": "Pune",
+       "sub": "Bank of Maharashtra",
+       "at": 0.3,
+       "red": true
+      },
+      {
+       "ll": [
+        72.88,
+        19.08
+       ],
+       "name": "Mumbai",
+       "at": 0.45,
+       "side": "l"
+      }
+     ],
+     "sfx": "whoosh"
+    },
+    {
+     "k": "photo",
+     "img": "df_bdk_bom",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.16,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "loc": "Bank of Maharashtra building · Pune"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c406",
+   "text": "Police say attackers tampered with the bank's maker and checker controls, the two-person approval every large transfer needs, and with its one-time password system. Then they went for corporate accounts.",
+   "shots": [
+    {
+     "k": "tx",
+     "head": "Bank of Maharashtra · what was tampered with (police)",
+     "cols": [
+      "Control",
+      "Purpose",
+      "Status"
+     ],
+     "rows": [
+      [
+       "Maker role",
+       "one person enters a payment",
+       "TAMPERED"
+      ],
+      [
+       "Checker role",
+       "a second person approves it",
+       "TAMPERED"
+      ],
+      [
+       "OTP facility",
+       "code to the account owner",
+       "TAMPERED"
+      ],
+      [
+       "Online portal",
+       "corporate banking",
+       "FLAWS EXPLOITED"
+      ]
+     ],
+     "src": "Pune Police via PTI, Dec. 20, 2026",
+     "w": 1,
+     "sfx": "tick",
+     "widths": [
+      1.0,
+      1.8,
+      1.2
+     ],
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c407",
+   "text": "In four days, ninety-two and a half crore rupees left. Roughly ten million dollars. Eighty-eight crore of it came from one account, a state fund for rural roads. About three and a half crore came from the account of India's cricket board, which says the bank reversed its money.",
+   "shots": [
+    {
+     "k": "split",
+     "img_split": "df_bdk_pune",
+     "head": "Bank of Maharashtra · Dec. 14–17",
+     "rows": [
+      {
+       "l": "Taken (≈ $10M)",
+       "vt": "₹92.5 crore",
+       "c": "red"
+      },
+      {
+       "l": "Rural roads fund",
+       "vt": "≈ ₹88 crore"
+      },
+      {
+       "l": "Cricket board (reversed, it says)",
+       "vt": "≈ ₹3.5 crore"
+      },
+      {
+       "l": "Bank's view",
+       "vt": "no material impact"
+      }
+     ],
+     "w": 1,
+     "src2": "Pune Police via PTI, Dec. 20, 2026 · Moneylife"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c408",
+   "text": "And the money did not go in one piece. It went out in one thousand one hundred and thirteen transactions, to accounts at fifty-seven different banks. Splitting money that wide is how you make it hard to claw back.",
+   "shots": [
+    {
+     "k": "flow",
+     "head": "₹92.5 crore, split",
+     "nodes": [
+      {
+       "id": "g",
+       "l": "Rural roads fund",
+       "sub": "≈ ₹88 crore",
+       "x": 0.0,
+       "y": 0.25,
+       "c": "red"
+      },
+      {
+       "id": "b",
+       "l": "Cricket board",
+       "sub": "≈ ₹3.5 crore",
+       "x": 0.0,
+       "y": 0.8,
+       "c": "red",
+       "at": 0.05
+      },
+      {
+       "id": "t",
+       "l": "1,113 transactions",
+       "sub": "Dec. 14–17",
+       "x": 0.48,
+       "y": 0.5,
+       "at": 0.2
+      },
+      {
+       "id": "k",
+       "l": "57 banks",
+       "sub": "beneficiary accounts",
+       "x": 0.95,
+       "y": 0.5,
+       "c": "amber",
+       "at": 0.45
+      }
+     ],
+     "edges": [
+      {
+       "a": "g",
+       "b": "t",
+       "v": 6,
+       "c": "red",
+       "at": 0.1
+      },
+      {
+       "a": "b",
+       "b": "t",
+       "v": 1,
+       "c": "red",
+       "at": 0.15
+      },
+      {
+       "a": "t",
+       "b": "k",
+       "v": 6,
+       "at": 0.38
+      }
+     ],
+     "src": "Pune Police via PTI, Dec. 20, 2026",
+     "w": 1.4,
+     "sfx": "whoosh"
+    },
+    {
+     "k": "photo",
+     "img": "df_bdk_mumbai",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "grade": "night",
+     "loc": "Mumbai"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c409",
+   "text": "Two weeks earlier, on the weekend of December fifth, Standard Chartered paused retail internet and mobile banking across markets in Asia and Africa. It said it had detected unusual but limited activity.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "df_bdk_scb_hk",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.35
+      ],
+      [
+       1.16,
+       0.5,
+       0.3
+      ]
+     ],
+     "w": 1,
+     "loc": "Standard Chartered Bank Building · Hong Kong"
+    },
+    {
+     "k": "map",
+     "cam": [
+      [
+       70,
+       15,
+       4.2
+      ],
+      [
+       80,
+       12,
+       4.6
+      ]
+     ],
+     "w": 1,
+     "geo": "world",
+     "relief": false,
+     "kx": 0.8,
+     "pins": [
+      {
+       "ll": [
+        114.16,
+        22.28
+       ],
+       "name": "Hong Kong",
+       "at": 0.1,
+       "red": true
+      },
+      {
+       "ll": [
+        103.82,
+        1.35
+       ],
+       "name": "Singapore",
+       "at": 0.2,
+       "red": true
+      },
+      {
+       "ll": [
+        80.27,
+        13.08
+       ],
+       "name": "India",
+       "at": 0.3,
+       "red": true
+      },
+      {
+       "ll": [
+        67.01,
+        24.86
+       ],
+       "name": "Pakistan",
+       "at": 0.4,
+       "red": true,
+       "side": "l"
+      },
+      {
+       "ll": [
+        36.82,
+        -1.29
+       ],
+       "name": "Kenya",
+       "at": 0.5,
+       "red": true
+      },
+      {
+       "ll": [
+        3.38,
+        6.52
+       ],
+       "name": "Nigeria",
+       "at": 0.6,
+       "red": true,
+       "side": "l"
+      }
+     ],
+     "sfx": "whoosh"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c410",
+   "text": "Outage trackers recorded about forty-five hours of problems. The bank's shares fell more than three percent in London. Whether the attempted attacks got through, it has not said.",
+   "shots": [
+    {
+     "k": "counter",
+     "to": 45,
+     "from": 0,
+     "label": "hours of reported problems with Standard Chartered online banking (Downdetector data)",
+     "src": "Bloomberg via Insurance Journal, Dec. 7, 2026",
+     "fmt": {},
+     "w": 1,
+     "sfx": "tick",
+     "kicker": "Dec. 5–7, 2026",
+     "per": "markets: Hong Kong, India, Kenya, Nigeria, Pakistan, Singapore"
+    },
+    {
+     "k": "type",
+     "lines": [
+      "\"UNUSUAL BUT LIMITED ACTIVITY\"",
+      "STANDARD CHARTERED · DEC. 2026"
+     ],
+     "w": 1
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c411",
+   "text": "In Australia, on December ninth, a denial-of-service attack flooded National Australia Bank's internet banking and app. Two days before that, the German reinsurer Munich Re took its internet-facing systems offline.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "df_bdk_nab",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.16,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "loc": "National Australia Bank building · Docklands, Melbourne"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c412",
+   "text": "Reuters put the incidents in a list. It is long. Some were thefts. Some were data breaches, where the money was safe but the data was not. Some were outages. And several came in through someone else's door.",
+   "shots": [
+    {
+     "k": "tx",
+     "head": "Reuters factbox, Dec. 14, 2026 · selected",
+     "cols": [
+      "Date",
+      "Firm",
+      "What happened",
+      "Status"
+     ],
+     "rows": [
+      [
+       "Nov. 17",
+       "Rakuten Securities",
+       "2.7M asset records exposed",
+       "BREACH"
+      ],
+      [
+       "Nov. 19",
+       "JPMorgan, Visa, Mastercard",
+       "data claimed via vendors",
+       "UNVERIFIED"
+      ],
+      [
+       "Dec. 5",
+       "Standard Chartered",
+       "online banking paused",
+       "STOPPED"
+      ],
+      [
+       "Dec. 7",
+       "Munich Re",
+       "systems taken offline",
+       "STOPPED"
+      ],
+      [
+       "Dec. 9",
+       "National Australia Bank",
+       "denial-of-service",
+       "OUTAGE"
+      ],
+      [
+       "Dec. 9",
+       "Hargreaves Lansdown",
+       "client data exposed",
+       "BREACH"
+      ]
+     ],
+     "src": "Reuters factbox, Dec. 14, 2026",
+     "w": 1.6,
+     "sfx": "tick",
+     "widths": [
+      0.7,
+      1.6,
+      1.9,
+      1.0
+     ],
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c413",
+   "text": "That vendor door matters. In November, an extortion group claimed it had taken data belonging to customers of JPMorgan, Visa and Mastercard, through their service providers. Reuters could not verify the claim. In Japan, Rakuten Securities said an outsider got into one of its test systems. It is now compensating about two point seven million customers whose asset or income details were exposed.",
+   "shots": [
+    {
+     "k": "counter",
+     "to": 2700000.0,
+     "from": 0,
+     "label": "Rakuten Securities customers whose asset or income data was exposed (¥2,000 paid to each)",
+     "src": "Reuters factbox, Dec. 14, 2026",
+     "fmt": {
+      "unit": "M"
+     },
+     "w": 1,
+     "sfx": "tick",
+     "kicker": "Japan · Nov. 2026"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c413b",
+   "text": "And at the far end of the scale, on October twenty-ninth, the crypto exchange Binance lost about six point three billion dollars, the largest theft of its kind ever recorded. The F.B.I. blamed North Korean hackers. That case has nothing to do with Bangladesh. It shows how big a single break-in can now be.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "OCT. 29, 2026 · BINANCE · $6.3 BILLION",
+      "FBI: NORTH KOREAN HACKERS · UNRELATED TO BANGLADESH"
+     ],
+     "w": 1,
+     "left": true
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c414",
+   "text": "Put the money side by side, and Dhaka's losses are tiny. Ten lakh taka is a rounding error next to a hundred million euros. But scale isn't the point. The pattern is.",
+   "shots": [
+    {
+     "k": "squares",
+     "head": "Reported losses, in U.S. dollars (approximate)",
+     "items": [
+      {
+       "l": "BDBL",
+       "v": 11000.0,
+       "c": "red",
+       "vt": "≈ $0.01M"
+      },
+      {
+       "l": "Maharashtra",
+       "v": 10000000.0,
+       "c": "grey",
+       "vt": "≈ $10M"
+      },
+      {
+       "l": "Bangladesh Bank, 2016",
+       "v": 81000000.0,
+       "c": "grey",
+       "vt": "$81M"
+      },
+      {
+       "l": "Arkéa (bank's estimate)",
+       "v": 107000000.0,
+       "c": "amber",
+       "vt": "≈ $107M"
+      }
+     ],
+     "src": "Conversions approximate · bdnews24.com, Dec. 20, 2026 · Pune Police via PTI, Dec. 20, 2026 · Reuters / franceinfo, Dec. 19–20, 2026",
+     "fmt": {},
+     "w": 1,
+     "sfx": "tick"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c415",
+   "text": "Different countries. Different banks. Different criminals, almost certainly. No one has shown that any of these cases are connected to each other, or to Dhaka. But the doors they used were the same few doors. And the people trying them were increasingly not people at all.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "df_bdk_rack",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "label": "Representative footage",
+     "grade": "cool"
+    }
+   ],
+   "tail": 1.2
+  },
+  {
+   "t": "hold",
+   "id": "ch5",
+   "dur": 5.5,
+   "chapter": "Machines at the Door",
+   "shots": [
+    {
+     "k": "card",
+     "kicker": "Chapter Five",
+     "title": "Machines at the Door",
+     "sfx": [
+      {
+       "src": "boom_hit",
+       "vol": 0.5,
+       "at": 0.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c501",
+   "text": "Count the doors. A website nobody patched. A password someone guessed, or bought. A one-time code that didn't go where it should. A contractor with the keys. A flood of traffic, to knock the front door off its hinges.",
+   "shots": [
+    {
+     "k": "flow",
+     "head": "How the doors were opened · Nov.–Dec. 2026, as reported",
+     "nodes": [
+      {
+       "id": "p",
+       "l": "Passwords & old software",
+       "sub": "Bangladesh state systems",
+       "x": 0.08,
+       "y": 0.0,
+       "c": "red",
+       "at": 0.0
+      },
+      {
+       "id": "o",
+       "l": "One-time passwords",
+       "sub": "Bank of Maharashtra · BDBL (alleged)",
+       "x": 0.08,
+       "y": 0.35,
+       "c": "red",
+       "at": 0.1
+      },
+      {
+       "id": "v",
+       "l": "Vendors & contractors",
+       "sub": "Arkéa · Rakuten · card firms (claimed)",
+       "x": 0.08,
+       "y": 0.7,
+       "c": "red",
+       "at": 0.2
+      },
+      {
+       "id": "d",
+       "l": "Traffic floods",
+       "sub": "National Australia Bank",
+       "x": 0.08,
+       "y": 1.0,
+       "c": "grey",
+       "at": 0.3
+      },
+      {
+       "id": "b",
+       "l": "The bank",
+       "sub": "money · data · uptime",
+       "x": 0.95,
+       "y": 0.5,
+       "c": "amber",
+       "at": 0.45
+      }
+     ],
+     "edges": [
+      {
+       "a": "p",
+       "b": "b",
+       "v": 3,
+       "at": 0.5
+      },
+      {
+       "a": "o",
+       "b": "b",
+       "v": 3,
+       "at": 0.55
+      },
+      {
+       "a": "v",
+       "b": "b",
+       "v": 3,
+       "at": 0.6
+      },
+      {
+       "a": "d",
+       "b": "b",
+       "v": 2,
+       "c": "grey",
+       "at": 0.65
+      }
+     ],
+     "src": "Sources in the description",
+     "w": 1.5,
+     "sfx": "whoosh"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c502",
+   "text": "None of these are new. What is new is how fast, and how cheaply, someone can try all of them, everywhere, at once.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "df_laz_server2",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "label": "Representative footage",
+     "grade": "cool"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c503",
+   "text": "In July twenty twenty-six, a researcher at a Chinese security company released an open-source tool called Artex, according to the Wall Street Journal. It was built for penetration testing. Using A.I. agents to probe a network for weak spots, the way a hired tester would, but without getting tired.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "JULY 2026",
+      "ARTEX · OPEN-SOURCE AI PENTEST TOOL"
+     ],
+     "w": 1,
+     "sfx": "tick"
+    },
+    {
+     "k": "photo",
+     "img": "df_bdk_switch",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.45,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "label": "Representative footage",
+     "grade": "cool"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c504",
+   "text": "In late September and early October, financial firms in South Korea were hit. South Korean reports count seven institutions, some count nine. Investigators linked the intrusions to Artex, and to the theft of personal data on about sixty-eight thousand people.",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       127.5,
+       36.5,
+       90
+      ],
+      [
+       127.3,
+       36.2,
+       140
+      ]
+     ],
+     "w": 1,
+     "geo": "world",
+     "relief": false,
+     "kx": 0.8,
+     "pins": [
+      {
+       "ll": [
+        126.98,
+        37.57
+       ],
+       "name": "Seoul",
+       "sub": "major banks hit",
+       "at": 0.2,
+       "red": true
+      },
+      {
+       "ll": [
+        129.07,
+        35.18
+       ],
+       "name": "Busan",
+       "sub": "regional bank hit",
+       "at": 0.4,
+       "red": true
+      }
+     ],
+     "sfx": "whoosh"
+    },
+    {
+     "k": "split",
+     "img_split": "df_bdk_seoul",
+     "head": "South Korea · Sept.–Oct. 2026",
+     "rows": [
+      {
+       "l": "Firms breached (some reports: 9)",
+       "vt": "7",
+       "c": "red"
+      },
+      {
+       "l": "People's data taken",
+       "vt": "≈ 68,000"
+      },
+      {
+       "l": "Tool linked (being verified)",
+       "vt": "Artex"
+      },
+      {
+       "l": "Regulator meeting",
+       "vt": "Oct. 2"
+      }
+     ],
+     "w": 1,
+     "src2": "Wall Street Journal report, Dec. 2026 · Korean press · BleepingComputer"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c505",
+   "text": "The developer took the tool off GitHub in October. It didn't matter. Copies were already everywhere.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "df_bdk_seoul2",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.18,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "night",
+     "loc": "Seoul"
+    }
+   ],
+   "tail": 0.6
+  },
+  {
+   "t": "vo",
+   "id": "c506",
+   "text": "The security firm CrowdStrike counts the intrusions it is called in to handle. In July, five involved A.I. assistance. In November, four hundred and fifty-seven. Nearly half of everything it handled that month.",
+   "shots": [
+    {
+     "k": "counter",
+     "to": 457,
+     "from": 0,
+     "label": "AI-assisted intrusions handled by CrowdStrike in November 2026 · up from 5 in July",
+     "src": "Wall Street Journal report, Dec. 2026",
+     "fmt": {},
+     "w": 1,
+     "sfx": "tick",
+     "kicker": "CrowdStrike · one month",
+     "c": "red"
+    },
+    {
+     "k": "line",
+     "head": "AI-assisted intrusions handled by CrowdStrike",
+     "series": [
+      {
+       "name": "AI-assisted",
+       "pts": [
+        [
+         7,
+         5
+        ],
+        [
+         11,
+         457
+        ]
+       ],
+       "c": "red",
+       "area": true
+      }
+     ],
+     "src": "Wall Street Journal report, Dec. 2026",
+     "fmt": {},
+     "w": 1,
+     "sfx": "whoosh",
+     "marks": [
+      {
+       "x": 7,
+       "text": "July: 5",
+       "c": "grey"
+      },
+      {
+       "x": 11,
+       "text": "Nov.: 457 · ≈48% of all",
+       "c": "red",
+       "left": true
+      }
+     ],
+     "xticks": [],
+     "sub": "only the July and November counts were published; the line between them is not data"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c507",
+   "text": "That's a jump of about ninety times, in four months, at one company. The base was small. But the direction is not in doubt.",
+   "shots": [
+    {
+     "k": "cols",
+     "head": "CrowdStrike · AI-assisted intrusions",
+     "items": [
+      [
+       "July 2026",
+       5,
+       "grey"
+      ],
+      [
+       "November 2026",
+       457,
+       "red"
+      ]
+     ],
+     "src": "Wall Street Journal report, Dec. 2026 · Dataconomy",
+     "fmt": {},
+     "w": 1,
+     "sfx": "tick",
+     "note": "≈ 91 TIMES IN FOUR MONTHS"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c507b",
+   "text": "CrowdStrike also said one China-based hacking group had used the tool against more than two hundred and ninety organisations, in around sixty countries and territories, since October. One group. One free tool. Sixty countries.",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       60,
+       25,
+       3.2
+      ],
+      [
+       100,
+       28,
+       4.2
+      ]
+     ],
+     "w": 1,
+     "geo": "world",
+     "relief": false,
+     "kx": 0.8,
+     "pins": [
+      {
+       "ll": [
+        126.98,
+        37.57
+       ],
+       "name": "South Korea",
+       "sub": "Artex-linked bank intrusions",
+       "at": 0.3,
+       "red": true
+      }
+     ],
+     "sfx": "whoosh"
+    },
+    {
+     "k": "counter",
+     "to": 290,
+     "from": 0,
+     "label": "organisations targeted by one China-based group using Artex, in ≈ 60 countries and territories (CrowdStrike)",
+     "src": "Wall Street Journal report, Dec. 2026",
+     "fmt": {},
+     "w": 1,
+     "sfx": "tick",
+     "kicker": "Since October 2026",
+     "per": "more than 290 · ≈ 60 countries"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c508",
+   "text": "On December tenth, the security firm Group I B published a report with a blunt title. Heist on Autopilot. It found A.I.-driven intrusions had reached fifty-four financial organisations between August and early December. In the whole first half of the year, it had seen one.",
+   "shots": [
+    {
+     "k": "squares",
+     "head": "Financial organisations reached by AI-driven intrusions (Group-IB cases)",
+     "items": [
+      {
+       "l": "Jan.–June 2026",
+       "v": 1,
+       "c": "grey"
+      },
+      {
+       "l": "Aug.–early Dec. 2026",
+       "v": 54,
+       "c": "red"
+      }
+     ],
+     "src": "Group-IB, \"Heist on Autopilot\", Dec. 10, 2026",
+     "fmt": {},
+     "w": 1,
+     "sfx": "tick",
+     "sub": "Group-IB's own investigations · not a global count"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c509",
+   "text": "Since September alone, ten banks and sixteen payment companies. Group I B confirmed that six of those banks, and nine of those payment firms, were actually compromised.",
+   "shots": [
+    {
+     "k": "bars",
+     "head": "Reached vs. confirmed compromised, since Sept. 2026",
+     "rows": [
+      {
+       "l": "Banks reached",
+       "v": 10,
+       "c": "grey"
+      },
+      {
+       "l": "Banks compromised",
+       "v": 6,
+       "c": "red"
+      },
+      {
+       "l": "Payment firms reached",
+       "v": 16,
+       "c": "grey"
+      },
+      {
+       "l": "Payment firms compromised",
+       "v": 9,
+       "c": "red"
+      }
+     ],
+     "src": "Group-IB, \"Heist on Autopilot\", Dec. 10, 2026",
+     "fmt": {},
+     "w": 1,
+     "sfx": "tick"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c510",
+   "text": "Its lead case reads like a diary. Investigators recovered the logs of one A.I. agent from the attacker's own server. It spent fifty-four hours inside a financial company. It wrote more than two thousand attack templates, and about four hundred scripts. It reached fifteen point six million records.",
+   "shots": [
+    {
+     "k": "reveal",
+     "w": 1.4,
+     "sfx": "page",
+     "head": [
+      "GROUP-IB · \"HEIST ON AUTOPILOT\" · DEC. 10, 2026",
+      "lead case, as described in the press release · transcribed"
+     ],
+     "lines": [
+      "One AI agent. One financial company.",
+      "Time inside: 54 hours.",
+      "Attack templates written: more than 2,000. Scripts: about 400.",
+      "Records reached: 15.6 million."
+     ],
+     "red": [
+      {
+       "line": 3,
+       "peel": 0.3
+      }
+     ],
+     "hl": [
+      {
+       "line": 3,
+       "at": 0.4,
+       "d": 0.15
+      },
+      {
+       "line": 1,
+       "at": 0.5,
+       "d": 0.15
+      }
+     ],
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.45
+      ],
+      [
+       1.14,
+       0.5,
+       0.5
+      ]
+     ],
+     "tag": "VENDOR REPORT · TRANSCRIBED",
+     "ink": {
+      "text": "15.6 MILLION",
+      "at": 0.66,
+      "x": 0.6,
+      "y": 0.62,
+      "size": 56
+     }
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c511",
+   "text": "The firm also counted the servers it believes attackers were using. Six thousand seven hundred and twenty-eight on November fifth. Twelve thousand four hundred and ninety-one a month later. Up eighty-six percent.",
+   "shots": [
+    {
+     "k": "line",
+     "head": "Attack servers tracked by Group-IB",
+     "series": [
+      {
+       "name": "Servers",
+       "pts": [
+        [
+         5,
+         6728
+        ],
+        [
+         36,
+         12491
+        ]
+       ],
+       "c": "amber",
+       "area": true
+      }
+     ],
+     "src": "Group-IB, \"Heist on Autopilot\", Dec. 10, 2026",
+     "fmt": {},
+     "w": 1,
+     "sfx": "whoosh",
+     "marks": [
+      {
+       "x": 5,
+       "text": "Nov. 5: 6,728",
+       "c": "grey"
+      },
+      {
+       "x": 36,
+       "text": "Dec. 6: 12,491 · +86%",
+       "c": "red",
+       "left": true
+      }
+     ],
+     "xticks": [],
+     "sub": "two counts published, 31 days apart"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c512",
+   "text": "And the price of an attack has collapsed. In one case, Group I B says, a single operator went after ten companies in two weeks, for seven hundred to fifteen hundred dollars in computing costs.",
+   "shots": [
+    {
+     "k": "compare",
+     "head": "What it cost one operator to attack 10 companies (Group-IB)",
+     "a": {
+      "l": "Compute bill, low",
+      "v": 700,
+      "sub": "two weeks",
+      "c": "grey"
+     },
+     "b": {
+      "l": "Compute bill, high",
+      "v": 1500,
+      "sub": "two weeks",
+      "c": "amber"
+     },
+     "src": "Group-IB, \"Heist on Autopilot\", Dec. 10, 2026",
+     "fmt": {
+      "pre": "$"
+     },
+     "w": 1,
+     "sfx": "tick",
+     "note": "10 COMPANIES · 2 WEEKS"
+    },
+    {
+     "k": "quote",
+     "text": "AI has given criminals a worker that never tires and never skips a step.",
+     "who": "Dmitry Volkov, CEO, Group-IB · Dec. 10, 2026",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c512b",
+   "text": "Group I B's advice to banks is telling. Let fraud teams and security teams share alerts. Let responders block an account, or pause payouts, without waiting for someone else's approval. Set loss limits that stop payments automatically. In other words, assume the machine is already inside, and make it slow.",
+   "shots": [
+    {
+     "k": "tx",
+     "head": "Group-IB's recommendations to financial firms (summary)",
+     "cols": [
+      "Recommendation",
+      "Status"
+     ],
+     "rows": [
+      [
+       "Fraud + security teams share alerts",
+       "ADVISED"
+      ],
+      [
+       "Responders can block accounts at once",
+       "ADVISED"
+      ],
+      [
+       "Automatic loss limits stop payouts",
+       "ADVISED"
+      ],
+      [
+       "Assume payment keys are already stolen",
+       "ADVISED"
+      ]
+     ],
+     "src": "Group-IB, \"Heist on Autopilot\", Dec. 10, 2026",
+     "w": 1,
+     "sfx": "tick",
+     "widths": [
+      2.2,
+      0.9
+     ],
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c513",
+   "text": "Machines don't invent new weaknesses. A security expert quoted by the Daily Star made that point. A.I. makes scanning, phishing and voice cloning faster. The holes were already there. Weak passwords. Old software. Partners nobody checked.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "df_laz_laptop2",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "label": "Representative footage",
+     "grade": "cool"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c514",
+   "text": "Ten years ago, it took a team a year of patient work to get inside one central bank. Now one person, with a rented server and a free tool, can knock on thousands of doors in a weekend. Most will hold. It only takes one that doesn't.",
+   "shots": [
+    {
+     "k": "squares",
+     "head": "The scale of one 2026 theft, for comparison",
+     "items": [
+      {
+       "l": "BB 2016",
+       "v": 81000000.0,
+       "c": "grey",
+       "vt": "$81M"
+      },
+      {
+       "l": "Arkéa",
+       "v": 107000000.0,
+       "c": "grey",
+       "vt": "≈ $107M"
+      },
+      {
+       "l": "Binance, Oct. 2026 (FBI: North Korea)",
+       "v": 6300000000.0,
+       "c": "red",
+       "vt": "$6.3B"
+      }
+     ],
+     "src": "Reuters factbox, Dec. 14, 2026 · FBI affidavit, U.S. v. Park Jin Hyok (2018)",
+     "fmt": {},
+     "w": 1,
+     "sfx": "tick",
+     "sub": "Binance is a separate case, unrelated to the Bangladesh events",
+     "note": "CONVERSIONS APPROXIMATE"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c515",
+   "text": "So what is still unknown in Bangladesh? Almost everything that matters. Who broke into the state systems. How money left the development bank without a code. Whether the two are linked at all. How much was lost in total. And when every service will come back.",
+   "shots": [
+    {
+     "k": "tx",
+     "head": "Bangladesh · open questions, as of Dec. 21, 2026",
+     "cols": [
+      "Question",
+      "Answer"
+     ],
+     "rows": [
+      [
+       "Who broke into state systems?",
+       "NOT IDENTIFIED"
+      ],
+      [
+       "How did BDBL money move without OTP?",
+       "UNDER INVESTIGATION"
+      ],
+      [
+       "Linked to the state intrusions?",
+       "NOT PROVEN"
+      ],
+      [
+       "Total lost across banks?",
+       "NOT DISCLOSED"
+      ],
+      [
+       "When will all services return?",
+       "NO DATE GIVEN"
+      ]
+     ],
+     "src": "The Daily Star, Dec. 20–21, 2026 · bdnews24.com, Dec. 20, 2026",
+     "w": 1.4,
+     "sfx": "tick",
+     "widths": [
+      2.0,
+      1.2
+     ],
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c516",
+   "text": "What can a customer actually do? The banks' own notices say the same few things. Never share a one-time password, a PIN or a password, with anyone, even someone claiming to be from your bank. Don't click links in messages you didn't expect.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "NEVER SHARE AN OTP, PIN OR PASSWORD",
+      "DON'T CLICK UNEXPECTED LINKS"
+     ],
+     "w": 1,
+     "left": true
+    },
+    {
+     "k": "photo",
+     "img": "df_bdk_phone",
+     "kb": [
+      [
+       1.1,
+       0.5,
+       0.5
+      ],
+      [
+       1.25,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "label": "Representative footage"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c517",
+   "text": "Keep transaction alerts switched on. They are how the editor knew in five minutes, not five days. Check your statement. And if money moves that you didn't move, complain in writing straight away, and keep the reference number. The receiving account can be frozen, but only if the bank knows fast.",
+   "shots": [
+    {
+     "k": "tx",
+     "head": "What a customer can check · today",
+     "cols": [
+      "Step",
+      "Why"
+     ],
+     "rows": [
+      [
+       "Alerts on for every transaction",
+       "you see it in minutes"
+      ],
+      [
+       "Statement checked weekly",
+       "small test debits show up"
+      ],
+      [
+       "Written complaint at once",
+       "the receiving account can be FROZEN"
+      ],
+      [
+       "Keep the reference number",
+       "proof for the bank and regulator"
+      ]
+     ],
+     "src": "Bank notices (Prime, UCB) · BDBL case, as reported",
+     "w": 1,
+     "sfx": "tick",
+     "widths": [
+      1.6,
+      1.6
+     ],
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c518",
+   "text": "Experts are asking banks for more. Waiting periods before money can go to a new phone or a new payee. Real-time monitoring. Faster sharing between banks, to freeze mule accounts. And protection for customers who lose money because a bank's own security failed.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "df_bdk_meherpur",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.16,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "loc": "Sonali Bank branch · Meherpur, Bangladesh"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c519",
+   "text": "In twenty sixteen, a bank in Dhaka found out on a Saturday that money had gone on a Thursday. In twenty twenty-six, a customer in Dhaka found out in five minutes. That is progress, of a kind. Knowing fast is not the same as stopping it. The question now, in Dhaka and everywhere else, is whether the banks can stop the money in less than five minutes, before the next alert lights up a phone in the dark.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "df_bdk_phone3",
+     "kb": [
+      [
+       1.15,
+       0.55,
+       0.5
+      ],
+      [
+       1.35,
+       0.6,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "label": "Representative footage",
+     "grade": "night"
+    },
+    {
+     "k": "photo",
+     "img": "df_laz_dhaka_gold",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "loc": "Dhaka"
+    }
+   ],
+   "tail": 2.5
+  },
+  {
+   "t": "hold",
+   "dur": 9.0,
+   "shots": [
+    {
+     "k": "end",
+     "lines": [
+      "BANKS WENT DARK",
+      "Sources: The Daily Star · bdnews24.com · Dhaka Tribune · Reuters · franceinfo · PTI · Bloomberg · WSJ · Group-IB",
+      "FBI affidavit, U.S. v. Park Jin Hyok (2018) · Developing story: figures as of Dec. 21, 2026",
+      "Photos: Wikimedia Commons (CC BY / BY-SA / CC0 / PD) · Representative photos are labelled",
+      "No attacker has been identified for the 2026 Bangladesh events · Music: Kevin MacLeod (incompetech.com), CC BY 3.0",
+      "Sources for every figure are listed in the description"
+     ]
+    }
+   ],
+   "id": "end"
+  },
+  {
+   "t": "hold",
+   "dur": 6.0,
+   "shots": [
+    {
+     "k": "brand",
+     "sub": "Secret cases. Hidden truths.",
+     "sfx": [
+      {
+       "src": "boom1_far",
+       "vol": 0.35,
+       "at": 0.3
+      }
+     ]
+    }
+   ],
+   "id": "brand"
+  }
+ ],
+ "music": [
+  {
+   "at": "open",
+   "until": "o05",
+   "src": "mu_dark_fog",
+   "vol": 0.4,
+   "fin": 20
+  },
+  {
+   "at": "o05",
+   "until": "dfopen",
+   "src": "mu_long_note_two",
+   "vol": 0.3,
+   "fin": 10
+  },
+  {
+   "at": "dfopen",
+   "until": "title",
+   "src": "mu_interloper",
+   "vol": 0.3,
+   "fin": 10
+  },
+  {
+   "at": "title",
+   "until": "ch1",
+   "src": "mu_lightless_dawn",
+   "vol": 0.5,
+   "fin": 10
+  },
+  {
+   "at": "c101",
+   "until": "c107",
+   "src": "mu_echoes_of_time",
+   "vol": 0.24
+  },
+  {
+   "at": "c107",
+   "until": "ch2",
+   "src": "mu_ossuary_air",
+   "vol": 0.24
+  },
+  {
+   "at": "c201",
+   "until": "c207",
+   "src": "mu_drone_d",
+   "vol": 0.28
+  },
+  {
+   "at": "c207",
+   "until": "ch3",
+   "src": "mu_gathering_darkness",
+   "vol": 0.25
+  },
+  {
+   "at": "c301",
+   "until": "c307",
+   "src": "mu_phantom_from_space",
+   "vol": 0.24
+  },
+  {
+   "at": "c307",
+   "until": "ch4",
+   "src": "mu_dark_walk",
+   "vol": 0.24
+  },
+  {
+   "at": "c401",
+   "until": "c409",
+   "src": "mu_darkest_child",
+   "vol": 0.24
+  },
+  {
+   "at": "c409",
+   "until": "ch5",
+   "src": "mu_long_note_three",
+   "vol": 0.25
+  },
+  {
+   "at": "c501",
+   "until": "c510",
+   "src": "mu_ossuary_turn",
+   "vol": 0.24
+  },
+  {
+   "at": "c510",
+   "until": "c515",
+   "src": "mu_dark_fog",
+   "vol": 0.25
+  },
+  {
+   "at": "c515",
+   "until": "brand",
+   "src": "mu_heartbreaking",
+   "vol": 0.3,
+   "uoff": 5
+  }
+ ],
+ "sfx": [
+  {
+   "at": "o02",
+   "src": "subhum",
+   "vol": 0.2
+  },
+  {
+   "at": "c212",
+   "src": "subhum",
+   "vol": 0.24
+  },
+  {
+   "at": "c310",
+   "src": "subhum",
+   "vol": 0.2
+  },
+  {
+   "at": "c506",
+   "src": "subhum",
+   "vol": 0.22
+  }
+ ],
+ "credits": {
+  "df_laz_complaint": "DOJ · Criminal complaint, U.S. v. Park Jin Hyok (2018)",
+  "df_laz_bb1": "CAPTAIN RAJU, CC BY-SA 4.0",
+  "df_laz_bb2": "CAPTAIN RAJU, CC BY-SA 4.0",
+  "df_laz_bb_gate": "Ifteebd10, CC BY-SA 4.0",
+  "df_laz_dhaka_gold": "Wasiul Bahar, CC BY-SA 4.0",
+  "df_laz_dhaka_night": "Md. Ishtiaque Mahmood Rohan, CC BY 3.0",
+  "df_laz_makati": "Lawrence Ruiz, CC BY-SA 4.0",
+  "df_laz_server1": "The National Archives (UK), CC BY 3.0",
+  "df_laz_server2": "Esquilo, CC BY-SA 3.0",
+  "df_laz_laptop2": "www.Pixel.la Free Stock Photos, CC0",
+  "df_bdk_sonali": "Wasiul Bahar, CC BY-SA 4.0",
+  "df_bdk_sonali_hq": "Bellayet, CC BY 3.0",
+  "df_bdk_motijheel1": "Bikrampur, CC0",
+  "df_bdk_motijheel2": "Bikrampur, CC0",
+  "df_bdk_motijheel3": "Bikrampur, CC0",
+  "df_bdk_shapla": "Tanvir Rahat, CC BY-SA 4.0",
+  "df_bdk_atm": "M.parvage, CC0",
+  "df_bdk_agargaon": "Wasiul Bahar, CC BY-SA 4.0",
+  "df_bdk_meherpur": "Rokib Rajon, CC BY 4.0",
+  "df_bdk_arkea": "FJaffres, CC BY-SA 4.0",
+  "df_bdk_paris": "Benh LIEU SONG, CC BY-SA 4.0",
+  "df_bdk_bom": "Ganesh Dhamodkar, CC BY 4.0",
+  "df_bdk_pune": "Ganesh Dhamodkar, CC BY 4.0",
+  "df_bdk_mumbai": "Av9, CC BY-SA 4.0",
+  "df_bdk_scb_hk": "Lord Jaraxxus, CC BY-SA 4.0",
+  "df_bdk_nab": "Rexness, CC BY-SA 2.0",
+  "df_bdk_seoul": "Matt Kieffer from London, United Kingdom, CC BY-SA 2.0",
+  "df_bdk_seoul2": "Takipoint123, CC BY-SA 4.0",
+  "df_bdk_phone": "NeONBRAND neonbrand, CC0",
+  "df_bdk_phone2": "Santeri Viinamäki, CC BY-SA 4.0",
+  "df_bdk_phone3": "Océanos y dados, CC0",
+  "df_bdk_keys": "Colin, CC BY-SA 4.0",
+  "df_bdk_rack": "Yann, CC BY-SA 3.0",
+  "df_bdk_switch": "The original uploader was J.smith at English Wikipedia., CC BY-SA 2.5"
+ }
+}

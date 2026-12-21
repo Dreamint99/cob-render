@@ -8,10 +8,10 @@
 // red = loss / crime, grey = everything else · bottom-left "SOURCE ·" line (every figure is sourced on screen).
 import React from "react";
 import { AbsoluteFill, Img, Sequence, interpolate, staticFile, useCurrentFrame } from "remotion";
-import { UsDoc, Film, Shot, AMBER, RED, INK, SERIF, SANS, MONO, ramp, io, eo, lerp } from "../usdoc/Engine";
+import { UsDoc, Film, Shot, AMBER, RED, INK, SERIF, SANS, MONO, PAPER, ramp, io, eo, lerp, kbAt } from "../usdoc/Engine";
 
 const W = 1920, H = 1080, WHITE = "#f3efe6", GREY = "rgba(243,239,230,0.34)", DIM = "rgba(243,239,230,0.55)";
-export const DF_KINDS = ["dfopen", "bars", "cols", "line", "counter", "flow", "compare", "squares", "tx", "dots", "split"];
+export const DF_KINDS = ["dfopen", "bars", "cols", "line", "counter", "flow", "compare", "squares", "tx", "dots", "split", "reveal"];
 const col = (c?: string) => (c === "red" ? RED : c === "grey" ? "rgba(243,239,230,0.42)" : c === "white" ? WHITE : AMBER);
 
 /** number → text. f = {pre, post, dec, unit: "T"|"B"|"M"|"K"|"" (divides), sep} */
@@ -315,6 +315,47 @@ const Split: React.FC<{ id: string; s: Shot; f: number }> = ({ id, s, f }) => {
   );
 };
 
+// ---------------- document reveal: page on a desk, redaction bars peel away, highlighter, ink stamp ----------------
+// s.src (PDF page / image, via img=) or typed: head[] + lines[]; red: [{r:[x0,y0,x1,y1]} | {line:i}] with peel (0..1 of shot);
+// hl: [{r:[...]} | {line:i}, at, d]; ink: {text, at, x, y, rot?, c?: "red"|"amber"}; tag: small label top-left
+const Reveal: React.FC<{ id: string; s: Shot; f: number }> = ({ id, s, f }) => {
+  const len = s.dur + (s.ovl || 0), t = Math.min(1, Math.max(0, f / len));
+  const [z, cx, cy] = kbAt(s.kb || [[1, 0.5, 0.42], [1.16, 0.5, 0.4]], t);
+  const typed = !s.src, pw0 = typed ? 900 : s.w, ph0 = typed ? 1165 : s.h;
+  const base = Math.min(1500 / pw0, 1000 / ph0), sc = base * z, pw = pw0 * sc, ph = ph0 * sc;
+  const k = ramp(f, 0, 16, eo), x = W / 2 - cx * pw, y = H / 2 - cy * ph + (1 - k) * 80;
+  const st = s.ink, sAt = st ? st.at * len : 1e9, sk = ramp(f, sAt, sAt + 5, eo), shake = f >= sAt && f < sAt + 5 ? Math.sin(f * 8) * 2.5 : 0;
+  const peel = (r: any) => (r.peel === undefined ? 0 : ramp(f, r.peel * len, r.peel * len + 14, io));
+  const bar = (r: any, style: React.CSSProperties, key: any) => { const p = peel(r); if (p >= 1) return null;
+    return <div key={key} style={{ position: "absolute", background: "#0d0d0c", transformOrigin: "100% 50%", transform: `scaleX(${1 - p}) rotate(${1.2 * p}deg)`, boxShadow: p > 0 ? "0 6px 10px rgba(0,0,0,0.35)" : "none", ...style }} />; };
+  const lines: string[] = s.lines || [];
+  return (
+    <AbsoluteFill style={{ background: "radial-gradient(ellipse at 50% 42%, #2b2721 0%, #15130f 68%, #0a0908 100%)", overflow: "hidden" }}>
+      <div style={{ position: "absolute", left: x + shake, top: y, width: pw, height: ph, transform: `rotate(${s.rot ?? -0.6}deg)`, opacity: Math.min(1, k * 1.4), boxShadow: "0 40px 90px rgba(0,0,0,0.7), 0 8px 20px rgba(0,0,0,0.5)" }}>
+        {typed ? <div style={{ width: pw, height: ph, background: PAPER, padding: 72 * sc, boxSizing: "border-box", fontFamily: MONO, color: "#22201c" }}>
+          {(s.head || []).map((l: string, i: number) => <div key={i} style={{ fontSize: (i === 0 ? 24 : 20) * sc, textAlign: "center", marginBottom: 8 * sc, fontWeight: i === 0 ? 500 : 400 }}>{l}</div>)}
+          <div style={{ height: 34 * sc }} />
+          {lines.map((l, i) => { const h = (s.hl || []).find((q: any) => q.line === i), p = h ? 100 * ramp(f, h.at * len, (h.at + (h.d || 0.15)) * len, io) : 0;
+            const r = (s.red || []).find((q: any) => q.line === i);
+            return <div key={i} style={{ fontSize: 31 * sc, lineHeight: 1.55, marginBottom: 18 * sc, position: "relative", whiteSpace: "pre-wrap" }}>
+              <span style={{ backgroundImage: `linear-gradient(90deg, rgba(245,197,66,0.6) ${p}%, rgba(245,197,66,0) ${p}%)`, boxDecorationBreak: "clone", WebkitBoxDecorationBreak: "clone", padding: `0 ${3 * sc}px`, position: "relative" } as any}>
+                {l}{r ? bar(r, { left: -4 * sc, right: -4 * sc, top: 2 * sc, bottom: 0 }, "b") : null}</span></div>; })}
+        </div> : <Img src={staticFile(`usdoc/${id}/${s.src}`)} style={{ width: pw, height: ph, display: "block", filter: "sepia(0.18) contrast(1.05) brightness(0.98)" }} />}
+        {!typed ? (s.hl || []).filter((h: any) => h.r).map((h: any, i: number) => { const p = ramp(f, h.at * len, (h.at + (h.d || 0.15)) * len, io), [x0, y0, x1, y1] = h.r;
+          return <div key={"h" + i} style={{ position: "absolute", left: x0 * pw, top: y0 * ph, width: (x1 - x0) * pw * p, height: (y1 - y0) * ph, background: "rgba(245,197,66,0.55)", mixBlendMode: "multiply" }} />; }) : null}
+        {!typed ? (s.red || []).filter((r: any) => r.r).map((r: any, i: number) => bar(r, { left: r.r[0] * pw, top: r.r[1] * ph, width: (r.r[2] - r.r[0]) * pw, height: (r.r[3] - r.r[1]) * ph }, "r" + i)) : null}
+        {st && f >= sAt ? <div style={{ position: "absolute", left: (st.x ?? 0.62) * pw, top: (st.y ?? 0.12) * ph, transform: `translate(-50%,-50%) rotate(${st.rot ?? -9}deg) scale(${lerp(1.55, 1, sk)})`, opacity: Math.min(1, sk * 1.6) * 0.88,
+          border: `${8 * sc}px solid ${st.c === "amber" ? "#b8861f" : "#c0262b"}`, outline: `${2.5 * sc}px solid ${st.c === "amber" ? "#b8861f" : "#c0262b"}`, outlineOffset: -14 * sc, padding: `${10 * sc}px ${30 * sc}px`,
+          fontFamily: SANS, fontWeight: 800, fontSize: (st.size || 70) * sc, letterSpacing: 6 * sc, color: st.c === "amber" ? "#b8861f" : "#c0262b", whiteSpace: "nowrap",
+          WebkitMaskImage: `url(${staticFile("usdoc/_fx/grain.png")})`, WebkitMaskSize: "260px 260px" } as any}>{st.text}</div> : null}
+      </div>
+      <AbsoluteFill style={{ background: "radial-gradient(ellipse at 50% 50%, rgba(0,0,0,0) 55%, rgba(0,0,0,0.55) 100%)" }} />
+      {s.tag ? <div style={{ position: "absolute", left: 130, top: 48, fontFamily: MONO, fontSize: 18, letterSpacing: 4, color: AMBER, opacity: ramp(f, 4, 18), textShadow: "0 1px 8px #000" }}>{s.tag}</div> : null}
+      {s.credit ? <div style={{ position: "absolute", right: 90, bottom: 52, fontFamily: SANS, fontSize: 15, color: "rgba(255,255,255,0.6)", textShadow: "0 1px 8px #000" }}>{s.credit}</div> : null}
+    </AbsoluteFill>
+  );
+};
+
 const DfView: React.FC<{ id: string; s: Shot }> = ({ id, s }) => {
   const f = useCurrentFrame();
   switch (s.k) {
@@ -329,6 +370,7 @@ const DfView: React.FC<{ id: string; s: Shot }> = ({ id, s }) => {
     case "tx": return <Tx s={s} f={f} />;
     case "dots": return <Dots s={s} f={f} />;
     case "split": return <Split id={id} s={s} f={f} />;
+    case "reveal": return <Reveal id={id} s={s} f={f} />;
     default: return null;
   }
 };

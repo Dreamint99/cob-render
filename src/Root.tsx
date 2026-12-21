@@ -121,6 +121,7 @@ import pkFuchka12 from "./pocket/fuchka.json";
 import pkKacchi12 from "./pocket/kacchi.json";
 import pkTie12 from "./pocket/tie.json";
 import pkHijab12 from "./pocket/hijab.json";
+import { Frontier, calcFrontier } from "./frontier/Frontier";
 import { AIU3Comps } from "./aiu3/CloudRoot";
 const POCKETS = [pkSaree, pkKala, pkFraud, pkGas, pkDengue, pkHijab12, pkTie12, pkKacchi12, pkFuchka12, pkPitha12, pkBreakfast12, pkStains12, pkRooftop12, pkMobilePhoto12, pkReels12, pkAiCv12, pkCpr12] as unknown as KSpec[];
 // Register each new video here.
@@ -206,5 +207,6 @@ export const Root = () => (
     <Composition id="AustriaSalt" component={AustriaSalt} durationInFrames={AUSTRIA_TOTAL} fps={30} width={1920} height={1080} />
     <Composition id="AustriaGfxTest" component={AustriaGfxTest} durationInFrames={AUSTRIA_GFX_TOTAL} fps={30} width={1920} height={1080} />
     <Composition id="AvatarTech" component={AvatarTech} durationInFrames={avTotal} fps={30} width={1920} height={1080} />
+    <Composition id="Frontier" component={Frontier} defaultProps={{ music: "frontier/song.mp3" as string | null }} calculateMetadata={calcFrontier} durationInFrames={4500} fps={30} width={1920} height={1080} />
   </>
 );

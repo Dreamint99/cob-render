@@ -1,0 +1,4393 @@
+{
+ "id": "df-wwe",
+ "title": "IT WAS SCRIPTED",
+ "file": "06",
+ "voice": {
+  "ref": "fd176117735446968cca7911ee4da42b",
+  "speed": 1.0,
+  "name": "DEEP STORY (fish.audio library voice)"
+ },
+ "seq": [
+  {
+   "t": "hold",
+   "dur": 3.6,
+   "shots": [
+    {
+     "k": "stat",
+     "sub": "tax on one night of wrestling, New Jersey, 1989",
+     "w": 1,
+     "n": 93000,
+     "pre": "$",
+     "srcl": "N.J. Legislative fiscal estimate (1996)",
+     "red": true
+    }
+   ],
+   "id": "open",
+   "chapter": "Cold open: Trenton, 1989"
+  },
+  {
+   "t": "vo",
+   "id": "o01",
+   "text": "February, nineteen eighty-nine. Trenton, New Jersey. The biggest wrestling company in America sends its people to the State Senate, with a request that sounds like a confession.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "df_wwe_statehouse",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.42
+      ]
+     ],
+     "w": 1,
+     "loc": "New Jersey State House · Trenton",
+     "grade": "cool"
+    },
+    {
+     "k": "map",
+     "cam": [
+      [
+       -74.6,
+       40.1,
+       160
+      ],
+      [
+       -74.7,
+       40.2,
+       260
+      ]
+     ],
+     "w": 1,
+     "geo": "usa",
+     "relief": false,
+     "kx": 0.8,
+     "pins": [
+      {
+       "ll": [
+        -74.76,
+        40.22
+       ],
+       "name": "Trenton",
+       "sub": "State Senate",
+       "at": 0.15,
+       "red": true
+      },
+      {
+       "ll": [
+        -73.99,
+        40.75
+       ],
+       "name": "New York",
+       "at": 0.35
+      },
+      {
+       "ll": [
+        -74.42,
+        39.36
+       ],
+       "name": "Atlantic City",
+       "at": 0.5,
+       "side": "l"
+      }
+     ],
+     "sfx": "whoosh"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o02",
+   "text": "Its representatives told the senators, in effect, that professional wrestling was not a sport. The winners were decided in advance. It was entertainment. A performance, not a contest. For decades, nobody in the business had said that in public.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "\"ENTERTAINMENT\"",
+      "NOT A CONTEST · AS REPORTED, FEB. 1989"
+     ],
+     "w": 1,
+     "sfx": "tick"
+    },
+    {
+     "k": "photo",
+     "img": "df_wwe_boardwalk",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.18,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "loc": "Boardwalk Hall · Atlantic City, New Jersey"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o03",
+   "text": "Why would a company tell the government its own product was fake? Follow the money. In New Jersey, every wrestling ticket was taxed like a sporting event. Up to six percent.",
+   "shots": [
+    {
+     "k": "tx",
+     "head": "New Jersey athletic tax on wrestling tickets (pre-1997)",
+     "cols": [
+      "Ticket sales",
+      "Tax rate",
+      "Status"
+     ],
+     "rows": [
+      [
+       "First $25,000",
+       "3%",
+       "TAXED"
+      ],
+      [
+       "Next $50,000",
+       "4%",
+       "TAXED"
+      ],
+      [
+       "Next $125,000",
+       "5%",
+       "TAXED"
+      ],
+      [
+       "Above $200,000",
+       "6%",
+       "TAXED"
+      ]
+     ],
+     "src": "N.J. Legislative fiscal estimate, A2213, 1996",
+     "w": 1,
+     "sfx": "tick",
+     "widths": [
+      1.4,
+      1,
+      1
+     ],
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o04",
+   "text": "That year, one televised wrestling show in New Jersey sold one point six million dollars in tickets. The state's cut was about ninety-three thousand.",
+   "shots": [
+    {
+     "k": "counter",
+     "to": 93000,
+     "from": 0,
+     "label": "paid in New Jersey gross receipts tax on one 1989 televised wrestling event, on $1.6 million in ticket sales",
+     "src": "N.J. Legislative fiscal estimate, A2213, 1996",
+     "fmt": {
+      "pre": "$"
+     },
+     "w": 1,
+     "sfx": "tick",
+     "kicker": "New Jersey · 1989",
+     "c": "amber"
+    },
+    {
+     "k": "doc",
+     "img": "df_wwe_nj97@11",
+     "kb": [
+      [
+       1.4,
+       0.5,
+       0.263
+      ],
+      [
+       1.65,
+       0.5,
+       0.285
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.689,
+        0.255,
+        0.795,
+        0.277
+       ],
+       "at": 0.12,
+       "d": 0.225
+      },
+      {
+       "r": [
+        0.608,
+        0.273,
+        0.679,
+        0.294
+       ],
+       "at": 0.37,
+       "d": 0.225
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "New Jersey State Law Library · legislative history of L.1997, c.36"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "o06",
+   "text": "In front of a government, the people who sold the illusion had said the quiet part out loud. So here is the real question. If wrestling is scripted, what in it is real? The money. The injuries. The lawsuits. And the paper trail.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "NOT A SPORT.",
+      "A SHOW."
+     ],
+     "w": 1,
+     "sfx": "boom1_far"
+    },
+    {
+     "k": "photo",
+     "img": "df_wwe_ring",
+     "kb": [
+      [
+       1.05,
+       0.5,
+       0.5
+      ],
+      [
+       1.22,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "label": "Representative footage",
+     "grade": "cool"
+    }
+   ],
+   "tail": 0.8
+  },
+  {
+   "t": "hold",
+   "dur": 5.5,
+   "shots": [
+    {
+     "k": "dfopen",
+     "title": "WWE Admitted It: The Documents",
+     "w": 1,
+     "sfx": [
+      {
+       "src": "boom_hit",
+       "vol": 0.45,
+       "at": 0.5
+      }
+     ]
+    }
+   ],
+   "id": "dfopen"
+  },
+  {
+   "t": "vo",
+   "id": "o07",
+   "text": "This is the world's biggest wrestling company, told only through documents. State law. Congress. The courts. Federal regulators. Every number on screen is sourced.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "df_wwe_hq",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.16,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "loc": "WWE headquarters · Stamford, Connecticut (2012)"
+    }
+   ]
+  },
+  {
+   "t": "hold",
+   "dur": 7.5,
+   "shots": [
+    {
+     "k": "title",
+     "title": "IT WAS SCRIPTED",
+     "sub": "What the documents say about the world's biggest wrestling company",
+     "sfx": {
+      "src": "boom_hit",
+      "vol": 0.6,
+      "at": 0.3
+     }
+    }
+   ],
+   "id": "title"
+  },
+  {
+   "t": "hold",
+   "id": "ch1",
+   "dur": 5.5,
+   "chapter": "The Work",
+   "shots": [
+    {
+     "k": "card",
+     "kicker": "Chapter One",
+     "title": "The Work",
+     "sfx": [
+      {
+       "src": "boom_hit",
+       "vol": 0.5,
+       "at": 0.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c101",
+   "text": "Wrestlers have a word for the illusion. Kayfabe. It means you never admit that the show is a show. Not in the ring, not in the street, not to a reporter. Heroes and villains travelled separately. Injuries were sold as real. Friendships were hidden.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "KAYFABE",
+      "never admit the show is a show"
+     ],
+     "w": 1
+    },
+    {
+     "k": "photo",
+     "img": "df_wwe_ach",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.45
+      ],
+      [
+       1.18,
+       0.5,
+       0.4
+      ]
+     ],
+     "w": 1,
+     "label": "Representative footage"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c102",
+   "text": "In the nineteen eighties, Vince McMahon took over his father's regional promotion, the World Wrestling Federation, and turned it into a national television brand. Cable, syndication and pay-per-view carried it into millions of homes. The bigger the audience, the more there was to protect.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "df_wwe_mcm_sr",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.15,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "fit": "print",
+     "grade": "bw",
+     "loc": "Vince McMahon Sr. and Vince McMahon"
+    },
+    {
+     "k": "photo",
+     "img": "df_wwe_mcm86",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.4
+      ],
+      [
+       1.14,
+       0.5,
+       0.35
+      ]
+     ],
+     "w": 1,
+     "fit": "print",
+     "loc": "Vince McMahon · circa 1986"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c103",
+   "text": "Kayfabe was guarded hard. In December nineteen eighty-four, a reporter for ABC, John Stossel, told a wrestler at Madison Square Garden that he thought wrestling was fake. The wrestler slapped him to the floor. Twice.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "df_wwe_msg",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.16,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "loc": "Madison Square Garden · New York"
+    },
+    {
+     "k": "photo",
+     "img": "df_wwe_stossel",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.35
+      ],
+      [
+       1.16,
+       0.5,
+       0.3
+      ]
+     ],
+     "w": 1,
+     "loc": "John Stossel (2013)"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c104",
+   "text": "Stossel sued. His settlement was reported at four hundred and twenty-five thousand dollars. The wrestler, David Schultz, was soon gone from the company.",
+   "shots": [
+    {
+     "k": "stat",
+     "sub": "Stossel's settlement, as reported by UPI (1987)",
+     "w": 1,
+     "n": 425000,
+     "pre": "$",
+     "srcl": "UPI, 1987 (reported; some accounts say $400,000)"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c105",
+   "text": "In May nineteen eighty-seven, police in New Jersey stopped a car on the way to a show. Inside were two men who were supposed to hate each other. Hacksaw Jim Duggan, the flag-waving hero. And the Iron Sheik, the villain.",
+   "shots": [
+    {
+     "k": "split",
+     "img_split": "df_wwe_duggan",
+     "head": "Stopped together · May 26, 1987",
+     "rows": [
+      {
+       "l": "On TV",
+       "vt": "bitter enemies"
+      },
+      {
+       "l": "In the car",
+       "vt": "riding together"
+      },
+      {
+       "l": "Where",
+       "vt": "New Jersey, en route to a show"
+      },
+      {
+       "l": "Hero",
+       "vt": "\"Hacksaw\" Jim Duggan"
+      },
+      {
+       "l": "Villain",
+       "vt": "The Iron Sheik"
+      }
+     ],
+     "w": 1,
+     "src2": "Contemporary reports; wrestling histories"
+    },
+    {
+     "k": "photo",
+     "img": "df_wwe_sheik",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.4
+      ],
+      [
+       1.14,
+       0.5,
+       0.35
+      ]
+     ],
+     "w": 1,
+     "fit": "print",
+     "loc": "The Iron Sheik · 1982"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c106",
+   "text": "Both men were charged with drug offences, and both were taken off the company's shows. But in later interviews, wrestlers said the bigger sin was something else. The hero and the villain had been caught riding together. The illusion had been seen with its make-up off.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "ARRESTED TOGETHER",
+      "THE HERO AND THE VILLAIN"
+     ],
+     "w": 1
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c107",
+   "text": "Even the crowd was part of the act. In March nineteen eighty-seven, WrestleMania Three at the Pontiac Silverdome was announced at ninety-three thousand, one hundred and seventy-three. An indoor record.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "df_wwe_silverdome",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.18,
+       0.48,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "loc": "Pontiac Silverdome · Michigan"
+    },
+    {
+     "k": "map",
+     "cam": [
+      [
+       -84,
+       42.4,
+       90
+      ],
+      [
+       -83.4,
+       42.6,
+       160
+      ]
+     ],
+     "w": 1,
+     "geo": "usa",
+     "relief": false,
+     "kx": 0.8,
+     "pins": [
+      {
+       "ll": [
+        -83.25,
+        42.65
+       ],
+       "name": "Pontiac Silverdome",
+       "sub": "Mar. 29, 1987",
+       "at": 0.2,
+       "red": true
+      }
+     ],
+     "sfx": "whoosh"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c108",
+   "text": "Later reporting, including by the wrestling journalist Dave Meltzer, put the real crowd closer to seventy-eight thousand five hundred. Still the biggest crowd of its time. But the company's website still lists the bigger figure.",
+   "shots": [
+    {
+     "k": "compare",
+     "head": "WrestleMania III attendance",
+     "a": {
+      "l": "Announced",
+      "v": 93173,
+      "sub": "WWE figure",
+      "c": "amber"
+     },
+     "b": {
+      "l": "Reported",
+      "v": 78500,
+      "sub": "later reporting, via Meltzer",
+      "c": "grey"
+     },
+     "src": "WWE.com · Deadspin (2018), citing Dave Meltzer",
+     "fmt": {},
+     "w": 1,
+     "sfx": "tick",
+     "verdict": "≈ 14,700 FEWER",
+     "vc": "red"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c109",
+   "text": "So by the late nineteen eighties, the business ran on numbers that were part true, part performance. Which brings us back to Trenton.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "df_wwe_statehouse2",
+     "kb": [
+      [
+       1.08,
+       0.3,
+       0.5
+      ],
+      [
+       1.08,
+       0.6,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "loc": "New Jersey State House · Trenton"
+    }
+   ],
+   "tail": 0.6
+  },
+  {
+   "t": "vo",
+   "id": "c110",
+   "text": "The nineteen eighty-nine deregulation bill passed the State Senate with a single vote against. Then it stalled. Wrestling stayed regulated, and taxed, in New Jersey.",
+   "shots": [
+    {
+     "k": "timeline",
+     "items": [
+      [
+       "Feb. 1989",
+       "WWF testifies: entertainment"
+      ],
+      [
+       "1989",
+       "Senate passes bill, 1 vote against"
+      ],
+      [
+       "1989–96",
+       "bill dies · still taxed"
+      ]
+     ],
+     "focus": 2,
+     "w": 1
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c111",
+   "text": "And the company's big televised shows stopped coming. Seven years later, a fiscal report for New Jersey lawmakers noted it plainly. No televised wrestling events had been held in the state since nineteen eighty-nine. The big shows went to New York, Connecticut and Pennsylvania instead.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "df_wwe_nj97@12",
+     "kb": [
+      [
+       1.5,
+       0.5,
+       0.605
+      ],
+      [
+       1.75,
+       0.5,
+       0.627
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.707,
+        0.598,
+        0.802,
+        0.619
+       ],
+       "at": 0.12,
+       "d": 0.225
+      },
+      {
+       "r": [
+        0.423,
+        0.615,
+        0.524,
+        0.637
+       ],
+       "at": 0.37,
+       "d": 0.225
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "New Jersey State Law Library · legislative history of L.1997, c.36"
+    },
+    {
+     "k": "cols",
+     "head": "New Jersey tax take from wrestling",
+     "items": [
+      [
+       "1989 · one TV event",
+       93000,
+       "amber"
+      ],
+      [
+       "1995 · 44 live events",
+       22324,
+       "grey"
+      ],
+      [
+       "1995 at 6% sales tax",
+       35341,
+       "grey"
+      ]
+     ],
+     "src": "N.J. Legislative fiscal estimate, A2213, 1996",
+     "fmt": {
+      "pre": "$"
+     },
+     "w": 1,
+     "sfx": "tick",
+     "sub": "the 1989 figure is approximate"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c112",
+   "text": "In nineteen ninety-six, the company came back to the statehouse with a new bill. This time it passed both houses. And it wrote a definition of professional wrestling into New Jersey law.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "df_wwe_nj97@1",
+     "kb": [
+      [
+       1.3,
+       0.5,
+       0.282
+      ],
+      [
+       1.5,
+       0.5,
+       0.304
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.059,
+        0.397,
+        0.251,
+        0.417
+       ],
+       "at": 0.12,
+       "d": 0.225
+      },
+      {
+       "r": [
+        0.236,
+        0.17099999999999999,
+        0.3,
+        0.193
+       ],
+       "at": 0.37,
+       "d": 0.225
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "New Jersey State Law Library · legislative history of L.1997, c.36"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c113",
+   "text": "An activity in which participants struggle hand-in-hand, primarily for the purpose of providing entertainment to spectators, rather than conducting a bona fide athletic contest.",
+   "shots": [
+    {
+     "k": "reveal",
+     "w": 1.5,
+     "sfx": "page",
+     "red": [
+      {
+       "r": [
+        0.247,
+        0.426,
+        0.8130000000000001,
+        0.448
+       ],
+       "peel": 0.2
+      }
+     ],
+     "hl": [
+      {
+       "r": [
+        0.247,
+        0.426,
+        0.8130000000000001,
+        0.448
+       ],
+       "at": 0.3,
+       "d": 0.16
+      },
+      {
+       "r": [
+        0.246,
+        0.443,
+        0.8130000000000001,
+        0.465
+       ],
+       "at": 0.36,
+       "d": 0.16
+      }
+     ],
+     "kb": [
+      [
+       1.45,
+       0.5,
+       0.425
+      ],
+      [
+       1.7,
+       0.5,
+       0.447
+      ]
+     ],
+     "tag": "N.J. A2213 · §1(m) · 1997",
+     "ink": {
+      "text": "SCRIPTED",
+      "at": 0.7,
+      "x": 0.66,
+      "y": 0.24
+     },
+     "credit": "New Jersey State Law Library · legislative history of L.1997, c.36",
+     "img_reveal": "df_wwe_nj97@3"
+    }
+   ],
+   "tail": 1.0
+  },
+  {
+   "t": "vo",
+   "id": "c114",
+   "text": "On March seventeenth, nineteen ninety-seven, Governor Christine Todd Whitman signed it into law. Her words. We are recognizing that professional wrestling is entertainment, not a sport.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "df_wwe_whitman",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.35
+      ],
+      [
+       1.12,
+       0.5,
+       0.3
+      ]
+     ],
+     "w": 1,
+     "fit": "print",
+     "loc": "Christine Todd Whitman · official portrait (EPA)"
+    },
+    {
+     "k": "reveal",
+     "w": 1,
+     "sfx": "page",
+     "red": [
+      {
+       "r": [
+        0.164,
+        0.32,
+        0.37,
+        0.341
+       ],
+       "peel": 0.25
+      }
+     ],
+     "hl": [
+      {
+       "r": [
+        0.164,
+        0.32,
+        0.37,
+        0.341
+       ],
+       "at": 0.35,
+       "d": 0.16
+      }
+     ],
+     "kb": [
+      [
+       1.45,
+       0.5,
+       0.319
+      ],
+      [
+       1.7,
+       0.5,
+       0.341
+      ]
+     ],
+     "ink": {
+      "text": "NOT A SPORT",
+      "at": 0.66,
+      "x": 0.6,
+      "y": 0.22
+     },
+     "credit": "New Jersey State Law Library · legislative history of L.1997, c.36",
+     "img_reveal": "df_wwe_nj97@15"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c115",
+   "text": "The hundred-thousand-dollar media tax on televised wrestling was gone. In the governor's press release, the company's president, Linda McMahon, said the W W F had been anxious to bring its programs back into New Jersey. Within months, two major broadcasts were booked for the state. The governor said the old tax had chased the shows away and raised no money at all.",
+   "shots": [
+    {
+     "k": "split",
+     "img_split": "df_wwe_linda",
+     "head": "New Jersey · L.1997, c.36",
+     "rows": [
+      {
+       "l": "Media tax on TV wrestling",
+       "v": 100000,
+       "fmt": {
+        "pre": "$"
+       }
+      },
+      {
+       "l": "After the law",
+       "vt": "$0 · no longer applies"
+      },
+      {
+       "l": "TV events in N.J. since 1989",
+       "vt": "0"
+      },
+      {
+       "l": "WWF TV events planned per year",
+       "vt": "up to 3"
+      }
+     ],
+     "w": 1,
+     "src2": "N.J. legislative history, L.1997 c.36 · Gov. news release, Mar. 17, 1997",
+     "credit": "Linda McMahon · official portrait, U.S. Dept. of Education (2025)"
+    },
+    {
+     "k": "photo",
+     "img": "df_wwe_trumpplaza",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.16,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "loc": "Atlantic City, New Jersey"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c116",
+   "text": "Meanwhile, the illusion was cracking from the inside. On May nineteenth, nineteen ninety-six, at Madison Square Garden, two wrestlers who were leaving for a rival company worked their last show.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "df_wwe_nash",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.35
+      ],
+      [
+       1.16,
+       0.5,
+       0.3
+      ]
+     ],
+     "w": 1,
+     "loc": "Kevin Nash (later photo)"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c117",
+   "text": "When the main event ended, four men who played enemies on television hugged in the middle of the ring, in front of the crowd. Fans call it the Curtain Call. Years later, the company published the four men's own account of that night. To fans, it was the moment the curtain slipped in public.",
+   "shots": [
+    {
+     "k": "flow",
+     "head": "May 19, 1996 · on TV vs. in real life",
+     "nodes": [
+      {
+       "id": "m",
+       "l": "Shawn Michaels",
+       "sub": "on TV: hero",
+       "x": 0.5,
+       "y": 0.05,
+       "at": 0.0
+      },
+      {
+       "id": "n",
+       "l": "Kevin Nash",
+       "sub": "on TV: his opponent",
+       "x": 0.08,
+       "y": 0.55,
+       "c": "red",
+       "at": 0.1
+      },
+      {
+       "id": "h",
+       "l": "Scott Hall",
+       "sub": "on TV: villain",
+       "x": 0.92,
+       "y": 0.55,
+       "c": "red",
+       "at": 0.15
+      },
+      {
+       "id": "t",
+       "l": "Hunter Hearst Helmsley",
+       "sub": "on TV: villain",
+       "x": 0.5,
+       "y": 1.0,
+       "c": "red",
+       "at": 0.2
+      }
+     ],
+     "edges": [
+      {
+       "a": "m",
+       "b": "n",
+       "v": 2,
+       "l": "cage match",
+       "c": "red",
+       "at": 0.1,
+       "dots": false
+      },
+      {
+       "a": "t",
+       "b": "h",
+       "v": 2,
+       "l": "match",
+       "c": "red",
+       "at": 0.2,
+       "dots": false
+      },
+      {
+       "a": "n",
+       "b": "h",
+       "v": 4,
+       "l": "real friends",
+       "at": 0.5
+      },
+      {
+       "a": "m",
+       "b": "t",
+       "v": 4,
+       "l": "real friends",
+       "at": 0.6
+      }
+     ],
+     "src": "WWE.com, \"The Curtain Call\" roundtable",
+     "w": 1.5,
+     "sfx": "whoosh"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c118",
+   "text": "Kayfabe was bending. But the biggest break was still to come. Eighteen months later, in Montreal, the company would change the ending of a championship match without telling one of the two men in it.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "df_wwe_molson",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.18,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "loc": "Molson Centre (now Bell Centre) · Montreal"
+    }
+   ],
+   "tail": 1.2
+  },
+  {
+   "t": "hold",
+   "id": "ch2",
+   "dur": 5.5,
+   "chapter": "The Script",
+   "shots": [
+    {
+     "k": "card",
+     "kicker": "Chapter Two",
+     "title": "The Script",
+     "sfx": [
+      {
+       "src": "boom_hit",
+       "vol": 0.5,
+       "at": 0.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c201",
+   "text": "To understand Montreal, you have to know how a wrestling show is made. And for that, the best witness is the company itself.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "df_wwe_hq07",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.16,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "loc": "WWE headquarters · Stamford (2007)"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c202",
+   "text": "Public companies must describe their business to federal regulators. In its annual report for two thousand eight, WWE wrote: Headed by our Chairman, Vincent K. McMahon, our creative team develops compelling characters, and weaves them into dynamic storylines.",
+   "shots": [
+    {
+     "k": "reveal",
+     "w": 1,
+     "sfx": "page",
+     "head": [
+      "WORLD WRESTLING ENTERTAINMENT, INC. · FORM 10-K",
+      "fiscal year 2008 · filed March 2, 2009 · transcribed excerpt"
+     ],
+     "lines": [
+      "Creative Development and Production",
+      "Headed by our Chairman, Vincent K. McMahon, our creative team develops compelling characters and weaves them into dynamic storylines that combine physical and emotional elements.",
+      "Storylines are usually played out in the wrestling ring and unfold on our weekly television shows..."
+     ],
+     "red": [
+      {
+       "line": 1,
+       "peel": 0.3
+      }
+     ],
+     "hl": [
+      {
+       "line": 1,
+       "at": 0.4,
+       "d": 0.15
+      }
+     ],
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.45
+      ],
+      [
+       1.14,
+       0.5,
+       0.5
+      ]
+     ],
+     "tag": "SEC FILING · 10-K · FY2008",
+     "ink": {
+      "text": "WRITTEN",
+      "at": 0.68,
+      "x": 0.66,
+      "y": 0.18
+     }
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c203",
+   "text": "The same report said Mr. McMahon leads the creative team that develops the storylines and the characters. And it added one more line. Mr. McMahon is also an important member of our cast of performers.",
+   "shots": [
+    {
+     "k": "quote",
+     "text": "Mr. McMahon is also an important member of our cast of performers.",
+     "who": "WWE Form 10-K for 2008 · risk factors · SEC filing",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c204",
+   "text": "Cast. Performers. Storylines. The language of television, filed with the Securities and Exchange Commission.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "CAST",
+      "PERFORMERS",
+      "STORYLINES"
+     ],
+     "w": 1
+    }
+   ],
+   "tail": 0.6
+  },
+  {
+   "t": "vo",
+   "id": "c205",
+   "text": "The same filing counted about a hundred and fifty wrestlers under exclusive contract. Not employees. Independent contractors, paid on the revenue they help bring in. That year the company ran two hundred and forty-two shows in North America, and seventy-seven more overseas. It listed five hundred and sixty-four employees. The wrestlers were not among them.",
+   "shots": [
+    {
+     "k": "split",
+     "img_split": "df_wwe_hq",
+     "head": "WWE · annual report for 2008",
+     "rows": [
+      {
+       "l": "Wrestlers under contract",
+       "vt": "≈150"
+      },
+      {
+       "l": "Their status",
+       "vt": "independent contractors"
+      },
+      {
+       "l": "Live events, North America",
+       "v": 242
+      },
+      {
+       "l": "Average ticket",
+       "v": 40.98,
+       "fmt": {
+        "pre": "$",
+        "dec": 2
+       }
+      },
+      {
+       "l": "Net revenues",
+       "v": 526500000.0,
+       "fmt": {
+        "pre": "$",
+        "unit": "M"
+       }
+      }
+     ],
+     "w": 1,
+     "src2": "WWE Form 10-K for 2008 (SEC EDGAR)"
+    },
+    {
+     "k": "photo",
+     "img": "df_wwe_mcm08",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.35
+      ],
+      [
+       1.14,
+       0.5,
+       0.3
+      ]
+     ],
+     "w": 1,
+     "loc": "Vince McMahon · December 2008 (U.S. Army photo)"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c206",
+   "text": "So who decides what happens in a match? The company's filings and memos name the roles. This is a reconstruction of how they fit together.",
+   "shots": [
+    {
+     "k": "flow",
+     "head": "Who decides what · RECONSTRUCTION",
+     "nodes": [
+      {
+       "id": "c",
+       "l": "Chairman",
+       "sub": "leads creative (10-K)",
+       "x": 0.0,
+       "y": 0.5,
+       "c": "amber",
+       "at": 0.0
+      },
+      {
+       "id": "w",
+       "l": "Creative team",
+       "sub": "characters · storylines",
+       "x": 0.27,
+       "y": 0.18,
+       "at": 0.12
+      },
+      {
+       "id": "a",
+       "l": "Producers / \"agents\"",
+       "sub": "lay out the match",
+       "x": 0.52,
+       "y": 0.72,
+       "at": 0.25
+      },
+      {
+       "id": "t",
+       "l": "Talent",
+       "sub": "independent contractors",
+       "x": 0.78,
+       "y": 0.22,
+       "at": 0.38
+      },
+      {
+       "id": "r",
+       "l": "Referee",
+       "sub": "in the ring",
+       "x": 0.78,
+       "y": 0.85,
+       "c": "grey",
+       "at": 0.45
+      },
+      {
+       "id": "tv",
+       "l": "Broadcast",
+       "sub": "the audience",
+       "x": 1.0,
+       "y": 0.5,
+       "c": "red",
+       "at": 0.6
+      }
+     ],
+     "edges": [
+      {
+       "a": "c",
+       "b": "w",
+       "v": 4,
+       "l": "the story",
+       "at": 0.05
+      },
+      {
+       "a": "w",
+       "b": "a",
+       "v": 3,
+       "l": "the finish",
+       "at": 0.18
+      },
+      {
+       "a": "a",
+       "b": "t",
+       "v": 3,
+       "at": 0.3
+      },
+      {
+       "a": "a",
+       "b": "r",
+       "v": 2,
+       "c": "grey",
+       "at": 0.36
+      },
+      {
+       "a": "t",
+       "b": "tv",
+       "v": 4,
+       "at": 0.5
+      },
+      {
+       "a": "r",
+       "b": "tv",
+       "v": 1,
+       "c": "grey",
+       "at": 0.55
+      }
+     ],
+     "src": "WWE Form 10-K for 2008 (SEC EDGAR) · 1996 memo to talent, agents, referees, ring crew",
+     "w": 1.6,
+     "sfx": "whoosh",
+     "sub": "roles named in company documents · not an actual WWE script"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c207",
+   "text": "Those roles are in the company's own paper. A nineteen ninety-six memo from McMahon was addressed to all talent, agents, referees and ring crew. Every person in the building with a part to play.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "df_wwe_waxman09@2",
+     "kb": [
+      [
+       1.8,
+       0.5,
+       0.774
+      ],
+      [
+       2.05,
+       0.5,
+       0.796
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.495,
+        0.771,
+        0.85,
+        0.8
+       ],
+       "at": 0.12,
+       "d": 0.225
+      },
+      {
+       "r": [
+        0.525,
+        0.774,
+        0.765,
+        0.799
+       ],
+       "at": 0.37,
+       "d": 0.225
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "U.S. House Committee on Oversight and Government Reform · Jan. 2, 2009"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c208",
+   "text": "On a television night, the plan becomes a rundown. Every segment, every finish, timed to the minute. This one is a reconstruction, made only to show the format.",
+   "shots": [
+    {
+     "k": "tx",
+     "head": "Weekly show rundown · RECONSTRUCTION (format only)",
+     "cols": [
+      "Time",
+      "Segment",
+      "Finish",
+      "Status"
+     ],
+     "rows": [
+      [
+       "8:00",
+       "Opening promo",
+       "sets up main event",
+       "WRITTEN"
+      ],
+      [
+       "8:12",
+       "Match 1",
+       "A def. B · pinfall",
+       "DECIDED"
+      ],
+      [
+       "8:31",
+       "Backstage",
+       "attack on C",
+       "WRITTEN"
+      ],
+      [
+       "8:45",
+       "Match 2",
+       "no contest · run-in",
+       "DECIDED"
+      ],
+      [
+       "9:20",
+       "Main event",
+       "champion retains",
+       "DECIDED"
+      ],
+      [
+       "9:58",
+       "Close",
+       "cliffhanger",
+       "WRITTEN"
+      ]
+     ],
+     "src": "Format reconstructed from public descriptions · not a real WWE document",
+     "w": 1.4,
+     "sfx": "tick",
+     "widths": [
+      0.6,
+      1.2,
+      1.6,
+      0.9
+     ],
+     "at": 0.65
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c209",
+   "text": "The one party not in on it is the audience. Their reactions are real, and the company measures them. Its two thousand eight report said live events give it a real-time assessment of the popularity of its storylines and characters.",
+   "shots": [
+    {
+     "k": "quote",
+     "text": "...these events provide us with a real-time assessment of the popularity of our storylines and characters.",
+     "who": "WWE Form 10-K for 2008 · SEC filing",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c210",
+   "text": "Now, Montreal. November ninth, nineteen ninety-seven. Survivor Series, at the Molson Centre. The champion was Bret Hart, a Canadian, wrestling in Canada.",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       -80,
+       44,
+       40
+      ],
+      [
+       -73.6,
+       45.5,
+       300
+      ]
+     ],
+     "w": 1,
+     "geo": "world",
+     "relief": false,
+     "kx": 0.8,
+     "pins": [
+      {
+       "ll": [
+        -73.57,
+        45.5
+       ],
+       "name": "Montreal",
+       "sub": "Molson Centre · Nov. 9, 1997",
+       "at": 0.4,
+       "red": true
+      },
+      {
+       "ll": [
+        -73.54,
+        41.05
+       ],
+       "name": "Stamford",
+       "sub": "WWF",
+       "at": 0.2,
+       "side": "l"
+      }
+     ],
+     "sfx": "whoosh"
+    },
+    {
+     "k": "photo",
+     "img": "df_wwe_hart88",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.45
+      ],
+      [
+       1.14,
+       0.5,
+       0.4
+      ]
+     ],
+     "w": 1,
+     "fit": "print",
+     "loc": "Bret Hart · circa 1988"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c211",
+   "text": "Hart had agreed to leave for the rival company, World Championship Wrestling. But he still held the W W F title. His opponent that night was Shawn Michaels.",
+   "shots": [
+    {
+     "k": "split",
+     "img_split": "df_wwe_hart15",
+     "head": "Survivor Series · Nov. 9, 1997",
+     "rows": [
+      {
+       "l": "Venue",
+       "vt": "Molson Centre, Montreal"
+      },
+      {
+       "l": "Champion",
+       "vt": "Bret Hart"
+      },
+      {
+       "l": "Challenger",
+       "vt": "Shawn Michaels"
+      },
+      {
+       "l": "Hart's next employer",
+       "vt": "WCW (rival)"
+      },
+      {
+       "l": "Referee",
+       "vt": "Earl Hebner"
+      }
+     ],
+     "w": 1,
+     "src2": "ESPN · contemporary reports"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c212",
+   "text": "The accounts agree on the core. Near the end, Michaels locked Hart in Hart's own finishing hold. Hart did not give up. The referee, Earl Hebner, called for the bell anyway.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "df_wwe_hbk97",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.35
+      ],
+      [
+       1.14,
+       0.5,
+       0.3
+      ]
+     ],
+     "w": 1,
+     "fit": "print",
+     "loc": "Shawn Michaels · WWF show, Birmingham, 1997"
+    },
+    {
+     "k": "type",
+     "lines": [
+      "HART DID NOT SUBMIT",
+      "THE BELL RANG ANYWAY"
+     ],
+     "w": 1,
+     "sfx": "boom_hit"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c213",
+   "text": "McMahon was at ringside. Hart had not been told. The title changed hands on a finish that only some of the people in that ring knew about.",
+   "shots": [
+    {
+     "k": "flow",
+     "head": "Montreal · the finish that changed",
+     "nodes": [
+      {
+       "id": "p",
+       "l": "Finish Hart agreed to",
+       "sub": "not this one",
+       "x": 0.0,
+       "y": 0.15,
+       "c": "grey",
+       "at": 0.0
+      },
+      {
+       "id": "o",
+       "l": "Decision at ringside",
+       "sub": "Hart not told",
+       "x": 0.0,
+       "y": 0.85,
+       "c": "red",
+       "at": 0.15
+      },
+      {
+       "id": "r",
+       "l": "Referee",
+       "sub": "calls for the bell",
+       "x": 0.45,
+       "y": 0.6,
+       "at": 0.3
+      },
+      {
+       "id": "x",
+       "l": "Title changes hands",
+       "sub": "Michaels declared winner",
+       "x": 0.95,
+       "y": 0.5,
+       "c": "amber",
+       "at": 0.5
+      }
+     ],
+     "edges": [
+      {
+       "a": "p",
+       "b": "r",
+       "v": 1,
+       "c": "grey",
+       "at": 0.1,
+       "dots": false,
+       "l": "replaced"
+      },
+      {
+       "a": "o",
+       "b": "r",
+       "v": 4,
+       "c": "red",
+       "at": 0.25
+      },
+      {
+       "a": "r",
+       "b": "x",
+       "v": 4,
+       "at": 0.45
+      }
+     ],
+     "src": "ESPN · contemporary reports",
+     "w": 1.3,
+     "sfx": "whoosh"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c214",
+   "text": "A scripted show, with a real double-cross inside it. Hart's exit was real too. Within weeks he was working for the rival company. For years afterwards, the people involved told different stories about who knew what, and when. Even inside a scripted business, the truth depended on who you asked.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "df_wwe_bell",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "loc": "Montreal · the arena today (Bell Centre)"
+    },
+    {
+     "k": "photo",
+     "img": "df_wwe_hbk04",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.35
+      ],
+      [
+       1.14,
+       0.5,
+       0.3
+      ]
+     ],
+     "w": 1,
+     "loc": "Shawn Michaels · 2004"
+    }
+   ],
+   "tail": 0.6
+  },
+  {
+   "t": "vo",
+   "id": "c215",
+   "text": "The company learned something that night. Real anger drew attention. Soon the owner himself was a character on television, the villain Mister McMahon. By then, though, the real man had already been on trial in a federal courtroom.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "df_wwe_mcm_mid",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.35
+      ],
+      [
+       1.14,
+       0.5,
+       0.3
+      ]
+     ],
+     "w": 1,
+     "loc": "Vince McMahon · mid-2000s"
+    }
+   ],
+   "tail": 1.2
+  },
+  {
+   "t": "hold",
+   "id": "ch3",
+   "dur": 5.5,
+   "chapter": "The Body",
+   "shots": [
+    {
+     "k": "card",
+     "kicker": "Chapter Three",
+     "title": "The Body",
+     "sfx": [
+      {
+       "src": "boom_hit",
+       "vol": 0.5,
+       "at": 0.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c301",
+   "text": "November nineteen ninety-three. Federal prosecutors in New York indicted Vince McMahon. The case was about steroids, and how wrestlers got them.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "df_wwe_brooklyn",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.18,
+       0.5,
+       0.42
+      ]
+     ],
+     "w": 1,
+     "loc": "U.S. courthouse · Eastern District of New York"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c302",
+   "text": "It began with a doctor in Pennsylvania, George Zahorian. In nineteen ninety-one he was convicted of illegally supplying steroids, and sentenced to three years. He cooperated with prosecutors.",
+   "shots": [
+    {
+     "k": "timeline",
+     "items": [
+      [
+       "1991",
+       "Dr. Zahorian convicted · 3 years"
+      ],
+      [
+       "Nov. 1993",
+       "McMahon indicted"
+      ],
+      [
+       "July 1994",
+       "trial"
+      ]
+     ],
+     "focus": 2,
+     "w": 1
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c303",
+   "text": "Six counts were filed. Three were dropped before trial. The judge threw out the distribution counts, ruling prosecutors had not shown they happened in his district. In the end, one conspiracy count went to the jury.",
+   "shots": [
+    {
+     "k": "dots",
+     "head": "U.S. v. McMahon · counts",
+     "n": 6,
+     "k_": 1,
+     "label": "count reached the jury: conspiracy. Three dropped before trial; distribution counts dismissed for venue.",
+     "src": "Court record as reported by The New York Times, 1994",
+     "w": 1,
+     "sfx": "tick",
+     "big": "1 of 6",
+     "cols": 6,
+     "cell": 110,
+     "c": "amber"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c304",
+   "text": "The star witness was Hulk Hogan, the face of the company, testifying under immunity. He told the court he had used steroids. He also said McMahon never told him to take them.",
+   "shots": [
+    {
+     "k": "split",
+     "img_split": "df_wwe_hogan85",
+     "head": "U.S. v. McMahon · 1994",
+     "rows": [
+      {
+       "l": "Indicted",
+       "vt": "November 1993"
+      },
+      {
+       "l": "Key witness",
+       "vt": "Hulk Hogan, under immunity"
+      },
+      {
+       "l": "Jury deliberation",
+       "vt": "≈16 hours"
+      },
+      {
+       "l": "Verdict",
+       "vt": "NOT GUILTY",
+       "c": "amber"
+      }
+     ],
+     "w": 1,
+     "src2": "New York Times, July 1994 (trial coverage)"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c305",
+   "text": "On July twenty-second, nineteen ninety-four, after about sixteen hours of deliberation, the jury found McMahon not guilty. He walked out of the courthouse a free man, and went back to running the company.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "JULY 22, 1994",
+      "NOT GUILTY"
+     ],
+     "w": 1,
+     "sfx": "boom1_far"
+    }
+   ],
+   "tail": 0.8
+  },
+  {
+   "t": "vo",
+   "id": "c306",
+   "text": "Two years later, the company stopped drug-testing its wrestlers. A McMahon memo, dated October twenty-fifth, nineteen ninety-six, gave the reason. Congress later quoted it.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "df_wwe_waxman09@2",
+     "kb": [
+      [
+       1.5,
+       0.5,
+       0.6
+      ],
+      [
+       1.75,
+       0.5,
+       0.622
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.534,
+        0.59,
+        0.863,
+        0.615
+       ],
+       "at": 0.12,
+       "d": 0.225
+      },
+      {
+       "r": [
+        0.106,
+        0.609,
+        0.32,
+        0.633
+       ],
+       "at": 0.37,
+       "d": 0.225
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "U.S. House Committee on Oversight and Government Reform · Jan. 2, 2009"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c307",
+   "text": "The incidence of illegal and performance enhancing drugs, it said, is so slight that group testing is no longer cost effective or necessary.",
+   "shots": [
+    {
+     "k": "quote",
+     "text": "...the incidence of illegal and performance enhancing drugs is so slight that group testing is no longer cost effective or necessary.",
+     "who": "Vince McMahon memo, Oct. 25, 1996 · as quoted by the House Oversight Committee, 2009",
+     "w": 1
+    }
+   ],
+   "tail": 0.8
+  },
+  {
+   "t": "vo",
+   "id": "c308",
+   "text": "Testing came back in March two thousand six, after press reports linked the death of a popular wrestler, Eddie Guerrero, to steroids. The first round was announced in advance. No penalties.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "df_wwe_guerrero",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.35
+      ],
+      [
+       1.14,
+       0.5,
+       0.3
+      ]
+     ],
+     "w": 1,
+     "loc": "Eddie Guerrero · 2004"
+    },
+    {
+     "k": "timeline",
+     "items": [
+      [
+       "Oct. 1996",
+       "testing ends"
+      ],
+      [
+       "Nov. 2005",
+       "Guerrero dies"
+      ],
+      [
+       "Mar. 2006",
+       "testing returns · warned in advance"
+      ]
+     ],
+     "focus": 2,
+     "w": 1
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c309",
+   "text": "We know the results because Congress demanded them. Of a hundred and eighty-six wrestlers tested, seventy-five came back positive for steroids or other drugs. Forty percent. After being warned.",
+   "shots": [
+    {
+     "k": "dots",
+     "head": "WWE baseline drug tests · first year, from March 2006",
+     "n": 186,
+     "k_": 75,
+     "label": "of 186 wrestlers tested positive for steroids or other drugs, after advance warning",
+     "src": "U.S. House Oversight Committee, Waxman letter, Jan. 2, 2009",
+     "w": 1,
+     "sfx": "tick",
+     "big": "75",
+     "cols": 31,
+     "cell": 26
+    },
+    {
+     "k": "reveal",
+     "w": 1,
+     "sfx": "page",
+     "red": [
+      {
+       "r": [
+        0.781,
+        0.151,
+        0.836,
+        0.177
+       ],
+       "peel": 0.25
+      },
+      {
+       "r": [
+        0.829,
+        0.153,
+        0.86,
+        0.176
+       ],
+       "peel": 0.29
+      }
+     ],
+     "hl": [
+      {
+       "r": [
+        0.781,
+        0.151,
+        0.836,
+        0.177
+       ],
+       "at": 0.35,
+       "d": 0.16
+      },
+      {
+       "r": [
+        0.829,
+        0.153,
+        0.86,
+        0.176
+       ],
+       "at": 0.41,
+       "d": 0.16
+      },
+      {
+       "r": [
+        0.222,
+        0.16899999999999998,
+        0.266,
+        0.194
+       ],
+       "at": 0.47,
+       "d": 0.16
+      }
+     ],
+     "kb": [
+      [
+       1.45,
+       0.5,
+       0.188
+      ],
+      [
+       1.7,
+       0.5,
+       0.21
+      ]
+     ],
+     "ink": {
+      "text": "40%",
+      "at": 0.66,
+      "x": 0.7,
+      "y": 0.12
+     },
+     "credit": "U.S. House Committee on Oversight and Government Reform · Jan. 2, 2009",
+     "img_reveal": "df_wwe_waxman09@3"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c310",
+   "text": "Penalties came in after that. But six months later, the policy was relaxed, so that suspended wrestlers could still appear on selected televised events and pay-per-views. Over the next two years, testing caught thirty-four more positive results for steroids, and twenty-three for other drugs, including cocaine.",
+   "shots": [
+    {
+     "k": "bars",
+     "head": "WWE drug tests · positive results, 2006–2008",
+     "rows": [
+      {
+       "l": "Baseline tests (warned)",
+       "v": 75,
+       "c": "red",
+       "note": "from March 2006"
+      },
+      {
+       "l": "Steroids",
+       "v": 34,
+       "c": "amber",
+       "note": "Mar. 2006 – Mar. 2008"
+      },
+      {
+       "l": "Other drugs",
+       "v": 23,
+       "c": "grey",
+       "note": "incl. cocaine, ecstasy, methadone"
+      }
+     ],
+     "src": "U.S. House Oversight Committee, Waxman letter, Jan. 2, 2009",
+     "fmt": {},
+     "w": 1,
+     "sfx": "tick"
+    },
+    {
+     "k": "type",
+     "lines": [
+      "AUG. 21, 2006",
+      "SUSPENDED WRESTLERS MAY STILL WORK",
+      "SELECTED TV EVENTS AND PAY-PER-VIEWS"
+     ],
+     "w": 1,
+     "left": true
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c310b",
+   "text": "In December two thousand seven, committee staff interviewed McMahon himself. He had admitted years earlier to using steroids in the past. Asked whether steroids carried long-term health risks, he said, I'm not a doctor. I don't know.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "df_wwe_waxman09@5",
+     "kb": [
+      [
+       1.5,
+       0.5,
+       0.188
+      ],
+      [
+       1.75,
+       0.5,
+       0.21
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.589,
+        0.168,
+        0.727,
+        0.196
+       ],
+       "at": 0.12,
+       "d": 0.225
+      },
+      {
+       "r": [
+        0.395,
+        0.205,
+        0.536,
+        0.23
+       ],
+       "at": 0.37,
+       "d": 0.225
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "U.S. House Committee on Oversight and Government Reform · Jan. 2, 2009"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c311",
+   "text": "One of the wrestlers in that program was Chris Benoit. According to company officials, he was tested four times. He failed three. He received no suspensions, and no other penalties.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "df_wwe_benoit99",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.35
+      ],
+      [
+       1.12,
+       0.5,
+       0.3
+      ]
+     ],
+     "w": 1,
+     "loc": "Chris Benoit · 1999"
+    },
+    {
+     "k": "dots",
+     "head": "Chris Benoit · steroid tests before June 2007",
+     "n": 4,
+     "k_": 3,
+     "label": "positive. No suspensions or other penalties, per WWE officials.",
+     "src": "U.S. House Oversight Committee, Waxman letter, Jan. 2, 2009",
+     "w": 1,
+     "sfx": "tick",
+     "big": "3 of 4",
+     "cols": 4,
+     "cell": 130
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c312",
+   "text": "In June two thousand seven, at home in Georgia, Benoit killed his wife and their young son, and then himself.",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       -84.4,
+       33.6,
+       200
+      ],
+      [
+       -84.45,
+       33.45,
+       420
+      ]
+     ],
+     "w": 1,
+     "geo": "usa",
+     "relief": false,
+     "kx": 0.8,
+     "pins": [
+      {
+       "ll": [
+        -84.45,
+        33.45
+       ],
+       "name": "Fayette County, Georgia",
+       "sub": "June 2007",
+       "at": 0.3,
+       "red": true
+      }
+     ],
+     "sfx": "whoosh"
+    }
+   ],
+   "tail": 1.2
+  },
+  {
+   "t": "vo",
+   "id": "c313",
+   "text": "Georgia's chief medical examiner reported testosterone in his body at about ten times normal. He also said no one could say whether that played any role. The district attorney said everything still pointed to a murder-suicide.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "df_wwe_fayette",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.16,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "loc": "Fayette County, Georgia"
+    },
+    {
+     "k": "quote",
+     "text": "Everything still leads us to believe it was a murder-suicide.",
+     "who": "Scott Ballard, Fayette County district attorney · AP, July 17, 2007",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c314",
+   "text": "Congress opened an investigation. The chairman of the House oversight committee, Henry Waxman, later wrote that steroid use was pervasive in professional wrestling. A show, he noted, watched regularly by more than three million children and teens. His letter went to the White House drug policy office, with a request to look at the whole industry's testing.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "df_wwe_waxman",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.35
+      ],
+      [
+       1.12,
+       0.5,
+       0.3
+      ]
+     ],
+     "w": 1,
+     "loc": "Rep. Henry Waxman · official portrait"
+    },
+    {
+     "k": "doc",
+     "img": "df_wwe_waxman09@1",
+     "kb": [
+      [
+       1.5,
+       0.5,
+       0.613
+      ],
+      [
+       1.7,
+       0.5,
+       0.635
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.40299999999999997,
+        0.743,
+        0.485,
+        0.768
+       ],
+       "at": 0.12,
+       "d": 0.225
+      },
+      {
+       "r": [
+        0.27999999999999997,
+        0.481,
+        0.427,
+        0.508
+       ],
+       "at": 0.37,
+       "d": 0.225
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "U.S. House Committee on Oversight and Government Reform · Jan. 2, 2009"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c315",
+   "text": "The committee found something else. In pre-contract tests in two thousand seven and two thousand eight, five wrestlers tested positive for steroids. The company hired four of them.",
+   "shots": [
+    {
+     "k": "dots",
+     "head": "Pre-contract steroid tests, 2007–2008",
+     "n": 5,
+     "k_": 4,
+     "label": "of 5 wrestlers who tested positive were hired anyway",
+     "src": "U.S. House Oversight Committee, Waxman letter, Jan. 2, 2009",
+     "w": 1,
+     "sfx": "tick",
+     "big": "4 of 5",
+     "cols": 5,
+     "cell": 120
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c316",
+   "text": "Then came the brain injuries. About fifty former wrestlers sued WWE in federal court in Connecticut, alleging the company hid the long-term risks of blows to the head.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "df_wwe_hartford",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.18,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "loc": "Federal building · Hartford, Connecticut"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c317",
+   "text": "A federal judge dismissed the claims in twenty eighteen, and sanctioned the wrestlers' lawyer. The appeals court agreed in twenty twenty: the claims were filed too late. In twenty twenty-one, the Supreme Court declined to hear it.",
+   "shots": [
+    {
+     "k": "tx",
+     "head": "Concussion lawsuits against WWE",
+     "cols": [
+      "Court",
+      "Date",
+      "Ruling",
+      "Result"
+     ],
+     "rows": [
+      [
+       "U.S. District Court, Conn.",
+       "2018",
+       "claims dismissed",
+       "DISMISSED"
+      ],
+      [
+       "2nd Circuit Court of Appeals",
+       "Sept. 9, 2020",
+       "time-barred",
+       "AFFIRMED"
+      ],
+      [
+       "U.S. Supreme Court",
+       "Apr. 26, 2021",
+       "review declined",
+       "REJECTED"
+      ]
+     ],
+     "src": "Haynes v. WWE (2d Cir. 2020) · AP",
+     "w": 1,
+     "sfx": "tick",
+     "widths": [
+      1.6,
+      1,
+      1.1,
+      0.9
+     ],
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c318",
+   "text": "Not one of those cases reached a jury. WWE's lawyer told reporters the company had been completely vindicated.",
+   "shots": [
+    {
+     "k": "quote",
+     "text": "We were completely vindicated.",
+     "who": "Jerry McDevitt, WWE attorney · AP, April 2021",
+     "w": 1
+    }
+   ],
+   "tail": 0.6
+  },
+  {
+   "t": "vo",
+   "id": "c319",
+   "text": "In the ring, the falls are choreographed. The bodies that take them are not. And the man who had written himself into the cast was about to become the story.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "df_wwe_mcm16",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.3
+      ],
+      [
+       1.14,
+       0.5,
+       0.26
+      ]
+     ],
+     "w": 1,
+     "loc": "Vince McMahon · 2016"
+    }
+   ],
+   "tail": 1.4
+  },
+  {
+   "t": "hold",
+   "id": "ch4",
+   "dur": 5.5,
+   "chapter": "Off the Books",
+   "shots": [
+    {
+     "k": "card",
+     "kicker": "Chapter Four",
+     "title": "Off the Books",
+     "sfx": [
+      {
+       "src": "boom_hit",
+       "vol": 0.5,
+       "at": 0.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c401",
+   "text": "June seventeenth, twenty twenty-two. WWE's board announces a special committee of independent directors, to investigate alleged misconduct by its chairman and chief executive, Vince McMahon.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "df_wwe_stamford",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.16,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "loc": "Stamford, Connecticut"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c402",
+   "text": "Five weeks later, on July twenty-second, McMahon resigned from every position he held. He kept control of the company. According to the SEC, he held about eighty percent of its voting stock.",
+   "shots": [
+    {
+     "k": "dots",
+     "head": "Who controlled WWE's votes · July 2022",
+     "n": 100,
+     "k_": 80,
+     "label": "of WWE's voting stock held by Vince McMahon, per the SEC",
+     "src": "SEC Order, Release 34-102143, Jan. 10, 2025",
+     "w": 1,
+     "sfx": "tick",
+     "big": "≈80%",
+     "cols": 20,
+     "cell": 36,
+     "c": "amber"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c403",
+   "text": "Three days after that, the company disclosed what the investigation found. Payments McMahon had agreed to make, from two thousand six to twenty twenty-two, totaling fourteen point six million dollars, had never been recorded as company expenses.",
+   "shots": [
+    {
+     "k": "reveal",
+     "w": 1,
+     "sfx": "page",
+     "head": [
+      "WORLD WRESTLING ENTERTAINMENT, INC. · FORM 10-K/A",
+      "amended annual report for 2021 · filed Aug. 16, 2022 · transcribed excerpt"
+     ],
+     "lines": [
+      "On July 25, 2022, the Company announced that it had determined that certain payments that Mr. McMahon agreed to make during the period from 2006 through 2022",
+      "(including amounts paid and payable in the future totaling $14.6 million)",
+      "were not appropriately recorded as expenses in the Company's Consolidated Financial Statements."
+     ],
+     "red": [
+      {
+       "line": 1,
+       "peel": 0.3
+      }
+     ],
+     "hl": [
+      {
+       "line": 1,
+       "at": 0.4,
+       "d": 0.15
+      },
+      {
+       "line": 2,
+       "at": 0.5,
+       "d": 0.15
+      }
+     ],
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.45
+      ],
+      [
+       1.14,
+       0.5,
+       0.5
+      ]
+     ],
+     "tag": "SEC FILING · 10-K/A · 2022",
+     "ink": {
+      "text": "UNRECORDED",
+      "at": 0.68,
+      "x": 0.62,
+      "y": 0.6
+     }
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c404",
+   "text": "Then two more turned up, from two thousand seven and two thousand nine. Another five million. In total, nineteen point six million dollars. McMahon paid all of it personally. But under the accounting rules, a payment made for a company's benefit belongs in the company's books, whoever writes the cheque. These weren't there.",
+   "shots": [
+    {
+     "k": "counter",
+     "to": 19600000.0,
+     "from": 0,
+     "label": "in payments McMahon agreed to make that WWE had not recorded as expenses (2006–2022)",
+     "src": "WWE Form 10-K/A for 2021, Aug. 2022",
+     "fmt": {
+      "pre": "$",
+      "unit": "M",
+      "dec": 1
+     },
+     "w": 1,
+     "sfx": "tick",
+     "kicker": "Unrecorded expenses",
+     "c": "red"
+    },
+    {
+     "k": "photo",
+     "img": "df_wwe_mcm_hof",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.35
+      ],
+      [
+       1.14,
+       0.5,
+       0.3
+      ]
+     ],
+     "w": 1,
+     "grade": "cool",
+     "loc": "Vince McMahon"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c405",
+   "text": "WWE revised its earlier financial statements in an amended annual report that August. And the story did not stop there.",
+   "shots": [
+    {
+     "k": "line",
+     "head": "WWE net income · annual reports",
+     "series": [
+      {
+       "name": "Net income",
+       "pts": [
+        [
+         2016,
+         33800000.0
+        ],
+        [
+         2017,
+         32600000.0
+        ],
+        [
+         2018,
+         99600000.0
+        ],
+        [
+         2019,
+         77100000.0
+        ],
+        [
+         2020,
+         131800000.0
+        ],
+        [
+         2021,
+         177400000.0
+        ],
+        [
+         2022,
+         195600000.0
+        ]
+       ],
+       "c": "amber"
+      }
+     ],
+     "src": "WWE Forms 10-K (SEC XBRL data)",
+     "fmt": {
+      "pre": "$",
+      "unit": "M"
+     },
+     "w": 1,
+     "sfx": "whoosh",
+     "marks": [
+      {
+       "x": 2018,
+       "text": "overstated ≈8% (SEC)",
+       "c": "red",
+       "left": true
+      },
+      {
+       "x": 2021,
+       "text": "≈1.7%",
+       "c": "red",
+       "left": true,
+       "dy": 40
+      }
+     ],
+     "sub": "the SEC later found 2018 and 2021 overstated"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c406",
+   "text": "In January twenty twenty-three, McMahon came back, as executive chairman. That September, WWE merged with the owner of the UFC to form a new public company, TKO Group. McMahon became executive chairman of the combined company, which now owned the two biggest names in combat entertainment.",
+   "shots": [
+    {
+     "k": "timeline",
+     "items": [
+      [
+       "July 2022",
+       "resigns"
+      ],
+      [
+       "Jan. 2023",
+       "returns as executive chairman"
+      ],
+      [
+       "Sept. 2023",
+       "WWE + UFC = TKO"
+      ]
+     ],
+     "focus": 2,
+     "w": 1
+    },
+    {
+     "k": "photo",
+     "img": "df_wwe_hq07",
+     "kb": [
+      [
+       1.15,
+       0.5,
+       0.45
+      ],
+      [
+       1.3,
+       0.5,
+       0.4
+      ]
+     ],
+     "w": 1,
+     "grade": "cool",
+     "loc": "WWE headquarters · Stamford"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c407",
+   "text": "In July twenty twenty-three, according to TKO's annual report, federal agents executed a search warrant and served a grand jury subpoena on McMahon. He has not been charged with any crime in connection with these matters.",
+   "shots": [
+    {
+     "k": "reveal",
+     "w": 1,
+     "sfx": "page",
+     "head": [
+      "TKO GROUP HOLDINGS, INC. · FORM 10-K",
+      "annual report for 2024 · risk factors · transcribed excerpt"
+     ],
+     "lines": [
+      "On July 17, 2023, federal law enforcement agents executed a search warrant and served a federal grand jury subpoena on Mr. McMahon."
+     ],
+     "red": [
+      {
+       "line": 0,
+       "peel": 0.3
+      }
+     ],
+     "hl": [
+      {
+       "line": 0,
+       "at": 0.4,
+       "d": 0.15
+      }
+     ],
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.45
+      ],
+      [
+       1.14,
+       0.5,
+       0.5
+      ]
+     ],
+     "tag": "SEC FILING · TKO 10-K · 2024",
+     "ink": {
+      "text": "JULY 17, 2023",
+      "at": 0.66,
+      "x": 0.6,
+      "y": 0.6,
+      "c": "amber",
+      "size": 56
+     }
+    },
+    {
+     "k": "type",
+     "lines": [
+      "NO CRIMINAL CHARGES FILED"
+     ],
+     "w": 1,
+     "sfx": "tick"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c408",
+   "text": "On January twenty-fifth, twenty twenty-four, a former WWE employee, Janel Grant, sued WWE, McMahon and another former executive in federal court in Connecticut. She alleges sexual assault and trafficking. McMahon denies the allegations.",
+   "shots": [
+    {
+     "k": "reveal",
+     "w": 1,
+     "sfx": "page",
+     "head": [
+      "TKO GROUP HOLDINGS, INC. · FORM 10-K",
+      "the company's description of the lawsuit · transcribed excerpt"
+     ],
+     "lines": [
+      "On January 25, 2024, a former WWE employee filed a lawsuit against WWE, Mr. McMahon and another former WWE executive in the United States District Court for the District of Connecticut",
+      "alleging, among other things, that she was sexually assaulted by Mr. McMahon and asserting claims under the Trafficking Victims Protection Act."
+     ],
+     "red": [
+      {
+       "line": 1,
+       "peel": 0.35
+      }
+     ],
+     "hl": [
+      {
+       "line": 1,
+       "at": 0.45,
+       "d": 0.15
+      }
+     ],
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.45
+      ],
+      [
+       1.14,
+       0.5,
+       0.5
+      ]
+     ],
+     "tag": "ALLEGATIONS · DENIED BY McMAHON"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c409",
+   "text": "The next day, he resigned from TKO. As of the company's latest annual report, the case had not gone to trial, and WWE had asked the court to send it to private arbitration.",
+   "shots": [
+    {
+     "k": "type",
+     "lines": [
+      "JAN. 25, 2024 · LAWSUIT FILED",
+      "JAN. 26, 2024 · RESIGNS FROM TKO",
+      "ALLEGATIONS DENIED · NO TRIAL"
+     ],
+     "w": 1,
+     "left": true
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c410",
+   "text": "The company's filings show more claims came in after the first disclosure, and were settled. Eleven point one million dollars more before TKO was formed. Three point five million after. Again, paid by McMahon.",
+   "shots": [
+    {
+     "k": "bars",
+     "head": "Payments recorded as WWE expenses, paid by McMahon",
+     "rows": [
+      {
+       "l": "2006–2022 agreements",
+       "v": 14600000.0,
+       "c": "red"
+      },
+      {
+       "l": "2007 and 2009 payments",
+       "v": 5000000.0,
+       "c": "red"
+      },
+      {
+       "l": "Later claims, before TKO",
+       "v": 11100000.0,
+       "c": "amber"
+      },
+      {
+       "l": "Later claims, 2023 after TKO",
+       "v": 3500000.0,
+       "c": "amber"
+      }
+     ],
+     "src": "WWE Form 10-K/A for 2021, Aug. 2022 · TKO Group Form 10-K for 2024",
+     "fmt": {
+      "pre": "$",
+      "unit": "M",
+      "dec": 1
+     },
+     "w": 1,
+     "sfx": "tick",
+     "note": "TOTAL ≈ $34.2 MILLION"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c411",
+   "text": "Then, in January twenty twenty-five, the Securities and Exchange Commission published an order. It describes two of those agreements in detail.",
+   "shots": [
+    {
+     "k": "map",
+     "cam": [
+      [
+       -76,
+       39.5,
+       120
+      ],
+      [
+       -77.03,
+       38.9,
+       900
+      ]
+     ],
+     "w": 1,
+     "geo": "usa",
+     "relief": false,
+     "kx": 0.8,
+     "pins": [
+      {
+       "ll": [
+        -77.03,
+        38.9
+       ],
+       "name": "Washington, D.C.",
+       "sub": "SEC · Jan. 10, 2025",
+       "at": 0.4,
+       "red": true
+      }
+     ],
+     "sfx": "whoosh"
+    },
+    {
+     "k": "doc",
+     "img": "df_wwe_secorder@1",
+     "kb": [
+      [
+       1.25,
+       0.5,
+       0.338
+      ],
+      [
+       1.45,
+       0.5,
+       0.36
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.11399999999999999,
+        0.193,
+        0.441,
+        0.216
+       ],
+       "at": 0.12,
+       "d": 0.15
+      },
+      {
+       "r": [
+        0.181,
+        0.333,
+        0.335,
+        0.356
+       ],
+       "at": 0.287,
+       "d": 0.15
+      },
+      {
+       "r": [
+        0.588,
+        0.489,
+        0.734,
+        0.512
+       ],
+       "at": 0.453,
+       "d": 0.15
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "U.S. Securities and Exchange Commission · Release No. 34-102143"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c412",
+   "text": "In two thousand nineteen, McMahon agreed to pay a former independent contractor seven and a half million dollars over five years. In twenty twenty-two, he agreed to pay a former employee three million. He signed both himself, and he signed both on behalf of WWE.",
+   "shots": [
+    {
+     "k": "doc",
+     "img": "df_wwe_secorder@3",
+     "kb": [
+      [
+       1.6,
+       0.5,
+       0.752
+      ],
+      [
+       1.85,
+       0.5,
+       0.774
+      ]
+     ],
+     "hl": [
+      {
+       "r": [
+        0.488,
+        0.752,
+        0.713,
+        0.775
+       ],
+       "at": 0.12,
+       "d": 0.45
+      }
+     ],
+     "w": 1,
+     "sfx": "page",
+     "credit": "U.S. Securities and Exchange Commission · Release No. 34-102143"
+    },
+    {
+     "k": "tx",
+     "head": "The two agreements described by the SEC",
+     "cols": [
+      "Agreement",
+      "Signed",
+      "Amount",
+      "Told the board?"
+     ],
+     "rows": [
+      [
+       "Individual A",
+       "Feb. 13, 2019",
+       "$7.5M over 5 years",
+       "NOT DISCLOSED"
+      ],
+      [
+       "Individual B",
+       "2022",
+       "$3M over 5 years",
+       "NOT DISCLOSED"
+      ]
+     ],
+     "src": "SEC Order, Release 34-102143, Jan. 10, 2025",
+     "w": 1,
+     "sfx": "tick",
+     "widths": [
+      1,
+      1,
+      1.4,
+      1.2
+     ],
+     "at": 0.55
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c413",
+   "text": "But he did not tell the board. Or the legal department. Or the accountants. Or the auditor.",
+   "shots": [
+    {
+     "k": "flow",
+     "head": "Who was told · per the SEC order",
+     "nodes": [
+      {
+       "id": "m",
+       "l": "McMahon",
+       "sub": "signed for himself and WWE",
+       "x": 0.0,
+       "y": 0.5,
+       "c": "amber",
+       "at": 0.0
+      },
+      {
+       "id": "b",
+       "l": "Board of directors",
+       "x": 0.85,
+       "y": 0.0,
+       "c": "grey",
+       "at": 0.15
+      },
+      {
+       "id": "l",
+       "l": "Legal department",
+       "x": 0.85,
+       "y": 0.35,
+       "c": "grey",
+       "at": 0.25
+      },
+      {
+       "id": "a",
+       "l": "Accountants",
+       "x": 0.85,
+       "y": 0.68,
+       "c": "grey",
+       "at": 0.35
+      },
+      {
+       "id": "u",
+       "l": "Outside auditor",
+       "x": 0.85,
+       "y": 1.0,
+       "c": "grey",
+       "at": 0.45
+      }
+     ],
+     "edges": [
+      {
+       "a": "m",
+       "b": "b",
+       "v": 1,
+       "l": "not told",
+       "c": "red",
+       "at": 0.15,
+       "dots": false
+      },
+      {
+       "a": "m",
+       "b": "l",
+       "v": 1,
+       "l": "not told",
+       "c": "red",
+       "at": 0.25,
+       "dots": false
+      },
+      {
+       "a": "m",
+       "b": "a",
+       "v": 1,
+       "l": "not told",
+       "c": "red",
+       "at": 0.35,
+       "dots": false
+      },
+      {
+       "a": "m",
+       "b": "u",
+       "v": 1,
+       "l": "not told",
+       "c": "red",
+       "at": 0.45,
+       "dots": false
+      }
+     ],
+     "src": "SEC Order, Release 34-102143, Jan. 10, 2025",
+     "w": 1,
+     "sfx": "whoosh"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c414",
+   "text": "According to the SEC, that made WWE's profit for two thousand eighteen look about eight percent bigger than it really was. For the last quarter of that year, about twenty-two percent. For twenty twenty-one, about one point seven percent.",
+   "shots": [
+    {
+     "k": "reveal",
+     "w": 1,
+     "sfx": "page",
+     "red": [
+      {
+       "r": [
+        0.322,
+        0.483,
+        0.744,
+        0.505
+       ],
+       "peel": 0.25
+      }
+     ],
+     "hl": [
+      {
+       "r": [
+        0.322,
+        0.483,
+        0.744,
+        0.505
+       ],
+       "at": 0.35,
+       "d": 0.16
+      }
+     ],
+     "kb": [
+      [
+       1.45,
+       0.5,
+       0.482
+      ],
+      [
+       1.7,
+       0.5,
+       0.504
+      ]
+     ],
+     "ink": {
+      "text": "OVERSTATED",
+      "at": 0.66,
+      "x": 0.6,
+      "y": 0.42
+     },
+     "credit": "U.S. Securities and Exchange Commission · Release No. 34-102143",
+     "img_reveal": "df_wwe_secorder@2"
+    },
+    {
+     "k": "cols",
+     "head": "How much WWE's net income was overstated, per the SEC",
+     "items": [
+      [
+       "2018",
+       8
+      ],
+      [
+       "Q4 2018",
+       22,
+       "red"
+      ],
+      [
+       "2021",
+       1.7
+      ],
+      [
+       "Q4 2021",
+       4.9
+      ]
+     ],
+     "src": "SEC Order, Release 34-102143, Jan. 10, 2025",
+     "fmt": {
+      "post": "%",
+      "dec": 1
+     },
+     "w": 1,
+     "sfx": "tick",
+     "sub": "approximate figures in the SEC order"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c415",
+   "text": "McMahon settled. He agreed to a four hundred thousand dollar civil penalty, and to pay WWE back about one point three three million dollars. He did so without admitting or denying the findings. In comments reported by NBC News, he described it as a matter of minor accounting errors. The SEC's findings are about money, and about what the company was told.",
+   "shots": [
+    {
+     "k": "reveal",
+     "w": 1,
+     "sfx": "page",
+     "red": [
+      {
+       "r": [
+        0.565,
+        0.626,
+        0.831,
+        0.649
+       ],
+       "peel": 0.3
+      }
+     ],
+     "hl": [
+      {
+       "r": [
+        0.565,
+        0.626,
+        0.831,
+        0.649
+       ],
+       "at": 0.4,
+       "d": 0.16
+      }
+     ],
+     "kb": [
+      [
+       1.45,
+       0.5,
+       0.625
+      ],
+      [
+       1.7,
+       0.5,
+       0.647
+      ]
+     ],
+     "ink": {
+      "text": "SETTLED",
+      "at": 0.66,
+      "x": 0.6,
+      "y": 0.52
+     },
+     "credit": "U.S. Securities and Exchange Commission · Release No. 34-102143",
+     "img_reveal": "df_wwe_secorder@1"
+    },
+    {
+     "k": "squares",
+     "head": "The SEC settlement, in scale",
+     "items": [
+      {
+       "l": "Civil penalty",
+       "v": 400000.0,
+       "c": "red"
+      },
+      {
+       "l": "Repaid to WWE (SOX 304)",
+       "v": 1331000.0,
+       "c": "red"
+      },
+      {
+       "l": "The two agreements",
+       "v": 10500000.0,
+       "c": "amber"
+      }
+     ],
+     "src": "SEC Order, Release 34-102143, Jan. 10, 2025",
+     "fmt": {
+      "pre": "$",
+      "unit": "M",
+      "dec": 1
+     },
+     "w": 1,
+     "sfx": "tick"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c416",
+   "text": "For decades, the company told its audience what to believe. The documents show its own board was sometimes told less. And the audience was more than a crowd. It was data. In twenty seventeen, part of that audience was left open on the internet.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "df_wwe_servers",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "label": "Representative footage",
+     "grade": "cool"
+    }
+   ],
+   "tail": 1.2
+  },
+  {
+   "t": "hold",
+   "id": "ch5",
+   "dur": 5.5,
+   "chapter": "The Audience",
+   "shots": [
+    {
+     "k": "card",
+     "kicker": "Chapter Five",
+     "title": "The Audience",
+     "sfx": [
+      {
+       "src": "boom_hit",
+       "vol": 0.5,
+       "at": 0.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c501",
+   "text": "July, twenty seventeen. A security researcher at a firm called Kromtech found a WWE database on an Amazon cloud server. It had no password. Anyone who found the address could read it.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "df_wwe_servers2",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.2,
+       0.45,
+       0.5
+      ]
+     ],
+     "w": 1,
+     "label": "Representative footage",
+     "grade": "cool"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c502",
+   "text": "It held records on more than three million fans. Home addresses. Email addresses. Birth dates. Ethnicity. The age ranges of their children.",
+   "shots": [
+    {
+     "k": "counter",
+     "to": 3000000.0,
+     "from": 0,
+     "label": "WWE fan records left in an unsecured cloud database (\"more than 3 million\")",
+     "src": "Kromtech via Forbes · CNBC, July 6, 2017",
+     "fmt": {
+      "unit": "M",
+      "unitText": " million+",
+      "dec": 0
+     },
+     "w": 1,
+     "sfx": "tick",
+     "kicker": "Exposed · July 2017",
+     "c": "red"
+    },
+    {
+     "k": "tx",
+     "head": "What was in the open database",
+     "cols": [
+      "Field",
+      "Status"
+     ],
+     "rows": [
+      [
+       "Home address",
+       "EXPOSED"
+      ],
+      [
+       "Email address",
+       "EXPOSED"
+      ],
+      [
+       "Birth date",
+       "EXPOSED"
+      ],
+      [
+       "Ethnicity",
+       "EXPOSED"
+      ],
+      [
+       "Children's age ranges",
+       "EXPOSED"
+      ],
+      [
+       "Credit cards, passwords",
+       "NOT INCLUDED"
+      ]
+     ],
+     "src": "CNBC, July 6, 2017 · WWE statement",
+     "w": 1,
+     "sfx": "tick",
+     "widths": [
+      1.6,
+      1
+     ],
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c503",
+   "text": "A second open database held data on fans in Europe. WWE said no card numbers or passwords were in it, that it was investigating, and that the database had been secured.",
+   "shots": [
+    {
+     "k": "quote",
+     "text": "Although no credit card or password information was included, and therefore not at risk, WWE is investigating a vulnerability...",
+     "who": "WWE statement · CNBC, July 6, 2017",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c504",
+   "text": "It was not the biggest leak that summer. A political data firm had exposed records on a hundred and ninety-eight million American voters. But it showed what a modern wrestling company really collects. Not just tickets. Names, homes, families. People.",
+   "shots": [
+    {
+     "k": "squares",
+     "head": "Two cloud exposures, summer 2017",
+     "items": [
+      {
+       "l": "WWE fans",
+       "v": 3000000.0,
+       "c": "red",
+       "vt": "3M+"
+      },
+      {
+       "l": "U.S. voter records (Deep Root Analytics)",
+       "v": 198000000.0,
+       "c": "grey",
+       "vt": "198M"
+      }
+     ],
+     "src": "SecurityWeek, July 2017",
+     "fmt": {},
+     "w": 1,
+     "sfx": "tick"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c505",
+   "text": "And that audience is worth more now than ever. In two thousand nine, WWE took in about four hundred and seventy-five million dollars. By twenty twenty-five, the wrestling business alone brought in one point seven billion. Most of that growth came from television rights. The crowd in the arena still matters. The real money is in the screen.",
+   "shots": [
+    {
+     "k": "line",
+     "head": "WWE revenue by year",
+     "series": [
+      {
+       "name": "WWE",
+       "pts": [
+        [
+         2009,
+         475200000.0
+        ],
+        [
+         2010,
+         477700000.0
+        ],
+        [
+         2011,
+         483900000.0
+        ],
+        [
+         2012,
+         484000000.0
+        ],
+        [
+         2013,
+         508000000.0
+        ],
+        [
+         2014,
+         542600000.0
+        ],
+        [
+         2015,
+         658800000.0
+        ],
+        [
+         2016,
+         729200000.0
+        ],
+        [
+         2017,
+         801000000.0
+        ],
+        [
+         2018,
+         930200000.0
+        ],
+        [
+         2019,
+         960400000.0
+        ],
+        [
+         2020,
+         974200000.0
+        ],
+        [
+         2021,
+         1095200000.0
+        ],
+        [
+         2022,
+         1291500000.0
+        ],
+        [
+         2024,
+         1398100000.0
+        ],
+        [
+         2025,
+         1709400000.0
+        ]
+       ],
+       "c": "amber",
+       "area": true
+      }
+     ],
+     "src": "WWE Forms 10-K (SEC XBRL data) · TKO Group Form 10-K for 2025",
+     "fmt": {
+      "pre": "$",
+      "unit": "B"
+     },
+     "w": 1.6,
+     "sfx": "whoosh",
+     "marks": [
+      {
+       "x": 2023,
+       "text": "TKO formed · WWE segment from 2024",
+       "c": "grey",
+       "left": true
+      }
+     ],
+     "xticks": [
+      2009,
+      2012,
+      2015,
+      2018,
+      2021,
+      2025
+     ]
+    },
+    {
+     "k": "photo",
+     "img": "df_wwe_control",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.16,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "label": "Representative footage"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c506",
+   "text": "Profit grew even faster. About fifty million dollars in two thousand nine. Almost two hundred million in twenty twenty-two, its last full year as a stand-alone company.",
+   "shots": [
+    {
+     "k": "cols",
+     "head": "WWE net income",
+     "items": [
+      [
+       "2009",
+       50300000.0
+      ],
+      [
+       "2012",
+       31400000.0
+      ],
+      [
+       "2015",
+       24100000.0
+      ],
+      [
+       "2018",
+       99600000.0
+      ],
+      [
+       "2020",
+       131800000.0
+      ],
+      [
+       "2021",
+       177400000.0
+      ],
+      [
+       "2022",
+       195600000.0,
+       "amber"
+      ]
+     ],
+     "src": "WWE Forms 10-K (SEC XBRL data)",
+     "fmt": {
+      "pre": "$",
+      "unit": "M"
+     },
+     "w": 1,
+     "sfx": "tick"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c507",
+   "text": "In January twenty twenty-four, Netflix agreed to stream Raw, the company's flagship weekly show. The deal was reported at more than five billion dollars over ten years.",
+   "shots": [
+    {
+     "k": "split",
+     "img_split": "df_wwe_netflix",
+     "head": "Netflix × WWE Raw · Jan. 2024",
+     "rows": [
+      {
+       "l": "Reported value",
+       "vt": "$5 billion+"
+      },
+      {
+       "l": "Initial term",
+       "vt": "10 years"
+      },
+      {
+       "l": "Netflix options",
+       "vt": "extend 10 yrs · opt out after 5"
+      },
+      {
+       "l": "Start",
+       "vt": "January 2025"
+      }
+     ],
+     "w": 1,
+     "src2": "ESPN / AP reports · TKO Group Form 10-K for 2024",
+     "credit": "Netflix headquarters, Los Gatos · Coolcaesar, CC BY-SA 3.0"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c508",
+   "text": "Raw premiered there on January sixth, twenty twenty-five. Netflix said the first episode drew four point nine million views worldwide.",
+   "shots": [
+    {
+     "k": "counter",
+     "to": 4900000.0,
+     "from": 0,
+     "label": "global views of Raw's first episode on Netflix, Jan. 6, 2025 (2.6 million U.S. households, per VideoAmp)",
+     "src": "Netflix, Jan. 9, 2025",
+     "fmt": {
+      "unit": "M"
+     },
+     "w": 1,
+     "sfx": "tick",
+     "kicker": "Netflix · first night"
+    },
+    {
+     "k": "map",
+     "cam": [
+      [
+       0,
+       25,
+       6
+      ],
+      [
+       -40,
+       35,
+       7
+      ]
+     ],
+     "w": 1,
+     "geo": "world",
+     "relief": false,
+     "kx": 0.8,
+     "pins": [
+      {
+       "ll": [
+        -121.96,
+        37.24
+       ],
+       "name": "Netflix",
+       "sub": "Los Gatos",
+       "at": 0.2
+      },
+      {
+       "ll": [
+        -73.54,
+        41.05
+       ],
+       "name": "WWE",
+       "sub": "Stamford",
+       "at": 0.35,
+       "red": true
+      }
+     ],
+     "sfx": "whoosh"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c509",
+   "text": "Inside TKO, WWE is its own segment. In twenty twenty-five, media rights alone were worth about a billion dollars. Then live events, sponsors, and merchandise. Every one of those lines depends on the same thing. Millions of people caring about a story they know is written.",
+   "shots": [
+    {
+     "k": "bars",
+     "head": "WWE segment revenue, 2025",
+     "rows": [
+      {
+       "l": "Media rights & content",
+       "v": 1000600000.0,
+       "c": "amber"
+      },
+      {
+       "l": "Live events & hospitality",
+       "v": 412800000.0
+      },
+      {
+       "l": "Partnerships & marketing",
+       "v": 159600000.0
+      },
+      {
+       "l": "Consumer products & other",
+       "v": 136400000.0
+      }
+     ],
+     "src": "TKO Group Form 10-K for 2025",
+     "fmt": {
+      "pre": "$",
+      "unit": "M"
+     },
+     "w": 1,
+     "sfx": "tick",
+     "note": "TOTAL $1,709.4 MILLION"
+    },
+    {
+     "k": "photo",
+     "img": "df_wwe_msg2",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.16,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "loc": "Madison Square Garden · New York"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c510",
+   "text": "In two thousand eight, the whole company took in five hundred and twenty-six million. In twenty twenty-five, the wrestling segment made more than three times that.",
+   "shots": [
+    {
+     "k": "compare",
+     "head": "WWE revenue, then and now",
+     "a": {
+      "l": "2008",
+      "v": 526500000.0,
+      "sub": "whole company (10-K)",
+      "c": "grey"
+     },
+     "b": {
+      "l": "2025",
+      "v": 1709400000.0,
+      "sub": "WWE segment of TKO",
+      "c": "amber"
+     },
+     "src": "WWE Form 10-K for 2008 (SEC EDGAR) · TKO Group Form 10-K for 2025",
+     "fmt": {
+      "pre": "$",
+      "unit": "B",
+      "dec": 2
+     },
+     "w": 1,
+     "sfx": "tick",
+     "verdict": "× 3.2"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c511",
+   "text": "WrestleMania forty-one, in Las Vegas, drew more than a hundred and eighteen thousand people over two nights. That is the company's own count. After everything in this film, you can decide how much to trust it.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "df_wwe_vegas",
+     "kb": [
+      [
+       1.04,
+       0.5,
+       0.5
+      ],
+      [
+       1.18,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "loc": "Las Vegas · WrestleMania 41, April 2025"
+    },
+    {
+     "k": "type",
+     "lines": [
+      "118,000+",
+      "ATTENDANCE · COMPANY FIGURE"
+     ],
+     "w": 1
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c512",
+   "text": "So why do millions keep watching something they know is written in advance? The documents can't answer that. Fans will tell you it was never about who wins. It's about the story, and the athletes who risk their bodies to tell it. The paper shows what sits underneath that story. Real injuries. Real drugs. Real money, and real secrets.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "df_wwe_indie1",
+     "kb": [
+      [
+       1.2,
+       0.5,
+       0.45
+      ],
+      [
+       1.4,
+       0.55,
+       0.42
+      ]
+     ],
+     "w": 1,
+     "label": "Representative footage",
+     "grade": "cool"
+    },
+    {
+     "k": "photo",
+     "img": "df_wwe_msg",
+     "kb": [
+      [
+       1.15,
+       0.5,
+       0.5
+      ],
+      [
+       1.3,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "cool"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c513",
+   "text": "New Jersey put it in law in nineteen ninety-seven. Entertainment, not a sport. The fans had known for years. What they did not know was everything that happened off the script.",
+   "shots": [
+    {
+     "k": "reveal",
+     "w": 1,
+     "sfx": "page",
+     "red": [
+      {
+       "r": [
+        0.246,
+        0.443,
+        0.8130000000000001,
+        0.465
+       ],
+       "peel": 0.2
+      }
+     ],
+     "hl": [
+      {
+       "r": [
+        0.246,
+        0.443,
+        0.8130000000000001,
+        0.465
+       ],
+       "at": 0.3,
+       "d": 0.16
+      }
+     ],
+     "kb": [
+      [
+       1.6,
+       0.5,
+       0.442
+      ],
+      [
+       1.9,
+       0.5,
+       0.464
+      ]
+     ],
+     "ink": {
+      "text": "ENTERTAINMENT",
+      "at": 0.6,
+      "x": 0.6,
+      "y": 0.27,
+      "size": 60
+     },
+     "credit": "New Jersey State Law Library · legislative history of L.1997, c.36",
+     "img_reveal": "df_wwe_nj97@3"
+    }
+   ]
+  },
+  {
+   "t": "vo",
+   "id": "c514",
+   "text": "In nineteen eighty-nine, the company told a room full of lawmakers that wrestling was just a show. It may have been the most honest thing it said for years. The hard part was never who won. It was everything nobody was supposed to see.",
+   "shots": [
+    {
+     "k": "photo",
+     "img": "df_wwe_statehouse",
+     "kb": [
+      [
+       1.0,
+       0.5,
+       0.5
+      ],
+      [
+       1.25,
+       0.5,
+       0.45
+      ]
+     ],
+     "w": 1,
+     "grade": "cool"
+    }
+   ],
+   "tail": 2.5
+  },
+  {
+   "t": "hold",
+   "dur": 9.0,
+   "shots": [
+    {
+     "k": "end",
+     "lines": [
+      "IT WAS SCRIPTED",
+      "Documents: N.J. legislative history, L.1997 c.36 · WWE / TKO Forms 10-K, 10-K/A (SEC EDGAR)",
+      "U.S. House Oversight Committee letter (Jan. 2009) · SEC Order 34-102143 (Jan. 2025)",
+      "Haynes v. WWE (2d Cir. 2020) · Photos: Wikimedia Commons (CC BY / BY-SA / PD), U.S. gov't (PD)",
+      "No WWE footage or promotional images used · Music: Kevin MacLeod, CC BY 3.0",
+      "Sources for every figure are listed in the description"
+     ]
+    }
+   ],
+   "id": "end"
+  },
+  {
+   "t": "hold",
+   "dur": 6.0,
+   "shots": [
+    {
+     "k": "brand",
+     "sub": "Secret cases. Hidden truths.",
+     "sfx": [
+      {
+       "src": "boom1_far",
+       "vol": 0.35,
+       "at": 0.3
+      }
+     ]
+    }
+   ],
+   "id": "brand"
+  }
+ ],
+ "music": [
+  {
+   "at": "open",
+   "until": "o03",
+   "src": "mu_dark_fog",
+   "vol": 0.45,
+   "fin": 30
+  },
+  {
+   "at": "o03",
+   "until": "dfopen",
+   "src": "mu_interloper",
+   "vol": 0.26,
+   "fin": 20
+  },
+  {
+   "at": "dfopen",
+   "until": "title",
+   "src": "mu_long_note_three",
+   "vol": 0.3,
+   "fin": 10
+  },
+  {
+   "at": "title",
+   "until": "ch1",
+   "src": "mu_lightless_dawn",
+   "vol": 0.5,
+   "fin": 10
+  },
+  {
+   "at": "c101",
+   "until": "c109",
+   "src": "mu_echoes_of_time",
+   "vol": 0.24
+  },
+  {
+   "at": "c109",
+   "until": "ch2",
+   "src": "mu_ossuary_air",
+   "vol": 0.24
+  },
+  {
+   "at": "c201",
+   "until": "c210",
+   "src": "mu_dark_walk",
+   "vol": 0.24
+  },
+  {
+   "at": "c210",
+   "until": "ch3",
+   "src": "mu_gathering_darkness",
+   "vol": 0.25
+  },
+  {
+   "at": "c301",
+   "until": "c311",
+   "src": "mu_phantom_from_space",
+   "vol": 0.24
+  },
+  {
+   "at": "c311",
+   "until": "ch4",
+   "src": "mu_drone_d",
+   "vol": 0.3
+  },
+  {
+   "at": "c401",
+   "until": "c411",
+   "src": "mu_long_note_two",
+   "vol": 0.25
+  },
+  {
+   "at": "c411",
+   "until": "ch5",
+   "src": "mu_darkest_child",
+   "vol": 0.24
+  },
+  {
+   "at": "c501",
+   "until": "c510",
+   "src": "mu_ossuary_turn",
+   "vol": 0.24
+  },
+  {
+   "at": "c510",
+   "until": "c513",
+   "src": "mu_interloper",
+   "vol": 0.24
+  },
+  {
+   "at": "c513",
+   "until": "brand",
+   "src": "mu_heartbreaking",
+   "vol": 0.3,
+   "uoff": 5
+  }
+ ],
+ "sfx": [
+  {
+   "at": "o06",
+   "src": "subhum",
+   "vol": 0.22
+  },
+  {
+   "at": "c212",
+   "src": "subhum",
+   "vol": 0.24
+  },
+  {
+   "at": "c312",
+   "src": "subhum",
+   "vol": 0.2
+  },
+  {
+   "at": "c407",
+   "src": "subhum",
+   "vol": 0.22
+  }
+ ],
+ "credits": {
+  "df_wwe_nj97": "NJ State Law Library - Legislative history, L.1997 c.36 (A2213)",
+  "df_wwe_waxman09": "U.S. House Oversight Committee - Waxman letter, Jan. 2, 2009",
+  "df_wwe_mcm_sr": "Unknown photographer",
+  "df_wwe_mcm86": "Unknown",
+  "df_wwe_mcm_mid": "STEPHVE, CC BY 2.0",
+  "df_wwe_mcm08": "Sgt. DaleAnne Maxwell (Photo Courtesy of U.S. Army)",
+  "df_wwe_mcm16": "Navy Petty Officer 2nd Class Dominique A. Pineiro",
+  "df_wwe_mcm_hof": "Mark Hodgins, CC BY 2.0",
+  "df_wwe_linda": "US Government",
+  "df_wwe_whitman": "Environmental Protection Agency. Office of the Administrator",
+  "df_wwe_waxman": "Unknown authorUnknown author",
+  "df_wwe_hart88": "Unknown authorUnknown author",
+  "df_wwe_hart15": "Mike Kalasnik, CC BY-SA 2.0",
+  "df_wwe_hbk97": "MandyJC72, CC BY-SA 2.0",
+  "df_wwe_hbk04": "STEPHVE, CC BY 2.0",
+  "df_wwe_hogan85": "Unknown photographer",
+  "df_wwe_benoit99": "(Aaron) SMELTZER Photography",
+  "df_wwe_guerrero": "EDDIE_GUERRERO.jpg: paddynapper\nderivative work: RanZag (tal, CC BY-SA 2.0",
+  "df_wwe_duggan": "Unknown authorUnknown author",
+  "df_wwe_sheik": "Unknown authorUnknown author",
+  "df_wwe_stossel": "Gage Skidmore, CC BY-SA 3.0",
+  "df_wwe_nash": "GabboT, CC BY-SA 2.0",
+  "df_wwe_hall86": "Unknown photographer",
+  "df_wwe_hhh97": "MandyJC72, CC BY-SA 2.0",
+  "df_wwe_statehouse": "Ken Lund from Reno, Nevada, USA, CC BY-SA 2.0",
+  "df_wwe_statehouse2": "Niagara, CC BY-SA 3.0",
+  "df_wwe_boardwalk": "Farragutful, CC BY-SA 3.0",
+  "df_wwe_trumpplaza": "Ron Miguel, CC BY 2.0",
+  "df_wwe_msg": "Ajay Suresh from New York, NY, USA, CC BY 2.0",
+  "df_wwe_msg2": "Vintage Fan 5678, CC BY-SA 4.0",
+  "df_wwe_silverdome": "Ken Lund from Reno, Nevada, USA, CC BY-SA 2.0",
+  "df_wwe_molson": "Grossbildjaeger, CC BY-SA 3.0",
+  "df_wwe_bell": "Pymouss, CC BY-SA 4.0",
+  "df_wwe_hq": "John O'Neill (jjron)\n\nYou can contact me about this image, i",
+  "df_wwe_stamford": "WikileaksIntern, CC0",
+  "df_wwe_brooklyn": "ajay_suresh, CC BY 4.0",
+  "df_wwe_hartford": "ajay_suresh, CC BY 4.0",
+  "df_wwe_fayette": "Upstateherd, CC BY-SA 4.0",
+  "df_wwe_netflix": "Coolcaesar at English Wikipedia, CC BY-SA 3.0",
+  "df_wwe_vegas": "Clément Bardot, CC BY-SA 3.0",
+  "df_wwe_ring": "Lee Vilenski, CC BY-SA 4.0",
+  "df_wwe_indie1": "Tabercil, CC BY-SA 3.0",
+  "df_wwe_indie2": "InFlamester20, CC BY-SA 3.0",
+  "df_wwe_ach": "Tabercil, CC BY-SA 3.0",
+  "df_wwe_servers": "Florian Hirzinger - www.fh-ap.com, CC BY-SA 3.0",
+  "df_wwe_servers2": "BalticServers.com, CC BY-SA 3.0",
+  "df_wwe_control": "Asterzenback, CC0",
+  "df_wwe_secorder": "U.S. Securities and Exchange Commission - Order, Release No. 34-102143, Jan. 10, 2025"
+ }
+}

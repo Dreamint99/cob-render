@@ -69,6 +69,14 @@ def SPLIT(img, head, rows, w=1, **k):
     """photo left half + a column of figures right: rows [{"l": label, "v": number, "fmt"?, "c"?} | {"l", "vt": text}]; src2= source"""
     return dict(k="split", img_split=img, head=head, rows=rows, w=w, **k)
 
+def REVEAL(w=1, img=None, **k):
+    """document reveal on a desk: img="name@page" (PDF/photo) or typed head=[...], lines=[...];
+    red=[{"r": [x0,y0,x1,y1]} | {"line": i}, "peel": 0..1]  hl=[{"r"|"line", "at", "d"}]  ink={"text", "at", "x", "y", "rot"?, "c"?} (NOT stamp=, which usdoc uses)  tag="FILE …" """
+    d = dict(k="reveal", w=w, sfx=k.pop("sfx", "page"), **k)
+    if img: d["img_reveal"] = img
+    return d
+
+
 # ---------- blocks ----------
 def vo(id, text, *shots, **k): return dict(t="vo", id=id, text=text, shots=[x for x in shots if x], **k)
 def hold(dur, *shots, **k): return dict(t="hold", dur=dur, shots=list(shots), **k)
