@@ -38,6 +38,13 @@
      "mv": "in"
     },
     {
+     "at": "কমান্ডার জোলতান",
+     "k": "full",
+     "m": "img/f-s125.jpg",
+     "mv": "in",
+     "pos": "60% 50%"
+    },
+    {
      "at": "চালু থাকল",
      "k": "num",
      "n": 17,
@@ -57,9 +64,8 @@
     {
      "at": "কয়েক ঘণ্টা",
      "k": "full",
-     "m": "img/f-poster.jpg",
-     "mv": "in",
-     "pos": "50% 25%"
+     "m": "img/f-air-formation.jpg",
+     "mv": "left"
     }
    ]
   },
