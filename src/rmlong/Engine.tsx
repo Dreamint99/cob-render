@@ -182,7 +182,7 @@ const Num: React.FC<{ s: Shot; f: number }> = ({ s, f }) => {
 };
 // a field of marks: n marks, `on` stay lit after the turn (e.g. 952 skulls, 58 left)
 const Field: React.FC<{ s: Shot; f: number }> = ({ s, f }) => {
-  const { th, v } = useC(); const { width: W } = useVideoConfig(); const cols = v ? 26 : 56, gap = v ? 37 : 30, x0 = v ? 60 : 120, y0 = v ? 320 : 150; const turn = s.turn ?? s.len * 0.45;
+  const { th, v } = useC(); const { width: W } = useVideoConfig(); const few = s.n <= 150, cols = few ? (v ? 9 : 17) : v ? 26 : 56, gap = few ? (v ? 106 : 98) : v ? 37 : 30, x0 = v ? 60 : 120, y0 = v ? 320 : 150; const turn = s.turn ?? s.len * 0.45;
   const lit = new Set<number>(); let q = 0; while (lit.size < s.on && q < 9999) lit.add(Math.floor(rnd(q++ + 5) * s.n));
   return <Ground f={f}><svg width={W} height={v ? 1500 : 1080} style={{ position: "absolute", inset: 0 }}>{Array.from({ length: s.n }, (_, i) => { const cx = x0 + (i % cols) * gap + gap / 2, cy = y0 + Math.floor(i / cols) * gap + gap / 2; const a = r(f, (i / s.n) * Math.min(40, turn * 0.6), (i / s.n) * Math.min(40, turn * 0.6) + 10); const o = r(f, turn, turn + 26); const on = lit.has(i);
     return <circle key={i} cx={cx} cy={cy} r={gap * 0.33} fill={on ? th.acc : th.ink} opacity={a * (on ? 1 : lerp(0.8, 0.13, o))} />; })}</svg>
@@ -200,9 +200,9 @@ const Time: React.FC<{ s: Shot; f: number }> = ({ s, f }) => {
   const { th, v } = useC(); const it = s.items as [string, string][]; const n = it.length; const step = Math.min(45, (s.len * 0.75) / n);
   if (v) return <Ground f={f}><div style={{ position: "absolute", left: 92, top: 300, width: 5, height: r(f, 0, step * n) * (n * 205 - 60), background: th.acc }} />{it.map(([y, t], i) => { const k = r(f, i * step, i * step + 20); return <div key={i} style={{ position: "absolute", left: 80, top: 288 + i * 205, opacity: k }}><div style={{ position: "absolute", width: 29, height: 29, borderRadius: 15, background: th.acc }} /><div style={{ marginLeft: 66, width: 830 }}><div style={{ ...serif(58), color: th.acc, lineHeight: 1 }}>{y}</div><div style={{ ...sans(38, 600), color: th.ink, marginTop: 8 }}>{t}</div></div></div>; })}</Ground>;
   const w = 1680 / n;
-  return <Ground f={f}>{s.t ? <div style={{ position: "absolute", left: 120, top: 150, ...serif(62), color: th.ink, opacity: r(f, 0, 20) }}>{s.t}</div> : null}
+  return <Ground f={f}>{s.t ? <div style={{ position: "absolute", left: 120, top: 190, ...serif(76), color: th.ink, opacity: r(f, 0, 20) }}>{s.t}</div> : null}
     <div style={{ position: "absolute", left: 120, top: 520, height: 5, width: r(f, 0, step * n, Easing.linear) * 1680, background: th.acc }} />
-    {it.map(([y, t], i) => { const k = r(f, i * step, i * step + 22); return <div key={i} style={{ position: "absolute", left: 120 + i * w, top: 508, width: w - 34, opacity: k }}><div style={{ width: 29, height: 29, borderRadius: 15, background: th.acc }} /><div style={{ position: "absolute", top: -100, ...serif(n > 4 ? 54 : 66), color: th.ink, whiteSpace: "nowrap" }}>{y}</div><div style={{ ...sans(n > 4 ? 31 : 36, 600), color: th.mut, marginTop: 24 }}>{t}</div></div>; })}</Ground>;
+    {it.map(([y, t], i) => { const k = r(f, i * step, i * step + 22); return <div key={i} style={{ position: "absolute", left: 120 + i * w, top: 508, width: w - 34, opacity: k }}><div style={{ width: 29, height: 29, borderRadius: 15, background: th.acc }} /><div style={{ position: "absolute", top: -128, ...serif(n > 4 ? 58 : 92), color: th.ink, whiteSpace: "nowrap" }}>{y}</div><div style={{ ...sans(n > 4 ? 34 : 46, 600), color: th.ink, opacity: 0.82, marginTop: 28 }}>{t}</div></div>; })}</Ground>;
 };
 const Pair: React.FC<{ s: Shot; f: number }> = ({ s, f }) => {
   const { v, th } = useC(); const k = r(f, 0, 26); const B = ({ q, i }: any) => <div style={{ position: "absolute", ...(v ? { left: 0, width: "100%", height: "50%", top: i ? "50%" : 0, transform: `translateX(${(1 - k) * (i ? 100 : -100)}%)` } : { top: 0, height: "100%", width: "50%", left: i ? "50%" : 0, transform: `translateY(${(1 - k) * (i ? 100 : -100)}%)` }), overflow: "hidden" }}>
@@ -278,3 +278,19 @@ export const StoryFilm: React.FC<{ film: Film }> = ({ film }) => {
 };
 const HookLine: React.FC<{ t: string }> = ({ t }) => { const f = useCurrentFrame(); const { th } = useC(); const k = r(f, 0, 12), o = 1 - r(f, 68, 78);
   return <div style={{ position: "absolute", left: 56, right: 56, top: 250, opacity: o }}>{t.split("\n").map((l, i) => <div key={i} style={{ display: "table", background: i % 2 ? th.acc : "#FBF6EA", color: i % 2 ? th.on : "#1D1A16", padding: "8px 26px 18px", marginBottom: 8, ...serif(76), lineHeight: 1.25, clipPath: `inset(0 ${(1 - k) * 100}% 0 0)` }}>{l}</div>)}</div>; };
+
+/* ---------- thumbnail: one real shot + few huge words (still, 1920x1080, rendered at 2/3) ---------- */
+export type StoryThumbProps = { pack: string; theme: "atlas" | "case"; shot: any; lines: string[]; hl?: string; size?: number; tag?: string; frame?: number; ring?: any; side?: "l" | "r" };
+export const StoryThumb: React.FC<StoryThumbProps> = ({ pack, theme, shot, lines, hl, size = 210, tag, frame = 150, ring, side = "l" }) => {
+  useFonts(); const th = TH[theme]; const C = KIND[shot.k]; const L = side === "l";
+  return <Ctx.Provider value={{ th, v: false, id: pack, credits: {} }}><AbsoluteFill style={{ background: "#000", overflow: "hidden" }}>
+    <C s={{ from: 0, len: 260, i: 0, ...shot }} f={frame} />
+    <AbsoluteFill style={{ background: `linear-gradient(${L ? 90 : 270}deg, rgba(9,10,9,.94) 0%, rgba(9,10,9,.8) 34%, rgba(9,10,9,0) 66%)` }} />
+    {ring ? <Ann a={{ d: 0, ...ring }} f={200} /> : null}
+    <div style={{ position: "absolute", [L ? "left" : "right"]: 80, top: 0, bottom: 0, display: "flex", flexDirection: "column", justifyContent: "center", alignItems: "flex-start" }}>
+      {lines.map((l, i) => <div key={i} style={{ ...sans(size, 800, 84), lineHeight: 1.16, whiteSpace: "nowrap", color: hl && l.trim().split(" ").some((w) => w === hl) || (hl && hl.includes(" ") && l.includes(hl)) ? (th.dark ? th.acc : "#FF6A4A") : "#FFFDF6", textShadow: "0 8px 40px rgba(0,0,0,.7)" }}>{l}</div>)}
+      {tag ? <div style={{ marginTop: 34, background: th.acc, color: th.on, padding: "8px 34px 16px", ...sans(66, 700) }}>{tag}</div> : null}
+    </div>
+    <Img src={staticFile("rmlong/logo.svg")} style={{ position: "absolute", [L ? "right" : "left"]: 44, top: 44, width: 120, height: 120 }} />
+  </AbsoluteFill></Ctx.Provider>;
+};
