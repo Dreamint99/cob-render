@@ -416,6 +416,12 @@
    "shots": [
     {
      "k": "full",
+     "m": "img/thila.jpg",
+     "mv": "left"
+    },
+    {
+     "at": "পর্যটকদের বোতল",
+     "k": "full",
      "m": "img/waste2.jpg",
      "mv": "left"
     },
@@ -466,7 +472,7 @@
     {
      "at": "হোটেলের রান্নাঘর",
      "k": "full",
-     "m": "img/market.jpg",
+     "m": "img/harbour.jpg",
      "mv": "right"
     },
     {
