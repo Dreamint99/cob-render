@@ -18,7 +18,7 @@
    "shots": [
     {
      "k": "full",
-     "m": "img/cowrie3.jpg",
+     "m": "img/cowrie1.jpg",
      "mv": "in"
     },
     {
@@ -100,8 +100,8 @@
    "shots": [
     {
      "k": "full",
-     "m": "img/cowrie1.jpg",
-     "mv": "out"
+     "m": "img/shells.jpg",
+     "mv": "up"
     }
    ],
    "hold": 20
