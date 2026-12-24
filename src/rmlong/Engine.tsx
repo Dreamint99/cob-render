@@ -106,7 +106,7 @@ const Print: React.FC<{ m: string; w: number; h: number; x: number; y: number; r
 };
 const Prints: React.FC<{ s: Shot; f: number }> = ({ s, f }) => {
   const { width: W, height: H } = useVideoConfig(); const { v, th } = useC(); const it = s.items as any[]; const n = it.length;
-  const L = v ? (n === 1 ? [[540, 760, 860, 760, -2]] : n === 2 ? [[480, 540, 760, 500, -3.5], [600, 1070, 780, 480, 2.6]] : [[400, 440, 660, 380, -4], [680, 800, 660, 400, 3], [420, 1130, 700, 380, -2]])
+  const L = (s as any).box ? (s as any).box : v ? (n === 1 ? [[540, 760, 860, 760, -2]] : n === 2 ? [[480, 540, 760, 500, -3.5], [600, 1070, 780, 480, 2.6]] : [[400, 440, 660, 380, -4], [680, 800, 660, 400, 3], [420, 1130, 700, 380, -2]])
     : (n === 1 ? [[s.t ? 1240 : 960, 510, 1120, 720, -1.6]] : n === 2 ? [[560, 500, 850, 600, -3], [1370, 560, 850, 600, 2.4]] : [[420, 460, 640, 450, -4], [980, 590, 680, 480, 1.8], [1520, 450, 640, 450, 4]]);
   const p = f / s.len;
   return <Ground f={f}><AbsoluteFill style={{ transform: `scale(${1 + 0.045 * p}) translateX(${(s.i % 2 ? -1 : 1) * 14 * p}px)` }}>
