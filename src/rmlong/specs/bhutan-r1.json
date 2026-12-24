@@ -76,7 +76,8 @@
     {
      "k": "full",
      "m": "img/b-king3.jpg",
-     "mv": "up"
+     "mv": "up",
+     "pos": "50% 3%"
     }
    ]
   },
