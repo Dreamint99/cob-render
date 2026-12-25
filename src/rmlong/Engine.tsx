@@ -48,7 +48,10 @@ const Media: React.FC<{ m: string; f: number; len: number; mv?: string; pos?: st
   const z = mv === "out" ? 1.13 - 0.1 * p : mv === "hold" ? 1.03 : 1.03 + 0.1 * p;
   const x = mv === "left" ? lerp(2.4, -2.4, p) : mv === "right" ? lerp(-2.4, 2.4, p) : 0, y = mv === "up" ? lerp(2.4, -2.4, p) : mv === "down" ? lerp(-2.4, 2.4, p) : 0;
   const zz = "left right up down".includes(mv) ? 1.09 : z;
-  const st: React.CSSProperties = { width: "100%", height: "100%", objectFit: "cover", objectPosition: pos, transform: `translate(${x}%,${y}%) scale(${zz})`, transformOrigin: pos, filter: th.dark ? GRADE.case : GRADE.atlas };
+  // the zoom grows from `pos`, so the spare picture on each side is (zz-1)*pos: never slide further than that, or a black strip shows
+  const [px, py] = (pos + " 50%").split(" ").map((t) => ({ left: 0, top: 0, center: 50, right: 100, bottom: 100 } as Record<string, number>)[t] ?? parseFloat(t)), hr = (zz - 1) * 100;
+  const cl = (t: number, o: number) => Math.max(-hr * (1 - o / 100), Math.min((hr * o) / 100, t));
+  const st: React.CSSProperties = { width: "100%", height: "100%", objectFit: "cover", objectPosition: pos, transform: `translate(${cl(x, px)}%,${cl(y, py)}%) scale(${zz})`, transformOrigin: pos, filter: th.dark ? GRADE.case : GRADE.atlas };
   return m.endsWith(".mp4") ? <OffthreadVideo src={staticFile(`rmlong/${id}/${m}`)} style={{ ...st, transform: "scale(1.02)" }} muted startFrom={Math.round(start * 30)} playbackRate={rate} />
     : <Img src={staticFile(`rmlong/${id}/${m}`)} style={st} />;
 };
