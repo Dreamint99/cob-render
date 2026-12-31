@@ -243,16 +243,16 @@ const End: React.FC<{ s: Shot; f: number }> = ({ s, f }) => {
   const { th, v } = useC(); const { width: W } = useVideoConfig();
   return <Ground f={f}><div style={{ position: "absolute", left: v ? 0 : 120, right: v ? 0 : undefined, top: v ? 520 : 300, width: v ? undefined : 760, textAlign: v ? "center" : "left", opacity: r(f, 0, 22) }}>
     <Img src={staticFile("rmlong/logo.svg")} style={{ width: 190, height: 190 }} /><div style={{ ...serif(v ? 64 : 66), color: th.ink, marginTop: 18, padding: v ? "0 80px" : 0 }}>{s.t}</div><div style={{ ...sans(36, 600), color: th.mut, marginTop: 10 }}>{s.sub}</div></div>
-    {v ? null : <div style={{ position: "absolute", left: W - 860, top: 300, width: 740, height: 416, border: `4px dashed ${th.line}`, borderRadius: 12, display: "grid", placeItems: "center", ...sans(36, 600), color: th.mut, opacity: r(f, 14, 34) }}>পরের গল্প</div>}
+    {v ? null : <div style={{ position: "absolute", left: W - 860, top: 300, width: 740, height: 416, border: `4px dashed ${th.line}`, borderRadius: 12, display: "grid", placeItems: "center", ...sans(36, 600), color: th.mut, opacity: r(f, 14, 34) }}>{HEAD === "RMAnek" ? "পরের ভিডিও" : "পরের গল্প"}</div>}
   </Ground>;
 };
 
 /* ---------- work theme: conversation, steps, comparison, real web page ---------- */
 const CARD: React.CSSProperties = { background: "#fff", borderRadius: 34, boxShadow: "0 2px 4px rgba(20,16,8,.06), 0 34px 80px rgba(20,16,8,.14)" };
 const Chat: React.FC<{ s: Shot; f: number }> = ({ s, f }) => { // items: [who, text]; who = me | ai. The first bubble types itself, the others follow
-  const { v, th } = useC(); const it = s.items as [string, string][]; const tot = it.reduce((a, x) => a + x[1].length + 14, 0); const span = s.len * 0.8; let at = 6; const fs = s.size || (v ? 48 : 44);
+  const { v, th } = useC(); const it = s.items as [string, string][]; const tot = it.reduce((a, x) => a + x[1].length + 14, 0); const span = s.len * 0.8; let at = 6; const fs = s.size || (v ? 48 : 54);
   return <Ground f={f}><AbsoluteFill style={{ alignItems: "center", justifyContent: "center", paddingTop: v ? 200 : 40, paddingBottom: v ? 720 : 0, boxSizing: "border-box", transform: `scale(${1 + 0.02 * (f / s.len)})` }}>
-    <div style={{ ...CARD, width: v ? 948 : 1380, padding: v ? "30px 34px 40px" : "36px 48px 50px", boxSizing: "border-box" }}>
+    <div style={{ ...CARD, width: v ? 948 : 1560, padding: v ? "30px 34px 40px" : "36px 48px 50px", boxSizing: "border-box" }}>
       <div style={{ display: "flex", alignItems: "center", gap: 16, ...sans(v ? 30 : 30, 600), color: th.mut, paddingBottom: 20, borderBottom: `2px solid ${th.line}`, marginBottom: 26 }}><span style={{ width: 18, height: 18, borderRadius: 9, background: s.bad ? "#D7263D" : th.acc }} />{s.t}</div>
       {it.map(([who, t], i) => { const d = at, n = Math.max(10, ((t.length + 14) / tot) * span); at += n; const me = who === "me"; const k = r(f, d, d + 12); const c = Math.ceil(t.length * interpolate(f, [d + 3, d + n * 0.72], [0, 1], cl)); 
         return <div key={i} style={{ display: "flex", justifyContent: me ? "flex-end" : "flex-start", marginTop: i ? 22 : 0, opacity: k, transform: `translateY(${(1 - k) * 18}px)` }}>
@@ -262,9 +262,9 @@ const Chat: React.FC<{ s: Shot; f: number }> = ({ s, f }) => { // items: [who, t
 const Steps: React.FC<{ s: Shot; f: number }> = ({ s, f }) => {
   const { v, th } = useC(); const it = s.items as string[]; const n = it.length, st = (s.len * 0.78) / n; const h = v ? Math.min(190, 640 / n) : Math.min(150, 640 / n);
   return <Ground f={f}><div style={{ position: "absolute", left: v ? 66 : 150, right: v ? 60 : 150, top: v ? 290 : 0, bottom: v ? undefined : 0, display: "flex", flexDirection: v ? "column" : "row", alignItems: v ? "stretch" : "center", gap: v ? 40 : 90 }}>
-    {s.t ? <div style={{ width: v ? undefined : 560, flexShrink: 0, opacity: r(f, 0, 18) }}><div style={{ width: 64, height: 7, background: th.acc, marginBottom: 22 }} /><div style={{ ...serif(v ? 80 : 78), color: th.ink, whiteSpace: "pre-line" }}>{s.t}</div></div> : null}
+    {s.t ? <div style={{ width: v ? undefined : 560, flexShrink: 0, opacity: r(f, 0, 18) }}><div style={{ width: 64, height: 7, background: th.acc, marginBottom: 22 }} /><div style={{ ...serif(v ? 80 : 94), color: th.ink, whiteSpace: "pre-line" }}>{s.t}</div></div> : null}
     <div style={{ flex: 1 }}>{it.map((t, i) => { const d = 8 + i * st, k = r(f, d, d + 18), now = f >= d && (i === n - 1 || f < d + st); return <div key={i} style={{ minHeight: h, display: "flex", alignItems: "center", gap: v ? 30 : 38, borderTop: i ? `2px solid ${th.line}` : "none", opacity: k, transform: `translateX(${(1 - k) * 34}px)` }}>
-      <span style={{ ...serif(v ? 80 : 70), width: v ? 78 : 76, color: now ? th.acc : th.mut, lineHeight: 1 }}>{bnd(i + 1)}</span><span style={{ ...sans(v ? 56 : 50, 650), color: th.ink, flex: 1 }}>{t}</span></div>; })}</div>
+      <span style={{ ...serif(v ? 80 : 88), width: v ? 78 : 92, color: now ? th.acc : th.mut, lineHeight: 1 }}>{bnd(i + 1)}</span><span style={{ ...sans(v ? 56 : 64, 650), color: th.ink, flex: 1 }}>{t}</span></div>; })}</div>
   </div></Ground>;
 };
 const Bars: React.FC<{ s: Shot; f: number }> = ({ s, f }) => { // items: [label, value, text]; the last one carries the accent
@@ -274,7 +274,7 @@ const Bars: React.FC<{ s: Shot; f: number }> = ({ s, f }) => { // items: [label,
     {s.src ? <div style={{ ...sans(25, 500), color: th.mut, opacity: r(f, 30, 50) }}>সূত্র: {s.src}</div> : null}</div></Ground>;
 };
 const Vs: React.FC<{ s: Shot; f: number }> = ({ s, f }) => {
-  const { v, th } = useC(); const B = (q: any, i: number) => { const d = 4 + i * Math.min(60, s.len * 0.4), k = r(f, d, d + 20); return <div key={i} style={{ ...CARD, flex: v ? undefined : 1, boxSizing: "border-box", padding: v ? "30px 40px 38px" : "46px 54px 56px", borderTop: `10px solid ${i ? th.acc : "#B9B2A6"}`, opacity: k, transform: `translateY(${(1 - k) * 40}px)` }}><div style={{ ...sans(v ? 34 : 36, 700), color: i ? th.acc : th.mut }}>{q.h}</div><div style={{ ...sans(v ? 60 : 52, 650), color: i ? th.ink : "#77736C", marginTop: 12, lineHeight: 1.4, whiteSpace: "pre-line" }}>{q.t}</div></div>; };
+  const { v, th } = useC(); const B = (q: any, i: number) => { const d = 4 + i * Math.min(60, s.len * 0.4), k = r(f, d, d + 20); return <div key={i} style={{ ...CARD, flex: v ? undefined : 1, boxSizing: "border-box", padding: v ? "30px 40px 38px" : "46px 54px 56px", borderTop: `10px solid ${i ? th.acc : "#B9B2A6"}`, opacity: k, transform: `translateY(${(1 - k) * 40}px)` }}><div style={{ ...sans(v ? 34 : 36, 700), color: i ? th.acc : th.mut }}>{q.h}</div><div style={{ ...sans(v ? 60 : 68, 650), color: i ? th.ink : "#77736C", marginTop: 12, lineHeight: 1.4, whiteSpace: "pre-line" }}>{q.t}</div></div>; };
   return <Ground f={f}><div style={{ position: "absolute", left: v ? 66 : 130, right: v ? 66 : 130, top: v ? 200 : 0, bottom: v ? 720 : 0, display: "flex", flexDirection: v ? "column" : "row", justifyContent: "center", alignItems: v ? "stretch" : "center", gap: v ? 34 : 54 }}>{B(s.a, 0)}{B(s.b, 1)}</div></Ground>;
 };
 // real page screenshot (img, 1240x1520) as a sheet; hi = [x,y,w,h] fractions of the picture get a marker stroke, the camera moves in on it
