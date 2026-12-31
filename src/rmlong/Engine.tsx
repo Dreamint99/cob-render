@@ -10,13 +10,15 @@ import world from "world-atlas/countries-50m.json";
 export type Shot = { k: string; from: number; len: number; tr?: string; [x: string]: any };
 export type Cap = { w: string; a: number; b: number };
 export type Para = { src?: string; frames: number; shots: Shot[]; caps?: Cap[] };
-export type Film = { id: string; theme: "atlas" | "case"; vertical?: boolean; title: string; music?: { file: string; from: number; vol?: number }[]; paras: Para[]; credits: Record<string, string>; hook?: string };
+export type Film = { id: string; theme: "atlas" | "case" | "work"; vertical?: boolean; title: string; music?: { file: string; from: number; vol?: number }[]; paras: Para[]; credits: Record<string, string>; hook?: string };
 export const filmLen = (f: Film) => f.paras.reduce((a, p) => a + p.frames, 0);
 
 const TH = {
   atlas: { bg: "#EDE4D1", ink: "#1D1A16", mut: "#6E6455", acc: "#C93A22", land: "#DCCFB4", sea: "#B9CDC9", line: "rgba(29,26,22,.32)", card: "#F8F3E7", on: "#F8F3E7", dark: false },
   case: { bg: "#121614", ink: "#ECE6D8", mut: "#98988B", acc: "#F0B429", land: "#29312D", sea: "#0E1716", line: "rgba(236,230,216,.28)", card: "#1C221F", on: "#17150E", dark: true },
+  work: { bg: "#F2EFE9", ink: "#15171C", mut: "#6B6A68", acc: "#FF5A1F", land: "#DDD8CE", sea: "#C9D3D6", line: "rgba(21,23,28,.16)", card: "#FFFFFF", on: "#FFFFFF", dark: false },
 };
+let HEAD = "RMSerif"; // the work theme (income, AI skills) speaks in the clean Anek face, the story themes in serif
 type Th = typeof TH.atlas;
 const Ctx = React.createContext<{ th: Th; v: boolean; id: string; credits: Record<string, string> }>({ th: TH.atlas, v: false, id: "", credits: {} });
 const useC = () => React.useContext(Ctx);
@@ -27,7 +29,7 @@ const r = (f: number, a: number, b: number, e = OUT) => interpolate(f, [a, b], [
 const lerp = (a: number, b: number, k: number) => a + (b - a) * k;
 const bnd = (s: string | number) => String(s).replace(/\d/g, (d) => "০১২৩৪৫৬৭৮৯"[+d]);
 const group = (n: number) => { const s = String(Math.round(n)); if (s.length <= 3) return s; const h = s.slice(0, -3).replace(/\B(?=(\d{2})+(?!\d))/g, ","); return h + "," + s.slice(-3); };
-const serif = (size: number): React.CSSProperties => ({ fontFamily: "RMSerif", fontWeight: 700, fontSize: size, lineHeight: 1.28 });
+const serif = (size: number): React.CSSProperties => HEAD === "RMAnek" ? { fontFamily: "RMAnek", fontWeight: 750, fontSize: size * 1.04, lineHeight: 1.24, fontVariationSettings: `"wdth" 86` } : { fontFamily: "RMSerif", fontWeight: 700, fontSize: size, lineHeight: 1.28 };
 const sans = (size: number, w = 600, wd = 92): React.CSSProperties => ({ fontFamily: "RMAnek", fontWeight: w, fontSize: size, lineHeight: 1.3, fontVariationSettings: `"wdth" ${wd}` });
 const rnd = (n: number) => { const x = Math.sin(n * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); };
 
@@ -42,7 +44,7 @@ const useFonts = () => {
 };
 
 /* ---------- media ---------- */
-const GRADE = { atlas: "contrast(1.05) saturate(1.06)", case: "contrast(1.08) saturate(.86) brightness(.95)" };
+const GRADE = { work: "contrast(1.04) saturate(.95)", atlas: "contrast(1.05) saturate(1.06)", case: "contrast(1.08) saturate(.86) brightness(.95)" };
 const Media: React.FC<{ m: string; f: number; len: number; mv?: string; pos?: string; start?: number; rate?: number }> = ({ m, f, len, mv = "in", pos = "50% 50%", start = 0, rate = 1 }) => {
   const { id, th } = useC(); const p = f / Math.max(1, len);
   const z = mv === "out" ? 1.13 - 0.1 * p : mv === "hold" ? 1.03 : 1.03 + 0.1 * p;
@@ -51,7 +53,7 @@ const Media: React.FC<{ m: string; f: number; len: number; mv?: string; pos?: st
   // the zoom grows from `pos`, so the spare picture on each side is (zz-1)*pos: never slide further than that, or a black strip shows
   const [px, py] = (pos + " 50%").split(" ").map((t) => ({ left: 0, top: 0, center: 50, right: 100, bottom: 100 } as Record<string, number>)[t] ?? parseFloat(t)), hr = (zz - 1) * 100;
   const cl = (t: number, o: number) => Math.max(-hr * (1 - o / 100), Math.min((hr * o) / 100, t));
-  const st: React.CSSProperties = { width: "100%", height: "100%", objectFit: "cover", objectPosition: pos, transform: `translate(${cl(x, px)}%,${cl(y, py)}%) scale(${zz})`, transformOrigin: pos, filter: th.dark ? GRADE.case : GRADE.atlas };
+  const st: React.CSSProperties = { width: "100%", height: "100%", objectFit: "cover", objectPosition: pos, transform: `translate(${cl(x, px)}%,${cl(y, py)}%) scale(${zz})`, transformOrigin: pos, filter: th.dark ? GRADE.case : th === (TH.work as Th) ? GRADE.work : GRADE.atlas };
   return m.endsWith(".mp4") ? <OffthreadVideo src={staticFile(`rmlong/${id}/${m}`)} style={{ ...st, transform: "scale(1.02)" }} muted startFrom={Math.round(start * 30)} playbackRate={rate} />
     : <Img src={staticFile(`rmlong/${id}/${m}`)} style={st} />;
 };
@@ -92,6 +94,7 @@ const Full: React.FC<{ s: Shot; f: number }> = ({ s, f }) => <AbsoluteFill style
 /* ---------- paper table ---------- */
 const Ground: React.FC<{ children?: React.ReactNode; f: number }> = ({ children, f }) => {
   const { th } = useC(); const { width: W, height: H } = useVideoConfig();
+  if (th === (TH.work as Th)) return <AbsoluteFill style={{ background: "linear-gradient(160deg,#F8F6F2,#ECE7DE)", overflow: "hidden" }}>{children}</AbsoluteFill>;
   return <AbsoluteFill style={{ background: th.bg, overflow: "hidden" }}>
     <AbsoluteFill style={{ background: th.dark ? "radial-gradient(ellipse at 50% 38%, rgba(255,255,255,.06), transparent 62%)" : "radial-gradient(ellipse at 45% 35%, rgba(255,255,255,.5), transparent 60%), radial-gradient(ellipse at 50% 50%, transparent 55%, rgba(93,70,34,.22))" }} />
     <svg width={W} height={H} style={{ position: "absolute", inset: 0, opacity: th.dark ? 0.1 : 0.2 }}>{Array.from({ length: 90 }, (_, i) => <line key={i} x1={rnd(i) * W} y1={rnd(i + 200) * H} x2={rnd(i) * W + (rnd(i + 400) - 0.5) * 90} y2={rnd(i + 200) * H + (rnd(i + 600) - 0.5) * 26} stroke={th.ink} strokeWidth={0.8} opacity={0.5 * rnd(i + 800)} />)}</svg>
@@ -167,7 +170,7 @@ const Back: React.FC<{ s: Shot; f: number; children: React.ReactNode }> = ({ s, 
   : <Ground f={f}>{children}</Ground>;
 const Word: React.FC<{ s: Shot; f: number }> = ({ s, f }) => {
   const { th, v } = useC(); const col = s.m ? "#FBF6EA" : th.ink; const hl = (s.hl || "").split(" ").filter(Boolean); let n = 0; const lines = String(s.t).split("\n");
-  const longest = Math.max(...lines.map((l) => l.length)); const size = s.size || Math.min(v ? 118 : 150, Math.round((v ? 1560 : 2900) / Math.max(9, longest)));
+  const longest = Math.max(...lines.map((l) => l.length)); const wk = HEAD === "RMAnek" ? 1.22 : 1; const size = s.size || Math.round(wk * Math.min(v ? 118 : 150, Math.round((v ? 1560 : 2900) / Math.max(9, longest))));
   return <Back s={s} f={f}><AbsoluteFill style={{ justifyContent: "center", alignItems: v ? "flex-start" : s.left ? "flex-start" : "center", padding: v ? "0 64px 260px" : "0 130px", textAlign: v || s.left ? "left" : "center", transform: `scale(${1 + 0.03 * (f / s.len)})` }}>
     {lines.map((l, i) => <div key={i} style={{ ...serif(size), color: col }}>{l.split(" ").map((w) => { const d = n++ * 4; const k = r(f, d, d + 18); const on = hl.includes(w);
       return <span key={n} style={{ display: "inline-block", marginRight: "0.26em", opacity: k, transform: `translateY(${(1 - k) * 26}px)`, color: on ? (s.m && !th.dark ? "#FF7A5C" : th.acc) : col }}>{w}</span>; })}</div>)}
@@ -244,7 +247,46 @@ const End: React.FC<{ s: Shot; f: number }> = ({ s, f }) => {
   </Ground>;
 };
 
-const KIND: Record<string, React.FC<{ s: Shot; f: number }>> = { full: Full, prints: Prints, map: MapS, word: Word, num: Num, field: Field, quote: Quote, time: Time, pair: Pair, nest: Nest, chapter: Chapter, title: Title, end: End };
+/* ---------- work theme: conversation, steps, comparison, real web page ---------- */
+const CARD: React.CSSProperties = { background: "#fff", borderRadius: 34, boxShadow: "0 2px 4px rgba(20,16,8,.06), 0 34px 80px rgba(20,16,8,.14)" };
+const Chat: React.FC<{ s: Shot; f: number }> = ({ s, f }) => { // items: [who, text]; who = me | ai. The first bubble types itself, the others follow
+  const { v, th } = useC(); const it = s.items as [string, string][]; const tot = it.reduce((a, x) => a + x[1].length + 14, 0); const span = s.len * 0.8; let at = 6; const fs = s.size || (v ? 48 : 44);
+  return <Ground f={f}><AbsoluteFill style={{ alignItems: "center", justifyContent: "center", paddingTop: v ? 200 : 40, paddingBottom: v ? 720 : 0, boxSizing: "border-box", transform: `scale(${1 + 0.02 * (f / s.len)})` }}>
+    <div style={{ ...CARD, width: v ? 948 : 1380, padding: v ? "30px 34px 40px" : "36px 48px 50px", boxSizing: "border-box" }}>
+      <div style={{ display: "flex", alignItems: "center", gap: 16, ...sans(v ? 30 : 30, 600), color: th.mut, paddingBottom: 20, borderBottom: `2px solid ${th.line}`, marginBottom: 26 }}><span style={{ width: 18, height: 18, borderRadius: 9, background: s.bad ? "#D7263D" : th.acc }} />{s.t}</div>
+      {it.map(([who, t], i) => { const d = at, n = Math.max(10, ((t.length + 14) / tot) * span); at += n; const me = who === "me"; const k = r(f, d, d + 12); const c = Math.ceil(t.length * interpolate(f, [d + 3, d + n * 0.72], [0, 1], cl)); 
+        return <div key={i} style={{ display: "flex", justifyContent: me ? "flex-end" : "flex-start", marginTop: i ? 22 : 0, opacity: k, transform: `translateY(${(1 - k) * 18}px)` }}>
+          <div style={{ maxWidth: "88%", background: me ? th.acc : s.bad ? "#FBE9E7" : "#F1EEE8", color: me ? "#fff" : th.ink, borderRadius: me ? "30px 30px 8px 30px" : "30px 30px 30px 8px", padding: "20px 32px 24px", ...sans(fs, 600), lineHeight: 1.42, whiteSpace: "pre-wrap" }}><span>{t.slice(0, c)}</span><span style={{ opacity: 0 }}>{t.slice(c)}</span></div></div>; })}
+    </div></AbsoluteFill></Ground>;
+};
+const Steps: React.FC<{ s: Shot; f: number }> = ({ s, f }) => {
+  const { v, th } = useC(); const it = s.items as string[]; const n = it.length, st = (s.len * 0.78) / n; const h = v ? Math.min(190, 640 / n) : Math.min(150, 640 / n);
+  return <Ground f={f}><div style={{ position: "absolute", left: v ? 66 : 150, right: v ? 60 : 150, top: v ? 290 : 0, bottom: v ? undefined : 0, display: "flex", flexDirection: v ? "column" : "row", alignItems: v ? "stretch" : "center", gap: v ? 40 : 90 }}>
+    {s.t ? <div style={{ width: v ? undefined : 560, flexShrink: 0, opacity: r(f, 0, 18) }}><div style={{ width: 64, height: 7, background: th.acc, marginBottom: 22 }} /><div style={{ ...serif(v ? 80 : 78), color: th.ink, whiteSpace: "pre-line" }}>{s.t}</div></div> : null}
+    <div style={{ flex: 1 }}>{it.map((t, i) => { const d = 8 + i * st, k = r(f, d, d + 18), now = f >= d && (i === n - 1 || f < d + st); return <div key={i} style={{ minHeight: h, display: "flex", alignItems: "center", gap: v ? 30 : 38, borderTop: i ? `2px solid ${th.line}` : "none", opacity: k, transform: `translateX(${(1 - k) * 34}px)` }}>
+      <span style={{ ...serif(v ? 80 : 70), width: v ? 78 : 76, color: now ? th.acc : th.mut, lineHeight: 1 }}>{bnd(i + 1)}</span><span style={{ ...sans(v ? 56 : 50, 650), color: th.ink, flex: 1 }}>{t}</span></div>; })}</div>
+  </div></Ground>;
+};
+const Bars: React.FC<{ s: Shot; f: number }> = ({ s, f }) => { // items: [label, value, text]; the last one carries the accent
+  const { v, th } = useC(); const it = s.items as [string, number, string][]; const mx = Math.max(...it.map((x) => x[1])); const W = v ? 940 : 1620;
+  return <Ground f={f}><div style={{ position: "absolute", left: v ? 70 : 150, width: W, top: v ? 330 : 170 }}><div style={{ ...serif(v ? 82 : 80), color: th.ink, marginBottom: v ? 70 : 60, opacity: r(f, 0, 18), whiteSpace: "pre-line" }}>{s.t}</div>
+    {it.map(([l, n, t], i) => { const d = 10 + i * Math.min(44, s.len * 0.3), k = r(f, d, d + 40, IO), last = i === it.length - 1; return <div key={i} style={{ marginBottom: it.length > 2 ? 30 : v ? 48 : 46, opacity: r(f, d, d + 12) }}><div style={{ ...sans(v ? 46 : 40, 600), color: th.mut, marginBottom: 14 }}>{l}</div><div style={{ display: "flex", alignItems: "center" }}><div style={{ width: Math.max(16, (n / mx) * W * (v ? 0.6 : 0.66) * k), height: it.length > 2 ? 92 : v ? 132 : 104, borderRadius: 16, background: last ? th.acc : "#C9C2B5" }} /><span style={{ ...serif(v ? 80 : 78), color: last ? th.acc : th.ink, marginLeft: 26, whiteSpace: "nowrap" }}>{t}</span></div></div>; })}
+    {s.src ? <div style={{ ...sans(25, 500), color: th.mut, opacity: r(f, 30, 50) }}>সূত্র: {s.src}</div> : null}</div></Ground>;
+};
+const Vs: React.FC<{ s: Shot; f: number }> = ({ s, f }) => {
+  const { v, th } = useC(); const B = (q: any, i: number) => { const d = 4 + i * Math.min(60, s.len * 0.4), k = r(f, d, d + 20); return <div key={i} style={{ ...CARD, flex: v ? undefined : 1, boxSizing: "border-box", padding: v ? "30px 40px 38px" : "46px 54px 56px", borderTop: `10px solid ${i ? th.acc : "#B9B2A6"}`, opacity: k, transform: `translateY(${(1 - k) * 40}px)` }}><div style={{ ...sans(v ? 34 : 36, 700), color: i ? th.acc : th.mut }}>{q.h}</div><div style={{ ...sans(v ? 60 : 52, 650), color: i ? th.ink : "#77736C", marginTop: 12, lineHeight: 1.4, whiteSpace: "pre-line" }}>{q.t}</div></div>; };
+  return <Ground f={f}><div style={{ position: "absolute", left: v ? 66 : 130, right: v ? 66 : 130, top: v ? 200 : 0, bottom: v ? 720 : 0, display: "flex", flexDirection: v ? "column" : "row", justifyContent: "center", alignItems: v ? "stretch" : "center", gap: v ? 34 : 54 }}>{B(s.a, 0)}{B(s.b, 1)}</div></Ground>;
+};
+// real page screenshot (img, 1240x1520) as a sheet; hi = [x,y,w,h] fractions of the picture get a marker stroke, the camera moves in on it
+const Page: React.FC<{ s: Shot; f: number }> = ({ s, f }) => {
+  const { v, th, id } = useC(); const q0 = Math.min(1, s.len / 110); const k = r(f, 12 * q0, 56 * q0, IO), m = r(f, 30 * q0, 64 * q0, IO); const h = s.hi || [0.1, 0.1, 0.8, 0.2]; const w = v ? 960 : 900, ih = (w * 1520) / 1240, vh = v ? 860 : 860; const z = lerp(1, Math.max(1, Math.min(s.z || 1.4, ((1 - h[0]) / h[2]) * 0.96)), k); const cy = (h[1] + h[3] / 2) * ih, cx = h[0] * w; const top = Math.max(0, Math.min(ih - vh, cy - vh / 2)) * k;
+  return <Ground f={f}><div style={{ position: "absolute", left: v ? 60 : 900, top: v ? 330 : 110, width: w, height: vh, overflow: "hidden", borderRadius: 26, background: "#fff", boxShadow: "0 34px 80px rgba(20,16,8,.2)", opacity: r(f, 0, 12), transform: `translateY(${(1 - r(f, 0, 22)) * 50}px)` }}>
+      <div style={{ position: "absolute", left: 0, top: -top, width: w, height: ih, transformOrigin: `${cx}px ${cy}px`, transform: `scale(${z})` }}><Img src={staticFile(`rmlong/${id}/${s.m}`)} style={{ width: w, height: ih }} /><div style={{ position: "absolute", left: h[0] * w - 6, top: h[1] * ih - 4, width: (h[2] * w + 12) * m, height: h[3] * ih + 8, background: "rgba(255,196,0,.42)", mixBlendMode: "multiply", borderRadius: 6 }} /></div></div>
+    <div style={{ position: "absolute", left: v ? 60 : 120, top: v ? 200 : 0, height: v ? undefined : 1080, width: v ? 960 : 700, display: "flex", flexDirection: "column", justifyContent: "center", opacity: r(f, 6, 26) }}>{v ? null : <div style={{ width: 64, height: 7, background: th.acc, marginBottom: 24 }} />}<div style={{ ...serif(v ? 52 : 76), color: th.ink, whiteSpace: v ? "normal" : "pre-line" }}>{s.t}</div>{v ? null : <div style={{ ...sans(28, 500), color: th.mut, marginTop: 22 }}>{s.src}</div>}</div>
+    {v ? <div style={{ position: "absolute", left: 60, top: 1200, ...sans(22, 500), color: th.mut }}>{s.src}</div> : null}</Ground>;
+};
+
+const KIND: Record<string, React.FC<{ s: Shot; f: number }>> = { full: Full, prints: Prints, map: MapS, word: Word, num: Num, field: Field, quote: Quote, time: Time, pair: Pair, nest: Nest, chapter: Chapter, title: Title, end: End, chat: Chat, steps: Steps, bars: Bars, vs: Vs, page: Page };
 const XF = 9;
 const ShotView: React.FC<{ s: Shot }> = ({ s }) => {
   const f = useCurrentFrame(); const C = KIND[s.k]; if (!C) throw new Error("unknown shot " + s.k);
@@ -252,30 +294,31 @@ const ShotView: React.FC<{ s: Shot }> = ({ s }) => {
   return <AbsoluteFill style={st}><C s={s} f={f} /></AbsoluteFill>;
 };
 const Grain: React.FC = () => { const f = useCurrentFrame(); return <Img src={staticFile("rmlong/grain.png")} style={{ position: "absolute", left: -(Math.floor(f / 2) * 97 % 200), top: -(Math.floor(f / 2) * 61 % 200), width: 2300, height: 2300, opacity: 0.05, mixBlendMode: "overlay", pointerEvents: "none" }} />; };
-const Caps: React.FC<{ caps: Cap[] }> = ({ caps }) => {
+const Caps: React.FC<{ caps: Cap[]; light?: boolean }> = ({ caps, light }) => {
   const f = useCurrentFrame(); const { th } = useC(); const i = caps.findIndex((c) => f >= c.a && f < c.b); if (i < 0) return null;
   const g = Math.floor(i / 4) * 4;
-  return <div style={{ position: "absolute", left: 60, right: 60, top: 1236, textAlign: "center", ...sans(62, 750, 90), lineHeight: 1.35, color: "#fff", WebkitTextStroke: "9px rgba(12,10,7,.88)", paintOrder: "stroke fill" as any }}>{caps.slice(g, g + 4).map((c, j) => <span key={j} style={{ color: g + j === i ? (th.dark ? th.acc : "#FFD23F") : "#fff" }}>{c.w} </span>)}</div>;
+  return <div style={{ position: "absolute", left: 60, right: 60, top: 1236, textAlign: "center", ...sans(62, 750, 90), lineHeight: 1.35, color: light ? th.ink : "#fff", WebkitTextStroke: light ? "0px transparent" : "9px rgba(12,10,7,.88)", paintOrder: "stroke fill" as any }}>{caps.slice(g, g + 4).map((c, j) => <span key={j} style={{ color: g + j === i ? (light ? "#E2450C" : th.dark ? th.acc : "#FFD23F") : light ? th.ink : "#fff" }}>{c.w} </span>)}</div>;
 };
 
 export const StoryFilm: React.FC<{ film: Film }> = ({ film }) => {
-  useFonts(); const v = !!film.vertical; const f = useCurrentFrame(); const total = filmLen(film); let at = 0;
+  HEAD = film.theme === "work" ? "RMAnek" : "RMSerif"; useFonts(); const v = !!film.vertical; const f = useCurrentFrame(); const total = filmLen(film); let at = 0;
   const shots: { s: Shot; a: number }[] = [], vo: { src: string; a: number; n: number }[] = [], caps: Cap[] = [];
   film.paras.forEach((p) => { p.shots.forEach((s) => shots.push({ s, a: at + s.from })); if (p.src) vo.push({ src: p.src, a: at, n: p.frames }); (p.caps || []).forEach((c) => caps.push({ ...c, a: c.a + at, b: c.b + at })); at += p.frames; });
   const mus = film.music || [];
+  const nowS = shots.filter(({ a }) => f >= a).pop(); const light = film.theme === "work" && !!nowS && !["full", "prints", "end", "title"].includes(nowS.s.k);
   const card = shots.some(({ s, a }) => ["title", "end"].includes(s.k) && f >= a && f < a + s.len);
   return <Ctx.Provider value={{ th: TH[film.theme], v, id: film.id.replace(/-r\d+$/, ""), credits: film.credits }}>
     <AbsoluteFill style={{ background: "#000" }}>
       {shots.map(({ s, a }, i) => <Sequence key={i} from={a} durationInFrames={s.len + (i < shots.length - 1 ? 18 : 0)} layout="none"><ShotView s={s} /></Sequence>)}
       <Grain />
       {v && film.hook ? <Sequence from={0} durationInFrames={78} layout="none"><HookLine t={film.hook} /></Sequence> : null}
-      {v ? <Caps caps={caps} /> : null}
-      {card ? null : <div style={{ position: "absolute", left: v ? 40 : 44, top: v ? 86 : 30, display: "flex", alignItems: "center", gap: 14 }}><Img src={staticFile("rmlong/logo.svg")} style={{ width: v ? 66 : 54, height: v ? 66 : 54 }} />{v ? <span style={{ ...sans(29, 700), color: "#fff", textShadow: "0 1px 10px rgba(0,0,0,.85)" }}>Kashim Uddin Masum</span> : null}</div>}
+      {v ? <Caps caps={caps} light={light} /> : null}
+      {card ? null : <div style={{ position: "absolute", left: v ? 40 : 44, top: v ? 86 : 30, display: "flex", alignItems: "center", gap: 14 }}><Img src={staticFile("rmlong/logo.svg")} style={{ width: v ? 66 : 54, height: v ? 66 : 54 }} />{v ? <span style={{ ...sans(29, 700), color: light ? "#15171C" : "#fff", textShadow: light ? "none" : "0 1px 10px rgba(0,0,0,.85)" }}>Kashim Uddin Masum</span> : null}</div>}
       {v ? <div style={{ position: "absolute", left: 0, top: 0, height: 9, width: `${(f / total) * 100}%`, background: TH[film.theme].acc }} /> : null}
       {vo.map((x, i) => <Sequence key={"v" + i} from={x.a} durationInFrames={x.n} layout="none"><Audio src={staticFile(x.src)} /></Sequence>)}
       {mus.map((m, i) => { const end = mus[i + 1]?.from ?? total, n = end - m.from + (i < mus.length - 1 ? 45 : 0); return <Sequence key={"m" + i} from={m.from} durationInFrames={n} layout="none"><Audio loop src={staticFile(`rmlong/music/${m.file}`)} volume={(q) => (m.vol ?? 0.1) * interpolate(q, [0, 45, Math.max(46, n - 60), Math.max(47, n)], [0, 1, 1, 0], cl)} /></Sequence>; })}
       {shots.filter(({ s }) => ["chapter", "title"].includes(s.k)).map(({ a }, i) => <Sequence key={"b" + i} from={a} durationInFrames={90} layout="none"><Audio src={staticFile("rmlong/fx/boom.mp3")} volume={0.16} /></Sequence>)}
-      {shots.filter(({ s }) => ["prints", "map"].includes(s.k)).map(({ a }, i) => <Sequence key={"w" + i} from={Math.max(0, a - 4)} durationInFrames={40} layout="none"><Audio src={staticFile("rmlong/fx/whoosh.mp3")} volume={0.09} /></Sequence>)}
+      {shots.filter(({ s }) => ["prints", "map", "page", "bars", "vs"].includes(s.k)).map(({ a }, i) => <Sequence key={"w" + i} from={Math.max(0, a - 4)} durationInFrames={40} layout="none"><Audio src={staticFile("rmlong/fx/whoosh.mp3")} volume={0.09} /></Sequence>)}
     </AbsoluteFill>
   </Ctx.Provider>;
 };
@@ -283,9 +326,9 @@ const HookLine: React.FC<{ t: string }> = ({ t }) => { const f = useCurrentFrame
   return <div style={{ position: "absolute", left: 56, right: 56, top: 250, opacity: o }}>{t.split("\n").map((l, i) => <div key={i} style={{ display: "table", background: i % 2 ? th.acc : "#FBF6EA", color: i % 2 ? th.on : "#1D1A16", padding: "8px 26px 18px", marginBottom: 8, ...serif(76), lineHeight: 1.25, clipPath: `inset(0 ${(1 - k) * 100}% 0 0)` }}>{l}</div>)}</div>; };
 
 /* ---------- thumbnail: one real shot + few huge words (still, 1920x1080, rendered at 2/3) ---------- */
-export type StoryThumbProps = { pack: string; theme: "atlas" | "case"; shot: any; lines: string[]; hl?: string; size?: number; tag?: string; frame?: number; ring?: any; side?: "l" | "r" };
+export type StoryThumbProps = { pack: string; theme: "atlas" | "case" | "work"; shot: any; lines: string[]; hl?: string; size?: number; tag?: string; frame?: number; ring?: any; side?: "l" | "r" };
 export const StoryThumb: React.FC<StoryThumbProps> = ({ pack, theme, shot, lines, hl, size = 210, tag, frame = 150, ring, side = "l" }) => {
-  useFonts(); const th = TH[theme]; const C = KIND[shot.k]; const L = side === "l";
+  HEAD = theme === "work" ? "RMAnek" : "RMSerif"; useFonts(); const th = TH[theme]; const C = KIND[shot.k]; const L = side === "l";
   return <Ctx.Provider value={{ th, v: false, id: pack, credits: {} }}><AbsoluteFill style={{ background: "#000", overflow: "hidden" }}>
     <C s={{ from: 0, len: 260, i: 0, ...shot }} f={frame} />
     <AbsoluteFill style={{ background: `linear-gradient(${L ? 90 : 270}deg, rgba(9,10,9,.94) 0%, rgba(9,10,9,.8) 34%, rgba(9,10,9,0) 66%)` }} />
