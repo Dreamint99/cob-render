@@ -1,0 +1,24 @@
+# After render.yml: masters the sound of a long film (-14 LUFS), makes a small preview and a contact sheet, all attached to release "out-<id>".
+# Started by video-studio/scripts/rmlong_finish.py, so a slow home connection never has to carry the full file.
+name: film_finish
+on:
+  workflow_dispatch:
+    inputs:
+      id: { required: true, type: string }
+      name: { required: true, type: string }
+permissions: { contents: write }
+jobs:
+  finish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env: { GH_TOKEN: "${{ github.token }}", GH_REPO: "${{ github.repository }}", ID: "${{ inputs.id }}", NAME: "${{ inputs.name }}" }
+    steps:
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: gh release download "out-$ID" -p "$ID.mp4"
+      - run: |
+          ffmpeg -y -v error -i "$ID.mp4" -c:v copy -af loudnorm=I=-14:TP=-1:LRA=11 -c:a aac -b:a 192k -ar 48000 -movflags +faststart "$NAME.mp4"
+          D=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$NAME.mp4")
+          { ffprobe -v error -show_entries format=duration,size:stream=codec_name,width,height,nb_frames -of compact "$NAME.mp4"; ffmpeg -hide_banner -nostats -i "$NAME.mp4" -vn -af ebur128=framelog=quiet,silencedetect=n=-50dB:d=2.5 -f null - 2>&1 | grep -E "I:|Peak|silence_"; ffmpeg -hide_banner -nostats -i "$NAME.mp4" -an -vf "scale=320:-2,blackdetect=d=0.6:pix_th=0.06,freezedetect=n=0.0005:d=8" -f null - 2>&1 | grep -E "black_start|freeze_(start|duration)"; } > "$NAME-report.txt" || true
+          ffmpeg -y -v error -i "$NAME.mp4" -vf scale=-2:480 -c:v libx264 -preset medium -crf 29 -c:a aac -b:a 80k -movflags +faststart "$NAME-preview.mp4"
+          for k in 1 2; do ffmpeg -y -v error -ss $(python3 -c "print($D*($k-1)/2)") -t $(python3 -c "print($D/2)") -i "$NAME-preview.mp4" -vf "fps=80/($D/2),scale=300:-2,tile=10x8" -frames:v 1 -q:v 4 "$NAME-sheet$k.jpg"; done
+      - run: gh release upload "out-$ID" "$NAME.mp4" "$NAME-preview.mp4" "$NAME-sheet1.jpg" "$NAME-sheet2.jpg" "$NAME-report.txt" --clobber
