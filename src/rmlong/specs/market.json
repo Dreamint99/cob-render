@@ -45,7 +45,7 @@
     },
     {
      "k": "full",
-     "m": "clip/c-walk.mp4",
+     "m": "clip/c-cafe.mp4",
      "c": 171
     }
    ]
@@ -1615,7 +1615,7 @@
      "k": "chapter",
      "n": 9,
      "t": "এটা দিয়ে\nচাকরি হয়?",
-     "m": "clip/c-meet.mp4"
+     "m": "clip/c-mkt.mp4"
     }
    ]
   },
@@ -1624,7 +1624,7 @@
    "shots": [
     {
      "k": "full",
-     "m": "clip/c-meet.mp4"
+     "m": "clip/c-mkt.mp4"
     },
     {
      "k": "bars",
@@ -1650,7 +1650,7 @@
      "t": "লাখ টাকা প্রথম মাসে না",
      "hl": "প্রথম মাসে না",
      "c": 158,
-     "bg": "clip/c-meet.mp4.jpg"
+     "bg": "clip/c-mkt.mp4.jpg"
     },
     {
      "k": "table",
@@ -1886,7 +1886,7 @@
    "shots": [
     {
      "k": "full",
-     "m": "clip/c-walk.mp4"
+     "m": "clip/c-cafe.mp4"
     },
     {
      "k": "page",
@@ -1911,7 +1911,7 @@
      "t": "শেখার জায়গা অনেক\nঅভ্যাসটা নিজের",
      "hl": "অভ্যাসটা",
      "c": 189,
-     "bg": "clip/c-walk.mp4.jpg"
+     "bg": "clip/c-cafe.mp4.jpg"
     }
    ]
   },
