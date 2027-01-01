@@ -18,7 +18,7 @@
    "shots": [
     {
      "k": "full",
-     "m": "img/c-board.jpg"
+     "m": "clip/c-board.mp4"
     },
     {
      "k": "calc",
@@ -67,7 +67,7 @@
      "t": "পড়ানো একই\nহিসাব আলাদা",
      "hl": "হিসাব আলাদা",
      "c": 86,
-     "bg": "img/c-board.jpg"
+     "bg": "clip/c-board.mp4.jpg"
     }
    ]
   },

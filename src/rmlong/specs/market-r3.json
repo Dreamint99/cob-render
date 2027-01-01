@@ -18,7 +18,7 @@
    "shots": [
     {
      "k": "full",
-     "m": "img/c-upset.jpg"
+     "m": "clip/c-dark.mp4"
     },
     {
      "k": "flow",
@@ -38,7 +38,7 @@
       ]
      ],
      "c": 59,
-     "bg": "img/c-upset.jpg"
+     "bg": "clip/c-dark.mp4.jpg"
     }
    ]
   },
@@ -49,7 +49,7 @@
      "k": "word",
      "t": "লাইক চাইলে\nলাইকই পাবেন",
      "hl": "লাইকই পাবেন",
-     "bg": "img/c-upset.jpg"
+     "bg": "clip/c-dark.mp4.jpg"
     },
     {
      "k": "full",

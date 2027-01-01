@@ -18,7 +18,7 @@
    "shots": [
     {
      "k": "full",
-     "m": "img/c-count.jpg"
+     "m": "clip/c-count.mp4"
     },
     {
      "k": "calc",
@@ -57,11 +57,11 @@
      "k": "word",
      "t": "বিজ্ঞাপনের টাকা\nএই ২৫০ থেকেই",
      "hl": "এই ২৫০",
-     "bg": "img/c-count.jpg"
+     "bg": "clip/c-count.mp4.jpg"
     },
     {
      "k": "full",
-     "m": "img/c-cash.jpg",
+     "m": "clip/c-cash.mp4",
      "c": 38
     },
     {
@@ -70,7 +70,7 @@
      "u": "গুণ",
      "t": "১ টাকার বিজ্ঞাপনে\n৪ টাকা বিক্রি লাগবে",
      "c": 89,
-     "bg": "img/c-cash.jpg"
+     "bg": "clip/c-cash.mp4.jpg"
     }
    ]
   },
@@ -79,7 +79,7 @@
    "shots": [
     {
      "k": "full",
-     "m": "img/c-note.jpg"
+     "m": "clip/c-note.mp4"
     },
     {
      "k": "full",
