@@ -10,7 +10,7 @@ import world from "world-atlas/countries-50m.json";
 export type Shot = { k: string; from: number; len: number; tr?: string; [x: string]: any };
 export type Cap = { w: string; a: number; b: number };
 export type Para = { src?: string; frames: number; shots: Shot[]; caps?: Cap[] };
-export type Film = { id: string; theme: "atlas" | "case" | "work"; vertical?: boolean; title: string; music?: { file: string; from: number; vol?: number }[]; paras: Para[]; credits: Record<string, string>; hook?: string };
+export type Film = { id: string; theme: any; vertical?: boolean; title: string; music?: { file: string; from: number; vol?: number }[]; paras: Para[]; credits: Record<string, string>; hook?: string };
 export const filmLen = (f: Film) => f.paras.reduce((a, p) => a + p.frames, 0);
 
 const TH = {
@@ -307,14 +307,14 @@ export const StoryFilm: React.FC<{ film: Film }> = ({ film }) => {
   const mus = film.music || [];
   const nowS = shots.filter(({ a }) => f >= a).pop(); const light = film.theme === "work" && !!nowS && !["full", "prints", "end", "title"].includes(nowS.s.k);
   const card = shots.some(({ s, a }) => ["title", "end"].includes(s.k) && f >= a && f < a + s.len);
-  return <Ctx.Provider value={{ th: TH[film.theme], v, id: film.id.replace(/-r\d+$/, ""), credits: film.credits }}>
+  return <Ctx.Provider value={{ th: TH[film.theme as keyof typeof TH], v, id: film.id.replace(/-r\d+$/, ""), credits: film.credits }}>
     <AbsoluteFill style={{ background: "#000" }}>
       {shots.map(({ s, a }, i) => <Sequence key={i} from={a} durationInFrames={s.len + (i < shots.length - 1 ? 18 : 0)} layout="none"><ShotView s={s} /></Sequence>)}
       <Grain />
       {v && film.hook ? <Sequence from={0} durationInFrames={78} layout="none"><HookLine t={film.hook} /></Sequence> : null}
       {v ? <Caps caps={caps} light={light} /> : null}
       {card ? null : <div style={{ position: "absolute", left: v ? 40 : 44, top: v ? 86 : 30, display: "flex", alignItems: "center", gap: 14 }}><Img src={staticFile("rmlong/logo.svg")} style={{ width: v ? 66 : 54, height: v ? 66 : 54 }} />{v ? <span style={{ ...sans(29, 700), color: light ? "#15171C" : "#fff", textShadow: light ? "none" : "0 1px 10px rgba(0,0,0,.85)" }}>Kashim Uddin Masum</span> : null}</div>}
-      {v ? <div style={{ position: "absolute", left: 0, top: 0, height: 9, width: `${(f / total) * 100}%`, background: TH[film.theme].acc }} /> : null}
+      {v ? <div style={{ position: "absolute", left: 0, top: 0, height: 9, width: `${(f / total) * 100}%`, background: TH[film.theme as keyof typeof TH].acc }} /> : null}
       {vo.map((x, i) => <Sequence key={"v" + i} from={x.a} durationInFrames={x.n} layout="none"><Audio src={staticFile(x.src)} /></Sequence>)}
       {mus.map((m, i) => { const end = mus[i + 1]?.from ?? total, n = end - m.from + (i < mus.length - 1 ? 45 : 0); return <Sequence key={"m" + i} from={m.from} durationInFrames={n} layout="none"><Audio loop src={staticFile(`rmlong/music/${m.file}`)} volume={(q) => (m.vol ?? 0.1) * interpolate(q, [0, 45, Math.max(46, n - 60), Math.max(47, n)], [0, 1, 1, 0], cl)} /></Sequence>; })}
       {shots.filter(({ s }) => ["chapter", "title"].includes(s.k)).map(({ a }, i) => <Sequence key={"b" + i} from={a} durationInFrames={90} layout="none"><Audio src={staticFile("rmlong/fx/boom.mp3")} volume={0.16} /></Sequence>)}
