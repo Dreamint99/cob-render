@@ -53,7 +53,7 @@
     },
     {
      "k": "full",
-     "m": "img/c-show.jpg",
+     "m": "clip/c-show.mp4",
      "c": 80
     }
    ]
@@ -65,7 +65,7 @@
      "k": "word",
      "t": "একবারে\nএকটা বদল",
      "hl": "একটা বদল",
-     "bg": "img/c-show.jpg"
+     "bg": "clip/c-show.mp4.jpg"
     },
     {
      "k": "full",

@@ -1147,7 +1147,7 @@
    "shots": [
     {
      "k": "full",
-     "m": "img/c-mkt.jpg"
+     "m": "clip/c-mkt.mp4"
     },
     {
      "k": "vs",
@@ -1166,7 +1166,7 @@
      "t": "চুপ থাকাটাই\nকঠিন অংশ",
      "hl": "চুপ থাকাটাই",
      "c": 250,
-     "bg": "img/c-mkt.jpg"
+     "bg": "clip/c-mkt.mp4.jpg"
     },
     {
      "k": "chat",
@@ -1182,7 +1182,7 @@
       ]
      ],
      "c": 305,
-     "bg": "img/c-mkt.jpg"
+     "bg": "clip/c-mkt.mp4.jpg"
     }
    ]
   },
@@ -1922,62 +1922,62 @@
  ],
  "music": [
   {
-   "file": "km_music.mp3",
+   "file": "km_morning.mp3",
    "para": 1,
    "vol": 0.07
   },
   {
-   "file": "km_morning.mp3",
+   "file": "km_folk_round.mp3",
    "para": 5,
    "vol": 0.07
   },
   {
-   "file": "km_folk_round.mp3",
+   "file": "km_thinking_music.mp3",
    "para": 10,
    "vol": 0.07
   },
   {
-   "file": "km_thinking_music.mp3",
+   "file": "km_perspectives.mp3",
    "para": 14,
    "vol": 0.07
   },
   {
-   "file": "km_perspectives.mp3",
+   "file": "km_village_consort.mp3",
    "para": 19,
    "vol": 0.07
   },
   {
-   "file": "km_village_consort.mp3",
+   "file": "km_static_motion.mp3",
    "para": 23,
    "vol": 0.07
   },
   {
-   "file": "km_static_motion.mp3",
+   "file": "km_long_road_ahead.mp3",
    "para": 27,
    "vol": 0.07
   },
   {
-   "file": "km_long_road_ahead.mp3",
+   "file": "km_morning.mp3",
    "para": 31,
    "vol": 0.07
   },
   {
-   "file": "km_music.mp3",
+   "file": "km_folk_round.mp3",
    "para": 36,
    "vol": 0.07
   },
   {
-   "file": "km_morning.mp3",
+   "file": "km_thinking_music.mp3",
    "para": 40,
    "vol": 0.07
   },
   {
-   "file": "km_folk_round.mp3",
+   "file": "km_perspectives.mp3",
    "para": 43,
    "vol": 0.07
   },
   {
-   "file": "km_thinking_music.mp3",
+   "file": "km_village_consort.mp3",
    "para": 47,
    "vol": 0.07
   }

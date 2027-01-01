@@ -845,7 +845,7 @@
     },
     {
      "k": "full",
-     "m": "clip/c-rec.mp4",
+     "m": "clip/c-photo.mp4",
      "c": 239
     },
     {
@@ -915,7 +915,7 @@
      "t": "কাছের ছবিটাই\nসবচেয়ে বেশি বেচে",
      "hl": "কাছের ছবিটাই",
      "c": 315,
-     "bg": "clip/c-gpt.mp4.jpg"
+     "bg": "clip/c-photo.mp4.jpg"
     }
    ]
   },
@@ -1074,7 +1074,7 @@
      "k": "chapter",
      "n": 7,
      "t": "এবার বিজ্ঞাপন,\nপ্রথম ৫০০ টাকা",
-     "m": "img/c-show.jpg"
+     "m": "clip/c-show.mp4"
     }
    ]
   },
@@ -1083,7 +1083,7 @@
    "shots": [
     {
      "k": "full",
-     "m": "img/c-show.jpg"
+     "m": "clip/c-show.mp4"
     },
     {
      "k": "flow",
@@ -1103,7 +1103,7 @@
       ]
      ],
      "c": 63,
-     "bg": "img/c-show.jpg"
+     "bg": "clip/c-show.mp4.jpg"
     },
     {
      "k": "word",
@@ -1131,7 +1131,7 @@
       "t": "মানুষ বাছে\nআপনার ভিডিও"
      },
      "c": 120,
-     "bg": "img/c-show.jpg"
+     "bg": "clip/c-show.mp4.jpg"
     },
     {
      "k": "page",
@@ -1204,7 +1204,7 @@
      "t": "একবারে একটা জিনিস\nবদলাবেন",
      "hl": "একটা",
      "c": 325,
-     "bg": "img/c-show.jpg"
+     "bg": "clip/c-show.mp4.jpg"
     }
    ]
   },
@@ -1246,7 +1246,7 @@
       "t": "একটা ভয়\nকাটালেই হয়"
      },
      "c": 162,
-     "bg": "clip/c-dark.mp4.jpg"
+     "bg": "clip/c-gpt.mp4.jpg"
     },
     {
      "k": "full",
@@ -1544,7 +1544,7 @@
    "shots": [
     {
      "k": "full",
-     "m": "img/c-show.jpg"
+     "m": "clip/c-show.mp4"
     },
     {
      "k": "time",
@@ -1615,7 +1615,7 @@
      "k": "chapter",
      "n": 9,
      "t": "এটা দিয়ে\nচাকরি হয়?",
-     "m": "img/c-meet.jpg"
+     "m": "clip/c-meet.mp4"
     }
    ]
   },
@@ -1624,7 +1624,7 @@
    "shots": [
     {
      "k": "full",
-     "m": "img/c-meet.jpg"
+     "m": "clip/c-meet.mp4"
     },
     {
      "k": "bars",
@@ -1650,7 +1650,7 @@
      "t": "লাখ টাকা প্রথম মাসে না",
      "hl": "প্রথম মাসে না",
      "c": 158,
-     "bg": "img/c-meet.jpg"
+     "bg": "clip/c-meet.mp4.jpg"
     },
     {
      "k": "table",
@@ -1911,7 +1911,7 @@
      "t": "শেখার জায়গা অনেক\nঅভ্যাসটা নিজের",
      "hl": "অভ্যাসটা",
      "c": 189,
-     "bg": "clip/c-photo.mp4.jpg"
+     "bg": "clip/c-walk.mp4.jpg"
     }
    ]
   },
@@ -1929,7 +1929,7 @@
       "দুই দিনেই বিজ্ঞাপন বন্ধ",
       "ফেরতের হিসাব না রাখা"
      ],
-     "bg": "clip/c-walk.mp4.jpg"
+     "bg": "clip/c-cal.mp4.jpg"
     },
     {
      "k": "recap",
@@ -2024,57 +2024,57 @@
  ],
  "music": [
   {
-   "file": "km_music.mp3",
+   "file": "km_morning.mp3",
    "para": 1,
    "vol": 0.07
   },
   {
-   "file": "km_morning.mp3",
+   "file": "km_perspectives.mp3",
    "para": 5,
    "vol": 0.07
   },
   {
-   "file": "km_perspectives.mp3",
+   "file": "km_thinking_music.mp3",
    "para": 8,
    "vol": 0.07
   },
   {
-   "file": "km_thinking_music.mp3",
+   "file": "km_static_motion.mp3",
    "para": 13,
    "vol": 0.07
   },
   {
-   "file": "km_static_motion.mp3",
+   "file": "km_folk_round.mp3",
    "para": 17,
    "vol": 0.07
   },
   {
-   "file": "km_folk_round.mp3",
+   "file": "km_immersed.mp3",
    "para": 22,
    "vol": 0.07
   },
   {
-   "file": "km_immersed.mp3",
+   "file": "km_past_the_edge.mp3",
    "para": 29,
    "vol": 0.07
   },
   {
-   "file": "km_past_the_edge.mp3",
+   "file": "km_morning.mp3",
    "para": 34,
    "vol": 0.07
   },
   {
-   "file": "km_music.mp3",
+   "file": "km_perspectives.mp3",
    "para": 43,
    "vol": 0.07
   },
   {
-   "file": "km_morning.mp3",
+   "file": "km_thinking_music.mp3",
    "para": 49,
    "vol": 0.07
   },
   {
-   "file": "km_perspectives.mp3",
+   "file": "km_static_motion.mp3",
    "para": 54,
    "vol": 0.07
   }
