@@ -305,7 +305,7 @@
     },
     {
      "k": "full",
-     "m": "clip/c-plan.mp4",
+     "m": "clip/c-note.mp4",
      "c": 99
     },
     {
@@ -328,7 +328,7 @@
      "t": "যারা পারে আর যারা পারে না\nতফাত এই চাকায়",
      "hl": "এই চাকায়",
      "c": 398,
-     "bg": "clip/c-plan.mp4.jpg"
+     "bg": "clip/c-note.mp4.jpg"
     },
     {
      "k": "recap",
@@ -1460,7 +1460,7 @@
     },
     {
      "k": "full",
-     "m": "clip/c-shop.mp4",
+     "m": "img/shop2.jpg",
      "c": 360
     }
    ]
@@ -1482,7 +1482,7 @@
       ]
      ],
      "c": 71,
-     "bg": "clip/c-shop.mp4.jpg"
+     "bg": "clip/c-meet.mp4.jpg"
     },
     {
      "k": "full",
@@ -1494,7 +1494,7 @@
      "t": "একজন খুশি কাস্টমার\nদশজনকে আনে",
      "hl": "দশজনকে আনে",
      "c": 248,
-     "bg": "clip/c-meet.mp4.jpg"
+     "bg": "clip/c-pay.mp4.jpg"
     },
     {
      "k": "steps",
@@ -1520,7 +1520,7 @@
        "তাহলে কি কোডিং শেখা লাগবে না?"
       ]
      ],
-     "bg": "clip/c-pay.mp4.jpg"
+     "bg": "clip/c-stairs.mp4.jpg"
     },
     {
      "k": "full",
