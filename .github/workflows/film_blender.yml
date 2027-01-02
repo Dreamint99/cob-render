@@ -1,0 +1,78 @@
+# Renders an encrypted Blender scene in parallel (EEVEE, software GL) and returns encrypted frames.
+# In:  release film-in-<id>  / in.enc   (tar.gz: cast.blend lib.py scene.py)
+# Out: release film-out-<id> / out-<start>.enc (tar of fr/*.jpg).  Key: repo secret FILM_KEY.
+name: film_blender
+on:
+  workflow_dispatch:
+    inputs:
+      id: { required: true, type: string }
+      start: { required: true, type: string, default: "0" }
+      end: { required: true, type: string }
+      chunks: { required: true, type: string, default: "20" }
+      samples: { required: true, type: string, default: "24" }
+permissions: { contents: write }
+env:
+  K: ${{ secrets.FILM_KEY }}
+  GH_TOKEN: ${{ github.token }}
+  GH_REPO: ${{ github.repository }}
+  ID: ${{ inputs.id }}
+  A: ${{ inputs.start }}
+  B: ${{ inputs.end }}
+  N: ${{ inputs.chunks }}
+  SPP: ${{ inputs.samples }}
+  RX: "1920"
+  RY: "804"
+  BL: blender-5.3.0-linux-x64
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs: { m: "${{ steps.m.outputs.m }}" }
+    steps:
+      - id: m
+        run: python3 -c "import os,json; a,b,n=(int(os.environ[k]) for k in 'ABN'); n=min(n,b-a); print('m='+json.dumps([{'i':i,'a':a+(b-a)*i//n,'b':a+(b-a)*(i+1)//n} for i in range(n)]))" >> "$GITHUB_OUTPUT"
+      - id: c
+        uses: actions/cache@v4
+        with: { path: ~/bl.tar.xz, key: "${{ env.BL }}" }
+      - if: steps.c.outputs.cache-hit != 'true'
+        run: |
+          curl -fsSL --retry 5 -o ~/bl.tar.xz "https://download.blender.org/release/Blender5.3/$BL.tar.xz"
+          curl -fsSL --retry 5 https://download.blender.org/release/Blender5.3/blender-5.3.0.sha256 | grep "$BL.tar.xz" | sed "s#$BL.tar.xz#$HOME/bl.tar.xz#" | sha256sum -c
+  chunk:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy: { fail-fast: false, matrix: { c: "${{ fromJson(needs.plan.outputs.m) }}" } }
+    env: { LIBGL_ALWAYS_SOFTWARE: "1" }
+    steps:
+      - uses: actions/cache/restore@v4
+        with: { path: ~/bl.tar.xz, key: "${{ env.BL }}", fail-on-cache-miss: true }
+      - run: |
+          set -euo pipefail
+          sudo apt-get -qq update; sudo apt-get -qq install -y xvfb libgl1-mesa-dri libglx-mesa0 libegl1 libegl-mesa0 libgl1 libxi6 libxrender1 libxkbcommon0 libsm6 libxfixes3 libxxf86vm1 >/dev/null
+          tar xJf ~/bl.tar.xz; mkdir job
+          for t in 1 2 3 4 5; do gh release download "film-in-$ID" -p in.enc --clobber && break || sleep $((t*5)); done
+          openssl enc -d -aes-256-ctr -pbkdf2 -pass env:K -in in.enc | tar xz -C job
+      - name: render
+        run: |
+          set -o pipefail
+          for t in 1 2 3; do
+            timeout 300m xvfb-run -a -s "-screen 0 1280x720x24" "./$BL/blender" -b --factory-startup -P job/scene.py -- anim ${{ matrix.c.a }} ${{ matrix.c.b }} 2>&1 | grep -E "rror|ALLDONE" | tail -5 || true
+            n=$(ls job/fr 2>/dev/null | wc -l); echo "try $t: $n frames"; [ "$n" -ge $(( ${{ matrix.c.b }} - ${{ matrix.c.a }} )) ] && break
+          done
+          test "$n" -ge $(( ${{ matrix.c.b }} - ${{ matrix.c.a }} ))
+      - run: tar c -C job fr | openssl enc -aes-256-ctr -pbkdf2 -salt -pass env:K -out c${{ matrix.c.i }}.enc
+      - uses: actions/upload-artifact@v4
+        with: { name: "f${{ matrix.c.i }}", path: "c${{ matrix.c.i }}.enc", retention-days: 2, compression-level: 0 }
+  merge:
+    needs: chunk
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with: { path: parts, merge-multiple: true }
+      - run: |
+          set -euo pipefail
+          for f in parts/*.enc; do openssl enc -d -aes-256-ctr -pbkdf2 -pass env:K -in "$f" | tar x; done
+          n=$(ls fr | wc -l); echo "$n frames"; test "$n" -eq $((B-A))
+          tar c fr | openssl enc -aes-256-ctr -pbkdf2 -salt -pass env:K -out "out-$A.enc"
+          gh release view "film-out-$ID" >/dev/null 2>&1 || gh release create "film-out-$ID" -t "film frames $ID" -n "encrypted" --latest=false
+          gh release upload "film-out-$ID" "out-$A.enc" --clobber
